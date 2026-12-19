@@ -22,6 +22,10 @@ def test_phone_numbers_and_email_addresses_are_scrubbed_before_storage(said: str
     assert heard_text(said) == stored
 
 
+def test_a_number_typed_across_a_line_break_is_scrubbed() -> None:
+    assert heard_text("Call me on 98765\n43210 please") == "Call me on [number] please"
+
+
 def test_heard_text_keeps_the_question_and_drops_invisible_characters() -> None:
     assert heard_text("  Why do Ajrakh\u200b printers\n use alum?  ") == "Why do Ajrakh printers use alum?"
     assert len(heard_text("word " * 1000)) <= 2000

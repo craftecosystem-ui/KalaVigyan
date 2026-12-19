@@ -98,18 +98,23 @@ async def sweep_withdrawn_reviews(open_session: OpenSession, objects: PhotoObjec
                 )
             )
         ).all()
-        if not rows:
-            return 0
-        await session.execute(
-            delete(FieldPhotoReview).where(FieldPhotoReview.id.in_([row.id for row in rows]))
-        )
-        await session.commit()
-        for key in sorted({row.cropKey for row in rows if row.cropKey}):
-            await release_crop(session, objects, key)
-    return len(rows)
+        swept = 0
+        for key in sorted({row.cropKey for row in rows}, key=lambda value: value or ""):
+            ids = [row.id for row in rows if row.cropKey == key]
+            if key is not None:
+                if objects is None:
+                    continue
+                if not await _in_use(session, key, live_only=True):
+                    await objects.delete(key)
+            await session.execute(delete(FieldPhotoReview).where(FieldPhotoReview.id.in_(ids)))
+            await session.commit()
+            swept += len(ids)
+    return swept
 
 
-async def _in_use(session: AsyncSession, key: str) -> bool:
+async def _in_use(session: AsyncSession, key: str, *, live_only: bool = False) -> bool:
     reviews = select(func.count()).select_from(FieldPhotoReview).where(FieldPhotoReview.cropKey == key)
+    if live_only:
+        reviews = reviews.where(FieldPhotoReview.imageId.is_not(None))
     images = select(func.count()).select_from(FieldImage).where(FieldImage.objectKey == key)
     return int(await session.scalar(reviews) or 0) + int(await session.scalar(images) or 0) > 0

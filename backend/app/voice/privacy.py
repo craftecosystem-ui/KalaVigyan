@@ -48,5 +48,5 @@ def transcript_cipher(key: str | None) -> TranscriptCipher:
 
 
 def heard_text(text: str) -> str:
-    cleaned = WHITESPACE.sub(" ", without_personal_data(clean_untrusted_text(text))).strip()
+    cleaned = without_personal_data(WHITESPACE.sub(" ", clean_untrusted_text(text))).strip()
     return cleaned[:HEARD_MAX_CHARS].strip()

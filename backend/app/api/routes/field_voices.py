@@ -21,7 +21,7 @@ from app.services.recording_playback import playable_audio
 
 router = APIRouter(tags=["field-voices"])
 
-IMAGE_LINK_SECONDS = 900
+IMAGE_LINK_SECONDS = 120
 UNKNOWN_CURSOR = "Unknown cursor."
 NO_IMAGES = "Field photographs are not available right now."
 NO_AUDIO = "Recordings are not available right now."
@@ -86,9 +86,7 @@ async def get_field_image(
         )
     except NotConfigured:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, NO_IMAGES) from None
-    return RedirectResponse(
-        link.url, status.HTTP_302_FOUND, headers={"Cache-Control": "private, max-age=300"}
-    )
+    return RedirectResponse(link.url, status.HTTP_302_FOUND, headers={"Cache-Control": "private, max-age=60"})
 
 
 @router.get("/field-voices/testimony/{contribution_id}/audio")
@@ -113,6 +111,4 @@ async def get_testimony_audio(
         )
     except NotConfigured:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, NO_AUDIO) from None
-    return RedirectResponse(
-        link.url, status.HTTP_302_FOUND, headers={"Cache-Control": "private, max-age=300"}
-    )
+    return RedirectResponse(link.url, status.HTTP_302_FOUND, headers={"Cache-Control": "private, max-age=60"})

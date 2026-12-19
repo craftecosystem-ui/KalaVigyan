@@ -1,0 +1,126 @@
+{
+ "contract": "field-voices-scrub-extra",
+ "about": "Wider separators and spelled forms for the legal-floor scrub. Every expected value was written by hand from the rules, not produced by the code.",
+ "scrub": [
+  {
+   "name": "a phone number with a dot",
+   "text": "Call 98290.12345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number dotted in 3-3-4",
+   "text": "Call 982.901.2345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number with a bracketed area code",
+   "text": "Call (98290) 12345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number with a non-breaking space",
+   "text": "Call 98290\u00a012345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number with a thin space",
+   "text": "Call 98290\u200912345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number with two spaces",
+   "text": "Call 98290  12345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number with an en dash",
+   "text": "Call 98290\u201312345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number with a slash",
+   "text": "Call 98290/12345 now",
+   "expected": "Call [number] now"
+  },
+  {
+   "name": "a phone number kept before a full stop",
+   "text": "Call 98290 12345.",
+   "expected": "Call [number]."
+  },
+  {
+   "name": "an Aadhaar-like number with slashes",
+   "text": "aadhaar 2345/6789/0123 ok",
+   "expected": "aadhaar [number] ok"
+  },
+  {
+   "name": "an Aadhaar-like number with two spaces",
+   "text": "aadhaar 2345  6789  0123 ok",
+   "expected": "aadhaar [number] ok"
+  },
+  {
+   "name": "an Aadhaar-like number with en dashes",
+   "text": "aadhaar 2345\u20136789\u20130123 ok",
+   "expected": "aadhaar [number] ok"
+  },
+  {
+   "name": "an Aadhaar-like number with non-breaking spaces",
+   "text": "aadhaar 2345\u00a06789\u00a00123 ok",
+   "expected": "aadhaar [number] ok"
+  },
+  {
+   "name": "a masked Aadhaar-like number",
+   "text": "aadhaar XXXX XXXX 0123 ok",
+   "expected": "aadhaar [number] ok"
+  },
+  {
+   "name": "a masked Aadhaar-like number with stars",
+   "text": "aadhaar ****-****-0123 ok",
+   "expected": "aadhaar [number] ok"
+  },
+  {
+   "name": "a spoken email with at the rate",
+   "text": "mail ramesh at the rate gmail dot com ok",
+   "expected": "mail [email] ok"
+  },
+  {
+   "name": "a spoken email with at the rate of",
+   "text": "mail ramesh at the rate of gmail dot com ok",
+   "expected": "mail [email] ok"
+  },
+  {
+   "name": "a spoken email with brackets",
+   "text": "mail ramesh [at] gmail [dot] com ok",
+   "expected": "mail [email] ok"
+  },
+  {
+   "name": "a PAN with spaces",
+   "text": "pan ABCDE 1234 F ok",
+   "expected": "pan [number] ok"
+  },
+  {
+   "name": "a PAN with hyphens",
+   "text": "pan ABCDE-1234-F ok",
+   "expected": "pan [number] ok"
+  },
+  {
+   "name": "a PAN in fullwidth letters",
+   "text": "pan \uff21\uff22\uff23\uff24\uff25 1234 \uff26 ok",
+   "expected": "pan [number] ok"
+  },
+  {
+   "name": "a voter ID with a space",
+   "text": "voter ABC 1234567 ok",
+   "expected": "voter [number] ok"
+  },
+  {
+   "name": "an IFSC code with a space",
+   "text": "ifsc SBIN 0123456 ok",
+   "expected": "ifsc [number] ok"
+  },
+  {
+   "name": "a year range stays",
+   "text": "Printed 1850-1900 and 1901-1950 in Kutch.",
+   "expected": "Printed 1850-1900 and 1901-1950 in Kutch."
+  }
+ ]
+}

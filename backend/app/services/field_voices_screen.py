@@ -9,14 +9,12 @@ from app.services.field_voices_feed import IMAGES
 
 __all__ = ["FIELD_PERSONAL_DATA", "PortalScreen", "field_personal_data_in", "without_field_personal_data"]
 
+LETTER = r"[A-Za-z\uff21-\uff3a\uff41-\uff5a]"
 FIELD_PERSONAL_DATA = {
-    "email address": PERSONAL_DATA["email address"],
-    "spoken email address": PERSONAL_DATA["spoken email address"],
-    "Aadhaar-like number": re.compile(r"(?<!\d)\d{4}[ .-]?\d{4}[ .-]?\d{4}(?!\d)"),
-    "phone-like number": PERSONAL_DATA["phone-like number"],
-    "PAN-like code": re.compile(r"(?<![A-Za-z0-9])[A-Za-z]{5}\d{4}[A-Za-z](?![A-Za-z0-9])"),
-    "voter ID-like code": re.compile(r"(?<![A-Za-z0-9])[A-Za-z]{3}\d{7}(?![A-Za-z0-9])"),
-    "IFSC-like code": re.compile(r"(?<![A-Za-z0-9])[A-Za-z]{4}0[A-Za-z0-9]{6}(?![A-Za-z0-9])"),
+    **PERSONAL_DATA,
+    "PAN-like code": re.compile(rf"(?<![A-Za-z0-9]){LETTER}{{5}}[ -]?\d{{4}}[ -]?{LETTER}(?![A-Za-z0-9])"),
+    "voter ID-like code": re.compile(rf"(?<![A-Za-z0-9]){LETTER}{{3}}[ -]?\d{{7}}(?![A-Za-z0-9])"),
+    "IFSC-like code": re.compile(rf"(?<![A-Za-z0-9]){LETTER}{{4}}[ -]?0[A-Za-z0-9]{{6}}(?![A-Za-z0-9])"),
 }
 EMAIL_KINDS = frozenset({"email address", "spoken email address"})
 
@@ -49,6 +47,7 @@ TRANSCRIPT_LABELS = (
 IMAGE_LABELS = (("workshop", "title"),)
 TOPIC_LABELS = ("sectionTitle", "question")
 PERSON_LABELS = ("name", "localName")
+PERMISSION_TEXTS = ("statement", "rightsHolder")
 PLACEMENT_LABELS = ("name", "localName", "englishName", "process")
 
 
@@ -60,6 +59,7 @@ class PortalScreen:
         for holder, key in self._labels(stream, item):
             self._null_label(holder, key)
         if stream == IMAGES:
+            self._scrub_permission(item.get("permission"))
             return item
         for position, speaker in enumerate(_dicts(item.get("speakers")), start=1):
             if _leaks(speaker.get("label")):
@@ -98,6 +98,11 @@ class PortalScreen:
         english = transcript.get("english")
         if isinstance(english, dict):
             self._scrub(english, "text")
+
+    def _scrub_permission(self, permission: Any) -> None:
+        if isinstance(permission, dict):
+            for key in PERMISSION_TEXTS:
+                self._scrub(permission, key)
 
     def _scrub(self, holder: dict[str, Any], key: str) -> None:
         value = holder.get(key)

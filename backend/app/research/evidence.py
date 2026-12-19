@@ -51,11 +51,19 @@ SEARCH_QUERY_MAX_CHARS = 300
 ADAPTER_NAME_PATTERN = r"^[a-z][a-z0-9_]{1,39}$"
 DOI_PATTERN = r"^10\.\d{4,9}/\S+$"
 OPEN_ACCESS_STATUSES = ("GOLD", "DIAMOND", "HYBRID", "BRONZE", "GREEN", "CLOSED")
+NUMBER_GAP = r"[\s.\u2010-\u2015/-]"
+SPOKEN_AT = r"(?:\s+at(?:\s+the\s+rate(?:\s+of)?)?\s+|\s*[\[(]at[\])]\s*)"
+SPOKEN_DOT = r"(?:\s+dot\s+|\s*[\[(]dot[\])]\s*)"
 PERSONAL_DATA = {
     "email address": re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+"),
-    "spoken email address": re.compile(r"\b[\w.+-]+\s+at\s+[\w-]+(?:\s+dot\s+[a-z]{2,})+\b", re.IGNORECASE),
-    "Aadhaar-like number": re.compile(r"(?<!\d)\d{4}[ -]?\d{4}[ -]?\d{4}(?!\d)"),
-    "phone-like number": re.compile(r"(?<!\d)(?:\+?\d[ -]?){10,}(?!\d)"),
+    "spoken email address": re.compile(
+        rf"\b[\w.+-]+{SPOKEN_AT}[\w-]+(?:{SPOKEN_DOT}[a-z]{{2,}})+\b", re.IGNORECASE
+    ),
+    "Aadhaar-like number": re.compile(
+        rf"(?<!\d)\d{{4}}{NUMBER_GAP}{{0,3}}\d{{4}}{NUMBER_GAP}{{0,3}}\d{{4}}(?!\d)"
+    ),
+    "masked Aadhaar-like number": re.compile(r"(?<![A-Za-z0-9])[Xx*]{4}[ -]?[Xx*]{4}[ -]?\d{4}(?!\d)"),
+    "phone-like number": re.compile(rf"(?<!\d)\+?\(?\d\)?(?:{NUMBER_GAP}{{0,2}}\(?\d\)?){{9,}}(?!\d)"),
 }
 NAME_WORD = re.compile(r"[^\W_]+")
 TRACKING_PREFIXES = ("utm_", "__cf_chl_")

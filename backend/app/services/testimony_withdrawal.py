@@ -8,6 +8,7 @@ from typing import Any
 from sqlalchemy import delete, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.errors import ExternalFailure
 from app.models import ArtisanContribution, ArtisanConversation, ArtisanCraft, ArtisanProfile
 
 from . import audit
@@ -39,7 +40,11 @@ class UnknownConversation(UnknownContribution):
 
 class NoAudioObjects:
     async def delete(self, key: str) -> None:
-        return None
+        raise ExternalFailure(
+            "No media bucket is configured, so the stored recordings cannot be deleted yet",
+            kind="error",
+            retryable=True,
+        )
 
 
 @dataclass(frozen=True)
