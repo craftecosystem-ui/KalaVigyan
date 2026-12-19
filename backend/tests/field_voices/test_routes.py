@@ -1,3 +1,4 @@
+import types
 import uuid
 from collections.abc import AsyncIterator
 from typing import Any
@@ -77,3 +78,29 @@ def test_a_speaker_without_a_name_is_credited_by_the_line() -> None:
 def test_a_quote_never_carries_a_phone_number() -> None:
     with pytest.raises(ValueError, match="phone"):
         quote(line="Call 98250 12345")
+
+
+class RecordingBucket:
+    def __init__(self) -> None:
+        self.seconds: list[int] = []
+
+    def presigned_get(self, key: str, *, disposition: str, seconds: int, now: Any) -> Any:
+        self.seconds.append(seconds)
+        return types.SimpleNamespace(url=f"https://bucket.test/{key}")
+
+
+async def test_a_photograph_link_lives_two_minutes_and_is_cached_for_one(
+    client: httpx.AsyncClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    bucket = RecordingBucket()
+
+    async def served(_session: Any, _image_id: uuid.UUID) -> Any:
+        return types.SimpleNamespace(key="field/ab/photo.jpg", mime="image/jpeg")
+
+    monkeypatch.setattr(field_voices, "served_photo", served)
+    monkeypatch.setattr(field_voices, "media_bucket", lambda: bucket)
+    response = await client.get(f"/api/field-voices/images/{uuid.uuid4()}", follow_redirects=False)
+    assert response.status_code == 302
+    assert response.headers["location"] == "https://bucket.test/field/ab/photo.jpg"
+    assert response.headers["cache-control"] == "private, max-age=60"
+    assert bucket.seconds == [120]

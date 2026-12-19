@@ -63,8 +63,12 @@ PNG_KEPT = frozenset(
 PNG_END = b"IEND"
 
 JPEG_SCAN = 0xDA
+JPEG_END = 0xD9
 JPEG_EXIF_APP = 0xE1
-JPEG_KEPT = frozenset({0xC4, 0xCC, 0xDB, 0xDD, 0xE0, 0xE2, 0xEE})
+JPEG_ICC_APP = 0xE2
+JPEG_ICC_HEADER = b"ICC_PROFILE\x00"
+JPEG_RESTARTS = range(0xD0, 0xD8)
+JPEG_KEPT = frozenset({0xC4, 0xCC, 0xDB, 0xDC, 0xDD, 0xE0, 0xEE})
 JPEG_FRAMES = frozenset({0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF})
 EXIF_HEADER = b"Exif\x00\x00"
 ORIENTATION_TAG = 0x0112
@@ -73,7 +77,7 @@ SHORT_TYPE = 3
 WEBP_EXTENDED = b"VP8X"
 WEBP_LOSSY = b"VP8 "
 WEBP_LOSSLESS = b"VP8L"
-WEBP_DROPPED = frozenset({b"EXIF", b"XMP ", b"C2PA"})
+WEBP_KEPT = frozenset({WEBP_EXTENDED, WEBP_LOSSY, WEBP_LOSSLESS, b"ALPH", b"ICCP", b"ANIM", b"ANMF"})
 WEBP_METADATA_FLAGS = 0x08 | 0x04
 WEBP_LOSSLESS_SIGNATURE = 0x2F
 WEBP_SIDE_BITS = 0x3FFF
@@ -159,27 +163,54 @@ def _png_without_metadata(data: bytes) -> bytes:
 def _jpeg_without_metadata(data: bytes) -> tuple[bytes, tuple[int, int]]:
     kept = [JPEG_START]
     size: tuple[int, int] | None = None
+    scanned = False
     position = len(JPEG_START)
-    while position + 4 <= len(data) and data[position] == 0xFF:
+    while position + 2 <= len(data) and data[position] == 0xFF:
         marker = data[position + 1]
         if marker == 0xFF:
             position += 1
             continue
-        if marker == JPEG_SCAN:
-            kept.append(data[position:])
-            if size is None:
-                break
-            return b"".join(kept), size
+        if marker == JPEG_END:
+            break
         end = position + 2 + int.from_bytes(data[position + 2 : position + 4])
         segment = data[position:end]
         if marker in JPEG_FRAMES and len(segment) >= 9:
             size = (int.from_bytes(segment[7:9]), int.from_bytes(segment[5:7]))
-        if marker in JPEG_KEPT or marker in JPEG_FRAMES:
+        if marker == JPEG_SCAN:
+            if size is None:
+                break
+            scan_end = _scan_end(data, end)
+            kept.append(data[position:scan_end])
+            scanned = True
+            position = scan_end
+            continue
+        if _kept_jpeg_segment(marker, segment):
             kept.append(segment)
         elif marker == JPEG_EXIF_APP:
             kept.extend(_orientation_only(segment))
         position = end
-    raise InvalidInput("The JPEG's segments are broken or it has no frame")
+    if not scanned or size is None:
+        raise InvalidInput("The JPEG's segments are broken or it has no frame")
+    kept.append(bytes([0xFF, JPEG_END]))
+    return b"".join(kept), size
+
+
+def _kept_jpeg_segment(marker: int, segment: bytes) -> bool:
+    if marker == JPEG_ICC_APP:
+        return segment[4:].startswith(JPEG_ICC_HEADER)
+    return marker in JPEG_KEPT or marker in JPEG_FRAMES
+
+
+def _scan_end(data: bytes, position: int) -> int:
+    while True:
+        found = data.find(b"\xff", position)
+        if found == -1 or found + 1 >= len(data):
+            return len(data)
+        following = data[found + 1]
+        if following == 0 or following in JPEG_RESTARTS or following == 0xFF:
+            position = found + (1 if following == 0xFF else 2)
+            continue
+        return found
 
 
 def _orientation_only(segment: bytes) -> list[bytes]:
@@ -211,18 +242,19 @@ def _webp_without_metadata(data: bytes) -> tuple[bytes, tuple[int, int]]:
     chunks: list[bytes] = []
     size: tuple[int, int] | None = None
     position = 12
-    while position + 8 <= len(data):
+    limit = min(len(data), 8 + int.from_bytes(data[4:8], "little"))
+    while position + 8 <= limit:
         kind = data[position : position + 4]
         length = int.from_bytes(data[position + 4 : position + 8], "little")
         end = position + 8 + length + (length & 1)
-        if end > len(data):
+        if end > limit:
             raise InvalidInput("The WebP is cut short")
         payload = data[position + 8 : position + 8 + length]
         size = size or _webp_size(kind, payload)
         if kind == WEBP_EXTENDED and length >= 1:
             chunks.append(data[position : position + 8] + bytes([payload[0] & ~WEBP_METADATA_FLAGS & 0xFF]))
             chunks.append(data[position + 9 : end])
-        elif kind not in WEBP_DROPPED:
+        elif kind in WEBP_KEPT:
             chunks.append(data[position:end])
         position = end
     if size is None:

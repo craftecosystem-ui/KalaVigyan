@@ -4,7 +4,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime
 
-from app.research.evidence import personal_data_in
+from app.research.evidence import speech_personal_data_in
 from app.research.untrusted import clean_untrusted_text
 from app.schemas.artisan import TranscriptTurn
 from app.schemas.voice import MAX_TURNS
@@ -60,7 +60,7 @@ async def authorised_artisan_session(
 def heard_message(request: LlmChatRequest) -> HeardMessage:
     asked = next((m for m in reversed(request.messages) if m.role == "user"), None)
     raw = clean_untrusted_text(asked.content or "") if asked else ""
-    return HeardMessage(text=heard_text(raw), scrubbed=bool(personal_data_in(raw)))
+    return HeardMessage(text=heard_text(raw), scrubbed=bool(speech_personal_data_in(raw)))
 
 
 async def artisan_agent_reply(

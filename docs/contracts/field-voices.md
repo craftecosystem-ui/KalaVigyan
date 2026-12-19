@@ -944,7 +944,7 @@ in KalaVigyan's media bucket under `media/field-voices/<sha256 of KalaVigyan's c
 left out when unknown; place the district, else the state; no person's name, no finer place), and
 the key from a new `naming.field_voice_key(sha256, leaf)`, both with golden rows. A `MediaRef`
 points at it: `display` `INLINE`, `provider` `designer_portal` or `field_repository`, `objectKey`
-the stored key (a read presigns it for 900 seconds, inline, with its leaf name, in place of
+the stored key (a read presigns it for 120 seconds, inline, with its leaf name, in place of
 `imageUrl`), `pageUrl` and `imageUrl` the stable `https://<API host>/api/field-voices/images/<id>`
 (public; 302 to a fresh presigned URL), `title` and `alt` the caption or the placement's labels (a caption shaped like a camera or file
 name, `field_voices_photos.FILE_NAME_CAPTION`, counts as no caption and is not kept or shown),

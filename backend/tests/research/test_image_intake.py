@@ -115,6 +115,48 @@ def test_a_webp_loses_its_exif_and_xmp_and_their_flags_and_keeps_a_true_riff_siz
     assert int.from_bytes(image.data[4:8], "little") == len(image.data) - 8
 
 
+def test_a_jpeg_keeps_nothing_after_its_end_of_image() -> None:
+    first = _jpeg(1024, 768)
+    trailer = _jpeg(1024, 768, _jpeg_segment(0xE1, _little_exif(6)))
+    image = inspected_image(first + trailer)
+    assert image.data == first
+    assert GPS_NOTE not in image.data and b"Exif" not in image.data
+
+
+def test_a_jpeg_loses_metadata_placed_between_its_scans() -> None:
+    scan = _jpeg_segment(0xDA, bytes([1, 1, 0, 0, 0x3F, 0]))
+    made = _jpeg(640, 480).replace(
+        b"\x12\x34\x56\xff\xd9",
+        b"\x12\xff\x00\x34\xff\xd0\x56"
+        + _jpeg_segment(0xE1, _little_exif(6))
+        + _jpeg_segment(0xFE, GPS_NOTE)
+        + scan
+        + b"\x78\xff\xd9",
+    )
+    image = inspected_image(made)
+    assert GPS_NOTE not in image.data and b"Exif" not in image.data
+    assert image.data.count(b"\xff\xda") == 2
+    assert image.data.endswith(b"\x78\xff\xd9")
+    assert b"\x12\xff\x00\x34\xff\xd0\x56" in image.data
+
+
+def test_a_jpeg_keeps_a_colour_profile_and_drops_a_multi_picture_index() -> None:
+    profile = _jpeg_segment(0xE2, b"ICC_PROFILE\x00\x01\x01" + bytes(20))
+    index = _jpeg_segment(0xE2, b"MPF\x00" + GPS_NOTE)
+    image = inspected_image(_jpeg(500, 500, profile, index))
+    assert profile in image.data and b"MPF" not in image.data and GPS_NOTE not in image.data
+
+
+def test_a_webp_keeps_only_the_chunks_it_needs() -> None:
+    made = _webp(1200, 900, _webp_chunk(b"VNDR", GPS_NOTE), _webp_chunk(b"ICCP", bytes(10)))
+    trailer = _webp_chunk(b"LOCA", GPS_NOTE)
+    made = made[:4] + (len(made) - 8 + len(trailer)).to_bytes(4, "little") + made[8:] + trailer
+    image = inspected_image(made)
+    assert GPS_NOTE not in image.data and b"VNDR" not in image.data and b"LOCA" not in image.data
+    assert b"ICCP" in image.data
+    assert int.from_bytes(image.data[4:8], "little") == len(image.data) - 8
+
+
 @pytest.mark.parametrize(
     "made",
     [

@@ -107,9 +107,9 @@ class SqlFieldVoicesLedger:
                 work.orphans += [orphan] if orphan else []
                 work.gone += 1
             await self._advance(session, page)
+            for key in work.orphans:
+                await delete_orphaned_copy(self._store, key)
             await session.commit()
-        for key in work.orphans:
-            await delete_orphaned_copy(self._store, key)
         await self._embed_sources(work.sources)
         return work.applied()
 
@@ -154,9 +154,9 @@ class SqlFieldVoicesLedger:
             )
             orphans = [await self._withdraw_one(session, stream, portal, media_id) for media_id in stale]
             row.rereadFrom = None
+            for key in orphans:
+                await delete_orphaned_copy(self._store, key)
             await session.commit()
-        for key in orphans:
-            await delete_orphaned_copy(self._store, key)
         return len(stale)
 
     async def hide(self, portal: str, stream: str) -> None:
