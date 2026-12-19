@@ -56,7 +56,7 @@ async def test_a_statement_is_tested_against_the_quotes_that_pass_as_the_support
             "reason": "Said so.",
         }
     ]
-    assert f'label="quote 1 of statement, source 1: {PAGE_URL}"' in judge.calls[0]["user"]
+    assert f'label="quote 1 of statement, source 1">\nSource: {PAGE_URL}\n' in judge.calls[0]["user"]
 
 
 async def test_an_unstated_claim_is_named_with_the_judge_s_reason(monkeypatch: pytest.MonkeyPatch) -> None:

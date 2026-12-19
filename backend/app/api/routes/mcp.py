@@ -26,6 +26,7 @@ from app.api.mcp_tools import ToolContext, answer, answered_whole
 from app.api.oauth_hosts import MCP_ROUTE
 from app.core.config import get_settings
 from app.core.db import get_session, release_connection, sessionmaker
+from app.core.rate_limit import client_ip, ip_hash
 from app.core.shielded import ShieldedWork
 from app.services.oauth_bearer import McpCaller
 
@@ -129,6 +130,7 @@ def _context(
         background=request.app.state.shielded_work,
         sessions=sessions,
         tasks=request.app.state.mcp_tasks,
+        address=ip_hash(client_ip(request)),
     )
 
 

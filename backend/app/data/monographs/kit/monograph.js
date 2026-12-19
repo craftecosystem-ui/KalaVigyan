@@ -198,7 +198,7 @@
         h += '<p class="pop-q" lang="en" dir="ltr">“' + esc(q[2]) + '”</p>' + (q[1] ? '<p class="pop-loc" lang="en" dir="ltr">' + esc(q[1]) + '</p>' : '');
       });
       h += '<p class="pop-rel"><span class="rel ' + esc(s[5]) + '" aria-hidden="true"></span>' + S.relw + esc(S.rel[s[5]] || s[5]) + '</p>';
-      if (s[6]) h += '<p class="pop-loc"><a href="' + esc(s[6]) + '" rel="noopener" target="_blank">' + S.open + '</a></p>';
+      if (s[6] && /^https?:\/\//i.test(s[6])) h += '<p class="pop-loc"><a href="' + esc(s[6]) + '" rel="noopener noreferrer" target="_blank">' + S.open + '</a></p>';
       h += '</div>';
     });
     h += '<p class="pop-foot">' + S.foot + '</p>';
@@ -764,7 +764,7 @@ KV.boot('chem', function (document) {
         out += '<p class="pop-q">“' + esc(q[2]) + '”</p>' + (q[1] ? '<p class="pop-loc">' + esc(q[1]) + '</p>' : '');
       });
       out += '<p class="pop-rel"><span class="rel ' + esc(s.r) + '" aria-hidden="true"></span>Reliability ' + esc(s.r) + ' · ' + esc((data.rel || {})[s.r] || '') + '</p>';
-      if (s.u) out += '<p class="pop-loc"><a href="' + esc(s.u) + '" rel="noopener" target="_blank">Open the source</a></p>';
+      if (s.u && /^https?:\/\//i.test(s.u)) out += '<p class="pop-loc"><a href="' + esc(s.u) + '" rel="noopener noreferrer" target="_blank">Open the source</a></p>';
       out += '</div>';
     });
     out += '<p class="pop-foot">Quotes are verbatim.</p>';
@@ -1379,7 +1379,7 @@ KV.boot('pt', function (document) {
         out += '<p class="pop-q">“' + esc(q[2]) + '”</p>' + (q[1] ? '<p class="pop-loc">' + esc(q[1]) + '</p>' : '');
       });
       out += '<p class="pop-rel"><span class="rel ' + esc(s.r) + '" aria-hidden="true"></span>Reliability ' + esc(s.r) + ' · ' + esc((data.rel || {})[s.r] || '') + '</p>';
-      if (s.u) out += '<p class="pop-loc"><a href="' + esc(s.u) + '" rel="noopener" target="_blank">Open the source</a></p>';
+      if (s.u && /^https?:\/\//i.test(s.u)) out += '<p class="pop-loc"><a href="' + esc(s.u) + '" rel="noopener noreferrer" target="_blank">Open the source</a></p>';
       out += '</div>';
     });
     out += '<p class="pop-foot">Quotes are verbatim.</p>';
@@ -2127,7 +2127,7 @@ KV.boot('mb', function (document) {
         '<p class="pop-by">' + esc(s.by || '') + (s.y ? ', ' + s.y : '') + '</p>' + (s.sc ? '<p class="pop-scope">From the ' + esc(s.sc) + '</p>' : '');
       bySource[sk].forEach(function (q) { out += '<p class="pop-q">“' + esc(q[2]) + '”</p>' + (q[1] ? '<p class="pop-loc">' + esc(q[1]) + '</p>' : ''); });
       out += '<p class="pop-rel"><span class="rel ' + esc(s.r) + '" aria-hidden="true"></span>Reliability ' + esc(s.r) + ' · ' + esc((data.rel || {})[s.r] || '') + '</p>';
-      if (s.u) out += '<p class="pop-loc"><a href="' + esc(s.u) + '" rel="noopener" target="_blank">Open the source</a></p>';
+      if (s.u && /^https?:\/\//i.test(s.u)) out += '<p class="pop-loc"><a href="' + esc(s.u) + '" rel="noopener noreferrer" target="_blank">Open the source</a></p>';
       out += '</div>';
     });
     out += '<p class="pop-foot">Quotes are verbatim.</p>';
@@ -2554,7 +2554,8 @@ KV.boot('rm', function (document) {
         if (q.l) h += '<p class="pop-loc" lang="en" dir="ltr">' + esc(q.l) + '</p>';
       });
       h += '<p class="pop-rel"><span class="rel ' + s.r + '" aria-hidden="true"></span>' + S.relw + S.rel[s.r] + '</p>';
-      h += '<p class="pop-loc"><a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + S.open + '</a></p></div>';
+      if (/^https?:\/\//i.test(s.u)) h += '<p class="pop-loc"><a href="' + esc(s.u) + '" target="_blank" rel="noopener noreferrer">' + S.open + '</a></p>';
+      h += '</div>';
     });
     h += '<p class="pop-foot">' + S.foot + '</p>';
     return h;

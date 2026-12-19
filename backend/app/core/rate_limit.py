@@ -24,6 +24,7 @@ SERVER_ASSET_READS_PER_WINDOW = SERVER_READS_PER_WINDOW * ASSET_READS_PER_COUNTE
 SERVER_ASSET_READ_KEY = "public-asset:web-server"
 MCP_CALLS_PER_CONNECTION_WINDOW = 1200
 MCP_CONNECTION_WINDOW_SECONDS = 600
+MCP_CALLS_PER_ACCOUNT_WINDOW = 3000
 CLIENT_REGISTRATIONS_PER_WINDOW = 20
 CLIENT_REGISTRATION_WINDOW_SECONDS = 3600
 CODE_ATTEMPTS_PER_WINDOW = 10
@@ -74,6 +75,7 @@ LOOKUP_LIMITS: Mapping[str, Mapping[str, int]] = MappingProxyType(
     }
 )
 ANONYMOUS_LOOKUP_LIMITS: Mapping[str, int] = MappingProxyType({SOURCE_SEARCHES: 120, SOURCE_READS: 600})
+ANONYMOUS_ADDRESS_LOOKUP_LIMITS: Mapping[str, int] = MappingProxyType({SOURCE_SEARCHES: 20, SOURCE_READS: 60})
 
 WEB_PROXY_SECRET_HEADER = "x-web-proxy-secret"
 VIEWER_ADDRESS_HEADER = "x-viewer-address"
@@ -196,6 +198,12 @@ async def mcp_connection_attempt(connection_key: str, *, now: datetime | None = 
         MCP_CALLS_PER_CONNECTION_WINDOW,
         MCP_CONNECTION_WINDOW_SECONDS,
         now=now,
+    )
+
+
+async def mcp_account_attempt(user_id: str, *, now: datetime | None = None) -> Attempt:
+    return await _attempt(
+        f"mcp-account:{user_id}", MCP_CALLS_PER_ACCOUNT_WINDOW, MCP_CONNECTION_WINDOW_SECONDS, now=now
     )
 
 

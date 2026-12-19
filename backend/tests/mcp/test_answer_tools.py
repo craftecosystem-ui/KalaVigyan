@@ -98,3 +98,12 @@ async def test_a_citation_names_one_fact_or_one_document() -> None:
     arguments = {"question": QUESTION, "sentences": [{"text": SENTENCE, "citations": [both]}]}
     result = await call("check_answer", arguments, tool_context(person(RESEARCHER)))
     assert result["isError"] is True and "one of them" in result["content"][0]["text"]
+
+
+async def test_retrieve_facts_spends_the_hourly_search_allowance_and_is_refused_when_it_is_spent(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    spent = {"source searches": {"NEW": 0, "ESTABLISHED": 0, "PROVEN": 0}}
+    monkeypatch.setattr("app.services.source_lookup_allowance.LOOKUP_LIMITS", spent)
+    result = await call("retrieve_facts", {"question": QUESTION}, tool_context(person(RESEARCHER)))
+    assert result["isError"] is True and "0 source searches this hour" in result["content"][0]["text"]

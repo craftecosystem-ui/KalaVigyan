@@ -66,7 +66,7 @@ async def test_the_agent_sees_each_listed_photograph_as_a_thumbnail_captioned_wi
     objects = Photos({key: picture(1800, 2400, seed=3, kind="JPEG") for key in KEYS.values()})
     result = await listed(monkeypatch, objects)
     images = [item for item in result["content"] if item["type"] == "image"]
-    captions = [item["text"] for item in result["content"][1:] if item["type"] == "text"]
+    captions = [item["text"] for item in result["content"][1:-1] if item["type"] == "text"]
     assert len(images) == 2 and all(item["mimeType"] == "image/jpeg" for item in images)
     assert captions == [
         f"{cleared(IMAGE).label}: Printing the first colour",

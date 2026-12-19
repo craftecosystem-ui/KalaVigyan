@@ -123,6 +123,16 @@ def test_calls_are_limited_per_connection_across_its_tokens(monkeypatch: pytest.
     assert client().post("/api/mcp", json=ping).status_code == 200
 
 
+def test_calls_are_also_limited_per_account_across_its_connections(monkeypatch: pytest.MonkeyPatch) -> None:
+    with_hosts(monkeypatch)
+    signed_in(monkeypatch, frozenset({"read"}))
+    monkeypatch.setattr(rate_limit, "MCP_CALLS_PER_ACCOUNT_WINDOW", 2)
+    http = client()
+    ping = {"jsonrpc": "2.0", "id": 1, "method": "ping"}
+    answered = [http.post("/api/mcp", json=ping, headers=BEARER).status_code for _ in range(3)]
+    assert answered == [200, 200, 429]
+
+
 def test_a_tool_beyond_read_challenges_for_sign_in_or_for_its_scope(monkeypatch: pytest.MonkeyPatch) -> None:
     with_hosts(monkeypatch)
     monkeypatch.setattr(mcp_auth, "TOOLS", MappingProxyType({PROPOSE.name: PROPOSE}))

@@ -220,3 +220,17 @@ async def test_a_password_change_ends_the_other_sessions_and_keeps_the_changer_s
     assert session_id_of(decode_access_token(kept)) == session_id_of(decode_access_token(laptop))
     assert await works(client, kept) and await renews(client, kept)
     assert not await works(client, phone) and not await works(client, laptop)
+
+
+async def test_a_password_link_issued_before_a_suspension_is_refused_after_it(
+    client: httpx.AsyncClient,
+) -> None:
+    email, _token = await person(client)
+    async with session_scope() as session:
+        user = (await session.execute(select(User).where(User.email == email))).scalar_one()
+        _issued, raw = await credential_links.issue_link(
+            session, user=user, purpose="RESET", issued_by_id=None
+        )
+    await suspended(client, email)
+    answer = await client.post("/api/auth/set-password", json={"token": raw, "password": NEW_PASSWORD})
+    assert 400 <= answer.status_code < 500

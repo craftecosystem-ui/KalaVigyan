@@ -19,16 +19,16 @@ TITLE_SHOWN_CHARS = 160
 SUPPORT_SYSTEM_PROMPT = (
     "You check whether the quotes cited for a fact proposed to a reference on Indian crafts and the science "
     "behind them state what the fact says. Each candidate comes as a subject block (the craft or category and "
-    "the concept the fact is filed under), its quotes, each numbered and labelled with its source's number "
-    "and title and, where known, its authors and publisher, and its statement. The subject is context: a quote "
+    "the concept the fact is filed under), its quotes, each numbered and labelled with its source's number, "
+    "its first line giving the source's title and, where known, its authors and publisher, and its statement. The subject is context: a quote "
     "need not name the craft when its source is about it. Reply with one JSON object that matches the schema: "
     "verdicts holds exactly one entry for every candidate. Whether the fact passes is worked out from your "
     "answers, never from a verdict of yours.\n"
     "- claims: the statement split into its separate claims, each a subject with one property, action, part, "
     "cause, quantity, place or time, in the statement's own words; together they say all the statement says. "
     "Who says it is no claim when the statement names a quote's own source as its sayer (its title, "
-    "or an author or the publisher its label names, as in 'Karolia and Buch found' or 'Mongabay India "
-    "reports'): the citation records that. A person or body no label names, said to say or do something, "
+    "or an author or the publisher its source line names, as in 'Karolia and Buch found' or 'Mongabay India "
+    "reports'): the citation records that. A person or body no source line names, said to say or do something, "
     "is a claim like any other.\n"
     "- status: STATED when a quote says it, in any words; NOT_STATED when no quote says it, though none denies "
     "it (a quote that says less, says it more weakly or more narrowly, or says it of something or someone else, "
@@ -98,8 +98,8 @@ def _quote_blocks(ask: SupportAsk) -> list[str]:
     blocks: list[str] = []
     for number, quote in enumerate(ask.quotes, start=1):
         source = sources.index(quote.source) + 1
-        label = f"quote {number} of {ask.ref}, source {source}: {_source_line(quote)}"
-        blocks.append(untrusted_block(ask.ref, label, quote.text))
+        label = f"quote {number} of {ask.ref}, source {source}"
+        blocks.append(untrusted_block(ask.ref, label, f"Source: {_source_line(quote)}\n{quote.text}"))
     return blocks
 
 

@@ -39,6 +39,8 @@ async def signup(
     existing = await find_user(session, email)
     if existing is not None:
         if existing.deletedAt is None and existing.emailVerifiedAt is None and existing.passwordHash is None:
+            await _note_repeat_signup(session, existing, request)
+            await session.commit()
             background.add_task(_send_signup_link, email, existing.id)
         return _signup_answer(email)
     user = await _record_signup(session, payload, email, request)
@@ -71,6 +73,31 @@ async def _record_signup(session: AsyncSession, payload: SignUpRequest, email: s
     )
     session.add(user)
     await session.flush()
+    _add_signup_records(session, user, payload, now)
+    await audit.record(
+        session,
+        action="auth.signup",
+        actor=None,
+        target_type="User",
+        target_id=user.id,
+        ip_hash=ip_hash(client_ip(request)),
+    )
+    return user
+
+
+async def _note_repeat_signup(session: AsyncSession, user: User, request: Request) -> None:
+    await credential_links.revoke_outstanding(session, user.id)
+    await audit.record(
+        session,
+        action="auth.signup.repeated",
+        actor=None,
+        target_type="User",
+        target_id=user.id,
+        ip_hash=ip_hash(client_ip(request)),
+    )
+
+
+def _add_signup_records(session: AsyncSession, user: User, payload: SignUpRequest, now: datetime) -> None:
     session.add(
         ConsentRecord(
             userId=user.id, kind="PRIVACY_NOTICE", noticeVersion=payload.privacyNoticeVersion, acceptedAt=now
@@ -85,15 +112,6 @@ async def _record_signup(session: AsyncSession, payload: SignUpRequest, email: s
             note=_signup_notes(payload),
         )
     )
-    await audit.record(
-        session,
-        action="auth.signup",
-        actor=None,
-        target_type="User",
-        target_id=user.id,
-        ip_hash=ip_hash(client_ip(request)),
-    )
-    return user
 
 
 def _signup_answer(email: str) -> dict[str, Any]:

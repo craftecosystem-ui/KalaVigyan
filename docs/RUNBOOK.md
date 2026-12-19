@@ -357,6 +357,8 @@ are settings with their defaults in `backend/app/core/config.py`:
 
 | Setting | Default | What it bounds |
 |---|---|---|
+| `SESSION_IDLE_DAYS` | 30 | a site session with no renewal for this many days ends; renewal stops past it (decision 0289) |
+| `SESSION_ABSOLUTE_DAYS` | 180 | a site session ends this many days after it opened, however often it renewed (decision 0289) |
 | `JWT_EXPIRES_MINUTES` | 525600 (a year; at most 576000, 400 days, the browsers' cap on a cookie) | a site session token and its cookie; the web renews it at most once a day while the site is used (`POST /api/session/renew`), so only a year without a visit ends it |
 | `MCP_ACCESS_TOKEN_SECONDS` | 3600 (an hour; 60 to 86400) | an MCP access token, renewed silently by the client's refresh token |
 | `MCP_REFRESH_TOKEN_SECONDS` | 31536000 (a year; at least 3600) | an MCP connection and its refresh token, counted from the last refresh |

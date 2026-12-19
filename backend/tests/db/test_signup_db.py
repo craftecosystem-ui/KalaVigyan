@@ -152,3 +152,32 @@ async def test_signup_cannot_take_over_a_rostered_address(
         "/api/auth/login", json={"email": victim, "password": "owner-chosen-password"}
     )
     assert signed_in.status_code == 200, signed_in.text
+
+
+async def test_a_repeat_signup_keeps_the_first_details_and_ends_the_earlier_link(
+    client: httpx.AsyncClient, outbox: Outbox
+) -> None:
+    from app.models import AuditLog, RoleRequest
+
+    applicant = unique_email("pending")
+    first = await client.post("/api/auth/signup", json=sign_up_body(applicant, "Asha Rao", "RESEARCHER"))
+    assert first.status_code == 202, first.text
+    earlier = token_for(outbox, applicant)
+    again = await client.post("/api/auth/signup", json=sign_up_body(applicant, "Someone Else", "PROFESSOR"))
+    assert (again.status_code, again.json()) == (202, {"status": "EMAIL_SENT", "email": applicant})
+    account = await rostered_account(applicant)
+    assert account.name == "Asha Rao"
+    async with session_scope() as session:
+        requests = (await session.scalars(select(RoleRequest).where(RoleRequest.userId == account.id))).all()
+        repeats = (await session.scalars(select(AuditLog).where(AuditLog.targetId == str(account.id)))).all()
+    assert [request.requestedRole for request in requests] == ["RESEARCHER"]
+    assert sorted(entry.action for entry in repeats if entry.action.startswith("auth.signup")) == [
+        "auth.signup",
+        "auth.signup.repeated",
+    ]
+    refused = await client.post("/api/auth/set-password", json={"token": earlier, "password": PASSWORD})
+    assert refused.status_code >= 400
+    latest = await client.post(
+        "/api/auth/set-password", json={"token": token_for(outbox, applicant), "password": PASSWORD}
+    )
+    assert latest.status_code == 200, latest.text

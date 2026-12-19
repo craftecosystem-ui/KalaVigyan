@@ -119,7 +119,9 @@ class _Reading:
 
 def _asker(deps: LookupDeps) -> Asker:
     def ask(context: ToolContext, tool: str) -> LookupAsk:
-        return LookupAsk(session=context.session, user=context.user, tool=tool, deps=deps)
+        return LookupAsk(
+            session=context.session, user=context.user, tool=tool, deps=deps, address=context.address
+        )
 
     return ask
 

@@ -266,6 +266,7 @@ async def suspend_user(
     await _set_access(session, actor, target, access_roster.SUSPENDED, payload.reason if payload else None)
     target.tokenVersion += 1
     target.sessionsValidFrom = datetime.now(UTC)
+    await credential_links.revoke_outstanding(session, target.id)
     await share_owners.withdraw_shares(
         session, target.id, actor=actor, cause="users.suspended", objects=media_bucket()
     )

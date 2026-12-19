@@ -119,3 +119,35 @@ async def test_a_token_from_before_session_ids_stands_until_its_own_expiry() -> 
     with pytest.raises(HTTPException) as caught:
         await user_from_token(Rows(person, None), _signed({**claims, "exp": int(time.time()) - 1}))
     assert caught.value.status_code == 401
+
+
+class _Rows:
+    def __init__(self, row: SiteSession) -> None:
+        self.row = row
+
+    async def get(self, _model: object, _key: object) -> SiteSession:
+        return self.row
+
+
+def _row(*, created_days_ago: int, renewed_days_ago: int) -> SiteSession:
+    from datetime import UTC, datetime, timedelta
+
+    now = datetime.now(UTC)
+    return SiteSession(
+        userId=SESSION,
+        createdAt=now - timedelta(days=created_days_ago),
+        renewedAt=now - timedelta(days=renewed_days_ago),
+        endedAt=None,
+    )
+
+
+async def test_a_session_idle_over_thirty_days_or_older_than_one_hundred_and_eighty_is_not_live() -> None:
+    from app.core.site_sessions import site_session_live
+
+    async def live(row: SiteSession) -> bool:
+        return await site_session_live(_Rows(row), SESSION, uuid.uuid4())  # type: ignore[arg-type]
+
+    assert await live(_row(created_days_ago=100, renewed_days_ago=29))
+    assert not await live(_row(created_days_ago=100, renewed_days_ago=31))
+    assert not await live(_row(created_days_ago=181, renewed_days_ago=1))
+    assert settings().session_idle_days == 30 and settings().session_absolute_days == 180

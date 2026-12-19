@@ -87,6 +87,8 @@ class Settings(BaseSettings):
     jwt_expires_minutes: int = Field(
         default=_YEAR_MINUTES, ge=1, le=_BROWSER_COOKIE_CAP_MINUTES, alias="JWT_EXPIRES_MINUTES"
     )
+    session_idle_days: int = Field(default=30, ge=1, le=400, alias="SESSION_IDLE_DAYS")
+    session_absolute_days: int = Field(default=180, ge=1, le=400, alias="SESSION_ABSOLUTE_DAYS")
     allow_weak_jwt_secret: bool = Field(default=False, alias="ALLOW_WEAK_JWT_SECRET")
 
     secrets_encryption_key: str | None = Field(default=None, alias="SECRETS_ENCRYPTION_KEY")

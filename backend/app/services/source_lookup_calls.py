@@ -98,6 +98,7 @@ class LookupAsk:
     user: User | None
     tool: str
     deps: LookupDeps
+    address: str | None = None
 
     def reader_id(self) -> uuid.UUID | None:
         return self.user.id if self.user is not None else None
@@ -106,7 +107,7 @@ class LookupAsk:
         return await contributor_caller(self.session, self.user, self.tool, self.deps.tier)
 
     async def anyone(self) -> LookupCaller:
-        return await lookup_caller(self.session, self.user, self.deps.tier)
+        return await lookup_caller(self.session, self.user, self.deps.tier, address=self.address)
 
     async def sources(self) -> LookupSources:
         return await external(self.deps.sources())
@@ -154,10 +155,11 @@ async def check_call(ask: LookupAsk, url: str | None, doi: str | None, quote: Pr
 async def support_call(
     ask: LookupAsk, statement: str, subject: ProposalSubject | None, checks: Sequence[QuoteCheck]
 ) -> StatementSupport:
-    await ask.contributor()
+    caller = await ask.contributor()
     passing = [check for check in checks if check.passed]
     if not passing:
         raise InvalidInput(NO_PASSING_QUOTE)
+    await spend(SOURCE_READS, caller)
     title = None
     if subject is not None:
         found = await proposal_subject(ask.session, subject)

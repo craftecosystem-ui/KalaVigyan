@@ -1,10 +1,11 @@
 import uuid
-from datetime import datetime
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 from sqlalchemy import update
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.config import get_settings
 from app.core.security import session_id_of
 from app.models import SiteSession
 
@@ -22,7 +23,13 @@ async def site_session_live(session: AsyncSession, user_id: uuid.UUID, session_i
     if session_id is None:
         return True
     found = await session.get(SiteSession, session_id)
-    return found is not None and found.userId == user_id and found.endedAt is None
+    if found is None or found.userId != user_id or found.endedAt is not None:
+        return False
+    settings = get_settings()
+    now = datetime.now(UTC)
+    idle_since = now - timedelta(days=settings.session_idle_days)
+    opened_since = now - timedelta(days=settings.session_absolute_days)
+    return found.renewedAt >= idle_since and found.createdAt >= opened_since
 
 
 async def continued_site_session(

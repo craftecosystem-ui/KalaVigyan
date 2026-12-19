@@ -8,6 +8,7 @@ from typing import Any, Self
 from pydantic import Field, model_validator
 
 from app.core.mcp_scopes import CONTRIBUTE_SCOPE, READ_SCOPE
+from app.core.rate_limit import SOURCE_SEARCHES
 from app.models import User
 from app.providers.embedding import router_embedder
 from app.providers.rerank_router import router_reranker
@@ -30,6 +31,7 @@ from app.research.sentence_checks import (
 from app.research.vocabulary import Discipline
 from app.services.answer_checks import answer_check
 from app.services.fact_retrieval import retrieved_facts
+from app.services.source_lookup_allowance import lookup_caller, spend
 from app.services.source_lookup_calls import LookupAsk, LookupDeps
 
 from .mcp_tool_base import LOOKS, Arguments, Tool, ToolContext, signed_in
@@ -192,6 +194,7 @@ def answer_tools(routes: AnswerRoutes) -> tuple[Tool, ...]:
 def retrieve_tool(routes: AnswerRoutes) -> Tool:
     async def retrieve(context: ToolContext, arguments: RetrieveFacts) -> RetrievedFacts:
         user = signed_in(context)
+        await spend(SOURCE_SEARCHES, await lookup_caller(context.session, user, routes.lookup.tier))
         return await retrieved_facts(
             context.session,
             arguments.question,

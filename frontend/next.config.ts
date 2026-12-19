@@ -43,7 +43,22 @@ export const IMAGE_SOURCES = ["'self'", "data:", MEDIA_BUCKET_ORIGIN, WEB_PICTUR
 export const TURNSTILE_SOURCE = "https://challenges.cloudflare.com";
 export const FRAME_SOURCES = [GOOGLE_IDENTITY_SOURCE, TURNSTILE_SOURCE];
 
+export const GOOGLE_FONTS_STYLE_SOURCE = "https://fonts.googleapis.com";
+export const GOOGLE_FONTS_FILE_SOURCE = "https://fonts.gstatic.com";
+
+export const SCRIPT_SOURCES = ["'self'", "'unsafe-inline'", "'wasm-unsafe-eval'", "blob:", GOOGLE_IDENTITY_SOURCE, TURNSTILE_SOURCE];
+export const STYLE_SOURCES = ["'self'", "'unsafe-inline'", GOOGLE_IDENTITY_SOURCE, GOOGLE_FONTS_STYLE_SOURCE];
+export const FONT_SOURCES = ["'self'", "data:", GOOGLE_FONTS_FILE_SOURCE];
+
 export const CONTENT_SECURITY_POLICY = [
+  "default-src 'self'",
+  ["script-src", ...SCRIPT_SOURCES].join(" "),
+  ["style-src", ...STYLE_SOURCES].join(" "),
+  ["font-src", ...FONT_SOURCES].join(" "),
+  "worker-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'none'",
+  "form-action 'self'",
   "frame-ancestors 'none'",
   ["frame-src", ...FRAME_SOURCES].join(" "),
   ["connect-src 'self'", GOOGLE_IDENTITY_SOURCE, ...ELEVENLABS_CONNECT_SOURCES, MEDIA_BUCKET_ORIGIN].join(" "),

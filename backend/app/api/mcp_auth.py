@@ -13,7 +13,7 @@ from app.api.mcp_tools import TOOLS
 from app.api.oauth_hosts import configured_endpoints, endpoints_or_none
 from app.api.public_deps import counted_anonymous_read
 from app.core.mcp_scopes import READ_SCOPE
-from app.core.rate_limit import mcp_connection_attempt
+from app.core.rate_limit import mcp_account_attempt, mcp_connection_attempt
 from app.core.throttle_refusal import refuse_when_throttled
 from app.research.mcp_activity import failure_reason, sent_texts
 from app.research.oauth_metadata import bearer_challenge
@@ -65,6 +65,7 @@ async def mcp_caller(request: Request, session: AsyncSession) -> McpCaller | Non
             status.HTTP_401_UNAUTHORIZED, refused.description, {"WWW-Authenticate": challenge}
         ) from refused
     refuse_when_throttled(await mcp_connection_attempt(str(caller.grant_id)), CONNECTION_SPENT)
+    refuse_when_throttled(await mcp_account_attempt(str(caller.user.id)), CONNECTION_SPENT)
     return caller
 
 

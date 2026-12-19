@@ -7,9 +7,10 @@ from math import ceil
 
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.core.allowances import ALLOWANCE_UNREAD
+from app.core.allowances import ALLOWANCE_UNREAD, HOUR_SECONDS, give_back
 from app.core.errors import InvalidInput
 from app.core.rate_limit import (
+    ANONYMOUS_ADDRESS_LOOKUP_LIMITS,
     ANONYMOUS_HOLDER,
     ANONYMOUS_LOOKUP_LIMITS,
     LOOKUP_LIMITS,
@@ -41,6 +42,10 @@ SPENT_SIGNED_OUT = (
     "Signed-out callers made {limit} {noun} together this hour, the most KalaVigyan allows them. "
     "Sign in, or try again in {wait}."
 )
+SPENT_THIS_ADDRESS = (
+    "This address made {limit} {noun} this hour while signed out, the most KalaVigyan allows one address. "
+    "Sign in, or try again in {wait}."
+)
 NOT_A_CONTRIBUTOR = "{tool} needs a signed-in account, the accounts that contribute to KalaVigyan."
 MINUTE = 60
 
@@ -51,6 +56,7 @@ TierOf = Callable[[AsyncSession, User], Awaitable[str]]
 class LookupCaller:
     holder: str
     tier: str | None = None
+    address: str | None = None
 
     def limit(self, kind: str) -> int:
         if self.tier is None:
@@ -64,13 +70,15 @@ async def account_tier(session: AsyncSession, user: User) -> str:
     return (await trust_tiers.account_standing(session, user.id)).tier
 
 
-def anonymous_caller() -> LookupCaller:
-    return LookupCaller(holder=ANONYMOUS_HOLDER)
+def anonymous_caller(address: str | None = None) -> LookupCaller:
+    return LookupCaller(holder=ANONYMOUS_HOLDER, address=address)
 
 
-async def lookup_caller(session: AsyncSession, user: User | None, tier_of: TierOf) -> LookupCaller:
+async def lookup_caller(
+    session: AsyncSession, user: User | None, tier_of: TierOf, *, address: str | None = None
+) -> LookupCaller:
     if user is None:
-        return anonymous_caller()
+        return anonymous_caller(address)
     return LookupCaller(holder=str(user.id), tier=await tier_of(session, user))
 
 
@@ -84,19 +92,42 @@ async def contributor_caller(
 
 async def spent_wait(kind: str, caller: LookupCaller) -> float | None:
     taken = await lookup_attempt(kind, caller.holder, caller.limit(kind))
-    return None if taken.granted else taken.wait_seconds
+    waits = [] if taken.granted else [taken.wait_seconds]
+    if caller.tier is None and caller.address is not None and kind in ANONYMOUS_ADDRESS_LOOKUP_LIMITS:
+        shared = await lookup_attempt(
+            kind, _address_holder(caller.address), ANONYMOUS_ADDRESS_LOOKUP_LIMITS[kind]
+        )
+        if not shared.granted:
+            waits.append(shared.wait_seconds)
+    return max(waits) if waits else None
 
 
 async def spend(kind: str, caller: LookupCaller, *, now: datetime | None = None) -> None:
     taken = await lookup_attempt(kind, caller.holder, caller.limit(kind), now=now)
+    if not taken.granted:
+        if taken.unread:
+            raise InvalidInput(ALLOWANCE_UNREAD)
+        words = SPENT if caller.tier is not None else SPENT_SIGNED_OUT
+        tier = (caller.tier or "").lower()
+        wait = wait_words(taken.wait_seconds)
+        raise InvalidInput(words.format(limit=caller.limit(kind), noun=kind, tier=tier, wait=wait))
+    if caller.tier is None and caller.address is not None:
+        await _spend_address(kind, caller, now)
+
+
+async def _spend_address(kind: str, caller: LookupCaller, now: datetime | None) -> None:
+    limit = ANONYMOUS_ADDRESS_LOOKUP_LIMITS[kind]
+    taken = await lookup_attempt(kind, _address_holder(caller.address or ""), limit, now=now)
     if taken.granted:
         return
+    await give_back(caller.holder, kind, seconds=HOUR_SECONDS, now=now)
     if taken.unread:
         raise InvalidInput(ALLOWANCE_UNREAD)
-    words = SPENT if caller.tier is not None else SPENT_SIGNED_OUT
-    tier = (caller.tier or "").lower()
-    wait = wait_words(taken.wait_seconds)
-    raise InvalidInput(words.format(limit=caller.limit(kind), noun=kind, tier=tier, wait=wait))
+    raise InvalidInput(SPENT_THIS_ADDRESS.format(limit=limit, noun=kind, wait=wait_words(taken.wait_seconds)))
+
+
+def _address_holder(address: str) -> str:
+    return f"{ANONYMOUS_HOLDER}:{address}"
 
 
 def wait_words(seconds: float) -> str:
