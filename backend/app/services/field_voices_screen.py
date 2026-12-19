@@ -4,17 +4,26 @@ import re
 from collections.abc import Callable, Iterator
 from typing import Any
 
-from app.research.evidence import PERSONAL_DATA
+from app.research.evidence import SPEECH_PERSONAL_DATA
 from app.services.field_voices_feed import IMAGES
 
 __all__ = ["FIELD_PERSONAL_DATA", "PortalScreen", "field_personal_data_in", "without_field_personal_data"]
 
 LETTER = r"[A-Za-z\uff21-\uff3a\uff41-\uff5a]"
+CAPITAL = r"[A-Z\uff21-\uff3a]"
+NOT_WITHIN = r"(?<![A-Za-z0-9])"
+NOT_BEFORE = r"(?![A-Za-z0-9])"
 FIELD_PERSONAL_DATA = {
-    **PERSONAL_DATA,
-    "PAN-like code": re.compile(rf"(?<![A-Za-z0-9]){LETTER}{{5}}[ -]?\d{{4}}[ -]?{LETTER}(?![A-Za-z0-9])"),
-    "voter ID-like code": re.compile(rf"(?<![A-Za-z0-9]){LETTER}{{3}}[ -]?\d{{7}}(?![A-Za-z0-9])"),
-    "IFSC-like code": re.compile(rf"(?<![A-Za-z0-9]){LETTER}{{4}}[ -]?0[A-Za-z0-9]{{6}}(?![A-Za-z0-9])"),
+    **SPEECH_PERSONAL_DATA,
+    "PAN-like code": re.compile(
+        rf"{NOT_WITHIN}(?:{LETTER}{{5}}\d{{4}}{LETTER}|{CAPITAL}{{5}}[ -]?\d{{4}}[ -]?{CAPITAL}){NOT_BEFORE}"
+    ),
+    "voter ID-like code": re.compile(
+        rf"{NOT_WITHIN}(?:{LETTER}{{3}}\d{{7}}|{CAPITAL}{{3}}[ -]?\d{{7}}){NOT_BEFORE}"
+    ),
+    "IFSC-like code": re.compile(
+        rf"{NOT_WITHIN}(?:{LETTER}{{4}}0[A-Za-z0-9]{{6}}|{CAPITAL}{{4}}[ -]?0[A-Za-z0-9]{{6}}){NOT_BEFORE}"
+    ),
 }
 EMAIL_KINDS = frozenset({"email address", "spoken email address"})
 

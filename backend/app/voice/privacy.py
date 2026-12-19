@@ -7,7 +7,7 @@ from typing import Any
 from cryptography.fernet import Fernet, InvalidToken
 
 from app.core.errors import InvalidInput, NotConfigured
-from app.research.evidence import without_personal_data
+from app.research.evidence import without_speech_personal_data
 from app.research.untrusted import clean_untrusted_text
 
 __all__ = ["HEARD_MAX_CHARS", "TranscriptCipher", "heard_text", "transcript_cipher"]
@@ -48,5 +48,5 @@ def transcript_cipher(key: str | None) -> TranscriptCipher:
 
 
 def heard_text(text: str) -> str:
-    cleaned = without_personal_data(WHITESPACE.sub(" ", clean_untrusted_text(text))).strip()
+    cleaned = without_speech_personal_data(WHITESPACE.sub(" ", clean_untrusted_text(text))).strip()
     return cleaned[:HEARD_MAX_CHARS].strip()

@@ -19,8 +19,10 @@ __all__ = [
     "DOI_PATTERN",
     "EVIDENCE_ID_MAX_CHARS",
     "OPEN_ACCESS_STATUSES",
+    "PERSONAL_DATA_PLACEHOLDERS",
     "SEARCH_MAX_K",
     "SEARCH_QUERY_MAX_CHARS",
+    "SPEECH_PERSONAL_DATA",
     "TRACKING_PARAMS",
     "TRACKING_PREFIXES",
     "EvidenceItem",
@@ -40,9 +42,11 @@ __all__ = [
     "shares_an_author",
     "signed_url",
     "source_key",
+    "speech_personal_data_in",
     "unsigned_url",
     "untracked_url",
     "without_personal_data",
+    "without_speech_personal_data",
 ]
 
 SEARCH_MAX_K = 50
@@ -51,19 +55,35 @@ SEARCH_QUERY_MAX_CHARS = 300
 ADAPTER_NAME_PATTERN = r"^[a-z][a-z0-9_]{1,39}$"
 DOI_PATTERN = r"^10\.\d{4,9}/\S+$"
 OPEN_ACCESS_STATUSES = ("GOLD", "DIAMOND", "HYBRID", "BRONZE", "GREEN", "CLOSED")
-NUMBER_GAP = r"[\s.\u2010-\u2015/-]"
+NUMBER_GAP = r"[\s\u2010-\u2015-]"
+SPEECH_NUMBER_GAP = r"[\s.\u2010-\u2015/-]"
 SPOKEN_AT = r"(?:\s+at(?:\s+the\s+rate(?:\s+of)?)?\s+|\s*[\[(]at[\])]\s*)"
 SPOKEN_DOT = r"(?:\s+dot\s+|\s*[\[(]dot[\])]\s*)"
+
+
+def _aadhaar_like(gap: str) -> re.Pattern[str]:
+    return re.compile(rf"(?<!\d)\d{{4}}{gap}{{0,3}}\d{{4}}{gap}{{0,3}}\d{{4}}(?!\d)")
+
+
+def _phone_like(gap: str) -> re.Pattern[str]:
+    plain = rf"\+?\d(?:{gap}{{0,2}}\d){{9,}}"
+    with_area_code = rf"\+?\(\d{{2,5}}\){gap}{{0,2}}\d(?:{gap}{{0,2}}\d){{4,}}"
+    return re.compile(rf"(?<!\d)(?:{plain}|{with_area_code})(?!\d)")
+
+
 PERSONAL_DATA = {
     "email address": re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+"),
     "spoken email address": re.compile(
         rf"\b[\w.+-]+{SPOKEN_AT}[\w-]+(?:{SPOKEN_DOT}[a-z]{{2,}})+\b", re.IGNORECASE
     ),
-    "Aadhaar-like number": re.compile(
-        rf"(?<!\d)\d{{4}}{NUMBER_GAP}{{0,3}}\d{{4}}{NUMBER_GAP}{{0,3}}\d{{4}}(?!\d)"
-    ),
+    "Aadhaar-like number": _aadhaar_like(NUMBER_GAP),
     "masked Aadhaar-like number": re.compile(r"(?<![A-Za-z0-9])[Xx*]{4}[ -]?[Xx*]{4}[ -]?\d{4}(?!\d)"),
-    "phone-like number": re.compile(rf"(?<!\d)\+?\(?\d\)?(?:{NUMBER_GAP}{{0,2}}\(?\d\)?){{9,}}(?!\d)"),
+    "phone-like number": _phone_like(NUMBER_GAP),
+}
+SPEECH_PERSONAL_DATA = {
+    **PERSONAL_DATA,
+    "Aadhaar-like number": _aadhaar_like(SPEECH_NUMBER_GAP),
+    "phone-like number": _phone_like(SPEECH_NUMBER_GAP),
 }
 NAME_WORD = re.compile(r"[^\W_]+")
 TRACKING_PREFIXES = ("utm_", "__cf_chl_")
@@ -103,6 +123,7 @@ PERSONAL_DATA_PLACEHOLDERS = {
     "email address": "[email]",
     "spoken email address": "[email]",
     "Aadhaar-like number": "[number]",
+    "masked Aadhaar-like number": "[number]",
     "phone-like number": "[number]",
 }
 
@@ -241,7 +262,19 @@ def personal_data_in(text: str) -> list[str]:
 
 
 def without_personal_data(text: str) -> str:
-    for label, pattern in PERSONAL_DATA.items():
+    return _scrubbed(text, PERSONAL_DATA)
+
+
+def speech_personal_data_in(text: str) -> list[str]:
+    return [label for label, pattern in SPEECH_PERSONAL_DATA.items() if pattern.search(text)]
+
+
+def without_speech_personal_data(text: str) -> str:
+    return _scrubbed(text, SPEECH_PERSONAL_DATA)
+
+
+def _scrubbed(text: str, patterns: dict[str, re.Pattern[str]]) -> str:
+    for label, pattern in patterns.items():
         text = pattern.sub(_replacement(PERSONAL_DATA_PLACEHOLDERS[label]), text)
     return text
 
