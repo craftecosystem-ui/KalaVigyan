@@ -51,10 +51,12 @@ content, `SOURCES`) and `docs/contracts/nightly-upkeep.md` (Routes, `GET /api/si
    A superseded piece that cannot be rewritten is left as it is: its lists still agree with its block,
    and the source's record is kept.
 4. **Dropped pieces are counted where pages are made.** `services/dropped_pieces.dropped_pieces`
-   checks every piece a published page shows: each section and lede a curated craft or category
-   names, and the live simulation and expert pieces a craft page picks by query. A piece that fails
-   the contract, or that an index names and no row holds, is listed with its page, section, id and
-   the reason. `rebuild_stale_pages` and `refresh_served_pages` add the list to their reports and
+   checks every piece a page can show: each section and lede a curated craft or category index
+   names, and every live piece (not stale, superseded or hidden; labelled components have their own
+   reader), since the craft, region, district, compare and simulation readers all pick from those.
+   A piece that fails the contract, or that an index names and no row holds, is listed with its
+   page (the craft, the category, or for a piece with no craft its topic), section, id and the
+   reason. `rebuild_stale_pages` and `refresh_served_pages` add the list to their reports and
    print one summary line; while anything is dropped the line is a `::warning::`.
 5. **The deploy says it twice.** The box's line reaches the deploy log, where it is an annotation,
    and `.github/scripts/dropped_pieces_summary.sh` copies it into the run summary after the release
@@ -67,16 +69,17 @@ content, `SOURCES`) and `docs/contracts/nightly-upkeep.md` (Routes, `GET /api/si
 ## Consequences
 
 - The release that carries this record fails its post-deploy check until the fourteen pieces are
-  repaired. The repair's dry run and `--write` (RUNBOOK) clear them; the dossier exports of the three
-  crafts, imported in the same release, supersede them with new pieces too.
+  repaired, and the repair's dry run and `--write` (RUNBOOK) are what clear them. The three crafts'
+  dossiers stay `BEHIND`, so the import does not rebuild those pieces: their exports do not pass the
+  checker yet (the pull request that carries this record lists why).
 - A source removal that would leave a piece citing nothing now fails at staging with the pieces
   named, where before it went through and broke the piece.
-- The check reads about four hundred pieces per call. It is cached like every public read and spent
-  against the reader's limits.
+- The check reads about 650 pieces per call, in under two seconds on the box. It is cached like
+  every public read and spent against the reader's limits.
 
 ## How this record is kept true
 
 It is wrong if a piece is written anywhere with lists not taken from `piece_footing`, if a reader
-drops a piece the audit does not look at, or if the post-deploy check passes while the route lists a
-piece. When a page starts reading pieces another way, add that query to `dropped_pieces` in the same
-change.
+shows a piece the audit does not look at, or if the post-deploy check passes while the route lists
+a piece. When a page starts reading pieces that are stale, superseded or hidden, or by an index of
+its own, add that to `dropped_pieces` in the same change.

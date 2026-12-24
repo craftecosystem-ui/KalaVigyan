@@ -9,6 +9,7 @@ import pytest
 
 from app.research.page_revalidation import PageOwners
 from app.scripts import refresh_served_pages as script
+from app.services.dropped_pieces import DroppedPieces
 from app.services.page_revalidation import BatchedRefresh, merged_owners
 
 PAGES = {"page:craft:Kutch-Ajrakh": "e1", "page:craft:Bagh-Print": "e2"}
@@ -46,6 +47,9 @@ def patched(monkeypatch: pytest.MonkeyPatch, served: dict[str, str], web: Web, *
     async def disposed() -> None:
         return None
 
+    async def none_dropped(session: Session) -> DroppedPieces:
+        return DroppedPieces(0, ())
+
     async def measure(session: Session, pages: Any) -> None:
         pages.digests.update({key: value for key, value in served.items() if key.startswith("page:")})
         if slow:
@@ -58,6 +62,7 @@ def patched(monkeypatch: pytest.MonkeyPatch, served: dict[str, str], web: Web, *
     monkeypatch.setattr(script, "dispose_engine", disposed)
     monkeypatch.setattr(script, "measure_served", measure)
     monkeypatch.setattr(script, "refresh_in_batches", web.refresh)
+    monkeypatch.setattr(script, "dropped_pieces", none_dropped)
 
 
 def run(state: Path, capsys: Any) -> dict[str, Any]:

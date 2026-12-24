@@ -7,6 +7,7 @@ from typing import Any
 import pytest
 
 from app.scripts import rebuild_stale_pages as script
+from app.services.dropped_pieces import DroppedPieces
 
 
 class Session:
@@ -19,6 +20,10 @@ class Session:
 
 async def no_documents(session: Session, *, report: Any, limit: int) -> None:
     return None
+
+
+async def none_dropped(session: Session) -> DroppedPieces:
+    return DroppedPieces(0, ())
 
 
 async def no_monographs(session: Session, slugs: Any, load: Any, *, now: Any, report: Any) -> None:
@@ -46,6 +51,7 @@ def patched(
     monkeypatch.setattr(script, "rebuild_documents", documents)
     monkeypatch.setattr(script, "rebuild_monographs", monographs)
     monkeypatch.setattr(script, "page_code_fingerprint", lambda: "c1")
+    monkeypatch.setattr(script, "dropped_pieces", none_dropped)
     return session
 
 
