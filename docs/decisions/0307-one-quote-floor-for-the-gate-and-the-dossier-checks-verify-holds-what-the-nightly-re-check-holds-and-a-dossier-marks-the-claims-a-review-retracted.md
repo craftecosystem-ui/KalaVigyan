@@ -4,7 +4,7 @@ The QUOTES gate and the dossier checks refuse a fact's quote under the same 25 c
 the same way. `verify.py` passes a quote whose reading differs only in the spacing the nightly
 re-check already allows, through the same function. The dossier checks never read a value the
 dossier model types as an id as text. The export marks each claim a person's review retracted; the
-near-identical rule leaves it out, and the import refuses a mark the database does not hold.
+near-identical rule leaves it out, and the import refuses a mark the database contradicts.
 
 Date: 2026-12-24. Status: accepted (the lead, on exporting Konark Stone Carving, Sanganeri Hand Block
 Printing and Blue Pottery of Jaipur, which the dossier checks refused). It amends
@@ -95,11 +95,15 @@ nightly re-check, which leaves them strict on purpose).
     corrected values, and the database takes them through a staged `SOURCES` `correct`.
 - A quote of 20 to 24 characters proposed through the API or MCP is now refused at the gate, so the
   contributor quotes the whole row or clause.
-- A hand edit that marks a claim retracted stops that dossier's import until it is undone.
+- A hand edit that marks a claim retracted that the database holds otherwise stops that dossier's
+  import until it is undone.
+- A reviewed section that cites a fact outside its dossier, such as a contribution, is left to the
+  machine on a fresh database, as the export contract says.
 
 ## How this record is kept true
 
 It is not edited after acceptance except to mark it superseded. Its rules are tested by
 `backend/tests/knowledge_writes/test_candidate_gates.py` (the floor at the gate),
 `backend/tests/curation/test_dossier_export.py` and `backend/tests/db/test_dossier_export_db.py` (the
-mark is exported, and a mark the database does not hold is refused).
+mark is exported, a mark the database contradicts is refused, and every dossier, retracted claims
+included, imports into a fresh database and exports again unchanged).
