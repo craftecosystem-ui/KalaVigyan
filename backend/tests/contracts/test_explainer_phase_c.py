@@ -13,7 +13,7 @@ from app.research.datasets import BOUNDARY_CAPTION
 from app.research.explainer import payload_sentences, with_payload_sentences
 from app.research.knowledge_pieces import PieceSlot, knowledge_piece, piece_slot
 from app.research.piece_topics import TopicSubjects, facet_topic
-from app.research.sandbox import SANDBOX_ATTRIBUTE, SANDBOX_CSP, SANDBOX_DATA_ELEMENT_ID, sandbox_problems
+from app.research.sandbox import sandbox_problems
 from app.services.claim_seed import load_seed_claims, seed_id
 from app.services.compound_lookup import record_source_id
 from app.services.piece_store import storable
@@ -33,7 +33,6 @@ from .explainer_golden import (
 from .golden import REPO, reproduces
 from .phase_c_golden import PHASE_C, PhaseCFixture, phase_c, phase_c_blocks
 
-PLAN = REPO / "docs" / "plans" / "answer-experience.md"
 PUBCHEM_RECORDED = "pubchem_compound.json"
 CAPITALISED = re.compile(r"\b[A-Z][\w-]{3,}")
 AT = datetime(2026, 11, 18, 10, 30, tzinfo=UTC)
@@ -99,21 +98,6 @@ def test_sources_are_every_cited_source_once_in_order_of_first_citation() -> Non
             row["url"],
             row["reliability"],
         )
-
-
-def test_the_sandbox_frame_is_the_plan_s_frame() -> None:
-    plan = PLAN.read_text(encoding="utf-8")
-    frame = fixture().sandbox
-    assert (frame.attribute, frame.csp, frame.data_element_id, frame.max_bytes) == (
-        SANDBOX_ATTRIBUTE,
-        SANDBOX_CSP,
-        SANDBOX_DATA_ELEMENT_ID,
-        200 * 1024,
-    )
-    assert f'sandbox="{frame.attribute}"' in plan
-    planned = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:"
-    assert planned in " ".join(plan.split())
-    assert frame.csp == f"{planned}; webrtc 'block'"
 
 
 def test_the_generated_explainer_runs_on_its_cited_figures_only() -> None:

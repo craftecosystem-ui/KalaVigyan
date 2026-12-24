@@ -64,23 +64,27 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash .github/scripts/checked_tree.sh checked "$GITHUB_SHA"
 
-  lint-and-unit:
-    name: Lint and unit tests
+  unit:
+    name: Lint and unit tests (part ${{ matrix.part }} of 2)
     needs: tested
     if: ${{ !cancelled() && needs.tested.outputs.passed != 'true' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2]
     defaults:
       run:
         working-directory: backend
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Record the files these checks read
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && matrix.part == 1
         working-directory: .
         run: bash .github/scripts/checked_tree.sh digest > "$RUNNER_TEMP/checked-tree"
       - name: Keep the record for the push to main
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && matrix.part == 1
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: checked-tree
@@ -96,22 +100,37 @@ jobs:
           cache-dependency-glob: backend/uv.lock
       - name: Install
         run: uv sync --locked
+      - name: Unit tests
+        env:
+          TEST_SHARD: ${{ matrix.part }}/2
+        run: uv run pytest -q -m "not db" --durations=25 --junitxml="$RUNNER_TEMP/unit-${{ matrix.part }}.xml"
+      - name: Keep the test times
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: backend-unit-times-${{ matrix.part }}
+          path: ${{ runner.temp }}/unit-${{ matrix.part }}.xml
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Ruff lint
+        if: ${{ !cancelled() && matrix.part == 1 }}
         run: uv run ruff check .
       - name: Ruff format
+        if: ${{ !cancelled() && matrix.part == 1 }}
         run: uv run ruff format --check .
-      - name: Unit tests
-        run: uv run pytest -q --durations=25
       - name: Tools lint and tests (hygiene, curation)
+        if: ${{ !cancelled() && matrix.part == 1 }}
         working-directory: .
         run: |
           backend/.venv/bin/python -m ruff check tools
           backend/.venv/bin/python -m ruff format --check tools
           backend/.venv/bin/python -m pytest -q tools/tests
       - name: Curation check
+        if: ${{ !cancelled() && matrix.part == 1 }}
         working-directory: .
         run: backend/.venv/bin/python tools/curation/check.py --check-index
       - name: Migration renders offline
+        if: ${{ !cancelled() && matrix.part == 1 }}
         env:
           DATABASE_URL: postgresql://kalavigyan:kalavigyan@localhost:5432/kalavigyan_test
           MASTER_ADMIN_EMAIL: owner@example.com
@@ -121,15 +140,15 @@ jobs:
           uv run alembic upgrade head --sql > /dev/null
 
   database:
-    name: Migrations and database tests (shard ${{ matrix.shard }} of 3)
+    name: Migrations and database tests (shard ${{ matrix.shard }} of 4)
     runs-on: ubuntu-26.04
     timeout-minutes: 40
-    needs: lint-and-unit
-    if: ${{ !cancelled() && needs.lint-and-unit.result == 'success' }}
+    needs: tested
+    if: ${{ !cancelled() && needs.tested.outputs.passed != 'true' }}
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3]
+        shard: [1, 2, 3, 4]
     services:
       postgres:
         image: postgis/postgis:17-3.7
@@ -199,8 +218,16 @@ jobs:
         run: uv run python -m app.scripts.seed_districts
       - name: Database tests
         env:
-          DB_TEST_SHARD: ${{ matrix.shard }}/3
-        run: uv run pytest -q -m db tests/db --durations=25
+          TEST_SHARD: ${{ matrix.shard }}/4
+        run: uv run pytest -q -m db tests/db --durations=25 --junitxml="$RUNNER_TEMP/db-${{ matrix.shard }}.xml"
+      - name: Keep the test times
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: backend-db-times-${{ matrix.shard }}
+          path: ${{ runner.temp }}/db-${{ matrix.shard }}.xml
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Import the curated dossiers as the deploy does
         if: matrix.shard == 1
         run: uv run python -m app.scripts.import_curation

@@ -76,16 +76,13 @@ test("the row states its finding, the highest and the lowest year, and the spark
   expect(sparkPath(sparkMarks(gap)).split(" M")).toHaveLength(2);
 });
 
-test("ask the map draws the folded series with its sparkline in the rain series colour and every year in its table", () => {
+test("ask the map draws the folded series with its sparkline and every year in its table", () => {
   const html = withApp(createElement(DistrictView, { district: withYears(CHIRPS_MEANS.map(([period, value]) => yearly(period, value))), reduce: true, onClose: () => undefined }), lookup());
   expect(attribute(html, "yearly-series", "data-years")).toEqual(["5"]);
   expect(shownText(html)).toContain("Annual precipitation, each year 1981–1985");
   expect(shownText(html)).toContain("Highest 900 mm/year in 1985, lowest 120 mm/year in 1982");
   const row = /<div[^>]*data-testid="yearly-series"[\s\S]*?<\/details><\/dd><\/div>/.exec(html)?.[0] ?? "";
-  expect(row).toContain('stroke="var(--series-rain)"');
   expect(attribute(row, "yearly-extreme", "data-year")).toEqual(["1982", "1985"]);
-  expect(row).toContain('fill="var(--chart-emph)"');
-  expect(row).not.toMatch(/var\(--(indigo|madder|terracotta|turmeric)/);
   expect(shownText(html)).toContain("All 5 values");
   for (const [year] of CHIRPS_MEANS) expect(html).toContain(`<th scope="row" class="px-2 py-1.5 text-start font-normal">${year}</th>`);
   expect(attribute(html, "yearly-sparkline", "aria-hidden")).toEqual(["true"]);

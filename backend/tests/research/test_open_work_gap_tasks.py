@@ -1,10 +1,9 @@
 import uuid
-from dataclasses import replace
 from datetime import UTC, datetime
 
 from app.models.enums import DISCIPLINES
 from app.research.open_work import CoverageTargets, SubjectStanding, TaskSubject
-from app.research.open_work_gap_tasks import OpenGap, gap_task, listed
+from app.research.open_work_gap_tasks import OpenGap, gap_task
 from app.research.open_work_tasks import subject_tasks
 
 GAP = uuid.UUID("0f100000-0000-4000-8000-000000000001")
@@ -51,21 +50,6 @@ def test_a_gap_becomes_one_task_with_the_question_how_many_asked_and_what_would_
     )
     assert "naming this task's key as task_key: a fact filed under one of those fields" in task.acceptance
     assert task.fact_ids == [] and task.source_ids == [] and task.need is None
-
-
-def test_one_reader_is_counted_in_the_singular() -> None:
-    one = replace(ASKED, askers=1, lacks=("LOW_RETRIEVAL",), fields=("BOTANY",))
-    assert gap_task(SUBJECT, one).needed == (
-        'Readers asked "Why is the cloth dyed twice in harde?" (1 reader in the last 90 days, the latest on '
-        "2026-11-18); the answer found no stored fact matching the question's words or names. "
-        "Cited facts under BOTANY would answer it."
-    )
-
-
-def test_fields_are_listed_as_a_sentence_lists_them() -> None:
-    assert listed(()) == ""
-    assert listed(("HISTORY",)) == "HISTORY"
-    assert listed(("PROCESS", "CHEMISTRY", "HISTORY")) == "PROCESS, CHEMISTRY and HISTORY"
 
 
 def test_a_subject_lists_its_readers_questions_after_its_healing_and_before_its_fields() -> None:

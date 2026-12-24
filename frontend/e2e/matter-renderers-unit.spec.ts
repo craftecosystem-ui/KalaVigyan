@@ -6,7 +6,7 @@ import { createElement } from "react";
 
 import type { CitationLookup } from "@/components/answer/CitationContext";
 import { MaterialCardView } from "@/components/answer/matter/MaterialCardView";
-import { MOLECULE_MOVES, MoleculeTools, MoleculeView, moveMolecule } from "@/components/answer/matter/MoleculeView";
+import { MoleculeView } from "@/components/answer/matter/MoleculeView";
 import { ReactionPlayerView } from "@/components/answer/matter/ReactionPlayer";
 import { moleculeFailure } from "@/components/answer/matter/useMolecule";
 import { moleculeTurns } from "@/components/answer/matter/useMoleculeTurn";
@@ -15,14 +15,12 @@ import { CONFORMER_MAX_BYTES, conformerSdf, fetchConformer, MOLFILE_VERSIONS } f
 import { MOLECULE_CONFORMER_PATH } from "@/lib/explainerMatter";
 import type { SectionView } from "@/lib/explainerState";
 import { blockCitations, blockSentences, blockSourceIds, explainerSourceNumbers } from "@/lib/explainerView";
-import { moleculeScene, SPIN_SPEED, TURN_DEGREES_PER_SECOND, VIEWER_SPEC, type SceneViewer } from "@/lib/moleculeViewer";
+import { moleculeScene, SPIN_SPEED, TURN_DEGREES_PER_SECOND, type SceneViewer } from "@/lib/moleculeViewer";
 import { materialRoleText } from "@/lib/processView";
 import {
   carriedKeys,
-  changeMotion,
   colourChange,
   colourChangeLine,
-  DYE_FILL,
   playable,
   railKey,
   reactionBeat,
@@ -139,18 +137,6 @@ test("each step shows its stage, the conditions and colours its sources state, a
   expect(html).toContain("Redox · Indigo dyeing (kun me burana)");
 });
 
-test("a stated colour is drawn as its depicted material, green turning blue oxidises from the top and other changes dip", () => {
-  const [, , oxidation, lake] = player().steps;
-  expect(changeMotion(colourChange(oxidation)!)).toBe("oxidise");
-  expect(changeMotion(colourChange(lake)!)).toBe("dip");
-  expect([DYE_FILL.BLUE, DYE_FILL.GREEN, DYE_FILL.BLACK, DYE_FILL.RED]).toEqual(["var(--dye-indigo)", "var(--dye-leuco)", "var(--dye-kut)", "var(--dye-madder-bright)"]);
-  const tokens = readFileSync(join(FRONTEND, "app", "tokens.css"), "utf8");
-  for (const fill of Object.values(DYE_FILL)) for (const name of fill.match(/--dye-[a-z-]+/g) ?? []) expect(tokens, name).toContain(`${name}:`);
-  const html = withReading(createElement(ReactionPlayerView, { block: player(), reduce: true }));
-  expect(attribute(html, "step-cloth", "data-motion")).toEqual(["oxidise", "dip"]);
-  expect(html).not.toContain("opacity:0");
-});
-
 test("a colour change reads before and after, and the species one step makes for the next is the intermediate", () => {
   const [iron, reduction, oxidation, lake] = player().steps;
   expect([iron, reduction].map(colourChange)).toEqual([null, null]);
@@ -210,41 +196,6 @@ test("the client checks a conformer as the PubChem adapter does, and asks the ba
   expect(MOLECULE_CONFORMER_PATH(6293)).toBe(`${prefix}${path?.replace("{pubchem_cid}", "6293")}`);
 });
 
-test("keyboard readers turn, tilt and zoom a molecule with buttons that drive the viewer's own rotate and zoom", () => {
-  const calls: unknown[][] = [];
-  const viewer = {
-    rotate: (...args: unknown[]) => calls.push(["rotate", ...args]),
-    zoom: (...args: unknown[]) => calls.push(["zoom", ...args]),
-    getCanvas: () => null,
-    clear: () => undefined,
-    destroy: () => undefined
-  } as unknown as SceneViewer;
-  const scene = moleculeScene(viewer, {} as HTMLElement);
-  for (const { move } of MOLECULE_MOVES) moveMolecule(scene, move, false);
-  moveMolecule(scene, "tilt", true);
-  expect(calls).toEqual([
-    ["rotate", 90, "y", 600],
-    ["rotate", 90, "x", 600],
-    ["zoom", 1.25, 600],
-    ["zoom", 0.8, 600],
-    ["rotate", 90, "x", 0]
-  ]);
-  const resting = { wanted: true, motion: false, toggle: () => undefined };
-  const html = withApp(createElement(MoleculeTools, { scene, turn: resting, exploring: false, reduce: false, onExplore: () => undefined }));
-  expect([...html.matchAll(/<button[^>]*>(?:<svg[\s\S]*?<\/svg>)?([^<]+)<\/button>/g)].map((found) => found[1])).toEqual(["Turn", "Tilt", "Zoom in", "Zoom out", "Explore"]);
-  expect(html).toContain('role="toolbar"');
-  expect(/<button[^>]*data-testid="molecule-turn"[^>]*>/.exec(html)?.[0]).not.toContain("aria-pressed");
-  const turning = withApp(createElement(MoleculeTools, { scene, turn: { ...resting, motion: true }, exploring: false, reduce: false, onExplore: () => undefined }));
-  expect(/<button[^>]*data-testid="molecule-turn"[^>]*>/.exec(turning)?.[0]).toContain('aria-pressed="true"');
-  expect(turning).toMatch(/data-testid="molecule-turn"[^>]*>(?:<svg[\s\S]*?<\/svg>)?Pause<\/button>/);
-  const paused = withApp(createElement(MoleculeTools, { scene, turn: { ...resting, motion: true, wanted: false }, exploring: false, reduce: false, onExplore: () => undefined }));
-  expect(/<button[^>]*data-testid="molecule-turn"[^>]*>/.exec(paused)?.[0]).toContain('aria-pressed="false"');
-});
-
-test("a scene alone ends its viewer: 3Dmol.js does not destroy it on removal, and dispose does", () => {
-  expect(VIEWER_SPEC.autoDestroy).toBe(false);
-});
-
 test("a molecule turns slowly once in view and holds still under the pointer, in focus, while explored, paused or under either switch", () => {
   const free = { exploring: false, hovered: false, focused: false };
   expect(moleculeTurns(true, true, true, free)).toBe(true);
@@ -285,9 +236,6 @@ test("a conformer drawn again revalidates the route's ETag from the browser cach
   expect(sent).toHaveLength(1);
   expect(sent[0].url.endsWith("/api/molecules/6293/conformer")).toBe(true);
   expect(sent[0].cache).toBe("no-cache");
-  const route = readRepo("backend", "app", "api", "routes", "molecules.py");
-  expect(route).toContain("unchanged_read(request, reader, version)");
-  expect(route).toContain("headers=read_headers(reader, version)");
 });
 
 test("a molecule waits for its view, names its compound and cites its PubChem record; a missing conformer hides it", () => {

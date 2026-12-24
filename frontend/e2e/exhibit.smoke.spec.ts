@@ -18,7 +18,7 @@ const STILL_SIZES: readonly Width[] = [PORTRAIT, LARGE, SMALL_PHONE];
 const TURN_MS = 3_200;
 const ROUNDS = 4;
 
-test.describe.configure({ mode: "default", timeout: 600_000 });
+test.describe.configure({ timeout: 600_000 });
 
 test.beforeEach(async ({ request }, testInfo) => {
   test.skip(testInfo.project.name !== "desktop" || smokeApiAddress() === null, "runs once, against the local build with its API at a local address");

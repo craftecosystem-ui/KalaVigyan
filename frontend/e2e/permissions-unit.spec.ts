@@ -51,10 +51,6 @@ function rosterEntry(admitRole: UserRole | null, status: AccessRosterEntry["stat
   };
 }
 
-test("the ladder matches the plan's ranks", () => {
-  expect(ROLE_RANK).toEqual({ STUDENT: 15, ARTISAN: 18, RESEARCHER: 30, PROFESSOR: 40, ADMIN: 50, MASTER_ADMIN: 60 });
-});
-
 test("ranks and labels agree with the shared roles file", () => {
   expect(ROLE_RANK).toEqual(SHARED_ROLES.ranks);
   expect(ROLE_LABELS).toEqual(SHARED_ROLES.labels);
@@ -65,11 +61,6 @@ test("only an account holding the testimony capability may contribute, whatever 
   expect(canContributeTestimony(person("ARTISAN"))).toBe(false);
   expect(canContributeTestimony({ ...person("MASTER_ADMIN"), capabilities: ["MANAGE_KEYS"] })).toBe(false);
   expect(roleLabel("ARTISAN")).toBe("Artisan");
-});
-
-test("the admin role reads as Admin", () => {
-  expect(roleLabel("ADMIN")).toBe("Admin");
-  expect(roleLabel("MASTER_ADMIN")).toBe("Master Admin");
 });
 
 test("the longest guard wins, so a professor reaches the roster but not the hub", () => {

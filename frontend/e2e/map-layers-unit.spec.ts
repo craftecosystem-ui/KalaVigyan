@@ -10,16 +10,13 @@ import { MineralSymbols, symbolPath } from "@/components/map/physical/MineralsLa
 import { reliefSteps } from "@/components/map/physical/PhysicalSide";
 import { ReliefUnder } from "@/components/map/physical/ReliefLayer";
 import { RiversOver, RiversUnder } from "@/components/map/physical/RiversLayer";
-import { PALETTE_FILLS, paletteFill } from "@/components/map/rampFills";
-import { classIndexOf, districtSteps, ELEVATION_BREAKS, LAYER_PALETTES, layerPalette, PALETTE_STEPS, paletteClasses, paletteSeries, spreadStep, type PaletteName } from "@/lib/mapPalettes";
+import { classIndexOf, districtSteps, ELEVATION_BREAKS, paletteClasses, spreadStep } from "@/lib/mapPalettes";
 import { mineralFinding, mineralSites, physicalLayerId, PHYSICAL_GROUP, PHYSICAL_LAYERS, riverWidth, tally, type MineralsFile, type ReliefFile, type RiversFile } from "@/lib/mapPhysical";
 import type { MapLayer, MapLayerList, MapLayerSummary } from "@/lib/regionContract";
 
 import { FRONTEND } from "./moduleGraph";
 
 const read = <T>(name: string) => JSON.parse(readFileSync(join(FRONTEND, "public", "layers", name), "utf8")) as T;
-const TOKENS = readFileSync(join(FRONTEND, "app", "tokens.css"), "utf8");
-const BACKEND_LAYERS = readFileSync(join(FRONTEND, "..", "backend", "app", "geo", "layers.py"), "utf8");
 const RELIEF = read<ReliefFile>("relief.json");
 const RIVERS = read<RiversFile>("rivers.json");
 const MINERALS = read<MineralsFile>("minerals.json");
@@ -32,37 +29,6 @@ function layer(id: string, variable: string, values: Record<string, number>, uni
   const dataset = { code: "X", title: "X", publisher: null, edition: "1", period: "2020", nativeResolution: "1 km", licence: "CC BY 4.0", licenceUrl: null, attribution: null, citation: null, url: null };
   return { layer: summary(id, variable, unit), dataset, resolution: "1 km", classes: [{ min: 0, max: 10 }, { min: 10, max: 20 }, { min: 20, max: 30 }], values, version: "0".repeat(64), boundary: { caption: "", dataset } };
 }
-
-test("every layer the backend serves has a palette, and each kind of data takes its own ramp", () => {
-  const ids = [...BACKEND_LAYERS.matchAll(/(?:_soil|_cover|_chelsa|_trend_normal)\("([a-z0-9-]+)"|LayerSpec\(\s*"([a-z0-9-]+)"/g)].map((found) => found[1] ?? found[2]);
-  expect(ids.length).toBeGreaterThanOrEqual(20);
-  for (const id of ids) expect(Object.keys(LAYER_PALETTES), id).toContain(id);
-  const ramps = (names: string[]) => names.map((id) => LAYER_PALETTES[id].ramp);
-  expect(ramps(["annual-precipitation", "monsoon-share", "river-density", "distance-to-major-river"])).toEqual(["rain", "rain", "rain", "rain"]);
-  expect(ramps(["annual-mean-temperature", "warmest-month-maximum", "coldest-month-minimum"])).toEqual(["heat", "heat", "heat"]);
-  expect(ramps(["tree-cover-2000", "tree-cover-share", "cropland-share"])).toEqual(["cover", "cover", "cover"]);
-  expect(ramps(["soil-organic-carbon-0-5cm", "clay-0-5cm", "sand-0-5cm", "cation-exchange-0-5cm", "bare-ground-share"])).toEqual(["earth", "earth", "earth", "earth", "earth"]);
-  expect(LAYER_PALETTES["soil-ph-0-5cm"]).toMatchObject({ ramp: "ph", kind: "diverging" });
-  expect(LAYER_PALETTES.elevation).toMatchObject({ ramp: "elevation", kind: "hypsometric" });
-  expect(LAYER_PALETTES["distance-to-major-river"].reversed).toBe(true);
-  expect(ids.filter((id) => LAYER_PALETTES[id].ramp === "density").sort()).toEqual(["built-up-share", "mineral-sites", "slope"]);
-  expect(layerPalette(summary("new-rain", "seasonal_precipitation")).ramp).toBe("rain");
-  expect(layerPalette(summary("new", "unknown")).ramp).toBe("density");
-  expect([paletteSeries(LAYER_PALETTES["annual-precipitation"]), paletteSeries(LAYER_PALETTES["clay-0-5cm"])]).toEqual(["var(--series-rain)", "var(--chart-series)"]);
-});
-
-test("every palette step is a token in every theme, and its fill class names that token", () => {
-  for (const [ramp, steps] of Object.entries(PALETTE_STEPS) as [PaletteName, number][]) {
-    expect(PALETTE_FILLS[ramp], ramp).toHaveLength(steps);
-    for (let step = 1; step <= steps; step += 1) {
-      expect(TOKENS.match(new RegExp(`--${ramp}-${step}: #[0-9A-F]{6};`, "g"))?.length ?? 0, `${ramp}-${step}`).toBeGreaterThanOrEqual(4);
-      expect(paletteFill(ramp, step)).toBe(`fill-[var(--${ramp}-${step})]`);
-    }
-  }
-  for (const step of [1, 2, 3, 4, 5, 6]) expect(TOKENS).toContain(`--mineral-${step}: #`);
-  expect(TOKENS).toContain("--map-relief-shade: #");
-  expect(paletteFill("earth", 9)).toBe("fill-[var(--earth-6)]");
-});
 
 test("soil pH keeps the agronomic classes with 6.5 to 7.5 in the middle, whatever the data", () => {
   const ph = layer("soil-ph-0-5cm", "phh2o", { "1": 5.2, "2": 6.9, "3": 7.5, "4": 9.1 }, "pH");

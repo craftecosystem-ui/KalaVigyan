@@ -71,12 +71,8 @@ test("the editorial chapter rail renders its chapters at rest and adds arrows on
   expect(html).not.toContain("Show later chapters");
 });
 
-test("the kit fades the rail by the edges the script measures and sets each arrow in the margin", () => {
-  const css = readFileSync(join(__dirname, "..", "..", "backend", "app", "data", "monographs", "kit", "monograph.css"), "utf8");
+test("the kit's rail arrows scroll at once under reduced motion", () => {
   const script = readFileSync(join(__dirname, "..", "..", "backend", "app", "data", "monographs", "kit", "monograph.js"), "utf8");
-  expect(css).toContain(".kv-rail[data-edges] ol { -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--rail-back, 0px), #000 calc(100% - var(--rail-on, 0px)), transparent);");
-  expect(css).toContain(".kv-rail-go[hidden] { display: none; }");
-  expect(script).toContain("rail.setAttribute('data-edges', ends.over ? 'over' : 'fit');");
   expect(script).toContain("railList.scrollBy({ left: dir * step, behavior: reduced() ? 'auto' : 'smooth' });");
 });
 

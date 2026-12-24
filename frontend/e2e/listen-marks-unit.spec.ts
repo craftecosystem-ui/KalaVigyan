@@ -92,5 +92,4 @@ test("the sentence being read draws its word from the store, and the explainer k
   const sentenceOnly = readSentence(listenMarkStore({ sentenceId: "s2.b1.1", words: [], wordIndex: -1 }));
   expect(attribute(sentenceOnly, "answer-sentence", "data-listening")).toEqual(["true"]);
   expect(sentenceOnly).not.toContain('data-testid="listen-word"');
-  expect(readRepo("frontend", "components", "answer", "ExplainerView.tsx")).toContain("listen: listen.marks }");
 });

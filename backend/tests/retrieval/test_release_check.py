@@ -82,12 +82,16 @@ def report(*, skipped: int = 0, fell_back: tuple[str, ...] = ()) -> SetReport:
     return SetReport(reranked=found, fused=found, fell_back=fell_back)
 
 
-def test_the_verdict_stops_only_a_complete_check_below_its_floor() -> None:
+def test_the_verdict_stops_a_finished_set_below_its_floor_and_warns_when_a_set_ran_out_of_time() -> None:
     held = (FloorCheck("handWritten.reranked.recallAt5", 0.82, 0.9),)
     low = (FloorCheck("handWritten.reranked.recallAt5", 0.82, 0.7),)
     assert ReleaseCheck({"handWritten": report()}, held).verdict is ReleaseVerdict.PASSED
     assert ReleaseCheck({"handWritten": report()}, low).exit_code == EXIT_BELOW_FLOOR
     assert ReleaseCheck({"handWritten": report(skipped=3)}, low).exit_code == EXIT_WARNED
+    assert (
+        ReleaseCheck({"handWritten": report(), "releaseSample": report(skipped=3)}, low).exit_code
+        == EXIT_BELOW_FLOOR
+    )
     assert ReleaseCheck({"handWritten": report()}, held, warnings=("no generated",)).exit_code == EXIT_WARNED
     assert ReleaseCheck(error="ExternalFailure: the embedding route is down").exit_code == EXIT_WARNED
     assert ReleaseCheck({"handWritten": report()}, held).exit_code == EXIT_PASSED
@@ -139,15 +143,6 @@ def shell_function(name: str) -> str:
     return found.group(1)
 
 
-def test_a_release_checks_retrieval_after_seeding_and_before_traffic_moves() -> None:
-    release = shell_function("cmd_release")
-    seed, check, promote = (
-        release.find(call) for call in ('seed "$tree"', 'check_retrieval "$tree"', "start_and_promote")
-    )
-    assert 0 <= seed < check < promote
-    assert 'check_retrieval "$tree" || die "retrieval fell below its floor.' in release
-
-
 def test_the_release_check_stops_only_on_the_below_floor_exit_and_is_bounded_in_time() -> None:
     check = shell_function("check_retrieval")
     assert "app.scripts.eval_retrieval --release --seconds $CHECK_SECONDS" in check
@@ -157,4 +152,4 @@ def test_the_release_check_stops_only_on_the_below_floor_exit_and_is_bounded_in_
     assert re.search(rf"^\s+{EXIT_PASSED}\) say \"retrieval check passed", check, re.MULTILINE)
     assert re.search(rf"^\s+{EXIT_WARNED}\) say \"::warning::", check, re.MULTILINE)
     budget = re.search(r'^CHECK_SECONDS="\$\{CHECK_SECONDS:-(\d+)\}"$', SWITCH.read_text("utf-8"), re.M)
-    assert budget is not None and int(budget.group(1)) == RELEASE_SECONDS == 180
+    assert budget is not None and int(budget.group(1)) == RELEASE_SECONDS == 330

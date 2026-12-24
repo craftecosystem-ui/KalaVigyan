@@ -7,7 +7,6 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import { mapFrame } from "@/components/map/basemap";
 import { MapCanvas } from "@/components/map/MapCanvas";
-import { MAP_PLACE, MapStatesFigure, SIDE_PLACE } from "@/components/map/MapStatesFigure";
 import { placedCircles, StateCircles } from "@/components/map/StateCircles";
 import { MapLegend, NO_READING_EXTRA } from "@/components/map/ChoroplethLegend";
 import { CircleKey, circleKeyBox } from "@/components/map/CirclesLegend";
@@ -15,7 +14,7 @@ import { RankedList } from "@/components/map/RankedList";
 import { parseCraftCatalogue } from "@/lib/craftCatalogueContract";
 import { markerFamilies, placeMarkers } from "@/lib/mapFamilies";
 import { NO_READING_LABEL } from "@/lib/mapRamps";
-import { allStatesLabel, circleKeys, circleRadius, mapDescription, niceValue, placeLabels, rankDek, rankFinding, stateMarks } from "@/lib/mapStates";
+import { circleKeys, circleRadius, niceValue, placeLabels, rankFinding, stateMarks } from "@/lib/mapStates";
 import type { CraftMapPoint } from "@/lib/types";
 
 const SHARED = join(__dirname, "..", "..", "shared");
@@ -45,16 +44,6 @@ test("the map's finding names the leader and how far ahead it is", () => {
   expect(rankFinding([])).toBeNull();
 });
 
-test("the dek says how crafts of several states and of all India are counted", () => {
-  expect(rankDek(81)).toBe("Circles are drawn to scale. A craft practised in several states counts in each, and 81 more belong to all of India.");
-  expect(rankDek(1)).toBe("Circles are drawn to scale. A craft practised in several states counts in each, and 1 more belongs to all of India.");
-  expect(rankDek(0)).toBe("Circles are drawn to scale. A craft practised in several states counts in each.");
-  expect(allStatesLabel(33)).toBe("All 33 states and union territories");
-  expect(mapDescription([state("A", 3)])).toBe(
-    "One circle per state, its area drawn to scale by the number of crafts practised there. The most: A 3. India’s neighbours are drawn around it, and the Great and Little Rann of Kachchh are salt flat."
-  );
-});
-
 test("circles are drawn by area, and the key takes round values below the largest", () => {
   expect(circleRadius(16, 64, 40)).toBe(20);
   expect(circleRadius(0, 64, 40)).toBe(0);
@@ -75,21 +64,6 @@ test("below 640px the map keeps its circles but drops the state labels, the Rann
   expect(canvas).toMatch(/<g class="max-sm:hidden" data-testid="map-place-labels"><text[^>]*>Great Rann<\/text>/);
   for (const name of ["Pakistan", "China", "Nepal", "Bhutan", "Bangladesh", "Myanmar", "Sri Lanka", "Afghanistan"]) expect(canvas).toContain(`>${name}</text>`);
   expect(canvas).not.toMatch(/Kachchh, home|place this page is about|kv-map-place-board/);
-});
-
-test("from 1024px the map page's caption, ranked list and legend stand beside the map, as the board's landing map does", () => {
-  const counts = { states: [state("Uttar Pradesh", 64), state("Gujarat", 37)], allIndia: 46 };
-  const rows = counts.states.map((entry) => ({ key: entry.name, name: entry.name, value: entry.count }));
-  const ranking = { catalogue: null, points: { data: [], failure: null, retry: () => undefined }, counts, lists: null, circles: [], marks: [], rows, catalogueError: null, reloadCatalogue: () => undefined };
-  const html = renderToStaticMarkup(createElement(MapStatesFigure, { ranking, caption: null }));
-  expect(html).toMatch(/<figure id="map-figure" class="kv-figure lg:grid lg:grid-cols-\[minmax\(0,6.6fr\)_minmax\(0,4.4fr\)\]/);
-  expect(html).toContain("lg:[&amp;&gt;figcaption]:col-start-2");
-  expect(html).toContain("lg:[&amp;&gt;div]:contents");
-  expect(html.indexOf("<figcaption")).toBeLessThan(html.indexOf('data-testid="map-states-plot"'));
-  expect(html.indexOf('data-testid="map-states-plot"')).toBeLessThan(html.indexOf('data-testid="map-states-side"'));
-  expect(html).toMatch(/data-testid="map-states-side"><p[^>]*>Circles are drawn to scale/);
-  expect(SIDE_PLACE).toContain("lg:row-start-2");
-  expect(MAP_PLACE).toContain("lg:row-span-2");
 });
 
 test("the circle key leaves room above its largest circle for that circle's 12px label", () => {
@@ -134,7 +108,6 @@ test("the ranked list shows ten rows, the leader in the emphasis ink, and offers
   const html = renderToStaticMarkup(createElement(RankedList, { rows, label: "Crafts", emphKey: "s0", all: { label: "Show all 12" } }));
   expect(html.match(/data-testid="ranked-row"/g)).toHaveLength(10);
   expect(html).toContain('data-emph="true"');
-  expect(html).toContain("var(--chart-emph)");
   expect(html).toContain('aria-expanded="false"');
   expect(html).toContain("Show all 12");
   const legend = renderToStaticMarkup(createElement(MapLegend, { title: "Soil pH", steps: [{ label: "pH 6.4–7.1", colour: "var(--density-1)" }], extras: [NO_READING_EXTRA] }));

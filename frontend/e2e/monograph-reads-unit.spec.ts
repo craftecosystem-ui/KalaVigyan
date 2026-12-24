@@ -1,4 +1,3 @@
-import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
@@ -15,7 +14,6 @@ import { goldenDocument } from "./monographNative";
 
 const part = (at: number, parts: number, body: Record<string, unknown>, version = 4, tag: string | null = null): DocumentPart => ({ schemaVersion: 1, version, part: at, parts, tag, body });
 const HINDI_TAG = "v4-abc-hi-0123456789abcdef";
-const REST_ROUTE = (pages: string) => join(__dirname, "..", "app", "(reading)", pages, "[slug]", "shell", "[version]", "route.ts");
 const CURRENT = "current";
 
 type Reads = { asked: string[]; read: (language: DocumentLanguageCode | null, version: number | null) => Promise<MonographDocument | null> };
@@ -130,7 +128,6 @@ test("the rest of a page is read from the document the page drew when its addres
   const changed = reads({ [`en ${CURRENT}`]: moved, "en 6": current });
   expect(await addressedDocument(changed.read, address(current))).toBe(current);
   expect(changed.asked).toEqual([`en ${CURRENT}`, "en 6"]);
-  for (const pages of ["crafts", "categories"]) expect(readFileSync(REST_ROUTE(pages), "utf8")).toContain("addressedDocument(serverDocumentReader(");
 });
 
 test("a category or craft page drawn a version behind reads the rest of that version, in its own language", async () => {

@@ -10,7 +10,6 @@ import { parseExplainerStreamBlock } from "@/lib/explainerStream";
 import { blockSourceIds } from "@/lib/explainerView";
 import { parseShape, ShapeError } from "@/lib/shape";
 
-import { shownText } from "./explainerRender";
 import { readRepo } from "./phaseBFixture";
 
 const BOOK = "1a2b3c4d-0000-4000-8000-000000000001";
@@ -76,16 +75,14 @@ test("Kutch Ajrakh's red player parses as the server places it, resting on the s
   expect(blockSourceIds(component(placed))).toEqual(recorded.sources.map((source) => source.id));
 });
 
-test("the card names the monograph, titles the figure and offers one indigo link to it", () => {
+test("the card titles the figure and offers one link to it in the monograph", () => {
   const html = drawn(component());
   expect(BLOCK_RENDERERS.component).toBe(ComponentFigure);
   expect(hasRenderer(component())).toBe(true);
-  expect(shownText(html)).toContain('<p class="kicker">Figure from the Kutch Ajrakh monograph</p>');
   expect(html).toMatch(/<h4 id="s1\.b2-title" class="[^"]*text-h4[^"]*">Red develops only where alum was printed<\/h4>/);
   const links = [...html.matchAll(/<a [^>]*>/g)].map((found) => found[0]);
   expect(links).toHaveLength(1);
   expect(links[0]).toContain('href="/crafts/Kutch-Ajrakh#rp-red"');
-  expect(links[0]).toContain('class="kv-link"');
   expect(links[0]).toContain("data-standalone");
   expect(html).toContain(">Open the figure<span class=\"sr-only\">: Red develops only where alum was printed</span></a>");
   expect(html).toContain('aria-labelledby="s1.b2-title"');

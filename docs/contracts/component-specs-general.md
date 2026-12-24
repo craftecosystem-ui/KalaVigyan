@@ -625,7 +625,8 @@ fault.
 | The composed diagram's spec, its layouts, motions, materials and cited labels | `backend/tests/research/test_component_specs_kit.py` |
 | The hand-drawn figure refused and allowed, rule by rule, with Kutch Ajrakh's authored figures left alone | `backend/tests/research/test_drawn_art.py` |
 | Each of the five kinds takes a kit scene beside its free drawing, its labels cited, a hand-painted scene refused naming the part, and the composer's scenes built from the kit | `backend/tests/research/test_kit_scenes.py`, `backend/tests/compose/test_compose_kit.py`, `frontend/e2e/kit-players-unit.spec.ts` |
-| Every part in every material, each layout at phone and desktop, light and dark, motion off under both switches, and the kit sheet | `frontend/e2e/art-kit-unit.spec.ts` |
+| A part in a stated material, textured and edged in ink, and motion off under both switches | `frontend/e2e/art-kit-unit.spec.ts` |
+| A kit figure fitting phone and desktop in light and dark, every label at 12px or more | `frontend/e2e/answer-kit-figure-unit.spec.ts` |
 | The places map's parts, their checks both ways and the old shape stored unchanged | `backend/tests/research/test_map_layer_parts.py` |
 | The places map drawn on the base, the outline always present, its still with its state lines drawn at first paint, a route, ring and sequence from the spec alone, and the map at 390 and 1440 px | `frontend/e2e/places-map-unit.spec.ts` |
 | The declared timeline map drawn from its fixture, framed, hatched and at phone and desktop widths | `frontend/e2e/timeline-map-declared-unit.spec.ts` |

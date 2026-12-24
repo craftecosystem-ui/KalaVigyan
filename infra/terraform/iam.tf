@@ -233,9 +233,17 @@ resource "aws_iam_role_policy" "deploy" {
         Action = [
           "ssm:PutParameter",
           "ssm:GetParameter",
+          "ssm:GetParametersByPath",
           "ssm:AddTagsToResource",
         ]
-        Resource = ["${local.e2e_param_arn}/*", "${local.ci_param_arn}/*", "${local.config_arn}/*"]
+        Resource = [
+          local.e2e_param_arn,
+          "${local.e2e_param_arn}/*",
+          local.ci_param_arn,
+          "${local.ci_param_arn}/*",
+          local.config_arn,
+          "${local.config_arn}/*",
+        ]
       },
     ]
   })

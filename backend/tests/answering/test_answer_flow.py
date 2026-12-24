@@ -326,10 +326,3 @@ async def test_a_failed_live_research_hides_the_detail() -> None:
 async def test_an_unexpected_failure_still_ends_the_stream() -> None:
     found = events(await streamed(detailed(), pipeline(research=FakeResearch(failure=RuntimeError("boom")))))
     assert found[-2:] == [("error", {"message": answering.UNEXPECTED_DETAIL}), ("done", {"answerId": None})]
-
-
-def test_status_messages_count_in_words() -> None:
-    assert answering.status_message("RESEARCHING", 1) == "Searching 1 live query"
-    assert answering.status_message("READING", 2) == "Reading the best of 2 sources found"
-    assert answering.status_message("PLANNING", craft="Bagru Print") == "Planning the research on Bagru Print"
-    assert answering.status_message("PLANNING") == "Planning the research"

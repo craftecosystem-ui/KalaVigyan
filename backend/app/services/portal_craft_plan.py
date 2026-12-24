@@ -11,6 +11,7 @@ from app.services.portal_craft_feed import PORTALS, FeedCode, FeedCraft, FeedSpe
 __all__ = [
     "ORIGIN_KEY",
     "SOURCES_KEY",
+    "SYNCED_KEY",
     "CategoryWrite",
     "CraftColumns",
     "CraftWrite",
@@ -31,6 +32,7 @@ __all__ = [
 
 SOURCES_KEY = "portalSources"
 ORIGIN_KEY = "portalOrigin"
+SYNCED_KEY = "syncedAt"
 
 
 @dataclass(frozen=True)
@@ -170,7 +172,7 @@ def source_record(craft: FeedCraft, *, merged_into_slug: str | None, synced_at: 
         "status": craft.status,
         "mergedIntoSlug": merged_into_slug,
         "updatedAt": craft.updated_at.isoformat() if craft.updated_at else None,
-        "syncedAt": synced_at,
+        SYNCED_KEY: synced_at,
     }
 
 

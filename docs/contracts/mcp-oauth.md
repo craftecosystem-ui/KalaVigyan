@@ -257,8 +257,7 @@ tool stages is applied by the server: a person confirms it on the Review page
 
 - The one copy of the text is `backend/app/data/mcp_terms_of_use.md`, version `MCP_TERMS_VERSION`
   (`2026-11-19`, `research/oauth_rules.py`); `docs/legal/mcp-terms-of-use.md` keeps the approval and
-  points to it, and `tests/mcp/test_mcp_terms_copy.py` holds the pointer and keeps the text out of
-  it. `GET /api/oauth/terms` answers `{version, title, body}`.
+  points to it. `GET /api/oauth/terms` answers `{version, title, body}`.
 - Acceptance is a `McpTermsAcceptance` row per account and version. A new version is asked for at
   the next authorization; a connection already made is not ended by it.
 
@@ -386,7 +385,7 @@ SHA-256; they are never logged, and `redact_secrets` masks their shape in any lo
 | The activity route, its golden and its series | `backend/tests/mcp/test_mcp_activity_route.py`, `frontend/e2e/mcp-activity-unit.spec.ts` and `backend/tests/db/test_mcp_activity_db.py` |
 | Browser clients from any origin | `backend/tests/mcp/test_mcp_cors.py` |
 | Published identities, on hand-written documents, through the fetcher and end to end | `backend/tests/mcp/test_oauth_client_documents.py`, `backend/tests/fetcher/test_client_documents.py`, `backend/tests/mcp/test_oauth_client_document_reads.py` and `backend/tests/db/test_oauth_metadata_clients_db.py` |
-| The terms of use as the consent screen shows them | `backend/tests/mcp/test_mcp_terms_copy.py` |
+| The terms of use as the consent screen shows them | `backend/tests/mcp/test_oauth_routes.py` |
 | The consent screen | `frontend/e2e/oauth-consent-unit.spec.ts` |
 | Who may give `review`, its short tokens and its eight hours; Connected apps listing only live connections with the scopes they hold | `backend/tests/mcp/test_oauth_rules.py` and `backend/tests/db/test_review_scope_db.py` |
 | The admin tools hidden from a token without `review`, and both lists' budgets | `backend/tests/mcp/test_review_tools.py` and `backend/tests/mcp/test_tool_budget.py` |

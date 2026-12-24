@@ -15,6 +15,9 @@ const CAPTURE_SPEC = /[\\/]e2e[\\/]capture[\\/]capture\.spec\.ts$/;
 const FIGURE_SPEC = /[\\/]e2e[\\/]capture[\\/]figure\.spec\.ts$/;
 const PARITY_SPEC = /[\\/]e2e[\\/]parity[\\/]monograph-parity\.spec\.ts$/;
 const CRAFT_REVIEW_SPECS = /[\\/]e2e[\\/]craft-review(-checks)?-unit\.spec\.ts$/;
+const FEATURE_SMOKE_SPECS = /\.smoke\.spec\.ts$/;
+const PHONE_SMOKE_SPEC = /[\\/]e2e[\\/]smoke\.spec\.ts$/;
+const ALONE_SMOKE_SPECS = /\.alone\.spec\.ts$/;
 const PARITY_WIDTHS: readonly Width[] = [SMALL_PHONE, TABLET, DESKTOP];
 const CAPTURE_WIDTHS: readonly Width[] = [...PARITY_WIDTHS, WIDE];
 
@@ -64,8 +67,9 @@ export default defineConfig({
   projects: [
     { name: "unit", testMatch: /-unit\.spec\.ts$/, testIgnore: CRAFT_REVIEW_SPECS },
     { name: "craft-review", testMatch: CRAFT_REVIEW_SPECS },
-    { name: "desktop", testMatch: /smoke\.spec\.ts$/, use: { ...devices["Desktop Chrome"] } },
-    { name: "phone", testMatch: /smoke\.spec\.ts$/, use: { ...devices["Pixel 7"] } },
+    { name: "desktop", testMatch: FEATURE_SMOKE_SPECS, use: { ...devices["Desktop Chrome"] } },
+    { name: "phone", testMatch: PHONE_SMOKE_SPEC, use: { ...devices["Pixel 7"] } },
+    { name: "alone", testMatch: ALONE_SMOKE_SPECS, use: { ...devices["Desktop Chrome"] } },
     ...(PARITY ? PARITY_PROJECTS : []),
     ...(CAPTURE ? CAPTURE_PROJECTS : []),
     ...(FIGURE ? FIGURE_PROJECTS : []),

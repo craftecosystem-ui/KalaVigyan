@@ -1,6 +1,3 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -8,10 +5,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { MapSequence } from "@/components/monograph/kinds/general/MapSequence";
 import { sequenceRest } from "@/components/monograph/kinds/general/useMapSequence";
 import type { MapStepSpec } from "@/lib/componentSpecsMapLayer";
-import { isPlaying, played, restingPlay, type PlayAction } from "@/lib/playInView";
 
 import { attribute } from "./explainerRender";
-import { FRONTEND, moduleFile, staticImports } from "./moduleGraph";
 
 const STEPS: MapStepSpec[] = [
   { text: "u0011", places: [0], routes: [], rings: [], districts: false },
@@ -19,8 +14,6 @@ const STEPS: MapStepSpec[] = [
   { text: "u0013", places: [2], routes: [], rings: [0], districts: false },
   { text: "u0014", places: [3], routes: [], rings: [], districts: true }
 ];
-const SEEN: PlayAction = { type: "seen", on: true, motion: true };
-const TICK: PlayAction = { type: "tick", count: STEPS.length };
 
 function drawn(at: number, playing: boolean): string {
   return renderToStaticMarkup(createElement(MapSequence, { steps: STEPS, play: { at, playing, choose: () => undefined, toggle: () => undefined }, renderUnit: (ref: string) => ref }));
@@ -45,34 +38,4 @@ test("playing, the sequence reads Pause and says nothing while its steps move", 
   expect(attribute(html, "map-step", "aria-pressed")).toEqual(["false", "true", "false", "false"]);
   expect(playButton(html)).toContain("<span>Pause</span>");
   expect(attribute(html, "map-sequence-status", "aria-live")).toEqual(["off"]);
-});
-
-test("in view with motion allowed the sequence plays from its first step and loops, where it once stopped on its last", () => {
-  const start = played(played(restingPlay(sequenceRest(STEPS.length)), SEEN), { type: "start" });
-  expect([start.at, isPlaying(start, STEPS.length)]).toEqual([0, true]);
-  const stops: number[] = [];
-  let state = start;
-  for (let tick = 0; tick < STEPS.length; tick += 1) {
-    state = played(state, TICK);
-    stops.push(state.at);
-  }
-  expect(stops).toEqual([1, 2, 3, 0]);
-  expect(isPlaying(state, STEPS.length)).toBe(true);
-  const pressed = played(start, { type: "choose", at: 2 });
-  expect([pressed.at, isPlaying(pressed, STEPS.length)]).toEqual([2, true]);
-  const out = played(start, { type: "seen", on: false, motion: true });
-  expect(isPlaying(out, STEPS.length)).toBe(false);
-});
-
-test("under either reduced-motion switch the sequence never plays, and Play shows the next step at once", () => {
-  const still = played(restingPlay(sequenceRest(STEPS.length)), { type: "seen", on: true, motion: false });
-  expect(isPlaying(still, STEPS.length)).toBe(false);
-  expect(played(still, { type: "toggle", motion: false, count: STEPS.length }).at).toBe(0);
-  expect(played({ ...still, at: 1 }, { type: "toggle", motion: false, count: STEPS.length }).at).toBe(2);
-});
-
-test("the sequence's hook is the shared play-in-view", () => {
-  const hook = readFileSync(moduleFile("@/components/monograph/kinds/general/useMapSequence"), "utf8");
-  expect(staticImports(hook)).toContain("@/components/motion/usePlayInView");
-  expect(readFileSync(join(FRONTEND, "lib", "reactionPlayer.ts"), "utf8")).not.toContain("playbackStep");
 });

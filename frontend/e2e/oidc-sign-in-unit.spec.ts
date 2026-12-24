@@ -25,8 +25,6 @@ import { rememberSignInReturn, signInReturnOnce, takeSignInReturn } from "@/lib/
 import { CONTENT_SECURITY_POLICY } from "../next.config";
 
 const read = (...parts: string[]) => readFileSync(join(__dirname, "..", ...parts), "utf8");
-const LOGIN = read("app", "login", "page.tsx");
-const BUTTONS = read("components", "auth", "OidcSignInButtons.tsx");
 const HOOK = read("components", "auth", "useOidcSignIn.ts");
 
 const SERVER_NONCE = "server-issued-nonce-0123456789abcdefghijklmnopq";
@@ -81,16 +79,6 @@ test("the Microsoft tenant is a keyword or a tenant ID, and anything else hides 
   expect(microsoftTenant("72F988BF-86F1-41AF-91AB-2D7CD011DB47")).toBe("72f988bf-86f1-41af-91ab-2d7cd011db47");
   expect(microsoftTenant("contoso.onmicrosoft.com")).toBeNull();
   expect(configuredOidcProviders({ microsoftClientId: "ms-id", microsoftTenant: "contoso.com" })).toEqual([]);
-});
-
-test("the login page draws the buttons only from configuration, with no placeholder", () => {
-  expect(LOGIN).toContain("useOidcSignIn(");
-  expect(LOGIN).toMatch(/<OidcSignInButtons\s+providers=\{oidc\.providers\}/);
-  expect(LOGIN).toContain("google.clientId || oidc.providers.length > 0 ? <OrDivider />");
-  expect(HOOK).toContain("configuredOidcProviders()");
-  expect(BUTTONS).toContain("if (providers.length === 0) return null;");
-  expect(BUTTONS).toContain("Continue with {provider.label}");
-  expect(`${LOGIN}${BUTTONS}`).not.toMatch(/coming soon/i);
 });
 
 test("the request carries PKCE S256 and the digest of the server's nonce, never the raw values", async () => {
@@ -227,6 +215,4 @@ test("a Yahoo or Microsoft sign-in lands on the page it was asked from, however 
   expect(landings).toEqual([asked, asked]);
   storage.values = stored;
   expect(onLoginPage("", storage, () => [takeSignInReturn(), takeSignInReturn()])).toEqual([asked, "/ask"]);
-  expect(LOGIN).not.toContain("takeSignInReturn(");
-  expect(LOGIN.match(/router\.replace\(landing\(\)\)/g)).toHaveLength(4);
 });

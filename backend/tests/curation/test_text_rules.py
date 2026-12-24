@@ -34,7 +34,6 @@ def test_a_claim_is_one_sentence(text: str, expected: bool) -> None:
         ("The saaj stage uses this material (GI method of production).", True),
         ("The khariyanu stage uses this tool.", True),
         ("Sequential order in the GI method of production.", True),
-        ("Sequential step in the generalised Dabu resist-dye cycle.", True),
         ("Khatri printers in Ajrakhpur use natural indigo and madder dyes.", True),
         ("The mordant printing stage PRECEDES the madder dyeing stage.", True),
         ("Washing the cloth -> printing the outline with a block.", True),

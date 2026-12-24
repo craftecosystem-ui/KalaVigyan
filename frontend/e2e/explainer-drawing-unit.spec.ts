@@ -127,11 +127,6 @@ test("a streamed sentence underlines its server-marked terms as buttons that ope
   const buttons = [...html.matchAll(/<button[^>]*data-testid="term-span"[^>]*>(.*?)<\/button>/g)].map((found) => found[1].replace(/<[^>]+>/g, ""));
   expect(buttons).toEqual(["Alum", "alizarin", "cotton"]);
   expect(html.replace(/<[^>]+>/g, "")).toContain("Alum is the mordant that binds alizarin to cotton.");
-  const view = read("frontend", "components", "answer", "ExplainerView.tsx");
-  expect(view).toContain("onTerm: terms.open");
-  expect(view).toContain("<TermSheet span={terms.span}");
-  expect(read("frontend", "components", "answer", "ExplainerSentence.tsx")).toContain("onClick={() => reading.onTerm(term)}");
-  expect(read("frontend", "components", "answer", "TermSheet.tsx")).toContain("open={span !== null && !missing}");
 });
 
 test("the whole explainer view draws the researched answer with its pictures and terms", () => {

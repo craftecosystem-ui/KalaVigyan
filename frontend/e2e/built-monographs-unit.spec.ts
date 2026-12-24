@@ -126,9 +126,6 @@ test("the landing's field counts read only crafts with curated coverage, never a
   const plain: CatalogueCraft | undefined = catalogue().crafts.find((craft) => craft.depth.coverage === null);
   if (!plain) throw new Error("the golden catalogue holds a craft without coverage");
   expect(withBuilt(plain.slug.toLowerCase(), () => [isMonograph(plain), hasCuratedCoverage(plain)])).toEqual([true, false]);
-  const source = readFileSync(join(__dirname, "..", "components", "landing", "fieldCoverageServer.ts"), "utf8");
-  expect(source).toContain(".filter(hasCuratedCoverage)");
-  expect(source).not.toContain("isMonograph");
 });
 
 test("a link to a craft with a built page is a plain anchor that loads the page as a document, and a link to any other craft stays the client router's", () => {
@@ -144,18 +141,6 @@ test("a link to Explore loads the document, whose doors the server has drawn, an
     for (const href of ["/explore", "/explore/", "/explore?door=sounds", "/explore#explore-source-1"]) expect(linkType(href), href).toBe("a");
     for (const href of ["/explored", "/science", "/crafts/explore", "https://example.org/explore"]) expect(linkType(href), href).toBe(Link);
   });
-});
-
-test("a built craft's plate links to its address through a plain anchor that keeps the link's look", () => {
-  const crafts = catalogue();
-  const plain = crafts.crafts.find((craft) => craft.depth.coverage === null);
-  if (!plain) throw new Error("the golden catalogue holds a craft without coverage");
-  const family = crafts.categories.find((category) => category.id === plain.categoryId) ?? crafts.categories[0];
-  const href = atlasPlate(family, plain).href;
-  const built = withBuilt(plain.slug.toLowerCase(), () => SiteLink({ href, className: "group block", children: plain.displayName }));
-  expect(built.type).toBe("a");
-  expect(built.props).toMatchObject({ href: `/crafts/${encodeURIComponent(plain.slug)}`, className: "group block", children: plain.displayName });
-  expect(withBuilt("", () => SiteLink({ href, className: "group block", children: plain.displayName })).type).toBe(Link);
 });
 
 test("only an address on this site opens as a document; another site's never does", () => {

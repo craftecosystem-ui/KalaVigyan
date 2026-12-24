@@ -34,32 +34,6 @@ def _with(material: Material) -> System:
     return System(SYSTEM.data, (material,))
 
 
-def test_kutch_ajrakh_s_dyes_are_the_first_records_and_draw_as_the_approved_board() -> None:
-    css = OUTPUTS["tokens.css"]
-    for line in (
-        "--dye-indigo: #253045;",
-        "--dye-kut: #2A1C17;",
-        "--dye-madder: #7E032C;",
-        "--dip-4: #253045;",
-    ):
-        assert line in css
-    kutch = [material.token for material in SYSTEM.materials if material.craft == KUTCH]
-    assert len(kutch) == 24
-    assert kutch[:3] == ["dye-cloth", "dye-harda", "dye-harda-dry"]
-    assert build(SYSTEM)["specimen"]["dye-indigo"]["material"] == {
-        "craft": KUTCH,
-        "material": "M16",
-        "claims": ["C087"],
-        "colourStated": True,
-    }
-
-
-def test_materials_of_other_crafts_are_drawn_too() -> None:
-    crafts = {material.craft for material in SYSTEM.materials}
-    assert {"Bidriware", "Blue-Pottery-Of-Jaipur", "Bastar-Dhokra"} <= crafts
-    assert "--dye-bidri-black: #232326;" in OUTPUTS["tokens.css"]
-
-
 def test_each_record_names_a_material_and_facts_of_its_craft_s_dossier() -> None:
     for material in load_materials():
         dossier = _dossier(material.craft)

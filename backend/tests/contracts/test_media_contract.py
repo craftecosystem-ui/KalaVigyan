@@ -1,5 +1,4 @@
 import copy
-import re
 import uuid
 from typing import Any
 
@@ -9,9 +8,7 @@ from pydantic import ValidationError
 from app.core.daily_allowances import daily_allowance
 from app.core.roles import PROFESSOR, RESEARCHER, STUDENT
 from app.schemas.media import (
-    MEDIA_FILE_NAME_PATTERN,
     MEDIA_PROMPT_BANS,
-    MEDIA_S3_KEY_PATTERN,
     MediaAssetView,
     MediaJobRequest,
     MediaJobView,
@@ -19,7 +16,7 @@ from app.schemas.media import (
     style_hint_problem,
 )
 
-from .golden import golden_json, plan_text, reproduces
+from .golden import golden_json, reproduces
 
 STAGE = "575d3427-7a90-568d-87d5-bb0f1c602591"
 
@@ -35,18 +32,6 @@ def job(**changes: Any) -> dict[str, Any]:
 )
 def test_the_golden_media_files_are_reproduced_byte_for_byte(shape: Any, name: str) -> None:
     assert reproduces(shape, name)
-
-
-def test_the_plan_example_name_and_key_follow_the_media_patterns() -> None:
-    example = re.search(
-        r"`media/<requesterUserId>/<uuid32hex>/(KalaVigyan_Generated-Image_[^`]+)`", plan_text()
-    )
-    assert example is not None
-    name = example.group(1)
-    assert re.fullmatch(MEDIA_FILE_NAME_PATTERN, name)
-    key = f"media/{uuid.uuid4()}/{uuid.uuid4().hex}/{name}"
-    assert re.fullmatch(MEDIA_S3_KEY_PATTERN, key)
-    assert not re.fullmatch(MEDIA_S3_KEY_PATTERN, f"exports/{uuid.uuid4()}/{uuid.uuid4().hex}/{name}")
 
 
 def test_the_request_takes_a_stage_and_never_claim_ids() -> None:

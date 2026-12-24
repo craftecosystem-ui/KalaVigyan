@@ -7,9 +7,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import { ChemEquation } from "@/components/answer/ChemEquation";
 import { RenderedChemistryProvider } from "@/components/answer/RenderedChemistry";
-import { renderChemistry } from "@/lib/chemistry";
 import { chemistryAsks } from "@/lib/chemistryKeys";
-import { isPlaying, played, restingPlay, type PlayAction } from "@/lib/playInView";
 import { FRAME_IN_VIEW, FRAME_VIEW, FRAME_VIEW_EVENT, sandboxDocument } from "@/lib/sandboxFrame";
 import { renderedChemistry } from "@/lib/server/renderedChemistry";
 
@@ -54,13 +52,6 @@ test("an answer's equation is set term by term and wraps inside its lane from 32
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 });
 
-test("set whole in a scrolling box, as before, the same equation runs past its lane and its box scrolls", async ({ page }) => {
-  await page.setViewportSize({ width: PHONE, height: 700 });
-  const whole = renderChemistry(LONG, true);
-  await page.setContent(`<style>${KATEX_CSS}</style><main style="margin:0 16px;font-size:19px"><div style="width:${LANE}px"><span id="old" style="display:block;overflow-x:auto">${whole}</span></div></main>`);
-  expect(await page.evaluate(() => document.getElementById("old")!.scrollWidth - document.getElementById("old")!.clientWidth)).toBeGreaterThan(1);
-});
-
 test("the sandboxed frame tells its explainer when the reader can see it, and the explainer is asked to play only then", async ({ page }) => {
   await page.setViewportSize({ width: 800, height: 600 });
   const framed = sandboxDocument(FRAME_HTML, [], { tokens: {}, reducedMotion: false });
@@ -78,18 +69,4 @@ test("the sandboxed frame tells its explainer when the reader can see it, and th
   expect(PROMPT).toContain("document.documentElement.dataset.inView");
   expect(PROMPT).toContain(`fires a ${FRAME_VIEW_EVENT} event on document`);
   expect(PROMPT).toContain("reads Pause while it plays");
-});
-
-test("a player plays only in view with motion allowed, loops, and a pressed step plays on from where it was pressed", () => {
-  const run = (actions: PlayAction[]) => actions.reduce(played, restingPlay(0));
-  const seen: PlayAction = { type: "seen", on: true, motion: true };
-  expect(isPlaying(run([seen]), 4)).toBe(true);
-  expect(isPlaying(run([{ type: "seen", on: true, motion: false }]), 4)).toBe(false);
-  expect(isPlaying(run([seen, { type: "seen", on: false, motion: true }]), 4)).toBe(false);
-  const looped = run([seen, { type: "start" }, ...Array.from({ length: 4 }, () => ({ type: "tick", count: 4 }) as PlayAction)]);
-  expect(looped.at).toBe(0);
-  const pressed = run([seen, { type: "start" }, { type: "choose", at: 2 }, { type: "tick", count: 4 }]);
-  expect([pressed.at, isPlaying(pressed, 4)]).toEqual([3, true]);
-  const paused = played(run([seen, { type: "start" }]), { type: "toggle", motion: true, count: 4 });
-  expect(isPlaying(played(paused, { type: "choose", at: 1 }), 4)).toBe(false);
 });

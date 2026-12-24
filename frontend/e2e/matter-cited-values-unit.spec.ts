@@ -1,6 +1,3 @@
-import { readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 import { createElement } from "react";
 
@@ -13,7 +10,6 @@ import { blockSourceIds, explainerSourceNumbers } from "@/lib/explainerView";
 import { parseShape, ShapeError } from "@/lib/shape";
 
 import { attribute, withReading } from "./explainerRender";
-import { FRONTEND, staticImports } from "./moduleGraph";
 import { PHASE_B, phaseBBlock } from "./phaseBFixture";
 
 const ALIZARIN_RECORD = "ffd974aa-9172-566a-8a38-dcc5c3c4f2d6";
@@ -23,7 +19,6 @@ const DYEING = "84ad0382-a600-5df1-8b10-3220a1e6df1a";
 const OXIDATION_CLAIM = "00cedcde-83f0-541b-91ab-27b13ffb72b5";
 const UNCITED_CLAIM = "a claim the step does not cite";
 const MINUS = "−";
-const MATTER = join(FRONTEND, "components", "answer", "matter");
 
 const player = () => phaseBBlock("reaction_player", "s4.b1");
 const oxidation = () => player().steps[2];
@@ -127,12 +122,4 @@ test("a card's compound record joins the one numbering", () => {
     [GI_JOURNAL, 1],
     [ALIZARIN_RECORD, 2]
   ]);
-});
-
-test("the record chip has one home, shared by the molecule caption and the material card", () => {
-  const homes = readdirSync(MATTER).filter((name) => /function SourceChip\b/.test(readFileSync(join(MATTER, name), "utf8")));
-  expect(homes).toEqual(["SourceChip.tsx"]);
-  for (const user of ["MoleculeCaption.tsx", "MaterialCardView.tsx"]) {
-    expect(staticImports(readFileSync(join(MATTER, user), "utf8"))).toContain("@/components/answer/matter/SourceChip");
-  }
 });

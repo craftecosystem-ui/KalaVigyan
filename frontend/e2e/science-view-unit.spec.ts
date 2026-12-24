@@ -347,7 +347,6 @@ test("an idea leads only to other ideas on the site, and the index counts what i
   const slugs = SCIENCE_IDEAS.map((idea) => idea.slug);
   for (const { slug, depth } of SCIENCE_IDEAS) for (const other of depth?.related ?? []) expect(slugs.filter((one) => one !== slug), `${slug} leads to ${other.slug}`).toContain(other.slug);
   for (const { key, says, ideas } of IDEA_GROUPS) expect(says.startsWith(`${COUNT_WORDS[ideas.length]} ideas`), key).toBe(true);
-  expect(readFileSync(join(process.cwd(), "app/(reading)/science/page.tsx"), "utf8")).toContain(`${COUNT_WORDS[SCIENCE_IDEAS.length]} scientific ideas`);
 });
 
 test("the facts of an idea are asked for by id", () => {

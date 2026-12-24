@@ -71,7 +71,7 @@ jobs:
 
   screens:
     name: Craft page screens for its review
-    if: startsWith(github.head_ref, 'craft/') || github.event_name == 'workflow_dispatch'
+    if: (startsWith(github.head_ref, 'craft/') && github.event.pull_request.draft) || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-26.04
     timeout-minutes: 60
     steps:

@@ -49,20 +49,6 @@ def test_a_reading_that_cannot_be_normalised_is_refused(
         normalised_bounds(quantity, Bounds(*stated), unit)
 
 
-def test_the_envelopes_are_plan_seven() -> None:
-    bounds = {key: (e.min, e.max) for key, e in STAGE_ENVELOPES.items()}
-    assert bounds == {
-        ("DYE", "TEMPERATURE"): (20.0, 100.0),
-        ("DYE", "PH"): (2.0, 12.0),
-        ("MORDANT", "TEMPERATURE"): (15.0, 100.0),
-        ("FIRE", "TEMPERATURE"): (500.0, 1300.0),
-        ("CAST", "TEMPERATURE"): (700.0, 1200.0),
-    }
-    section = plan_text().split("## 7. Science engine", 1)[1].split("\n## ", 1)[0]
-    for phrase in ("DYE 20–100 °C, pH 2–12", "FIRE 500–1300 °C", "CAST 700–1200 °C", "MORDANT 15–100 °C"):
-        assert phrase in section
-
-
 def test_each_envelope_names_constants_that_exist_and_holds_them() -> None:
     for envelope in STAGE_ENVELOPES.values():
         assert all(key in PHYSICAL_CONSTANTS for key in envelope.basis)

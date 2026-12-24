@@ -20,6 +20,7 @@ pytestmark = pytest.mark.db
 CRAFT_TABLES = ("CraftAlias", "CraftSpelling", "Craft", "CraftCode", "CraftSubCategory", "CraftCategory")
 NEW = "KV-Sync-Test-Craft"
 OLD = "KV-Sync-Test-Old"
+LATER = "2026-11-16T05:00:00+00:00"
 
 
 def feeds(*, designer_lists_new: bool = True) -> list[Any]:
@@ -58,6 +59,12 @@ def feeds(*, designer_lists_new: bool = True) -> list[Any]:
 async def _row(session: AsyncSession, slug: str) -> Any:
     query = select(Craft).where(Craft.slug == slug).execution_options(populate_existing=True)
     return (await session.execute(query)).scalar_one()
+
+
+async def _tuple(session: AsyncSession, slug: str) -> str:
+    return (
+        await session.execute(text('SELECT ctid::text FROM "Craft" WHERE slug = :slug'), {"slug": slug})
+    ).scalar_one()
 
 
 async def _count(session: AsyncSession, model: Any) -> int:
@@ -112,9 +119,13 @@ async def test_portal_crafts_are_upserted_beside_the_master_list() -> None:
         new_id = await _check_first_sync(session)
 
         crafts, aliases = await _count(session, Craft), await _count(session, CraftAlias)
-        await sync_feeds(session, tuple(feeds()), synced_at=SYNCED_AT)
+        await seed_crafts(session, seed_plan())
+        written = {slug: await _tuple(session, slug) for slug in (NEW, load_master()[0].slug)}
+        await sync_feeds(session, tuple(feeds()), synced_at=LATER)
         assert (await _count(session, Craft), await _count(session, CraftAlias)) == (crafts, aliases)
         assert (await _row(session, NEW)).id == new_id
+        assert {slug: await _tuple(session, slug) for slug in written} == written
+        assert (await _row(session, NEW)).extraMetadata["portalSources"]["DESIGNER"]["syncedAt"] == SYNCED_AT
 
         await sync_feeds(session, tuple(feeds(designer_lists_new=False)), synced_at=SYNCED_AT)
         assert (await _row(session, NEW)).status == "LEGACY"

@@ -19,6 +19,7 @@ from app.services.portal_craft_feed import (
 from app.services.portal_craft_plan import (
     ORIGIN_KEY,
     SOURCES_KEY,
+    SYNCED_KEY,
     CategoryWrite,
     CraftWrite,
     KnownCraft,
@@ -182,13 +183,23 @@ def _craft_write(run: _Run, slug: str) -> CraftWrite:
 
 
 def _sources(run: _Run, slug: str, stored: Any, listed: dict[str, FeedCraft]) -> dict[str, Any]:
-    kept = {p: r for p, r in (stored or {}).items() if p in PORTALS and p not in run.portals}
+    held = {p: r for p, r in (stored or {}).items() if p in PORTALS}
+    kept = {p: r for p, r in held.items() if p not in run.portals}
     for portal, craft in listed.items():
         target = run.placement.kv_slug_of.get((portal, craft.merged_into_id or ""))
-        kept[portal] = source_record(
+        record = source_record(
             craft, merged_into_slug=None if target == slug else target, synced_at=run.synced_at
         )
+        kept[portal] = held[portal] if _same_record(held.get(portal), record) else record
     return {portal: kept[portal] for portal in PORTALS if portal in kept}
+
+
+def _same_record(stored: Any, record: dict[str, Any]) -> bool:
+    if not isinstance(stored, dict):
+        return False
+    return {k: v for k, v in stored.items() if k != SYNCED_KEY} == {
+        k: v for k, v in record.items() if k != SYNCED_KEY
+    }
 
 
 def _claim_name(run: _Run, slug: str, stored: KnownCraft | None, key: tuple[str | None, str]) -> bool:

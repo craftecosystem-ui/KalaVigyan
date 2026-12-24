@@ -279,10 +279,9 @@ test("a note says what got better, links to its explainer and offers the update"
   expect(empty).not.toMatch(/nothing|yet/i);
 });
 
-test("notes are drawn finished at first paint and take no motion setting", () => {
+test("notes are drawn finished at first paint", () => {
   const html = withReading(createElement(NotesInbox, { notes: NOTES.items, actions: NO_ACTIONS }));
   expect(html).not.toMatch(/translateY|opacity:\s*0/);
-  expect(readRepo("frontend", "components", "learn", "NotesInbox.tsx")).not.toMatch(/reduce/);
 });
 
 test("saved answers list their version, mark a newer one and say when there are none", () => {

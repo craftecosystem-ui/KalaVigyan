@@ -33,12 +33,12 @@ __all__ = [
 RELEASE_SAMPLE_MAX = 400
 RELEASE_PER_CRAFT = 2
 RELEASE_SEED = 400
-RELEASE_SECONDS = 180
+RELEASE_SECONDS = 330
 EXIT_PASSED = 0
 EXIT_WARNED = 2
 EXIT_BELOW_FLOOR = 3
 NO_GENERATED = "no generated questions are kept, so only the hand-written questions were scored"
-TIMED_OUT = "the time budget ran out before every question was asked, so no floor was compared"
+TIMED_OUT = "the time budget ran out before every question of {sets} was asked, so the floors of {sets} were not compared"
 RERANK_FAILED = (
     "the rerank failed for {count} of {questions} questions of {name}, which kept the fused order, "
     "so the reranked floors of {name} were not compared"
@@ -64,17 +64,23 @@ class ReleaseCheck:
     checks: tuple[FloorCheck, ...] = ()
     warnings: tuple[str, ...] = ()
     error: str | None = None
+    seconds: Mapping[str, float] = field(default_factory=dict)
 
     @property
     def complete(self) -> bool:
         return self.error is None and all(report.complete for report in self.reports.values())
 
     @property
+    def compared(self) -> tuple[FloorCheck, ...]:
+        asked = {name for name, report in self.reports.items() if report.complete}
+        return tuple(check for check in self.checks if check.measure.partition(".")[0] in asked)
+
+    @property
     def verdict(self) -> ReleaseVerdict:
+        if self.error is None and broken(self.compared):
+            return ReleaseVerdict.BELOW_FLOOR
         if not self.complete:
             return ReleaseVerdict.WARNED
-        if broken(self.checks):
-            return ReleaseVerdict.BELOW_FLOOR
         return ReleaseVerdict.WARNED if self.all_warnings() else ReleaseVerdict.PASSED
 
     @property
@@ -82,7 +88,10 @@ class ReleaseCheck:
         return EXIT_CODES[self.verdict]
 
     def all_warnings(self) -> tuple[str, ...]:
-        timed_out = (TIMED_OUT,) if self.error is None and not self.complete else ()
+        unfinished = [name for name, report in self.reports.items() if not report.complete]
+        timed_out = (
+            (TIMED_OUT.format(sets=" and ".join(unfinished)),) if self.error is None and unfinished else ()
+        )
         return (*self.warnings, *rerank_warnings(self.reports), *timed_out)
 
     def as_dict(self) -> dict[str, Any]:
@@ -93,7 +102,8 @@ class ReleaseCheck:
             "warnings": list(self.all_warnings()),
             "error": self.error,
             "sets": {name: report.summary() for name, report in self.reports.items()},
-            "floors": [check.as_dict() for check in self.checks],
+            "seconds": dict(self.seconds),
+            "floors": [check.as_dict() for check in self.compared],
         }
 
 

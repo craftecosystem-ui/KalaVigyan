@@ -244,10 +244,11 @@ and may only shrink.
 
 Run from the repository root. Nothing heavy runs on the laptop: no Docker, no local database,
 no dev servers. Database tests, migrations and seeds run on GitHub Actions (Backend checks), in
-three shards that each migrate and seed their own Postgres and run every third test in collection
-order (`backend/tests/db/shards.py`, `DB_TEST_SHARD=<index>/<total>`), so no database test may
-lean on another having run first; the migration round trip, the dossier import and the
-release-before check run in the first. Since
+four shards that each migrate and seed their own Postgres, and the DB-free tests in two parts; each
+part takes tests dealt by their recorded seconds (`backend/tests/shards.py`,
+`backend/tests/test-seconds.json`, `TEST_SHARD=<index>/<total>`), so no test may lean on another
+having run first; the migration round trip, the dossier import and the release-before check run in
+the first database shard. Since
 the owner's rule of 2026-11-20 a development machine runs only the formatters and linters below,
 and the hygiene check; the tests, type checks and builds run on GitHub, on the pull request.
 

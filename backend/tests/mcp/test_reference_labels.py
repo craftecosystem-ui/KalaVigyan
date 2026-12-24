@@ -120,21 +120,3 @@ def test_ajrakh_s_figures_whose_units_cite_nothing_are_registered_by_the_facts_t
         "shared/climate/kachchh-annual-temperature-chart",
         "shared/process/printing-block-carving-photo",
     ]
-
-
-def test_a_reference_naming_an_unknown_or_an_unmarked_page_s_own_label_fails() -> None:
-    library, drawn = (
-        {"shared/climate/kachchh-annual-rainfall-chart"},
-        {"shared/climate/kachchh-annual-temperature-chart"},
-    )
-    old_line = "`shared/climate/kachchh-annual-rainfall-chart` and `shared/climate/kachchh-annual-temperature-chart`;"
-    assert label_problems(old_line, library, drawn) == [
-        UNMARKED.format(label="shared/climate/kachchh-annual-temperature-chart")
-    ]
-    marked = "`shared/climate/kachchh-annual-temperature-chart` (page only); `shared/climate/kachchh-annual-rainfall-chart`"
-    assert label_problems(marked, library, drawn) == []
-    unknown = "`shared/climate/jaipur-annual-rainfall-chart` (page only)"
-    assert label_problems(unknown, library, drawn) == [
-        UNKNOWN.format(label="shared/climate/jaipur-annual-rainfall-chart")
-    ]
-    assert label_problems("`backend/tests/mcp` and `kit-script/1`", library, drawn) == []

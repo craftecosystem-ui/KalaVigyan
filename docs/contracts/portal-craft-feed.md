@@ -154,8 +154,11 @@ and its checks), `portal_craft_plan.py` and `portal_craft_reconcile.py` (pure pl
 | codes, spellings | Inserted when absent; existing rows are kept. |
 
 `extraMetadata.portalSources` is `{portal: {id, slug, name, status, mergedIntoSlug, updatedAt,
-syncedAt}}`, ordered designer then documentation portal. The resolver follows `mergedIntoId`
-for `MERGED_REDIRECT` (`docs/contracts/research.md`).
+syncedAt}}`, ordered designer then documentation portal. `syncedAt` is the run that last changed
+that portal's record: a run that finds the record as stored keeps it, and a craft whose columns,
+status and sources are all as stored is not written, so its `updatedAt`, and the page stamps that
+read it, stay as they were. The resolver follows `mergedIntoId` for `MERGED_REDIRECT`
+(`docs/contracts/research.md`).
 
 ## Output
 

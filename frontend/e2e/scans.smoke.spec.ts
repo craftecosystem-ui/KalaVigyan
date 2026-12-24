@@ -5,7 +5,7 @@ import { arPiece } from "../components/scans/useHandoff";
 import { factAddresses, pieceReading } from "../lib/pieceReadings";
 import { KIT_SCRIPTS } from "../lib/scansKit";
 import { SCAN_WAYS } from "../lib/scansWays";
-import { contextOptions, DESKTOP, SCHEMES, SMALL_PHONE, TABLET, type Width } from "./production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, TABLET, type Width } from "./production/matrix";
 
 const SMOKE_PROJECT = "desktop";
 const WIDTHS: readonly Width[] = [SMALL_PHONE, DESKTOP];
@@ -17,8 +17,6 @@ const PIECES = [
   "bamboo-frame-on-table",
   "sf-longpi-teapot"
 ];
-const QUARTER_TURN = 12;
-const LOOK_DOWN = 9;
 const MODEL_TIMEOUT_MS = 45_000;
 
 test.beforeAll(() => {
@@ -88,42 +86,38 @@ async function stripEnds(page: Page, name: string): Promise<void> {
 }
 
 for (const width of COLLECTION_WIDTHS) {
-  for (const scheme of SCHEMES) {
-    test(`the collection at ${width.key} in ${scheme}`, async ({ browser }) => {
-      const { page, errors } = await visit(browser, contextOptions(width, scheme), "/scans");
-      await expect(page.getByTestId("scan-shelf").locator("li")).toHaveCount(23);
-      await expect(page.getByTestId("scan-ways").locator("ol > li")).toHaveCount(SCAN_WAYS.length);
-      await drawn(page);
-      await noSidewaysScroll(page);
-      await shots(page, `scans-${width.key}-${scheme}`);
-      await stripEnds(page, `scans-${width.key}-${scheme}`);
-      expect(errors).toEqual([]);
-    });
-  }
+  test(`the collection at ${width.key}`, async ({ browser }) => {
+    const { page, errors } = await visit(browser, contextOptions(width, "light"), "/scans");
+    await expect(page.getByTestId("scan-shelf").locator("li")).toHaveCount(23);
+    await expect(page.getByTestId("scan-ways").locator("ol > li")).toHaveCount(SCAN_WAYS.length);
+    await drawn(page);
+    await noSidewaysScroll(page);
+    await shots(page, `scans-${width.key}`);
+    await stripEnds(page, `scans-${width.key}`);
+    expect(errors).toEqual([]);
+  });
 }
 
 for (const width of WIDTHS) {
-  for (const scheme of SCHEMES) {
-    for (const piece of PIECES) {
-      test(`${piece} at ${width.key} in ${scheme}`, async ({ browser }) => {
-        test.setTimeout(2 * MODEL_TIMEOUT_MS);
-        const { page, errors } = await visit(browser, contextOptions(width, scheme), `/scans/${piece}`);
-        const said = piece === "bamboo-frame-on-table" ? "Size not known" : "our estimate";
-        await expect(page.getByTestId("scan-size")).toContainText(said);
-        await expect
-          .soft(page.locator("[data-stage]"))
-          .toHaveAttribute("data-gl", "live", { timeout: MODEL_TIMEOUT_MS });
-        await expect.soft(page.getByTestId("seen-parts")).toBeVisible();
-        await expect.soft(page.getByTestId("scan-fact").first()).toBeVisible();
-        const stage = (await page.locator("[data-stage]").boundingBox())!;
-        expect.soft(stage.y, "the piece starts on the first screen").toBeLessThan(width.viewport.height);
-        await drawn(page);
-        await noSidewaysScroll(page);
-        await shots(page, `scan-${piece}-${width.key}-${scheme}`);
-        expect.soft(errors, piece).toEqual([]);
-        await page.context().close();
-      });
-    }
+  for (const piece of PIECES) {
+    test(`${piece} at ${width.key}`, async ({ browser }) => {
+      test.setTimeout(2 * MODEL_TIMEOUT_MS);
+      const { page, errors } = await visit(browser, contextOptions(width, "light"), `/scans/${piece}`);
+      const said = piece === "bamboo-frame-on-table" ? "Size not known" : "our estimate";
+      await expect(page.getByTestId("scan-size")).toContainText(said);
+      await expect
+        .soft(page.locator("[data-stage]"))
+        .toHaveAttribute("data-gl", "live", { timeout: MODEL_TIMEOUT_MS });
+      await expect.soft(page.getByTestId("seen-parts")).toBeVisible();
+      await expect.soft(page.getByTestId("scan-fact").first()).toBeVisible();
+      const stage = (await page.locator("[data-stage]").boundingBox())!;
+      expect.soft(stage.y, "the piece starts on the first screen").toBeLessThan(width.viewport.height);
+      await drawn(page);
+      await noSidewaysScroll(page);
+      await shots(page, `scan-${piece}-${width.key}`);
+      expect.soft(errors, piece).toEqual([]);
+      await page.context().close();
+    });
   }
 }
 
@@ -162,26 +156,6 @@ test("every piece tells its own reading, with all its cited facts, before any sc
   }
   console.log(words.join("\n"));
 });
-
-for (const { piece } of SCANS) {
-  test(`${piece} seen from every side its page describes`, async ({ browser }) => {
-    test.setTimeout(2 * MODEL_TIMEOUT_MS);
-    const { page } = await visit(browser, contextOptions(DESKTOP, "light"), `/scans/${piece}`);
-    const stage = page.locator("[data-stage]");
-    await expect(stage).toHaveAttribute("data-gl", "live", { timeout: MODEL_TIMEOUT_MS });
-    await stage.focus();
-    await page.keyboard.press("Home");
-    const turned = (side: string) => stage.screenshot({ path: test.info().outputPath(`turned-${piece}-${side}.png`) });
-    for (const side of ["left", "back"]) {
-      for (let turn = 0; turn < QUARTER_TURN; turn += 1) await page.keyboard.press("ArrowRight");
-      await turned(side);
-    }
-    if (!pieceReading(piece).parts.some((part) => part.side === "above")) return;
-    await page.keyboard.press("Home");
-    for (let turn = 0; turn < LOOK_DOWN; turn += 1) await page.keyboard.press("ArrowUp");
-    await turned("above");
-  });
-}
 
 test("a desktop piece page carries a code of its own address for a phone", async ({ browser }) => {
   const { page } = await visit(browser, contextOptions(DESKTOP, "dark"), "/scans/sunset-shores");

@@ -15,10 +15,8 @@ pytestmark = pytest.mark.skipif(
 )
 
 GATE = REPO / ".github" / "actions" / "build-web-app" / "api_ready.sh"
-ACTION = REPO / ".github" / "actions" / "build-web-app" / "action.yml"
 AWAIT = REPO / ".github" / "actions" / "await-build" / "action.yml"
 HAND_OFF = "Hand the web build to Deploy backend"
-WORKFLOWS = REPO / ".github" / "workflows"
 
 
 @pytest.fixture
@@ -68,19 +66,6 @@ def test_an_api_that_names_no_release_or_does_not_answer_holds_the_build(history
         assert "::warning::" in said
 
 
-def test_every_web_build_goes_through_the_gate_first() -> None:
-    action = ACTION.read_text(encoding="utf-8")
-    assert action.index('run: bash "$GITHUB_ACTION_PATH/api_ready.sh"') < action.index(
-        "VERCEL_DEPLOY_HOOK_URL"
-    )
-    assert "      if: steps.ready.outputs.api == 'live'\n" in action
-    calls = "uses: ./.github/actions/build-web-app\n        with:\n          api-base-url: ${{ vars.API_BASE_URL }}\n"
-    for workflow in ("deploy-web.yml", "deploy-backend.yml"):
-        text = (WORKFLOWS / workflow).read_text(encoding="utf-8")
-        assert text.count(calls) == 1, workflow
-        assert "VERCEL_DEPLOY_HOOK_URL" not in text, workflow
-
-
 def built_by(steps: list[tuple[str, str | None]]) -> str:
     program = re.search(r"--jq '([^']+)'", AWAIT.read_text(encoding="utf-8"))
     assert program is not None
@@ -97,13 +82,3 @@ def test_a_deploy_that_leaves_the_build_to_deploy_backend_reads_as_no_build() ->
     assert built_by([(build, "success"), (HAND_OFF, "skipped")]) == "success"
     assert built_by([(build, "failure"), (HAND_OFF, "skipped")]) == "failure"
     assert built_by([("Assume the deploy role", "success")]) == "none"
-
-
-def test_both_deploys_name_the_hand_off_when_the_gate_waits() -> None:
-    assert "    value: ${{ steps.ready.outputs.api }}\n" in ACTION.read_text(encoding="utf-8")
-    for workflow in ("deploy-web.yml", "deploy-backend.yml"):
-        text = (WORKFLOWS / workflow).read_text(encoding="utf-8")
-        assert "        id: build\n        uses: ./.github/actions/build-web-app\n" in text, workflow
-        assert f"      - name: {HAND_OFF}\n        if: steps.build.outputs.api == 'waiting'\n" in text, (
-            workflow
-        )

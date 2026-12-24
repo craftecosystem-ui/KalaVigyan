@@ -4,8 +4,7 @@ import { join } from "node:path";
 
 import { expect, test, type Locator, type Page } from "@playwright/test";
 
-import { STEP_SECONDS } from "@/lib/reactionPlayer";
-import { POINT_GAP_PERCENT, pointPositions, spreadPositions, TIMELINE_STEP_MS } from "@/lib/timelinePlay";
+import { pointPositions, spreadPositions } from "@/lib/timelinePlay";
 import { stopLabel, timelineEntries, timelineStops } from "@/lib/timelineView";
 
 import { FRONTEND } from "./moduleGraph";
@@ -58,11 +57,6 @@ async function held(page: Page, read: () => Promise<string | null>): Promise<boo
 const reaction = (page: Page) => page.locator('figure[data-figure="reaction"]');
 const timeline = (page: Page) => page.locator('figure[data-figure="timeline"]');
 const molecule = (page: Page) => page.locator('figure[data-figure="molecule"]');
-
-test("the view plays on the web players' beats", () => {
-  expect(VIEW).toContain(`reaction: ${STEP_SECONDS * 1000}`);
-  expect(VIEW).toContain(`timeline: ${TIMELINE_STEP_MS}`);
-});
 
 test("an answer's reaction player plays once in view from its first step, loops, and has one Pause", async ({ page }) => {
   await shown(page, "allowed");
@@ -160,7 +154,6 @@ test("the timeline has no slider: it rests on its last year, a point pressed jum
 });
 
 test("the timeline's points are placed by year as on the web, not evenly, and each is labelled as the web writes its span", async ({ page }) => {
-  expect(VIEW).toContain(`POINT_GAP_PERCENT = ${POINT_GAP_PERCENT}`);
   await shown(page, "allowed");
   const points = timeline(page).locator(".kv-track button");
   const years = await points.evaluateAll((nodes) => nodes.map((node) => Number(node.getAttribute("data-year"))));

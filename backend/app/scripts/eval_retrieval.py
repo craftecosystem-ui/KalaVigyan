@@ -20,7 +20,6 @@ from app.providers.router import Principal
 from app.research.crafts import CraftQuery
 from app.research.structured import StructuredModel
 from app.retrieval.craft_cases import CaseOutcome, CraftCase, case_report, craft_cases_file, outcome_of
-from app.retrieval.deadline import Deadline
 from app.retrieval.eval_floors import eval_floors
 from app.retrieval.eval_runs import EVAL_CONCURRENCY, EvalTools, QuestionSets, release_run, weekly_run
 from app.retrieval.evaluation import GoldenQuestion
@@ -107,7 +106,7 @@ async def release(seconds: float) -> tuple[dict[str, Any], int]:
             eval_tools(),
             QuestionSets(golden_questions(), generated_set()),
             floors=eval_floors(),
-            deadline=Deadline.after(seconds),
+            seconds=seconds,
         )
     spent = (await spent_since(searches, started)).quantize(SPEND_PLACES)
     kept = await keep_run(release_check_record(check, run_times(started), spent_usd=spent))

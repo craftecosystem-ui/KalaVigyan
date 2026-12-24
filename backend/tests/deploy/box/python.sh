@@ -22,6 +22,6 @@ fi
 if [ "$module" = "$(cat "$BOX/slow-step" 2>/dev/null || true)" ]; then
   exec "$REAL_SLEEP" 20 </dev/null >/dev/null 2>&1
 fi
-echo '{"ok": true}'
+if [ -f "$BOX/report-$module" ]; then cat "$BOX/report-$module"; else echo '{"ok": true}'; fi
 if [ "$module" = app.scripts.eval_retrieval ]; then exit "$(cat "$BOX/check-exit" 2>/dev/null || echo 0)"; fi
 exit 0

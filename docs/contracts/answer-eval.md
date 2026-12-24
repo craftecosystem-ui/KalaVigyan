@@ -151,7 +151,7 @@ run passes, left as it is after a partial run.
 | The rubric, the judge's share and the report | `backend/tests/research/test_coverage_eval.py` |
 | The judge reads each block's sentences once | `backend/tests/research/test_shown_sentences.py` |
 | The run, its spend cap and the consulted fields | `backend/tests/answering/test_answer_eval.py` and `backend/tests/db/test_tagged_spend_db.py` (the settled spend) |
-| The answer floors and when they are compared | `backend/tests/answering/test_answer_floors.py` and `backend/tests/retrieval/test_eval_workflows.py` |
+| The answer floors and when they are compared | `backend/tests/answering/test_answer_floors.py` |
 | The questions | `backend/app/data/eval/answer_questions.json`, read by the script as it runs |
 
 Re-read it when a seat's fields, a depth's seat limit, a rubric part, the spend cap or a floor changes.

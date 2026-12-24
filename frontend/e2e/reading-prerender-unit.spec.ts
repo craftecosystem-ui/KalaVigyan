@@ -48,7 +48,6 @@ test("the rest of each prerendered craft with an authored shell is prerendered a
   const plain = { subjectSlug: "Bastar-Dhokra", version: 12, shell: null } as MonographDocument;
   expect(shellParams([shelled, plain, null])).toEqual([{ slug: "Kutch-Ajrakh", version: `v3-${documentDigest(shelled)}` }]);
   expect(documentDigest(shelled)).toMatch(/^[0-9a-f]{8}$/);
-  expect(readFileSync(join(ROUTES, "crafts", "[slug]", "shell", "[version]", "route.ts"), "utf8")).toContain("return prerenderedShells();");
 });
 
 test("a monograph the server does not hold is absent, and any other failed read fails the render so no wrong page or 404 is kept", () => {
@@ -56,7 +55,6 @@ test("a monograph the server does not hold is absent, and any other failed read 
   expect(documentOrAbsent({ ok: false, failure: "refused", status: 404 })).toBeNull();
   expect(() => documentOrAbsent({ ok: false, failure: "timeout", status: null })).toThrow(`${DOCUMENT_UNAVAILABLE}: timeout`);
   expect(() => documentOrAbsent({ ok: false, failure: "failed", status: 503 })).toThrow(DOCUMENT_UNAVAILABLE);
-  expect(route("categories", "[slug]")).toContain("requiredCraftCatalogue()");
 });
 
 async function withApiAnswering<T>(status: number | "timeout", run: () => Promise<T>, revalidates: number[] = []): Promise<T> {

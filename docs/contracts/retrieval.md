@@ -650,24 +650,29 @@ the 22 seed-keyed ones) and holds recall at 5 of at least 0.9 and a mean recipro
 `infra/deploy/blue_green.sh` runs `check_retrieval` after the seeds, the curated import, the craft
 sync and the embedding steps, and before traffic moves (the page rebuild follows the switch,
 `docs/contracts/infra.md`, Stored pages):
-`python -m app.scripts.eval_retrieval --release --seconds $CHECK_SECONDS` (180) from the new
+`python -m app.scripts.eval_retrieval --release --seconds $CHECK_SECONDS` (330) from the new
 colour's tree inside `timeout` of that plus `EMBED_GRACE` (60), against the same database, with the
-embedding and rerank routes only (no answer is composed and no judge is asked). It scores the
+embedding and rerank routes only (no answer is composed and no judge is asked). It first reads
+which expected claims are visible and embeds every question of both sets, and only then starts its
+clock, so `CHECK_SECONDS` is the time for asking the questions; it ends as soon as both sets are
+asked, so the 330 is a ceiling, not a wait. It scores the
 hand-written questions (`handWritten`) and a fixed, stratified sample of the generated English ones
 as their own set, `releaseSample` (`release_check.release_sample`: two per craft, the first by the
 SHA-256 of `"<seed>:<key>"`, crafts in the order of `"<seed>:craft:<slug>"`, so that with the
 hand-written set there are at most `RELEASE_SAMPLE_MAX` (400) questions; 41 from 29 crafts on
 2026-11-22), in both orders, and compares each set and order with its floors. The sample holds only
 paraphrased English questions, which the fused order finds worst, so it has floors of its own and
-the weekly run's `generated` floors never apply to it. It prints `{ok, verdict, complete,
-warnings[], error, sets{name: {reranked: {questions, recallAt5, meanReciprocalRank, recallAt20,
-skipped, fellBackToFused[]}, fused: {...}}}, floors[]}` and exits:
+the weekly run's `generated` floors never apply to it. Each set's floors are compared once every
+question of that set was asked, whether or not the clock ran out on a later set. It prints `{ok,
+verdict, complete, warnings[], error, sets{name: {reranked: {questions, recallAt5,
+meanReciprocalRank, recallAt20, skipped, fellBackToFused[]}, fused: {...}}}, seconds{name},
+floors[]}` (`seconds` is how long each set took to ask, `floors` the compared ones) and exits:
 
 | Exit | Verdict | The release |
 |---|---|---|
 | 0 | `PASSED`: every question asked, reranked in both sets, every floor held | goes on |
-| 2 | `WARNED`: no generated set, the embedding route or another call failed, the time ran out before every question was asked (no floor is compared then), or a rerank failed and kept the fused order (`release_check.RERANK_FAILED`: that set's reranked floors are not compared) | goes on, with a warning |
-| 3 | `BELOW_FLOOR`: every question asked and a compared floor broken, a fused one included when a rerank failed | stops like a failed seed; nginx still proxies to the old colour |
+| 2 | `WARNED`: no generated set, the embedding route or another call failed, the time ran out before every question of a set was asked (that set's floors are not compared, and the warning names it), or a rerank failed and kept the fused order (`release_check.RERANK_FAILED`: that set's reranked floors are not compared), with every compared floor held | goes on, with a warning |
+| 3 | `BELOW_FLOOR`: a compared floor broken, in a set whose every question was asked, a fused one included when a rerank failed, even when a later set ran out of time | stops like a failed seed; nginx still proxies to the old colour |
 
 Any other exit (a crash, a time-out) is a warning and the release goes on.
 
@@ -705,7 +710,7 @@ route, so the misspelt and partial names that need the semantic step are scored 
 | Recall at 5 of at least 0.9 and a mean reciprocal rank of at least 0.7 | `backend/tests/db/test_measurement_db.py`; a change that lowers either fails |
 | The scorer, its depths, both orders, folded restatements, the fallback and its report | `backend/tests/retrieval/test_evaluation.py` |
 | The generated set, its schema, its writing and the script check | `backend/tests/retrieval/test_generated_set.py`, `test_question_writing.py`, `test_question_generation.py` and `backend/tests/db/test_measurement_db.py` |
-| Misses judged once, the floors per set and order, their migration and the workflows' issues | `backend/tests/retrieval/test_miss_judging.py`, `test_eval_floors.py`, `test_eval_workflows.py` and `backend/tests/db/test_measurement_db.py` |
+| Misses judged once, the floors per set and order and their migration | `backend/tests/retrieval/test_miss_judging.py`, `test_eval_floors.py` and `backend/tests/db/test_measurement_db.py` |
 | The release check, its warning on a failed rerank and its place in a release | `backend/tests/retrieval/test_release_check.py` and `backend/tests/db/test_measurement_db.py` |
 | The craft-matching cases and the lexical resolver's floor | `backend/tests/retrieval/test_craft_cases.py` and `backend/tests/db/test_craft_matching_db.py` |
 | Fusion, rarity weighting and the search words | `backend/tests/retrieval/test_fusion_and_text.py` and `test_search_words.py` |

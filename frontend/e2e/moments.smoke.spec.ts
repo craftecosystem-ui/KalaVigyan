@@ -7,7 +7,7 @@ import { REVALIDATE_ROUTE, REVALIDATE_SECRET_HEADER } from "../lib/server/revali
 
 import { headPreloads } from "./firstScreenFonts";
 import { SMOKE_REVALIDATE_SECRET } from "./momentFixtures";
-import { contextOptions, DESKTOP, SCHEMES, SMALL_PHONE, TABLET, type Scheme, type Width } from "./production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, TABLET, type Scheme, type Width } from "./production/matrix";
 import { smokeApiAddress } from "./smokeApi";
 
 const SLUGS = MOMENTS.map((moment) => moment.slug);
@@ -17,9 +17,9 @@ const CARD = "specimen-label";
 const WIDTHS: readonly Width[] = [SMALL_PHONE, DESKTOP];
 const LANDSCAPE_TABLET: Width = { key: "landscape-tablet", label: "Tablet 1194", device: "Desktop Chrome", viewport: { width: 1194, height: 834 } };
 const LANDSCAPE_PHONE: Width = { key: "landscape-phone", label: "Phone 844", device: "Desktop Chrome", viewport: { width: 844, height: 390 } };
-const VIEWS: readonly (readonly [Width, Scheme])[] = [...WIDTHS.flatMap((width) => SCHEMES.map((scheme) => [width, scheme] as const)), [TABLET, "light"], [LANDSCAPE_TABLET, "light"], [LANDSCAPE_PHONE, "light"]];
+const VIEWS: readonly Width[] = [...WIDTHS, TABLET, LANDSCAPE_TABLET, LANDSCAPE_PHONE];
 
-test.describe.configure({ mode: "default", timeout: 180_000 });
+test.describe.configure({ timeout: 180_000 });
 
 test.beforeEach(async ({ request }, testInfo) => {
   test.skip(testInfo.project.name !== "desktop" || smokeApiAddress() === null, "runs once, against the local build with its API at a local address");
@@ -97,13 +97,13 @@ test("each film plays once on its own, without sound, and rests on its last step
   }
 });
 
-for (const [width, scheme] of VIEWS) {
-  test(`pictures of every film moment at ${width.viewport.width} in ${scheme}`, async ({ browser }, testInfo) => {
-    const page = await opened(browser, width, scheme);
+for (const width of VIEWS) {
+  test(`pictures of every film moment at ${width.viewport.width}`, async ({ browser }, testInfo) => {
+    const page = await opened(browser, width, "light");
     for (const { slug, steps } of FILMS) {
       await openMoment(page, slug);
       await expect(reel(page)).toHaveAttribute("data-uncovered", "");
-      const name = `${slug}-${width.viewport.width}-${scheme}`;
+      const name = `${slug}-${width.viewport.width}`;
       const moments = { start: 0.4, middle: steps[1].still, end: steps[2].still };
       for (const [part, at] of Object.entries(moments)) {
         await hold(page, at);
@@ -122,24 +122,22 @@ for (const [width, scheme] of VIEWS) {
 }
 
 for (const width of WIDTHS) {
-  for (const scheme of SCHEMES) {
-    test(`pictures of the vat moment at ${width.viewport.width} in ${scheme}`, async ({ browser }, testInfo) => {
-      const page = await opened(browser, width, scheme, { reducedMotion: "reduce" });
-      await expect(async () => {
-        await page.goto(momentHref("Kutch-Ajrakh"));
-        await expect(hero(page)).toHaveAttribute("data-vat-phase", "rest", { timeout: 3_000 });
-      }).toPass();
-      await photographed(page);
-      const play = hero(page).getByRole("button", { name: "Play again" });
-      for (const phase of ["in", "lifted", "air", "rest"]) {
-        await play.click();
-        await expect(hero(page)).toHaveAttribute("data-vat-phase", phase);
-        await page.evaluate(() => window.scrollTo(0, 0));
-        await keep(page, testInfo, `Kutch-Ajrakh-${width.viewport.width}-${scheme}-${phase}`);
-      }
-      await page.context().close();
-    });
-  }
+  test(`pictures of the vat moment at ${width.viewport.width}`, async ({ browser }, testInfo) => {
+    const page = await opened(browser, width, "light", { reducedMotion: "reduce" });
+    await expect(async () => {
+      await page.goto(momentHref("Kutch-Ajrakh"));
+      await expect(hero(page)).toHaveAttribute("data-vat-phase", "rest", { timeout: 3_000 });
+    }).toPass();
+    await photographed(page);
+    const play = hero(page).getByRole("button", { name: "Play again" });
+    for (const phase of ["in", "lifted", "air", "rest"]) {
+      await play.click();
+      await expect(hero(page)).toHaveAttribute("data-vat-phase", phase);
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await keep(page, testInfo, `Kutch-Ajrakh-${width.viewport.width}-${phase}`);
+    }
+    await page.context().close();
+  });
 
   test(`pictures at rest under reduced motion and with no script at ${width.viewport.width}`, async ({ browser }, testInfo) => {
     const still = await opened(browser, width, "light", { reducedMotion: "reduce" });

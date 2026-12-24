@@ -16,7 +16,6 @@ pytestmark = pytest.mark.skipif(
 
 ORDER = REPO / ".github" / "scripts" / "release_order.sh"
 REWRITTEN = REPO / ".github" / "scripts" / "rewritten-commits.txt"
-WORKFLOWS = REPO / ".github" / "workflows"
 NOT_HELD = "d" * 40
 ALSO_NOT_HELD = "e" * 40
 ROLLBACK = "sudo kv-blue-green rollback <release>"
@@ -175,32 +174,3 @@ def test_the_committed_map_pairs_full_ids_and_names_each_old_id_once() -> None:
     assert not set(befores) & {after for _, after in rows}
     served_at_the_rewrite = "4de0bd3c6704b2d323ad0032ef067776bacf9404"
     assert dict(rows)[served_at_the_rewrite] == "fde932a74c6ba6246b355d54232c69a517930211"
-
-
-def workflow_steps(name: str) -> list[str]:
-    text = (WORKFLOWS / name).read_text(encoding="utf-8")
-    return re.findall(r"^      - name: (.+)$", text, re.MULTILINE)
-
-
-def test_deploy_backend_refuses_an_older_commit_before_it_changes_anything() -> None:
-    text = (WORKFLOWS / "deploy-backend.yml").read_text(encoding="utf-8")
-    checkout = text.split("      - name: Check out the commit to deploy\n", 1)[1].split("\n\n", 1)[0]
-    assert "          fetch-depth: 0" in checkout.splitlines()
-    names = workflow_steps("deploy-backend.yml")
-    guard = names.index("Refuse a commit older than the release production serves")
-    assert names.index("Name the release") < guard < names.index("Assume the deploy role")
-    assert '        run: bash .github/scripts/release_order.sh descends "$SHA"\n' in text
-
-
-def test_backend_checks_reads_the_migrated_database_under_every_release_before() -> None:
-    text = (WORKFLOWS / "backend-checks.yml").read_text(encoding="utf-8")
-    step = text.split("      - name: The releases before read and write the migrated database\n", 1)[1]
-    assert "          API_BASE_URL: ${{ vars.API_BASE_URL }}\n" in step
-    assert 'releases="$(bash ../.github/scripts/release_order.sh before "$BASE_REF")"' in step
-    assert 'PREVIOUS_RELEASE_BACKEND="$RUNNER_TEMP/release-$release/backend"' in step
-
-
-def test_the_web_build_reads_the_release_production_serves_through_the_release_order() -> None:
-    gate = (REPO / ".github" / "actions" / "build-web-app" / "api_ready.sh").read_text(encoding="utf-8")
-    assert 'live="$(bash "$ORDER" live)"' in gate
-    assert "/health" not in gate

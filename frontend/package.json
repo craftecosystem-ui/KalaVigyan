@@ -13,7 +13,8 @@
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test",
     "test:unit": "playwright test --project=unit",
-    "test:smoke": "playwright test --project=desktop --project=phone"
+    "test:smoke": "playwright test --project=desktop --project=phone",
+    "test:smoke:alone": "playwright test --project=alone"
   },
   "dependencies": {
     "@elevenlabs/client": "1.44.0",

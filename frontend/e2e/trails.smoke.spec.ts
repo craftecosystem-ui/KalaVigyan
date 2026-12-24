@@ -3,13 +3,12 @@ import { expect, test, type Browser, type BrowserContextOptions, type Page } fro
 import { TRAILS, type Trail } from "../lib/trails";
 import { trailHref } from "../lib/trailsView";
 
-import { contextOptions, DESKTOP, SCHEMES, SMALL_PHONE, type Scheme, type Width } from "./production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, type Width } from "./production/matrix";
 import { smokeApiAddress } from "./smokeApi";
 
 const SMOKE_PROJECT = "desktop";
 const PICTURE_TIMEOUT_MS = 20_000;
 const WALKED = TRAILS[0];
-const DARK = TRAILS.filter((trail) => trail.kind === "local" || trail.slug === "printing-and-the-rains");
 const WIDTHS: readonly Width[] = [SMALL_PHONE, DESKTOP];
 const SETTLE_MS = 1_200;
 const PHONE_LIMIT_KB = 3_600;
@@ -17,8 +16,6 @@ const PHONE_LIMIT_KB = 3_600;
 test.beforeAll(() => {
   test.skip(test.info().project.name !== SMOKE_PROJECT || smokeApiAddress() === null, "runs once, against the local build with its API at a local address");
 });
-
-test.describe.configure({ mode: "default" });
 
 async function picturesDrawn(page: Page): Promise<void> {
   for (const image of await page.locator("main img").all()) {
@@ -80,11 +77,11 @@ async function toStop(page: Page, index: number): Promise<void> {
   await page.waitForTimeout(SETTLE_MS);
 }
 
-async function walked(browser: Browser, width: Width, scheme: Scheme, trail: Trail): Promise<void> {
-  const { page, errors } = await visit(browser, contextOptions(width, scheme), trailHref(trail.slug));
+async function walked(browser: Browser, width: Width, trail: Trail): Promise<void> {
+  const { page, errors } = await visit(browser, contextOptions(width, "light"), trailHref(trail.slug));
   await expect(page.getByTestId("trail-map").first().locator('path[stroke="var(--map-coast)"]').first()).toBeAttached();
   await picturesDrawn(page);
-  const name = `trail-${trail.slug}-${width.key}-${scheme}`;
+  const name = `trail-${trail.slug}-${width.key}`;
   await page.waitForTimeout(SETTLE_MS);
   await noSidewaysScroll(page);
   await labelsClear(page, `${name} top`);
@@ -119,22 +116,18 @@ async function walked(browser: Browser, width: Width, scheme: Scheme, trail: Tra
 }
 
 for (const width of WIDTHS) {
-  for (const scheme of SCHEMES) {
-    for (const trail of scheme === "light" || width.key === SMALL_PHONE.key ? TRAILS : DARK) {
-      test(`${trail.slug}, stop by stop, at ${width.key} in ${scheme}`, async ({ browser }) => walked(browser, width, scheme, trail));
-    }
-
-    for (const [name, path] of [["index", "/trails"], ...DARK.map((trail) => [trail.slug, trailHref(trail.slug)])]) {
-      test(`${name}, still, at ${width.key} in ${scheme}`, async ({ browser }) => {
-        const { page, errors } = await visit(browser, { ...contextOptions(width, scheme), reducedMotion: "reduce" }, path);
-        await picturesDrawn(page);
-        await noSidewaysScroll(page);
-        await parts(page, `trails-${name}-${width.key}-${scheme}`);
-        expect.soft(errors, "errors the page threw").toEqual([]);
-        await page.context().close();
-      });
-    }
+  for (const trail of TRAILS) {
+    test(`${trail.slug}, stop by stop, at ${width.key}`, async ({ browser }) => walked(browser, width, trail));
   }
+
+  test(`the index, still, at ${width.key}`, async ({ browser }) => {
+    const { page, errors } = await visit(browser, { ...contextOptions(width, "light"), reducedMotion: "reduce" }, "/trails");
+    await picturesDrawn(page);
+    await noSidewaysScroll(page);
+    await parts(page, `trails-index-${width.key}`);
+    expect.soft(errors, "errors the page threw").toEqual([]);
+    await page.context().close();
+  });
 }
 
 for (const path of ["/trails", ...TRAILS.map((trail) => trailHref(trail.slug))]) {

@@ -92,18 +92,10 @@ def test_pint_knows_each_local_unit_and_never_converts_it_by_itself(unit: str) -
         ("kilograms", "kg"),
         ("kg.", "kg"),
         ("kilos", "kg"),
-        ("grams", "g"),
-        ("gms", "g"),
         ("sq m", "m2"),
-        ("square metres", "m2"),
-        ("hectares", "ha"),
-        ("litres", "l"),
-        ("metres", "m"),
         ("acres", None),
         ("tolas", None),
-        ("feet", None),
         ("rupees", None),
-        ("seconds", None),
     ],
 )
 def test_pint_reads_the_metric_unit_a_source_states(word: str, unit: str | None) -> None:

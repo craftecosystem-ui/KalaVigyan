@@ -1,6 +1,3 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -16,18 +13,9 @@ const ROLES = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><re
 const PAINTED = (hex: string) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="9" height="9" fill="${hex}"/></svg>`;
 const THEMES = { light: PAINTED("#1C1815"), dark: PAINTED("#ECEAE3"), hcLight: PAINTED("#000000"), hcDark: PAINTED("#FFFFFF") };
 const HEAD = { title: "u0001", caption: null };
-const TOKENS_CSS = readFileSync(join(__dirname, "..", "app", "tokens.css"), "utf8");
-const THEMES_CSS = readFileSync(join(__dirname, "..", "components", "monograph", "kinds", "general", "themes.css"), "utf8");
-const ROOT_RULE = /^\s*(:root[^{]*?)\s*\{/gm;
-const MEDIA_RULE = /^@media ([^{]+?)\s*\{/gm;
 
 function drawn(spec: Record<string, unknown>): string {
   return renderToStaticMarkup(createElement(DrawingView, { component: COMPONENT, spec, unitRefs: [], renderUnit: (ref: string) => `[${ref}]`, renderComponent: () => null }));
-}
-
-function themeSelectors(css: string): { roots: string[]; media: string[] } {
-  const before = css.split(/\.tscope-|\.kv-themed/)[0];
-  return { roots: [...before.matchAll(ROOT_RULE)].map((found) => found[1]).filter((rule) => !rule.includes("larger-text")), media: [...before.matchAll(MEDIA_RULE)].map((found) => found[1]) };
 }
 
 test("a drawing served in four themes draws one image per theme for the page to choose by its own theme", () => {
@@ -57,13 +45,6 @@ test("a contributed drawing given as a picture is drawn once per theme from the 
   expect(html.match(/alt="The core in its clay"/g)).toHaveLength(4);
   const plain = renderToStaticMarkup(createElement(SpecPicture, { picture: { ...picture, themed: undefined } }));
   expect(plain.match(/<img/g)).toHaveLength(1);
-});
-
-test("the variants follow the same theme selectors as the generated tokens", () => {
-  const tokens = themeSelectors(TOKENS_CSS);
-  const themes = themeSelectors(THEMES_CSS);
-  expect(themes.roots).toEqual(tokens.roots);
-  expect(themes.media).toEqual(tokens.media);
 });
 
 test("Cite this monograph finds its craft among the component's subjects", () => {

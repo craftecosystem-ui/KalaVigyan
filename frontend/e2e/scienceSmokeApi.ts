@@ -27,7 +27,7 @@ type Route = (query: URLSearchParams) => Answer;
 export function scienceRoutes(): [string, Route][] {
   const fixture = scienceFixture();
   const unreadable = SCIENCE_IDEAS.find((idea) => idea.slug === UNREADABLE_IDEA)?.lede;
-  let readable = false;
+  let readable = true;
   const facts: Route = (query) => {
     const asked = query.getAll("id");
     if (!readable && asked.includes(unreadable ?? "")) return { status: 500, body: JSON.stringify({ detail: "Unavailable" }) };

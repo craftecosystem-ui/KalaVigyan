@@ -45,14 +45,6 @@ test("a fragment is drawn as written inside a slot container React never re-rend
   );
 });
 
-test("a fragment on a page sits in its scope, its last frame holding the markup", () => {
-  const html = markup(createElement(ComponentSlot, { document: fixtureDocument(), label: PICTURE }));
-  expect(html).toBe(
-    `<div class="bx bx-pt my-12" data-component="${PICTURE}" data-component-kind="picture_plate" data-home="kind"><div class="screen"><div class="wrap kv-passage"><div class="spread">` +
-      '<div class="main" id="kv-slot-test-craft__design__cloth-photo"><figure class="plate" id="photo"><img src="/x.jpg" alt="A cloth"><figcaption><p class="credit">Photo: test</p></figcaption></figure></div></div></div></div></div>'
-  );
-});
-
 test("a fragment keeps the slot of the component placed inside it for its native view", () => {
   const html = markup(createElement(ComponentSlot, { document: fixtureDocument(), label: LIST }));
   expect(html).toContain(`<kv-slot component="${ASK}"></kv-slot>`);
@@ -63,31 +55,29 @@ test("the quiz's native view draws its first question from the spec with the pag
   const html = markup(createElement(ComponentSlot, { document: fixtureDocument(), label: QUIZ }));
   expect(html).toContain(`data-component="${QUIZ}" data-component-kind="quiz" data-home="kind"`);
   expect(html).not.toContain("data-kind=");
-  expect(html).toContain('<div class="bx bx-rm" data-native-view="">');
-  expect(html).toContain("<h3>Check yourself</h3>");
   expect(html).toContain("Question 1 of 1");
   expect(html).toContain("The cloth is printed twice before the");
   expect(html).toContain('aria-label="Source 1"');
   expect(html.match(/class="quiz-opt"/g)).toHaveLength(2);
 });
 
-test("a chapter draws its head in the spread: rail numeral, kicker, title, lede and margin notes", () => {
+test("a chapter draws its section under its label, its title and its list, with the sources of its passage in the margin", () => {
   const document = fixtureDocument();
   const html = markup(createElement(MonographChapter, { document, chapter: pagePlan(document).chapters[1], masthead: null }));
   expect(html.startsWith('<section class="kv-ch" id="made" data-ch="1" data-label="How it is made" aria-label="How it is made">')).toBe(true);
-  expect(html).toContain('<div class="spread railed sec-head"><div class="rail"><span class="numeral">1</span></div>');
-  expect(html).toContain('<p class="chapter-no in-main">1</p><p class="kicker sec-kicker">How it is made</p><h2 class="t-h2" id="made-h">Printed, then dyed</h2>');
+  expect(html).toMatch(/<h2[^>]*>Printed, then dyed<\/h2>/);
+  expect(html).toMatch(/<li[^>]*>Scour the cloth<\/li><li[^>]*>Print the resist<\/li>/);
   expect(html).toContain('<aside class="margin note" aria-label="Sources in this passage"><ul><li data-g="g1"><b>1</b><span>Test journal, 2023</span></li></ul></aside>');
-  const item = '<li class="border-b border-rule py-3 font-reading text-body-sm text-ink-1">';
-  expect(html).toContain(`<div class="mt-4 mb-6"><ul class="kv-list border-t border-rule">${item}Scour the cloth</li>${item}Print the resist</li></ul></div>`);
 });
 
 test("the masthead names the subject once, with its kickers, cited lede, provenance and picture", () => {
   const document = fixtureDocument();
   const html = markup(createElement(MonographMasthead, { document, masthead: pagePlan(document).masthead }));
   expect(html.match(/<h1/g)).toHaveLength(1);
-  expect(html).toContain('<p class="kicker kv-open-k"><span>Monograph</span></p><h1 class="kv-q">Test Craft</h1>');
-  expect(html).toContain('<p class="kicker">The short answer</p><p class="t-lede ans-lede">');
+  expect(html).toMatch(/<h1[^>]*>Test Craft<\/h1>/);
+  expect(html).toContain("<span>Monograph</span>");
+  expect(html).toContain(">The short answer</p>");
+  expect(html).toContain("Test cloth is printed with a resist and dyed in ");
   expect(html).toContain('<span class="kv-prov-n">Drawn from 2 sources</span>');
   expect(html).toContain('aria-label="Reliability of the 2 sources: 1 graded A, 1 graded B"');
   expect(html).toContain('id="kv-slot-test-craft__design__cloth-photo"');

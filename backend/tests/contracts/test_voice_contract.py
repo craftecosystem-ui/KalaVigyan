@@ -1,12 +1,10 @@
 import copy
 import json
-import re
 from typing import Any
 
 import pytest
 from pydantic import TypeAdapter, ValidationError
 
-from app.api.router import api_router
 from app.core.errors import InvalidInput
 from app.schemas.voice import (
     MAX_SPOKEN_WORDS,
@@ -25,7 +23,6 @@ from app.schemas.voice import (
 )
 from app.schemas.voice_llm import (
     DONE_FRAME,
-    VOICE_LLM_PATH,
     LlmChatRequest,
     LlmChoice,
     LlmChunk,
@@ -35,7 +32,7 @@ from app.schemas.voice_llm import (
     llm_frame,
 )
 
-from .golden import REPO, golden_json, golden_text, reproduces
+from .golden import golden_json, golden_text, reproduces
 
 CHUNK = "chatcmpl-bd260d5539e85cbf9e4d8dbe58ea75df"
 
@@ -211,13 +208,3 @@ def test_a_voice_language_is_an_answer_language_with_its_script_and_direction() 
         ("ta", "ltr"),
         ("ur", "rtl"),
     ]
-
-
-def test_the_custom_llm_path_is_routed_from_cloudfront_to_the_api() -> None:
-    assert VOICE_LLM_PATH.startswith(api_router.prefix + "/")
-    cloudfront = (REPO / "infra" / "terraform" / "cloudfront.tf").read_text(encoding="utf-8")
-    assert "default_cache_behavior" in cloudfront and "ordered_cache_behavior" not in cloudfront
-    assert '"POST"' in cloudfront
-    nginx = (REPO / "infra" / "terraform" / "user_data.sh").read_text(encoding="utf-8")
-    assert re.search(r"location / \{\s+proxy_pass http://127\.0\.0\.1:8000;", nginx)
-    assert "proxy_buffering off;" in nginx

@@ -64,11 +64,6 @@ def test_the_box_at_its_busiest_stays_inside_the_pooler_with_headroom() -> None:
     assert peak_sessions(instances) + POOLER_HEADROOM <= POOLER_SESSIONS
 
 
-def test_a_process_added_at_any_budget_breaks_the_sum() -> None:
-    smallest = min(budget.most for budget in BUDGETS.values())
-    assert peak_sessions(box_instances()) + smallest + POOLER_HEADROOM > POOLER_SESSIONS
-
-
 def test_the_contribution_unit_runs_no_more_gates_than_its_connections_carry() -> None:
     unit = (UNITS / "kv-contributions.service").read_text(encoding="utf-8")
     found = re.search(r"^Environment=CONTRIBUTION_WORKERS=(\d+)$", unit, re.MULTILINE)

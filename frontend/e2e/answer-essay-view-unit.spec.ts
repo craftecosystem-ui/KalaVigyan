@@ -2,25 +2,21 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
-import { createElement, type ComponentProps } from "react";
+import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import { ExplainerView } from "@/components/answer/ExplainerView";
-import { LadderStageCard } from "@/components/answer/LadderStageCard";
-import { AnswerFigure, NumberedFigures } from "@/components/answer/place/AnswerFigure";
 import { AuthProvider } from "@/components/AuthProvider";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { ENGLISH, type AnswerLanguage } from "@/lib/answerLanguages";
 import type { ExplainerSentence } from "@/lib/explainerBlockBase";
-import { explainerShape, ledeBlockShape, type Explainer, type LadderStage } from "@/lib/explainerContract";
+import { explainerShape, type Explainer } from "@/lib/explainerContract";
 import type { ExplainerState } from "@/lib/explainerState";
 import { explainerStateOf } from "@/lib/explainerVersions";
 import type { UnderstoodPart } from "@/lib/explainerView";
 import { parseShape } from "@/lib/shape";
 
-import { attribute, shownText, withReading } from "./explainerRender";
-
-type FigureProps = ComponentProps<typeof AnswerFigure>;
+import { attribute, shownText } from "./explainerRender";
 
 const URDU: AnswerLanguage = { code: "ur", label: "Urdu", autonym: "اردو", script: "Arab", direction: "rtl" };
 const RETIRED_LOOK = /purple|field-button|class="panel|eyebrow|font-display|text-ink-900|bg-card|text-white/;
@@ -83,37 +79,4 @@ test("an answer in Urdu mirrors its article and sets its prose in Nastaliq", () 
   expect(html).toMatch(/<article lang="ur" dir="rtl"/);
   expect(html).toMatch(/<p lang="ur" dir="rtl" data-script="Aran" class="[^"]*leading-\[2\.2\]/);
   expect(drawn(saved(document))).not.toMatch(/<article[^>]*dir="rtl"/);
-});
-
-test("a reached stage takes the ink leading rule and its number an ink tile, never an indigo fill", () => {
-  const stage: LadderStage = { stageId: "st1", ordinal: 3, name: "Dyeing in indigo", stageType: "DYE", level: "VERIFIED", sentences: [], materials: [], conditions: [], reactionIds: [] };
-  const craft = { slug: "Kutch-Ajrakh", name: "Kutch Ajrakh", path: "/crafts/Kutch-Ajrakh" };
-  const reached = withReading(createElement(LadderStageCard, { stage, craft, reached: true }));
-  const resting = withReading(createElement(LadderStageCard, { stage, craft, reached: false }));
-  expect(reached).toContain("border-s-ink-1");
-  expect(reached).toContain("bg-ink-1 text-ground");
-  expect(resting).toContain("border-s-transparent");
-  expect(`${reached}${resting}`).not.toMatch(/bg-indigo|purple/);
-});
-
-test("the essay numbers its figures through one counter that starts after the signature figure, and nowhere else numbers them", () => {
-  const plain = drawn(saved());
-  expect(plain).toMatch(/<article[^>]*class="kv-essay min-w-0"/);
-  expect(plain).not.toMatch(/<article[^>]*data-signature/);
-  const lede = parseShape(ledeBlockShape, JSON.parse(readFileSync(join(__dirname, "..", "..", "shared", "explainer.signature-lede.golden.json"), "utf8")));
-  expect(lede.figure).not.toBeNull();
-  expect(drawn(saved({ ...explainer(), lede }))).toMatch(/<article[^>]*data-signature=""/);
-  const map = createElement("svg");
-  const numbered = renderToStaticMarkup(createElement(NumberedFigures.Provider, { value: true }, createElement(AnswerFigure, { texts: { kicker: "Rainfall", title: "Kachchh and Barmer" } } as FigureProps, map)));
-  expect(numbered).toContain('<p class="kv-fig-no mb-0"><span class="kv-fig-count" data-testid="figure-number"></span> · Rainfall</p>');
-  const untitled = renderToStaticMarkup(createElement(NumberedFigures.Provider, { value: true }, createElement(AnswerFigure, { texts: { title: "Kachchh and Barmer" } } as FigureProps, map)));
-  expect(untitled).toContain('<p class="kv-fig-no mb-0"><span class="kv-fig-count" data-testid="figure-number"></span></p>');
-  const elsewhere = renderToStaticMarkup(createElement(AnswerFigure, { texts: { title: "Kachchh and Barmer" } } as FigureProps, map));
-  expect(elsewhere).not.toContain("kv-fig-no");
-  const css = readFileSync(join(__dirname, "..", "app", "editorial-figure.css"), "utf8");
-  expect(css).toMatch(/\.kv-essay \{\s*counter-reset: kv-figure;/);
-  expect(css).toMatch(/\.kv-essay\[data-signature\] \{\s*counter-reset: kv-figure 1;/);
-  expect(css).toMatch(/\.kv-essay \.kv-fig-count \{\s*counter-increment: kv-figure;/);
-  expect(css).toMatch(/\.kv-essay \.kv-fig-count::before \{\s*content: "Fig\. ";/);
-  expect(css).toMatch(/\.kv-essay \.kv-fig-count::after \{\s*content: counter\(kv-figure\);/);
 });

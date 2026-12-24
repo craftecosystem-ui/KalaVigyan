@@ -17,7 +17,6 @@ import { ShapeError } from "@/lib/shape";
 import { parsePageRefreshState, SITE_REFRESH_PATH, type PageRefreshState, type RefreshJobView } from "@/lib/sitePagesContract";
 
 const SHARED = join(__dirname, "..", "..", "shared");
-const BUILD_CARD = join(__dirname, "..", "components", "admin", "SiteBuildCard.tsx");
 const NOW = new Date("2026-11-23T06:45:00Z");
 
 const golden = (): PageRefreshState => JSON.parse(readFileSync(join(SHARED, "site.refresh.golden.json"), "utf8")) as PageRefreshState;
@@ -96,10 +95,4 @@ test("every page may be refreshed only by the Master Admin, when nothing runs or
   expect(mayStartEvery({ ...master, nextAllowedAt: "2026-11-23T06:50:00Z" }, NOW)).toBe(false);
   expect(mayStartEvery({ ...master, everyAllowedAt: "2026-11-24T06:00:00Z" }, NOW)).toBe(false);
   expect(mayStartEvery(null, NOW)).toBe(false);
-});
-
-test("the site build card no longer says the night starts a build", () => {
-  const card = readFileSync(BUILD_CARD, "utf8");
-  expect(card).not.toContain("starts each night");
-  expect(card).toContain("The night starts no build; it refreshes only the pages that changed.");
 });
