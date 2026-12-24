@@ -13,6 +13,7 @@ Date: 2026-11-16. Status: accepted.
 | The figure check reads quantities, number words and element formulas | [decision 0146](0146-answers-recorded-and-bounded-on-the-box.md) |
 | Full text under NC or ND terms public, since KalaVigyan is non-commercial (amends item 4) | [decision 0258](0258-kalavigyan-is-non-commercial-so-nc-and-nd-terms-are-shown-on-its-pages-nc-never-leaves-them-and-nd-is-never-cropped.md) |
 | Every decision, by group | [README.md](README.md) |
+| A proposed fact's quote needs 25 characters at the gate; spans keep 20 | [decision 0307](0307-one-quote-floor-for-the-gate-and-the-dossier-checks-verify-holds-what-the-nightly-re-check-holds-and-a-dossier-marks-the-claims-a-review-retracted.md) |
 
 ## Context
 

@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
  "craftSlug": "Sanganeri-Hand-Block-Printing",
- "version": 1,
- "curatedAt": "2026-11-18T09:52:22+00:00",
+ "version": 2,
+ "curatedAt": "2026-12-24T18:15:00+00:00",
  "curator": "claude-code",
  "coverage": "FULL",
  "searched": [
@@ -366,7 +366,7 @@
    "id": "S18",
    "kind": "OTHER",
    "subKind": "NEWS",
-   "title": "Textile traditions",
+   "title": "660 Pramod Kumar K.G., Textile traditions",
    "authors": [
     "Pramod Kumar K.G."
    ],
@@ -434,6 +434,70 @@
    "access": "OPEN",
    "reliability": "B",
    "retrievedAt": "2026-11-18"
+  },
+  {
+   "id": "S23",
+   "kind": "WEB_PAGE",
+   "title": "Iron gall ink - Wikipedia",
+   "authors": [
+    "Authority control databases National Czech Republic"
+   ],
+   "publisher": "en.wikipedia.org",
+   "year": 2018,
+   "url": "https://en.wikipedia.org/wiki/Iron_gall_ink",
+   "language": "en",
+   "licence": "CC BY-SA 4.0",
+   "access": "OPEN",
+   "reliability": "C",
+   "retrievedAt": "2026-11-25"
+  },
+  {
+   "id": "S24",
+   "kind": "WEB_PAGE",
+   "title": "Indigo dye - Wikipedia",
+   "authors": [
+    "Authority control databases"
+   ],
+   "publisher": "en.wikipedia.org",
+   "year": 2025,
+   "url": "https://en.wikipedia.org/wiki/Indigo_dye",
+   "language": "en",
+   "licence": "CC BY-SA 4.0",
+   "access": "OPEN",
+   "reliability": "C",
+   "retrievedAt": "2026-11-25"
+  },
+  {
+   "id": "S25",
+   "kind": "WEB_PAGE",
+   "title": "| Preferred IUPAC name 1,2-Dihydroxyanthracene-9,10-dione | |",
+   "authors": [
+    "Authority control databases GND"
+   ],
+   "publisher": "en.wikipedia.org",
+   "year": 2025,
+   "url": "https://en.wikipedia.org/wiki/Alizarin",
+   "language": "en",
+   "licence": "CC BY-SA 4.0",
+   "access": "OPEN",
+   "reliability": "C",
+   "retrievedAt": "2026-11-25"
+  },
+  {
+   "id": "S26",
+   "kind": "WEB_PAGE",
+   "title": "Aluminium sulfate - Wikipedia",
+   "authors": [
+    "Authority control databases International GND National United States Israel Other Yale LUX"
+   ],
+   "publisher": "en.wikipedia.org",
+   "year": 2007,
+   "url": "https://en.wikipedia.org/wiki/Aluminium_sulfate",
+   "language": "en",
+   "licence": "CC BY-SA 4.0",
+   "access": "OPEN",
+   "reliability": "C",
+   "retrievedAt": "2026-11-25"
   }
  ],
  "claims": [
@@ -3134,8 +3198,8 @@
     },
     {
      "sourceId": "S07",
-     "locator": "lines 318-319",
-     "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) dis - agreed for usage of the GI tag as a marketing tool."
+     "locator": "line 281",
+     "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool."
     }
    ]
   },
@@ -3149,13 +3213,13 @@
    "quotes": [
     {
      "sourceId": "S07",
-     "locator": "lines 291-292",
-     "quote": "artisans of Sanganer (50%) had mixed opinions and only half of the re - spondents were aware of the presence of a GI."
+     "locator": "line 256",
+     "quote": "artisans of Sanganer (50%) had mixed opinions and only half of the respondents were aware of the presence of a GI."
     },
     {
      "sourceId": "S07",
-     "locator": "lines 318-319",
-     "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) dis - agreed for usage of the GI tag as a marketing tool."
+     "locator": "line 281",
+     "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool."
     },
     {
      "sourceId": "S07",
@@ -3398,6 +3462,726 @@
      "quote": "A typical Sanganeri printed cloth has yellow, green or blue background."
     }
    ]
+  },
+  {
+   "id": "C151",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P02"
+   },
+   "text": "The harda solution gives the fabric a creamish yellow colour.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 557-559",
+     "quote": "This is used to give creamish yellow colour to the fabric. It is made ofharda powder."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C152",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P06"
+   },
+   "text": "In the alizarin bath the two mordants give red with alum and black with ferrous.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 421-423",
+     "quote": "the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C153",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P09"
+   },
+   "text": "The first dip in the indigo tank gives a pale sky blue shade.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 468-470",
+     "quote": "so the first 'dip' gves a pale sky blue shade"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C154",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P10"
+   },
+   "text": "Yellow dye from turmeric and pomegranate rind is applied over indigo-dyed cloth to turn it green.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 473-475",
+     "quote": "For turning the fabric green it is taken for further process of yellow dyeing"
+    },
+    {
+     "sourceId": "S02",
+     "locator": "lines 479-480",
+     "quote": "the dye extracled out of haldi (turmerio) and naspat (pomegranate rinds)"
+    }
+   ]
+  },
+  {
+   "id": "C155",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P11"
+   },
+   "text": "After the alum dip the cloth is stored in the dark for 3 to 4 days so the yellow dye sets.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 491-492",
+     "quote": "stored in dark places for at least 3 to 4 days so that the yellow dye sets in"
+    }
+   ]
+  },
+  {
+   "id": "C156",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P03"
+   },
+   "text": "Syahi's iron joins harda's tannic acid as ferrous tannate, and atmospheric oxygen oxidises the iron from ferrous (Fe2+) to ferric (Fe3+), giving the darker ferric tannate black.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 393-395",
+     "quote": "The tannic acid of myrobalam (harda) forms black colour with ferous (syahee)"
+    },
+    {
+     "sourceId": "S23",
+     "locator": "paragraph 5",
+     "quote": "The darkening process of the ink is due to the oxidation of the iron ions from ferrous (Fe2+) to ferric (Fe3+) state by atmospheric oxygen."
+    },
+    {
+     "sourceId": "S23",
+     "locator": "paragraph 4",
+     "quote": "When exposed to air, it converts to a ferric tannate, which is a darker pigment."
+    },
+    {
+     "sourceId": "S23",
+     "locator": "paragraph 4",
+     "quote": "a water-soluble ferrous tannate complex is formed."
+    }
+   ]
+  },
+  {
+   "id": "C157",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P09"
+   },
+   "text": "When the cloth leaves the vat, white indigo combines with oxygen in the air and reverts to insoluble blue indigo, C16H10N2O2.",
+   "quotes": [
+    {
+     "sourceId": "S24",
+     "locator": "paragraph 62",
+     "quote": "The chemical formula of indigo is C16H10N2O2."
+    },
+    {
+     "sourceId": "S24",
+     "locator": "paragraph 52",
+     "quote": "When a submerged fabric is removed from the dyebath, the white indigo quickly combines with oxygen in the air and reverts to the insoluble, intensely colored indigo."
+    }
+   ]
+  },
+  {
+   "id": "C158",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P07"
+   },
+   "text": "In tapai, the alkali of cow dung and the heat of the sun's rays bleach the ground colour, which alizarin has over-dyed, white again.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 436-437",
+     "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again."
+    }
+   ]
+  },
+  {
+   "id": "C159",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P09"
+   },
+   "text": "In the indigo vat, kept alive with indigo, lime and jaggery, insoluble indigo, formula C16H10N2O2, is reduced to soluble leuco-indigo so it can dye the cloth.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 454-455",
+     "quote": "it is kept 'alive' by constant addition of iadigo lime and jaggery"
+    },
+    {
+     "sourceId": "S24",
+     "locator": "paragraph 62",
+     "quote": "The chemical formula of indigo is C16H10N2O2."
+    },
+    {
+     "sourceId": "S24",
+     "locator": "paragraph 52",
+     "quote": "To be dissolved, it must undergo a chemical change (reduction). Reduction converts indigo into \"white indigo\" (leuco-indigo)."
+    }
+   ]
+  },
+  {
+   "id": "C160",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P06"
+   },
+   "text": "In the alizarin bath, alizarin, formula C14H8O4, reacts with the alum mordant, aluminium sulphate of formula Al2(SO4)3, giving red where alum was printed.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 421-423",
+     "quote": "the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)."
+    },
+    {
+     "sourceId": "S25",
+     "locator": "paragraph 33",
+     "quote": "is an organic compound with formula C14H8O4 that has been used throughout history as a red dye"
+    },
+    {
+     "sourceId": "S26",
+     "locator": "paragraph 40",
+     "quote": "Aluminium sulfate is a salt with the formula Al2(SO4)3."
+    }
+   ]
+  },
+  {
+   "id": "C161",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P11"
+   },
+   "text": "The fugitive yellow from turmeric and pomegranate peel is made fast by post-mordanting with alum, and the yellow dye sets during storage in the dark.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 486-487",
+     "quote": "The dye extracted ftom turmeric and pomegranate peals is very fugitive and in order to make it fast, post mordanting is done witl alum (fitkari)."
+    },
+    {
+     "sourceId": "S02",
+     "locator": "lines 491-492",
+     "quote": "stored in dark places for at least 3 to 4 days so that the yellow dye sets in"
+    }
+   ]
+  },
+  {
+   "id": "C162",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P02"
+   },
+   "text": "The harda solution gives the fabric a creamish yellow colour.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 557-559",
+     "quote": "This is used to give creamish yellow colour to the fabric. It is made ofharda powder."
+    }
+   ]
+  },
+  {
+   "id": "C163",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P03"
+   },
+   "text": "The ferrous mordant, printed with the outline block, immediately shows a black impression.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 407-409",
+     "quote": "Uzually ferrous is printed with the outline block ('reAh'). As it immediately shows a black impressioq it is easy for anotler prhter to place the filler block ('dalla) with beggar"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C164",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P06"
+   },
+   "text": "In the alizarin bath the colours obtained with the two mordants are red with alum and black with ferrous.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 419-423",
+     "quote": "the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C165",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P09"
+   },
+   "text": "Because indigo has poor affinity for the fabric in water, the first dip gives a pale sky blue shade, and dipping is repeated for a darker blue.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 468-471",
+     "quote": "so the first 'dip' gves a pale sky blue shade. In order to get darker indigo blue"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C166",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P01"
+   },
+   "text": "Scouring boils the fabric with soap and de-sizing agents to remove starch, oil and dust.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 375-377",
+     "quote": "the fabric is boiled with soap and de-sizing agents"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C167",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P07"
+   },
+   "text": "Sun bleaching, locally tapai, is done to get the white background of the fabric.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "GI application, tapai",
+     "quote": "to get white background of the fa.bric. This is most typical paxt of production process of Sanganeri Hand Block Printing."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C168",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P10"
+   },
+   "text": "The yellow dyeing step, locally haldi naspal putai, uses dye extracted from turmeric and pomegranate rinds.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "line 368",
+     "quote": "Dyeing rith yellow dye locally called *Ilaldi Naspal Putai"
+    },
+    {
+     "sourceId": "S02",
+     "locator": "lines 477-480",
+     "quote": "the dye extracled out of haldi (turmerio) and naspat (pomegranate rinds) and rubs it gently all over the cloth to be dyed"
+    }
+   ]
+  },
+  {
+   "id": "C169",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P11"
+   },
+   "text": "Fitkari rangai is the post mordant or fixing of the yellow dye with alum.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "line 369",
+     "quote": "Post mord*nt or lixing of yellow dye locally called *Fitkari Rangai"
+    },
+    {
+     "sourceId": "S02",
+     "locator": "lines 486-489",
+     "quote": "is very fugitive and in order to make it fast, post mordanting is done witl alum (fitkari)"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C170",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P01"
+   },
+   "text": "The fabric is scoured because mill and handloom cloth holds starch, oil and dust, and removing them gives good and even penetration of colours.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 375-377",
+     "quote": "The fabric that comes from mills or handloom sector contains natural and added impurities such as starc\\ oil and dust' To g* good ard even penetration of colours, the fabric is boiled with soap and de-sizing agents"
+    }
+   ]
+  },
+  {
+   "id": "C171",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P03"
+   },
+   "text": "The ferrous mordant is usually printed with the outline block because it shows a black impression at once, so another printer can place the filler block with begar.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 407-409",
+     "quote": "As it immediately shows a black impressioq it is easy for anotler prhter to place the filler block ('dalla) with beggar"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C172",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P04"
+   },
+   "text": "The printed cloth is aged for at least three to four days so that the mordant paste penetrates into the fibre structure.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 412-414",
+     "quote": "The printed fabric is left for at least three-four days so that the print (mordant paste) penetrates into the fiber structure."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C173",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P05"
+   },
+   "text": "The printed cloth is washed in running water, in khulai, to remove excess mordant before dyeing.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "line 361",
+     "quote": "Iilashing or rernoval of excess mordant before dying localty called \"Khulai"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C174",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P06"
+   },
+   "text": "Alizarin is used because the dye reacts with two mordants at two different locations on the same print, giving two different shades.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 419-423",
+     "quote": "the dye reacts with two mordents at two diiTerent locations on the same print grvhg two different shades of colours"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C175",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P07"
+   },
+   "text": "The cloth is sun-bleached because alizarin often over-dyes the ground to an off-white or yellow tinge that makes the print look dull.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 431-433",
+     "quote": "giving an of-white or yellow tiage all over the fabric which makes the priat look dull. In order to make the ground look whitg again the fabric is sun-bleached."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C176",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P08"
+   },
+   "text": "Dabu is printed because it acts as a mechanical resist that prevents the penetration of dye on the areas it covers.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 441-444",
+     "quote": "acts as mechauical resist and prevents the p"
+    },
+    {
+     "sourceId": "S02",
+     "locator": "lines 441-444",
+     "quote": "during dyeing on areas covered with 'dhabu'. This technique is used only for creating patterns with indigo blue."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C177",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P09"
+   },
+   "text": "The cloth is dipped and oxidised again and again because indigo has poor affinity for the fabric in water, so the first dip gives only a pale sky blue.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 468-471",
+     "quote": "so the first 'dip' gves a pale sky blue shade. In order to get darker indigo blue"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C178",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P11"
+   },
+   "text": "The yellow is post mordanted with alum because the dye from turmeric and pomegranate peel is very fugitive.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 486-489",
+     "quote": "is very fugitive and in order to make it fast, post mordanting is done witl alum (fitkari)"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C179",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P12"
+   },
+   "text": "The final washing, dhulai, gets rid of all the excess dye and resist paste.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 370-371",
+     "quote": "Final yxshing locally called \"Dhulai\" to get rid of all the excess dye and resist paste."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C180",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P13"
+   },
+   "text": "Blocks are carved because Sanganeri printing stamps its designs with wooden hand blocks and no other device.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 585-586",
+     "quote": "Sanga.neri lland Block Printing is by using a Stamp or Wooden Block's and no other device."
+    }
+   ]
+  },
+  {
+   "id": "C181",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P10"
+   },
+   "text": "To turn the cloth green, the indigo-dyed fabric is printed with dabu to keep some blue areas and then taken to yellow dyeing.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 473-475",
+     "quote": "For turning the fabric green it is taken for further process of yellow dyeing but before this it is printed with dhabu to refain some blue areas."
+    }
+   ]
+  },
+  {
+   "id": "C182",
+   "discipline": "POLICY",
+   "subject": {
+    "type": "CRAFT"
+   },
+   "text": "The GI Registry lists Sanganeri Hand Block Printing as application 147 of Calico Printers Cooperative Society Ltd, filed 02-12-2008, journal 30, certificate 119 dated 19-03-2010.",
+   "quotes": [
+    {
+     "sourceId": "S01",
+     "locator": "paragraph 5",
+     "quote": "| Applicant Name | Calico Printers Cooperative Society Ltd |"
+    },
+    {
+     "sourceId": "S01",
+     "locator": "paragraph 2",
+     "quote": "| Application Number | 147 |"
+    },
+    {
+     "sourceId": "S01",
+     "locator": "paragraph 15",
+     "quote": "| Certificate Date | 19-03-2010 |"
+    },
+    {
+     "sourceId": "S01",
+     "locator": "paragraph 14",
+     "quote": "| Certificate Number | 119 |"
+    },
+    {
+     "sourceId": "S01",
+     "locator": "paragraph 7",
+     "quote": "| Date of Filing | 02-12-2008 |"
+    },
+    {
+     "sourceId": "S01",
+     "locator": "paragraph 12",
+     "quote": "| Journal Number | 30 | | Availability Date | 16-09-2009 |"
+    }
+   ]
+  },
+  {
+   "id": "C183",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P07"
+   },
+   "text": "In tapai, the alkali of cow dung and the heat of the sun's rays bleach the ground colour, which alizarin has over-dyed, white again.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 436-437",
+     "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C184",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P07"
+   },
+   "text": "The cloth is sun-bleached because alizarin often over-dyes the ground to an off-white or yellow tinge that makes the print look dull.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 431-433",
+     "quote": "giving an of-white or yellow tiage all over the fabric which makes the priat look dull. In order to make the ground look whitg again the fabric is sun-bleached."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C185",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P06"
+   },
+   "text": "In dyeing, the alizarin reacts with two mordants at different places on one print, giving red where alum was printed and black where ferrous was.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 419-423",
+     "quote": "the dye reacts with two mordents at two diiTerent locations on the same print grvhg two different shades of colours' Alizarin is used as the dye throughout Rajasthan. the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C186",
+   "discipline": "PROCESS",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P02"
+   },
+   "text": "The harda solution gives the fabric a creamish yellow colour.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 557-559",
+     "quote": "This is used to give creamish yellow colour to the fabric. It is made ofharda powder."
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C187",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "STAGE",
+    "ref": "P09"
+   },
+   "text": "Because indigo has poor affinity for the fabric in water, the first dip gives a pale sky blue shade, and dipping is repeated for a darker blue.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 468-471",
+     "quote": "so the first 'dip' gves a pale sky blue shade. In order to get darker indigo blue"
+    }
+   ],
+   "retracted": true
+  },
+  {
+   "id": "C188",
+   "discipline": "CHEMISTRY",
+   "subject": {
+    "type": "CRAFT"
+   },
+   "text": "In tapai, the alkali of cow dung and the heat of the sun's rays bleach the ground colour, which alizarin has over-dyed, white again.",
+   "quotes": [
+    {
+     "sourceId": "S02",
+     "locator": "lines 436-437",
+     "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again."
+    }
+   ],
+   "retracted": true
   }
  ],
  "places": [
@@ -3592,7 +4376,12 @@
    "claimIds": [
     "C033",
     "C034"
-   ]
+   ],
+   "after": {
+    "text": "Cloth with its starch, oil and dust removed.",
+    "claimId": "C033"
+   },
+   "whyClaimId": "C170"
   },
   {
    "id": "P02",
@@ -3617,7 +4406,14 @@
     "C035",
     "C036",
     "C058"
-   ]
+   ],
+   "after": {
+    "text": "Creamish yellow from harda",
+    "colours": [
+     "YELLOW"
+    ],
+    "claimId": "C162"
+   }
   },
   {
    "id": "P03",
@@ -3659,7 +4455,15 @@
     "C038",
     "C039",
     "C104"
-   ]
+   ],
+   "after": {
+    "text": "The ferrous mordant shows a black impression at once.",
+    "colours": [
+     "BLACK"
+    ],
+    "claimId": "C038"
+   },
+   "whyClaimId": "C038"
   },
   {
    "id": "P04",
@@ -3674,7 +4478,8 @@
    },
    "claimIds": [
     "C040"
-   ]
+   ],
+   "whyClaimId": "C040"
   },
   {
    "id": "P05",
@@ -3691,7 +4496,8 @@
    ],
    "claimIds": [
     "C041"
-   ]
+   ],
+   "whyClaimId": "C041"
   },
   {
    "id": "P06",
@@ -3719,7 +4525,16 @@
    "claimIds": [
     "C042",
     "C060"
-   ]
+   ],
+   "after": {
+    "text": "Red where alum was printed, black where ferrous was",
+    "colours": [
+     "RED",
+     "BLACK"
+    ],
+    "claimId": "C060"
+   },
+   "whyClaimId": "C060"
   },
   {
    "id": "P07",
@@ -3743,7 +4558,15 @@
     "C044",
     "C045",
     "C066"
-   ]
+   ],
+   "after": {
+    "text": "Ground bleached white again by the alkali of cow dung and the sun's heat.",
+    "colours": [
+     "WHITE"
+    ],
+    "claimId": "C158"
+   },
+   "whyClaimId": "C044"
   },
   {
    "id": "P08",
@@ -3773,7 +4596,8 @@
     "C047",
     "C048",
     "C095"
-   ]
+   ],
+   "whyClaimId": "C047"
   },
   {
    "id": "P09",
@@ -3802,7 +4626,15 @@
     "C051",
     "C063",
     "C064"
-   ]
+   ],
+   "after": {
+    "text": "Pale sky blue after the first indigo dip",
+    "colours": [
+     "BLUE"
+    ],
+    "claimId": "C064"
+   },
+   "whyClaimId": "C064"
   },
   {
    "id": "P10",
@@ -3822,7 +4654,15 @@
    ],
    "claimIds": [
     "C052"
-   ]
+   ],
+   "after": {
+    "text": "The cloth is dyed yellow with turmeric and pomegranate rind.",
+    "colours": [
+     "YELLOW"
+    ],
+    "claimId": "C168"
+   },
+   "whyClaimId": "C181"
   },
   {
    "id": "P11",
@@ -3850,7 +4690,15 @@
    "claimIds": [
     "C053",
     "C054"
-   ]
+   ],
+   "after": {
+    "text": "The turmeric and pomegranate yellow is fixed with alum.",
+    "colours": [
+     "YELLOW"
+    ],
+    "claimId": "C053"
+   },
+   "whyClaimId": "C053"
   },
   {
    "id": "P12",
@@ -3871,7 +4719,8 @@
    ],
    "claimIds": [
     "C055"
-   ]
+   ],
+   "whyClaimId": "C055"
   },
   {
    "id": "P13",
@@ -3892,7 +4741,8 @@
      "toolId": "T06",
      "claimId": "C148"
     }
-   ]
+   ],
+   "whyClaimId": "C180"
   }
  ],
  "materials": [
@@ -4327,6 +5177,138 @@
    "claimIds": [
     "C063"
    ]
+  },
+  {
+   "id": "R05",
+   "kind": "REDOX",
+   "stageId": "P03",
+   "reactants": [
+    {
+     "name": "ferrous tannate",
+     "formula": "Fe2+"
+    },
+    {
+     "name": "atmospheric oxygen"
+    }
+   ],
+   "products": [
+    {
+     "name": "ferric tannate",
+     "formula": "Fe3+"
+    }
+   ],
+   "claimIds": [
+    "C156"
+   ]
+  },
+  {
+   "id": "R06",
+   "kind": "REDOX",
+   "stageId": "P09",
+   "reactants": [
+    {
+     "name": "white indigo"
+    },
+    {
+     "name": "oxygen"
+    }
+   ],
+   "products": [
+    {
+     "name": "indigo",
+     "formula": "C16H10N2O2"
+    }
+   ],
+   "claimIds": [
+    "C157"
+   ]
+  },
+  {
+   "id": "R07",
+   "kind": "OTHER",
+   "stageId": "P07",
+   "reactants": [
+    {
+     "name": "ground colour"
+    },
+    {
+     "name": "alkali"
+    },
+    {
+     "name": "sun ray"
+    }
+   ],
+   "products": [
+    {
+     "name": "white"
+    }
+   ],
+   "claimIds": [
+    "C158"
+   ]
+  },
+  {
+   "id": "R08",
+   "kind": "REDOX",
+   "stageId": "P09",
+   "reactants": [
+    {
+     "name": "indigo",
+     "formula": "C16H10N2O2"
+    }
+   ],
+   "products": [
+    {
+     "name": "leuco-indigo"
+    }
+   ],
+   "claimIds": [
+    "C159"
+   ]
+  },
+  {
+   "id": "R09",
+   "kind": "COMPLEXATION",
+   "stageId": "P06",
+   "reactants": [
+    {
+     "name": "alizarin",
+     "formula": "C14H8O4"
+    },
+    {
+     "name": "alum",
+     "formula": "Al2(SO4)3"
+    }
+   ],
+   "products": [
+    {
+     "name": "red"
+    }
+   ],
+   "claimIds": [
+    "C160"
+   ]
+  },
+  {
+   "id": "R10",
+   "kind": "COMPLEXATION",
+   "stageId": "P11",
+   "reactants": [
+    {
+     "name": "turmeric"
+    },
+    {
+     "name": "alum"
+    }
+   ],
+   "products": [
+    {
+     "name": "yellow dye"
+    }
+   ],
+   "claimIds": [
+    "C161"
+   ]
   }
  ],
  "environment": [
@@ -4379,7 +5361,8 @@
     "C124",
     "C125",
     "C128",
-    "C127"
+    "C127",
+    "C182"
    ]
   },
   "workforce": [
@@ -4770,6 +5753,14 @@
     "C084",
     "C086"
    ]
+  },
+  {
+   "id": "O03",
+   "question": "In tapai, why do sun and cow-dung alkali clear the alizarin stain on the ground while sparing the red on alum and the black on iron? No source found measures free against alum- or iron-bound alizarin on cotton fading in sun, wet and alkaline.",
+   "claimIds": [
+    "C158"
+   ],
+   "settledBy": "A measured comparison of light fading of unmordanted, alum-mordanted and iron-mordanted alizarin on cotton, wetted with cow-dung water and laid in the sun as at Sanganer."
   }
  ],
  "pictures": [],
@@ -5259,5 +6250,491 @@
     ]
    }
   ]
- }
+ },
+ "sections": [
+  {
+   "field": "CHEMISTRY",
+   "version": 2,
+   "sentences": [
+    {
+     "text": "Harda holds tannic acid, and the tannic acid attracts the mordants that the wooden blocks then print.",
+     "claimIds": [
+      "c7d060e8-58f9-5433-a0df-529e521ac0ae"
+     ]
+    },
+    {
+     "text": "The tannic acid of harda is a polyphenol whose commercial formula is often given as C76H52O46, though it is a mixture of polygalloyl glucoses or quinic acid esters carrying 2 to 12 galloyl groups.",
+     "claimIds": [
+      "97a35822-d806-47b9-a4bc-a9e9aaed974f"
+     ]
+    },
+    {
+     "text": "With their many -OH groups tannins chelate metals, and they were known to improve colour uptake by attracting more mordant, probably serving as a secondary mordant that attracts aluminium.",
+     "claimIds": [
+      "10de71ed-3186-59dd-af94-79c53b4c4d4d"
+     ]
+    },
+    {
+     "text": "Printed on harda-treated cloth, syahi, the ferrous mordant, meets the tannic acid of harda and forms a deep black.",
+     "claimIds": [
+      "7f178718-25ec-5c64-a54c-caa0a3ab9973"
+     ]
+    },
+    {
+     "text": "Syahi's iron joins harda's tannic acid as ferrous tannate, and atmospheric oxygen then oxidises the iron from ferrous (Fe2+) to ferric (Fe3+), giving the darker ferric tannate black.",
+     "claimIds": [
+      "b4425a40-b60f-5caf-95d2-8541ba1c443a"
+     ]
+    },
+    {
+     "text": "Ferrous ions and hydrolysable tannins form blue-black iron(III)-tannate complexes, whose colour comes from a reversible charge transfer across the Fe(III)-O bond.",
+     "claimIds": [
+      "6cea059d-0376-5d24-a2cf-800f3da6e279"
+     ]
+    },
+    {
+     "text": "In the dye bath the alizarin reacts with two mordants at different places on one print: red where alum was printed, and black where ferrous was.",
+     "claimIds": [
+      "0b36a8d4-5545-537c-9ca1-dd48cd01266e"
+     ]
+    },
+    {
+     "text": "Alizarin is used because it reacts with two mordants at two different locations on the same print, giving two different shades.",
+     "claimIds": [
+      "8021a8c8-f12e-5e1a-9bfd-2ca2b4b2b084"
+     ]
+    },
+    {
+     "text": "The GI application says madder, which contains alizarin and purpurin, made the red bath, but that synthetic alizarin is used now because vegetable alizarin is short.",
+     "claimIds": [
+      "bf2a22d2-30b4-5a19-a86d-16bcb1894390"
+     ]
+    },
+    {
+     "text": "Kept alive with indigo, lime and jaggery, the indigo vat reduces insoluble indigo, C16H10N2O2, to soluble leuco-indigo so that it can dye the cloth.",
+     "claimIds": [
+      "fd1b84c3-799f-59b1-ac6e-7da5980f03e8"
+     ]
+    },
+    {
+     "text": "Leucoindigo, the white indigo that the vat's reduction makes of indigo, has the molecular formula C16H12N2O2.",
+     "claimIds": [
+      "50e31a09-c235-4a3f-a3af-1cc09f3a1b19"
+     ]
+    },
+    {
+     "text": "Dyed textiles are exposed briefly to air, which oxidises the leucoindigo back to indigo.",
+     "claimIds": [
+      "00cedcde-83f0-541b-91ab-27b13ffb72b5"
+     ]
+    },
+    {
+     "text": "Indigo has poor affinity for the fabric in water, so the first dip gives a pale sky blue, and dipping and oxidising are repeated until the shade is as dark as desired.",
+     "claimIds": [
+      "11b0e788-dd1f-5e48-8d15-dab89883092b"
+     ]
+    },
+    {
+     "text": "Today the most common resist for indigo is a mud paste called dabu, which often shows characteristic crack lines where the dye penetrated cracks in the resist.",
+     "claimIds": [
+      "f76db589-05a3-5109-b505-20c0cf693d84"
+     ]
+    },
+    {
+     "text": "A local natural gum goes into the dabu resist paste.",
+     "claimIds": [
+      "5d578fad-2cbf-5a0e-9cff-9d70faffbc0c"
+     ]
+    },
+    {
+     "text": "The dye from turmeric and pomegranate peel is very fugitive, so the yellow is post-mordanted with alum.",
+     "claimIds": [
+      "6495241d-1690-55a9-bf27-a85d795bdfd5"
+     ]
+    },
+    {
+     "text": "Applied over indigo-dyed cloth, the yellow dye from turmeric and pomegranate rind turns it green.",
+     "claimIds": [
+      "8e9a6eed-16cc-50ba-9ed0-9ba1838f8610"
+     ]
+    },
+    {
+     "text": "Alkali from the cow dung and heat from the sun's rays, the GI application explains, together bleach the ground colour white again.",
+     "claimIds": [
+      "11e5687f-49ac-513d-be1d-7233d71b3396"
+     ]
+    },
+    {
+     "text": "Husain and colleagues describe Sanganer bleaching: the cloth is first dipped in turkey oil, a caustic soda slurry, to remove starch, then passed through bleaching powder solution and washed.",
+     "claimIds": [
+      "dfb1a1a4-f807-59b6-937c-a3d97e39ca67"
+     ]
+    },
+    {
+     "text": "In Sanganer at present, a 2013 study reports, indigo and rapid dyes for dyeing and printing are fixed by diazotization, 20 min in dilute sulfuric or hydrochloric acid with sodium nitrite, mostly sulfuric for its low cost.",
+     "claimIds": [
+      "35da3bc4-6abd-549e-b073-0b94c1184cd6"
+     ]
+    },
+    {
+     "text": "A 2013 study measured pH 6.8 to 7.3, near neutral, in wastewater of Sanganer's dyeing and printing units, because salt and caustic slurry offset the acids used in diazotization.",
+     "claimIds": [
+      "049cada8-6565-5505-beef-3a02b1c24391"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T08:11:05.210044Z"
+  },
+  {
+   "field": "PHYSICS",
+   "version": 1,
+   "sentences": [
+    {
+     "text": "Sanganer printers press the block hard with the fist on the back of its handle so that the colour's imprint is even.",
+     "claimIds": [
+      "b2870436-8a45-41a5-8869-ca40b67742c2"
+     ]
+    },
+    {
+     "text": "Ritu Kumar, quoted in the GI application, describes printing on a low bench covered with a thick pad of several layers of heavy cloth, needing great skill for even application of pressure.",
+     "claimIds": [
+      "e66eee6b-0bad-4c44-9f26-d2e0928b9b0f"
+     ]
+    },
+    {
+     "text": "After printing, Sanganer fabric is steamed in special boilers, washed and dried, and then ironed, which further fixes the colour permanently.",
+     "claimIds": [
+      "050c9715-d7c9-4af1-a8ae-ca3d601b6abe"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T07:13:15.279156Z"
+  },
+  {
+   "field": "GEOLOGY",
+   "version": 3,
+   "sentences": [
+    {
+     "text": "The hills surrounding Jaipur from the north-east to the west belong to the Alwar series of the Mesoproterozoic Northern Delhi Fold Belt and mainly consist of fractured and partly weathered quartzite.",
+     "claimIds": [
+      "5f6bef1a-4366-4202-a26e-d185eb5545b7"
+     ]
+    },
+    {
+     "text": "In the valleys between the Jaipur hills the bedrock is covered by Quaternary alluvial sediments up to 100 m thick, ranging from silt and fine sand to coarse sand and gravel near the hills.",
+     "claimIds": [
+      "f4adf4df-641d-40cc-9f97-0e9708dde1e9"
+     ]
+    },
+    {
+     "text": "Apart from the rain itself, the ions in Jaipur's quartzite groundwater come from feldspar, glimmer and iron-oxide minerals grown partly within the quartzite and partly filling its fractures.",
+     "claimIds": [
+      "547136f7-bf47-40a2-b1a9-7fc6ee70b84b"
+     ]
+    },
+    {
+     "text": "In Jaipur's semi-arid climate, high evaporation and low precipitation can let soluble salts from weathering accumulate in the thin soil cover and the fractured quartzite, from where the rainy season leaches them to the saturated zone.",
+     "claimIds": [
+      "22aba05b-45f0-428a-9da5-3d78dae9682f"
+     ]
+    },
+    {
+     "text": "Wastewater pooling around Sanganer's printing units harms the groundwater because of the high porosity of the area's sandy soil.",
+     "claimIds": [
+      "8330ae6c-e6d5-5d3b-b534-6f63166dcb8a"
+     ]
+    },
+    {
+     "text": "Eleven groundwater samples from various locations of Sanganer were found polluted due to percolation of wastewater into the ground.",
+     "claimIds": [
+      "1c6e8a3c-8549-4f2d-9486-159e52828dc2"
+     ]
+    },
+    {
+     "text": "Heavy metals in Sanganer's dyeing and printing wastewater decreased downstream.",
+     "claimIds": [
+      "88dfd03c-4309-4364-917c-82b9bd364be0"
+     ]
+    },
+    {
+     "text": "Ochre, such as the geru once used with alum for Sanganer's red, is a natural clay earth pigment of ferric oxide with clay and sand, and hematite, an iron oxide, is the main ingredient of red ochre.",
+     "claimIds": [
+      "fb309445-93e0-4053-9a8f-460ff6f0460a"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T09:30:53.072853Z"
+  },
+  {
+   "field": "CLIMATE",
+   "version": 2,
+   "sentences": [
+    {
+     "text": "Jaipur has a monsoon-influenced hot semi-arid climate with long, extremely hot summers and short, mild to warm winters.",
+     "claimIds": [
+      "276fab22-33f6-4115-b550-8d08f3f5dc84"
+     ]
+    },
+    {
+     "text": "Jaipur's annual precipitation is over 625 millimetres, falling mostly in July and August with the southwest monsoon.",
+     "claimIds": [
+      "7c4dfb61-2027-43ed-811a-d72a043ce0fa"
+     ]
+    },
+    {
+     "text": "A hydrogeology study gives Jaipur district a long-term average annual rainfall of 565 mm, from data of 1977 to 2006, with 90% of the annual rainfall falling during the south-west monsoon from June to September.",
+     "claimIds": [
+      "d6ed51dc-a176-4446-87a7-deabf8ba4a73"
+     ]
+    },
+    {
+     "text": "The annual monsoon precipitation at Jaipur is highly variable, between 300 and 700 mm.",
+     "claimIds": [
+      "32af66d9-9481-447e-b45e-2aee7de4706b"
+     ]
+    },
+    {
+     "text": "Jaipur's average temperature stays below 20 degrees Celsius from December to February, while its highest recorded temperature is 49.0 degrees Celsius on 23 May 1994.",
+     "claimIds": [
+      "f8b9280a-80f5-4afb-a474-6c838aadc76e"
+     ]
+    },
+    {
+     "text": "In Sanganer, the pre-printing treatment called Hari Sarana, ending with the cloth spread on the ground to dry, takes 3-5 days depending on the weather.",
+     "claimIds": [
+      "1881264a-deb6-4490-890f-f826c1576ef0"
+     ]
+    },
+    {
+     "text": "A clothing brand's blog says many hand block printing workshops in Jaipur, Sanganer and Bagru slow down during the monsoon, because the craft depends heavily on sunlight, dry weather and natural drying.",
+     "claimIds": [
+      "38754ede-a0b1-42a6-8395-adc79ca3ba39"
+     ]
+    },
+    {
+     "text": "The same blog says monsoon humidity, cloudy skies and frequent rain significantly increase drying times, so drying that takes a few hours in summer can take an entire day or longer.",
+     "claimIds": [
+      "232c57cd-dd0d-412b-b989-6d247ef0e38a"
+     ]
+    },
+    {
+     "text": "It adds that if printed fabric does not dry properly in damp weather, the moisture increases the risk of colours bleeding into one another.",
+     "claimIds": [
+      "1779f4b9-b7e9-4786-ab00-fa87b6b15735"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T08:11:05.210044Z"
+  },
+  {
+   "field": "BOTANY",
+   "version": 2,
+   "sentences": [
+    {
+     "text": "Terminalia chebula, the myrobalan tree that gives harda, bears fruits containing chebulinic acid and the tannin terflavin B, and the fruit provides material for tanning leather and dyeing cloth.",
+     "claimIds": [
+      "12d287e0-ccf2-4241-aecd-27fb7fe472bd"
+     ]
+    },
+    {
+     "text": "The GI application states that the red alizarine bath is prepared from madder, which contains alizarine and purpurin, but that synthetic alizarine is now used due to a shortage of vegetable alizarine.",
+     "claimIds": [
+      "1bfffa58-f818-437c-8526-e94f3ad5854e"
+     ]
+    },
+    {
+     "text": "Its dye table lists Oldenlandia umbellata, Indian Madar, as a source of red, and says red can come from Indian Madar or synthetic alizarine.",
+     "claimIds": [
+      "309ad924-9430-4bd2-b01b-cf83b60a3d71"
+     ]
+    },
+    {
+     "text": "The same dye list includes palas for flame yellow, safflower for golden yellow, haldi for yellow, neel for blue, harsinghar for orange-brown and Terminalia chebula for deep yellow.",
+     "claimIds": [
+      "ef5b0ebc-7552-5419-8070-5d889415a2c4"
+     ]
+    },
+    {
+     "text": "It also names Morinda citrifolia (al) for yellow and pomegranate (naspal) for light yellow.",
+     "claimIds": [
+      "ebe0cb7f-4719-4331-a282-e4979fdbf040"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T07:13:15.279156Z"
+  },
+  {
+   "field": "HEALTH",
+   "version": 2,
+   "sentences": [
+    {
+     "text": "A 2007 study states that most textile dyes used by Sanganer's hand block dyeing and printing industries have not been evaluated for health impact, and that workers are exposed with no control over the length and frequency of exposure.",
+     "claimIds": [
+      "63fbb4c9-f50a-4699-8a1f-318c634eefc3"
+     ]
+    },
+    {
+     "text": "In a 2007 Ames test with Salmonella typhimurium strain TA 100, 11 of 12 textile dyes from Sanganer were positively mutagenic; only Red 12 B was not.",
+     "claimIds": [
+      "107d9237-aeaa-41eb-a73e-ec993bdbe545"
+     ]
+    },
+    {
+     "text": "Of the 12 dyes bought at random in the Sanganer market for that test, black and parrot green showed the strongest mutagenic activity, 4000 to 20,000 induced revertants per 100 μl of dye.",
+     "claimIds": [
+      "beb91b32-21ea-428d-b33f-c33834fe143b"
+     ]
+    },
+    {
+     "text": "The study's authors note that the market dyes were not purified, so impurities in them could also have been responsible for their high mutagenic activity.",
+     "claimIds": [
+      "993af524-aa15-4388-bea7-c3c8f488fae6"
+     ]
+    },
+    {
+     "text": "Studies cited in 2007 found that effluents discharged into the Amani Shah Ka Nallah contain highly mutagenic compounds, contaminating surface and underground water and making it unfit for irrigation and drinking.",
+     "claimIds": [
+      "4be7cdc6-11bb-4877-891c-10e24d9cd928"
+     ]
+    },
+    {
+     "text": "The bleaching in cemented tanks and the mechanised winch dyeing at Sanganer generate highly toxic wastewater, and the health of artisans exposed to polluted waters for extensive periods is at risk.",
+     "claimIds": [
+      "6ff957b4-03b8-4cd1-b606-1d81cea9142d"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T15:30:50.230189Z"
+  },
+  {
+   "field": "SOCIETY",
+   "version": 1,
+   "sentences": [
+    {
+     "text": "At the start of the printing cycle, local washerwomen, the dhobis, wash the fabric at community washing areas called ghats, in water from the nallahs of Sanganer.",
+     "claimIds": [
+      "f61cea41-1777-4971-9deb-671e987ff387"
+     ]
+    },
+    {
+     "text": "The GI application states that all the stakeholders in Sanganeri production carry on their age-old traditional craft and pass the skill on to their new generation.",
+     "claimIds": [
+      "b764f2ef-4c90-482d-8ae1-3ad346586a12"
+     ]
+    },
+    {
+     "text": "In 1997 Sanganer was selected for UNIDO's Cluster Development Programme, and the Calico Printers Cooperative Society, the only formal organisation present, was the channel through which it gave artisans a platform for marketing at fairs and exhibitions.",
+     "claimIds": [
+      "d5f26ed5-c738-4abd-8b24-0c8be22142e7"
+     ]
+    },
+    {
+     "text": "Jain and Hada write that many artisans were reduced to job workers or daily wagers, and an artisans' welfare association calls Sanganer's traditional printers job workers for the trader and exporter community.",
+     "claimIds": [
+      "04aa47e5-f5a7-4ce0-84ee-0fbe068e5b1f"
+     ]
+    },
+    {
+     "text": "Block printers who competed for low-cost utility products compromised their dyes, their quality and their wages, Jain and Hada write.",
+     "claimIds": [
+      "1b468e1d-b56a-45ea-bf10-34d845ba4854"
+     ]
+    },
+    {
+     "text": "India Water Portal reported in 2015 that the Sanganer cluster of small firms in the unorganised sector gave employment to almost 10,000 people, directly and indirectly.",
+     "claimIds": [
+      "efacf582-2f76-4218-945e-cf9d5af297df"
+     ]
+    },
+    {
+     "text": "A block engraver from Farookhabad in Uttar Pradesh told India Water Portal that the closure or relocation of the Sanganer units was something the workers feared, their livelihoods being at stake.",
+     "claimIds": [
+      "ec1d4bcc-7894-4c5e-88cc-7c1e1d040eb0"
+     ]
+    },
+    {
+     "text": "Artisans surveyed in Sanganer's printing factories for a 2025 study mostly worked 6 hours a day, 6 to 7 days a week, and produced 2-3 printed fabrics a day.",
+     "claimIds": [
+      "75f68d29-d9c5-4b07-ae3c-41b1b1193797"
+     ]
+    },
+    {
+     "text": "In the same study, printing a standard cotton sari took three skilled kaarigars working from 9 AM to 6 PM for three days, and its labour cost INR 9,000, or INR 1,000 per artisan a day.",
+     "claimIds": [
+      "50e84b56-3552-4030-aa64-cf7be594593d"
+     ]
+    },
+    {
+     "text": "The artisans surveyed agreed that they were not adequately paid for their work, effort and skill, and none wanted their children to follow in their footsteps.",
+     "claimIds": [
+      "872da988-ef48-4ac1-bbf2-5fe11cbf5555"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T08:11:05.210044Z"
+  },
+  {
+   "field": "POLICY",
+   "version": 2,
+   "sentences": [
+    {
+     "text": "The GI Registry lists Sanganeri Hand Block Printing as application 147 of Calico Printers Cooperative Society Ltd, filed 02-12-2008, published in journal 30, with certificate 119 dated 19-03-2010.",
+     "claimIds": [
+      "23edbd97-99a1-56d5-b22d-347c2bb5a7b0"
+     ]
+    },
+    {
+     "text": "Because Sanganeri Hand Block Printing is a registered geographical indication, the Geographical Indications of Goods (Registration and Protection) Act, 1999 gives its authorised users the exclusive right to use it on the goods it is registered for, and gives them and its registered proprietor the right to obtain relief against its infringement.",
+     "claimIds": [
+      "f0607872-af38-4e0d-a039-40f689a69375"
+     ]
+    },
+    {
+     "text": "Anyone who is not an authorised user infringes the registered indication by using it in a way that misleads people about the true place of origin of the goods, or in an act of unfair competition, including passing off.",
+     "claimIds": [
+      "a5bce676-aa7c-45bf-a0d0-0574fdbd7462"
+     ]
+    },
+    {
+     "text": "In its GI application the Calico Printers Cooperative Society entrusted inspection to an independent team of five members, and said it would make every production unit put the society's engraved stamp on its finished products before sale.",
+     "claimIds": [
+      "edd5abde-cb18-485f-adf5-4db7b2bfbf0f"
+     ]
+    },
+    {
+     "text": "Wikipedia states that Sanganer received a geographical indication tag in 2010.",
+     "claimIds": [
+      "35f72942-feb9-4f7f-a2c7-c1fd9a42f554"
+     ]
+    },
+    {
+     "text": "A Jaipur lawyer filed a Public Interest Litigation in 1994 over the pollution of the nallahs at Sanganer, and the High Court took cognizance of it.",
+     "claimIds": [
+      "7132809e-73bd-4b36-b477-645d107930e3"
+     ]
+    },
+    {
+     "text": "The Rajasthan State Pollution Control Board gave the environmental clearance for a common effluent treatment plant at Sanganer in 2014, and in May 2015 the High Court asked the Power and Public Health Engineering Departments to cut electricity and water to the units.",
+     "claimIds": [
+      "b1474966-a369-40dc-939e-b281f1692910"
+     ]
+    },
+    {
+     "text": "The GI application states that small Sanganeri printing units generate 1-2 cubic metres of effluent a day, treated mainly to remove suspended solids and acidity or alkalinity.",
+     "claimIds": [
+      "75a2ae54-403d-44a2-b70c-15b0e3e08058"
+     ]
+    }
+   ],
+   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
+   "reviewedAt": "2026-11-28T08:11:05.210044Z"
+  }
+ ]
 }

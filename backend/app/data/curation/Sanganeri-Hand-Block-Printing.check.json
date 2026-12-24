@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "craftSlug": "Sanganeri-Hand-Block-Printing",
-  "dossierVersion": 1,
-  "dossierDigest": "2cb48dca193dfbb33e718dd4bb949ef1174cc4028c08ec572e1e06202882e468",
-  "checkedAt": "2026-11-18T09:57:03.506811Z",
+  "dossierVersion": 2,
+  "dossierDigest": "d9b74ae761efcfda0fb9322fc123d918c19e581ead88ae5d5ac1c3ed4326eaba",
+  "checkedAt": "2026-12-24T18:28:15.510570Z",
   "tool": "kalavigyan-curation-verify/2",
   "sources": [
     {
@@ -12,7 +12,7 @@
       "route": "LIVE",
       "readUrl": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/147",
       "finalUrl": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/147",
-      "fetchedAt": "2026-11-18T09:52:38.715201Z",
+      "fetchedAt": "2026-12-24T18:25:37.941762Z",
       "contentType": "text/html",
       "textSha256": "8f43291271cf2a47bca6d3cfaa91579d98ebdd20b034e47410139dd7dddf21a2",
       "characters": 28969,
@@ -25,7 +25,7 @@
       "route": "LIVE",
       "readUrl": "https://www.origin-gi.com/wp-content/uploads/2017/01/102-sanganeri-hand-block-printing.pdf",
       "finalUrl": "https://www.origin-gi.com/wp-content/uploads/2017/01/102-sanganeri-hand-block-printing.pdf",
-      "fetchedAt": "2026-11-18T09:52:39.689017Z",
+      "fetchedAt": "2026-12-24T18:25:39.119501Z",
       "contentType": "application/pdf",
       "textSha256": "d1f0cc7609c4e12b99b389237c4af094004b275f768a85bde8e1f4f5b759d6e5",
       "characters": 42369,
@@ -37,8 +37,8 @@
       "url": "https://archive.org/download/cu31924010093056/cu31924010093056.pdf",
       "route": "LIVE",
       "readUrl": "https://archive.org/download/cu31924010093056/cu31924010093056.pdf",
-      "finalUrl": "https://dn760007.eu.archive.org/0/items/cu31924010093056/cu31924010093056.pdf",
-      "fetchedAt": "2026-11-18T09:52:48.300989Z",
+      "finalUrl": "https://dn721908.ca.archive.org/0/items/cu31924010093056/cu31924010093056.pdf",
+      "fetchedAt": "2026-12-24T18:25:44.128341Z",
       "contentType": "application/pdf",
       "textSha256": "371588e7a7ef1da1431a1734e825cf946c724fe058ce8c3fccd60e4ba52f3788",
       "characters": 1285962,
@@ -51,11 +51,11 @@
       "route": "LIVE",
       "readUrl": "https://archive.org/download/in.ernet.dli.2015.215842/2015.215842.The-Imperial_djvu.txt",
       "finalUrl": "https://dn760102.eu.archive.org/0/items/in.ernet.dli.2015.215842/2015.215842.The-Imperial_djvu.txt",
-      "fetchedAt": "2026-11-18T09:57:02.083738Z",
+      "fetchedAt": "2026-12-24T18:28:14.504885Z",
       "contentType": "text/plain",
-      "textSha256": "6d71b54ab9c7810ad9c02a864096489ce969673062813fd58739ae8661971ab4",
-      "characters": 198895,
-      "truncated": true,
+      "textSha256": "53c5949fd4ab63594e5b265d147c6fa5b7f3d457d8cab3d1f59b5d245beb57cd",
+      "characters": 1240258,
+      "truncated": false,
       "problem": null
     },
     {
@@ -64,10 +64,10 @@
       "route": "ARCHIVE",
       "readUrl": "https://web.archive.org/web/20220827214855id_/https://aj.tubitak.gov.tr/engineering/issues/muh-13-37-3/muh-37-3-5-1310-8.pdf",
       "finalUrl": "https://web.archive.org/web/20220827214855id_/https://aj.tubitak.gov.tr/engineering/issues/muh-13-37-3/muh-37-3-5-1310-8.pdf",
-      "fetchedAt": "2026-11-18T09:52:44.113822Z",
+      "fetchedAt": "2026-12-24T18:25:43.201163Z",
       "contentType": "application/pdf",
-      "textSha256": "d8e8699c769a56c6f26e25fbeb62a1d1504c9497172995b4e77fe48b10a23f40",
-      "characters": 40342,
+      "textSha256": "37078207aeddf80e56c652c30967b384e79ce76bc066f1eddcf21f866dbc4a64",
+      "characters": 40310,
       "truncated": false,
       "problem": null
     },
@@ -77,10 +77,10 @@
       "route": "ARCHIVE",
       "readUrl": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
       "finalUrl": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
-      "fetchedAt": "2026-11-18T09:52:46.805476Z",
+      "fetchedAt": "2026-12-24T18:25:48.798064Z",
       "contentType": "application/pdf",
-      "textSha256": "e7fa970a2d73ab6c7e9ab30d6e46b2f1105d91a927fc15b2e398ebccab3014c4",
-      "characters": 25875,
+      "textSha256": "4ac50a9138c0f00415cc8105d3dbc14f63d6c052d7dc8f87b45b0c207bb11c0f",
+      "characters": 25706,
       "truncated": false,
       "problem": null
     },
@@ -90,7 +90,7 @@
       "route": "LIVE",
       "readUrl": "https://static.fibre2fashion.com/articleresources/PdfFiles/68/6741.pdf",
       "finalUrl": "https://static.fibre2fashion.com/articleresources/PdfFiles/68/6741.pdf",
-      "fetchedAt": "2026-11-18T09:52:40.641356Z",
+      "fetchedAt": "2026-12-24T18:25:39.463238Z",
       "contentType": "application/pdf",
       "textSha256": "8b7e7d6ed0017049659c0c7bbc89450ac81c74ab34330aa5a26e331cc920d214",
       "characters": 24993,
@@ -103,10 +103,10 @@
       "route": "LIVE",
       "readUrl": "https://collections.vam.ac.uk/item/O77745/",
       "finalUrl": "https://collections.vam.ac.uk/item/O77745/",
-      "fetchedAt": "2026-11-18T09:52:41.680739Z",
+      "fetchedAt": "2026-12-24T18:25:40.212963Z",
       "contentType": "text/html",
-      "textSha256": "fd3e00dab535db3fe9836f7f803c2cec2f8ebec678c5e120b4ad7f8a9a0d3f1c",
-      "characters": 3863,
+      "textSha256": "89168bc1185a4a138a0df197bc1598206c76941935d1c003bf53de17db1785a9",
+      "characters": 3886,
       "truncated": false,
       "problem": null
     },
@@ -116,10 +116,10 @@
       "route": "LIVE",
       "readUrl": "https://collections.vam.ac.uk/item/O147901/",
       "finalUrl": "https://collections.vam.ac.uk/item/O147901/",
-      "fetchedAt": "2026-11-18T09:52:43.400566Z",
+      "fetchedAt": "2026-12-24T18:25:41.872802Z",
       "contentType": "text/html",
-      "textSha256": "dc3578f1c3600f542cec6b2d5381ccadb6152b4dd975b9888fdfa6e9647687ea",
-      "characters": 3205,
+      "textSha256": "692df2a27aef1371bb263913718b8b3497c69e0824c726721bd009f8071937d6",
+      "characters": 1985,
       "truncated": false,
       "problem": null
     },
@@ -129,9 +129,9 @@
       "route": "LIVE",
       "readUrl": "https://imp-art.org/articles/sanganeri/",
       "finalUrl": "https://imp-art.org/articles/sanganeri/",
-      "fetchedAt": "2026-11-18T09:52:44.249589Z",
+      "fetchedAt": "2026-12-24T18:25:42.249310Z",
       "contentType": "text/html",
-      "textSha256": "6ef5dfa8f72aa619a25aad35be25655e910761fb73c48d9d6189911282d80bf1",
+      "textSha256": "4fcd4fa453113011c85d0beeddd0db873a2544d1e730bac2c867bb413c65571d",
       "characters": 5718,
       "truncated": false,
       "problem": null
@@ -139,10 +139,10 @@
     {
       "sourceId": "S13",
       "url": "https://www.nabard.org/gi/GIProductDetails.aspx?Id=64",
-      "route": "LIVE",
-      "readUrl": "https://www.nabard.org/gi/GIProductDetails.aspx?Id=64",
-      "finalUrl": "https://www.nabard.org/gi/GIProductDetails.aspx?Id=64",
-      "fetchedAt": "2026-11-18T09:52:44.972170Z",
+      "route": "ARCHIVE",
+      "readUrl": "https://web.archive.org/web/20251114214730id_/https://www.nabard.org/gi/GIProductDetails.aspx?Id=64",
+      "finalUrl": "https://web.archive.org/web/20251114214730id_/https://www.nabard.org/gi/GIProductDetails.aspx?Id=64",
+      "fetchedAt": "2026-12-24T18:26:04.542960Z",
       "contentType": "text/html",
       "textSha256": "efedc452d89b50ab67313b73c2c89edebe6a8fd8b5df3d736e7b788fc19f5c88",
       "characters": 935,
@@ -155,7 +155,7 @@
       "route": "LIVE",
       "readUrl": "https://www.incredibleindia.gov.in/en/rajasthan/sanganeri-hand-block-printing",
       "finalUrl": "https://www.incredibleindia.gov.in/en/rajasthan/sanganeri-hand-block-printing",
-      "fetchedAt": "2026-11-18T09:52:44.974475Z",
+      "fetchedAt": "2026-12-24T18:25:43.829157Z",
       "contentType": "text/html",
       "textSha256": "ed9c5d04e30ce1b89fc93d8be8f9e07974e13b683d01912747d8d40a3ac40e7a",
       "characters": 1994,
@@ -168,7 +168,7 @@
       "route": "LIVE",
       "readUrl": "https://www.indiawaterportal.org/agriculture/livelihoods/colourful-fabrics-lead-murky-waters",
       "finalUrl": "https://www.indiawaterportal.org/agriculture/livelihoods/colourful-fabrics-lead-murky-waters",
-      "fetchedAt": "2026-11-18T09:52:45.547571Z",
+      "fetchedAt": "2026-12-24T18:25:48.257167Z",
       "contentType": "text/html",
       "textSha256": "c0fb77dcc5740c38bb80d364c4bc1cad573a146a39c62ca514babef0e5f18e0f",
       "characters": 5142,
@@ -181,7 +181,7 @@
       "route": "LIVE",
       "readUrl": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
       "finalUrl": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
-      "fetchedAt": "2026-11-18T09:52:46.260607Z",
+      "fetchedAt": "2026-12-24T18:25:50.390991Z",
       "contentType": "text/html",
       "textSha256": "4e2f6fab4c7270d2910661baa88ae1f0f721da02e6c12159928f5bb6d7aa9885",
       "characters": 8840,
@@ -194,7 +194,7 @@
       "route": "LIVE",
       "readUrl": "https://indiaenvironmentportal.org.in/news-clippings/no-court-relief-for-sanganeer-textile-units",
       "finalUrl": "https://indiaenvironmentportal.org.in/news-clippings/no-court-relief-for-sanganeer-textile-units/",
-      "fetchedAt": "2026-11-18T09:52:45.957688Z",
+      "fetchedAt": "2026-12-24T18:25:56.879134Z",
       "contentType": "text/html",
       "textSha256": "9f750c8f2fbd8944b8eee35e00c83089be72478c2de4e963a0f28a1ae47d09d1",
       "characters": 2669,
@@ -207,7 +207,7 @@
       "route": "LIVE",
       "readUrl": "https://www.india-seminar.com/2014/660/660_pramod_kumar_gk.htm",
       "finalUrl": "https://www.india-seminar.com/2014/660/660_pramod_kumar_gk.htm",
-      "fetchedAt": "2026-11-18T09:52:46.800714Z",
+      "fetchedAt": "2026-12-24T18:25:57.838801Z",
       "contentType": "text/html",
       "textSha256": "a9298a07251a87032e717e33e12a368da5a4af944657ded84a6e633803501209",
       "characters": 13439,
@@ -220,7 +220,7 @@
       "route": "LIVE",
       "readUrl": "https://www.asianage.com/india/all-india/280517/dravyavati-the-river-that-disappeared.html",
       "finalUrl": "https://www.asianage.com/india/all-india/280517/dravyavati-the-river-that-disappeared.html",
-      "fetchedAt": "2026-11-18T09:52:46.783339Z",
+      "fetchedAt": "2026-12-24T18:25:58.316877Z",
       "contentType": "text/html",
       "textSha256": "ff1cb58c9a81a0932f26504506f31a276b4480a84a4929a41548a296999d3990",
       "characters": 1756,
@@ -233,7 +233,7 @@
       "route": "LIVE",
       "readUrl": "https://gaatha.com/syahi-begar/",
       "finalUrl": "https://gaatha.com/syahi-begar/",
-      "fetchedAt": "2026-11-18T09:52:50.604238Z",
+      "fetchedAt": "2026-12-24T18:25:59.111377Z",
       "contentType": "text/html",
       "textSha256": "0afa41a14723b38a6412dc1795a295c1f570abe5759474afa9ad498ab3662043",
       "characters": 4793,
@@ -246,7 +246,7 @@
       "route": "LIVE",
       "readUrl": "https://www.dsource.in/resource/block-printing-sanganer/introduction",
       "finalUrl": "https://www.dsource.in/resource/block-printing-sanganer/introduction",
-      "fetchedAt": "2026-11-18T09:52:47.564865Z",
+      "fetchedAt": "2026-12-24T18:26:01.612627Z",
       "contentType": "text/html",
       "textSha256": "7006bd65348847293e7358b761a3ab60b34332a5025677102de88859e3dd8114",
       "characters": 2201,
@@ -259,10 +259,62 @@
       "route": "LIVE",
       "readUrl": "https://www.dsource.in/resource/block-printing-sanganer/design",
       "finalUrl": "https://www.dsource.in/resource/block-printing-sanganer/design",
-      "fetchedAt": "2026-11-18T09:52:49.464728Z",
+      "fetchedAt": "2026-12-24T18:26:11.914161Z",
       "contentType": "text/html",
       "textSha256": "5a0d1c281e87fe805012fc6e587bfde072a988c026194f74bc0250ed80f3ecea",
       "characters": 1499,
+      "truncated": false,
+      "problem": null
+    },
+    {
+      "sourceId": "S23",
+      "url": "https://en.wikipedia.org/wiki/Iron_gall_ink",
+      "route": "ARCHIVE",
+      "readUrl": "https://web.archive.org/web/20261124052624id_/https://en.wikipedia.org/wiki/Iron_gall_ink",
+      "finalUrl": "https://web.archive.org/web/20261124052624id_/https://en.wikipedia.org/wiki/Iron_gall_ink",
+      "fetchedAt": "2026-12-24T18:26:14.473560Z",
+      "contentType": "text/html",
+      "textSha256": "700cc8a18faed63374b11f7846a4545303d06d5fb8f08c39f8e1b8eff877e283",
+      "characters": 13793,
+      "truncated": false,
+      "problem": null
+    },
+    {
+      "sourceId": "S24",
+      "url": "https://en.wikipedia.org/wiki/Indigo_dye",
+      "route": "LIVE",
+      "readUrl": "https://en.wikipedia.org/wiki/Indigo_dye",
+      "finalUrl": "https://en.wikipedia.org/wiki/Indigo_dye",
+      "fetchedAt": "2026-12-24T18:26:35.544764Z",
+      "contentType": "text/html",
+      "textSha256": "809b28596e373061293ff9d55f6fb6d679f334db3ee048a05cd5dda6eca2f516",
+      "characters": 30855,
+      "truncated": false,
+      "problem": null
+    },
+    {
+      "sourceId": "S25",
+      "url": "https://en.wikipedia.org/wiki/Alizarin",
+      "route": "ARCHIVE",
+      "readUrl": "https://web.archive.org/web/20261122185027id_/https://en.wikipedia.org/wiki/Alizarin",
+      "finalUrl": "https://web.archive.org/web/20261122185027id_/https://en.wikipedia.org/wiki/Alizarin",
+      "fetchedAt": "2026-12-24T18:27:26.387008Z",
+      "contentType": "text/html",
+      "textSha256": "2c19433c83f263aa0d66089bef214a5f786e474327294405a9f377cd94b12550",
+      "characters": 16207,
+      "truncated": false,
+      "problem": null
+    },
+    {
+      "sourceId": "S26",
+      "url": "https://en.wikipedia.org/wiki/Aluminium_sulfate",
+      "route": "ARCHIVE",
+      "readUrl": "https://web.archive.org/web/20261119150112id_/https://en.wikipedia.org/wiki/Aluminium_sulfate",
+      "finalUrl": "https://web.archive.org/web/20261119150112id_/https://en.wikipedia.org/wiki/Aluminium_sulfate",
+      "fetchedAt": "2026-12-24T18:28:07.084393Z",
+      "contentType": "text/html",
+      "textSha256": "06ee5e4c0a2952e253dfd7e48808fcb05b8be0e0ffcf3a758ff4d5b5efa2baa4",
+      "characters": 13609,
       "truncated": false,
       "problem": null
     }
@@ -1771,19 +1823,19 @@
     {
       "claimId": "C136",
       "sourceId": "S07",
-      "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) dis - agreed for usage of the GI tag as a marketing tool.",
+      "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool.",
       "result": "PASS"
     },
     {
       "claimId": "C137",
       "sourceId": "S07",
-      "quote": "artisans of Sanganer (50%) had mixed opinions and only half of the re - spondents were aware of the presence of a GI.",
+      "quote": "artisans of Sanganer (50%) had mixed opinions and only half of the respondents were aware of the presence of a GI.",
       "result": "PASS"
     },
     {
       "claimId": "C137",
       "sourceId": "S07",
-      "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) dis - agreed for usage of the GI tag as a marketing tool.",
+      "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool.",
       "result": "PASS"
     },
     {
@@ -1904,6 +1956,342 @@
       "claimId": "C150",
       "sourceId": "S22",
       "quote": "A typical Sanganeri printed cloth has yellow, green or blue background.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C151",
+      "sourceId": "S02",
+      "quote": "This is used to give creamish yellow colour to the fabric. It is made ofharda powder.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C152",
+      "sourceId": "S02",
+      "quote": "the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous).",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C153",
+      "sourceId": "S02",
+      "quote": "so the first 'dip' gves a pale sky blue shade",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C154",
+      "sourceId": "S02",
+      "quote": "For turning the fabric green it is taken for further process of yellow dyeing",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C154",
+      "sourceId": "S02",
+      "quote": "the dye extracled out of haldi (turmerio) and naspat (pomegranate rinds)",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C155",
+      "sourceId": "S02",
+      "quote": "stored in dark places for at least 3 to 4 days so that the yellow dye sets in",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C156",
+      "sourceId": "S02",
+      "quote": "The tannic acid of myrobalam (harda) forms black colour with ferous (syahee)",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C156",
+      "sourceId": "S23",
+      "quote": "The darkening process of the ink is due to the oxidation of the iron ions from ferrous (Fe2+) to ferric (Fe3+) state by atmospheric oxygen.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C156",
+      "sourceId": "S23",
+      "quote": "When exposed to air, it converts to a ferric tannate, which is a darker pigment.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C156",
+      "sourceId": "S23",
+      "quote": "a water-soluble ferrous tannate complex is formed.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C157",
+      "sourceId": "S24",
+      "quote": "The chemical formula of indigo is C16H10N2O2.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C157",
+      "sourceId": "S24",
+      "quote": "When a submerged fabric is removed from the dyebath, the white indigo quickly combines with oxygen in the air and reverts to the insoluble, intensely colored indigo.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C158",
+      "sourceId": "S02",
+      "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C159",
+      "sourceId": "S02",
+      "quote": "it is kept 'alive' by constant addition of iadigo lime and jaggery",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C159",
+      "sourceId": "S24",
+      "quote": "The chemical formula of indigo is C16H10N2O2.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C159",
+      "sourceId": "S24",
+      "quote": "To be dissolved, it must undergo a chemical change (reduction). Reduction converts indigo into \"white indigo\" (leuco-indigo).",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C160",
+      "sourceId": "S02",
+      "quote": "the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous).",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C160",
+      "sourceId": "S25",
+      "quote": "is an organic compound with formula C14H8O4 that has been used throughout history as a red dye",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C160",
+      "sourceId": "S26",
+      "quote": "Aluminium sulfate is a salt with the formula Al2(SO4)3.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C161",
+      "sourceId": "S02",
+      "quote": "The dye extracted ftom turmeric and pomegranate peals is very fugitive and in order to make it fast, post mordanting is done witl alum (fitkari).",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C161",
+      "sourceId": "S02",
+      "quote": "stored in dark places for at least 3 to 4 days so that the yellow dye sets in",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C162",
+      "sourceId": "S02",
+      "quote": "This is used to give creamish yellow colour to the fabric. It is made ofharda powder.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C163",
+      "sourceId": "S02",
+      "quote": "Uzually ferrous is printed with the outline block ('reAh'). As it immediately shows a black impressioq it is easy for anotler prhter to place the filler block ('dalla) with beggar",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C164",
+      "sourceId": "S02",
+      "quote": "the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C165",
+      "sourceId": "S02",
+      "quote": "so the first 'dip' gves a pale sky blue shade. In order to get darker indigo blue",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C166",
+      "sourceId": "S02",
+      "quote": "the fabric is boiled with soap and de-sizing agents",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C167",
+      "sourceId": "S02",
+      "quote": "to get white background of the fa.bric. This is most typical paxt of production process of Sanganeri Hand Block Printing.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C168",
+      "sourceId": "S02",
+      "quote": "Dyeing rith yellow dye locally called *Ilaldi Naspal Putai",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C168",
+      "sourceId": "S02",
+      "quote": "the dye extracled out of haldi (turmerio) and naspat (pomegranate rinds) and rubs it gently all over the cloth to be dyed",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C169",
+      "sourceId": "S02",
+      "quote": "Post mord*nt or lixing of yellow dye locally called *Fitkari Rangai",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C169",
+      "sourceId": "S02",
+      "quote": "is very fugitive and in order to make it fast, post mordanting is done witl alum (fitkari)",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C170",
+      "sourceId": "S02",
+      "quote": "The fabric that comes from mills or handloom sector contains natural and added impurities such as starc\\ oil and dust' To g* good ard even penetration of colours, the fabric is boiled with soap and de-sizing agents",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C171",
+      "sourceId": "S02",
+      "quote": "As it immediately shows a black impressioq it is easy for anotler prhter to place the filler block ('dalla) with beggar",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C172",
+      "sourceId": "S02",
+      "quote": "The printed fabric is left for at least three-four days so that the print (mordant paste) penetrates into the fiber structure.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C173",
+      "sourceId": "S02",
+      "quote": "Iilashing or rernoval of excess mordant before dying localty called \"Khulai",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C174",
+      "sourceId": "S02",
+      "quote": "the dye reacts with two mordents at two diiTerent locations on the same print grvhg two different shades of colours",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C175",
+      "sourceId": "S02",
+      "quote": "giving an of-white or yellow tiage all over the fabric which makes the priat look dull. In order to make the ground look whitg again the fabric is sun-bleached.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C176",
+      "sourceId": "S02",
+      "quote": "acts as mechauical resist and prevents the p",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C176",
+      "sourceId": "S02",
+      "quote": "during dyeing on areas covered with 'dhabu'. This technique is used only for creating patterns with indigo blue.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C177",
+      "sourceId": "S02",
+      "quote": "so the first 'dip' gves a pale sky blue shade. In order to get darker indigo blue",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C178",
+      "sourceId": "S02",
+      "quote": "is very fugitive and in order to make it fast, post mordanting is done witl alum (fitkari)",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C179",
+      "sourceId": "S02",
+      "quote": "Final yxshing locally called \"Dhulai\" to get rid of all the excess dye and resist paste.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C180",
+      "sourceId": "S02",
+      "quote": "Sanga.neri lland Block Printing is by using a Stamp or Wooden Block's and no other device.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C181",
+      "sourceId": "S02",
+      "quote": "For turning the fabric green it is taken for further process of yellow dyeing but before this it is printed with dhabu to refain some blue areas.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C182",
+      "sourceId": "S01",
+      "quote": "| Applicant Name | Calico Printers Cooperative Society Ltd |",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C182",
+      "sourceId": "S01",
+      "quote": "| Application Number | 147 |",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C182",
+      "sourceId": "S01",
+      "quote": "| Certificate Date | 19-03-2010 |",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C182",
+      "sourceId": "S01",
+      "quote": "| Certificate Number | 119 |",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C182",
+      "sourceId": "S01",
+      "quote": "| Date of Filing | 02-12-2008 |",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C182",
+      "sourceId": "S01",
+      "quote": "| Journal Number | 30 | | Availability Date | 16-09-2009 |",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C183",
+      "sourceId": "S02",
+      "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C184",
+      "sourceId": "S02",
+      "quote": "giving an of-white or yellow tiage all over the fabric which makes the priat look dull. In order to make the ground look whitg again the fabric is sun-bleached.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C185",
+      "sourceId": "S02",
+      "quote": "the dye reacts with two mordents at two diiTerent locations on the same print grvhg two different shades of colours' Alizarin is used as the dye throughout Rajasthan. the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C186",
+      "sourceId": "S02",
+      "quote": "This is used to give creamish yellow colour to the fabric. It is made ofharda powder.",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C187",
+      "sourceId": "S02",
+      "quote": "so the first 'dip' gves a pale sky blue shade. In order to get darker indigo blue",
+      "result": "PASS"
+    },
+    {
+      "claimId": "C188",
+      "sourceId": "S02",
+      "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again.",
       "result": "PASS"
     }
   ]

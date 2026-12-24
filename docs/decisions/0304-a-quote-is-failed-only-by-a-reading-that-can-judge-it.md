@@ -14,6 +14,7 @@ Date: 2026-12-24. Status: accepted.
 | A related record: field quotes, unchanged here | [decision 0294](0294-a-field-fact-is-held-or-erased-never-deleted-and-its-quote-is-judged-against-the-whole-transcript.md) |
 | The step as it runs | [contracts/nightly-upkeep.md](../contracts/nightly-upkeep.md) |
 | Every decision, by group | [README.md](README.md) |
+| `verify.py` matches as the re-check does (amends item 3) | [decision 0307](0307-one-quote-floor-for-the-gate-and-the-dossier-checks-verify-holds-what-the-nightly-re-check-holds-and-a-dossier-marks-the-claims-a-review-retracted.md) |
 
 ## Context
 

@@ -418,14 +418,14 @@
       "craftSlug": "Blue-Pottery-Of-Jaipur",
       "scope": "CRAFT",
       "file": "Blue-Pottery-Of-Jaipur.json",
-      "version": 1,
+      "version": 2,
       "coverage": "FULL",
-      "curatedAt": "2026-11-18T09:55:52Z",
+      "curatedAt": "2026-12-24T18:05:00Z",
       "counts": {
-        "sources": 22,
-        "claims": 149,
+        "sources": 28,
+        "claims": 155,
         "hypotheses": 5,
-        "corroborated": 47,
+        "corroborated": 48,
         "places": 15,
         "communities": 9,
         "stages": 10,
@@ -434,9 +434,9 @@
         "tools": 7,
         "reactions": 0,
         "environment": 3,
-        "terms": 23,
-        "conflicts": 18,
-        "openQuestions": 4,
+        "terms": 27,
+        "conflicts": 19,
+        "openQuestions": 5,
         "pictures": 6,
         "overviewSections": 8
       },
@@ -449,6 +449,8 @@
         "GEOGRAPHY": 7,
         "GEOLOGY": 4,
         "CLIMATE": 3,
+        "ECOLOGY": 2,
+        "BOTANY": 4,
         "HISTORY": 36,
         "ECONOMICS": 16,
         "DESIGN": 6,
@@ -456,14 +458,14 @@
       },
       "sourcesByReliability": {
         "A": 9,
-        "B": 5,
-        "C": 7,
+        "B": 6,
+        "C": 12,
         "D": 1
       },
       "check": {
         "status": "PASS",
         "problems": 0,
-        "verifiedAt": "2026-11-18T09:58:19.101626Z"
+        "verifiedAt": "2026-12-24T18:12:50.582163Z"
       }
     },
     {
@@ -724,12 +726,12 @@
       "craftSlug": "Konark-Stone-Carving",
       "scope": "CRAFT",
       "file": "Konark-Stone-Carving.json",
-      "version": 1,
+      "version": 2,
       "coverage": "FULL",
-      "curatedAt": "2026-11-18T10:44:41Z",
+      "curatedAt": "2026-12-24T18:05:00Z",
       "counts": {
-        "sources": 17,
-        "claims": 110,
+        "sources": 18,
+        "claims": 111,
         "hypotheses": 4,
         "corroborated": 11,
         "places": 8,
@@ -742,7 +744,7 @@
         "environment": 3,
         "terms": 15,
         "conflicts": 8,
-        "openQuestions": 4,
+        "openQuestions": 5,
         "pictures": 4,
         "overviewSections": 7
       },
@@ -753,20 +755,20 @@
         "MATERIALS": 19,
         "GEOGRAPHY": 5,
         "GEOLOGY": 6,
-        "HISTORY": 28,
+        "HISTORY": 29,
         "ECONOMICS": 14,
         "DESIGN": 16
       },
       "sourcesByReliability": {
         "A": 6,
         "B": 1,
-        "C": 10,
+        "C": 11,
         "D": 0
       },
       "check": {
         "status": "PASS",
         "problems": 0,
-        "verifiedAt": "2026-11-18T10:47:15.759325Z"
+        "verifiedAt": "2026-12-24T18:09:04.469333Z"
       }
     },
     {
@@ -1374,32 +1376,32 @@
       "craftSlug": "Sanganeri-Hand-Block-Printing",
       "scope": "CRAFT",
       "file": "Sanganeri-Hand-Block-Printing.json",
-      "version": 1,
+      "version": 2,
       "coverage": "FULL",
-      "curatedAt": "2026-11-18T09:52:22Z",
+      "curatedAt": "2026-12-24T18:15:00Z",
       "counts": {
-        "sources": 20,
-        "claims": 150,
+        "sources": 24,
+        "claims": 188,
         "hypotheses": 4,
-        "corroborated": 26,
+        "corroborated": 29,
         "places": 9,
         "communities": 5,
         "stages": 13,
         "orderedStages": 12,
         "materials": 25,
         "tools": 6,
-        "reactions": 4,
+        "reactions": 10,
         "environment": 4,
         "terms": 31,
         "conflicts": 10,
-        "openQuestions": 2,
+        "openQuestions": 3,
         "pictures": 0,
         "overviewSections": 8
       },
       "claimsByDiscipline": {
         "OVERVIEW": 8,
-        "PROCESS": 27,
-        "CHEMISTRY": 10,
+        "PROCESS": 45,
+        "CHEMISTRY": 29,
         "MATERIALS": 14,
         "GEOGRAPHY": 12,
         "GEOLOGY": 1,
@@ -1407,18 +1409,19 @@
         "BOTANY": 1,
         "HISTORY": 28,
         "ECONOMICS": 21,
-        "DESIGN": 22
+        "DESIGN": 22,
+        "POLICY": 1
       },
       "sourcesByReliability": {
         "A": 7,
         "B": 4,
-        "C": 8,
+        "C": 12,
         "D": 1
       },
       "check": {
         "status": "PASS",
         "problems": 0,
-        "verifiedAt": "2026-11-18T09:57:03.506811Z"
+        "verifiedAt": "2026-12-24T18:28:15.510570Z"
       }
     },
     {

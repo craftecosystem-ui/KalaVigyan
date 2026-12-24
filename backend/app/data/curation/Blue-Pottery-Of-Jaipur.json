@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "craftSlug": "Blue-Pottery-Of-Jaipur",
-  "version": 1,
-  "curatedAt": "2026-11-18T09:55:52+00:00",
+  "version": 2,
+  "curatedAt": "2026-12-24T18:05:00+00:00",
   "curator": "claude-code",
   "coverage": "FULL",
   "searched": [
@@ -349,6 +349,7 @@
       ],
       "publisher": "Ceramics Monthly, Ceramic Arts Network",
       "url": "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Clay-Culture-Jaipur-Blue-Pottery-202409",
+      "archivedUrl": "https://web.archive.org/web/20261224174925id_/https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Clay-Culture-Jaipur-Blue-Pottery-202409",
       "language": "en",
       "access": "OPEN",
       "reliability": "C",
@@ -432,7 +433,7 @@
     {
       "id": "S20",
       "kind": "BOOK",
-      "title": "Blue Pottery",
+      "title": "Blue Pottery, CBSE skill manual, Grade VIII",
       "authors": [
         "Preeti Nautiyal",
         "Hinna Raisinghani",
@@ -467,6 +468,82 @@
       "access": "OPEN",
       "reliability": "C",
       "retrievedAt": "2026-11-18"
+    },
+    {
+      "id": "S23",
+      "kind": "WEB_PAGE",
+      "title": "Blue Pottery - Craft Archive | Research on Indian Handicrafts & Handloom",
+      "publisher": "Craft Archive | Research on Indian Handicrafts & Handloom - Indian Craft online",
+      "year": 2018,
+      "url": "https://gaatha.org/Craft-of-India/documentation-blue-pottery/",
+      "language": "en",
+      "access": "OPEN",
+      "reliability": "C",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "id": "S24",
+      "kind": "OTHER",
+      "title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, Chapter 2.4: Cereals and Cereal Products (FSSAI, version 4, 2025)",
+      "authors": [
+        "FOOD PRODUCT STANDARDS"
+      ],
+      "year": 2025,
+      "url": "https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals_and_Cereal_products.pdf",
+      "language": "en",
+      "access": "OPEN",
+      "reliability": "B",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "id": "S25",
+      "kind": "WEB_PAGE",
+      "title": "Tools and Raw Materials",
+      "publisher": "D'Source",
+      "year": 2015,
+      "url": "https://www.dsource.in/resource/blue-pottery-jaipur/tools-and-raw-materials",
+      "language": "en",
+      "access": "OPEN",
+      "reliability": "C",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "id": "S26",
+      "kind": "WEB_PAGE",
+      "title": "In the Middle East, and in Turkey in particular, gum tragacanth is used in paper marbling to make size on which to float and shape the pigments, just as carrageenan is used in the West.",
+      "publisher": "en.wikipedia.org",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Tragacanth",
+      "language": "en",
+      "licence": "CC BY-SA 4.0",
+      "access": "OPEN",
+      "reliability": "C",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "id": "S27",
+      "kind": "WEB_PAGE",
+      "title": "Prosopis cineraria - A Multipurpose Tree for Arid Areas",
+      "publisher": "Winrock International",
+      "year": 2026,
+      "url": "https://winrock.org/prosopis-cineraria-a-multipurpose-tree-for-arid-areas/",
+      "language": "en",
+      "access": "OPEN",
+      "reliability": "C",
+      "retrievedAt": "2026-12-02"
+    },
+    {
+      "id": "S28",
+      "kind": "WEB_PAGE",
+      "title": "Vachellia nilotica - Wikipedia",
+      "publisher": "en.wikipedia.org",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Vachellia_nilotica",
+      "language": "en",
+      "licence": "CC BY-SA 4.0",
+      "access": "OPEN",
+      "reliability": "C",
+      "retrievedAt": "2026-12-02"
     }
   ],
   "claims": [
@@ -3291,6 +3368,106 @@
           "quote": "Khurja is recognized for ceramic work."
         }
       ]
+    },
+    {
+      "id": "C155",
+      "discipline": "BOTANY",
+      "subject": {
+        "type": "MATERIAL",
+        "ref": "M14"
+      },
+      "text": "Maida is a refined flour made of wheat, and India's food standard describes wheat as the dried mature grains of Triticum aestivum or other Triticum species.",
+      "quotes": [
+        {
+          "sourceId": "S23",
+          "locator": "Raw materials, paragraph 24",
+          "quote": "Flour- Refined white flour made of wheat known as 'Maida' can be obtained easily from the market and is used as an adhesive in the process of blue pottery."
+        },
+        {
+          "sourceId": "S24",
+          "locator": "2.4.6 Food grains, 2. Wheat, lines 252-254",
+          "quote": "Description: Wheat shall be the dried mature grains of Triticum aestivum Linn. or Triticum vulgare vill, triticum drum Desf., triticum sphaerococcum perc., Triticum dicoccum schubl., Triticum Compactum Host."
+        }
+      ]
+    },
+    {
+      "id": "C156",
+      "discipline": "ECOLOGY",
+      "subject": {
+        "type": "CRAFT"
+      },
+      "text": "For firing, locally available and seasoned khezadi wood is used, and D'Source names no species for it.",
+      "quotes": [
+        {
+          "sourceId": "S25",
+          "locator": "Raw Material, Wood, paragraph 62",
+          "quote": "For firing purposes locally available and seasoned Khezadi wood is used."
+        }
+      ]
+    },
+    {
+      "id": "C157",
+      "discipline": "ECOLOGY",
+      "subject": {
+        "type": "TERM",
+        "ref": "W24"
+      },
+      "text": "Broken pieces of glass for the glass powder are available with the kabaadi, a waste material collector.",
+      "quotes": [
+        {
+          "sourceId": "S23",
+          "locator": "Raw materials, paragraph 19",
+          "quote": "Broken pieces of glass are available with the 'Kabaadi' (a waste material collector) and costs around Rs. 4-5 per kilogram."
+        }
+      ]
+    },
+    {
+      "id": "C158",
+      "discipline": "BOTANY",
+      "subject": {
+        "type": "TERM",
+        "ref": "W25"
+      },
+      "text": "Goond means glue or tree sap in Hindi, so gond katira means the tree sap of kateera.",
+      "quotes": [
+        {
+          "sourceId": "S26",
+          "locator": "paragraph 5",
+          "quote": "\"Goond\" means \"glue\" or \"tree sap\" in Hindi, so that would mean \"tree sap of Kateera\"."
+        }
+      ]
+    },
+    {
+      "id": "C159",
+      "discipline": "BOTANY",
+      "subject": {
+        "type": "TERM",
+        "ref": "W26"
+      },
+      "text": "Prosopis cineraria is known locally as jandi or khejri in India, and its synonym is P. spicigera.",
+      "quotes": [
+        {
+          "sourceId": "S27",
+          "locator": "paragraph 4",
+          "quote": "The tree is known locally as jandi or khejri (India), jand (Pakistan), and ghaf (Arabic). Its synonym is P. spicigera."
+        }
+      ]
+    },
+    {
+      "id": "C160",
+      "discipline": "BOTANY",
+      "subject": {
+        "type": "TERM",
+        "ref": "W27"
+      },
+      "text": "Babul is one of the vernacular names of Vachellia nilotica, more commonly known as Acacia nilotica.",
+      "quotes": [
+        {
+          "sourceId": "S28",
+          "locator": "paragraph 22",
+          "quote": "Vachellia nilotica, more commonly known as Acacia nilotica, and by the vernacular names of gum arabic tree,[5] babul,[6] thorn mimosa, Egyptian acacia or thorny acacia,[7] is a flowering tree in the family Fabaceae."
+        }
+      ]
     }
   ],
   "places": [
@@ -4046,8 +4223,10 @@
       "claimIds": [
         "C029",
         "C115",
-        "C030"
-      ]
+        "C030",
+        "C155"
+      ],
+      "botanicalName": "Triticum aestivum"
     },
     {
       "id": "M15",
@@ -4467,6 +4646,42 @@
       "claimIds": [
         "C134"
       ]
+    },
+    {
+      "id": "W24",
+      "term": "kabaadi",
+      "meaning": "A waste material collector, from whom broken glass for the dough is bought.",
+      "language": "hi",
+      "claimIds": [
+        "C157"
+      ]
+    },
+    {
+      "id": "W25",
+      "term": "goond",
+      "meaning": "Hindi for glue or tree sap, as in gond katira.",
+      "language": "hi",
+      "claimIds": [
+        "C158"
+      ]
+    },
+    {
+      "id": "W26",
+      "term": "khejri",
+      "meaning": "A local name in India for the tree Prosopis cineraria, synonym P. spicigera.",
+      "language": "hi",
+      "claimIds": [
+        "C159"
+      ]
+    },
+    {
+      "id": "W27",
+      "term": "babul",
+      "meaning": "A vernacular name of the tree Vachellia nilotica, also known as Acacia nilotica.",
+      "language": "hi",
+      "claimIds": [
+        "C160"
+      ]
     }
   ],
   "conflicts": [
@@ -4616,6 +4831,15 @@
         "C099"
       ],
       "about": "Whether the saaji in the dough is soda bicarbonate or borax"
+    },
+    {
+      "claimIds": [
+        "C058",
+        "C062",
+        "C061",
+        "C063"
+      ],
+      "about": "Which ruler of Jaipur the craft developed under: the CBSE Grade VIII manual names Sawai Ram Singh I, while Impart and other sources name Sawai Ram Singh II, who set up the School of Art in 1866."
     }
   ],
   "openQuestions": [
@@ -4649,6 +4873,14 @@
       "claimIds": [
         "C071"
       ]
+    },
+    {
+      "id": "O05",
+      "question": "Which tree is the khezadi wood that fires the kilns? No source read so far names its species.",
+      "claimIds": [
+        "C156"
+      ],
+      "settledBy": "A botanical or craft source naming the species of khezadi wood, or a recorded account from the potters who buy it."
     }
   ],
   "pictures": [

@@ -23,14 +23,14 @@ FETCHED_AT = datetime(2026, 11, 21, 8, 0, tzinfo=UTC)
 PAGE_URL = "https://crafts.example.org/ajrakh/indigo"
 PDF_URL = "https://repository.example.edu/ajrakh.pdf"
 PAGE_TEXT = (
-    "Ajrakh printing in Kutch\n"
+    "Ajrakh printing in Kutch, Gujarat\n"
     "The cloth is dyed in an indigo vat kept with lime and jaggery for several days.\n"
     "Printers re-\nprint the resist with a paste of lime and gum arabic before the second dyeing.\n"
     "\n"
     "“Mud resist” is called dabu by the printers of Rajasthan.\n"
 )
 PAGE_LINES = (
-    "Ajrakh printing in Kutch",
+    "Ajrakh printing in Kutch, Gujarat",
     "The cloth is dyed in an indigo vat kept with lime and jaggery for several days.",
     "Printers reprint the resist with a paste of lime and gum arabic before the second dyeing.",
     '"Mud resist" is called dabu by the printers of Rajasthan.',

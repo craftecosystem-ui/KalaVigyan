@@ -41,7 +41,7 @@ flowchart LR
 | [0010](0010-composer.md) | Composer | [0138](0138-answers-composed-from-the-asked-fields.md) and [0144](0144-stored-passages-as-evidence.md) |
 | [0011](0011-claim-write-back-and-coverage-enrichment.md) | Claim write-back and the coverage enrichment job | · |
 | [0012](0012-answer-stream-end-to-end.md) | The answer stream end to end | [0146](0146-answers-recorded-and-bounded-on-the-box.md) |
-| [0013](0013-review-fixes-quotes-licences-scope.md) | Quote strength, open licences, one craft scope and scoped embedding | [0146](0146-answers-recorded-and-bounded-on-the-box.md), [0258](0258-kalavigyan-is-non-commercial-so-nc-and-nd-terms-are-shown-on-its-pages-nc-never-leaves-them-and-nd-is-never-cropped.md) and [0260](0260-research-reads-more-and-readers-see-more-the-research-and-source-limits-are-lifted.md) |
+| [0013](0013-review-fixes-quotes-licences-scope.md) | Quote strength, open licences, one craft scope and scoped embedding | [0146](0146-answers-recorded-and-bounded-on-the-box.md), [0258](0258-kalavigyan-is-non-commercial-so-nc-and-nd-terms-are-shown-on-its-pages-nc-never-leaves-them-and-nd-is-never-cropped.md), [0260](0260-research-reads-more-and-readers-see-more-the-research-and-source-limits-are-lifted.md) and [0307](0307-one-quote-floor-for-the-gate-and-the-dossier-checks-verify-holds-what-the-nightly-re-check-holds-and-a-dossier-marks-the-claims-a-review-retracted.md) |
 | [0014](0014-science-region-voice-media-contracts.md) | Contracts for process science, region profile, voice and media | · |
 | [0015](0015-science-engine.md) | Science engine: balancing, units, envelopes, the science seed and the process route | [0152](0152-matter-read-once-and-the-science-seed-kept-true.md) and [0169](0169-mcp-follow-ups-kept-true.md) |
 | [0016](0016-region-profile.md) | Region profile and map layers from the stored district statistics | [0153](0153-rivers-named-groundwater-loaded-and-region-values-chosen.md) |
@@ -342,9 +342,10 @@ flowchart LR
 | [0301](0301-the-exhibit-plays-by-itself-in-silence-and-keeps-its-own-copy-for-when-the-network-is-down.md) | The exhibit plays by itself in silence, and keeps its own copy for when the network is down | · |
 | [0302](0302-is-it-real-opens-with-a-guide-and-a-craft-needs-three-facts-a-buyer-can-use.md) | "Is it real?" opens with a guide to looking, and a craft needs three facts a buyer can use | · |
 | [0303](0303-the-owner-s-named-corrections-are-applied-once-by-the-release-as-the-system.md) | The owner's named corrections are applied once, by a release, as the system | · |
-| [0304](0304-a-quote-is-failed-only-by-a-reading-that-can-judge-it.md) | A quote is failed only by a reading that can judge it, and a re-read that spaces the same words otherwise still holds it | · |
+| [0304](0304-a-quote-is-failed-only-by-a-reading-that-can-judge-it.md) | A quote is failed only by a reading that can judge it, and a re-read that spaces the same words otherwise still holds it | [0307](0307-one-quote-floor-for-the-gate-and-the-dossier-checks-verify-holds-what-the-nightly-re-check-holds-and-a-dossier-marks-the-claims-a-review-retracted.md) |
 | [0305](0305-checks-run-at-once-split-by-measured-time-and-a-ready-craft-page-waits-only-for-its-gates.md) | Checks run at once and are split by measured time, and a ready craft page waits only for its gates | · |
 | [0306](0306-a-stored-piece-keeps-its-block-and-its-sources-in-step-and-a-page-that-drops-one-fails-the-post-deploy-check.md) | A stored piece keeps its block and its sources in step, and a page that drops one fails the post-deploy check | · |
+| [0307](0307-one-quote-floor-for-the-gate-and-the-dossier-checks-verify-holds-what-the-nightly-re-check-holds-and-a-dossier-marks-the-claims-a-review-retracted.md) | One quote floor for the gate and the dossier checks, verify holds what the nightly re-check holds, and a dossier marks the claims a review retracted | · |
 
 ## How this document is kept true
 
