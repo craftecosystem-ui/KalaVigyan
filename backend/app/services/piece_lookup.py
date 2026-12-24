@@ -4,6 +4,7 @@ import logging
 import uuid
 from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
+from typing import Any
 
 from pydantic import ValidationError
 from sqlalchemy import select
@@ -40,6 +41,7 @@ __all__ = [
     "claim_states",
     "craft_districts",
     "curated_claim_ids",
+    "piece_fields",
     "stored_piece",
     "stored_pieces",
     "topic_subjects",
@@ -140,30 +142,32 @@ def view_states(views: Iterable[knowledge_view.ClaimView]) -> dict[uuid.UUID, Cl
     }
 
 
+def piece_fields(row: PieceRow) -> dict[str, Any]:
+    return {
+        "schemaVersion": PIECE_SCHEMA_VERSION,
+        "id": row.id,
+        "craftId": row.craftId,
+        "kind": row.kind,
+        "facet": row.facet,
+        "topicKey": row.topicKey,
+        "language": row.language,
+        "depth": row.depth,
+        "payload": row.payload,
+        "claimIds": row.claimIds,
+        "sourceIds": row.sourceIds,
+        "contentHash": row.contentHash,
+        "createdFromAnswerId": row.createdFromAnswerId,
+        "createdAt": row.createdAt,
+        "staleSince": row.staleSince,
+        "supersededById": row.supersededById,
+        "hiddenAt": row.hiddenAt,
+        "readingStyle": row.readingStyle,
+    }
+
+
 def stored_piece(row: PieceRow) -> KnowledgePiece | None:
     try:
-        return KnowledgePiece.model_validate(
-            {
-                "schemaVersion": PIECE_SCHEMA_VERSION,
-                "id": row.id,
-                "craftId": row.craftId,
-                "kind": row.kind,
-                "facet": row.facet,
-                "topicKey": row.topicKey,
-                "language": row.language,
-                "depth": row.depth,
-                "payload": row.payload,
-                "claimIds": row.claimIds,
-                "sourceIds": row.sourceIds,
-                "contentHash": row.contentHash,
-                "createdFromAnswerId": row.createdFromAnswerId,
-                "createdAt": row.createdAt,
-                "staleSince": row.staleSince,
-                "supersededById": row.supersededById,
-                "hiddenAt": row.hiddenAt,
-                "readingStyle": row.readingStyle,
-            }
-        )
+        return KnowledgePiece.model_validate(piece_fields(row))
     except ValidationError as refused:
         logger.warning("stored piece %s no longer meets the piece contract: %s", row.id, refused)
         return None

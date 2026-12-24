@@ -1036,6 +1036,20 @@ fixture or the category page (`docs/contracts/category-page.md`).
   that carries decision 0275:
   `cd /opt/kalavigyan/current/backend && sudo runuser -u kalavigyan -- bash -c "set -a; . /opt/kalavigyan/.env; set +a; exec ./.venv/bin/python -m app.scripts.recheck_structure_facts"`,
   then again with `--write` added after the `byFact` list is read.
+  `python -m app.scripts.repoint_piece_sources` reads every block piece that fails the piece contract.
+  The source merges of migration 0132 and of the owner's named corrections (decision 0303) moved a
+  piece's `sourceIds` onto the record kept but left its block citing the record merged away, so each
+  such piece reads as "lists the sources its block cites" and its page leaves its lede or section out.
+  For each one it moves every cited record through `SourceMerge` to the one kept, recomputes
+  `sourceIds` and `contentHash` from the block, checks the result against the contract and every
+  source against `Source`, and prints `{write, checked, failing, repointed, superseded, left, written,
+  byCraft, pieces [{id, craft, kind, facet, outcome, moved, problem}]}`. `REPOINTED` pieces are the
+  ones `--write` rewrites; `SUPERSEDED` ones are counted and left, as no page reads them; `LEFT` ones
+  have another cause, named in `problem`, and are not written. Rewriting a piece moves its craft's page
+  stamp, so the next page rebuild shows it. It is idempotent: a second run finds nothing failing. Run it
+  dry once after the release that carries it:
+  `cd /opt/kalavigyan/current/backend && sudo runuser -u kalavigyan -- bash -c "set -a; . /opt/kalavigyan/.env; set +a; exec ./.venv/bin/python -m app.scripts.repoint_piece_sources"`,
+  then with `--write` added once `left` is 0 and the `moved` lists are read.
   `python -m app.scripts.recheck_support --max-usd <USD> [--write] [--craft <slug>]
   [--failed-before <ISO time>]` (decision 0278) runs the SUPPORT gate on every shown fact with a quote
   that has not failed its check and no SUPPORT check since its last change (and, with
