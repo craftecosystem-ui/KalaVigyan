@@ -13,7 +13,8 @@ now matches as the re-check does, while the QUOTES gate and `read_source` stay s
 [decision 0013](0013-review-fixes-quotes-licences-scope.md) (a proposed fact's quote needs 25
 characters, not 20; the other spans keep 20). The contracts are `docs/contracts/curation.md` (the
 claim fields, checks 5, 6 and 12, Reading and matching, the import), `docs/contracts/dossier-export.md`
-(`reviewed`) and `docs/contracts/knowledge-writes.md` (the QUOTES gate).
+(`reviewed`) and `docs/contracts/knowledge-writes.md` (the QUOTES gate). Amended by
+[decision 0308](0308-the-records-an-encyclopedia-page-was-misread-into-a-reviewed-section-citing-retracted-facts-and-short-quotes-are-corrected-once-as-the-system.md) (item 1: a stored quote under 25 characters is widened once).
 
 | For | Read |
 |---|---|
@@ -52,9 +53,10 @@ claim fields, checks 5, 6 and 12, Reading and matching, the import), `docs/contr
    (`services/write_back_plan`), so a shorter span leaves its citation without a quote instead of
    refusing the fact. `QUOTE_MIN_CHARS` (20, `trivial_quote`) stays for the composer's spans,
    testimony, term research and artisan turns: those are spans an answer quotes, not quotes a fact
-   is founded on. A stored quote under 25 is not touched, since nothing runs the gate again on a
-   stored fact; `write_back_report`, a read-only report, now counts one as a refusal. A dossier that
-   carries one is refused until its quote is widened from the source.
+   is founded on. Nothing runs the gate again on a stored fact, so a stored quote under 25 is widened
+   once from its source by the corrections of decision 0308; `write_back_report`, a read-only report,
+   counts one as a refusal. A dossier that carries one is refused until its quote is widened from the
+   source.
 2. **Ids are not text.** `curation/source_rules.personal_data_problems` reads the dossier as its
    model types it and scans only strings, so a value typed as a UUID (a reviewed section's
    `reviewedBy`, the claim ids its sentences cite) is never scanned. Every text field still is. The
@@ -92,7 +94,9 @@ nightly re-check, which leaves them strict on purpose).
   - Five Wikipedia sources carry the title and authors their reading got wrong (a table row or a
     sentence for a title, the page's "Authority control databases" list for authors). They came in
     as contributions, so the import aliases them and never writes them; the files carry the
-    corrected values, and the database takes them through a staged `SOURCES` `correct`.
+    corrected values (`Alizarin - Wikipedia`, `Tragacanth - Wikipedia`), and the database takes them,
+    with the other records the same reader got wrong, through the staged `SOURCES` `correct` that
+    decision 0308 confirms as the system.
 - A quote of 20 to 24 characters proposed through the API or MCP is now refused at the gate, so the
   contributor quotes the whole row or clause.
 - A hand edit that marks a claim retracted that the database holds otherwise stops that dossier's

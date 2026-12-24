@@ -29,6 +29,8 @@ FOOTNOTE_MARK = re.compile(r"\[(?:\d{1,3}|[a-z]|(?:note|nb) \d{1,3}|[a-z][a-z ]*
 LETTER_WORD = re.compile(r"[^\W\d_]{2,}")
 TITLE_WORD = re.compile(r"[^\W_]+")
 ARCHIVE_TEXT_PAGE = re.compile(r"^Full text of\s+(?P<title>.+)$", re.IGNORECASE)
+ENCYCLOPEDIA_ARTICLE = re.compile(r"^(?P<article>.+?)\s[-–—]\sWikipedia$")
+TABLE_ROW = re.compile(r"^\|.*\|$")
 TITLE_QUOTES = "\"' “”‘’"
 
 
@@ -53,13 +55,16 @@ def misread_title(title: str | None) -> bool:
     text = (title or "").strip()
     if not text or file_title(text):
         return True
-    return any(pattern.search(text) for pattern in (TAG, ENTITY, FOOTNOTE_MARK, ARCHIVE_TEXT_PAGE))
+    return any(pattern.search(text) for pattern in (TAG, ENTITY, FOOTNOTE_MARK, ARCHIVE_TEXT_PAGE, TABLE_ROW))
 
 
 def junk_title(title: str | None) -> bool:
     text = (title or "").strip()
     if misread_title(text) or FILE_NAME.fullmatch(text):
         return True
+    article = ENCYCLOPEDIA_ARTICLE.fullmatch(text)
+    if article is not None and LETTER_WORD.search(article.group("article")):
+        return False
     return len(LETTER_WORD.findall(text)) < TITLE_WORDS_MIN
 
 

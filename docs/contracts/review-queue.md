@@ -593,6 +593,13 @@ not yet superseded would keep a sentence with no citation or draws on the source
   behind a confirmation; a staged item of a kind the web does not know is left out of the
   production build (decision 0167).
 
+**Once, confirmed by the system (decision 0308).** `app.scripts.apply_release_corrections`, run by
+the lead after a release, stages the closed list of source record corrections in
+`backend/app/data/release_corrections.json` through `stage_decisions` and confirms each batch at
+once through `confirm_as_staged`, as the system (`core/system_actor`): the batch, its items and its
+audit rows carry actor kind `SYSTEM` and no user. No other staged change is confirmed without its
+person.
+
 ## Erased testimony takes its orphaned concepts
 
 When an artisan withdraws testimony or deletes a conversation, its claims are erased

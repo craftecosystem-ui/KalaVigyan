@@ -1,10 +1,13 @@
+from datetime import UTC, datetime
+
 import pytest
 
 from app.fetcher.extract import content_type_of, extract
 from app.fetcher.metadata_text import metadata_text, metadata_title
 from app.fetcher.pdf import pdf_text
-from app.research.fetcher import FETCH_TEXT_MAX_CHARS, FetchRefused, PageMetadata
+from app.research.fetcher import FETCH_TEXT_MAX_CHARS, FetchedPage, FetchRefused, PageMetadata
 from app.research.quotes import quote_occurs
+from app.services.candidate_sources import read_title
 
 from .pdf_fixture import (
     LONE_SURROGATE_DRAWN,
@@ -20,6 +23,17 @@ from .site import fixture
 URL = "https://crafts.example.org/ajrakh/resist-printing"
 PDF_URL = "https://crafts.example.org/notes.pdf"
 TECHNOLOGY_URL = "https://crafts.example.org/technologies/blue-pottery"
+ENCYCLOPEDIA_URL = "https://en.wikipedia.org/wiki/Alizarin"
+ENCYCLOPEDIA_PAGE = (
+    "<html lang='en'><head><title>Alizarin - Wikipedia</title></head><body><main><h1>Alizarin</h1>"
+    "<table class='infobox'><tr><th>Preferred IUPAC name</th><td>1,2-Dihydroxyanthracene-9,10-dione</td></tr></table>"
+    "<p>Alizarin is an organic compound that has been used throughout history as a red dye, principally for "
+    "dyeing textile fabrics. It was historically derived from the roots of plants of the madder genus.</p>"
+    "<p>In 1869 it became the first natural dye to be produced synthetically, and the synthetic dye soon "
+    "replaced the madder grown for it across Europe.</p></main>"
+    "<div role='navigation' class='navbox authority-control'><div>Authority control databases</div>"
+    "<ul><li><a href='https://d-nb.info/gnd/4141851-6'>GND</a></li></ul></div></body></html>"
+)
 SAVED_PATH = chr(92).join(["C:", "Users", "USER", "OneDrive", "Desktop", ""])
 SUMMARY_ITEMS = (
     "Developed Lead-free Body possessing Dry Strength ~ 150% higher.",
@@ -52,6 +66,24 @@ def test_the_article_metadata_comes_from_its_head_and_licence_link() -> None:
         site_name="Craft Notes",
         language="en",
     )
+
+
+def test_a_one_word_encyclopedia_article_keeps_its_page_title_and_its_authority_box_names_no_author() -> None:
+    extracted = extract(ENCYCLOPEDIA_URL, "text/html", ENCYCLOPEDIA_PAGE.encode(), None)
+    assert (extracted.metadata.title, extracted.metadata.authors) == ("Alizarin - Wikipedia", [])
+    read = FetchedPage(
+        url=ENCYCLOPEDIA_URL,
+        final_url=ENCYCLOPEDIA_URL,
+        status=200,
+        content_type="text/html",
+        bytes=len(ENCYCLOPEDIA_PAGE),
+        sha256="0" * 64,
+        fetched_at=datetime(2026, 12, 25, tzinfo=UTC),
+        text=extracted.text,
+        truncated=False,
+        metadata=extracted.metadata.model_copy(update={"title": "Alizarin"}),
+    )
+    assert read_title(read) is None
 
 
 def test_a_page_with_no_main_text_fails_to_parse() -> None:

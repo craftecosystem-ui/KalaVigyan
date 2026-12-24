@@ -420,7 +420,7 @@
       "file": "Blue-Pottery-Of-Jaipur.json",
       "version": 2,
       "coverage": "FULL",
-      "curatedAt": "2026-12-24T18:05:00Z",
+      "curatedAt": "2026-12-24T22:00:00Z",
       "counts": {
         "sources": 28,
         "claims": 155,
@@ -465,7 +465,7 @@
       "check": {
         "status": "PASS",
         "problems": 0,
-        "verifiedAt": "2026-12-24T18:12:50.582163Z"
+        "verifiedAt": "2026-12-24T23:28:41.655957Z"
       }
     },
     {
@@ -728,7 +728,7 @@
       "file": "Konark-Stone-Carving.json",
       "version": 2,
       "coverage": "FULL",
-      "curatedAt": "2026-12-24T18:05:00Z",
+      "curatedAt": "2026-12-24T22:00:00Z",
       "counts": {
         "sources": 18,
         "claims": 111,
@@ -768,7 +768,7 @@
       "check": {
         "status": "PASS",
         "problems": 0,
-        "verifiedAt": "2026-12-24T18:09:04.469333Z"
+        "verifiedAt": "2026-12-24T22:36:42.420508Z"
       }
     },
     {
@@ -1378,7 +1378,7 @@
       "file": "Sanganeri-Hand-Block-Printing.json",
       "version": 2,
       "coverage": "FULL",
-      "curatedAt": "2026-12-24T18:15:00Z",
+      "curatedAt": "2026-12-24T22:00:00Z",
       "counts": {
         "sources": 24,
         "claims": 188,
@@ -1421,7 +1421,7 @@
       "check": {
         "status": "PASS",
         "problems": 0,
-        "verifiedAt": "2026-12-24T18:28:15.510570Z"
+        "verifiedAt": "2026-12-24T22:53:46.673014Z"
       }
     },
     {

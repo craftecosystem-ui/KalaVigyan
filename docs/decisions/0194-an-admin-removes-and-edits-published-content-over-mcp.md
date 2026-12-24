@@ -18,8 +18,9 @@ item 6: published pictures over MCP) and
 `docs/contracts/image-contributions.md` (Removed or edited by an Admin), `docs/contracts/knowledge-api.md`
 (the admin row) and `docs/contracts/mcp-oauth.md` (the review scope). It is
 amended by [decision 0303](0303-the-owner-s-named-corrections-are-applied-once-by-the-release-as-the-system.md):
-a closed list of the owner's corrections was applied once by a release, with no confirmation; and by
-[decision 0306](0306-a-stored-piece-keeps-its-block-and-its-sources-in-step-and-a-page-that-drops-one-fails-the-post-deploy-check.md): a source removal rewrites the stored pieces that cite it, or is refused.
+a closed list of the owner's corrections was applied once by a release, with no confirmation; by
+[decision 0306](0306-a-stored-piece-keeps-its-block-and-its-sources-in-step-and-a-page-that-drops-one-fails-the-post-deploy-check.md): a source removal rewrites the stored pieces that cite it, or is refused; and by
+[decision 0308](0308-the-records-an-encyclopedia-page-was-misread-into-a-reviewed-section-citing-retracted-facts-and-short-quotes-are-corrected-once-as-the-system.md): a closed list of record corrections is staged and confirmed once by the system.
 
 | For | Read |
 |---|---|

@@ -129,12 +129,13 @@ The orchestration is `services/nightly_upkeep.py` (`run_nightly_upkeep`, and the
   limited) records `FAILED` with its kind and status and adds one to `failures`, which returns to
   0 at the next good fetch. `failures` is the link-rot signal.
 - **A title that is not a title** is re-titled (`source_titles.retitle_misread`, decision 0264): a
-  stored title that is a file's path or name, carries a tag, an entity or a footnote mark, or is an
+  stored title that is a file's path or name, carries a tag, an entity or a footnote mark, is a
+  table row (`| … |`, decision 0308) or is an
   Internet Archive full-text page's `Full text of "..."` (`research/source_titles.misread_title`,
   decision 0268), becomes its own words with markup, marks and that prefix dropped
   when they make a title of three words or more, else the title the page read states, as a
   proposal reads it (`candidate_sources.read_title`: its metadata title, a PDF's first-page
-  title, its first heading). A fetch that fails offers no page title. A title that only has fewer
+  title, a PDF's or a text file's first heading). A fetch that fails offers no page title. A title that only has fewer
   than three words is left as it is. Each change is an `AuditLog` row `source.retitled` with the
   title before and after.
 - **A night when the fetcher itself is away** blames no source: when every one of at least

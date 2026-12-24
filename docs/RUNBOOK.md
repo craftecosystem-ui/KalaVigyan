@@ -1060,6 +1060,29 @@ fixture or the category page (`docs/contracts/category-page.md`).
   sources its block cites` is repaired by `repoint_piece_sources` above, or replaced by importing its
   craft's dossier again; one an index names and no row holds (`no stored piece has this id`) needs its
   craft's dossier imported again.
+  `python -m app.scripts.apply_release_corrections` (decision 0308) applies the closed list in
+  `backend/app/data/release_corrections.json`: the source records whose title or authors the reader
+  took from the wrong part of an encyclopedia page, the Sanganeri CHEMISTRY section's two sentences
+  that cite retracted facts, and the stored fact quotes under the 25-character floor. It prints its
+  plan first, `{"plan": {write, counts, entries [{key, outcome, detail}]}}`, the outcomes being
+  `APPLIED` (applies, or would), `ALREADY`, `DIFFERS` (the database no longer holds the value the
+  list names), `REFUSED`, `NOT_RUN` (a source could not be read just then) and `FAILED`; without
+  `--write` that is all it does. With `--write` it then applies the list and prints
+  `{"applied": ...}`: the record corrections are staged as `SOURCES` `correct` decisions, at most 20
+  a batch, with the list's reason (`stage_decisions`), and each batch is confirmed at once through
+  `confirm_as_staged`, the service the Review page's confirm runs, so every change has its
+  `review.staged_applied` and `source.corrected` audit rows with actor kind `SYSTEM`; the section is
+  republished one version up with a `section.corrected` row; a quote is widened only when the wider
+  quote meets the QUOTES gate's rule for a quote, at least 25 characters and found in today's
+  reading of its source (or, when the source cannot be read just then, in the passages stored for
+  it), with a `quote.widened` row. Then it refreshes the
+  pages it changed. It exits 3 when any entry is `DIFFERS`, `REFUSED`, `NOT_RUN` or `FAILED`, and a
+  second run reads `ALREADY` throughout. Run it dry once the release that carries it serves, after
+  `repoint_piece_sources --write` and once the dropped-pieces list is empty:
+  `cd /opt/kalavigyan/current/backend && sudo runuser -u kalavigyan -- bash -c "set -a; . /opt/kalavigyan/.env; set +a; exec ./.venv/bin/python -m app.scripts.apply_release_corrections"`,
+  then with `--write` added once every entry of the plan reads `APPLIED` or `ALREADY`. Once the
+  written run reads `APPLIED` or `ALREADY` throughout, the script, the list, its service and the
+  system actor are removed in one change, as decision 0308 says.
   `python -m app.scripts.recheck_support --max-usd <USD> [--write] [--craft <slug>]
   [--failed-before <ISO time>]` (decision 0278) runs the SUPPORT gate on every shown fact with a quote
   that has not failed its check and no SUPPORT check since its last change (and, with

@@ -544,7 +544,11 @@ How the sandbox applies the rules:
   `| cell | cell |`, a row with a list in a cell left to the step above (`fetcher/table_rows`,
   decision 0273), so trafilatura's dropped tables (a GI registry page's application or document
   table) are read, and the live gate, the nightly upkeep and curation read one text; metadata from the page
-  head, its licence link and `<html lang>`. A title, from the head or a PDF's `/Title`, is made once
+  head, its licence link and `<html lang>`. A MediaWiki authority-control box (an element of class
+  `authority-control`) is dropped first, so its list of databases is never read as the page's
+  authors (decision 0308). An HTML page's title is trafilatura's, else, when that is no title (an
+  encyclopedia's one-word article, whose site name trafilatura drops), the page's own `<title>`.
+  A title, from the head or a PDF's `/Title`, is made once
   (`fetcher/metadata_text.metadata_title`): unescaped once, its tags and footnote marks dropped
   and an Internet Archive full-text page's `Full text of "<title>"` read as the title it quotes
   (`research/source_titles.title_text`, decision 0268), and none when it is a file's path or a

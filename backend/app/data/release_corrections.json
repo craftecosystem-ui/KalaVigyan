@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "decision": "0308",
+  "reason": "Decision 0308: the reader took this record's title from a table row or a sentence of its page, or its authors from the page's authority box or byline buttons; the title and authors the corrected reader reads replace them.",
+  "records": [
+    {
+      "key": "record A gigantic restoration effort in Konark",
+      "source": "8a885281-2c4a-536c-9566-2dff72e26b76",
+      "url": "https://frontline.thehindu.com/arts-and-culture/heritage/article28259106.ece",
+      "before": {
+        "authors": [
+          "T S Subramanian",
+          "Photographs by D Krishnan AI Summary"
+        ]
+      },
+      "after": {
+        "authors": [
+          "T S Subramanian"
+        ]
+      }
+    },
+    {
+      "key": "record A majestic survivor",
+      "source": "a96be94f-c7c8-5c15-a19b-9a0be190a82d",
+      "url": "https://frontline.thehindu.com/cover-story/article30203381.ece",
+      "before": {
+        "title": "Satyamurthy estimated the total loss at Rs.10 lakhs. He said he would recommend the setting up of an expert committee to suggest how to protect the temple from similar disasters.",
+        "authors": [
+          "T S SUBRAMANIAN AI Summary"
+        ]
+      },
+      "after": {
+        "title": "A majestic survivor - Frontline",
+        "authors": [
+          "T S Subramanian"
+        ]
+      }
+    },
+    {
+      "key": "record Agartala",
+      "source": "78787988-82e6-56e8-83ec-022a5f0e9607",
+      "url": "https://en.wikipedia.org/wiki/Agartala",
+      "before": {
+        "title": "| Nickname: Below Agar Tree | |",
+        "authors": [
+          "Authority control databases International VIAF GND FAST National United States Israel Other Yale LUX"
+        ]
+      },
+      "after": {
+        "title": "Agartala - Wikipedia",
+        "authors": []
+      }
+    },
+    {
+      "key": "record Alizarin",
+      "source": "5faf3e7a-1444-5db0-bd0f-a52c4cce3503",
+      "url": "https://en.wikipedia.org/wiki/Alizarin",
+      "before": {
+        "title": "| Preferred IUPAC name 1,2-Dihydroxyanthracene-9,10-dione | |",
+        "authors": [
+          "Authority control databases GND"
+        ]
+      },
+      "after": {
+        "title": "Alizarin - Wikipedia",
+        "authors": []
+      }
+    },
+    {
+      "key": "record Alum",
+      "source": "467a8498-b487-56ae-9de8-790b413919a6",
+      "url": "https://en.wikipedia.org/wiki/Alum",
+      "before": {
+        "title": "The name alum is also used, more generally, for salts with the same formula and structure, except that aluminium is replaced by another trivalent metal ion like chromiumIII, or sulfur is replaced by another chalcogen like selenium.[1] The most common of these analogs is chrome alum KCr(SO4)2·12H2O.",
+        "authors": [
+          "Authority control databases National United States France BnF data Israel Other Yale LUX"
+        ]
+      },
+      "after": {
+        "title": "Alum - Wikipedia",
+        "authors": []
+      }
+    },
+    {
+      "key": "record Aluminium sulfate",
+      "source": "b99fdb34-14c9-55c6-93ff-b48070f9bd88",
+      "url": "https://en.wikipedia.org/wiki/Aluminium_sulfate",
+      "before": {
+        "authors": [
+          "Authority control databases International GND National United States Israel Other Yale LUX"
+        ]
+      },
+      "after": {
+        "authors": []
+      }
+    },
+    {
+      "key": "record Bamboo",
+      "source": "c72f57e6-ea1b-5420-bf5a-e00a7aef4d20",
+      "url": "https://en.wikipedia.org/wiki/Bamboo",
+      "before": {
+        "title": "| Bamboo forest in Kamakura, Japan | |",
+        "authors": [
+          "Authority control databases International GND National United States Czech Republic Israel Other NARA Yale LUX"
+        ]
+      },
+      "after": {
+        "title": "Bamboo - Wikipedia",
+        "authors": []
+      }
+    },
+    {
+      "key": "record Clay",
+      "source": "9ca8854f-c20b-5db5-bce0-0c0b8ec2d215",
+      "url": "https://en.wikipedia.org/wiki/Clay",
+      "before": {
+        "title": "Quick clay is a unique type of marine clay indigenous to the glaciated terrains of Norway, North America, Northern Ireland, and Sweden. It is a highly sensitive clay, prone to liquefaction, and has been involved in several deadly landslides.",
+        "authors": [
+          "Authority control databases"
+        ]
+      },
+      "after": {
+        "title": "Clay - Wikipedia",
+        "authors": []
+      }
+    },
+    {
+      "key": "record Curcumin",
+      "source": "7200044d-a0fd-53aa-93f2-c3b833b4dfcc",
+      "url": "https://en.wikipedia.org/wiki/Curcumin",
+      "before": {
+        "title": "| Preferred IUPAC name (1E,6E)-1,7-Bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione | |"
+      },
+      "after": {
+        "title": "Curcumin - Wikipedia"
+      }
+    },
+    {
+      "key": "record Frit",
+      "source": "8535f141-d225-5999-a8b5-fa62eb7d74cb",
+      "url": "https://en.wikipedia.org/wiki/Frit",
+      "before": {
+        "title": "Archaeologists have found evidence of frit in Egypt, Mesopotamia, Europe, and the Mediterranean. The definition of frit as a sintered, polycrystalline, unglazed material can be applied to these archaeological contexts. It is typically colored blue or green."
+      },
+      "after": {
+        "title": "Frit - Wikipedia"
+      }
+    },
+    {
+      "key": "record Fritware",
+      "source": "4155607f-09c2-54e1-8164-502d11d2baa3",
+      "url": "https://en.wikipedia.org/wiki/Fritware",
+      "before": {
+        "title": "Raw materials in one contemporary recipe used in Jaipur are quartz powder, glass powder, fuller's earth, borax and tragacanth gum.[4][5] Raw materials for a glaze are reported to be glass powder, lead oxide, borax, potassium nitrate, zinc oxide and boric acid. The blue decoration is cobalt oxide.[6]"
+      },
+      "after": {
+        "title": "Fritware - Wikipedia"
+      }
+    },
+    {
+      "key": "record Glass coloring and color marking",
+      "source": "c86f6abd-be4f-50ff-b803-f37aed1538dc",
+      "url": "https://en.wikipedia.org/wiki/Glass_coloring_and_color_marking",
+      "before": {
+        "authors": [
+          "Authority control databases National Czech Republic"
+        ]
+      },
+      "after": {
+        "authors": []
+      }
+    },
+    {
+      "key": "record Indigo dye",
+      "source": "ac07fcdc-89a6-51aa-92b8-ef8d00c8298f",
+      "url": "https://en.wikipedia.org/wiki/Indigo_dye",
+      "before": {
+        "authors": [
+          "Authority control databases"
+        ]
+      },
+      "after": {
+        "authors": []
+      }
+    },
+    {
+      "key": "record Iron gall ink",
+      "source": "696b2b71-10d8-58ef-8bbc-14e1547215b2",
+      "url": "https://en.wikipedia.org/wiki/Iron_gall_ink",
+      "before": {
+        "authors": [
+          "Authority control databases National Czech Republic"
+        ]
+      },
+      "after": {
+        "authors": []
+      }
+    },
+    {
+      "key": "record Jaggery",
+      "source": "c6755f4f-0e34-5fd8-a0d4-cff412e64b8a",
+      "url": "https://en.wikipedia.org/wiki/Jaggery",
+      "before": {
+        "title": "| Main ingredients | Sugarcane juice, boiled and concentrated. |"
+      },
+      "after": {
+        "title": "Jaggery - Wikipedia"
+      }
+    },
+    {
+      "key": "record Jaipur",
+      "source": "b8bbf9b0-119f-5e5d-b85a-1bea65ae9c33",
+      "url": "https://en.wikipedia.org/wiki/Jaipur",
+      "before": {
+        "title": "| Nickname: The Pink City | |",
+        "authors": [
+          "Authority control databases"
+        ]
+      },
+      "after": {
+        "title": "Jaipur - Wikipedia",
+        "authors": []
+      }
+    },
+    {
+      "key": "record Kripal Singh Shekhawat",
+      "source": "b29c8b94-d76c-51ac-8e21-b1bf80cc24b0",
+      "url": "https://en.wikipedia.org/wiki/Kripal_Singh_Shekhawat",
+      "before": {
+        "authors": [
+          "Authority control databases International ISNI VIAF FAST WorldCat National United States"
+        ]
+      },
+      "after": {
+        "authors": []
+      }
+    },
+    {
+      "key": "record Leucoindigo",
+      "source": "c3c657ac-cbb1-5bbe-b5d9-9841ff2189ff",
+      "url": "https://sielc.com/leucoindigo",
+      "before": {
+        "title": "| InChI Key | VIFKLIUAPGUEBV-UHFFFAOYSA-N |"
+      },
+      "after": {
+        "title": "Leucoindigo | SIELC Technologies"
+      }
+    },
+    {
+      "key": "record Ochre",
+      "source": "e5fc31d6-d9ae-5d9a-b57e-68db20607bca",
+      "url": "https://en.wikipedia.org/wiki/Ochre",
+      "before": {
+        "title": "| Hex triplet | #CC7722 |"
+      },
+      "after": {
+        "title": "Ochre - Wikipedia"
+      }
+    },
+    {
+      "key": "record Punicalagin",
+      "source": "dc61ce95-c94b-59d2-9b3c-7de8a511389b",
+      "url": "https://en.wikipedia.org/wiki/Punicalagin",
+      "before": {
+        "title": "| Molar mass | 1084.71 g/mol |"
+      },
+      "after": {
+        "title": "Punicalagin - Wikipedia"
+      }
+    },
+    {
+      "key": "record Sanganer",
+      "source": "8252ce41-f5eb-570b-aa62-8862ca666fc4",
+      "url": "https://en.wikipedia.org/wiki/Sanganer",
+      "before": {
+        "title": "| Time zone | UTC+5:30 (IST) |"
+      },
+      "after": {
+        "title": "Sanganer - Wikipedia"
+      }
+    },
+    {
+      "key": "record Sindoor",
+      "source": "e752952c-3c4e-51cd-8399-2f3178a52046",
+      "url": "https://en.wikipedia.org/wiki/Sindoor",
+      "before": {
+        "title": "Adi Shankaracharya writes in Soundarya Lahari:[23][unreliable source?]"
+      },
+      "after": {
+        "title": "Sindoor - Wikipedia"
+      }
+    },
+    {
+      "key": "record Teak",
+      "source": "22f6d536-ee9b-56b0-99c0-e74ae82d6b0a",
+      "url": "https://en.wikipedia.org/wiki/Teak",
+      "before": {
+        "title": "| Teak foliage and fruits | |"
+      },
+      "after": {
+        "title": "Teak - Wikipedia"
+      }
+    },
+    {
+      "key": "record Terminalia chebula",
+      "source": "ef17e85e-b599-5009-a1fb-47c9cd3c732f",
+      "url": "https://en.wikipedia.org/wiki/Terminalia_chebula",
+      "before": {
+        "authors": [
+          "Authority control databases National Israel"
+        ]
+      },
+      "after": {
+        "authors": []
+      }
+    },
+    {
+      "key": "record Tragacanth",
+      "source": "3257740c-3820-56cc-a9a9-3a1ecdc6ee7a",
+      "url": "https://en.wikipedia.org/wiki/Tragacanth",
+      "before": {
+        "title": "In the Middle East, and in Turkey in particular, gum tragacanth is used in paper marbling to make size on which to float and shape the pigments, just as carrageenan is used in the West."
+      },
+      "after": {
+        "title": "Tragacanth - Wikipedia"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "key": "section Sanganeri CHEMISTRY",
+      "craft": "Sanganeri-Hand-Block-Printing",
+      "field": "CHEMISTRY",
+      "version": 2,
+      "dropped": [
+        {
+          "text": "Alizarin is used because it reacts with two mordants at two different locations on the same print, giving two different shades.",
+          "claimIds": [
+            "8021a8c8-f12e-5e1a-9bfd-2ca2b4b2b084"
+          ]
+        }
+      ],
+      "recited": [
+        {
+          "text": "The dye from turmeric and pomegranate peel is very fugitive, so the yellow is post-mordanted with alum.",
+          "before": [
+            "6495241d-1690-55a9-bf27-a85d795bdfd5"
+          ],
+          "after": [
+            "2743f258-337b-53f3-af60-dab454913799"
+          ]
+        }
+      ],
+      "reviewedAt": "2026-12-24T22:00:00Z"
+    }
+  ],
+  "quotes": [
+    {
+      "key": "quote 8413c03e 3. BAMBOO ROOT CARVING:",
+      "claimSource": "8413c03e-7106-45a0-8376-deb92c2864fb",
+      "before": "3. BAMBOO ROOT CARVING:",
+      "after": "3. BAMBOO ROOT CARVING: Bamboo root carving is a unique craft"
+    },
+    {
+      "key": "quote 5d3b7a0b reduced surface gloss.",
+      "claimSource": "5d3b7a0b-04d5-4dbd-b4a2-98b9abab220f",
+      "before": "reduced surface gloss.",
+      "after": "reduced surface gloss. Following Jurin's law"
+    },
+    {
+      "key": "quote de384dbb Sanding bamboo surfaces",
+      "claimSource": "de384dbb-9de3-476d-b6ed-af879f024957",
+      "before": "Sanding bamboo surfaces",
+      "after": "(Adamcik et al. 2024). Sanding bamboo surfaces"
+    },
+    {
+      "key": "quote 27f7359b Culm Diameter: 6 - 15 cm",
+      "claimSource": "27f7359b-1e42-4f0d-a81c-bfb247b22701",
+      "before": "Culm Diameter: 6 - 15 cm",
+      "after": "Culms: Caespitose, Clumping - Culm Diameter: 6 - 15 cm"
+    },
+    {
+      "key": "quote c32bf3aa Height: 12 - 22 meter",
+      "claimSource": "c32bf3aa-a6bc-4ad0-b983-ecbc0b85399d",
+      "before": "Height: 12 - 22 meter",
+      "after": "Thick-walled, up to 2.5 cm - Height: 12 - 22 meter"
+    },
+    {
+      "key": "quote 0e15134d Red 12 B - - - 1.3 1.8",
+      "claimSource": "0e15134d-fb76-4a10-bbae-0844cb959a28",
+      "before": "Red 12 B - - - 1.3 1.8",
+      "after": "Dye Concentration of dyes (μl) 2 5 10 50 100 Red 12 B - - - 1.3 1.8"
+    },
+    {
+      "key": "quote f6fc2f61 Source: Local market",
+      "claimSource": "f6fc2f61-2fce-430b-8041-5a115122bc88",
+      "before": "Source: Local market",
+      "after": "Rupai(orah) long9ispathes Source: Local market"
+    },
+    {
+      "key": "quote e9c38620 RED CRYSTALS OR POWDER.",
+      "claimSource": "e9c38620-a833-4e83-8484-dfd5e1ce03f4",
+      "before": "RED CRYSTALS OR POWDER.",
+      "after": "Physical State; Appearance RED CRYSTALS OR POWDER."
+    },
+    {
+      "key": "quote 9bec0489 | Status | Registered |",
+      "claimSource": "9bec0489-7ca0-4e4d-9bb6-21e1c0f19f20",
+      "before": "| Status | Registered |",
+      "after": "| Geographical Indications | Sanganeri Hand Block Printing | | Status | Registered |"
+    },
+    {
+      "key": "quote 573dd569 | Status | Registered |",
+      "claimSource": "573dd569-a21f-4448-b613-2e2c28ea2d1b",
+      "before": "| Status | Registered |",
+      "after": "| Geographical Indications | Sanganeri Hand Block Printing | | Status | Registered |"
+    },
+    {
+      "key": "quote 909bbd56 Pūñcēri, list of names",
+      "claimSource": "909bbd56-9428-4cf6-a0d8-e71450644caf",
+      "before": "Pūñcēri, list of names",
+      "after": "<title>Pūñcēri, list of names</title>"
+    },
+    {
+      "key": "quote e4a8e242 Bidar, damascene-work.",
+      "claimSource": "e4a8e242-0332-4065-aad2-099b7a193d89",
+      "before": "Bidar, damascene-work.",
+      "after": "Bidar, damascene-work. Bldarsdz, damascene-worker."
+    },
+    {
+      "key": "quote a9f18d14 tepid bath of cow-dung.",
+      "claimSource": "a9f18d14-13c4-426d-a64f-16d5a04da567",
+      "before": "tepid bath of cow-dung.",
+      "after": "substituting for water a tepid bath of cow-dung."
+    },
+    {
+      "key": "quote beab191e Color Graya Blacka Reda",
+      "claimSource": "beab191e-0894-4d94-af1f-3eb6fbc835fa",
+      "before": "Color Graya Blacka Reda",
+      "after": "Color Graya Blacka Reda Physical state Solida Solida Solidh"
+    },
+    {
+      "key": "quote a7855ec5 Product Code Price (INR)",
+      "claimSource": "a7855ec5-8ddf-49e9-8840-1c2c73975dce",
+      "before": "Product Code Price (INR)",
+      "after": "Type of stone used : Granite stone Product Code Price (INR)"
+    },
+    {
+      "key": "quote a63fb485 Raakh (Burnt Wood Dust):",
+      "claimSource": "a63fb485-bbc5-49a1-bc76-8e88040dfe98",
+      "before": "Raakh (Burnt Wood Dust):",
+      "after": "Raakh (Burnt Wood Dust): Raakh is used to give shape to the product when it is in a mold."
+    },
+    {
+      "key": "quote 1ad3fced Loss of volume (cm3)",
+      "claimSource": "1ad3fced-4de3-4e2c-9cd6-fd5ddf98e78b",
+      "before": "Loss of volume (cm3)",
+      "after": "Loss in weight (g) Loss of volume (cm3) Grinding hardness"
+    },
+    {
+      "key": "quote 4b50ac52 Loss of volume (cm3)",
+      "claimSource": "4b50ac52-d2d5-4f8f-a361-91f250b439d3",
+      "before": "Loss of volume (cm3)",
+      "after": "Loss in weight (g) Loss of volume (cm3) Grinding hardness"
+    },
+    {
+      "key": "quote ed983958 | Status | Registered |",
+      "claimSource": "ed983958-c144-4be5-8bd9-956d4d406af2",
+      "before": "| Status | Registered |",
+      "after": "| Geographical Indications | Udayagiri Wooden Cutlery | | Status | Registered |"
+    },
+    {
+      "key": "quote 90c98b70 Shri Suresh Chandra Das",
+      "claimSource": "90c98b70-51c7-43ac-9d46-2bac010025fb",
+      "before": "Shri Suresh Chandra Das",
+      "after": "Shri. Suresh Chandra Das Started his bamboo craft work"
+    },
+    {
+      "key": "quote 257d52a2 Property Inner Outer",
+      "claimSource": "257d52a2-1db6-42c5-8b32-ccd797182659",
+      "before": "Property Inner Outer",
+      "after": "Bending and tensile strength of inner and outer layers of bamboo. Property Inner Outer"
+    },
+    {
+      "key": "quote b1f2ce4e Shri Suresh Chandra Das",
+      "claimSource": "b1f2ce4e-51fb-489a-a510-3a9345b114b6",
+      "before": "Shri Suresh Chandra Das",
+      "after": "Shri. Suresh Chandra Das Started his bamboo craft work"
+    },
+    {
+      "key": "quote edbdb888 nodes swollen, pubescent",
+      "claimSource": "edbdb888-6dca-4fc2-9986-147d01070623",
+      "before": "nodes swollen, pubescent",
+      "after": "without nodal roots. Culm nodes swollen, pubescent"
+    },
+    {
+      "key": "quote 08f19330 in long, thick walled,",
+      "claimSource": "08f19330-0c0e-4873-94b5-c0f168d80dd7",
+      "before": "in long, thick walled,",
+      "after": "Internodes of 20-25cm in long, thick walled, semi-solid"
+    },
+    {
+      "key": "quote eabcd5bb B. balcooa B. bambos",
+      "claimSource": "eabcd5bb-8751-438f-b42b-bd40110b21bc",
+      "before": "B. balcooa B. bambos",
+      "after": "Components Carbon concentration (%) B. balcooa B. bambos"
+    },
+    {
+      "key": "quote 7b63a285 6. Plantation management",
+      "claimSource": "7b63a285-1d87-4deb-820e-ca1e70199e6c",
+      "before": "6. Plantation management",
+      "after": "6. Plantation management As a priority species, B. balcooa"
+    },
+    {
+      "key": "quote 4a77077f He must be careful to",
+      "claimSource": "4a77077f-8c58-42fa-b864-505740d128af",
+      "before": "He must be careful to",
+      "after": "He must be careful to strike the end of the tool accurately;"
+    },
+    {
+      "key": "quote 2c72ee71 semetimes used instead.",
+      "claimSource": "2c72ee71-6f54-41c7-8944-efe862356768",
+      "before": "semetimes used instead.",
+      "after": "A sharp pebble, mankir, is semetimes used instead."
+    },
+    {
+      "key": "quote 24904eb2 more brittle and porous.",
+      "claimSource": "24904eb2-8cc2-4a5a-8060-ef8e7debe30c",
+      "before": "more brittle and porous.",
+      "after": "It is more easily manipulated than the grey clay hut more brittle and porous."
+    },
+    {
+      "key": "quote 3ca1311c Prajapati potter BA.",
+      "claimSource": "3ca1311c-0217-4a5a-b1a6-a999fcbe4120",
+      "before": "Prajapati potter BA.",
+      "after": "10 or 11 for Multani potter YA and 8 to 12 for Prajapati potter BA."
+    },
+    {
+      "key": "quote a8fbf0d7 | Others | 20 | 8 | 4 |",
+      "claimSource": "a8fbf0d7-96e2-4ca8-ac72-cef1f6a91e43",
+      "before": "| Others | 20 | 8 | 4 |",
+      "after": "| Grinders | 37 | 32 | 20 | | Others | 20 | 8 | 4 |"
+    },
+    {
+      "key": "quote 1751c202 | Controls | 4 | 0 | 0 |",
+      "claimSource": "1751c202-3448-4c72-8ea3-bf949b9f8de1",
+      "before": "| Controls | 4 | 0 | 0 |",
+      "after": "| Others | 20 | 8 | 4 | | Controls | 4 | 0 | 0 |"
+    },
+    {
+      "key": "quote ad6a5271 It is red oxide paste.",
+      "claimSource": "ad6a5271-5174-4531-ae7d-3528d9387c99",
+      "before": "It is red oxide paste.",
+      "after": "Speaker 2 (en): It is red oxide paste."
+    }
+  ]
+}

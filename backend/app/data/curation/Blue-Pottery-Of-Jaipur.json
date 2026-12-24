@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "craftSlug": "Blue-Pottery-Of-Jaipur",
   "version": 2,
-  "curatedAt": "2026-12-24T18:05:00+00:00",
+  "curatedAt": "2026-12-24T22:00:00+00:00",
   "curator": "claude-code",
   "coverage": "FULL",
   "searched": [
@@ -510,7 +510,7 @@
     {
       "id": "S26",
       "kind": "WEB_PAGE",
-      "title": "Tragacanth - Wikipedia, the free encyclopedia",
+      "title": "Tragacanth - Wikipedia",
       "publisher": "en.wikipedia.org",
       "year": 2010,
       "url": "https://en.wikipedia.org/wiki/Tragacanth",

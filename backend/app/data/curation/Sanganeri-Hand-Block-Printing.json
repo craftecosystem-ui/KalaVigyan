@@ -2,7 +2,7 @@
  "schemaVersion": 2,
  "craftSlug": "Sanganeri-Hand-Block-Printing",
  "version": 2,
- "curatedAt": "2026-12-24T18:15:00+00:00",
+ "curatedAt": "2026-12-24T22:00:00+00:00",
  "curator": "claude-code",
  "coverage": "FULL",
  "searched": [
@@ -464,7 +464,7 @@
   {
    "id": "S25",
    "kind": "WEB_PAGE",
-   "title": "Alizarin - Wikipedia, the free encyclopedia",
+   "title": "Alizarin - Wikipedia",
    "publisher": "en.wikipedia.org",
    "year": 2025,
    "url": "https://en.wikipedia.org/wiki/Alizarin",
@@ -2423,7 +2423,7 @@
    "quotes": [
     {
      "sourceId": "S07",
-     "locator": "lines 132-135",
+     "locator": "lines 114-117",
      "quote": "In both Baru and Sanganer craftsmen have adopted cheaper and more easily available raw materials, that includes the usage of chemical dyes in abundance and the usage of natural dyes only for specific orders."
     },
     {
@@ -3053,7 +3053,7 @@
    "quotes": [
     {
      "sourceId": "S07",
-     "locator": "lines 57-58",
+     "locator": "lines 48-49",
      "quote": "In Rajasthan Bagru prints and Sanganer hand block prints received GI in 2011 and 2009 respectively."
     },
     {
@@ -3172,7 +3172,7 @@
    "subject": {
     "type": "CRAFT"
    },
-   "text": "Screen-printed imitations are sold as genuine Sanganeri block prints, according to the GI application, and artisans of Bagru and Sanganer surveyed by Kathju and Kashyap said screen- and digital-printed goods are passed off as genuine block prints.",
+   "text": "The GI application says screen-printed fakes are sold as Sanganeri prints, and Kathju and Kashyap found artisans not marketing with the GI tag (94% in Bagru, 96.9% in Sanganer) reporting screen and digital prints passed off as block prints.",
    "quotes": [
     {
      "sourceId": "S02",
@@ -3181,13 +3181,18 @@
     },
     {
      "sourceId": "S07",
-     "locator": "lines 323-325",
-     "quote": "they were facing stiff competition from screen-printed and digital-printed textile industries which are passing off their products as genuine block-printed products."
+     "locator": "line 281",
+     "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool."
     },
     {
      "sourceId": "S07",
-     "locator": "line 281",
-     "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool."
+     "locator": "lines 281-284",
+     "quote": "The respondents who do not use GI as a marketing tool responded that they were not aware of GI and its utility for their business as the goodwill of the craft was enough for their buyers to purchase the products."
+    },
+    {
+     "sourceId": "S07",
+     "locator": "lines 284-286",
+     "quote": "However, they also reported that they were facing stiff competition from screen-printed and digital-printed textile industries which are passing off their products as genuine block-printed products."
     }
    ]
   },
@@ -3211,7 +3216,7 @@
     },
     {
      "sourceId": "S07",
-     "locator": "line 26",
+     "locator": "line 24",
      "quote": "IIS Univ.J.A. Vol.14 (2), 150-163 (2025)"
     }
    ]
@@ -3602,7 +3607,7 @@
    "quotes": [
     {
      "sourceId": "S02",
-     "locator": "lines 436-437",
+     "locator": "lines 435-437",
      "quote": "The interaction of alkali (of cow dung) and thennal heat (sun ray) bleach the ground colour making it look white again."
     }
    ]
@@ -4393,7 +4398,8 @@
    "claimIds": [
     "C035",
     "C036",
-    "C058"
+    "C058",
+    "C162"
    ],
    "after": {
     "text": "Creamish yellow from harda",
@@ -4545,7 +4551,8 @@
     "C043",
     "C044",
     "C045",
-    "C066"
+    "C066",
+    "C158"
    ],
    "after": {
     "text": "Ground bleached white again by the alkali of cow dung and the sun's heat.",
@@ -4641,7 +4648,8 @@
     }
    ],
    "claimIds": [
-    "C052"
+    "C052",
+    "C168"
    ],
    "after": {
     "text": "The cloth is dyed yellow with turmeric and pomegranate rind.",
@@ -6242,7 +6250,7 @@
  "sections": [
   {
    "field": "CHEMISTRY",
-   "version": 2,
+   "version": 3,
    "sentences": [
     {
      "text": "Harda holds tannic acid, and the tannic acid attracts the mordants that the wooden blocks then print.",
@@ -6284,12 +6292,6 @@
      "text": "In the dye bath the alizarin reacts with two mordants at different places on one print: red where alum was printed, and black where ferrous was.",
      "claimIds": [
       "0b36a8d4-5545-537c-9ca1-dd48cd01266e"
-     ]
-    },
-    {
-     "text": "Alizarin is used because it reacts with two mordants at two different locations on the same print, giving two different shades.",
-     "claimIds": [
-      "8021a8c8-f12e-5e1a-9bfd-2ca2b4b2b084"
      ]
     },
     {
@@ -6337,7 +6339,7 @@
     {
      "text": "The dye from turmeric and pomegranate peel is very fugitive, so the yellow is post-mordanted with alum.",
      "claimIds": [
-      "6495241d-1690-55a9-bf27-a85d795bdfd5"
+      "2743f258-337b-53f3-af60-dab454913799"
      ]
     },
     {
@@ -6371,8 +6373,7 @@
      ]
     }
    ],
-   "reviewedBy": "b2f9f28f-e53e-4a7a-b969-6258013d2725",
-   "reviewedAt": "2026-11-28T08:11:05.210044Z"
+   "reviewedAt": "2026-12-24T22:00:00Z"
   },
   {
    "field": "PHYSICS",

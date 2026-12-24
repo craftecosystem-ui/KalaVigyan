@@ -9,6 +9,7 @@ import trafilatura
 from lxml import html as lxml_html
 
 from app.research.fetcher import FETCH_TEXT_MAX_CHARS, FetchRefused, PageMetadata
+from app.research.source_titles import usable_title
 from app.research.untrusted import clean_untrusted_text
 from app.sources.records import AUTHORS_MAX, https_or_none, partial_date_of
 
@@ -38,6 +39,7 @@ HIDDEN_XPATH = (
     "|//*[@hidden]|//*[@aria-hidden='true']|//input[@type='hidden']"
 )
 HIDDEN_STYLE = re.compile(r"display\s*:\s*none|visibility\s*:\s*hidden", re.IGNORECASE)
+AUTHORITY_BOX_XPATH = "//*[contains(concat(' ', normalize-space(@class), ' '), ' authority-control ')]"
 AUTHOR_SPLIT = re.compile(r"\s*;\s*")
 
 
@@ -75,6 +77,7 @@ def _html(url: str, body: bytes, *, max_chars: int) -> Extracted:
         if tree is None:
             raise ValueError("no document")
         _drop_hidden(tree)
+        page_title = tree.findtext(".//title")
         rows = table_rows(tree)
         flow_list_rows(tree)
         document = trafilatura.bare_extraction(
@@ -91,23 +94,24 @@ def _html(url: str, body: bytes, *, max_chars: int) -> Extracted:
         raise FetchRefused(url, "PARSE_FAILED", f"HTML could not be read ({type(error).__name__})") from None
     if document is None or not (document.text or "").strip():
         raise FetchRefused(url, "PARSE_FAILED", "no main text found")
-    metadata = _html_metadata(document, tree.get("lang"))
+    metadata = _html_metadata(document, tree.get("lang"), page_title)
     text = with_table_rows(clean_untrusted_text(document.text), rows)
     return _capped(text, metadata, truncated=False, max_chars=max_chars)
 
 
 def _drop_hidden(tree: lxml_html.HtmlElement) -> None:
-    hidden = list(tree.xpath(HIDDEN_XPATH))
+    hidden = list(tree.xpath(HIDDEN_XPATH)) + list(tree.xpath(AUTHORITY_BOX_XPATH))
     hidden += [node for node in tree.xpath("//*[@style]") if HIDDEN_STYLE.search(node.get("style", ""))]
     for node in hidden:
         if node.getparent() is not None:
             node.drop_tree()
 
 
-def _html_metadata(document: Any, declared_language: str | None) -> PageMetadata:
+def _html_metadata(document: Any, declared_language: str | None, page_title: str | None) -> PageMetadata:
     authors = [a for a in AUTHOR_SPLIT.split(metadata_text(document.author, 2000) or "") if a][:AUTHORS_MAX]
+    read = metadata_title(document.title)
     return PageMetadata(
-        title=metadata_title(document.title),
+        title=usable_title(read, metadata_title(page_title)) or read,
         authors=authors,
         published=partial_date_of(document.date),
         licence=metadata_text(document.license, 200),

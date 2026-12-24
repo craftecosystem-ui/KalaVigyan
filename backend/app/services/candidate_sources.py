@@ -17,7 +17,7 @@ from app.models import Source
 from app.research.archive_copies import archive_identifier, is_archive_copy, wayback_original
 from app.research.candidate_gates import CitedSource
 from app.research.evidence import SourceDocument, canonical_url
-from app.research.fetcher import FetchedPage, Fetcher, FetchRefused, FetchRequest
+from app.research.fetcher import HTML_CONTENT_TYPE, FetchedPage, Fetcher, FetchRefused, FetchRequest
 from app.research.knowledge_writes import FactProposal, ProposedSource
 from app.research.source_titles import first_heading, junk_title, usable_title
 from app.sources.adapter import build_document
@@ -186,9 +186,8 @@ async def read_source(
 
 def read_title(page: FetchedPage, proposed: str | None = None) -> str | None:
     front = stated_front(page)
-    return usable_title(
-        page.metadata.title, proposed, front.title if front else None, first_heading(page.text)
-    )
+    heading = None if page.content_type == HTML_CONTENT_TYPE else first_heading(page.text)
+    return usable_title(page.metadata.title, proposed, front.title if front else None, heading)
 
 
 async def _first_reading(

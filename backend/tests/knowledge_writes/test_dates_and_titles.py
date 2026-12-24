@@ -65,6 +65,7 @@ def test_a_file_name_or_a_title_under_three_words_of_letters_is_no_title(title: 
 
 def test_a_work_s_own_title_is_kept_and_a_junk_one_gives_way_in_order() -> None:
     assert not junk_title(PAPER_TITLE)
+    assert not junk_title("Alizarin - Wikipedia")
     assert usable_title("aa.MDI", PAPER_TITLE, "Another heading of the paper") == PAPER_TITLE
     assert usable_title("aa.MDI", "Dyes", "Genotoxicity of Sanganer dyes") == "Genotoxicity of Sanganer dyes"
     assert usable_title("aa.MDI", None, None) is None
@@ -93,6 +94,7 @@ def test_a_source_that_names_no_title_of_its_own_is_refused_by_the_source_gate()
         FRIT_SENTENCE,
         "Adi Shankaracharya writes in Soundarya Lahari:[23][unreliable source?]",
         ARCHIVE_PAGE_TITLE,
+        "| Preferred IUPAC name 1,2-Dihydroxyanthracene-9,10-dione | |",
     ],
 )
 def test_a_path_a_layout_file_markup_or_a_footnote_mark_is_no_title(title: str) -> None:
