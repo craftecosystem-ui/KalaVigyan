@@ -178,13 +178,25 @@ jobs:
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
+      - name: Run the smoke specs that change the fake API, alone, before any page is cached
+        if: matrix.part == 1
+        env:
+          E2E_SMOKE: "1"
+          E2E_BASE_URL: http://localhost:3000
+          API_ORIGIN: http://127.0.0.1:8000
+          NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
+        run: npm run test:smoke:alone
+
       - name: Run the smoke specs against the built site
         env:
           E2E_SMOKE: "1"
           E2E_BASE_URL: http://localhost:3000
           API_ORIGIN: http://127.0.0.1:8000
           NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
-        run: npm run test:smoke -- --shard=${{ matrix.part }}/6
+        run: |
+          specs="$(node scripts/smoke-part.mjs ${{ matrix.part }} 6)"
+          echo "part ${{ matrix.part }} of 6: $specs"
+          npm run test:smoke -- $specs
 
       - name: Measure the craft pages on a slowed phone and warn of any past their budget
         if: ${{ !cancelled() && inputs.phone_budget && matrix.part == 1 }}
