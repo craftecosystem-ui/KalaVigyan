@@ -6,6 +6,7 @@ import pytest
 from sqlalchemy import func, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.curation.dossier import parse_dossier
 from app.curation.files import CURATION_DIR, check_path
 from app.models import Claim, ReviewEvent
 from app.services.category_import import import_categories
@@ -35,6 +36,13 @@ async def _import_all(session: AsyncSession, directory: Path = CURATION_DIR) -> 
     return changed | {outcome.file: outcome.changed for outcome in categories.outcomes}
 
 
+def _left_on_a_fresh_import(file: str) -> tuple[str, ...]:
+    dossier = parse_dossier((CURATION_DIR / file).read_text(encoding="utf-8"))
+    shown = {curated_id(dossier.slug, claim.id) for claim in dossier.claims if not claim.retracted}
+    left = [section.field for section in dossier.sections if not set(section.claim_ids()) <= shown]
+    return (f"sections: removed {', '.join(left)}",) if left else ()
+
+
 async def test_every_dossier_imports_and_exporting_then_importing_it_again_changes_nothing(
     session: AsyncSession, tmp_path: Path
 ) -> None:
@@ -54,8 +62,9 @@ async def test_every_dossier_imports_and_exporting_then_importing_it_again_chang
     again = await _import_all(session, tmp_path)
     for export in run.exports:
         page = "curatedCategory" if export.file.startswith(CATEGORY_PREFIX) else "curatedCraft"
-        expected = {page: 1} if export.status == LAYOUT else {}
-        assert export.status in (SAME, LAYOUT), (export.file, export.changes)
+        left = _left_on_a_fresh_import(export.file)
+        expected = {page: 1} if export.status == LAYOUT or left else {}
+        assert export.status in (SAME, LAYOUT) or export.changes == left, (export.file, export.changes)
         assert again[export.file] == expected, export.file
     assert await _events(session) == events
 

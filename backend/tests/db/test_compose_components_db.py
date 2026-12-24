@@ -20,6 +20,7 @@ from .shared_works import imported_only
 pytestmark = pytest.mark.db
 
 SANGANERI = "Sanganeri-Hand-Block-Printing"
+BAGRU = "Bagru-Hand-Block-Print"
 AJRAKH = "Kutch-Ajrakh"
 RECORDS = {
     6293: PubChemCompound(6293, "Alizarin", "C14H8O4", "240.21", None, None, None),
@@ -83,12 +84,19 @@ async def test_sanganeri_s_own_reactions_compose_its_player_and_cite_none_of_kut
     assert spec is not None
     assert [step["name"] for step in spec["steps"]] == [
         "Mordant printing",
+        "Mordant printing: ferric tannate",
         "Alizarin dyeing",
         "Alizarin dyeing: black colour",
+        "Alizarin dyeing: red",
+        "Sun bleaching",
         "Indigo dyeing",
+        "Indigo dyeing: indigo",
+        "Indigo dyeing: leuco-indigo",
+        "Alum fixing of the yellow",
     ]
     cited = {claim for unit in component.proposal.units.values() for claim in unit.claim_ids}
-    assert cited == {curated_id(SANGANERI, key) for key in ("C059", "C060", "C063")}
+    reactions = ("C059", "C060", "C063", "C156", "C157", "C158", "C159", "C160", "C161")
+    assert cited == {curated_id(SANGANERI, key) for key in reactions}
     assert cited <= await owned(session, SANGANERI)
     assert not cited & await owned(session, AJRAKH)
 
@@ -96,12 +104,10 @@ async def test_sanganeri_s_own_reactions_compose_its_player_and_cite_none_of_kut
 async def test_a_page_without_its_colours_after_is_told_what_to_propose_and_ajrakh_s_dips_in_its_own(
     session: AsyncSession, tmp_path: Path
 ) -> None:
-    await imported_only(session, tmp_path, AJRAKH, SANGANERI)
-    refused = await compose_component(session, ComposeDeps(), SANGANERI, "dip_player", About())
+    await imported_only(session, tmp_path, AJRAKH, BAGRU)
+    refused = await compose_component(session, ComposeDeps(), BAGRU, "dip_player", About())
     assert refused.components == ()
-    assert any(
-        "propose_structure STAGE_AFTER for Sanganeri-Hand-Block-Printing" in gap for gap in refused.missing
-    )
+    assert any(f"propose_structure STAGE_AFTER for {BAGRU}" in gap for gap in refused.missing)
     held = await craft_held(session, AJRAKH)
     assert held is not None
     indigo = held.stage("P08")
