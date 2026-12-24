@@ -20,6 +20,7 @@ import { shownPage } from "../lib/monographShownPage";
 import { PAGE_DOWNLOAD_BUSY, PAGE_DOWNLOAD_FAILED, PAGE_DOWNLOAD_LABEL, pageDownloads, pageSubject, type PageSubject } from "../lib/pageExport";
 
 import { generatedDocument } from "./generatedMonographFixture";
+import { eagerModules } from "./moduleGraph";
 import { goldenDocument } from "./monographNative";
 
 const Frame = MonographFrame as ComponentType<Omit<ComponentProps<typeof MonographFrame>, "children">>;
@@ -109,6 +110,13 @@ test("on Kutch Ajrakh the control sits after the approved page's main, which it 
     )
   );
   expect(mainOf(html)).toBe(mainOf(before));
+});
+
+test("the page ships only Download's button; its list, popover and API client load when it is pressed", () => {
+  const eager = [...eagerModules("@/components/monograph/PageDownload")];
+  expect(eager).toContain("components/learn/DownloadTrigger.tsx");
+  for (const lazy of ["components/monograph/PageDownloadList.tsx", "components/learn/DownloadList.tsx", "components/ui/AnchoredPopover.tsx", "lib/lessonApi.ts", "lib/api.ts"]) expect(eager).not.toContain(lazy);
+  expect([...eagerModules("@/components/learn/DownloadMenu")]).toContain("components/learn/DownloadList.tsx");
 });
 
 function trigger(busy: boolean): string {

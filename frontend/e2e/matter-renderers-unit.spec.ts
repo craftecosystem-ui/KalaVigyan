@@ -1,3 +1,6 @@
+import { readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+
 import { expect, test } from "@playwright/test";
 import { createElement } from "react";
 
@@ -30,7 +33,9 @@ import {
 } from "@/lib/reactionPlayer";
 import { ShapeError } from "@/lib/shape";
 
+import { CONTENT_SECURITY_POLICY } from "../next.config";
 import { attribute, FIXED_WIDE_WIDTH, gridTracks, SHRINKABLE_TRACK, withApp, withReading } from "./explainerRender";
+import { eagerModules, FRONTEND, staticImports } from "./moduleGraph";
 import { PHASE_B, phaseBBlock, readRepo } from "./phaseBFixture";
 
 const player = () => phaseBBlock("reaction_player", "s4.b1");
@@ -267,6 +272,29 @@ test("the matter blocks join the answer's one numbering: reactions by their cita
     ["9187df8b-62e3-510a-ba5d-827ec098c84c", 6],
     [ALIZARIN_RECORD, 7]
   ]);
+});
+
+function sourceFiles(folder: string): string[] {
+  return readdirSync(folder).flatMap((name) => {
+    const path = join(folder, name);
+    if (statSync(path).isDirectory()) return sourceFiles(path);
+    return /\.tsx?$/.test(name) ? [path] : [];
+  });
+}
+
+test("3Dmol.js is pinned, reached only through its adapter, loaded on demand and needs nothing new from the CSP", () => {
+  const manifest = JSON.parse(readFileSync(join(FRONTEND, "package.json"), "utf8")) as { dependencies: Record<string, string> };
+  expect(manifest.dependencies["3dmol"]).toMatch(/^\d+\.\d+\.\d+$/);
+  const users = ["app", "components", "lib"].flatMap((folder) => sourceFiles(join(FRONTEND, folder))).filter((file) => readFileSync(file, "utf8").includes('"3dmol"'));
+  expect(users.map((file) => file.slice(FRONTEND.length + 1).replace(/\\/g, "/"))).toEqual(["lib/moleculeViewer.ts"]);
+  const adapter = readFileSync(join(FRONTEND, "lib", "moleculeViewer.ts"), "utf8");
+  expect(staticImports(adapter)).not.toContain("3dmol");
+  expect(adapter.match(/import\("3dmol"\)/g)).toHaveLength(1);
+  for (const file of eagerModules("@/components/answer/blockRenderers")) {
+    expect(staticImports(readFileSync(join(FRONTEND, file), "utf8")), file).not.toContain("3dmol");
+  }
+  expect(CONTENT_SECURITY_POLICY.split(/[\s;]+/)).not.toContain("'unsafe-eval'");
+  expect(CONTENT_SECURITY_POLICY).not.toMatch(/pubchem|3dmol/i);
 });
 
 test("matter renderers lay out in shrinkable columns so nothing widens a phone page", () => {

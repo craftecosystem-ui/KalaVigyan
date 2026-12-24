@@ -8,6 +8,8 @@ import { chemistryAsks, chemistryKey, documentChemistry, equationPieces } from "
 import type { MonographDocument } from "../lib/monographDocument";
 import { renderedChemistry } from "../lib/server/renderedChemistry";
 
+import { eagerModules } from "./moduleGraph";
+
 const ALUM = "KAl(SO4)2·12H2O";
 const REACTION = "Fe + 2 CH3COOH -> Fe(CH3COO)2 + H2";
 
@@ -34,13 +36,14 @@ test("an answer block's formulas are drawn inline, its equations term by term so
   expect(documentChemistry(documentWith("reaction_player", spec))).toEqual([]);
 });
 
-test("the page draws its chemistry on the server and the equation reads it", () => {
+test("the page draws its chemistry on the server and the equation reads it without the typesetter", () => {
   const rendered = renderedChemistry([{ equation: ALUM, display: false }]);
   expect(Object.keys(rendered)).toEqual([chemistryKey(ALUM, false)]);
   expect(rendered[chemistryKey(ALUM, false)]).toContain('class="katex"');
   const html = renderToStaticMarkup(createElement(RenderedChemistryProvider, { rendered }, createElement(ChemEquation, { equation: ALUM, display: false })));
   expect(html).toContain(`aria-label="${ALUM}"`);
   expect(html).toContain('class="katex"');
+  expect([...eagerModules("@/components/answer/ChemEquation")]).not.toContain("lib/chemistry.ts");
 });
 
 test("an equation the page did not draw shows its text until the typesetter has loaded", () => {

@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
 
@@ -8,6 +9,7 @@ import { placeRows } from "@/lib/craftPlaces";
 import { parseShape, ShapeError } from "@/lib/shape";
 
 import { CRAFT_PAGE_GOLDEN, curatedPage, pageEvidence, rawPage, REGISTER_PAGE_GOLDEN, registerPage } from "./craftPageFixture";
+import { eagerModules, FRONTEND } from "./moduleGraph";
 
 const OUTSIDE = "00000000-0000-4000-8000-000000000001";
 const PERSONAL_KEYS = /"(userId|answerId|createdFromAnswerId|requestedById|askedBy|email)":/;
@@ -106,6 +108,28 @@ test("sources are listed once in reading order, grouped, borrowed ones naming th
   expect(page.sources.slice(0, order.length).map((source) => source.id)).toEqual(order);
   expect(refused((body) => (body.sources[0].group = "FAMILY"))).toThrow(/monograph/);
   expect(refused((body) => body.sources.push(body.sources[0]))).toThrow(/once/);
+});
+
+test("the craft page loads the monograph or the craft list's record only when it draws it, draws no tabs and mounts no generator", () => {
+  const route = readFileSync(join(FRONTEND, "app", "(reading)", "crafts", "[slug]", "page.tsx"), "utf8");
+  const lazy = [...route.matchAll(/dynamic\(\(\) => import\("([^"]+)"\)/g)].map((found) => found[1]);
+  expect(lazy).toEqual(["@/components/monograph/MonographShellPage", "@/components/monograph/MonographDocumentPage", "@/components/craft/CraftWithoutMonograph"]);
+  const eager = [...eagerModules("@/app/(reading)/crafts/[slug]/page")];
+  expect(eager.filter((file) => /components\/(monograph|craft)\//.test(file))).toEqual([]);
+  const graph = [...new Set([...eager, ...lazy.flatMap((entry) => [...eagerModules(entry)])])];
+  const texts = graph.map((file) => readFileSync(join(FRONTEND, file), "utf8"));
+  expect(graph).toContain("lib/craftPageContract.ts");
+  expect(graph).toContain("lib/monographDocumentShape.ts");
+  expect(graph).toContain("components/monograph/MonographShellPage.tsx");
+  expect(graph).toContain("components/monograph/MonographDocumentPage.tsx");
+  expect(graph).toContain("components/craft/CraftWithoutMonograph.tsx");
+  const shellPage = [...eagerModules("@/components/monograph/MonographShellPage")];
+  expect(shellPage.filter((file) => /MonographDocumentPage|MonographChapters|ComponentSlot\.tsx/.test(file))).toEqual([]);
+  expect([...eagerModules("@/components/answer/ChemEquation")]).not.toContain("lib/chemistry.ts");
+  expect(graph).toContain("components/monograph/kinds/blocks/LazyAnswerBlockView.tsx");
+  expect(graph.filter((file) => /kinds\/blocks\/AnswerBlockView|components\/answer\/blockRenderers/.test(file))).toEqual([]);
+  expect(graph.filter((file) => /CraftScreen|CraftTabs|CraftReference|craftMedia|StageMedia|mediaContract/.test(file))).toEqual([]);
+  expect(texts.filter((text) => /\/(profile|process)`/.test(text))).toEqual([]);
 });
 
 test("the client drops the chapters no screen draws, and reads a page with or without them (decision 0162)", () => {

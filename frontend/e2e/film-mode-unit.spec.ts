@@ -41,6 +41,7 @@ import { checkedScript, type ListenScript } from "@/lib/listen";
 import { parseShape } from "@/lib/shape";
 
 import { attribute, shownText, withApp, withReading } from "./explainerRender";
+import { eagerModules } from "./moduleGraph";
 import { phaseBBlock, readRepo } from "./phaseBFixture";
 import { phaseCBlock } from "./playFixture";
 
@@ -361,7 +362,7 @@ test("the ask screen hands the config's film offer through the explainer to the 
   expect(started(undefined)).not.toContain('data-testid="film-score"');
 });
 
-test("Film is offered exactly where Listen is", () => {
+test("Film is offered exactly where Listen is, and its code loads only when it starts", () => {
   expect(view(finished("done"), ["en"])).toContain('data-testid="film-start"');
   expect(view(finished("done"), ["en"])).toContain('data-testid="listen-start"');
   expect(view(finished("done"), [])).not.toContain('data-testid="film-start"');
@@ -371,4 +372,9 @@ test("Film is offered exactly where Listen is", () => {
     createElement(ExplainerHeader, { understood: null, depthLabel: null, language: ENGLISH, change: { parts: new Set<UnderstoodPart>(), onChange: () => undefined }, shown: { translated: false, original: false, onShow: () => undefined }, onListen: null, onFresh: null, onFilm: () => undefined })
   );
   expect(header).toMatch(/data-testid="film-start"><svg[^]*<\/svg>Film<\/button>/);
+  const eager = eagerModules("@/app/(protected)/ask/page");
+  expect(eager.has("components/answer/ExplainerView.tsx")).toBe(false);
+  expect(readRepo("frontend", "app", "(protected)", "ask", "page.tsx")).toContain('dynamic(() => import("@/components/answer/ExplainerView")');
+  for (const file of [...eager, ...eagerModules("@/components/answer/ExplainerView")]) expect(file.startsWith("components/answer/film/"), file).toBe(false);
+  expect(readRepo("frontend", "components", "answer", "ExplainerView.tsx")).toContain('import("@/components/answer/film/FilmPlayer")');
 });

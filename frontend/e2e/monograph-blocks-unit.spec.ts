@@ -22,6 +22,7 @@ import { ShapeError } from "../lib/shape";
 import type { SourceRef } from "../lib/types";
 
 import { goldenBlock, rawPage } from "./craftPageFixture";
+import { eagerModules } from "./moduleGraph";
 
 const LABEL = "kutch-ajrakh/blocks/made-ladder";
 const LADDER_STAGES = 14;
@@ -115,6 +116,12 @@ test("a block's numerals are the document's numbers for its listed sources", () 
   const numbers = sourceNumbers(parsed, document.content.sources);
   expect([...numbers.values()]).toEqual(parsed.sources.map((_, at) => at + 3));
   expect([...numbers.keys()]).toEqual(parsed.sources.map((listed) => listed.ref.id));
+});
+
+test("a monograph loads the answer renderers only when it places an answer block", () => {
+  const eager = eagerModules("@/components/monograph/componentViews");
+  expect(eager.has("components/monograph/kinds/blocks/index.ts")).toBe(true);
+  expect([...eager].filter((file) => file === "components/monograph/kinds/blocks/AnswerBlockView.tsx" || file === "components/answer/blockRenderers.ts")).toEqual([]);
 });
 
 test("the document draws an answer block natively, as the answer's own ladder inside its figure, its renderers loaded on demand", async () => {
