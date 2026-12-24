@@ -104,7 +104,8 @@ def test_a_claim_a_review_withdrew_is_reported() -> None:
     claims = {**stored.claims, claim_id: {**stored.claims[claim_id], "status": "RETRACTED"}}
     found = stored_export(replace(stored, claims=claims), git_of(AJRAKH))
     assert found.reviewed == ("C001: RETRACTED",)
-    assert found.status == SAME
+    assert found.exported.dossier.claim("C001").retracted
+    assert (found.status, found.changes) == (CHANGED, ("claims: changed C001 (retracted)",))
 
 
 def test_a_source_the_dossier_does_not_own_is_refused_without_git() -> None:

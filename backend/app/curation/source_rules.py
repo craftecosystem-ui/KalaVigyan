@@ -54,7 +54,7 @@ def link_problem(url: str) -> str | None:
 
 
 def personal_data_problems(dossier: Dossier) -> list[Problem]:
-    plain = dossier.model_dump(mode="json", by_alias=True)
+    plain = dossier.model_dump(mode="python", by_alias=True)
     return [
         Problem(where, f"carries personal data ({', '.join(labels)})")
         for where, text in _texts(plain, "")
@@ -69,6 +69,6 @@ def _texts(value: Any, where: str) -> Iterator[tuple[str, str]]:
         for key, item in value.items():
             if key not in LINK_KEYS:
                 yield from _texts(item, f"{where}.{key}" if where else key)
-    elif isinstance(value, list):
+    elif isinstance(value, (list, tuple)):
         for index, item in enumerate(value):
             yield from _texts(item, f"{where}.{index}")

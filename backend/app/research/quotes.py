@@ -14,6 +14,7 @@ from .stated_figures import (
 from .storable import storable_text
 
 __all__ = [
+    "FACT_QUOTE_MIN_CHARS",
     "FORMULA",
     "QUOTE_MIN_CHARS",
     "QUOTE_OVERLAP_MIN",
@@ -28,12 +29,14 @@ __all__ = [
     "normalise_quote_text",
     "numbers_in",
     "occurs_in_key",
+    "quote_chars",
     "quote_found",
     "quote_key",
     "quote_occurs",
     "quote_overlap",
     "reread_found",
     "rounded_figures",
+    "short_fact_quote",
     "spans_in_key",
     "states_value",
     "trivial_quote",
@@ -42,6 +45,7 @@ __all__ = [
 ]
 
 QUOTE_MIN_CHARS = 20
+FACT_QUOTE_MIN_CHARS = 25
 QUOTE_OVERLAP_MIN = 0.5
 STEM_CHARS = 4
 
@@ -225,6 +229,14 @@ def _within_words(needle: str, body: str) -> re.Pattern[str]:
 
 def trivial_quote(quote: str) -> bool:
     return len(quote_key(quote)) < QUOTE_MIN_CHARS
+
+
+def quote_chars(quote: str) -> int:
+    return len(normalise_quote_text(quote))
+
+
+def short_fact_quote(quote: str) -> bool:
+    return quote_chars(quote) < FACT_QUOTE_MIN_CHARS
 
 
 def quote_overlap(text: str, quotes: Iterable[str]) -> float:

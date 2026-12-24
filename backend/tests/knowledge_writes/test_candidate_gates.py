@@ -43,7 +43,7 @@ def test_a_quote_the_page_does_not_hold_or_a_trivial_quote_is_refused() -> None:
     assert not outcome.passed
     assert outcome.reasons == [
         f"quote 1 from {PAGE_URL} is not in the page as fetched",
-        f"quote 2 from {PAGE_URL} is shorter than 20 characters",
+        f"quote 2 from {PAGE_URL} is shorter than 25 characters",
     ]
 
 

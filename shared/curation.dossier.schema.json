@@ -136,6 +136,11 @@
           ],
           "title": "Sensitivity",
           "type": "string"
+        },
+        "retracted": {
+          "default": false,
+          "title": "Retracted",
+          "type": "boolean"
         }
       },
       "required": [

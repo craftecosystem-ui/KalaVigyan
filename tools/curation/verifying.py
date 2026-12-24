@@ -21,7 +21,7 @@ from app.curation.dossier import Dossier, parse_dossier
 from app.curation.files import check_path
 from app.curation.parts import Source
 from app.curation.problems import schema_problems
-from app.research.quotes import match_key, quote_found
+from app.research.quotes import match_key, reread_found
 from pydantic import ValidationError
 
 from .output import relative_label, utf8_console, write_text_atomically
@@ -52,7 +52,7 @@ def verify_dossier(
             source_id=quote.source_id,
             quote=quote.quote,
             result="PASS"
-            if quote.source_id in keys and quote_found(quote.quote, keys[quote.source_id])
+            if quote.source_id in keys and reread_found(quote.quote, keys[quote.source_id])
             else "FAIL",
         )
         for claim in dossier.claims

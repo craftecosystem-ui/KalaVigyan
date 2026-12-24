@@ -98,6 +98,7 @@ class Claim(ContractModel):
     quotes: list[CitedQuote] = Field(min_length=1)
     hypothesis: bool = False
     sensitivity: Sensitivity = "OPEN"
+    retracted: bool = False
 
 
 class Conflict(ContractModel):

@@ -24,7 +24,7 @@ from .answer_events import cited_claims
 from .category_plan import CategoryPlan, CategoryTarget, category_plan
 from .curated_category_index import CuratedCategoryPage, indexed_category_overview, stored_category_page
 from .curation_approvals import category_approvals, unheld_approvals
-from .curation_claims import write_claims
+from .curation_claims import unreviewed_retractions, write_claims
 from .curation_import import BEHIND, IMPORTED, REFUSED, dossier_digest, write_pieces
 from .curation_overview import OverviewPieces, overview_pieces
 from .curation_sections import publish_dossier_sections
@@ -130,6 +130,11 @@ async def import_category(
     behind = await unheld_approvals(session, category_approvals(category.id), plan)
     if behind:
         return CategoryOutcome(_file(dossier.slug), BEHIND, dossier.slug, dossier.version, problems=behind)
+    retracted = await unreviewed_retractions(session, dossier)
+    if retracted:
+        return CategoryOutcome(
+            _file(dossier.slug), REFUSED, dossier.slug, dossier.version, problems=retracted
+        )
     plan = plan.with_sources(await planned_aliases(session, plan.part("sources")))
     marked = category_curated_claims(category.id)
     note = f"curation import {dossier.slug} v{dossier.version}"

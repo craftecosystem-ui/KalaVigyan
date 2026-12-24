@@ -5,12 +5,12 @@ from itertools import combinations
 
 from app.models.knowledge import QUOTE_MAX_CHARS
 from app.research.hedges import dropped_hedges, unsourced_hedges
+from app.research.quotes import FACT_QUOTE_MIN_CHARS, quote_chars, short_fact_quote
 
 from .dossier import Dossier
 from .duplicates import near_duplicates
 from .figures import figure_gaps
-from .limits import CLAIM_WORDS_MAX, CLAIM_WORDS_MIN, CURATED_QUOTE_MIN_CHARS
-from .matching import quote_chars
+from .limits import CLAIM_WORDS_MAX, CLAIM_WORDS_MIN
 from .parts import Claim
 from .problems import Problem
 from .references import references
@@ -60,7 +60,8 @@ def duplicate_problems(dossier: Dossier) -> list[Problem]:
     linked = {
         frozenset(pair) for conflict in dossier.conflicts for pair in combinations(conflict.claim_ids, 2)
     }
-    pairs = near_duplicates([(claim.id, claim.text) for claim in dossier.claims], linked=linked)
+    shown = [(claim.id, claim.text) for claim in dossier.claims if not claim.retracted]
+    pairs = near_duplicates(shown, linked=linked)
     return [
         Problem(
             pair.second,
@@ -123,12 +124,12 @@ def _quote_problems(claim: Claim) -> list[Problem]:
     seen: set[tuple[str, str]] = set()
     for index, quote in enumerate(claim.quotes):
         where = f"{claim.id}.quotes.{index}"
-        chars = quote_chars(quote.quote)
-        if chars < CURATED_QUOTE_MIN_CHARS:
+        if short_fact_quote(quote.quote):
             found.append(
                 Problem(
                     where,
-                    f"the quote has {chars} characters; a quote has {CURATED_QUOTE_MIN_CHARS} to {QUOTE_MAX_CHARS}",
+                    f"the quote has {quote_chars(quote.quote)} characters; "
+                    f"a quote has {FACT_QUOTE_MIN_CHARS} to {QUOTE_MAX_CHARS}",
                 )
             )
         if (quote.source_id, quote.quote) in seen:

@@ -9,9 +9,10 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.curation.files import CURATION_DIR, check_path
 from app.models import Claim, ReviewEvent
 from app.services.category_import import import_categories
-from app.services.curation_import import import_curation
+from app.services.curation_claims import UNREVIEWED_RETRACTION
+from app.services.curation_import import REFUSED, import_curation
 from app.services.curation_keys import curated_id
-from app.services.dossier_export import CURRENT, LAYOUT, SAME, export_dossier, export_dossiers
+from app.services.dossier_export import CHANGED, CURRENT, LAYOUT, SAME, export_dossier, export_dossiers
 
 from ..curation.import_support import AJRAKH
 from .shared_works import imported_only
@@ -65,4 +66,12 @@ async def test_a_claim_a_review_retracted_is_reported_and_kept(session: AsyncSes
     await session.execute(update(Claim).where(Claim.id == claim_id).values(status=RETRACTED))
     found = await export_dossier(session, AJRAKH)
     assert found.reviewed == (f"C001: {RETRACTED}",)
-    assert found.status == SAME
+    assert found.exported.dossier.claim("C001").retracted
+    assert found.status == CHANGED
+    marked = found.text.replace('"id": "C002",', '"id": "C002",\n      "retracted": true,', 1)
+    (tmp_path / found.file).write_text(marked, encoding="utf-8")
+    (outcome,) = (await import_curation(session, directory=tmp_path)).dossiers
+    assert (outcome.status, outcome.problems) == (
+        REFUSED,
+        (UNREVIEWED_RETRACTION.format(claim="C002", held="holds it APPROVED"),),
+    )

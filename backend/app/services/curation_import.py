@@ -27,7 +27,7 @@ from . import knowledge_view
 from .answer_events import cited_claims
 from .curated_index import CuratedPage
 from .curation_approvals import craft_approvals, unheld_approvals
-from .curation_claims import craft_curated_claims, withdraw_seed_edges, write_claims
+from .curation_claims import craft_curated_claims, unreviewed_retractions, withdraw_seed_edges, write_claims
 from .curation_overview import OverviewPieces, indexed_overview, overview_pieces
 from .curation_plan import CurationPlan, curation_plan
 from .curation_rows import CraftTarget
@@ -185,6 +185,9 @@ async def import_dossier(
     behind = await unheld_approvals(session, craft_approvals(craft.id), plan)
     if behind:
         return DossierOutcome(f"{craft.slug}.json", BEHIND, craft.slug, dossier.version, problems=behind)
+    retracted = await unreviewed_retractions(session, dossier)
+    if retracted:
+        return DossierOutcome(f"{craft.slug}.json", REFUSED, craft.slug, dossier.version, problems=retracted)
     plan = plan.with_sources(await planned_aliases(session, plan.part("sources")))
     note = f"curation import {dossier.craft_slug} v{dossier.version}"
     marked = craft_curated_claims(craft.id)

@@ -7,7 +7,6 @@ from types import ModuleType
 from app.curation.limits import (
     CLAIM_WORDS_MAX,
     CLAIM_WORDS_MIN,
-    CURATED_QUOTE_MIN_CHARS,
     DISCIPLINE_CLAIMS_MIN,
     PICTURES_MAX,
 )
@@ -38,6 +37,7 @@ from app.research.page_holds import HOLD_DAYS
 from app.research.page_proposals import (
     PAGE_BYTES_MAX,
 )
+from app.research.quotes import FACT_QUOTE_MIN_CHARS
 
 REPOSITORY = Path(__file__).resolve().parents[3]
 CRAFT_PAGES = REPOSITORY / ".claude" / "skills" / "kalavigyan-craft-pages"
@@ -121,7 +121,7 @@ def gaps_script() -> ModuleType:
 
 def test_the_quote_rules_state_the_limits_the_gates_and_the_checker_apply() -> None:
     quotes = flat(reference_text("quotes"))
-    assert f"{CURATED_QUOTE_MIN_CHARS} to {QUOTE_MAX_CHARS} characters" in quotes
+    assert f"{FACT_QUOTE_MIN_CHARS} to {QUOTE_MAX_CHARS} characters" in quotes
     assert f"{CLAIM_WORDS_MIN} to {CLAIM_WORDS_MAX} words" in quotes
     assert f"up to {PROPOSAL_SOURCES_MAX} sources, each with up to {PROPOSAL_QUOTES_MAX} quotes" in quotes
     assert f"up to {NUMBER_WORDS[PROPOSAL_FIELDS_MAX]} further fields" in flat(reference_text("fields"))

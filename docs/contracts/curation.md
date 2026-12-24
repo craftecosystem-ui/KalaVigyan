@@ -136,6 +136,7 @@ search stays under `searched`.
 | `quotes` | at least one `{sourceId, locator, quote}`: `quote` verbatim from the text `fetch.py` shows, in the source's language, 25 to 300 characters once normalised; `locator` a page, section, paragraph, line or timestamp |
 | `hypothesis` | true only when the source states it as uncertain, a theory or a legend |
 | `sensitivity` | a stored `SENSITIVITIES` value; `OPEN` unless the claim names a living private person beyond what a published source states |
+| `retracted` | written by the export, never by hand: true for a claim a person's review retracted, which the dossier keeps (the export's `reviewed`); the near-identical rule (check 6) leaves it out, and the import refuses a file that marks a claim the database does not hold retracted (decision 0307) |
 
 `corroborated` is computed, never written: two or more quotes from different publishers
 (`curation/index.corroborated`; the publisher is the source's `publisher`, else its URL's host).
@@ -465,6 +466,11 @@ already meets every item; the checker catches some, the critic the rest.
   a cell (`\|`) read as `|` (`research/quotes.match_key`, `quote_found`; decision 0273),
   starting and ending on a word boundary and never inside a number (`50` does not occur in
   `150`). Case is folded for matching only; the dossier keeps the quote as copied.
+- `verify.py` also passes a quote whose reading differs only in the spacing the nightly re-check
+  allows: a space inside a word with a side that has no vowel, a space before punctuation, a
+  spaced or line-end hyphen between letters (`research/quotes.reread_found`, decision 0304 item 3,
+  the same function; decision 0307). It only adds passes, so `VERIFY_TOOL` stays
+  `kalavigyan-curation-verify/2` and no check file made before it goes stale.
 
 ## The check file (`curation/check_file.py`)
 
@@ -510,9 +516,11 @@ One line per problem, `<file>: <where>: <message>`, and a non-zero exit on any:
    districts and states as the LGD register names them (with the closest names suggested).
 4. Claims: 8 to 40 words, one sentence; the number rule and the hedge rules (below); no
    relationship sentence (below).
-5. Quotes 25 to 300 characters once normalised, none repeated within a claim.
+5. Quotes 25 to 300 characters once normalised (`research/quotes.short_fact_quote`, the floor
+   the QUOTES gate applies to every proposed quote too), none repeated within a claim.
 6. No two claims with near-identical texts (rapidfuzz `ratio` or `token_sort_ratio` of the
-   case-folded, punctuation-free texts at least 90) unless linked in one conflict.
+   case-folded, punctuation-free texts at least 90) unless linked in one conflict; a claim
+   marked `retracted` is left out, since the dossier keeps it only as the review's record.
 7. Hypotheses: each cited by an open question; none cited as a fact anywhere else.
 8. Reliability: no claim resting on D sources only, prices excepted.
 9. Sources: each quoted by a claim; no tracking parameters; no search-result or redirect URL.
@@ -523,7 +531,8 @@ One line per problem, `<file>: <where>: <message>`, and a non-zero exit on any:
 11. The overview sentence rule; each section's discipline with 3 or more claims.
 12. No personal contact details in any text field (`research/evidence.personal_data_in`:
     email addresses, spoken email addresses, phone-like and Aadhaar-like numbers); URL fields
-    are not scanned.
+    are not scanned, nor a value the dossier model types as an id (a reviewed section's
+    `reviewedBy` and the stored claim ids its sentences cite are UUIDs, never text).
 13. Coverage class matches the targets of the dossier's scope; the scope rules (no GI record for
     a family or category; a category's sub-categories, member crafts and sections; no
     `subCategories` or `crafts` outside a category).
@@ -682,6 +691,10 @@ approval (`C161 (native name, approved 2026-11-20) is held by the database and n
 `... is worded otherwise in this file than the database holds it`, or `the conflict between C012
 and C014 (approved ...) is held by the database and not by this file`). A `BEHIND` dossier does not
 stop the release. An approved fact leaves its dossier only through review (a retraction).
+**A retraction comes only from review (decision 0307).** A file that marks a claim `retracted`
+while the database holds that fact otherwise, or not at all, is `REFUSED` before anything is
+written, one line a claim (`C002 is marked retracted in this file, but the database holds it
+APPROVED; a fact is retracted only through review`, `curation_claims.unreviewed_retractions`).
 Imported claims and pieces get their vectors from the nightly `embed_knowledge`. The craft page
 that reads all this is `docs/contracts/craft-page.md`.
 

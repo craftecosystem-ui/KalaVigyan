@@ -10,8 +10,10 @@ from sqlalchemy import ColumnElement, Select, func, select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.curation.dossier import Dossier
 from app.models import Claim, CuratedClaim, ReviewEvent
 from app.research.retrieval import HIDDEN_CLAIM_STATUSES
+from app.research.review_queue import RETRACTED_STATUS
 
 from .curation_keys import (
     CURATED_STATUS,
@@ -19,6 +21,7 @@ from .curation_keys import (
     CURATION_LEVELS,
     SUPERSEDED_STATUS,
     WITHDRAWN_STATUS,
+    curated_id,
 )
 from .curation_writes import BATCH, update_rows
 from .differ_clearances import cleared_claims
@@ -26,6 +29,7 @@ from .sources_differ import differing_claims, settle_sources_differ
 
 __all__ = [
     "EDGE_WITHDRAWN_NOTE",
+    "UNREVIEWED_RETRACTION",
     "ClaimWrites",
     "StoredClaim",
     "claim_writes",
@@ -34,11 +38,13 @@ __all__ = [
     "review_event",
     "stored_curated_claims",
     "superseded_claims",
+    "unreviewed_retractions",
     "withdraw_seed_edges",
     "write_claims",
 ]
 
 EDGE_WITHDRAWN_NOTE = "seed edge sentence withdrawn from display; its relationship stays as structure"
+UNREVIEWED_RETRACTION = "{claim} is marked retracted in this file, but the database {held}; a fact is retracted only through review"
 SEED_EDGE = "EDGE"
 SEED_ORIGIN = "IMPORT"
 CLAIM_UPDATE_COLUMNS = (
@@ -279,3 +285,18 @@ async def withdraw_seed_edges(session: AsyncSession) -> int:
     for chunk in batched(events, BATCH, strict=False):
         await session.execute(insert(ReviewEvent.__table__).values(list(chunk)))
     return len(rows)
+
+
+async def unreviewed_retractions(session: AsyncSession, dossier: Dossier) -> tuple[str, ...]:
+    marked = {curated_id(dossier.slug, claim.id): claim.id for claim in dossier.claims if claim.retracted}
+    if not marked:
+        return ()
+    rows = await session.execute(select(Claim.id, Claim.status).where(Claim.id.in_(list(marked))))
+    held = {row.id: row.status for row in rows.all()}
+    return tuple(
+        UNREVIEWED_RETRACTION.format(
+            claim=key, held=f"holds it {held[claim_id]}" if claim_id in held else "does not hold it"
+        )
+        for claim_id, key in marked.items()
+        if held.get(claim_id) != RETRACTED_STATUS
+    )

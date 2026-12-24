@@ -12,6 +12,7 @@ from app.curation.dossier import Dossier
 from app.curation.entities import Place
 from app.curation.fields import SUBJECT_KINDS, id_kind
 from app.curation.parts import CitedQuote, Claim, Source, Subject
+from app.research.review_queue import RETRACTED_STATUS
 
 from .curation_keys import CURATION_ACTOR, HYPOTHESIS_LEVEL, craft_concept_key
 from .dossier_export_records import Row, StoredCuration, guided, id_number
@@ -102,6 +103,7 @@ def _claim(claiming: _Claiming, claim_id: uuid.UUID) -> Claim:
         quotes=_quotes(claiming.quotes.get(claim_id, []), claiming.source_keys, earlier),
         hypothesis=row["evidenceLevel"] == HYPOTHESIS_LEVEL,
         sensitivity=row["sensitivity"],
+        retracted=row["status"] == RETRACTED_STATUS,
     )
 
 

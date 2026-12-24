@@ -10,7 +10,7 @@ from typing import Any
 from sqlalchemy import ColumnElement, func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.curation.limits import CURATED_QUOTE_MIN_CHARS, DISCIPLINE_CLAIMS_MIN, SECTION_SENTENCES_MIN
+from app.curation.limits import DISCIPLINE_CLAIMS_MIN, SECTION_SENTENCES_MIN
 from app.models import (
     ArtisanContribution,
     Claim,
@@ -48,6 +48,7 @@ from app.research.open_work_gap_tasks import OpenGap
 from app.research.open_work_links import DEAD_SOURCE, UNARCHIVED_SOURCE, sources_in_state
 from app.research.open_work_tasks import chosen_tasks, open_tasks, reviewed_queues, subject_tasks
 from app.research.picture_checks import CHECKED_QUEUE
+from app.research.quotes import FACT_QUOTE_MIN_CHARS
 from app.research.review_queue import READINGS, SECTIONS
 
 from .claim_holds import held_in_queue
@@ -82,7 +83,7 @@ CRAFT_TARGETS = CoverageTargets(
     core_fields=DISCIPLINES,
     facts_min=DISCIPLINE_CLAIMS_MIN,
     section_sentences_min=SECTION_SENTENCES_MIN,
-    quote_chars_min=CURATED_QUOTE_MIN_CHARS,
+    quote_chars_min=FACT_QUOTE_MIN_CHARS,
     quote_chars_max=QUOTE_MAX_CHARS,
     components=True,
 )

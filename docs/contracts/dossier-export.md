@@ -143,7 +143,7 @@ It prints one JSON report: `exportedAt`, `exported`, `changed`, `refused [{slug,
 | `changes` | what differs from git: `version: 2 in git, 3 stored`; per part with ids `claims: added C144; removed C12; changed C13 (text, quotes)` or `reordered`, at most 12 ids then `and N more`; `market: changed` for a part without ids; `the dossier is not in git yet` |
 | `keptFromGit` | each thing taken from git, above |
 | `quotesFailingRecheck` | the dossier's quotes whose stored check is no longer `PASS` |
-| `reviewed` | claims a person's review moved off `APPROVED`, as `C12: RETRACTED`; the dossier keeps them, and the import never undoes a review |
+| `reviewed` | claims a person's review moved off `APPROVED`, as `C12: RETRACTED`; the dossier keeps them, a retracted one marked `retracted: true` so the checks leave it out of the near-identical rule, and the import never undoes a review (decision 0307) |
 
 Exit 2 when a dossier is refused; with `--diff`, 1 when any is `CHANGED` or `NEW`; else 0.
 

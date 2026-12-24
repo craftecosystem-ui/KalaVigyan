@@ -151,7 +151,7 @@ async def test_a_quote_the_gate_would_refuse_fails_with_the_nearest_passage(
         "text": "a paste of lime and gum arabic before the second dyeing",
         "shared": 0.91,
     }
-    assert short["passed"] is False and "shorter than 20 characters" in short["reasons"][0]
+    assert short["passed"] is False and "shorter than 25 characters" in short["reasons"][0]
 
 
 async def test_reading_and_checking_in_one_call_use_the_text_the_signed_in_person_supplied(

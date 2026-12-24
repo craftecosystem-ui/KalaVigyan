@@ -11,7 +11,7 @@ from app.models.knowledge import DIFFERS_ON_CHARS
 
 from .base import ContractModel, PartialDate
 from .licences import open_licence
-from .quotes import QUOTE_MIN_CHARS, quote_key, quote_occurs, trivial_quote, unsupported_figures
+from .quotes import FACT_QUOTE_MIN_CHARS, quote_key, quote_occurs, short_fact_quote, unsupported_figures
 from .stated_prices import stated_prices
 from .vocabulary import Discipline, TrustTier
 
@@ -271,8 +271,10 @@ def _quote_problems(source: CitedSource) -> list[str]:
         return [f"{source.url} could not be read: {source.unread or 'no text came back'}"]
     problems = []
     for index, quote in enumerate(source.quotes, start=1):
-        if trivial_quote(quote):
-            problems.append(f"quote {index} from {source.url} is shorter than {QUOTE_MIN_CHARS} characters")
+        if short_fact_quote(quote):
+            problems.append(
+                f"quote {index} from {source.url} is shorter than {FACT_QUOTE_MIN_CHARS} characters"
+            )
         elif not quote_occurs(quote, source.text):
             problems.append(f"quote {index} from {source.url} is not in {_read_text(source)}")
     return problems
