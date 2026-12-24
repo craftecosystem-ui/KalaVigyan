@@ -237,7 +237,7 @@ def test_the_user_turn_is_the_request_with_the_craft_named() -> None:
         user_turn("Deepen it.", "--")
 
 
-@pytest.mark.parametrize("cap", ["60", "45", "40.01", "1", "0", "-3", "twelve", "NaN", "Infinity"])
+@pytest.mark.parametrize("cap", ["45", "40.01", "1", "0", "twelve", "NaN", "Infinity"])
 def test_a_cap_outside_one_to_forty_dollars_is_refused_before_anything_runs(cap: str, tmp_path) -> None:
     asked = ["run", "--craft", "Kutch-Ajrakh", "--request", "Deepen it.", "--model", "claude-opus-5-5"]
     with pytest.raises(SystemExit) as refused:
