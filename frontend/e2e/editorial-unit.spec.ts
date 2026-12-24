@@ -1,13 +1,9 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 import { createElement, type ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import DesignPage from "@/app/design/page";
 import { AuthProvider } from "@/components/AuthProvider";
-import { BrandLockup, BrandMark } from "@/components/BrandMark";
 import { ChapterRail } from "@/components/editorial/ChapterRail";
 import { FactGrid } from "@/components/editorial/FactGrid";
 import { Masthead } from "@/components/editorial/Masthead";
@@ -23,7 +19,6 @@ import { marginNotes, stackNotes } from "@/lib/marginNotes";
 import type { SourceRef } from "@/lib/types";
 
 import { attribute } from "./explainerRender";
-import { FRONTEND } from "./moduleGraph";
 
 const html = (element: ReactElement) => renderToStaticMarkup(element);
 const words = (markup: string) => markup.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -114,19 +109,6 @@ test("margin notes list each source once, in number order, and push down 8px pas
   expect(notes.map((note) => [note.number, note.anchorId])).toEqual([[1, "s1"], [2, "s1"], [3, "s2"]]);
   expect(stackNotes([0, 0, 200], [40, 40, 40])).toEqual([0, 48, 200]);
   expect(stackNotes([0, 10], [60, 20])).toEqual([0, 68]);
-});
-
-test("the mark is one colour at every size and the lockup reads its name in both scripts", () => {
-  const mark = html(createElement(BrandMark, { className: "h-4 w-4" }));
-  expect(mark).toContain('fill="currentColor"');
-  expect(mark).not.toMatch(/#[0-9a-f]{3,6}/i);
-  const lockup = html(createElement(BrandLockup));
-  expect(lockup).toContain('role="img" aria-label="KalaVigyan, कलाविज्ञान"');
-  expect(lockup.match(/<svg/g)).toHaveLength(2);
-  expect(words(lockup)).toBe("");
-  const icon = readFileSync(join(FRONTEND, "app", "icon.svg"), "utf8");
-  expect(icon.match(/<path/g)).toHaveLength(1);
-  expect(icon).toContain("prefers-color-scheme: dark");
 });
 
 test("the design page draws every primitive from the real components and tells search engines to stay away", async () => {

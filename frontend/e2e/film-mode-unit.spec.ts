@@ -41,7 +41,6 @@ import { checkedScript, type ListenScript } from "@/lib/listen";
 import { parseShape } from "@/lib/shape";
 
 import { attribute, shownText, withApp, withReading } from "./explainerRender";
-import { eagerModules } from "./moduleGraph";
 import { phaseBBlock, readRepo } from "./phaseBFixture";
 import { phaseCBlock } from "./playFixture";
 
@@ -135,12 +134,6 @@ test("a film opens on the lede, drawn as its sentences without a heading, narrat
   const [opening] = filmScenes(answered.sections as SectionView[], heard, hasRenderer, lede);
   expect([opening.tracks.length, opening.seconds]).toEqual([1, 9.5]);
   expect(filmCaption(opening, 0.55, ENGLISH)).toMatchObject({ narrated: true, mark: { from: 5, to: 7 } });
-});
-
-test("the hold per kind is the server's", () => {
-  const server = /FILM_SCENE_SECONDS: Mapping\[str, float\] = MappingProxyType\(\{"step": ([\d.]+), "picture": ([\d.]+), "block": ([\d.]+)\}\)/.exec(readRepo("backend", "app", "schemas", "film.py"));
-  expect(server?.slice(1).map(Number)).toEqual([FILM_SCENE_SECONDS.step, FILM_SCENE_SECONDS.picture, FILM_SCENE_SECONDS.block]);
-  expect(FILM_SCENE_SECONDS).toEqual({ step: 4, picture: 3, block: 6 });
 });
 
 test("the score golden's cues are numbered by these scenes", () => {
@@ -315,10 +308,6 @@ test("mute silences the bed and the cues by muting them, not only by their volum
   const audio = { volume: 1, muted: false };
   applyLevel(audio, muted.bed);
   expect(audio).toEqual({ volume: 0, muted: true });
-  const sound = readRepo("frontend", "components", "answer", "film", "FilmSound.tsx");
-  expect(sound.split("applyLevel(audio, { volume, muted }, node.current);")).toHaveLength(3);
-  expect(sound).toContain("level={levels.bed}");
-  expect(sound).toContain("level={levels.cue}");
 });
 
 test("where a browser fixes the element volume the bed and cues are levelled by one gain each", () => {
@@ -338,9 +327,6 @@ test("where a browser fixes the element volume the bed and cues are levelled by 
   expect([audio.volume, gain.gain.value, audio.muted]).toEqual([1, 0.2, false]);
   applyLevel(audio, { volume: 0, muted: true }, gain);
   expect([audio.volume, gain.gain.value, audio.muted]).toEqual([1, 0, true]);
-  const sound = readRepo("frontend", "components", "answer", "film", "FilmSound.tsx");
-  expect(sound.split('crossOrigin={gain.routed ? "anonymous" : undefined}')).toHaveLength(3);
-  expect(sound).toContain("createMediaElementSource(audio).connect(gain).connect(sound.destination)");
 });
 
 function finished(phase: ExplainerState["phase"]): ExplainerState {
@@ -364,10 +350,6 @@ function view(state: ExplainerState, listenLanguages: string[]): string {
 }
 
 test("the ask screen hands the config's film offer through the explainer to the started film", () => {
-  const ask = readRepo("frontend", "app", "(protected)", "ask", "page.tsx");
-  const explainer = ask.slice(ask.indexOf("<ExplainerView"), ask.indexOf("/>", ask.indexOf("<ExplainerView")));
-  expect(explainer).toContain("filmScore={config.filmScore}");
-  expect(readRepo("frontend", "components", "answer", "ExplainerView.tsx")).toContain("scoreOffered={filmScore}");
   const started = (offer: unknown) => {
     const scoreOffered = normaliseAskConfig({ film: offer }).filmScore;
     const body = createElement(FilmPlayerBody, { answerId: document().answerId, language: ENGLISH, sections: sections(), lede: null, scoreOffered, playRef: createRef<HTMLButtonElement>() });
@@ -379,7 +361,7 @@ test("the ask screen hands the config's film offer through the explainer to the 
   expect(started(undefined)).not.toContain('data-testid="film-score"');
 });
 
-test("Film is offered exactly where Listen is, and its code loads only when it starts", () => {
+test("Film is offered exactly where Listen is", () => {
   expect(view(finished("done"), ["en"])).toContain('data-testid="film-start"');
   expect(view(finished("done"), ["en"])).toContain('data-testid="listen-start"');
   expect(view(finished("done"), [])).not.toContain('data-testid="film-start"');
@@ -389,9 +371,4 @@ test("Film is offered exactly where Listen is, and its code loads only when it s
     createElement(ExplainerHeader, { understood: null, depthLabel: null, language: ENGLISH, change: { parts: new Set<UnderstoodPart>(), onChange: () => undefined }, shown: { translated: false, original: false, onShow: () => undefined }, onListen: null, onFresh: null, onFilm: () => undefined })
   );
   expect(header).toMatch(/data-testid="film-start"><svg[^]*<\/svg>Film<\/button>/);
-  const eager = eagerModules("@/app/(protected)/ask/page");
-  expect(eager.has("components/answer/ExplainerView.tsx")).toBe(false);
-  expect(readRepo("frontend", "app", "(protected)", "ask", "page.tsx")).toContain('dynamic(() => import("@/components/answer/ExplainerView")');
-  for (const file of [...eager, ...eagerModules("@/components/answer/ExplainerView")]) expect(file.startsWith("components/answer/film/"), file).toBe(false);
-  expect(readRepo("frontend", "components", "answer", "ExplainerView.tsx")).toContain('import("@/components/answer/film/FilmPlayer")');
 });

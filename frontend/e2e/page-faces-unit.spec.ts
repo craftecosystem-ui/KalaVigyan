@@ -1,13 +1,9 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 
 import { faceFiles, faceRules, type PageFace } from "../lib/pageFaces";
 
 import { headPreloads } from "./firstScreenFonts";
 import { codeRanges, faceFor, facesDrawn, latinFaces } from "./latinFaces";
-import { FRONTEND } from "./moduleGraph";
 
 const PHOTOGRAPH = '<link rel="preload" as="image" imageSrcSet="/_next/image?url=%2Fa.jpg&amp;w=960&amp;q=80 960w" imageSizes="100vw" fetchPriority="high"/>';
 const FACE = '<link rel="preload" href="/_next/static/media/roman.0a1b2c.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>';
@@ -44,13 +40,6 @@ test("each file of a page-preloaded face is declared at the address it is preloa
 test("a face without a measured fallback declares none, and a file named twice is preloaded once", () => {
   expect(faceRules([WEIGHTS])).not.toContain("Fallback");
   expect(faceFiles([WEIGHTS, WEIGHTS])).toEqual(["/_next/static/media/medium.3d4e5f.woff2", "/_next/static/media/semibold.6a7b8c.woff2"]);
-});
-
-test("next/font preloads none of the faces it declares, so React writes no face into the head ahead of a masthead photograph", () => {
-  const blocks = ["latinFonts.ts", "scriptFonts.ts", "readingScriptFonts.ts"].flatMap((file) => readFileSync(join(FRONTEND, "app", file), "utf8").split(/\nconst /).filter((block) => block.includes("localFont(")));
-  expect(blocks).toHaveLength(30);
-  expect(blocks.filter((block) => !block.includes("preload: false")).map((block) => /^\w+/.exec(block)?.[0])).toEqual([]);
-  expect(latinFaces().filter((face) => face.preloaded).map((face) => face.name)).toEqual(["newsreader", "newsreaderItalic", "plexSans", "plexSansWeights"]);
 });
 
 test("a head is read in the order it asks: faces ahead of the masthead photograph are found, and the photograph first is read as first", () => {

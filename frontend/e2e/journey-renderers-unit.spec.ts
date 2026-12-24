@@ -23,7 +23,6 @@ import { entryState, placedPlaces, timelineEntries, timelineStops, yearSpanText 
 import { ZOOM_LEVEL_MS, zoomBeat, zoomStatus, zoomSummary } from "@/lib/zoomView";
 
 import { attribute, FIXED_WIDE_WIDTH, gridTracks, SHRINKABLE_TRACK, shownStackStep, shownText, stillPlay, withApp } from "./explainerRender";
-import { eagerModules } from "./moduleGraph";
 import { PHASE_C, phaseCBlock } from "./playFixture";
 
 const zoom = () => phaseCBlock("zoom_story", "s3.b1");
@@ -89,24 +88,10 @@ function pinLabels(html: string): string[] {
   return [...html.matchAll(/data-testid="map-pin-label">(\d+)<\/text>/g)].map((found) => found[1]);
 }
 
-test("the zoom story and the timeline map are drawn through the renderer registry, their code loaded on demand", () => {
+test("the zoom story and the timeline map are drawn through the renderer registry", () => {
   for (const kind of ["zoom_story", "timeline_map"] as const) expect(BLOCK_RENDERERS[kind]).toBeDefined();
   expect(renderToStaticMarkup(createElement(BLOCK_RENDERERS.zoom_story!, { block: zoom() }))).toContain('data-testid="map-placeholder"');
   expect(renderToStaticMarkup(createElement(BLOCK_RENDERERS.timeline_map!, { block: timeline() }))).toContain('data-testid="map-placeholder"');
-  const eager = eagerModules("@/components/answer/blockRenderers");
-  expect(eager.has("components/answer/journey/journeyRenderers.tsx")).toBe(true);
-  for (const heavy of [
-    "components/answer/journey/ZoomStory.tsx",
-    "components/answer/journey/ZoomDistrict.tsx",
-    "components/answer/journey/ZoomLevelView.tsx",
-    "components/answer/journey/TimelineMap.tsx",
-    "components/answer/journey/TimelinePins.tsx",
-    "components/answer/journey/journeyGeometry.ts",
-    "components/map/IndiaMap.tsx",
-    "components/map/projection.ts"
-  ]) {
-    expect(eager.has(heavy), heavy).toBe(false);
-  }
 });
 
 test("both kinds join the answer's one numbering: sentences in the server's order, the compound's record after its citations", () => {

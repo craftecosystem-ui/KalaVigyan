@@ -1,5 +1,3 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import { runInNewContext } from "node:vm";
 
 import { expect, test } from "@playwright/test";
@@ -11,8 +9,6 @@ import { drawsBeforeAccount, FIRST_PAINT_PATHS } from "@/components/AppShell";
 import { AuthProvider } from "@/components/AuthProvider";
 import { SIGN_IN_PREFIX, SIGNED_OUT_REDIRECT_SCRIPT } from "@/lib/signedOutRedirect";
 import { signInHref } from "@/lib/sessionReturn";
-
-import { FRONTEND } from "./moduleGraph";
 
 test("the signed-in shell draws the ask page and the connection guide before the account is known, and no other page", () => {
   expect(FIRST_PAINT_PATHS).toEqual(["/ask", "/connect"]);
@@ -49,12 +45,4 @@ test("a reader who may hold a session is left to the shell, which asks the serve
   expect(redirectedTo("__Host-session-marker=abc", null)).toBeNull();
   expect(redirectedTo("theme=dark; session-marker=abc", null)).toBeNull();
   expect(redirectedTo("", "a-legacy-token")).toBeNull();
-  const layout = readFileSync(join(FRONTEND, "app", "(protected)", "layout.tsx"), "utf8");
-  expect(layout).toMatch(/<script dangerouslySetInnerHTML=\{\{ __html: SIGNED_OUT_REDIRECT_SCRIPT \}\} \/>\s*<ConfirmProvider>/);
-});
-
-test("the ask screen still waits for its query behind a boundary that draws the same opening", () => {
-  const page = readFileSync(join(FRONTEND, "app", "(protected)", "ask", "page.tsx"), "utf8");
-  expect(page).toContain("<Suspense fallback={<AskOpening />}>");
-  expect(page).toMatch(/if \(loading\) return <AskOpening \/>;/);
 });

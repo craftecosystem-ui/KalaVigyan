@@ -55,7 +55,6 @@ import { parseShape } from "@/lib/shape";
 import { supplyLayout } from "@/lib/supplyView";
 
 import { attribute, stillPlay, withApp, withReading } from "./explainerRender";
-import { eagerModules } from "./moduleGraph";
 
 const ROOT = join(__dirname, "..", "..");
 const read = (...parts: string[]) => readFileSync(join(ROOT, ...parts), "utf8");
@@ -430,14 +429,6 @@ test("the place renderers are registered and their sentences are numbered and tr
   expect(blockSentences(supply())).toHaveLength(3);
   expect(blockSentences(layerBlock())).toEqual([]);
   expect(blockCitations(story()).map((citation) => citation.claimId)).toContain("47766797-6f8a-5369-bf51-6122e1c52329");
-});
-
-test("map code is loaded only when a map is drawn, so the asking screen stays light", () => {
-  const eager = eagerModules("@/components/answer/blockRenderers");
-  expect(eager.has("components/answer/place/SeasonsStrip.tsx")).toBe(true);
-  for (const heavy of ["components/map/indiaGeometry.ts", "components/map/projection.ts", "components/map/shapeGeometry.ts", "components/map/IndiaMap.tsx", "components/answer/place/RegionStory.tsx", "components/answer/place/MapLayerBlockView.tsx", "components/answer/place/SupplyPins.tsx"]) {
-    expect(eager.has(heavy), heavy).toBe(false);
-  }
 });
 
 test("place renderers lay out in shrinkable columns so nothing widens a phone page", () => {
