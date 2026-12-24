@@ -95,8 +95,8 @@ async def test_sanganeri_s_own_reactions_compose_its_player_and_cite_none_of_kut
         "Alum fixing of the yellow",
     ]
     cited = {claim for unit in component.proposal.units.values() for claim in unit.claim_ids}
-    reactions = ("C059", "C060", "C063", "C156", "C157", "C158", "C159", "C160", "C161")
-    assert cited == {curated_id(SANGANERI, key) for key in reactions}
+    stated = ("C054", "C059", "C060", "C063", "C156", "C157", "C158", "C159", "C160", "C161")
+    assert cited == {curated_id(SANGANERI, key) for key in stated}
     assert cited <= await owned(session, SANGANERI)
     assert not cited & await owned(session, AJRAKH)
 
