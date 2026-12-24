@@ -20,9 +20,9 @@ from app.models import EvalRun
 from app.models.evaluation import EVAL_RUN_KINDS
 from app.research.base import ContractModel
 from app.research.coverage_eval import EvalReport
-from app.retrieval.eval_floors import JUDGE_MEAN, RUBRIC_MEAN, FloorCheck, broken
+from app.retrieval.eval_floors import JUDGE_MEAN, RUBRIC_MEAN, FloorCheck
 from app.retrieval.eval_runs import WeeklyRun, set_measures
-from app.retrieval.release_check import ReleaseCheck
+from app.retrieval.release_check import ReleaseCheck, ReleaseVerdict
 
 from .coverage_eval import answer_checks, floors_applied, floors_hold
 
@@ -139,7 +139,9 @@ def release_check_record(check: ReleaseCheck, times: RunTimes, *, spent_usd: Dec
         cap_usd=None,
         means=set_measures(check.reports),
         floors=check.checks,
-        floors_held=not broken(check.checks) if check.complete else None,
+        floors_held=False
+        if check.verdict is ReleaseVerdict.BELOW_FLOOR
+        else (True if check.complete else None),
     )
 
 

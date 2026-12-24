@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import time
 import uuid
 from collections.abc import Callable, Collection, Mapping, Sequence
 from dataclasses import dataclass, replace
@@ -149,13 +150,31 @@ async def claim_texts(session: AsyncSession, claim_ids: Collection[uuid.UUID]) -
     return texts
 
 
-async def scored(tools: EvalTools, questions: Sequence[GoldenQuestion], pace: EvalPace) -> SetReport:
+@dataclass(frozen=True)
+class _Ready:
+    questions: tuple[GoldenQuestion, ...]
+    ids: dict[str, uuid.UUID]
+    present: set[uuid.UUID]
+    embed: TextEmbedder
+
+
+async def _ready(tools: EvalTools, questions: Sequence[GoldenQuestion]) -> _Ready:
     ids = {key: tools.claim_id(key) for question in questions for fact in question.facts for key in fact}
     async with tools.sessions() as session:
         present = await visible_claims(session, ids.values())
     embed = await prefetched_embedder(tools.embed, [question.question for question in questions])
-    retriever = SessionScopedSearch(tools.sessions, embed=embed, rerank=tools.rerank)
-    return await evaluate_golden(retriever, questions, claim_id=ids.__getitem__, present=present, pace=pace)
+    return _Ready(tuple(questions), ids, present, embed)
+
+
+async def _asked(tools: EvalTools, ready: _Ready, pace: EvalPace) -> SetReport:
+    retriever = SessionScopedSearch(tools.sessions, embed=ready.embed, rerank=tools.rerank)
+    return await evaluate_golden(
+        retriever, ready.questions, claim_id=ready.ids.__getitem__, present=ready.present, pace=pace
+    )
+
+
+async def scored(tools: EvalTools, questions: Sequence[GoldenQuestion], pace: EvalPace) -> SetReport:
+    return await _asked(tools, await _ready(tools, questions), pace)
 
 
 def set_checks(reports: Mapping[str, SetReport], floors: EvalFloors) -> tuple[FloorCheck, ...]:
@@ -204,19 +223,25 @@ async def weekly_run(
 
 
 async def release_run(
-    tools: EvalTools, sets: QuestionSets, *, floors: EvalFloors, deadline: Deadline
+    tools: EvalTools, sets: QuestionSets, *, floors: EvalFloors, seconds: float
 ) -> ReleaseCheck:
-    pace = EvalPace(concurrency=tools.concurrency, deadline=deadline)
     generated = sets.generated.questions if sets.generated is not None else ()
     sample = release_sample(generated, hand_written=len(sets.hand_written))
     warnings = (NO_GENERATED,) if not sample else ()
     try:
-        reports = {HAND_WRITTEN: await scored(tools, sets.hand_written, pace)}
+        ready = {HAND_WRITTEN: await _ready(tools, sets.hand_written)}
         if sample:
-            reports[RELEASE_SAMPLE] = await scored(tools, sample, pace)
+            ready[RELEASE_SAMPLE] = await _ready(tools, sample)
+        pace = EvalPace(concurrency=tools.concurrency, deadline=Deadline.after(seconds))
+        reports: dict[str, SetReport] = {}
+        took: dict[str, float] = {}
+        for name, one in ready.items():
+            started = time.monotonic()
+            reports[name] = await _asked(tools, one, pace)
+            took[name] = round(time.monotonic() - started, 1)
     except AppError as error:
         return ReleaseCheck(warnings=warnings, error=f"{type(error).__name__}: {redact_secrets(str(error))}")
-    return ReleaseCheck(reports=reports, checks=set_checks(reports, floors), warnings=warnings)
+    return ReleaseCheck(reports=reports, checks=set_checks(reports, floors), warnings=warnings, seconds=took)
 
 
 def _with_decisions(report: SetReport, decisions: Sequence[MissDecision]) -> SetReport:

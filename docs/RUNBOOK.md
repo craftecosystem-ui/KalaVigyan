@@ -1101,7 +1101,8 @@ fixture or the category page (`docs/contracts/category-page.md`).
   `handWritten`, `generated` for the weekly whole set and `releaseSample` for the release check's
   sample, and per order, `reranked` and `fused`) as the live numbers improve; a `null` floor is
   reported and never alerts. The release (`blue_green.sh`, `check_retrieval`, within
-  `CHECK_SECONDS`, 180) stops below a retrieval floor and warns when it could not compare one,
+  `CHECK_SECONDS`, 330 at most, timed from after both sets are embedded) stops below a retrieval
+  floor of any set it asked in full and warns when it could not compare one, naming the set,
   including when a rerank failed and kept the fused order.
 - **Craft-matching cases**: after the craft master list or `craft_aliases.json` changes, rebuild them
   from `backend/` with `.venv/Scripts/python.exe -m app.scripts.build_craft_cases`;

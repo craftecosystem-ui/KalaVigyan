@@ -13,7 +13,6 @@ from app.core.errors import ExternalFailure
 from app.models import Claim, ClaimSource, Concept, Craft, Source
 from app.research.reranking import Relevance, Reranker
 from app.research.structured import StructuredReply
-from app.retrieval.deadline import Deadline
 from app.retrieval.eval_floors import parse_floors
 from app.retrieval.eval_runs import EvalTools, QuestionSets, release_run, weekly_run
 from app.retrieval.golden import GeneratedQuestion, GeneratedSet, golden_questions
@@ -179,18 +178,14 @@ async def test_the_release_check_holds_the_seeded_floors_and_warns_without_gener
         sets = QuestionSets(
             golden_questions(), generated_of(*(verbatim(r["id"], r["text"]) for r in ajrakh_claims(3)))
         )
-        check = await release_run(
-            tools_of(sessions, word_reranker), sets, floors=FLOORS, deadline=Deadline.after(3600)
-        )
+        check = await release_run(tools_of(sessions, word_reranker), sets, floors=FLOORS, seconds=3600)
         alone = await release_run(
             tools_of(sessions, word_reranker),
             QuestionSets(golden_questions(), None),
             floors=FLOORS,
-            deadline=Deadline.after(3600),
+            seconds=3600,
         )
-        failed = await release_run(
-            tools_of(sessions, failing_reranker), sets, floors=FLOORS, deadline=Deadline.after(3600)
-        )
+        failed = await release_run(tools_of(sessions, failing_reranker), sets, floors=FLOORS, seconds=3600)
     assert check.verdict is ReleaseVerdict.PASSED, check.as_dict()
     assert check.reports["handWritten"].fused.overall().questions >= SEEDED_QUESTIONS_FLOOR
     sample = check.reports["releaseSample"]
