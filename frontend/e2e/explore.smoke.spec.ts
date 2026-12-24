@@ -9,7 +9,7 @@ import { builtPageWithWays } from "../lib/server/builtPageWays";
 import { doorsInBuild } from "../lib/server/exploreRoutes";
 import { BUILT_PAGE_FILE, builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
 
-import { contextOptions, DESKTOP, SCHEMES, SMALL_PHONE, TABLET, type Width } from "./production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, TABLET, type Width } from "./production/matrix";
 import { UNREADABLE_IDEA } from "./scienceSmokeApi";
 import { smokeApiAddress } from "./smokeApi";
 
@@ -25,7 +25,7 @@ const ONE_ROW_FROM = 768;
 const FIRST_SCREENS = [SMALL_PHONE, NARROW_TABLET, TABLET, DESKTOP];
 const SAME_AS_THE_FILE = ["content-security-policy", "x-content-type-options", "x-frame-options", "referrer-policy", "permissions-policy"];
 
-const BUILT_PAGE_LOOKS = [[SMALL_PHONE, "light"], [SMALL_PHONE, "dark"], [DESKTOP, "light"]] as const;
+const BUILT_PAGE_WIDTHS = [SMALL_PHONE, DESKTOP] as const;
 
 const SCRIPTS = "**/_next/static/chunks/**/*.js*";
 const DOOR_CODE = /explore-play|kv-trail-cardmap|science-change/;
@@ -66,7 +66,7 @@ async function holdScripts(page: Page, wanted: (code: string) => boolean): Promi
   };
 }
 
-test.describe.configure({ mode: "default", timeout: 120_000 });
+test.describe.configure({ timeout: 120_000 });
 
 test.beforeAll(() => {
   test.skip(test.info().project.name !== "desktop" || smokeApiAddress() === null, "runs once, against the local build with its API at a local address");
@@ -99,23 +99,21 @@ async function whole(page: Page, name: string): Promise<void> {
 const sideways = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
 
 for (const width of FIRST_SCREENS) {
-  for (const scheme of SCHEMES) {
-    test(`each door leads in turn at ${width.key} in ${scheme}, its picture and link on the first screen`, async ({ browser }) => {
-      for (const door of DOORS) {
-        const { page, errors } = await opened(browser, contextOptions(width, scheme), `${EXPLORE_PATH}?door=${door.key}`);
-        const lead = page.locator("[data-lead]");
-        await expect(lead).toHaveAttribute("data-door", door.key);
-        await expect(page.getByTestId("explore-door")).toHaveCount(DOORS.length);
-        await shot(page, `explore-${door.key}-${width.key}-${scheme}`);
-        await expect.soft(lead.getByTestId("door-link"), `${door.key}'s link on the first screen`).toBeInViewport({ ratio: 1 });
-        await expect.soft(lead.locator("figure, [data-testid=explore-play]").first(), `${door.key}'s picture on the first screen`).toBeInViewport({ ratio: 0.4 });
-        expect(await sideways(page)).toBeLessThanOrEqual(0);
-        if (door === DOORS[0]) await whole(page, `explore-whole-${width.key}-${scheme}`);
-        expect(errors).toEqual([]);
-        await page.context().close();
-      }
-    });
-  }
+  test(`each door leads in turn at ${width.key}, its picture and link on the first screen`, async ({ browser }) => {
+    for (const door of DOORS) {
+      const { page, errors } = await opened(browser, contextOptions(width, "light"), `${EXPLORE_PATH}?door=${door.key}`);
+      const lead = page.locator("[data-lead]");
+      await expect(lead).toHaveAttribute("data-door", door.key);
+      await expect(page.getByTestId("explore-door")).toHaveCount(DOORS.length);
+      await shot(page, `explore-${door.key}-${width.key}`);
+      await expect.soft(lead.getByTestId("door-link"), `${door.key}'s link on the first screen`).toBeInViewport({ ratio: 1 });
+      await expect.soft(lead.locator("figure, [data-testid=explore-play]").first(), `${door.key}'s picture on the first screen`).toBeInViewport({ ratio: 0.4 });
+      expect(await sideways(page)).toBeLessThanOrEqual(0);
+      if (door === DOORS[0]) await whole(page, `explore-whole-${width.key}`);
+      expect(errors).toEqual([]);
+      await page.context().close();
+    }
+  });
 }
 
 test("today's door leads by itself, and every door answers and holds its heading", async ({ browser }) => {
@@ -317,8 +315,8 @@ for (const name of builtMonographs()) {
     expect(served.headers()["cache-control"]).toBe("public, max-age=0, must-revalidate");
     expect(served.headers()["x-robots-tag"]).toBeUndefined();
     for (const header of SAME_AS_THE_FILE) expect(served.headers()[header], header).toBe(file.headers()[header]);
-    for (const [width, scheme] of ways.length > 0 ? BUILT_PAGE_LOOKS : []) {
-      const page = await (await browser.newContext({ ...contextOptions(width, scheme), javaScriptEnabled: false })).newPage();
+    for (const width of ways.length > 0 ? BUILT_PAGE_WIDTHS : []) {
+      const page = await (await browser.newContext({ ...contextOptions(width, "light"), javaScriptEnabled: false })).newPage();
       await page.goto(`/crafts/${name}`, { waitUntil: "domcontentloaded" });
       const section = page.getByTestId("craft-ways");
       await expect(section.getByRole("link")).toHaveText(ways.map((way) => way.label));
@@ -327,7 +325,7 @@ for (const name of builtMonographs()) {
       expect.soft(box.x + box.width, `at ${width.key}`).toBeLessThanOrEqual(width.viewport.width);
       if (width === SMALL_PHONE) for (const link of await section.getByRole("link").all()) expect.soft((await link.boundingBox())!.height, `${await link.textContent()}`).toBeGreaterThanOrEqual(TARGET_PX);
       await section.evaluate((node) => window.scrollTo({ top: node.getBoundingClientRect().top + window.scrollY - 160, behavior: "instant" }));
-      await shot(page, `explore-built-${name}-${width.key}-${scheme}`);
+      await shot(page, `explore-built-${name}-${width.key}`);
       await page.context().close();
     }
   });

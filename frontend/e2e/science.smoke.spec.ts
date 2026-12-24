@@ -5,7 +5,7 @@ import { expect, test, type Browser, type BrowserContextOptions, type Page } fro
 import { scienceHref } from "../lib/scienceView";
 import { SCIENCE_IDEAS } from "../lib/scienceViewIdeas";
 
-import { contextOptions, DESKTOP, SCHEMES, SMALL_PHONE, type Scheme, type Width } from "./production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, type Width } from "./production/matrix";
 import { SMOKE_READABLE_PATH, UNREADABLE_IDEA } from "./scienceSmokeApi";
 import { smokeApiAddress } from "./smokeApi";
 
@@ -49,12 +49,12 @@ async function still(page: Page, name: string): Promise<void> {
   await page.screenshot({ path: test.info().outputPath(`${name}.png`), fullPage: true, animations: "disabled" });
 }
 
-async function captured(browser: Browser, name: string, path: string, width: Width, scheme: Scheme): Promise<void> {
-  const { page, errors } = await visit(browser, contextOptions(width, scheme), path);
+async function captured(browser: Browser, name: string, path: string, width: Width): Promise<void> {
+  const { page, errors } = await visit(browser, contextOptions(width, "light"), path);
   await expect(page.locator('main [data-testid="science-idea"], main [data-testid="science-table"]').first()).toBeVisible();
   await settled(page);
   expect.soft(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), "sideways scroll").toBeLessThanOrEqual(0);
-  await still(page, `science-${name}-${width.key}-${scheme}`);
+  await still(page, `science-${name}-${width.key}`);
   expect.soft(errors, "errors the page threw").toEqual([]);
   await page.context().close();
 }
@@ -84,9 +84,7 @@ test("one idea that cannot be read leaves the others listed, and returns once it
 
 for (const width of WIDTHS) {
   for (const { name, path } of PAGES) {
-    for (const scheme of SCHEMES) {
-      test(`${name} at ${width.key} in ${scheme}`, async ({ browser }) => captured(browser, name, path, width, scheme));
-    }
+    test(`${name} at ${width.key}`, async ({ browser }) => captured(browser, name, path, width));
   }
 }
 

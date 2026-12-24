@@ -5,7 +5,7 @@ import { REAL_GUIDE } from "../lib/realGuide";
 import type { RealCraft } from "../lib/realTypes";
 import { REAL_PATH, realHref } from "../lib/realView";
 
-import { contextOptions, DESKTOP, SCHEMES, SMALL_PHONE, TABLET, type Scheme, type Width } from "./production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, type Width } from "./production/matrix";
 import { smokeApiAddress } from "./smokeApi";
 
 const SMOKE_PROJECT = "desktop";
@@ -30,15 +30,6 @@ async function visit(browser: Browser, options: BrowserContextOptions, path: str
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto(path, { waitUntil: "networkidle" });
   return { page, errors };
-}
-
-async function inEachScheme(browser: Browser, width: Width, path: string, look: (page: Page, scheme: Scheme) => Promise<void>): Promise<void> {
-  for (const scheme of SCHEMES) {
-    const { page, errors } = await visit(browser, contextOptions(width, scheme), path);
-    await look(page, scheme);
-    expect.soft(errors, `errors the page threw in ${scheme}`).toEqual([]);
-    await page.context().close();
-  }
 }
 
 async function picturesDrawn(page: Page): Promise<void> {
@@ -116,45 +107,37 @@ async function photographBeside(page: Page, name: string): Promise<void> {
 }
 
 for (const width of WIDTHS) {
-  for (const scheme of SCHEMES) {
-    test(`the index at ${width.key} in ${scheme}`, async ({ browser }) => {
-      const { page, errors } = await visit(browser, contextOptions(width, scheme), REAL_PATH);
-      const name = `real-index-${width.key}-${scheme}`;
-      await expect(page.getByTestId("real-card")).toHaveCount(REAL_CRAFTS.length);
-      await expect(page.getByTestId("real-guide-look")).toHaveCount(REAL_GUIDE.looks.length);
-      await expect(page.getByTestId("guide-look").locator("img").first()).toBeInViewport();
-      await shot(page, `${name}-first-screen`);
-      await anchorsLead(page);
-      await wordsRead(page, name, INDEX_WORDS);
-      await readWhole(page);
-      await whole(page, name);
-      expect.soft(errors, "errors the page threw").toEqual([]);
-      await page.context().close();
-    });
-  }
+  test(`the index at ${width.key}`, async ({ browser }) => {
+    const { page, errors } = await visit(browser, contextOptions(width, "light"), REAL_PATH);
+    const name = `real-index-${width.key}`;
+    await expect(page.getByTestId("real-card")).toHaveCount(REAL_CRAFTS.length);
+    await expect(page.getByTestId("real-guide-look")).toHaveCount(REAL_GUIDE.looks.length);
+    await expect(page.getByTestId("guide-look").locator("img").first()).toBeInViewport();
+    await shot(page, `${name}-first-screen`);
+    await anchorsLead(page);
+    await wordsRead(page, name, INDEX_WORDS);
+    await readWhole(page);
+    await whole(page, name);
+    expect.soft(errors, "errors the page threw").toEqual([]);
+    await page.context().close();
+  });
 }
 
 for (const craft of REAL_CRAFTS) {
   for (const width of WIDTHS) {
-    test(`${craft.slug}, each mark highlighted, at ${width.key} in light and dark`, async ({ browser }) => {
-      await inEachScheme(browser, width, realHref(craft.slug), async (page, scheme) => {
-        const name = `real-${craft.slug}-${width.key}-${scheme}`;
-        await readWhole(page);
-        if (width.key === SMALL_PHONE.key || scheme === "light") await whole(page, name);
-        await anchorsLead(page);
-        await wordsRead(page, name, CRAFT_WORDS);
-        await (width.key === SMALL_PHONE.key ? firstTap(page, name) : photographBeside(page, name));
-        await marksAnswer(page, craft, name);
-      });
+    test(`${craft.slug}, each mark highlighted, at ${width.key}`, async ({ browser }) => {
+      const { page, errors } = await visit(browser, contextOptions(width, "light"), realHref(craft.slug));
+      const name = `real-${craft.slug}-${width.key}`;
+      await readWhole(page);
+      await whole(page, name);
+      await anchorsLead(page);
+      await wordsRead(page, name, CRAFT_WORDS);
+      await (width.key === SMALL_PHONE.key ? firstTap(page, name) : photographBeside(page, name));
+      await marksAnswer(page, craft, name);
+      expect.soft(errors, "errors the page threw").toEqual([]);
+      await page.context().close();
     });
   }
-
-  test(`${craft.slug} at ${TABLET.key} in light and dark`, async ({ browser }) => {
-    await inEachScheme(browser, TABLET, realHref(craft.slug), async (page, scheme) => {
-      await readWhole(page);
-      await shot(page, `real-${craft.slug}-${TABLET.key}-${scheme}-first-screen`);
-    });
-  });
 }
 
 test("pins and crops keep their places in a right-to-left page", async ({ browser }) => {

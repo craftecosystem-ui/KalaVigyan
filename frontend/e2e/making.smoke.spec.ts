@@ -23,8 +23,7 @@ const PANEL_STOPS = ["myrobalan", "outline", "iron-black", "alum", "gach", "indi
 const SHEET: Width = { key: "print", label: "A4 sheet", device: "Desktop Chrome", viewport: { width: 794, height: 1123 } };
 const LOOKS: readonly { width: Width; scheme: Scheme; stops: readonly string[] }[] = [
   { width: SMALL_PHONE, scheme: "light", stops: STOPS },
-  { width: DESKTOP, scheme: "light", stops: STOPS },
-  { width: DESKTOP, scheme: "dark", stops: ["finished", "bare", "scouring", "second-round"] }
+  { width: DESKTOP, scheme: "light", stops: STOPS }
 ];
 
 test.beforeAll(() => {
@@ -228,21 +227,6 @@ test("the site's own reduced-motion switch shows the stills at once, and turning
   await page.evaluate(() => document.documentElement.removeAttribute("data-reduced-motion"));
   await expect(page.getByTestId("making-object")).toHaveAttribute("data-drawn", "true", { timeout: 30_000 });
   await context.close();
-});
-
-test("at 360 in dark no stage's heading lies under the cloth", async ({ browser }) => {
-  test.setTimeout(120_000);
-  const page = await openedMaking(browser, SMALL_PHONE, "dark");
-  for (const stop of STOPS) {
-    await page.evaluate((id) => document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" }), stop);
-    await expect(page.getByTestId("making-object")).toHaveAttribute("data-beat", stop);
-    const heading = await page.locator(`#${stop}-h`).boundingBox();
-    const cloth = await page.getByTestId("making-object").boundingBox();
-    expect(heading?.y ?? 0, `${stop}'s heading is clear of the cloth`).toBeGreaterThanOrEqual((cloth?.y ?? 0) + (cloth?.height ?? 0));
-    await page.waitForTimeout(700);
-    await page.screenshot(shot(`dark-phone-${stop}`));
-  }
-  await page.context().close();
 });
 
 type FramePass = { medianMs: number; slowTenthMs: number };

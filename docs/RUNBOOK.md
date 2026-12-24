@@ -1119,7 +1119,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   for each breach and the job summary; the check passes, decision 0262) when a page passes the
   limits drawn from its recorded numbers in `frontend/e2e/phone-budget.json`, naming the
   scripts, pictures, element or nodes that grew (decision 0205). Each page's `phone-measure.json`
-  is in the run's `frontend-smoke` artifact under `phone-budget/`; its `paths` hold each load's
+  is in the run's `frontend-smoke-part-1` artifact under `phone-budget/`; its `paths` hold each load's
   path to the largest element (every request started before it, from the page's resource timings,
   with the priority Chrome gave it, its start, first byte and end; the render-blocking requests;
   the fonts; the picture's own request; what shared the network while it came; the long tasks
