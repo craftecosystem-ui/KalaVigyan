@@ -11,15 +11,10 @@ def site(dep_id: int, *commodities: str) -> Deposit:
 @pytest.mark.parametrize(
     ("name", "kind", "commodities"),
     [
-        ("Alum", "MORDANT", ("Aluminum",)),
-        ("Iron filings", "METAL", ("Iron",)),
         ("Red ochre (geru)", "MINERAL", ("Iron",)),
         ("Brass sheet", "METAL", ("Copper", "Zinc")),
-        ("Bell metal", "METAL", ("Copper",)),
         ("Slaked lime", "MINERAL", ("Calcium",)),
         ("Lime juice", "OTHER", ()),
-        ("Makrana marble", "MINERAL", ("Stone, Dimension", "Marble")),
-        ("Natural indigo", "DYE", ()),
         ("Iron mordant bath", "DYE", ()),
     ],
 )

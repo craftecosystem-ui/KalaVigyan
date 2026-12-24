@@ -6,8 +6,6 @@ from dataclasses import dataclass, field, replace
 from datetime import UTC, datetime, timedelta
 from typing import Any
 
-import httpx
-
 from app.composer.translation import ModelTranslator
 from app.providers.quota import LedgerEntry, remaining_today
 from app.research.crafts import CraftRef
@@ -302,7 +300,3 @@ def occupying(record: SessionRecord, now: datetime) -> bool:
         return True
     unsettled = record.transport == "AGENT" and record.conversation_id and record.billed_seconds is None
     return bool(unsettled) and now < record.started_at + timedelta(seconds=AGENT_OCCUPANCY_SECONDS)
-
-
-def recorded_transport(handler: Callable[[httpx.Request], httpx.Response]) -> httpx.AsyncClient:
-    return httpx.AsyncClient(transport=httpx.MockTransport(handler))

@@ -10,7 +10,7 @@ from typing import Any
 import httpx
 
 from app.core.config import Settings
-from tests.portal_sync.fixtures import DESIGNER_URL, FIELD_URL, TOKEN, reference_signature, settings
+from tests.portal_sync.fixtures import TOKEN, reference_signature, settings
 
 RECORDED = Path(__file__).parent / "recorded"
 PEER_PREFIX = "/cross-portal/peer"
@@ -23,7 +23,6 @@ IMAGE_HOSTS = f"{DR_HOST},{FR_HOST}"
 PREFIXES = {FR: "field", DR: "designer"}
 STREAM_NAMES = ("transcripts", "images")
 SCRUB_VECTORS = "field-voices-scrub-vectors"
-BASES = {FR: FIELD_URL, DR: DESIGNER_URL}
 
 Answers = dict[tuple[str, str | None, str | None], Any]
 
