@@ -15,7 +15,7 @@ Tables: `AccessRoster`, `AdminDistrict`, `AdminState`, `AlertDigestSend`, `Allow
 
 ## HTTP API
 
-**279 operations** in `backend/app/api/routes/` and `backend/app/main.py`: 152 GET, 86 POST, 26 PUT, 2 PATCH, 13 DELETE.
+**280 operations** in `backend/app/api/routes/` and `backend/app/main.py`: 153 GET, 86 POST, 26 PUT, 2 PATCH, 13 DELETE.
 
 | Module | Operations |
 | --- | ---: |
@@ -40,11 +40,11 @@ Tables: `AccessRoster`, `AdminDistrict`, `AdminState`, `AlertDigestSend`, `Allow
 | `page_proposal_reviews.py` | 6 |
 | `password_links.py` | 6 |
 | `shared.py` | 6 |
+| `site_build.py` | 6 |
 | `artisan_conversations.py` | 5 |
 | `knowledge.py` | 5 |
 | `learning_views.py` | 5 |
 | `review_queue.py` | 5 |
-| `site_build.py` | 5 |
 | `coverage.py` | 4 |
 | `field_voices.py` | 4 |
 | `map_layers.py` | 4 |
@@ -132,7 +132,7 @@ Tables: `AccessRoster`, `AdminDistrict`, `AdminState`, `AlertDigestSend`, `Allow
 | Frontend (`frontend/e2e/`) | Files | Tests |
 | --- | ---: | ---: |
 | Unit specs (`*-unit.spec.ts`) | 247 | 1819 |
-| Browser and release specs | 29 | 166 |
+| Browser and release specs | 29 | 167 |
 
 A Python test is a `test_` function in a `test_` file; a frontend test is a `test(` call at the start of a line. Every suite runs on GitHub Actions, never on a development machine.
 
@@ -140,7 +140,7 @@ A Python test is a `test_` function in a `test_` file; a frontend test is a `tes
 
 | What | Count |
 | --- | ---: |
-| Decision records (`docs/decisions/`) | 300 |
+| Decision records (`docs/decisions/`) | 301 |
 | Contracts (`docs/contracts/`) | 40 |
 | Workflows (`.github/workflows/`) | 31 |
 | Curated craft dossiers | 32 |
@@ -150,13 +150,13 @@ A Python test is a `test_` function in a `test_` file; a frontend test is a `tes
 
 | Area | Files | Lines |
 | --- | ---: | ---: |
-| `backend/app` | 1735 | 246,717 |
-| `backend/tests` | 1372 | 181,108 |
+| `backend/app` | 1737 | 246,995 |
+| `backend/tests` | 1372 | 181,151 |
 | `backend/migrations` | 109 | 13,235 |
 | `frontend/app` | 140 | 10,961 |
 | `frontend/components` | 857 | 59,831 |
 | `frontend/lib` | 426 | 41,783 |
-| `frontend/e2e` | 382 | 44,006 |
+| `frontend/e2e` | 382 | 44,020 |
 | `etl` | 80 | 11,546 |
 | `tools` | 139 | 13,806 |
 | `infra` | 20 | 2,847 |

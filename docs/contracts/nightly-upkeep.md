@@ -322,6 +322,7 @@ stored in `AppSetting` `upkeep.hiddenFacts` and read by an Admin at `GET /api/co
 | Method | Path | Who | Answer |
 |---|---|---|---|
 | GET | `/api/site/pages` | anyone (public reading limits) | `StaticPages {schemaVersion 1, crafts[slug], categories[slug]}`: crafts with an `OPEN` snapshot by slug, categories in master order; golden `shared/site.pages.golden.json` |
+| GET | `/api/site/dropped-pieces` | anyone (public reading limits) | `DroppedPieces {checked, dropped, pages["craft <slug>" or "category <slug>"], summary, line, pieces[{page, slug, section, piece, problem}]}`: every piece a published page shows that fails the piece contract or that no row holds (`services/dropped_pieces`, decision 0306); the post-deploy check fails while `dropped` is above 0 |
 | GET | `/api/site/build` | Admin, Master Admin | `SiteBuildState {configured, lastTriggeredAt, nextAllowedAt}` |
 | POST | `/api/site/build` | Admin, Master Admin | 202 `SiteBuildState`; 503 when the hook is not set, 429 within 10 minutes of the last build, 409 while main changes the API since the release the API runs (or the API names no release, or GitHub lists no Backend checks run on main), 502 when GitHub cannot be asked or the hook refuses |
 | GET | `/api/coverage/hidden-facts` | Admin, Master Admin | `{report}`: the last night's `hiddenFacts` (step 5d), or null |

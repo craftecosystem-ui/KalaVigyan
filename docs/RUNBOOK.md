@@ -925,7 +925,8 @@ fixture or the category page (`docs/contracts/category-page.md`).
   main less than 90 minutes ago, counted from its newest run of Backend checks, Deploy backend or
   Deploy web app?), in full daily at 03:17
   UTC, and by hand: `gh workflow run post-deploy.yml -R craftecosystem-ui/KalaVigyan -f
-  commit=<sha>`. It reads 20 key pages and the public MCP tools, and keeps two issues: `Production is
+  commit=<sha>`. It reads 20 key pages, the public MCP tools and `GET /api/site/dropped-pieces` (it
+  fails naming each published page that drops a piece, decision 0306), and keeps two issues: `Production is
   not serving main` and `Production pages or MCP tools are failing`, each closed when its check
   passes. Once production serves the deployed commit it starts **MCP client** and **Monograph parity** on
   main. After Deploy backend only (`E2E_SIGN_IN_PROBE`), it also starts one Expert answer with the
@@ -1041,7 +1042,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   piece's `sourceIds` onto the record kept but left its block citing the record merged away, so each
   such piece reads as "lists the sources its block cites" and its page leaves its lede or section out.
   For each one it moves every cited record through `SourceMerge` to the one kept, recomputes
-  `sourceIds` and `contentHash` from the block, checks the result against the contract and every
+  `claimIds`, `sourceIds` and `contentHash` from the block (`piece_rewrite`, decision 0306), checks the result against the contract and every
   source against `Source`, and prints `{write, checked, failing, repointed, superseded, left, written,
   byCraft, pieces [{id, craft, kind, facet, outcome, moved, problem}]}`. `REPOINTED` pieces are the
   ones `--write` rewrites; `SUPERSEDED` ones are counted and left, as no page reads them; `LEFT` ones
@@ -1050,6 +1051,15 @@ fixture or the category page (`docs/contracts/category-page.md`).
   dry once after the release that carries it:
   `cd /opt/kalavigyan/current/backend && sudo runuser -u kalavigyan -- bash -c "set -a; . /opt/kalavigyan/.env; set +a; exec ./.venv/bin/python -m app.scripts.repoint_piece_sources"`,
   then with `--write` added once `left` is 0 and the `moved` lists are read.
+  **Dropped pieces** (decision 0306). `rebuild_stale_pages` and `refresh_served_pages` end their
+  reports with `droppedPieces {checked, dropped, pages, summary, line, pieces [{page, slug, section,
+  piece, problem}]}` and print its `line` to stderr: `::warning::published pages drop pieces: ...`
+  while any published page drops a piece, so the deploy log shows it as an annotation and the run
+  summary repeats it. `GET /api/site/dropped-pieces` serves the same list, and the post-deploy check
+  (after each deploy and nightly) fails naming each page until it is empty. A piece with `lists the
+  sources its block cites` is repaired by `repoint_piece_sources` above, or replaced by importing its
+  craft's dossier again; one an index names and no row holds (`no stored piece has this id`) needs its
+  craft's dossier imported again.
   `python -m app.scripts.recheck_support --max-usd <USD> [--write] [--craft <slug>]
   [--failed-before <ISO time>]` (decision 0278) runs the SUPPORT gate on every shown fact with a quote
   that has not failed its check and no SUPPORT check since its last change (and, with

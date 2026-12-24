@@ -17,6 +17,7 @@ from app.research.staged_reviews import REMOVE, StagedDecision
 
 from . import audit
 from .page_revalidation import claim_owners
+from .piece_rewrite import Rewritten, rewritten, unlinked, write_rewritten
 from .published_kinds import NO_ITEM, Carried, PublishedKind, PublishedRef
 
 __all__ = ["PUBLISHED_SOURCES", "SOURCE_REMOVED"]
@@ -39,6 +40,10 @@ READ_FROM = (
 )
 LAST_SOURCE = (
     "{title} is the only source left to {pieces}, which would rest on none: remove or replace them first."
+)
+HELD_UP = (
+    "{title} holds up {pieces} where no other source stands in (a sentence citing only it, or a quote, "
+    "figure or compound drawn from it): remove or replace them first."
 )
 
 
@@ -126,9 +131,28 @@ async def _unlinked_pieces(session: AsyncSession, source: Source) -> int:
     stranded = [piece.label or str(piece.id) for piece in pieces if set(piece.sourceIds) == {held}]
     if stranded:
         raise InvalidInput(LAST_SOURCE.format(title=source.title, pieces=", ".join(stranded[:NAMED_MAX])))
+    blocks = {piece.id: _unlinked_block(piece, held) for piece in pieces if piece.label is None}
+    held_up = [
+        str(piece.id)
+        for piece in pieces
+        if piece.id in blocks and blocks[piece.id].problem and piece.supersededById is None
+    ]
+    if held_up:
+        raise InvalidInput(HELD_UP.format(title=source.title, pieces=", ".join(held_up[:NAMED_MAX])))
     for piece in pieces:
-        piece.sourceIds = [kept for kept in piece.sourceIds if kept != held]
+        result = blocks.get(piece.id)
+        if result is None:
+            piece.sourceIds = [kept for kept in piece.sourceIds if kept != held]
+        elif result.problem is None:
+            await write_rewritten(session, piece, result.fields)
     return len(pieces)
+
+
+def _unlinked_block(piece: KnowledgePiece, held: str) -> Rewritten:
+    result = rewritten(piece, unlinked(piece.payload, held))
+    if result.problem is None and held in result.fields["sourceIds"]:
+        return Rewritten(result.fields, "its block draws on the source itself, not only through a fact")
+    return result
 
 
 PUBLISHED_SOURCES = PublishedKind(noun="source", name=_name, actions=MappingProxyType({REMOVE: _remove}))

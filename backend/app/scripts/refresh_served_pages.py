@@ -8,6 +8,7 @@ from typing import Any
 from pydantic import ValidationError
 
 from app.core.db import dispose_engine, session_scope
+from app.services.dropped_pieces import DroppedPieces, dropped_pieces
 from app.services.page_revalidation import refresh_in_batches
 from app.services.served_pages import (
     BUILD_READ_SECONDS,
@@ -27,14 +28,19 @@ MISSING, READ = "missing", "read"
 async def run(state: Path, seconds: float) -> dict[str, Any]:
     before, record = read_record(state)
     served = ServedPages()
-    finished = await measured(served, seconds)
+    finished, dropped = await measured(served, seconds)
     changed = changed_owners(before, served.digests, served.unmeasured)
     sent = await refresh_in_batches(changed)
     write_record(state, kept_digests(before, served.digests, unsettled=sent.unrefreshed))
-    return {"record": record, "finished": finished, **refresh_report(served, changed, sent)}
+    return {
+        "record": record,
+        "finished": finished,
+        **refresh_report(served, changed, sent),
+        "droppedPieces": dropped.as_dict(),
+    }
 
 
-async def measured(served: ServedPages, seconds: float) -> bool:
+async def measured(served: ServedPages, seconds: float) -> tuple[bool, DroppedPieces]:
     finished = True
     try:
         async with session_scope() as session:
@@ -44,9 +50,11 @@ async def measured(served: ServedPages, seconds: float) -> bool:
             except TimeoutError:
                 finished = False
             await session.rollback()
+            dropped = await dropped_pieces(session)
+            await session.rollback()
     finally:
         await dispose_engine()
-    return finished
+    return finished, dropped
 
 
 def read_record(state: Path) -> tuple[dict[str, str], str]:
@@ -80,6 +88,7 @@ def main(argv: list[str] | None = None) -> int:
             f"::warning::the document of {page} took longer than the web build waits ({BUILD_READ_SECONDS}s)",
             file=sys.stderr,
         )
+    print(report["droppedPieces"]["line"], file=sys.stderr)
     print(json.dumps(report))
     return 0
 

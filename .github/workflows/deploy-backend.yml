@@ -237,6 +237,7 @@ jobs:
             echo "::endgroup::"
           done
           [ "$status" = Success ] || { echo "::error::release on the box ended $status; nginx still serves the previous release unless the log above says otherwise"; exit 1; }
+          bash .github/scripts/dropped_pieces_summary.sh "$RUNNER_TEMP/release-stdout.txt" "$RUNNER_TEMP/release-stderr.txt"
           if grep -q '::warning::stored pages left' "$RUNNER_TEMP/release-stdout.txt" "$RUNNER_TEMP/release-stderr.txt"; then
             echo "pages=left" >> "$GITHUB_OUTPUT"
             echo "The release rebuilt the stored pages the web build reads first, ran out of its page time and left the rest; the run finishes them once the web build has started." >> "$GITHUB_STEP_SUMMARY"
@@ -300,6 +301,7 @@ jobs:
               | tee "$RUNNER_TEMP/pages-$stream.txt"
             echo "::endgroup::"
           done
+          bash .github/scripts/dropped_pieces_summary.sh "$RUNNER_TEMP/pages-stdout.txt" "$RUNNER_TEMP/pages-stderr.txt"
           if [ "$status" != Success ]; then
             echo "::warning::finishing the stored pages ended $status; the release serves, and until each page is rebuilt its reads serve the last good copy and queue its rebuild (the nightly upkeep rebuilds 60 a night)"
             echo "Finishing the stored pages ended $status; the pages it did not reach are rebuilt on read and by the nightly upkeep." >> "$GITHUB_STEP_SUMMARY"

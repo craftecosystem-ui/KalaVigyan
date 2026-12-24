@@ -39,6 +39,7 @@ __all__ = [
     "answerless_claims",
     "candidate_pieces",
     "claim_states",
+    "contract_refusal",
     "craft_districts",
     "curated_claim_ids",
     "piece_fields",
@@ -163,6 +164,14 @@ def piece_fields(row: PieceRow) -> dict[str, Any]:
         "hiddenAt": row.hiddenAt,
         "readingStyle": row.readingStyle,
     }
+
+
+def contract_refusal(row: PieceRow) -> str | None:
+    try:
+        KnowledgePiece.model_validate(piece_fields(row))
+    except ValidationError as refused:
+        return str(refused.errors()[0]["msg"])
+    return None
 
 
 def stored_piece(row: PieceRow) -> KnowledgePiece | None:

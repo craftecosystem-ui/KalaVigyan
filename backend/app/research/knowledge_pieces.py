@@ -35,12 +35,14 @@ __all__ = [
     "SIMULATION_NAMESPACE",
     "UNSTORED_BLOCK_KINDS",
     "KnowledgePiece",
+    "PieceFooting",
     "PieceSlot",
     "ReuseAsk",
     "concept_slot",
     "knowledge_piece",
     "piece_content_hash",
     "piece_district_lgds",
+    "piece_footing",
     "piece_slot",
     "piece_text",
     "placed_block",
@@ -110,12 +112,12 @@ class KnowledgePiece(ContractModel):
             raise ValueError(f"piece {self.id} stores a {self.kind} block, which is not built yet")
         if self.kind in UNSTORED_BLOCK_KINDS:
             raise ValueError(f"piece {self.id} stores a {self.kind} block, which is rebuilt each time")
-        cited = sorted({uuid.UUID(claim) for claim in self.payload.cited_claim_ids()})
-        if self.claim_ids != cited:
+        footing = piece_footing(self.payload)
+        if self.claim_ids != footing.claim_ids:
             raise ValueError(f"piece {self.id} lists the claims its block cites, once each, sorted")
-        if self.source_ids != sorted(self.payload.cited_source_ids()):
+        if self.source_ids != footing.source_ids:
             raise ValueError(f"piece {self.id} lists the sources its block cites, once each, sorted")
-        if self.content_hash != piece_content_hash(self.payload):
+        if self.content_hash != footing.content_hash:
             raise ValueError(f"piece {self.id} content hash does not match its block")
         if self.superseded_by_id == self.id:
             raise ValueError(f"piece {self.id} cannot supersede itself")
@@ -128,6 +130,21 @@ class ReuseAsk(ContractModel):
     topic_key: TopicKey
     depth: Depth
     reading_style: ReadingStyle | None = None
+
+
+@dataclass(frozen=True)
+class PieceFooting:
+    claim_ids: list[uuid.UUID]
+    source_ids: list[str]
+    content_hash: str
+
+
+def piece_footing(block: BlockBase) -> PieceFooting:
+    return PieceFooting(
+        claim_ids=sorted({uuid.UUID(claim) for claim in block.cited_claim_ids()}),
+        source_ids=sorted(block.cited_source_ids()),
+        content_hash=piece_content_hash(block),
+    )
 
 
 def piece_content_hash(block: BlockBase) -> str:
@@ -180,6 +197,7 @@ def knowledge_piece(
 ) -> KnowledgePiece:
     payload = _piece_sentence_ids(block.model_dump(mode="json", by_alias=True) | {"reuse": None}, piece_id)
     stored = BLOCKS.validate_python(payload)
+    footing = piece_footing(stored)
     return KnowledgePiece(
         schema_version=PIECE_SCHEMA_VERSION,
         id=piece_id,
@@ -190,9 +208,9 @@ def knowledge_piece(
         language=CANONICAL_LANGUAGE,
         depth=slot.depth,
         payload=stored,
-        claim_ids=sorted({uuid.UUID(claim) for claim in stored.cited_claim_ids()}),
-        source_ids=sorted(stored.cited_source_ids()),
-        content_hash=piece_content_hash(stored),
+        claim_ids=footing.claim_ids,
+        source_ids=footing.source_ids,
+        content_hash=footing.content_hash,
         created_from_answer_id=answer_id,
         created_at=created_at,
         stale_since=None,

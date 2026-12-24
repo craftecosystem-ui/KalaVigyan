@@ -52,6 +52,7 @@ PUBLIC_ROUTES = {
     ("GET", "/api/knowledge/crafts/{slug}/export"),
     ("GET", "/api/knowledge/open-work"),
     ("GET", "/api/site/pages"),
+    ("GET", "/api/site/dropped-pieces"),
     ("GET", "/api/field-voices/images/{image_id}"),
     ("GET", "/api/field-voices/recordings/{recording_id}"),
     ("GET", "/api/map/contributed-layers"),

@@ -15,6 +15,7 @@ from app.core.roles import ADMIN, has_rank
 from app.core.throttle_refusal import too_many_requests
 from app.models import User
 from app.research.page_refresh import CHANGED, EVERY, WEB_ORIGIN, PageRefreshState, RefreshStart
+from app.services.dropped_pieces import dropped_pieces
 from app.services.page_refresh_jobs import BUSY, TOO_SOON, RefreshAsk, RefreshRefused, refresh_state
 from app.services.page_refresh_run import launch_refresh
 from app.services.site_build import (
@@ -69,6 +70,17 @@ async def get_static_pages(
 ) -> Any:
     listing = await static_pages(session)
     return cached_read(request, response, reader, listing.as_dict())
+
+
+@router.get("/dropped-pieces")
+async def get_dropped_pieces(
+    request: Request,
+    response: Response,
+    reader: User | None = Depends(public_reader),
+    session: AsyncSession = Depends(get_session),
+) -> Any:
+    found = await dropped_pieces(session)
+    return cached_read(request, response, reader, found.as_dict())
 
 
 @router.get("/build")

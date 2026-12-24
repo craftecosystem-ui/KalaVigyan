@@ -12,16 +12,24 @@ from app.models import (
     Claim,
     ClaimSource,
     ImageContribution,
+    KnowledgePiece as PieceRow,
     MediaAsset,
     PageLayout,
     ReviewEvent,
     Source,
 )
+from app.research.blocks import ExplainerSentence, ProseBlock
+from app.research.citations import Citation
+from app.research.knowledge_pieces import PieceSlot, knowledge_piece
 from app.research.page_layout import PageLayoutEntry
+from app.research.piece_topics import FACET_NAMESPACES
 from app.research.staged_reviews import ConfirmedItem, StagedConfirmation, StagedDecision
+from app.research.subject_keys import topic_key
 from app.services.contributed_pictures import shown_contributions
 from app.services.open_work_subjects import craft_subject
 from app.services.page_layouts import layout_of, store_layout
+from app.services.piece_lookup import stored_piece
+from app.services.piece_store import piece_values
 from app.services.review_queue_errors import NotYourQueue
 from app.services.staged_review_confirm import Confirmed, confirm_batch
 from app.services.staged_review_views import open_batches
@@ -70,6 +78,32 @@ async def confirm(session: AsyncSession, people: People, staged: Staged, **when:
 
 async def audits(session: AsyncSession, action: str) -> list[AuditLog]:
     return list(await session.scalars(select(AuditLog).where(AuditLog.action == action)))
+
+
+async def cited_piece(session: AsyncSession, claim_id: uuid.UUID) -> uuid.UUID:
+    cited = await session.scalars(select(ClaimSource).where(ClaimSource.claimId == claim_id))
+    citations = [
+        Citation(
+            id=str(row.id),
+            claim_id=str(claim_id),
+            source_id=str(row.sourceId),
+            quote=row.quote,
+            locator=row.locator,
+            context=None,
+            evidence="QUOTED",
+            level="PROVISIONAL",
+        )
+        for row in cited
+    ]
+    sentence = ExplainerSentence(
+        id="s1.b1.1", text=GOOD_TEXT, level="PROVISIONAL", citations=citations, terms=[]
+    )
+    block = ProseBlock(id="s1.b1", kind="prose", version=1, reuse=None, sentences=[sentence])
+    slot = PieceSlot(CRAFT, "GEOGRAPHY", topic_key(FACET_NAMESPACES["GEOGRAPHY"], SLUG), "EXPERT")
+    piece = knowledge_piece(block, slot, piece_id=uuid.uuid4(), answer_id=None, created_at=NOW)
+    session.add(PieceRow(**piece_values(piece)))
+    await session.flush()
+    return piece.id
 
 
 async def shown(session: AsyncSession) -> list[uuid.UUID]:
@@ -210,6 +244,7 @@ async def test_a_source_is_unlinked_only_where_nothing_would_be_left_resting_on_
     seeded: tuple[AsyncSession, People],
 ) -> None:
     session, people = seeded
+    piece_id = await cited_piece(session, LIVE)
     asked = [decided("SOURCES", key, "remove") for key in (SOURCE, THIRD_SOURCE, SECOND_SOURCE)]
     staged = await stage(session, people, *asked)
     alone, read = staged.refused
@@ -224,7 +259,14 @@ async def test_a_source_is_unlinked_only_where_nothing_would_be_left_resting_on_
     assert removed.detail["citations"] == [
         {"claim": str(LIVE), "quote": "lime in the vat", "locator": "visit"}
     ]
-    assert (removed.detail["cited"], removed.detail["pieces"]) == (1, 0)
+    assert (removed.detail["cited"], removed.detail["pieces"]) == (1, 1)
+    row = await session.get(PieceRow, piece_id, populate_existing=True)
+    piece = stored_piece(row) if row is not None else None
+    assert piece is not None
+    assert (
+        str(SECOND_SOURCE) not in piece.source_ids
+        and str(SECOND_SOURCE) not in piece.payload.cited_source_ids()
+    )
 
 
 async def test_a_layout_removal_brings_back_the_layout_before_it_and_keeps_every_version(

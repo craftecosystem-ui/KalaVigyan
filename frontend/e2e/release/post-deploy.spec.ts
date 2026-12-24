@@ -26,6 +26,8 @@ import { apiOrigin, bypassToken, servedSiteOrigin, siteOrigin } from "./site";
 const PAGE_CHECK = "page";
 const MCP_CHECK = "mcp";
 const SIGN_IN_CHECK = "sign-in";
+const PIECES_CHECK = "pieces";
+const DROPPED_PATH = "/api/site/dropped-pieces";
 const PROBE_TIMEOUT_MS = 6 * 60_000;
 const CLIENT_INFO = { name: "kalavigyan-post-deploy", version: "1.0.0" };
 
@@ -47,6 +49,11 @@ function bodyOf(answer: Answer, what: string): { body: Json | null; problems: st
   return { body: null, problems: [`${what} answered HTTP ${answer.status}`] };
 }
 
+function droppedProblems(body: Json): string[] {
+  if (typeof body.dropped !== "number" || !Array.isArray(body.pieces)) return [`${DROPPED_PATH} answered without a count and a list of dropped pieces`];
+  return (body.pieces as Json[]).map((piece) => `${String(piece.page)} ${String(piece.slug)} drops its ${String(piece.section)} piece ${String(piece.piece)}: ${String(piece.problem)}`);
+}
+
 function mcpEndpoint(): string {
   return `${apiOrigin()}${MCP_PATH}`;
 }
@@ -62,6 +69,13 @@ test.describe("key pages", () => {
       settle(PAGE_CHECK, `${keyPage.name} (${keyPage.path})`, pageProblems(keyPage, seen));
     });
   }
+});
+
+test.describe("published pages", () => {
+  test("no published page drops a piece that fails the piece contract", async () => {
+    const { body, problems } = bodyOf(await getJson(`${apiOrigin()}${DROPPED_PATH}`), "the dropped pieces read");
+    settle(PIECES_CHECK, "the pieces published pages show", body ? [...problems, ...droppedProblems(body)] : problems);
+  });
 });
 
 test.describe("sign-in beside an Expert answer", () => {

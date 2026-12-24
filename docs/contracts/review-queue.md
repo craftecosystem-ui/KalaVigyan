@@ -470,11 +470,12 @@ most put a decision in front of a person, who sees it with its reason and the ap
   | `READINGS` | `reviewStatus` `REJECTED` with the reason (`reading.removed`) | |
   | `LAYERS` | an approved layer `REJECTED` with the reason: no longer fit to ship (`layer.removed`) | |
   | `STAGES` | a placed stage off its process, the later stages moving up one, its `StageReview` `REJECTED` (`stage.removed`) | |
-  | `SOURCES` | unlinked from every fact that cites it, each citation kept in the audit (`source.removed`) | `correct`, as below |
+  | `SOURCES` | unlinked from every fact that cites it, each citation kept in the audit (`source.removed`); each stored piece that cites it through a fact loses those citations and is stored again with its claims, sources and hash taken afresh from its block, by the same `services/piece_rewrite.rewritten` the merge repair uses (decision 0306) | `correct`, as below |
 
   A structure entry is named by the fact it rests on, with `entry` (its kind) when that fact holds up
   more than one. A removal is refused, naming what depends on it, when a fact would be left with no
-  source, readings are read from the source's quotes, a component would rest on no source, a stage
+  source, readings are read from the source's quotes, a component would rest on no source, a piece
+not yet superseded would keep a sentence with no citation or draws on the source itself, a stage
   still holds conditions, reactions or pictures, or a layout is no longer the page's current one.
   An `edit` carries `edit {fields, before}`: only the fields it changes, in their canonical names,
   and `before`, what each held when it was staged, which the server reads (`staged_published.published_before`)
