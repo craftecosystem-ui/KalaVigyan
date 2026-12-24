@@ -101,13 +101,16 @@ jobs:
           TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
         run: |
           set -euo pipefail
+          stored="$(mktemp)"
+          trap 'rm -f "$stored"' EXIT
+          aws ssm get-parameters-by-path --path "$PARAM_PATH" --with-decryption --query 'Parameters[].[Name, Value]' --output json > "$stored" 2>/dev/null || echo '[]' > "$stored"
           sync() {
             local name="$1" from="${2:-$1}" current
             if [ -z "${!from:-}" ]; then
               echo "$name: not set in GitHub; Parameter Store keeps what it has"
               return 0
             fi
-            current="$(aws ssm get-parameter --name "$PARAM_PATH/$name" --with-decryption --query Parameter.Value --output text 2>/dev/null || true)"
+            current="$(jq -r --arg n "$PARAM_PATH/$name" 'map(select(.[0] == $n))[0][1] // empty' "$stored")"
             if [ "$current" = "${!from}" ]; then
               echo "$name: unchanged"
               return 0
@@ -196,7 +199,7 @@ jobs:
           echo "CID=$cid" >> "$GITHUB_ENV"
           deadline=$(( $(date +%s) + RELEASE_SECONDS + 60 ))
           while :; do
-            sleep 15
+            sleep 5
             status="$(aws ssm get-command-invocation --command-id "$cid" --instance-id "$INSTANCE_ID" --query Status --output text 2>/dev/null || echo Pending)"
             case "$status" in
               Pending|InProgress|Delayed) ;;
