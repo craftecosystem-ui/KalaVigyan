@@ -9,7 +9,7 @@ from itertools import batched
 from typing import Any
 
 import httpx
-from sqlalchemy import select, update
+from sqlalchemy import or_, select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import aliased
@@ -179,7 +179,10 @@ async def apply_plan(session: AsyncSession, plan: SyncPlan) -> SyncCounts:
         if write.insert:
             await session.execute(insert(Craft).values(id=uuid.UUID(write.id), slug=write.slug, **values))
         else:
-            await session.execute(update(Craft).where(Craft.slug == write.slug).values(**values))
+            differs = or_(
+                *(getattr(Craft, column).is_distinct_from(value) for column, value in values.items())
+            )
+            await session.execute(update(Craft).where(Craft.slug == write.slug, differs).values(**values))
     craft_ids = await ids_by_slug(session, Craft)
     await _write_redirects(session, plan, craft_ids)
     aliases = await _write_aliases(session, plan, craft_ids)
