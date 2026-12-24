@@ -142,13 +142,30 @@ jobs:
           REPOSITORY_VARIABLES: ${{ toJSON(vars) }}
         run: |
           set -euo pipefail
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          echo '[]' > "$work/stored.json"
+          listed=yes
+          for path in /kalavigyan/e2e /kalavigyan/ci /kalavigyan/config; do
+            if ! aws ssm get-parameters-by-path --path "$path" --with-decryption --query 'Parameters[].[Name, Value]' --output json > "$work/part.json" 2>/dev/null; then
+              listed=no
+              echo "this role cannot list $path, so each parameter is read by name"
+              break
+            fi
+            jq -s 'add' "$work/stored.json" "$work/part.json" > "$work/next.json"
+            mv "$work/next.json" "$work/stored.json"
+          done
           mirror() {
             local path="$1" name="$2" kind="$3" value="$4" current
             if [ -z "$value" ]; then
               echo "$path/$name: not set in GitHub; Parameter Store keeps what it has"
               return 0
             fi
-            current="$(aws ssm get-parameter --name "$path/$name" --with-decryption --query Parameter.Value --output text 2>/dev/null || true)"
+            if [ "$listed" = yes ]; then
+              current="$(jq -r --arg n "$path/$name" 'map(select(.[0] == $n))[0][1] // empty' "$work/stored.json")"
+            else
+              current="$(aws ssm get-parameter --name "$path/$name" --with-decryption --query Parameter.Value --output text 2>/dev/null || true)"
+            fi
             if [ "$current" = "$value" ]; then
               echo "$path/$name: unchanged"
               return 0
