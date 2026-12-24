@@ -239,7 +239,10 @@ async def _write_redirects(session: AsyncSession, plan: SyncPlan, craft_ids: dic
         target = (
             craft_ids[write.merged_into_slug] if write.status == MERGED and write.merged_into_slug else None
         )
-        await session.execute(update(Craft).where(Craft.slug == write.slug).values(mergedIntoId=target))
+        moved = Craft.mergedIntoId.is_distinct_from(target)
+        await session.execute(
+            update(Craft).where(Craft.slug == write.slug, moved).values(mergedIntoId=target)
+        )
 
 
 async def _write_aliases(session: AsyncSession, plan: SyncPlan, craft_ids: dict[str, uuid.UUID]) -> int:
