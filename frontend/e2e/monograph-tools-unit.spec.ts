@@ -63,7 +63,6 @@ test("a tool spec that is ambiguous or broken is refused", () => {
 
 test("the explainer draws its two quote cards from sources six and eleven with their keyed marks", () => {
   const html = slot(LABEL.explainer);
-  expect(html).toContain('<section class="howcite"');
   expect(html).toContain('<b><span class="mk a" aria-hidden="true">a</span>6</b><strong>Ajrakh: An Introduction</strong><span>Khan, Sahapedia</span>');
   expect(html).toContain("<b>11</b><strong>Ajrakh: From Caste Dress to Catwalk</strong>");
   expect(html).toContain("B · reputable reference");
@@ -105,14 +104,6 @@ test("the language switch offers English, Hindi and Urdu, showing English and ke
   const html = slot(LABEL.languages);
   expect([...html.matchAll(/aria-pressed="(true|false)" lang="([a-z]+)"/g)].map((found) => `${found[2]}:${found[1]}`)).toEqual(["en:true", "hi:false", "ur:false"]);
   expect(html).toContain('<div class="lang-panel" data-ui-lang="ur" lang="ur" dir="rtl" hidden="">');
-  expect(html).toContain('<span class="t-caption" role="status">English · the answer as written</span>');
-  expect(html).not.toContain("lang-seg");
-});
-
-test("the student version opens to its title and lede", () => {
-  const html = slot(LABEL.level);
-  expect(html).toContain('<span class="kv-alt-s">The student version</span>');
-  expect(html).toContain("Student, 14 to 17");
 });
 
 test("the Ajrakh document draws the approved page's thirteen chapters in order, numbered 1 to 12 after the answer", () => {

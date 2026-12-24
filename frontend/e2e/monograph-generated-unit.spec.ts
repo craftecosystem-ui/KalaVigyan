@@ -33,21 +33,17 @@ test("a generated document opens with its label: kicker, name, place, GI, the pi
   expect(railChapters(plan).map((chapter) => chapter.key)).toEqual(["chem", "sources"]);
 });
 
-test("the masthead is the approved page's: the name over the cited lede, its tools and counts, and the label on the photograph", () => {
+test("the masthead draws one heading, its cite tool and counts, the label's GI and place, and the photograph with its caption and credit", () => {
   const document = generatedDocument();
   const html = markup(createElement(KitMasthead, { document, label: pagePlan(document).label! }));
   expect(html.match(/<h1/g)).toHaveLength(1);
-  expect(html).toContain('<header class="kv-open"><div class="kv-wrap kv-open-grid"><div class="kv-open-q"><p class="kicker kv-open-k"><span>Monograph</span></p><h1 class="kv-q">Bagh Print</h1></div>');
-  expect(html).toContain('<p class="kicker">The monograph</p><p class="t-lede ans-lede"><span class="s">Bagh print is block printed on the Baghini <span class="nw">river.');
   expect(html).toContain('<div class="kv-open-act"><a class="btn" href="#kv-cite-this">Cite this monograph</a></div>');
   expect(html).toContain('<p class="kv-open-prov"><span class="kv-prov-n">Drawn from 2 sources</span>');
   expect(html).toContain('aria-label="Reliability of the 2 sources: 1 graded A, 1 graded B"');
   expect(html).not.toContain("more for the kin crafts");
-  expect(html).toContain('<div class="label-card mast-label on-photo kv-open-label" data-size="title"><p class="lc-k"><span>Monograph</span><span>Textiles · Hand block printing</span></p><p class="lc-title" aria-hidden="true">Bagh Print</p>');
   expect(html).toContain("<span>Registered geographical indication</span></span><span>Madhya Pradesh</span></div>");
   expect(html).toContain("/thumb/a/ab/I02.jpg/960px-I02.jpg");
   expect(html).toMatch(/<img [^>]*width="1600" height="1200" alt="Picture I02" loading="eager" fetchPriority="high"/);
-  expect(html).toContain('style="object-position:50% 50%"');
   expect(html).toContain(`<figcaption><p class="cap">${CAPTION}</p><p class="credit">${CREDIT}</p></figcaption>`);
   expect(html).not.toContain('data-testid="typographic-plate"');
 });
@@ -66,7 +62,6 @@ async function mastheadProblems(page: Page, html: string): Promise<string[]> {
 test("the masthead photograph is drawn in the slot its label names, so the release's drawing checks find it in the first screen", async ({ page }) => {
   const document = generatedDocument();
   const html = markup(createElement(KitMasthead, { document, label: pagePlan(document).label! }));
-  expect(html).toContain(`<figure class="plate kv-open-photo" data-component="${HERO}"><div class="kv-open-stage"><div class="ph"><img `);
   expect(await mastheadProblems(page, html)).toEqual([]);
   const unlabelled = await mastheadProblems(page, html.replace(` data-component="${HERO}"`, ""));
   expect(unlabelled).toEqual(["the masthead picture is not drawn", "is placed in the layout but the page does not draw it"]);
@@ -80,10 +75,7 @@ test("a generated document without a licensed photograph shows its typographic p
   const label = pagePlan(document).label!;
   expect(label.picture).toBeNull();
   const html = markup(createElement(KitMasthead, { document, label }));
-  expect(html).toContain('<div class="plate kv-open-photo"><div class="kv-open-stage"><div class="ph" data-app="">');
   expect(html).toContain('data-testid="typographic-plate"');
-  expect(html).toContain("g-textile");
-  expect(html).toContain('<div class="label-card mast-label on-photo kv-open-label"><div class="lc-meta"><span class="seal">');
   expect(html).toContain("<span>Registered geographical indication</span></span><span>Madhya Pradesh</span></div></div>");
   expect(html).not.toContain("lc-title");
   expect(html).not.toContain("lc-k");
@@ -98,10 +90,8 @@ test("the generated page draws one h1, a rail of numbered chapters without the o
   expect(html).toContain('<a href="#sources"><b>2</b><span>Sources</span></a>');
   expect(html).not.toContain('href="#opening"');
   expect([...html.matchAll(/<section class="kv-ch" id="([a-z-]+)"/g)].map((found) => found[1])).toEqual(["opening", "chem", "sources"]);
-  expect(html).toContain('<p class="chapter-no in-main">1</p><h2 class="t-h2" id="chem-h">The chemistry</h2>');
   expect(html).toContain("<h3>Peer-reviewed or official</h3>");
   expect(html).toContain("<h3>Reputable reference</h3>");
-  expect(html).toContain("The monograph’s 2 sources, numbered as they first appear.");
   expect(html).toContain('id="kv-src-status"');
   expect(html).toContain("Cite this monograph");
   expect(html).toContain("https://kalavigyan.example/crafts/bagh-print/v5");

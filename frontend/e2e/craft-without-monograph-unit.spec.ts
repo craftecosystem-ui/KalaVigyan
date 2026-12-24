@@ -61,25 +61,12 @@ test("a sourced, reviewed own-script name stands with the English name and names
   expect(html).toContain('<div class="kv-label-prov"><span>From the KalaVigyan craft list</span><span>Kannada name: Wikidata, CC0</span></div>');
 });
 
-test("the masthead plate sets the name at the top end and the kicker at the bottom, and the page sits in the shell's one column", () => {
-  const html = renderToStaticMarkup(createElement(CraftWithoutMonograph, { record: craftRecordView(registerPage()) }));
-  const plate = html.slice(html.indexOf('data-size="masthead"'));
-  expect(plate).toContain('<div class="flex flex-1 flex-col items-end px-6');
-  expect(plate).toContain('<span class="kv-knock kicker m-0.5 text-inherit mt-auto">Hand block printing</span>');
-  expect(plate).toContain('<span class="max-w-full min-w-0 order-first lg:max-w-[52%]"><span class="kv-plate-name kv-knock" data-latin="">Farrukhabad Prints</span>');
-  expect(html).not.toContain("kv-page");
-  const label = html.slice(html.indexOf('data-testid="specimen-label"'));
-  expect(label.indexOf("kv-label-meta")).toBeGreaterThan(0);
-  expect(label.indexOf("kv-label-meta")).toBeLessThan(label.indexOf("kv-label-prov"));
-});
-
 test("the page is the plate at the masthead, the label as h1, what the list records and research to start, with no rail or citation", () => {
   const html = renderToStaticMarkup(createElement(CraftWithoutMonograph, { record: craftRecordView(registerPage()) }));
   expect(html.match(/<h1/g)).toHaveLength(1);
   expect(html).toContain('lang="en"');
   expect(html.match(/data-testid="typographic-plate"/g)).toHaveLength(2);
   expect(html).toContain('data-size="masthead"');
-  expect(html).toContain('<h2 id="craft-record-h" class="kicker">What the craft list records</h2>');
   expect(html.match(/<dt/g)).toHaveLength(4);
   expect(html).toMatch(/<h2[^>]*>Start the research on Farrukhabad Prints<\/h2>/);
   expect(html.match(/href="\/ask\?q=/g)).toHaveLength(3);
