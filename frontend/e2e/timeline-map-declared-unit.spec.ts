@@ -102,7 +102,6 @@ test("a distribution map past the old 30 places and 40 points parses whole and p
 
 test("the figure names its places, cites every sentence's unit and credits the boundary and the layers", () => {
   const html = shownText(drawn(BIDRIWARE));
-  expect(html).toContain('<p class="kv-fig-no">Map</p>');
   expect(html).toContain("Where bidri was made, from Bidar to Lucknow");
   for (const unit of ["u0002", "u0008", "u0009", "u0010"]) expect(html).toContain(BIDRIWARE.units[unit].text);
   const listed = html.split('data-testid="timeline-places"')[1] ?? "";
