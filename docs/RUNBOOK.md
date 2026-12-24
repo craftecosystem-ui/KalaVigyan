@@ -81,9 +81,14 @@ ground figure in it. Before measuring the frame the capture removes the earlier 
 approved page, so the rules the figure inherits from the app stay in the new fragment.
 
 Each backend deploy rebuilds the stale craft page snapshots after its switch (`app.scripts.rebuild_stale_pages`,
-at most `PAGES_SECONDS`, 480 by default), before the web builds, because a curated craft's document reads its snapshot and a
-stale one is rebuilt on every read (about 9 s), which times the web build out. The nightly upkeep
-rebuilds whatever a deploy leaves.
+at most `PAGES_SECONDS`, 480 by default, curated crafts first), before the web builds, because a curated craft's document reads its snapshot and a
+stale one is rebuilt on every read (about 9 s), which times the web build out. Only pages whose
+data or page code changed are stale: the craft sync writes a craft only when something about it
+changed (`docs/contracts/portal-craft-feed.md`). When the rebuild runs out of its time, the box
+says so (`stored pages left: rebuilt N of M ...`, an annotation on the run), and once the web build
+has started **Deploy backend** runs `kv-blue-green pages <sha>` to finish the rest (at most
+`REST_PAGES_SECONDS`, 1500, and `REST_DOCUMENTS_SECONDS`, 420), then refreshes the pages the web
+holds; the nightly upkeep rebuilds whatever is still left.
 
 Each curated craft's document is generated from the sections its dossier's claims publish at import
 (round 6). The backend deploy's `import_curation` writes them; to write them without a deploy, run
@@ -514,7 +519,8 @@ Deploy backend (`.github/workflows/deploy-backend.yml`):
    5. stop the old colour;
    6. restart the worker, the fetcher, the contribution queue and the renderer;
    7. rebuild the stale pages and stored documents (`rebuild_stale_pages`, below) now that only this
-      release serves, then refresh the pages the web holds (`refresh_served_pages`).
+      release serves, then refresh the pages the web holds (`refresh_served_pages`). Each step's
+      line in the log says how many seconds it took.
 
    It keeps the newest 5 releases.
 
@@ -531,6 +537,11 @@ Deploy backend (`.github/workflows/deploy-backend.yml`):
 
    Pages (round 7): after the switch, once the old colour has stopped, `rebuild_stale_pages` (bounded by `PAGES_SECONDS` = 480, and `DOCUMENTS_SECONDS` = 420 for the stored documents) rebuilds only the page snapshots and stored documents whose stamp moved. It runs only after the switch because it writes those bodies in the new release's shape, which the release before's closed models may refuse (a field it does not know, such as `CitedSource.kind` from decision 0183, turns that page's read into a 500), and a release stopped before its switch then leaves them as the live release wrote them (`docs/contracts/infra.md`, Stored pages; decision 0186). A stamp hashes the page's data and a fingerprint of the code that builds pages (`services/page_code.py`), not the release, so a deploy that changes no page code rebuilds nothing; the report carries `pageCode`. The first deploy after a change to page code restales every page once.
 6. Smoke-tests `https://d89rsltpszebp.cloudfront.net/health/ready` and waits until `/health` names the deployed commit.
+7. Starts the web build (below), then, only when step 5 left stale pages, runs
+   `kv-blue-green pages <sha>` over SSM (`PAGES_COMMAND_SECONDS`, 2400) while the web builds. The
+   command refuses a release that is not the one alone serving, so it never writes a stored body in
+   a shape the serving release cannot read. What it could not finish is a warning and a line in the
+   run's summary; the release stays live.
 
 Craft sync (`.github/workflows/craft-sync.yml`): daily at 21:37 UTC and on dispatch, runs `app.scripts.sync_portal_crafts` in `/opt/kalavigyan/current/backend` on the box over SSM, logging to `deploy/logs/craft-sync/<run id>/`. It prints one JSON report and fails when a portal did not answer (`docs/contracts/portal-craft-feed.md`).
 

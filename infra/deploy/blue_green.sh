@@ -20,6 +20,8 @@ EMBED_GRACE="${EMBED_GRACE:-60}"
 CHECK_SECONDS="${CHECK_SECONDS:-330}"
 PAGES_SECONDS="${PAGES_SECONDS:-480}"
 DOCUMENTS_SECONDS="${DOCUMENTS_SECONDS:-420}"
+REST_PAGES_SECONDS="${REST_PAGES_SECONDS:-1500}"
+REST_DOCUMENTS_SECONDS="${REST_DOCUMENTS_SECONDS:-420}"
 REFRESH_SECONDS="${REFRESH_SECONDS:-300}"
 CLEANUP_SECONDS="${CLEANUP_SECONDS:-240}"
 STATE="${STATE_DIR:-$APP/state}"
@@ -71,20 +73,27 @@ seed() {
   embed_seeded "$tree" app.scripts.embed_knowledge
 }
 
+counted() { sed -nE "s/.*\"$2\": ([0-9]+).*/\1/p" <<<"$1" | head -n1; }
+
 rebuild_pages() {
-  local tree="$1" report
-  if report="$(cd "$tree" && timeout "$((PAGES_SECONDS + DOCUMENTS_SECONDS + EMBED_GRACE))" runuser -u "$RUN_AS" -- bash -c "set -a; . '$ENV_FILE'; set +a; exec ./.venv/bin/python -m app.scripts.rebuild_stale_pages --seconds $PAGES_SECONDS --document-seconds $DOCUMENTS_SECONDS")"; then
-    say "app.scripts.rebuild_stale_pages done: $report"
+  local tree="$1" pages="${2:-$PAGES_SECONDS}" documents="${3:-$DOCUMENTS_SECONDS}" report started
+  started="$(date +%s)"
+  if report="$(cd "$tree" && timeout "$((pages + documents + EMBED_GRACE))" runuser -u "$RUN_AS" -- bash -c "set -a; . '$ENV_FILE'; set +a; exec ./.venv/bin/python -m app.scripts.rebuild_stale_pages --seconds $pages --document-seconds $documents")"; then
+    say "app.scripts.rebuild_stale_pages done in $(( $(date +%s) - started ))s: $report"
+    if grep -Eq '"finished": false, "documentsFinished"|"documentsFinished": false, "pageCode"' <<<"$report"; then
+      say "::warning::stored pages left: rebuilt $(counted "$report" pagesRebuilt) of $(counted "$report" pagesStale) stale page snapshots within ${pages}s and $(counted "$report" documentsRebuilt) of $(counted "$report" documentsStale) stale stored documents within ${documents}s, curated crafts first; until each is rebuilt its reads serve the last good copy and queue its rebuild."
+    fi
   else
-    say "::warning::app.scripts.rebuild_stale_pages did not finish (${report:-no report}); the release goes on and the nightly upkeep rebuilds what is left; until then reads serve the last good copy of each stored document and queue its rebuild."
+    say "::warning::stored pages left: app.scripts.rebuild_stale_pages did not finish within $(( $(date +%s) - started ))s (${report:-no report}); until each page is rebuilt its reads serve the last good copy and queue its rebuild."
   fi
 }
 
 refresh_served_pages() {
-  local tree="$1" report
+  local tree="$1" report started
+  started="$(date +%s)"
   install -d -o "$RUN_AS" -g "$RUN_AS" -m 0750 "$STATE"
   if report="$(cd "$tree" && timeout "$((REFRESH_SECONDS + EMBED_GRACE))" runuser -u "$RUN_AS" -- bash -c "set -a; . '$ENV_FILE'; set +a; exec ./.venv/bin/python -m app.scripts.refresh_served_pages --state '$STATE/served-pages.json' --seconds $REFRESH_SECONDS")"; then
-    say "app.scripts.refresh_served_pages done: $report"
+    say "app.scripts.refresh_served_pages done in $(( $(date +%s) - started ))s: $report"
   else
     say "::warning::app.scripts.refresh_served_pages did not finish (${report:-no report}); the web keeps the pages it holds until they expire, and the next release refreshes what changed."
   fi
@@ -299,6 +308,20 @@ cmd_release() {
   say "released: nginx -> $cand, current -> $(readlink "$APP/current")"
 }
 
+cmd_pages() {
+  local id="${1:-}" rel live serving
+  [ -n "$id" ] || die "pages needs the release id"
+  rel="$(readlink -f "$APP/releases/$id" 2>/dev/null || true)"
+  live="$(live_port)"
+  serving="$(readlink -f "$APP/slot-$live" 2>/dev/null || true)"
+  if [ -z "$rel" ] || [ "$serving" != "$rel" ] || [ "$(readlink -f "$APP/current" 2>/dev/null || true)" != "$rel" ] || [ -z "$(live_unit "$live")" ]; then
+    die "release $id is not the release port $live serves (${serving:-nothing}); a release rebuilds stored pages only while it alone serves"
+  fi
+  rebuild_pages "$rel/backend" "$REST_PAGES_SECONDS" "$REST_DOCUMENTS_SECONDS"
+  refresh_served_pages "$rel/backend"
+  say "stored pages of $id rebuilt and the pages the web holds refreshed"
+}
+
 cmd_rollback() {
   local live target named="${1:-}"
   live="$(live_port)"; cand="$(other "$live")"
@@ -360,7 +383,8 @@ case "${1:-}" in
     if [ "${2:-}" = --within ]; then release_within "$1" "${3:-}"; fi
     cmd_release "$@" ;;
   rollback) shift; cmd_rollback "$@" ;;
+  pages) shift; cmd_pages "$@" ;;
   restart) cmd_restart ;;
   status) cmd_status ;;
-  *) die "usage: blue_green.sh release <id> [--within <seconds>] | rollback [release] | restart | status" ;;
+  *) die "usage: blue_green.sh release <id> [--within <seconds>] | pages <id> | rollback [release] | restart | status" ;;
 esac

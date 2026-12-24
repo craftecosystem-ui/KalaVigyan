@@ -17,6 +17,10 @@ SEEDED = (
 BELOW_FLOOR = "3"
 REBUILD = "app.scripts.rebuild_stale_pages"
 REFRESH = "app.scripts.refresh_served_pages"
+CUT_SHORT = (
+    '{"pagesStale": 464, "pagesRebuilt": 111, "documentsStale": 40, "documentsRebuilt": 40, '
+    '"finished": false, "documentsFinished": true, "pageCode": "e00586f3"}'
+)
 
 
 @pytest.fixture
@@ -74,6 +78,20 @@ def test_a_release_rebuilds_the_stored_pages_only_once_its_own_colour_serves(box
     events = box.events()
     assert events.index("stop kv-api@8000") < events.index(f"{REBUILD} served")
     assert events.index(f"{REBUILD} served") < events.index(f"{REFRESH} served")
+
+
+def test_a_release_whose_page_rebuild_ran_out_says_so_and_only_the_release_serving_finishes_it(
+    box: FakeBox,
+) -> None:
+    box.mark(f"report-{REBUILD}", CUT_SHORT)
+    run = box.run("release", NEW)
+    assert run.code == 0, run.said
+    assert "::warning::stored pages left: rebuilt 111 of 464 stale page snapshots" in run.said
+    refused = box.run("pages", LIVE)
+    assert refused.code == 1 and "is not the release port 8001 serves" in refused.said
+    finished = box.run("pages", NEW)
+    assert finished.code == 0, finished.said
+    assert box.runs(REBUILD) == box.runs(REFRESH) == [(NEW, NEW), (NEW, NEW)]
 
 
 def test_a_release_stopped_by_its_retrieval_check_rebuilds_no_stored_page(box: FakeBox) -> None:

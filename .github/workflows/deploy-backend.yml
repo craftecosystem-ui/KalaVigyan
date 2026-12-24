@@ -22,7 +22,7 @@ jobs:
       github.event.workflow_run.head_branch == 'main' &&
       github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-26.04
-    timeout-minutes: 50
+    timeout-minutes: 90
     env:
       AWS_REGION: ${{ vars.AWS_REGION }}
       INSTANCE_ID: ${{ vars.EC2_INSTANCE_ID }}
@@ -30,6 +30,7 @@ jobs:
       API_BASE_URL: ${{ vars.API_BASE_URL }}
       PARAM_PATH: /kalavigyan/env
       RELEASE_SECONDS: "2700"
+      PAGES_COMMAND_SECONDS: "2400"
     steps:
       - name: Check out the commit to deploy
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -174,6 +175,7 @@ jobs:
           aws s3 cp --only-show-errors "$RUNNER_TEMP/release.tar.gz" "s3://$BUCKET/$KEY"
 
       - name: Release on the box (blue/green through SSM)
+        id: release
         run: |
           set -euo pipefail
           script=$(cat <<EOF
@@ -211,12 +213,17 @@ jobs:
           base="deploy/logs/$SHA/$cid/$INSTANCE_ID/awsrunShellScript/0.awsrunShellScript"
           for stream in stdout stderr; do
             echo "::group::box $stream"
-            aws s3 cp --only-show-errors "s3://$BUCKET/$base/$stream" - 2>/dev/null \
+            { aws s3 cp --only-show-errors "s3://$BUCKET/$base/$stream" - 2>/dev/null \
               || aws ssm get-command-invocation --command-id "$cid" --instance-id "$INSTANCE_ID" \
-                   --query "$( [ "$stream" = stdout ] && echo StandardOutputContent || echo StandardErrorContent )" --output text
+                   --query "$( [ "$stream" = stdout ] && echo StandardOutputContent || echo StandardErrorContent )" --output text; } \
+              | tee "$RUNNER_TEMP/release-$stream.txt"
             echo "::endgroup::"
           done
           [ "$status" = Success ] || { echo "::error::release on the box ended $status; nginx still serves the previous release unless the log above says otherwise"; exit 1; }
+          if grep -q '::warning::stored pages left' "$RUNNER_TEMP/release-stdout.txt" "$RUNNER_TEMP/release-stderr.txt"; then
+            echo "pages=left" >> "$GITHUB_OUTPUT"
+            echo "The release rebuilt the stored pages the web build reads first, ran out of its page time and left the rest; the run finishes them once the web build has started." >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Smoke the API through CloudFront
         run: |
@@ -240,3 +247,47 @@ jobs:
       - name: Hand the web build to Deploy backend
         if: steps.build.outputs.api == 'waiting'
         run: echo "::notice::the API that main's head needs is not live yet; the Deploy backend that ships it builds the web app, and its own post-deploy check reads the pages"
+
+      - name: Finish the stored pages on the box while the web builds
+        if: steps.release.outputs.pages == 'left'
+        run: |
+          set -euo pipefail
+          jq -n --arg s "/usr/local/sbin/kv-blue-green pages $SHA" --arg t "$PAGES_COMMAND_SECONDS" '{commands: [$s], executionTimeout: [$t]}' > "$RUNNER_TEMP/pages.json"
+          cid="$(aws ssm send-command \
+            --instance-ids "$INSTANCE_ID" \
+            --document-name AWS-RunShellScript \
+            --comment "pages ${SHA:0:12} run ${GITHUB_RUN_ID}" \
+            --timeout-seconds 600 \
+            --parameters "file://$RUNNER_TEMP/pages.json" \
+            --output-s3-bucket-name "$BUCKET" \
+            --output-s3-key-prefix "deploy/logs/$SHA/pages" \
+            --query Command.CommandId --output text)"
+          echo "SSM command $cid"
+          deadline=$(( $(date +%s) + PAGES_COMMAND_SECONDS + 60 ))
+          while :; do
+            sleep 15
+            status="$(aws ssm get-command-invocation --command-id "$cid" --instance-id "$INSTANCE_ID" --query Status --output text 2>/dev/null || echo Pending)"
+            case "$status" in
+              Pending|InProgress|Delayed) ;;
+              *) break ;;
+            esac
+            [ "$(date +%s)" -lt "$deadline" ] || { status=TimedOut; break; }
+          done
+          echo "status: $status"
+          base="deploy/logs/$SHA/pages/$cid/$INSTANCE_ID/awsrunShellScript/0.awsrunShellScript"
+          for stream in stdout stderr; do
+            echo "::group::box $stream"
+            { aws s3 cp --only-show-errors "s3://$BUCKET/$base/$stream" - 2>/dev/null \
+              || aws ssm get-command-invocation --command-id "$cid" --instance-id "$INSTANCE_ID" \
+                   --query "$( [ "$stream" = stdout ] && echo StandardOutputContent || echo StandardErrorContent )" --output text; } \
+              | tee "$RUNNER_TEMP/pages-$stream.txt"
+            echo "::endgroup::"
+          done
+          if [ "$status" != Success ]; then
+            echo "::warning::finishing the stored pages ended $status; the release serves, and until each page is rebuilt its reads serve the last good copy and queue its rebuild (the nightly upkeep rebuilds 60 a night)"
+            echo "Finishing the stored pages ended $status; the pages it did not reach are rebuilt on read and by the nightly upkeep." >> "$GITHUB_STEP_SUMMARY"
+          elif grep -q '::warning::stored pages left' "$RUNNER_TEMP/pages-stdout.txt" "$RUNNER_TEMP/pages-stderr.txt"; then
+            echo "Finishing the stored pages ran out of its time too; the box's warning above names what is left." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Every stale stored page was rebuilt and the pages the web holds were refreshed." >> "$GITHUB_STEP_SUMMARY"
+          fi

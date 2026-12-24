@@ -750,7 +750,8 @@ flowchart LR
 Every deploy runs these in order: up to the embeds while the old colour serves, and
 `rebuild_stale_pages` only once the new colour serves and the old one has stopped, because it
 writes stored documents in the new release's shape (`docs/RUNBOOK.md`, Deploy;
-`docs/contracts/infra.md`, Stored pages).
+`docs/contracts/infra.md`, Stored pages). What it leaves when its time runs out is finished by
+`kv-blue-green pages <sha>` after the web build starts, never before the switch.
 
 Tables follow DR's Prisma naming (quoted PascalCase tables, camelCase columns) so the portals
 stay mergeable; the full list is `backend/app/models/` and `backend/migrations/versions/`.
