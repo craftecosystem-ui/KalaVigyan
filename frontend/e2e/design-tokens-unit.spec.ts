@@ -41,6 +41,45 @@ const SEMANTIC: Record<string, [string, string, string, string]> = {
   "success-wash": ["#DCEADF", "#16281C", "#D0E6D5", "#173020"]
 };
 
+const steps = (prefix: string, count: number) => Array.from({ length: count }, (_, index) => `--${prefix}-${index + 1}`);
+const PLATES = ["textile", "metal", "wood", "fibre", "clay", "stone", "paper", "leather", "paint", "instr", "toys", "misc"];
+const THEMED = [
+  ...Object.keys(SEMANTIC).map((name) => `--c-${name}`),
+  ...PLATES.flatMap((plate) => [`--plate-${plate}`, `--plate-${plate}-ink`]),
+  ...steps("rain", 6), ...steps("density", 6), ...steps("heat", 6), ...steps("ph", 5), ...steps("elevation", 7),
+  ...["textiles", "metal", "wood", "paper", "clay", "stone", "leather", "fibre", "other"].map((family) => `--fam-${family}`),
+  ...["axis-text", "axis-line", "grid", "series", "emph", "reference", "trend", "band", "annotation", "differ"].map((name) => `--chart-${name}`),
+  ...["rain", "heat", "count"].map((name) => `--series-${name}`),
+  ...["land", "land-foreign", "water", "coast", "water-label", "river", "salt", "salt-hatch", "border-intl", "border-state", "border-district", "label", "label-minor", "label-halo", "selection", "selection-halo", "hover", "marker", "marker-ring", "place", "nodata", "hillshade-opacity"].map((name) => `--map-${name}`),
+  "--shadow-pop", "--shadow-label", "--shadow-sheet", "--grain"
+];
+const THEMES: Record<string, string[]> = {
+  light: [":root", ".tscope-light"],
+  dark: [':root:not([data-theme="light"])', ':root[data-theme="dark"]', ".tscope-dark"],
+  "high contrast light": [':root:not([data-high-contrast="false"])', ':root[data-high-contrast="true"]', ".tscope-hcl"],
+  "high contrast dark": [
+    ':root:not([data-high-contrast="false"]):not([data-theme="light"])',
+    ':root[data-theme="dark"]:not([data-high-contrast="false"])',
+    ':root[data-high-contrast="true"]:not([data-theme="light"])',
+    ':root[data-theme="dark"][data-high-contrast="true"]',
+    ".tscope-hcd"
+  ]
+};
+
+function block(css: string, selector: string): Map<string, string> {
+  const start = css.indexOf(`${selector} {`);
+  if (start < 0 || css.indexOf(`${selector} {`, start + 1) >= 0) throw new Error(`${selector} must open exactly one block`);
+  const open = start + selector.length + 2;
+  const body = css.slice(open, css.indexOf("}", open));
+  return new Map([...body.matchAll(/(--[a-z0-9-]+)\s*:\s*([^;]+);/g)].map((found) => [found[1], found[2].trim()]));
+}
+
+for (const [theme, selectors] of Object.entries(THEMES)) {
+  test(`${theme} defines every themed token under each of its selectors`, () => {
+    for (const selector of selectors) expect(THEMED.filter((name) => !block(TOKENS, selector).has(name)), selector).toEqual([]);
+  });
+}
+
 test("the tokens hang off the attributes the preferences boot script writes", () => {
   for (const attribute of ['"data-theme",dark?"dark":"light"', '"data-larger-text","true"', '"data-high-contrast","true"', '"data-reduced-motion","true"']) expect(PREFERENCES_BOOT_SCRIPT).toContain(attribute);
   expect(GLOBALS).toContain('@import "./motion.css";');
