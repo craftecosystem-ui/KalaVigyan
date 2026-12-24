@@ -5,7 +5,8 @@ and both suites are dealt into parts by the seconds each test took. Frontend che
 spec on the one device it is written for, in six parts that take whole spec files by their recorded
 seconds, with the dark and per-piece copies of layout checks gone. Craft page renders the reviewer's
 screens only while a craft pull request is a draft. Deploy backend reads the stored environment in
-one call.
+one call, rebuilds only the pages that changed, finishes what its page time leaves once the web
+build has started, and its retrieval check compares the floors of each set it asked in full.
 
 Date: 2026-12-24. Status: accepted (the owner, 2026-12-24: make the tests, CI and deploy much faster;
 whatever can be trimmed is trimmed, whatever can run in parallel does). It amends
@@ -70,6 +71,25 @@ and builds on [decision 0287](0287-tests-and-ci-cut-to-what-catches-a-bug-each-r
    tests that read source, workflows, stylesheets or documents as text, or pin colours, classes, copy
    or timings, are removed. The page-weight specs that walk the import graph stay, so every pull
    request checks that heavy code loads only where a page needs it.
+8. **A deploy rebuilds only the pages that changed.** The craft sync wrote every craft on every run
+   with that run's time in each portal's record, which moved every craft's `updatedAt` and so every
+   page's stamp: each deploy found 464 pages and 40 documents stale, the 480-second cap stopped the
+   rebuild after about 111 pages, and the log said done. The sync now keeps a portal's record when
+   only its sync time would differ and writes a craft only when a value differs.
+9. **A rebuild that runs out of time says so and is finished off the web build's path.** The box
+   warns with what it rebuilt and what was stale; Deploy backend then starts the web build, which
+   reads only the curated pages rebuilt first, and runs `kv-blue-green pages <sha>`, which refuses
+   any release but the one alone serving, rebuilds the rest within 25 minutes and refreshes the pages
+   the web holds. What it cannot finish is a warning and a line in the run's summary.
+10. **The retrieval check compares every set it asked in full.** Its clock starts once both sets are
+    embedded, its 330 seconds are a ceiling it leaves as soon as both sets are asked, a set whose
+    every question was asked is compared even when a later set ran out, and a broken floor of such
+    a set stops the release. It prints how long each set took. Before, its 180 seconds ran out
+    before the release sample on every deploy, which made every check a warning that compared
+    nothing.
+11. **The mirrored CI settings are read one path at a time**, once the deploy role may list
+    `/kalavigyan/e2e`, `/kalavigyan/ci` and `/kalavigyan/config` (`MirrorRepositorySettings` in
+    `infra/terraform/iam.tf`), and name by name until then.
 
 ## Consequences
 
@@ -80,7 +100,13 @@ and builds on [decision 0287](0287-tests-and-ci-cut-to-what-catches-a-bug-each-r
   runs 281 browser tests where it ran 413 and skipped 383.
 - A craft page marked ready merges once its gates pass, about five minutes, instead of after the
   half-hour render.
-- A deploy spends about a minute less before the release; the release itself is unchanged.
+- A deploy took about 18 minutes before the web build started (16.5 of them on the box, with 480
+  seconds of page rebuild that never finished) and the web about 4 more. With pages rebuilt only
+  when they change, a deploy is expected to reach the web build in about 11 to 13 minutes; the
+  retrieval check now takes up to 5.5 of them, because it asks the release sample it used to skip.
+  The first deploy after this change still rebuilds every page once, and a change to page code
+  restales every page again; then the web build starts after the 480-second cap and the run
+  finishes the pages after it.
 - The two seconds files are kept roughly true by hand from a green run's times; a stale file only
   unbalances the parts, it never drops a test, since every test or spec is dealt to some part.
 - What was removed, test by test, and the counts before and after are in
