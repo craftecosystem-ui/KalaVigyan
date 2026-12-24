@@ -209,7 +209,7 @@ or renaming one is a new schema.
 | The files, the descriptor and the checksums | `backend/tests/open_data/test_open_data_files.py` and, for a craft, `test_open_data_craft_files.py` |
 | Versions, DOIs and target rules | `backend/tests/open_data/test_open_data_identity.py` |
 | Changes against the latest release | `backend/tests/open_data/test_open_data_changes.py` |
-| The command's steps and the workflow's inputs | `backend/tests/open_data/test_build_open_data_script.py` and `test_open_data_workflow.py` |
+| The command's steps | `backend/tests/open_data/test_build_open_data_script.py` |
 | The Zenodo adapter and the deposit's refusals | `backend/tests/open_data/test_open_data_zenodo.py` and `test_open_data_craft_deposit.py` |
 | The scope column, its uniqueness and its migration | `backend/tests/db/test_open_data_scope_db.py` (the latest per target and scope) and `backend/tests/test_migration_ids.py` (the scope's length and its unique key) |
 | The public listing and its golden | `backend/tests/open_data/test_open_data_listing.py` and `shared/open-data.golden.json` |

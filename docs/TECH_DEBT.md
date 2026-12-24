@@ -756,7 +756,7 @@ Last reviewed: 2026-11-22.
   wheels for cp39 to cp314 only.
 - **Why left:** building `exactextract` from source needs GEOS and GDAL headers on every runner.
 - **Clears it:** when `exactextract` publishes a cp315 wheel, move `etl/geo/pyproject.toml` and
-  `geo-etl.yml` together; `backend/tests/test_python_version.py` keeps the two agreeing.
+  `geo-etl.yml` together.
 
 ### Goldens that do not yet show every field
 

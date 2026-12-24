@@ -705,7 +705,7 @@ route, so the misspelt and partial names that need the semantic step are scored 
 | Recall at 5 of at least 0.9 and a mean reciprocal rank of at least 0.7 | `backend/tests/db/test_measurement_db.py`; a change that lowers either fails |
 | The scorer, its depths, both orders, folded restatements, the fallback and its report | `backend/tests/retrieval/test_evaluation.py` |
 | The generated set, its schema, its writing and the script check | `backend/tests/retrieval/test_generated_set.py`, `test_question_writing.py`, `test_question_generation.py` and `backend/tests/db/test_measurement_db.py` |
-| Misses judged once, the floors per set and order, their migration and the workflows' issues | `backend/tests/retrieval/test_miss_judging.py`, `test_eval_floors.py`, `test_eval_workflows.py` and `backend/tests/db/test_measurement_db.py` |
+| Misses judged once, the floors per set and order and their migration | `backend/tests/retrieval/test_miss_judging.py`, `test_eval_floors.py` and `backend/tests/db/test_measurement_db.py` |
 | The release check, its warning on a failed rerank and its place in a release | `backend/tests/retrieval/test_release_check.py` and `backend/tests/db/test_measurement_db.py` |
 | The craft-matching cases and the lexical resolver's floor | `backend/tests/retrieval/test_craft_cases.py` and `backend/tests/db/test_craft_matching_db.py` |
 | Fusion, rarity weighting and the search words | `backend/tests/retrieval/test_fusion_and_text.py` and `test_search_words.py` |
