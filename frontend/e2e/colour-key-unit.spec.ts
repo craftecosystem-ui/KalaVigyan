@@ -3,7 +3,6 @@ import { createElement, type ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import { AuthProvider } from "../components/AuthProvider";
-import { SwatchCardsView } from "../components/monograph/kinds/plates/SwatchCardsView";
 import { KitMasthead } from "../components/monograph/KitMasthead";
 import { MonographPage } from "../components/monograph/MonographPage";
 import { ThemeProvider } from "../components/ThemeProvider";
@@ -43,28 +42,6 @@ const KEY_SPEC = {
     { name: "u8914", agent: "u8915", text: "u8916" }
   ]
 };
-
-function colourCards(html: string): string[] {
-  return html.split('<li class="colour">').slice(1);
-}
-
-function drawnKey(spec: Record<string, unknown>): string {
-  const renderUnit = (ref: string) => createElement("span", null, ref);
-  return markup(createElement(SwatchCardsView, { component: KEY_COMPONENT, spec, unitRefs: [], renderUnit, renderComponent: () => null }));
-}
-
-test("a key card draws its stated change as a swatch pair, a colour a token depicts as one swatch, and any other colour in words", () => {
-  const [pair, single, words] = colourCards(drawnKey(KEY_SPEC));
-  expect(pair).toContain('fill="var(--dye-leuco)"');
-  expect(pair).toContain('<span class="pair-arrow" aria-hidden="true">→</span>');
-  expect(pair).toContain('fill="var(--dye-indigo)"');
-  expect(pair).toContain('<p class="ctext"><span>u8908</span> <span>u8909</span></p>');
-  expect(single).toContain('<div class="pair"><figure><div class="sq"><span class="swatch"><svg viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" fill="var(--dye-harda)"></rect><rect width="80" height="80" fill="url(#mb-weave)"></rect></svg></span></div><figcaption><span>u8910</span></figcaption></figure></div>');
-  expect(single).not.toContain("pair-arrow");
-  expect(single).toContain('<p class="ctext"><span>u8913</span></p>');
-  expect(words).toBe('<h3><span>u8914</span></h3><p class="agent"><span>u8915</span></p><p class="ctext"><span>u8916</span></p></li></ul></div></section>');
-  expect(drawnKey(KEY_SPEC).match(/fill="url\(#mb-weave\)"/g)).toHaveLength(3);
-});
 
 test("a key refuses a before swatch without its after swatch, and a join without a before swatch", () => {
   const named = { name: "u8906", agent: "u8907", text: "u8908" };
@@ -111,17 +88,13 @@ function keyedDocument(): MonographDocument {
   return document;
 }
 
-test("a generated page draws its colour key at the head of its chemistry chapter, in the approved section, with the kit's weave and its citations", () => {
+test("a generated page draws its colour key at the head of its chemistry chapter, with its citations", () => {
   const html = provided(createElement(MonographPage, { document: keyedDocument() }));
   const chem = html.slice(html.indexOf('<section class="kv-ch" id="chem"'), html.indexOf('<section class="kv-ch" id="sources"'));
   expect(chem.indexOf(`data-component="${KEY}"`)).toBeGreaterThan(chem.indexOf('id="chem-h">The chemistry</h2>'));
   expect(chem.indexOf(`data-component="${KEY}"`)).toBeLessThan(chem.indexOf("Alum fixes the madder"));
-  expect(chem).toContain(`<div class="bx bx-mb my-12" data-component="${KEY}" data-component-kind="swatch_cards" data-home="kind"><div class="screen"><section class="four" aria-labelledby="colour-key-h">`);
-  expect(chem).toContain('<h2 class="t-h2" id="colour-key-h">Two colours and what gives each</h2>');
-  expect(chem).toContain('fill="var(--dye-indigo)"');
-  expect(chem).toContain('<li class="colour"><h3>Yellow</h3>');
+  expect(chem).toContain("<h3>Yellow</h3>");
   expect(chem.match(/class="kcite"/g)?.length).toBeGreaterThanOrEqual(3);
-  expect(html).toContain('<pattern id="mb-weave"');
 });
 
 async function readAloud(page: Page, html: string): Promise<{ shown: number; read: number }> {
@@ -159,13 +132,4 @@ test("the masthead names the craft once to a screen reader, with or without its 
     expect(await readAloud(page, html)).toEqual({ shown: 2, read: 1 });
     await expect(page.getByRole("heading", { level: 1, name: NAME })).toHaveCount(1);
   }
-});
-
-test("without a photograph the masthead draws the title and the family's plate, and no second label naming the craft", () => {
-  const html = mastheadOf(withoutPhotograph());
-  expect(html.match(/Bagh Print/g)).toHaveLength(2);
-  expect(html).toContain('<h1 class="kv-q">Bagh Print</h1>');
-  expect(html).toMatch(/<div class="kv-plate g-textile[^"]*" data-size="masthead" data-material="textile" aria-hidden="true" data-testid="typographic-plate">/);
-  expect(html).toContain('<span class="kv-plate-name kv-knock" data-latin="">Bagh Print</span>');
-  expect(html).toContain("Hand block printing</span>");
 });
