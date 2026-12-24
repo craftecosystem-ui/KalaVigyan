@@ -122,6 +122,7 @@ async function shown(page: Page, selector: string): Promise<boolean[]> {
 
 test("at 360, 768 and 1440 in light and dark every part is drawn, margin notes from 1200px, with no sideways scroll", async ({ page }) => {
   const html = pageHtml();
+  const grounds = new Map<string, string>();
   for (const theme of THEMES) {
     for (const width of WIDTHS) {
       await drawn(page, width, theme, html);
@@ -136,8 +137,10 @@ test("at 360, 768 and 1440 in light and dark every part is drawn, margin notes f
       const notes = await shown(page, ".spread > aside.margin.note");
       expect(notes.length, run).toBeGreaterThan(0);
       expect(notes.every((visible) => visible === width >= SPREAD_FROM), run).toBe(true);
+      grounds.set(run, await page.locator(".kv-open-label").evaluate((node) => getComputedStyle(node).backgroundColor));
     }
   }
+  for (const width of WIDTHS) expect(grounds.get(`${width} light`)).not.toBe(grounds.get(`${width} dark`));
 });
 
 test("from 1200px the popover of a passage's closing sentence docks in its margin and is seen whole past the passage's edge", async ({ page }) => {

@@ -33,14 +33,18 @@ test("a generated document opens with its label: kicker, name, place, GI, the pi
   expect(railChapters(plan).map((chapter) => chapter.key)).toEqual(["chem", "sources"]);
 });
 
-test("the masthead draws one heading, its cite tool and counts, the label's GI and place, and the photograph with its caption and credit", () => {
+test("the masthead draws the name over the lede, its cite tool and counts, and the label with its craft, GI and place on the photograph with its caption and credit", () => {
   const document = generatedDocument();
   const html = markup(createElement(KitMasthead, { document, label: pagePlan(document).label! }));
   expect(html.match(/<h1/g)).toHaveLength(1);
+  expect(html).toMatch(/<h1[^>]*>Bagh Print<\/h1>/);
+  expect(html).toContain("Bagh print is block printed on the Baghini ");
   expect(html).toContain('<div class="kv-open-act"><a class="btn" href="#kv-cite-this">Cite this monograph</a></div>');
   expect(html).toContain('<p class="kv-open-prov"><span class="kv-prov-n">Drawn from 2 sources</span>');
   expect(html).toContain('aria-label="Reliability of the 2 sources: 1 graded A, 1 graded B"');
   expect(html).not.toContain("more for the kin crafts");
+  expect(html).toContain("<span>Monograph</span><span>Textiles · Hand block printing</span>");
+  expect(html).toMatch(/<p[^>]*aria-hidden="true">Bagh Print<\/p>/);
   expect(html).toContain("<span>Registered geographical indication</span></span><span>Madhya Pradesh</span></div>");
   expect(html).toContain("/thumb/a/ab/I02.jpg/960px-I02.jpg");
   expect(html).toMatch(/<img [^>]*width="1600" height="1200" alt="Picture I02" loading="eager" fetchPriority="high"/);
@@ -90,6 +94,7 @@ test("the generated page draws one h1, a rail of numbered chapters without the o
   expect(html).toContain('<a href="#sources"><b>2</b><span>Sources</span></a>');
   expect(html).not.toContain('href="#opening"');
   expect([...html.matchAll(/<section class="kv-ch" id="([a-z-]+)"/g)].map((found) => found[1])).toEqual(["opening", "chem", "sources"]);
+  expect(html).toMatch(/<h2[^>]*id="chem-h">The chemistry<\/h2>/);
   expect(html).toContain("<h3>Peer-reviewed or official</h3>");
   expect(html).toContain("<h3>Reputable reference</h3>");
   expect(html).toContain('id="kv-src-status"');

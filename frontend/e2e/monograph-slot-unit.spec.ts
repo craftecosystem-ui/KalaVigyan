@@ -61,17 +61,23 @@ test("the quiz's native view draws its first question from the spec with the pag
   expect(html.match(/class="quiz-opt"/g)).toHaveLength(2);
 });
 
-test("a chapter draws its section under its label, with the sources of its passage in the margin", () => {
+test("a chapter draws its section under its label, its title and its list, with the sources of its passage in the margin", () => {
   const document = fixtureDocument();
   const html = markup(createElement(MonographChapter, { document, chapter: pagePlan(document).chapters[1], masthead: null }));
   expect(html.startsWith('<section class="kv-ch" id="made" data-ch="1" data-label="How it is made" aria-label="How it is made">')).toBe(true);
+  expect(html).toMatch(/<h2[^>]*>Printed, then dyed<\/h2>/);
+  expect(html).toMatch(/<li[^>]*>Scour the cloth<\/li><li[^>]*>Print the resist<\/li>/);
   expect(html).toContain('<aside class="margin note" aria-label="Sources in this passage"><ul><li data-g="g1"><b>1</b><span>Test journal, 2023</span></li></ul></aside>');
 });
 
-test("the masthead draws one heading, its provenance and its picture", () => {
+test("the masthead names the subject once, with its kickers, cited lede, provenance and picture", () => {
   const document = fixtureDocument();
   const html = markup(createElement(MonographMasthead, { document, masthead: pagePlan(document).masthead }));
   expect(html.match(/<h1/g)).toHaveLength(1);
+  expect(html).toMatch(/<h1[^>]*>Test Craft<\/h1>/);
+  expect(html).toContain("<span>Monograph</span>");
+  expect(html).toContain(">The short answer</p>");
+  expect(html).toContain("Test cloth is printed with a resist and dyed in ");
   expect(html).toContain('<span class="kv-prov-n">Drawn from 2 sources</span>');
   expect(html).toContain('aria-label="Reliability of the 2 sources: 1 graded A, 1 graded B"');
   expect(html).toContain('id="kv-slot-test-craft__design__cloth-photo"');
