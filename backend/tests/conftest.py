@@ -18,10 +18,11 @@ from app.services import malware_scan
 
 from .ai_caps import ALLOWANCES_AN_OWNER_MIGHT_SET
 from .allowance_counter import MemoryCounter
-from .shards import SHARD_VARIABLE, dealt, parse_shard
+from .shards import SHARD_VARIABLE, UNRECORDED_SECONDS, dealt, parse_shard, recorded_seconds
 from .upload_scanners import ScriptedScanner
 
 DB_TESTS = Path(__file__).resolve().parent / "db"
+FIRST_DATABASE_SHARD_SECONDS = 55.0
 
 
 def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
@@ -48,7 +49,15 @@ def keep_shard(config: pytest.Config, items: list[pytest.Item]) -> None:
     value = os.environ.get(SHARD_VARIABLE)
     if not value:
         return
-    kept = dealt(items, parse_shard(value))
+    on_postgres = os.environ.get("RUN_DB_TESTS") == "1"
+    recorded = recorded_seconds()
+
+    def seconds(item: pytest.Item) -> float:
+        if not on_postgres and item.get_closest_marker("db") is not None:
+            return 0.0
+        return recorded.get(item.nodeid, UNRECORDED_SECONDS)
+
+    kept = dealt(items, parse_shard(value), seconds, FIRST_DATABASE_SHARD_SECONDS if on_postgres else 0.0)
     kept_ids = {item.nodeid for item in kept}
     dropped = [item for item in items if item.nodeid not in kept_ids]
     items[:] = kept
