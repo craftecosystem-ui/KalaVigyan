@@ -64,23 +64,27 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash .github/scripts/checked_tree.sh checked "$GITHUB_SHA"
 
-  lint:
-    name: Lint, tools and the offline migration
+  unit:
+    name: Lint and unit tests (part ${{ matrix.part }} of 2)
     needs: tested
     if: ${{ !cancelled() && needs.tested.outputs.passed != 'true' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2]
     defaults:
       run:
         working-directory: backend
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Record the files these checks read
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && matrix.part == 1
         working-directory: .
         run: bash .github/scripts/checked_tree.sh digest > "$RUNNER_TEMP/checked-tree"
       - name: Keep the record for the push to main
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && matrix.part == 1
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: checked-tree
@@ -96,55 +100,9 @@ jobs:
           cache-dependency-glob: backend/uv.lock
       - name: Install
         run: uv sync --locked
-      - name: Ruff lint
-        run: uv run ruff check .
-      - name: Ruff format
-        run: uv run ruff format --check .
-      - name: Tools lint and tests (hygiene, curation)
-        working-directory: .
-        run: |
-          backend/.venv/bin/python -m ruff check tools
-          backend/.venv/bin/python -m ruff format --check tools
-          backend/.venv/bin/python -m pytest -q tools/tests
-      - name: Curation check
-        working-directory: .
-        run: backend/.venv/bin/python tools/curation/check.py --check-index
-      - name: Migration renders offline
-        env:
-          DATABASE_URL: postgresql://kalavigyan:kalavigyan@localhost:5432/kalavigyan_test
-          MASTER_ADMIN_EMAIL: owner@example.com
-        run: |
-          export JWT_SECRET="$(openssl rand -base64 48)"
-          echo "::add-mask::$JWT_SECRET"
-          uv run alembic upgrade head --sql > /dev/null
-
-  unit:
-    name: Unit tests (part ${{ matrix.part }} of 3)
-    needs: tested
-    if: ${{ !cancelled() && needs.tested.outputs.passed != 'true' }}
-    runs-on: ubuntu-26.04
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [1, 2, 3]
-    defaults:
-      run:
-        working-directory: backend
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: ${{ env.PYTHON_VERSION }}
-      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-        with:
-          enable-cache: true
-          cache-dependency-glob: backend/uv.lock
-      - name: Install
-        run: uv sync --locked
       - name: Unit tests
         env:
-          TEST_SHARD: ${{ matrix.part }}/3
+          TEST_SHARD: ${{ matrix.part }}/2
         run: uv run pytest -q -m "not db" --durations=25 --junitxml="$RUNNER_TEMP/unit-${{ matrix.part }}.xml"
       - name: Keep the test times
         if: ${{ !cancelled() }}
@@ -154,6 +112,32 @@ jobs:
           path: ${{ runner.temp }}/unit-${{ matrix.part }}.xml
           if-no-files-found: ignore
           retention-days: 14
+      - name: Ruff lint
+        if: ${{ !cancelled() && matrix.part == 1 }}
+        run: uv run ruff check .
+      - name: Ruff format
+        if: ${{ !cancelled() && matrix.part == 1 }}
+        run: uv run ruff format --check .
+      - name: Tools lint and tests (hygiene, curation)
+        if: ${{ !cancelled() && matrix.part == 1 }}
+        working-directory: .
+        run: |
+          backend/.venv/bin/python -m ruff check tools
+          backend/.venv/bin/python -m ruff format --check tools
+          backend/.venv/bin/python -m pytest -q tools/tests
+      - name: Curation check
+        if: ${{ !cancelled() && matrix.part == 1 }}
+        working-directory: .
+        run: backend/.venv/bin/python tools/curation/check.py --check-index
+      - name: Migration renders offline
+        if: ${{ !cancelled() && matrix.part == 1 }}
+        env:
+          DATABASE_URL: postgresql://kalavigyan:kalavigyan@localhost:5432/kalavigyan_test
+          MASTER_ADMIN_EMAIL: owner@example.com
+        run: |
+          export JWT_SECRET="$(openssl rand -base64 48)"
+          echo "::add-mask::$JWT_SECRET"
+          uv run alembic upgrade head --sql > /dev/null
 
   database:
     name: Migrations and database tests (shard ${{ matrix.shard }} of 4)
