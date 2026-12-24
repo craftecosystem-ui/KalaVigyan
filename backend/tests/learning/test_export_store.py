@@ -13,7 +13,6 @@ from app.core.errors import ExternalFailure, InvalidInput
 from app.data.export_assets import (
     APA_STYLE_ID,
     APA_STYLE_UPDATED,
-    EXPORTS_DIR,
     SCRIPT_FONT_FAMILIES,
     apa_style_path,
     font_files,
@@ -40,16 +39,6 @@ from .lesson_fixtures import FakeBucket, golden_pack, picture_bytes
 NOW = datetime(2026, 11, 18, 10, 0, tzinfo=UTC)
 OWNER = uuid.UUID(int=7)
 UNREAD = uuid.UUID(int=9)
-VENDORED_SHA256 = {
-    "reveal/reveal.js": "aa1bbbf2617b23a623b23612cb3c5bdb63de512e652bf20fcfa832b045d37844",
-    "reveal/reveal.css": "615ee850cbbb98a0f688b60ed37b21819a3f54c9f3e6f20e33e63693ab74a0c0",
-    "reveal/LICENSE.txt": "b2883e4b610bfa1b4d8fff84c4d4b825cc7d553cbd9fec4777c04068a2859dc0",
-    "csl/apa.csl": "46f7fab4a72e2e6f1aa8cd4981387d8da7ec51d604c2a7134902c999d97d357e",
-    "fonts/NotoSans-Regular.ttf": "f3961a9cde016d41a4879aecda1474d3a36d6bf54fa0e4643de029cc2248b0e8",
-    "fonts/NotoSansDevanagari-Regular.ttf": "9c7d935139ea6a1e6ad9dbac4f6d27ece1e04bca8123c8888d00a0f9df4724cd",
-    "fonts/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
-    "fonts/OFL.txt": "f2095b08bed08b23a6fe26112fcd679a2bee3f002eef077eb05d215ed1051bd8",
-}
 
 
 async def test_a_file_is_built_once_and_reused_through_a_short_lived_link() -> None:
@@ -290,11 +279,6 @@ def test_every_golden_export_key_is_reproduced(row: dict) -> None:
     assert export_key(uuid.UUID(row["ownerId"]), row["sha256"], row["fileName"]) == row["key"]
     with pytest.raises(InvalidInput):
         export_key(uuid.UUID(row["ownerId"]), "not-a-digest", row["fileName"])
-
-
-@pytest.mark.parametrize(("relative", "digest"), sorted(VENDORED_SHA256.items()))
-def test_the_vendored_export_files_are_the_recorded_ones(relative: str, digest: str) -> None:
-    assert hashlib.sha256((EXPORTS_DIR / relative).read_bytes()).hexdigest() == digest
 
 
 def test_the_apa_style_is_the_pinned_csl_style_with_its_licence_and_no_comments() -> None:

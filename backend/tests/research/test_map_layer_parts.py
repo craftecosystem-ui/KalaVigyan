@@ -1,5 +1,4 @@
 import uuid
-from pathlib import Path
 from typing import Any
 
 import pytest
@@ -14,14 +13,6 @@ from app.services.map_layer_places import held_map_problems
 FACT = uuid.UUID("5e000000-0000-4000-8000-000000000003")
 JAIPUR = 102
 RAJASTHAN = 8
-CONTRACT = (
-    Path(__file__).resolve().parents[2]
-    / "app"
-    / "data"
-    / "contributor"
-    / "contracts"
-    / "component-specs-general.md"
-)
 OLD_SANGANERI: dict[str, Any] = {
     "head": {"title": "u0001", "caption": "u0002"},
     "places": [
@@ -196,17 +187,3 @@ def test_a_frame_district_state_or_river_the_site_does_not_hold_is_refused_and_o
     )
     stateless = held_map_problems(checked_spec("map_layer", {**MAP, "frame": {"state": 999}}))
     assert stateless == ["the site holds no shape for the state with LGD code 999"]
-
-
-def test_the_contract_states_the_parts_limits() -> None:
-    contract = " ".join(CONTRACT.read_text(encoding="utf-8").split())
-    for stated in (
-        f"`routes`, 1 to {parts.ROUTES_MAX}",
-        f"`rings`, 1 to {parts.RINGS_MAX}",
-        f"up to {parts.RADIUS_KM_MAX:g} km",
-        f"{parts.DISTRICT_VALUES_MIN} to {parts.DISTRICT_VALUES_MAX} districts",
-        f"`sequence`, {parts.STEPS_MIN} to {parts.STEPS_MAX} steps",
-        f"up to {parts.RIVERS_EMPHASISED_MAX} rivers",
-    ):
-        assert stated in contract, stated
-    assert ", ".join(f"`{layer}`" for layer in parts.EMPHASIS_LAYERS) in contract

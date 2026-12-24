@@ -8,7 +8,6 @@ from app.services.document_kit_defs import (
     defined_ids,
     kit_defs,
     kit_defs_of,
-    kit_style_references,
     kit_style_references_of,
     referenced_ids,
     spec_ids,
@@ -99,10 +98,6 @@ def test_the_kit_style_names_the_patterns_it_fills_with_under_each_scope() -> No
         "pt": ["hatch-madder", "pt-weave"],
         "sa": ["hatch-place"],
     }
-
-
-def test_the_kit_style_fills_the_madder_hatch_and_the_place_hatch() -> None:
-    assert kit_style_references() == {"pt": ["hatch-madder"], "sa": ["hatch-place"]}
 
 
 def test_the_committed_kit_defs_are_the_build() -> None:

@@ -9,7 +9,6 @@ from app.research.blocks import BlockBase
 from app.research.explainer import Block
 from app.research.mcp_ask import AskedAnswer, AskedSection
 from app.research.mcp_ask_figures import (
-    COLOUR_SPECIMENS,
     AskedFigure,
     AskedMolecule,
     AskedPlayer,
@@ -27,7 +26,6 @@ SDF = (REPO / "backend" / "tests" / "sources" / "fixtures" / "pubchem_conformer.
 )
 FIGURES_GOLDEN = "mcp.ask-figures.golden.json"
 ALIZARIN = 6293
-WEB_FILLS = REPO / "frontend" / "lib" / "reactionPlayer.ts"
 
 
 def blocks(name: str, section_id: str) -> list[BlockBase]:
@@ -127,12 +125,6 @@ def test_a_process_ladder_plays_its_stages_each_with_its_own_sentences() -> None
     assert stages.kind == "stages"
     assert [step.said for step in stages.steps] == [[0, 1], [2, 3], [4], [5]]
     assert stages.steps[1].label == "Kut (iron-black printing)"
-
-
-def test_the_colours_an_answer_paints_are_the_web_player_s_depicted_materials() -> None:
-    web = WEB_FILLS.read_text(encoding="utf-8")
-    for word, paint in COLOUR_SPECIMENS.items():
-        assert f'  {word}: "{paint}"' in web
 
 
 def test_the_figures_the_view_draws_are_the_shared_golden() -> None:

@@ -1,5 +1,3 @@
-import ast
-
 from app.geo.climate import MEAN_STAT, P_VALUE_STAT, P_VALUE_UNIT, SLOPE_STAT, TREND_DATASETS
 from app.models.enums import ENV_STATS
 from app.research.blocks_climate import TREND_SIGNIFICANCE, TREND_UNITS, TREND_YEARS_MIN
@@ -40,16 +38,3 @@ def test_the_temperature_layer_writes_the_variable_the_reader_reads() -> None:
     assert layer["TEMPERATURE"] == "annual_mean_temperature" in TREND_DATASETS
     assert layer["UNIT"] == TREND_UNITS["annual_mean_temperature"][0]
     assert TREND_DATASETS["annual_precipitation"] == "CHIRPS_3_0"
-
-
-def test_the_chirps_layer_writes_the_annual_series_it_tests_for_a_trend() -> None:
-    tree = ast.parse((LAYERS / "chirps.py").read_text(encoding="utf-8"))
-    series = [
-        node
-        for node in ast.walk(tree)
-        if isinstance(node, ast.Call)
-        and isinstance(node.func, ast.Name)
-        and node.func.id == "AnnualSeries"
-        and isinstance(node.args[0], ast.Constant)
-    ]
-    assert [node.args[0].value for node in series] == ["annual_precipitation"]

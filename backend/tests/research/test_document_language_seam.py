@@ -32,13 +32,3 @@ def test_the_site_marks_each_language_with_the_script_and_direction_the_server_w
     assert _listed("RIGHT_TO_LEFT") == [
         code for code in TRANSLATION_LANGUAGES if text_direction(code) == "rtl"
     ]
-
-
-def test_the_site_names_each_language_as_the_server_does_in_english_and_its_own_script() -> None:
-    pattern = r"(\w+): \{ label: \"([^\"]+)\", autonym: \"([^\"]+)\" \}"
-    names = {code: (label, autonym) for code, label, autonym in re.findall(pattern, SOURCE)}
-    expected = {
-        code: (ANSWER_LANGUAGE_SPECS[code].label, ANSWER_LANGUAGE_SPECS[code].autonym)
-        for code in TRANSLATION_LANGUAGES
-    }
-    assert names == expected

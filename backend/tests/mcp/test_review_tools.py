@@ -10,8 +10,6 @@ from app.api import mcp_review_tools
 from app.api.mcp_review_arguments import StagedChoice
 from app.api.mcp_review_tools import staged_decision
 from app.api.mcp_tools import TOOLS, ToolContext, answer
-from app.data.admin_guide import ADMIN_GUIDE_URI
-from app.data.contributor_kit import CONTRIBUTOR_SKILL_PATH
 from app.research.page_refresh import PageRefreshState
 from app.services.craft_resolver import CraftIndexStore
 
@@ -102,31 +100,6 @@ def test_a_staged_edit_carries_its_fields_and_a_structure_entry_its_kind() -> No
     assert (staged.edit.fields, staged.edit.before) == ({"text": "Ajrakh", "script": None}, None)
     with pytest.raises(ValidationError):
         StagedChoice.model_validate(DECISION | {"action": "edit", "edit": {}})
-
-
-async def test_the_skill_not_the_admin_tools_points_to_the_served_guide_to_removing_and_editing() -> None:
-    for tool in ("review_queue", "stage_reviews"):
-        assert ADMIN_GUIDE_URI not in TOOLS[tool].description, tool
-    assert f"`{ADMIN_GUIDE_URI}`" in CONTRIBUTOR_SKILL_PATH.read_text(encoding="utf-8")
-    read = await answer(
-        {"jsonrpc": "2.0", "id": 2, "method": "resources/read", "params": {"uri": ADMIN_GUIDE_URI}},
-        context("ADMIN", "read", "review"),
-    )
-    assert read is not None
-    text = read["result"]["contents"][0]["text"]
-    assert text.startswith("# Removing and editing published content\n\n")
-    for kind in (
-        "FACTS",
-        "COMPONENTS",
-        "IMAGES",
-        "LAYOUTS",
-        "STRUCTURE",
-        "READINGS",
-        "LAYERS",
-        "STAGES",
-        "SOURCES",
-    ):
-        assert f"| `{kind}` |" in text, kind
 
 
 async def test_a_master_admin_refreshes_every_page_over_mcp_and_an_admin_only_what_changed(

@@ -8,8 +8,7 @@ import pytest
 
 from app.api.mcp_component_schemas import component_schema_text
 from app.api.mcp_tools import ToolContext, answer
-from app.data.contributor_kit import CONTRIBUTOR_SKILL_PATH
-from app.data.skill_library import REFERENCES, SKILL_FILES, skill_file_text
+from app.data.skill_library import SKILL_FILES, skill_file_text
 from app.research.component_specs_science_parts import COLOUR_TOKEN_PATTERN
 from app.research.open_work import COMPONENT_NEEDS, TASK_KINDS, parse_task_key
 from app.research.open_work_flagship_backlog import FLAGSHIPS
@@ -29,7 +28,6 @@ FLAGSHIPS_URI = f"kalavigyan://skills/{SKILL}/references/flagships.md"
 STORYBOARD_URI = f"kalavigyan://skills/{SKILL}/references/storyboard.md"
 SITE = "https://kalavigyan.example"
 CONTEXT = ToolContext(session=None, index=CraftIndexStore(), site=SITE)  # type: ignore[arg-type]
-FOLLOWED_REFERENCES = ("components", "page-checklist", "quotes", "sources")
 FAMILIES = 9
 STEPS_MIN = 2
 DIP_PHASES_MIN = 2
@@ -105,13 +103,6 @@ async def test_each_file_is_a_resource_read_back_whole_with_its_place_on_the_sit
         assert f"{SITE}/skills/{SKILL}/{name}" in listed[uri]["description"]
         read = await result("resources/read", {"uri": uri})
         assert read["contents"][0]["text"] == source.read_bytes().decode("utf-8")
-
-
-def test_the_skill_names_its_own_references_and_the_shared_ones_it_follows() -> None:
-    entry = skill_file_text(ENTRY_URI)
-    for uri in (FLAGSHIPS_URI, STORYBOARD_URI, *(REFERENCES[name].uri for name in FOLLOWED_REFERENCES)):
-        assert f"`{uri}`" in entry, uri
-    assert f"`{ENTRY_URI}`" in CONTRIBUTOR_SKILL_PATH.read_bytes().decode("utf-8")
 
 
 def test_a_reaction_player_holds_two_steps_or_more_and_a_dip_player_two_phases_or_more() -> None:

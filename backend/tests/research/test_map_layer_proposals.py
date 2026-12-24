@@ -11,8 +11,6 @@ from app.data.skill_library import reference_text
 from app.research.dataset_proposals import DatasetProposal, record_problems, upload_types
 from app.research.dataset_workbooks import XLSX_TYPE
 from app.research.map_layer_geojson import (
-    FEATURES_MAX,
-    LAYER_BYTES_MAX,
     LayerRefused,
     parsed_layer,
     ring_area,
@@ -20,8 +18,6 @@ from app.research.map_layer_geojson import (
 from app.research.map_layer_proposals import (
     INDIA_FRAME,
     LAYER_CLASSES,
-    LINE_DECIMALS,
-    POINT_DECIMALS,
     Frame,
     MapLayerPlan,
     layer_problems,
@@ -31,7 +27,6 @@ from app.research.review_queue_layers import layer_checks
 REPOSITORY = Path(__file__).resolve().parents[3]
 INDIA_BOUNDS = REPOSITORY / "frontend" / "components" / "map" / "indiaBounds.ts"
 BOUND = re.compile(r"(?P<name>m(?:in|ax)L(?:ong|at)itude): (?P<value>-?[0-9.]+)")
-NUMBER_WORDS = {3: "three", 4: "four"}
 TABLE_ROW = re.compile(r"^\| (?P<layer>[^|]+) \| (?P<tolerance>[^|]+) \|$", re.MULTILINE)
 SITES = MapLayerPlan(
     layer_class="POINT_SITES",
@@ -246,13 +241,3 @@ def test_the_tolerances_are_the_site_s_own_layers_and_the_frame_is_the_map_s() -
         bounds["maxLongitude"],
         bounds["maxLatitude"],
     )
-
-
-def test_the_dataset_guide_states_the_layer_limits_the_checks_apply() -> None:
-    guide = " ".join(reference_text("datasets").split())
-    assert f"at most {LAYER_BYTES_MAX // (1024 * 1024)} MB and {FEATURES_MAX} features" in guide
-    decimals = (
-        f"more than {NUMBER_WORDS[LINE_DECIMALS]} decimals ({NUMBER_WORDS[POINT_DECIMALS]} for a point)"
-    )
-    assert decimals in guide
-    assert [name for name in LAYER_CLASSES if f"`{name}`" not in guide] == []

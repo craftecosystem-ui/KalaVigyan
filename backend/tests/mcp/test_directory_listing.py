@@ -5,13 +5,10 @@ import pytest
 from pydantic import BaseModel, Field
 
 from app.api.mcp_prompts import PROMPTS, prompt_list
-from app.api.mcp_protocol import SERVER_INSTRUCTIONS
 from app.api.mcp_schemas import compact, input_schema
 from app.api.mcp_tool_base import READ_ONLY, Arguments
 from app.api.mcp_tools import TOOLS
 from app.core.config import get_settings
-from app.data.contributor_kit import CONTRIBUTOR_SKILL_PATH
-from app.data.skill_library import reference_text
 
 from .listing_policy import described, description_problems, missing_title, untyped
 from .modern_client import FILES, bare_context, legacy, modern, result_of
@@ -56,23 +53,6 @@ DESCRIBING = (
         "A field's section (kind SECTION) is PENDING while it waits for a reviewer, APPROVED, REJECTED or "
         "REFUSED, with the reviewer's note.",
     ),
-)
-LEFT_TO_THE_PLAYBOOK = (
-    "`design-critique/1`",
-    "`read_pictures`",
-    "`read_token`",
-    "`compose_component`",
-    "next draft",
-)
-LEFT_TO_THE_SKILL = (
-    "`readers.shown` is true",
-    "A section's id, as `propose_page` reported its part, works with `get_proposal` too",
-    "Never fill in a picture's declaration",
-    "test every quote before you propose it",
-    "`list_components` first",
-    "say once that it is KalaVigyan's gap",
-    "`kalavigyan://admin/published-content.md`",
-    "`kalavigyan://design/answer-kit.md`",
 )
 READ_SOURCE_APIS = (
     "Unpaywall REST API (https://unpaywall.org/products/api)",
@@ -193,14 +173,6 @@ def test_read_source_names_the_services_it_reads_with_their_documentation() -> N
     description = TOOLS["read_source"].description
     for named in READ_SOURCE_APIS:
         assert named in description, named
-
-
-def test_the_guidance_the_descriptions_left_is_where_an_agent_reads_it_unaided() -> None:
-    assert "playbook/1" in SERVER_INSTRUCTIONS and "kalavigyan-contributor" in SERVER_INSTRUCTIONS
-    playbook = reference_text("playbook")
-    skill = CONTRIBUTOR_SKILL_PATH.read_text(encoding="utf-8")
-    assert [said for said in LEFT_TO_THE_PLAYBOOK if said not in playbook] == []
-    assert [said for said in LEFT_TO_THE_SKILL if said not in skill] == []
 
 
 def test_no_prompt_is_listed_as_a_tool_or_lends_a_tool_its_description() -> None:

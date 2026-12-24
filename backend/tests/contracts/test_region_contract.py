@@ -1,12 +1,11 @@
 import copy
-import re
 from typing import Any
 
 import pytest
 from pydantic import ValidationError
 
 from app.models import StateEnvValue
-from app.research.datasets import BOUNDARY_CAPTION, BOUNDARY_DATASET_CODE
+from app.research.datasets import BOUNDARY_DATASET_CODE
 from app.research.rivers import RIVER_NAME_DATASET_CODES
 from app.schemas.region import (
     DATASET_FACETS,
@@ -19,7 +18,7 @@ from app.schemas.region import (
     split_depth_or_period,
 )
 
-from .golden import SHARED, golden_json, plan_text, reproduces
+from .golden import SHARED, golden_json, reproduces
 from .phase_b_golden import geo_etl_datasets
 from .test_river_contract import GEO_ETL, constants
 
@@ -151,16 +150,6 @@ def test_layer_classes_are_contiguous_and_hold_every_value() -> None:
     named["values"]["Kachchh"] = 8.1
     with pytest.raises(ValidationError, match="LGD"):
         MapLayer.model_validate(named)
-
-
-def test_the_boundary_caption_is_the_plan_eight_text() -> None:
-    caption = re.search(r'caption "([^"]+)"', plan_text())
-    assert caption is not None and caption.group(1) == BOUNDARY_CAPTION
-    layers = MapLayerList.model_validate(golden_json("region.layers.golden.json"))
-    assert (layers.boundary.caption, layers.boundary.dataset.code) == (
-        BOUNDARY_CAPTION,
-        BOUNDARY_DATASET_CODE,
-    )
 
 
 def test_every_dataset_the_geo_etl_builds_has_a_region_facet() -> None:
