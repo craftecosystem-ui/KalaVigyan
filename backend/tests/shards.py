@@ -3,7 +3,7 @@ from dataclasses import dataclass
 
 __all__ = ["SHARD_VARIABLE", "Shard", "dealt", "parse_shard"]
 
-SHARD_VARIABLE = "DB_TEST_SHARD"
+SHARD_VARIABLE = "TEST_SHARD"
 
 
 @dataclass(frozen=True)

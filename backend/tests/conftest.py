@@ -18,6 +18,7 @@ from app.services import malware_scan
 
 from .ai_caps import ALLOWANCES_AN_OWNER_MIGHT_SET
 from .allowance_counter import MemoryCounter
+from .shards import SHARD_VARIABLE, dealt, parse_shard
 from .upload_scanners import ScriptedScanner
 
 DB_TESTS = Path(__file__).resolve().parent / "db"
@@ -34,12 +35,25 @@ def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item
             "every test under tests/db carries the db marker, or it runs in neither job: "
             + ", ".join(unmarked)
         )
+    keep_shard(config, items)
     if os.environ.get("RUN_DB_TESTS") == "1":
         return
     skip = pytest.mark.skip(reason="needs Postgres with pgvector and PostGIS; set RUN_DB_TESTS=1")
     for item in items:
         if item.get_closest_marker("db") is not None:
             item.add_marker(skip)
+
+
+def keep_shard(config: pytest.Config, items: list[pytest.Item]) -> None:
+    value = os.environ.get(SHARD_VARIABLE)
+    if not value:
+        return
+    kept = dealt(items, parse_shard(value))
+    kept_ids = {item.nodeid for item in kept}
+    dropped = [item for item in items if item.nodeid not in kept_ids]
+    items[:] = kept
+    if dropped:
+        config.hook.pytest_deselected(items=dropped)
 
 
 @pytest.fixture(autouse=True)
