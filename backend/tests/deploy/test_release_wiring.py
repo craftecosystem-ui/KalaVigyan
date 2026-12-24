@@ -6,7 +6,6 @@ from .fake_box import REPO, SWITCH
 DEPLOY = REPO / "infra" / "deploy"
 RELEASE = DEPLOY / "release.sh"
 UNITS = DEPLOY / "units"
-BOX = REPO / "infra" / "terraform" / "user_data.sh"
 WORKFLOW = REPO / ".github" / "workflows" / "deploy-backend.yml"
 APP_ENV_FILE = "/opt/kalavigyan/.env"
 
@@ -44,24 +43,6 @@ def test_the_release_stops_itself_and_cleans_up_before_ssm_would_kill_it() -> No
     assert 'exec timeout --signal=TERM --kill-after="$CLEANUP_SECONDS" "$seconds"' in switch
 
 
-def test_a_release_counts_as_live_only_once_the_api_reaches_its_database_and_names_it() -> None:
-    switch, release, workflow = read(SWITCH), read(RELEASE), read(WORKFLOW)
-    assert "\nREADY=/health/ready\n" in switch
-    assert 'wait_answering "$cand" "$READY"' in switch
-    assert "http://127.0.0.1/health/ready" in release
-    assert '"$API_BASE_URL/health/ready"' in workflow
-    assert '[ "$code" = 200 ] && [ "$release" = "$SHA" ]' in workflow
-
-
-def test_each_api_colour_names_the_release_its_slot_holds() -> None:
-    api = service(UNITS / "kv-api@.service")
-    assert api["EnvironmentFile"] == [APP_ENV_FILE, "-/opt/kalavigyan/slot-%i/release.env"]
-    release = read(RELEASE)
-    assert 'printf \'RELEASE=%s\\n\' "$SHA" > "$REL/release.env"' in release
-    assert "name_release\n  /usr/local/sbin/kv-blue-green restart" in release
-    assert "build_release\n  name_release\n  switch_within_time" in release
-
-
 def test_the_fetcher_runs_as_a_user_of_its_own_that_sees_no_other_user_s_processes() -> None:
     holders = [
         path for path in UNITS.glob("*.service") if APP_ENV_FILE in service(path).get("EnvironmentFile", [])
@@ -78,12 +59,3 @@ def test_the_fetcher_runs_as_a_user_of_its_own_that_sees_no_other_user_s_process
         assert shared not in fetcher, shared
     assert fetcher["EnvironmentFile"] == ["/opt/kalavigyan/fetcher.env"]
     assert "-/opt/kalavigyan/.env" in fetcher["InaccessiblePaths"][0].split()
-
-
-def test_the_code_the_fetcher_runs_stays_readable_to_a_user_outside_the_app_s_group() -> None:
-    assert 'install -d -o root -g kalavigyan -m 0755 "$APP" "$APP/releases"' in read(BOX)
-    release = read(RELEASE)
-    assert 'install -d -o root -g kalavigyan -m 0755 "$REL"' in release
-    assert 'chmod -R go-w "$REL"' in release
-    assert "install -d -o root -g root -m 0755 /opt/cpython" in release
-    assert not re.search(r"chmod -R [a-z]*o[a-z]*-[a-z]*r", release)

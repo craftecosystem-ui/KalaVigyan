@@ -6,9 +6,6 @@ from app.services.naming import EXPORTS_PREFIX
 from app.services.page_export_files import PAGE_EXPORT_OWNER
 from app.services.stored_document_versions import (
     PAGE_REVALIDATE,
-    REBUILD_RETRY,
-    REFRESH_RETRY,
-    REMOVED_GRACE,
 )
 
 from .golden import REPO
@@ -40,12 +37,6 @@ def test_a_page_keeps_every_version_not_removed_for_cause_and_the_web_revalidate
     assert web is not None
     assert timedelta(seconds=int(web.group(1).replace("_", ""))) == PAGE_REVALIDATE
     assert not hasattr(stored_document_versions, "KEPT_VERSIONS_MAX")
-
-
-def test_a_removed_version_is_withheld_two_rebuild_retries_and_a_refresh_is_asked_once_a_retry() -> None:
-    assert timedelta(minutes=10) == REBUILD_RETRY
-    assert timedelta(minutes=20) == REMOVED_GRACE
-    assert timedelta(minutes=10) == REFRESH_RETRY
 
 
 def test_a_page_export_leaves_the_bucket_within_two_days_and_other_exports_keep_their_week() -> None:

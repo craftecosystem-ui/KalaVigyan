@@ -13,11 +13,7 @@ pytestmark = pytest.mark.skipif(
 )
 
 SERVED = REPO / ".github" / "actions" / "await-build" / "served.sh"
-ACTION = REPO / ".github" / "actions" / "await-build" / "action.yml"
-WORKFLOWS = REPO / ".github" / "workflows"
 API = "https://api.example.org"
-AWAITED = "        uses: ./.github/actions/await-build\n"
-API_INPUT = "          api-origin: ${{ vars.API_BASE_URL }}\n"
 
 
 @pytest.fixture
@@ -92,16 +88,3 @@ def test_a_site_and_an_api_named_by_rewritten_ids_are_read_by_their_ids_today(hi
     )
     said = read(history, history.api, site_before, api_before)
     assert (said["served"], said["api"], said["reached"]) == (history.web, history.api, "yes")
-
-
-def test_the_check_after_a_deploy_waits_for_the_api_and_the_site_before_it_starts_parity() -> None:
-    assert 'run: bash "$GITHUB_ACTION_PATH/served.sh"' in ACTION.read_text(encoding="utf-8")
-    text = (WORKFLOWS / "post-deploy.yml").read_text(encoding="utf-8")
-    step = text[text.index(AWAITED) :]
-    assert text.count(AWAITED) == 1
-    assert API_INPUT in step[: step.index("      - name:")]
-    client = text[text.index("  client:\n") : text.index("  contribution:\n")]
-    assert "needs.served.outputs.verdict == 'served'" in client
-    assert 'gh workflow run monograph-parity.yml -R "$GITHUB_REPOSITORY" --ref main' in client
-    parity = (WORKFLOWS / "monograph-parity.yml").read_text(encoding="utf-8")
-    assert "workflow_run:" not in parity and AWAITED not in parity

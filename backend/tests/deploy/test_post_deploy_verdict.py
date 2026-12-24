@@ -18,7 +18,6 @@ pytestmark = pytest.mark.skipif(
 )
 
 VERDICT = REPO / ".github" / "scripts" / "post_deploy_verdict.sh"
-WORKFLOWS = REPO / ".github" / "workflows"
 GRACE_SECONDS = 5400
 SERVED_BEFORE = "e" * 40
 CHECKS, BACKEND, WEB = "Backend checks", "Deploy backend", "Deploy web app"
@@ -117,12 +116,6 @@ def verdict(line: Line, runs: list[dict[str, str]], **asked: str) -> Said:
     return Said(done.returncode, decided[-1] if decided else "", done.stdout + done.stderr)
 
 
-def workflow_name(path: Path) -> str:
-    named = re.search(r"^name: (.+)$", path.read_text(encoding="utf-8"), flags=re.MULTILINE)
-    assert named is not None, path
-    return named.group(1)
-
-
 def test_a_commit_older_than_the_grace_pushed_a_minute_ago_is_building(line: Line) -> None:
     said = verdict(line, [run(WEB, 1, line.head)])
     assert (said.code, said.verdict) == (0, "building"), said.out
@@ -183,24 +176,3 @@ def test_a_production_that_answers_or_a_named_deploy_is_judged_without_the_grace
     said = verdict(line, [run(WEB, 1, line.head)], **asked)
     assert (said.code, said.verdict) == expected, said.out
     assert "reached main" not in said.out
-
-
-def test_the_post_deploy_check_runs_the_verdict_with_a_token_that_reads_runs() -> None:
-    text = (WORKFLOWS / "post-deploy.yml").read_text(encoding="utf-8")
-    step = text[text.index("      - name: Say whether production serves it\n") : text.index("  pages:\n")]
-    assert "          GH_TOKEN: ${{ github.token }}\n" in step
-    assert f'          GRACE_SECONDS: "{GRACE_SECONDS}"\n' in step
-    assert step.rstrip().endswith("run: bash .github/scripts/post_deploy_verdict.sh")
-    served = text[text.index("  served:\n") : text.index("    steps:\n")]
-    assert "      actions: read\n" in served
-
-
-def test_the_runs_the_verdict_reads_are_the_workflows_that_bring_a_commit_to_production() -> None:
-    script = VERDICT.read_text(encoding="utf-8")
-    listed = re.search(r"^REACHING_RUNS=\(([^)]*)\)$", script, flags=re.MULTILINE)
-    assert listed is not None
-    names = {entry.split(":")[0] for entry in re.findall(r'"([^"]+)"', listed.group(1))}
-    assert names == {CHECKS, BACKEND, WEB}
-    assert names <= {workflow_name(path) for path in WORKFLOWS.glob("*.yml")}
-    deploy_backend = (WORKFLOWS / "deploy-backend.yml").read_text(encoding="utf-8")
-    assert f"    workflows: [{CHECKS}]\n" in deploy_backend

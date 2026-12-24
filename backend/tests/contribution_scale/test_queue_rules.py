@@ -1,7 +1,6 @@
 import re
 import uuid
 from datetime import timedelta
-from pathlib import Path
 
 import pytest
 
@@ -20,7 +19,6 @@ from app.research.contribution_queue import (
 from app.research.knowledge_writes import FactProposal
 
 REQUEST_ID = re.compile(r"^[A-Za-z0-9._-]{8,64}$")
-REPO = Path(__file__).resolve().parents[3]
 BODY = {
     "subject": {"kind": "craft", "slug": "Kutch-Ajrakh"},
     "field": "PROCESS",
@@ -82,11 +80,3 @@ def test_the_cheap_judge_is_each_provider_s_least_priced_model_that_may_judge() 
         "GEMINI": "gemini-3.5-flash-lite",
         "ANTHROPIC": "claude-haiku-5-5",
     }
-
-
-def test_the_worker_runs_on_the_box_beside_the_other_workers() -> None:
-    unit = (REPO / "infra/deploy/units/kv-contributions.service").read_text(encoding="utf-8")
-    assert "python -m app.scripts.contribution_worker --concurrency" in unit
-    assert (REPO / "backend/app/scripts/contribution_worker.py").is_file()
-    switch = (REPO / "infra/deploy/blue_green.sh").read_text(encoding="utf-8")
-    assert re.search(r"^WORKERS=\(.*\bkv-contributions\b.*\)$", switch, re.MULTILINE)

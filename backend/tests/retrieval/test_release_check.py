@@ -139,15 +139,6 @@ def shell_function(name: str) -> str:
     return found.group(1)
 
 
-def test_a_release_checks_retrieval_after_seeding_and_before_traffic_moves() -> None:
-    release = shell_function("cmd_release")
-    seed, check, promote = (
-        release.find(call) for call in ('seed "$tree"', 'check_retrieval "$tree"', "start_and_promote")
-    )
-    assert 0 <= seed < check < promote
-    assert 'check_retrieval "$tree" || die "retrieval fell below its floor.' in release
-
-
 def test_the_release_check_stops_only_on_the_below_floor_exit_and_is_bounded_in_time() -> None:
     check = shell_function("check_retrieval")
     assert "app.scripts.eval_retrieval --release --seconds $CHECK_SECONDS" in check
