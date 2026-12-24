@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
 import { expect, test } from "@playwright/test";
 import { createElement, type ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -17,6 +20,7 @@ import { generatedDocument } from "./generatedMonographFixture";
 import { goldenDocument } from "./monographNative";
 
 const provided = (element: ReactElement) => renderToStaticMarkup(createElement(AuthProvider, null, createElement(ThemeProvider, null, element)));
+const ROUTES = join(__dirname, "..", "app", "(reading)");
 const STRIP = '<nav aria-label="Languages of this page"';
 const STRIP_ON_THE_PLATE = '<nav aria-label="Languages of this page" class="w-full px-4 pt-3 sm:px-6 md:px-10 rail:px-12 xl:px-16"><div class="mx-auto w-full max-w-content">';
 const HINDI_UNIT = 'lang="hi" dir="ltr" data-script="Deva"';
@@ -75,4 +79,14 @@ test("the deferred rest of a translated page is asked for at its variant's addre
   expect(deferredRest(english, shownPage(english).plan, true)).toBe(`/crafts/Kutch-Ajrakh/shell/v${english.version}-${documentDigest(english)}`);
   expect(restAddress(`v3-${documentDigest(shell)}-hi`)).toEqual({ version: 3, digest: documentDigest(shell), language: "hi" });
   expect([restAddress("v3-hi"), restAddress(`v3-${documentDigest(shell)}-xx`), restAddress(`v3-${documentDigest(shell)}-en`)]).toEqual([null, null, null]);
+});
+
+test("every translated reading route defers its rest, and the rest routes read the variant the address names, never its English", () => {
+  const read = (...path: string[]) => readFileSync(join(ROUTES, ...path), "utf8");
+  expect(read("crafts", "[slug]", "[edition]", "page.tsx")).toContain("<MonographPage document={document} deferred languages={languages} />");
+  expect(read("categories", "[slug]", "[language]", "page.tsx")).toContain("masthead={false} deferred languages={languages}");
+  for (const pages of ["crafts", "categories"]) expect(read(pages, "[slug]", "shell", "[version]", "route.ts")).toContain("addressedDocument(serverDocumentReader(");
+  const lib = (name: string) => readFileSync(join(__dirname, "..", "lib", name), "utf8");
+  expect(lib("monographLanguagesServer.ts")).toContain("serverDocumentInLanguage(subject, slug, language, version)");
+  expect(lib("monographRestRead.ts")).toContain("found.language === (address.language ?? ENGLISH)");
 });
