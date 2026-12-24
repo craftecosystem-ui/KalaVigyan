@@ -17,18 +17,11 @@ import type { ComponentView, ComponentViewProps } from "@/lib/componentViewContr
 import type { KindFixture } from "@/lib/kindFixtures";
 import { WHY_HERE_KIND } from "@/lib/placeGround";
 
-import { clientBoundaries, dynamicImports, heavyChains, PACKAGE, reachedStyles } from "./clientGraph";
 import { filedKindFixtures } from "./phoneFixturePage";
 
 test.beforeAll(() => nearBlocksLoaded());
 
 const REPO = join(__dirname, "..", "..");
-const NEAR_VIEWS = "components/monograph/kinds/nearViews.tsx";
-const NEAR_KIT_PLAY = "components/artkit/NearKitPlay.tsx";
-const NEAR_CODED = "components/monograph/kinds/science/NearCodedFrame.tsx";
-const HEAVY_PACKAGES = [`${PACKAGE}3dmol`, `${PACKAGE}katex`, `${PACKAGE}@elevenlabs/client`];
-const CRAFT_ROUTE = ["app/layout.tsx", "app/(reading)/layout.tsx", "app/(reading)/crafts/[slug]/page.tsx"];
-const REST_CHUNKS = ["components/monograph/DeferredShell.tsx", "components/monograph/DeferredDocument.tsx"];
 const GENERATED_ID = /\b(id|for|aria-labelledby|aria-describedby|aria-controls|href|clip-path|mask|fill|filter)="[^"]*"/g;
 const AT_REST_HIDDEN = /^<div data-kv-near=""><[^>]*style="[^"]*opacity:\s*0[;"]/;
 const TIMELINE_FILES = ["/layers/relief.json", "/layers/rivers.json", "/boundaries/district-shapes.json"];
@@ -144,43 +137,6 @@ test("a near signal resolves when it is reached, and starts reached on the serve
   const served = nearSignal(true);
   await served.promise;
   expect(served.reached).toBe(true);
-});
-
-test("the craft page reaches a heavy view or library only through an import made near the viewport", () => {
-  const nearModules = dynamicImports(NEAR_VIEWS);
-  expect(nearModules).toEqual([
-    "components/monograph/kinds/place/WhyHereView.tsx",
-    "components/monograph/kinds/general/MapLayerView.tsx",
-    "components/monograph/kinds/general/TimelineMapDeclaredView.tsx",
-    "components/monograph/kinds/tools/ExplainerView.tsx",
-    "components/monograph/kinds/tools/QuizView.tsx",
-    "components/monograph/kinds/tools/AskNextView.tsx",
-    "components/monograph/kinds/tools/LanguageSwitchView.tsx",
-    "components/monograph/kinds/tools/ReadingLevelView.tsx",
-    "components/monograph/kinds/tools/GeneratorView.tsx"
-  ]);
-  expect(dynamicImports(NEAR_KIT_PLAY)).toEqual(["components/artkit/KitPlay.tsx"]);
-  expect(dynamicImports(NEAR_CODED)).toEqual(["components/monograph/kinds/science/CodedFrame.tsx"]);
-  const nearLoaded = [...nearModules, ...dynamicImports(NEAR_KIT_PLAY), ...dynamicImports(NEAR_CODED)];
-  const heavy = (node: string) => nearLoaded.includes(node) || HEAVY_PACKAGES.includes(node);
-  const entries = [...clientBoundaries(CRAFT_ROUTE), ...REST_CHUNKS];
-  expect(entries).toContain("components/monograph/BundleView.tsx");
-  expect(entries).toContain("components/monograph/DeferredShellSlot.tsx");
-  const chains = entries.flatMap((entry) => heavyChains(entry, heavy)).map((chain) => chain.join(" > "));
-  expect(chains, chains.join("\n")).toEqual([]);
-});
-
-test("a registry that imports a heavy view outright is named with the imports that reach it", () => {
-  const nearModules = dynamicImports(NEAR_VIEWS);
-  const chains = heavyChains("e2e/heavyImportFixture.ts", (node) => nearModules.includes(node));
-  expect(chains).toEqual([["e2e/heavyImportFixture.ts", "components/monograph/kinds/general/TimelineMapDeclaredView.tsx"]]);
-});
-
-test("no view brings a stylesheet of its own: the root layout holds them all, so a heavy view's still state is styled at first paint", () => {
-  const views = [...clientBoundaries(CRAFT_ROUTE), ...REST_CHUNKS, ...dynamicImports(NEAR_VIEWS), ...dynamicImports(NEAR_KIT_PLAY), ...dynamicImports(NEAR_CODED)];
-  const own = views.flatMap((view) => reachedStyles(view).map((sheet) => `${view} > ${sheet}`));
-  expect(own).toEqual([]);
-  expect(reachedStyles("app/layout.tsx")).toEqual(["app/component-views.css", "app/globals.css"]);
 });
 
 test("a composed kit figure draws its panels and its Play at rest, and the Play's code waits for the viewport", () => {

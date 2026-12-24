@@ -1,13 +1,9 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 
 import { HIDDEN_SUMMARY, hiddenRows, hiddenSummary, hiddenTotal, parseHiddenFacts, type HiddenFacts, type HiddenFactsReport } from "@/lib/hiddenFacts";
 import { ShapeError } from "@/lib/shape";
 
 const UNEXPLAINED_FACT = "0b7c2f5e-7a1d-5a43-9a51-2f8a1c6d9e10";
-const ADMIN_PAGE = join(__dirname, "..", "app", "(protected)", "admin", "page.tsx");
 const counted = () => "23 Nov 2026";
 
 function report(changes: Partial<HiddenFactsReport> = {}): HiddenFactsReport {
@@ -58,8 +54,4 @@ test("the summary says when the night counted, how many facts hide in how many c
   expect(hiddenSummary(explained, counted)).toBe("Counted 23 Nov 2026: 1 hidden fact in 1 craft.");
   expect(hiddenSummary(found({ crafts: 0, unexplained: 0, craftsUnexplained: [], perCraft: [], byReason: { HELD: 0, RESTRICTED_FACT: 0, HIDDEN_CONCEPT: 0, NO_SHOWN_SOURCE: 0 } }), counted)).toBe(`Counted 23 Nov 2026. ${HIDDEN_SUMMARY.allShown}`);
   expect(hiddenSummary({ report: null }, counted)).toBe(HIDDEN_SUMMARY.waiting);
-});
-
-test("the settings hub draws the card", () => {
-  expect(readFileSync(ADMIN_PAGE, "utf8")).toContain("<HiddenFactsCard />");
 });

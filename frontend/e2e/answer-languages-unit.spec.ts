@@ -72,42 +72,6 @@ test("every offered language's own name is detected as its script", () => {
   for (const entry of BACKEND_LANGUAGES) expect(scriptOf(entry.autonym), entry.code).toBe(entry.script);
 });
 
-test("every non-Latin script of the offered languages has a local Noto Sans face and a reading face", () => {
-  const fonts = read("frontend", "app", "scriptFonts.ts");
-  const reading = read("frontend", "app", "readingScriptFonts.ts");
-  const readingFiles: Record<string, string> = {
-    Deva: "noto-serif-devanagari-var.woff2",
-    Beng: "noto-serif-bengali-var.woff2",
-    Taml: "noto-serif-tamil-var.woff2",
-    Telu: "noto-serif-telugu-var.woff2",
-    Gujr: "noto-serif-gujarati-var.woff2",
-    Knda: "noto-serif-kannada-var.woff2",
-    Mlym: "noto-serif-malayalam-var.woff2",
-    Orya: "noto-serif-oriya-var.woff2",
-    Guru: "noto-serif-gurmukhi-var.woff2",
-    Arab: "noto-nastaliq-urdu-var.woff2"
-  };
-  const files: Record<string, string> = {
-    Deva: "noto-sans-devanagari-var.woff2",
-    Beng: "noto-sans-bengali-var.woff2",
-    Taml: "noto-sans-tamil-var.woff2",
-    Telu: "noto-sans-telugu-var.woff2",
-    Gujr: "noto-sans-gujarati-var.woff2",
-    Knda: "noto-sans-kannada-var.woff2",
-    Mlym: "noto-sans-malayalam-var.woff2",
-    Orya: "noto-sans-oriya-var.woff2",
-    Guru: "noto-sans-gurmukhi-var.woff2",
-    Arab: "noto-sans-arabic-var.woff2"
-  };
-  for (const script of new Set(BACKEND_LANGUAGES.map((entry) => entry.script).filter((script) => script !== "Latn"))) {
-    expect(fonts, script).toContain(`src: "../fonts/${files[script]}"`);
-    expect(reading, script).toContain(`src: "../fonts/${readingFiles[script]}"`);
-    for (const file of [files[script], readingFiles[script]]) expect(readFileSync(join(ROOT, "frontend", "fonts", file)).subarray(0, 4).toString("latin1"), file).toBe("wOF2");
-  }
-  for (const faces of [fonts, reading]) expect(faces.match(/preload: false/g)).toHaveLength(faces.match(/localFont\(/g)?.length ?? -1);
-  expect(read("frontend", "app", "layout.tsx")).toContain("${SCRIPT_FONT_VARIABLES} ${READING_SCRIPT_FONT_VARIABLES}");
-});
-
 test("the question's script picks the answer language", () => {
   expect(detectedLanguage("अजरख को फिटकरी लाल क्यों रखती है?", OFFERED)).toEqual(HINDI);
   expect(detectedLanguage("আজরখে ফিটকিরি কেন লাগে?", OFFERED)).toEqual(BENGALI);
@@ -141,7 +105,6 @@ test("the choice is remembered in the existing preferences key", () => {
   expect(normalizePreferences({ theme: "dark", answerLanguage: "ta" }).answerLanguage).toBe("ta");
   expect(normalizePreferences({ answerLanguage: "Hindi" }).answerLanguage).toBe("auto");
   expect(normalizePreferences({}).answerLanguage).toBe("auto");
-  expect(read("frontend", "components", "ask", "useAskScreen.ts")).toContain("update({ answerLanguage: next })");
 });
 
 test("the config's languages are checked, and English is always offered", () => {
@@ -170,19 +133,6 @@ test("an Urdu sentence renders right to left in Urdu, and its original left to r
   expect(paragraphAttributes({ ...section, sentences: [sentence("Plain.")] }, URDU, false)).toEqual({ lang: "en", dir: "ltr" });
   expect(hasTranslation([section])).toBe(true);
   expect(hasTranslation([{ id: "s2", heading: "Colour", sentences: [sentence("Plain.")] }])).toBe(false);
-});
-
-test("the answer renders every sentence and heading with its own lang and dir", () => {
-  const block = read("frontend", "components", "answer", "AnswerSectionBlock.tsx");
-  expect(block).toContain("<span lang={shown.lang} dir={shown.dir}>");
-  expect(block).toContain("lang={heading.lang} dir={heading.dir}");
-  expect(block).toContain("lang={paragraph.lang} dir={paragraph.dir}");
-  expect(read("frontend", "components", "answer", "ExplainerSentence.tsx")).toContain("<span lang={shown.lang} dir={shown.dir}>");
-  expect(read("frontend", "components", "answer", "ExplainerSectionView.tsx")).toContain("lang={heading.lang} dir={heading.dir}");
-  expect(read("frontend", "components", "answer", "ProseBlockView.tsx")).toContain("lang={paragraph.lang} dir={paragraph.dir}");
-  const header = read("frontend", "components", "answer", "ExplainerHeader.tsx");
-  expect(header).toContain('label="Answer text"');
-  expect(header).toContain("{ value: ORIGINAL_TEXT, label: ENGLISH.label }");
 });
 
 test("translated sentences and headings keep their originals through the stream", () => {

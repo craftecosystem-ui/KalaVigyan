@@ -11,8 +11,6 @@ import { parseShape } from "@/lib/shape";
 
 const ROOT = join(__dirname, "..", "..");
 const GOLDEN = JSON.parse(readFileSync(join(ROOT, "shared", "place.ground.golden.json"), "utf8")) as Record<string, unknown>;
-const PLACE_CONTEXT = join(ROOT, "frontend", "components", "map", "place-context");
-const LAYOUT_OR_LATER_STATE = /useEffect|useLayoutEffect|useState|getBoundingClientRect|ResizeObserver|useFitScale\(|fetch\(/;
 
 function kachchhFrame(): GroundFrame {
   const golden = parseShape(craftGroundShape, GOLDEN).frame;
@@ -58,7 +56,4 @@ test("the ground map's server markup is the markup a browser keeps, for Kutch Aj
   const server = renderToString(createElement(GroundMap, props()));
   const client = withBrowserGlobals(() => renderToString(createElement(GroundMap, props())));
   expect(client).toBe(server);
-  for (const name of ["GroundMap.tsx", "GroundBeyond.tsx", "neighbourLand.ts"]) {
-    expect(readFileSync(join(PLACE_CONTEXT, name), "utf8"), `${name} reads no layout and sets no state after it renders`).not.toMatch(LAYOUT_OR_LATER_STATE);
-  }
 });

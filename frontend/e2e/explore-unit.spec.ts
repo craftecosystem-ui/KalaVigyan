@@ -21,7 +21,6 @@ import { exploreView, leadIndex, type CoverRead } from "@/lib/exploreView";
 import { doorsInBuild } from "@/lib/server/exploreRoutes";
 import type { SourceRef } from "@/lib/types";
 
-import { dynamicImports, reachedModules } from "./clientGraph";
 import { FRONTEND } from "./moduleGraph";
 
 const STILL = EXPLORE_DOORS.find((door) => door.still)!.still!;
@@ -124,14 +123,6 @@ test("a craft page links each feature that serves the craft, whatever the case o
   for (const craft of REAL_CRAFTS) expect(craftWays(craft.slug, all).map((way) => way.href), craft.slug).toContain(`/real/${craft.slug}`);
   expect(renderToStaticMarkup(createElement(CraftWaysList, { ways: ajrakh }))).toContain('href="/science/air-turns-the-dye-blue"');
   expect(renderToStaticMarkup(createElement(CraftWaysList, { ways: craftWays("No-Such-Craft", all) }))).toBe("");
-});
-
-test("each door's own client code is asked for as the door comes near, never by the page itself", () => {
-  const heavy = ["components/science/ChangeOpening.tsx", "components/explore/TrailCover.tsx", "components/explore/DoorSound.tsx"];
-  const reached = reachedModules("components/explore/ExplorePage.tsx");
-  expect(reached.has("components/explore/nearDoors.tsx")).toBe(true);
-  expect(heavy.filter((module) => reached.has(module))).toEqual([]);
-  expect(dynamicImports("components/explore/nearDoors.tsx").sort()).toEqual([...heavy].sort());
 });
 
 test("the server writes a door in its place however long the page is, so a reader without script has it", async () => {

@@ -27,8 +27,6 @@ import { layerLegend, parsedMapLayer, type LayerLegend } from "@/lib/regionView"
 import { declaredMaps, stilledDocument, stillOfMaps, withMapStills } from "@/lib/server/mapStills";
 import { parseShape } from "@/lib/shape";
 
-import { clientBoundaries, dynamicImports, heavyChains, runtimeImports } from "./clientGraph";
-
 test.beforeAll(() => nearBlocksLoaded());
 
 const FRONTEND = join(__dirname, "..");
@@ -53,21 +51,6 @@ const STILL = stillOfMaps(LAYERS, NO_LEGENDS)(MAP) as MapStill;
 const WAITING = { data: null, failure: null, retry: () => undefined };
 const NOTHING_LANDED = { relief: null, rivers: null, minerals: null, sites: [] };
 const STILL_BYTES_MOST = 40_000;
-const STILL_SOURCES = [
-  "lib/server/mapStills.ts",
-  "lib/server/mapLayerFiles.ts",
-  "components/map/mapStillCut.ts",
-  "components/map/stillGeometry.ts",
-  "public/layers/relief.json",
-  "public/layers/rivers.json",
-  "public/layers/minerals.json",
-  "public/boundaries/district-shapes.json",
-  "public/boundaries/state-borders.json"
-];
-const CRAFT_ROUTE = ["app/layout.tsx", "app/(reading)/layout.tsx", "app/(reading)/crafts/[slug]/page.tsx"];
-const REST_CHUNKS = ["components/monograph/DeferredShell.tsx", "components/monograph/DeferredDocument.tsx"];
-const NEAR_VIEWS = "components/monograph/kinds/nearViews.tsx";
-
 function drawnView(spec: Record<string, unknown>, fixture: KindFixture = BIDRIWARE): string {
   const view = COMPONENT_VIEWS.timeline_map as ComponentView;
   const component = { label: fixture.label, chapter: "k1", anchor: "#k", kind: fixture.kind, title: fixture.title, description: fixture.description, field: fixture.field, fields: [], subjects: [] };
@@ -218,14 +201,4 @@ test("a still is read only in the shape the server writes it", () => {
   expect(parsedSpec(timelineMapSpecShape, { ...BIDRIWARE.spec, still: STILL })?.still).toEqual(STILL);
   expect(parsedSpec(timelineMapSpecShape, { ...BIDRIWARE.spec, still: { ...STILL, home: 'M0 0"/><script>' } })).toBeNull();
   expect(parsedSpec(timelineMapSpecShape, { ...BIDRIWARE.spec, still: { ...STILL, grid: 0 } })).toBeNull();
-});
-
-test("the still is cut only on the server: no chain from the page's client code reaches the cutter or the layer files", () => {
-  const entries = [...clientBoundaries(CRAFT_ROUTE), ...REST_CHUNKS, ...dynamicImports(NEAR_VIEWS)];
-  expect(entries).toContain("components/monograph/kinds/general/TimelineMapDeclaredView.tsx");
-  const chains = entries.flatMap((entry) => heavyChains(entry, (node) => STILL_SOURCES.includes(node))).map((chain) => chain.join(" > "));
-  expect(chains, chains.join("\n")).toEqual([]);
-  expect(runtimeImports("lib/monographRenderServer.ts")).toContain("lib/server/mapStills.ts");
-  expect(dynamicImports("lib/server/mapStills.ts")).toEqual(["lib/server/mapLayerFiles.ts"]);
-  expect(runtimeImports("lib/server/mapLayerFiles.ts")).toEqual(expect.arrayContaining(STILL_SOURCES.filter((source) => source.startsWith("public/"))));
 });

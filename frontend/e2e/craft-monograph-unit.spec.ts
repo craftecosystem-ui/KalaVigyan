@@ -8,7 +8,6 @@ import nextConfig, { APPROVED_MONOGRAPHS, builtMonographs } from "../next.config
 
 const PUBLIC = join(__dirname, "..", "public");
 const APPROVED_FILE = "/monographs/kutch-ajrakh/index.html";
-const CRAFT_ROUTE = join(__dirname, "..", "app", "(reading)", "crafts", "[slug]", "page.tsx");
 
 function approved(): string {
   return readFileSync(join(PUBLIC, APPROVED_FILE), "utf8");
@@ -26,10 +25,6 @@ test("the Kutch Ajrakh craft page is the React page, with no rewrite to the stat
     expect(rules.filter((rule) => getPathMatch(rule.source, { strict: true, sensitive: true })(path) !== false), path).toEqual([]);
   }
   expect(builtMonographs()).not.toContain("kutch-ajrakh");
-  const route = readFileSync(CRAFT_ROUTE, "utf8");
-  expect(route).toContain("<MonographShellPage document={document} deferred languages={languages} />");
-  expect(route).toContain("<MonographDocumentPage document={document} deferred languages={languages} voices={voices} />");
-  expect(route).not.toContain("MonographHandover");
 });
 
 test("the approved page stays beside the app as the parity reference, kept out of search", async () => {

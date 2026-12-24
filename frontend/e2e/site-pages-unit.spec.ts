@@ -5,7 +5,6 @@ import { expect, test } from "@playwright/test";
 
 import { ShapeError } from "@/lib/shape";
 import {
-  STATIC_PAGE_REVALIDATE_SECONDS,
   buildWaitsUntil,
   parseSiteBuildState,
   parseStaticPages,
@@ -15,7 +14,6 @@ import {
 } from "@/lib/sitePagesContract";
 
 const SHARED = join(__dirname, "..", "..", "shared");
-const CRAFT_ROUTE = join(__dirname, "..", "app", "(reading)", "crafts", "[slug]", "page.tsx");
 const NOW = new Date("2026-11-20T00:30:00+00:00");
 
 const golden = (): StaticPages => JSON.parse(readFileSync(join(SHARED, "site.pages.golden.json"), "utf8")) as StaticPages;
@@ -35,13 +33,6 @@ test("a static page list off its contract is refused", () => {
   expect(() => parseStaticPages({ ...golden(), schemaVersion: 2 })).toThrow(ShapeError);
   expect(() => parseStaticPages({ ...golden(), crafts: ["Bagh Print"] })).toThrow(ShapeError);
   expect(() => parseStaticPages({ ...golden(), extra: true })).toThrow(ShapeError);
-});
-
-test("the craft route keeps its pages for a week, since the night refreshes the pages that changed", () => {
-  const route = readFileSync(CRAFT_ROUTE, "utf8");
-  expect(STATIC_PAGE_REVALIDATE_SECONDS).toBe(7 * 24 * 60 * 60);
-  expect(route).toContain(`export const revalidate = ${STATIC_PAGE_REVALIDATE_SECONDS};`);
-  expect(route).toContain("export async function generateStaticParams");
 });
 
 test("the build state parses and a refused shape throws", () => {

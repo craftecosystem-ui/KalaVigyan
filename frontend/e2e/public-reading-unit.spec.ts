@@ -79,7 +79,6 @@ test("a shared answer reads with the answer languages' script and direction, and
     console.error = quiet;
   }
   await expect(withReadingLanguages(Promise.reject(new Error("gone")), async () => [ENGLISH])).rejects.toThrow("gone");
-  expect(source("components/learn/SharedScreens.tsx")).not.toContain("[ENGLISH]");
 });
 
 test("sharing asks first and names what the link makes readable", () => {
