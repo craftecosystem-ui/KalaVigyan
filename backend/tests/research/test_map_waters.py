@@ -1,13 +1,15 @@
 import json
+from pathlib import Path
 
 import pytest
 from pydantic import ValidationError
 
 from app.data.map_layers import LAYERS_DIR, WATERS_NAMES_FILE, held_dam_names, held_river_names
 from app.research.component_specs_map_parts import DAMS_EMPHASISED_MAX, MapEmphasis
-from app.research.component_specs_science_coded import CodedMap
+from app.research.component_specs_science_coded import MAP_WATERS_MAX, CodedMap
 from app.services.map_layer_places import DAM_UNHELD, RIVER_UNHELD, held_water_problems
 
+CONTRACTS = Path(__file__).resolve().parents[3] / "docs" / "contracts"
 SURAN = "Suran"
 DHAMADKA = "Dhamadka"
 TAPPAR = "Tappar Reservoir"
@@ -54,6 +56,15 @@ def test_a_coded_map_names_rivers_and_dams_and_an_old_one_is_stored_unchanged() 
     assert (named.rivers, named.dams) == ([SURAN], [TAPPAR])
     old = {"layers": ["states"], "districts": [449]}
     assert CodedMap.model_validate(old).model_dump(mode="json") == old
+
+
+def test_the_contracts_state_how_a_river_or_dam_is_named() -> None:
+    general = " ".join((CONTRACTS / "component-specs-general.md").read_text(encoding="utf-8").split())
+    assert f"`dams` names up to {DAMS_EMPHASISED_MAX} dams" in general
+    assert '"Dhamadka River (Suran)"' in general
+    science = " ".join((CONTRACTS / "component-specs-science.md").read_text(encoding="utf-8").split())
+    assert f"up to {MAP_WATERS_MAX} rivers and {MAP_WATERS_MAX} dams" in science
+    assert "`kvMap.rivers`" in science and "`kvMap.dams`" in science
 
 
 def test_the_api_reads_the_names_file_of_the_build_the_map_draws() -> None:

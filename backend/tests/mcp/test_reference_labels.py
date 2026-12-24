@@ -1,13 +1,33 @@
 import json
+import re
+from collections.abc import Collection
 from functools import cache
 from pathlib import Path
 
 from app.curation.files import CATEGORIES_DIR_NAME, CURATION_DIR
+from app.data.contributor_kit import CONTRIBUTOR_SKILL_PATH
 from app.data.monograph_files import MONOGRAPHS_DIR
+from app.data.skill_library import REFERENCES_DIR
 from app.models.component_kinds import PIECE_KINDS
+from app.models.enums import DISCIPLINES
 from app.services.document_components_homes import authored_homes
 from app.services.monograph_document import component_facts, has_authored_content, monograph_content
 from app.services.monograph_load import CROSS_REFERENCE, component_refs
+
+REPOSITORY = Path(__file__).resolve().parents[3]
+CRAFT_PAGES_REFERENCES = REPOSITORY / ".claude" / "skills" / "kalavigyan-craft-pages" / "references"
+FIELDS = "|".join(field.lower() for field in DISCIPLINES)
+NAMED = re.compile(
+    rf"`(?P<label>[a-z0-9][a-z0-9-]*/(?:{FIELDS})/[a-z0-9][a-z0-9-]*)`(?P<note>\s*\([^()]*\))?"
+)
+PAGE_ONLY = "page only"
+UNKNOWN = "{label} is neither registered by the library's seed nor drawn by an authored page's component home"
+UNMARKED = "{label} is drawn only by an authored page, so it is marked page only where it is named"
+
+
+def reference_files() -> list[Path]:
+    references = sorted(REFERENCES_DIR.glob("*.md")) + sorted(CRAFT_PAGES_REFERENCES.glob("*.md"))
+    return [*references, CONTRIBUTOR_SKILL_PATH]
 
 
 @cache
@@ -44,6 +64,29 @@ def library_labels() -> frozenset[str]:
 @cache
 def drawn_labels() -> frozenset[str]:
     return frozenset(authored_homes()["homes"])
+
+
+def label_problems(text: str, library: Collection[str], drawn: Collection[str]) -> list[str]:
+    problems = []
+    for named in NAMED.finditer(text):
+        label, note = named.group("label"), named.group("note") or ""
+        if label in library:
+            continue
+        if label not in drawn:
+            problems.append(UNKNOWN.format(label=label))
+        elif PAGE_ONLY not in note:
+            problems.append(UNMARKED.format(label=label))
+    return problems
+
+
+def test_every_label_the_references_name_is_in_the_library_or_marked_as_an_authored_page_s_own() -> None:
+    found = {
+        str(path.relative_to(REPOSITORY)): label_problems(
+            path.read_text(encoding="utf-8"), library_labels(), drawn_labels()
+        )
+        for path in reference_files()
+    }
+    assert {path: problems for path, problems in found.items() if problems} == {}
 
 
 def test_the_library_s_seed_registers_what_cites_a_stored_fact_and_leaves_out_what_cites_none() -> None:
