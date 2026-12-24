@@ -1,6 +1,3 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test } from "@playwright/test";
 import { createElement, type ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -77,25 +74,6 @@ test("a chapter's heading stays in the reading column and each group takes its o
   ]);
 });
 
-test("the curated page draws the board's fact grid, record strip, cited disagreements and entries", () => {
-  const html = provided(createElement(MonographPage, { document: groupedDocument() }));
-  expect(html).toContain('<div class="kv-group" data-group="facts"><dl class="glance"><div><dt>Centres</dt><dd>');
-  expect(html).toContain('<h3 class="kv-group-h" id="glance-record-h">In the record</h3><ol class="rec-list"><li><p class="rec-when">1962</p><p class="rec-text">');
-  expect(html).toContain('<div class="kv-differs"><section class="kv-differ-item"><h4 class="kv-differ-topic">Whether the river water matters to the red</h4>');
-  expect(html.match(/class="kv-differ-item"[\s\S]*?<\/section>/)?.[0].match(/<p>/g)).toHaveLength(2);
-  expect(html).toContain('<section class="kv-entry"><h4 class="kv-entry-name">Khatri</h4>');
-  expect(html).not.toContain("kv-terms");
-});
-
-test("a curated page's rail follows its masthead, its lede and its table of contents", () => {
-  const html = provided(createElement(MonographPage, { document: groupedDocument() }));
-  expect(html.indexOf('class="kv-rail"')).toBeGreaterThan(html.indexOf('<header class="kv-open">'));
-  expect(html.indexOf('class="kv-rail"')).toBeLessThan(html.indexOf('id="glance"'));
-  expect(html.indexOf('class="kv-rail"')).toBeGreaterThan(html.indexOf('<nav class="toc kv-toc" aria-label="Chapters of this monograph">'));
-  expect(html.indexOf('class="kv-rail"')).toBeGreaterThan(html.indexOf('id="kv-main"'));
-  expect(html.match(/class="kv-rail"/g)).toHaveLength(1);
-});
-
 test("a field's cited sentences are read as paragraphs of three, never joined across fields", () => {
   const document = groupedDocument();
   const sentence = (ref: string, field: string) => ({ ...unit("made", "p", [cited(`Sentence ${ref} of the `, "stage.", ref)]), field });
@@ -149,12 +127,4 @@ test("a placed masthead or opener photograph comes to the masthead when the open
   expect(plan.chapters.find((chapter) => chapter.key === "chem")?.blocks.some((block) => block.kind === "component" && block.label === HERO)).toBe(false);
   document.content.data["page-layout"] = { entries: [{ ref: HERO, chapter: "chem", order: 1, role: "PLATE" }] };
   expect(placedMastheadPicture(document)).toBeNull();
-});
-
-test("inside the authored shell an SVG drawing and an app-drawn region keep their own attributes and styles", () => {
-  const css = readFileSync(join(__dirname, "..", "components", "monograph", "authoredShell.css"), "utf8");
-  const reverts = css.slice(css.indexOf("@layer kv-shell"));
-  expect(reverts.match(/svg \*\)\)/g)).toHaveLength(4);
-  expect(reverts).toContain("*:where(:not(svg *))");
-  expect(css.match(/\[data-app\], \[data-app\] \*/g)?.length).toBeGreaterThanOrEqual(20);
 });

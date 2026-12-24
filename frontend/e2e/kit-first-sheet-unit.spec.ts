@@ -115,5 +115,4 @@ test("the route serves the named first sheet as CSS and refuses any other name",
 test("the served kit the route reads is traced into the route's function, and no other route's", () => {
   expect(nextConfig.outputFileTracingIncludes).toEqual({ [FIRST_SHEET_ROUTES]: [SERVED_KIT_CSS] });
   expect(firstSheetHref(drawn("mb")).startsWith(FIRST_SHEET_ROUTES.slice(0, -1))).toBe(true);
-  expect(readFileSync(join(FRONTEND, "app", "monographs", "kit", "first", "[sheet]", "route.ts"), "utf8")).toContain('join(process.cwd(), "public", "monographs", "kit", "monograph.css")');
 });

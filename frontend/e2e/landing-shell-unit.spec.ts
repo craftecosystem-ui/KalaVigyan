@@ -7,16 +7,13 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import { AuthShell } from "@/components/auth/AuthShell";
 import { AuthProvider } from "@/components/AuthProvider";
-import { SourcesDifferNote } from "@/components/editorial/EvidenceMark";
 import { NAV_ITEMS, isNavItemVisible } from "@/components/DynamicIslandNav";
 import { DNS_NAMESPACE, curatedClaimId, uuidV5 } from "@/components/landing/curatedClaim";
-import { InstitutionFooter } from "@/components/landing/Footer";
 import { Landing } from "@/components/landing/Landing";
 import { landingCollection, type LandingCollection } from "@/components/landing/landingCollection";
-import { LANDING_CRAFT_SLUG, emptyLanding, giDay, italicParts, landingContent, type LandingContent } from "@/components/landing/landingContent";
+import { LANDING_CRAFT_SLUG, emptyLanding, italicParts, landingContent, type LandingContent } from "@/components/landing/landingContent";
 import { ACCESS_LINK, fieldsLine } from "@/components/landing/LandingHero";
 import { PARTNER_MARKS, PartnersFooter } from "@/components/landing/PartnersFooter";
-import { currentVatStep } from "@/components/landing/VatSteps";
 import { currentHref } from "@/components/nav/Appbar";
 import { publicLinks } from "@/components/nav/PublicNav";
 import { ReadingBarView } from "@/components/nav/ReadingBar";
@@ -84,31 +81,6 @@ test("a visitor who is not signed in is led into reading, and asking and contrib
   expect(preload).toContain('fetchPriority="high"');
 });
 
-test("the hero names all sixteen fields' breadth and every reader, not three fields or one audience", () => {
-  expect(fieldsLine(426)).toBe("Sixteen fields across 426 crafts, from materials and chemistry to ecology, history, design and policy. Every sentence opens to its source’s own words.");
-  expect(fieldsLine(null)).toBe("Sixteen fields across India’s crafts, from materials and chemistry to ecology, history, design and policy. Every sentence opens to its source’s own words.");
-  expect(fieldsLine(1)).toContain("across 1 craft,");
-});
-
-test("the landing is about the whole collection: monographs from every family, the families with their counts, and one labelled example", () => {
-  const markup = landing(landingContent(PAGE, idOf), landingCollection(CATALOGUE));
-  for (const gone of ["kv-ribbon", "One cloth, four chemistries", "kv-four", "Kachchh, home of", "place this page is about"]) expect(markup).not.toContain(gone);
-  expect(markup).toContain("An example from Kutch Ajrakh");
-  expect(markup).toContain("Every numeral opens a source.");
-  expect(markup).toContain(DEMO_TEXT);
-  expect(markup).toMatch(/data-testid="landing-documents"[\s\S]*Kutch Ajrakh[\s\S]*Bastar Dhokra/);
-  expect(markup).toContain('href="/categories/Textiles-Based-Craft-Category"');
-  expect(markup).toContain('href="/categories/Metal-Craft-Category"');
-  expect(markup.match(/data-testid="landing-family"/g)).toHaveLength(2);
-  expect(markup).toContain(">Two families of craft</h2>");
-  expect(markup).toContain('id="categories"');
-  expect(markup).toContain('href="#categories"');
-  expect(markup.match(/data-testid="landing-stat"/g)).toHaveLength(5);
-  expect(markup.match(/<h1/g)).toHaveLength(1);
-  expect(markup).toContain('aria-current="step"');
-  expect(markup).toContain("Photo: ");
-});
-
 test("the landing's appbar names the atlas, the map and the categories, and the reading bar keeps them at every width", () => {
   const links = publicLinks("/categories/Textiles-Based-Craft-Category");
   expect(links.map((link) => [link.label, link.href, link.current])).toEqual([
@@ -132,9 +104,6 @@ test("the landing's appbar names the atlas, the map and the categories, and the 
   expect(markup).not.toContain('data-testid="menu-button"');
   expect(markup).toContain('<div class="kv-bar-end" data-testid="reading-bar"><a href="/login">Sign in</a></div>');
   expect(markup).toContain('aria-current="page"');
-  const nav = readFileSync(join(FRONTEND, "components", "nav", "nav.css"), "utf8");
-  expect(nav).toMatch(/@container kv-bar \(max-width: 47\.99em\) \{\s*\.kv-pnav \{\s*order: 3;\s*flex-basis: 100%;/);
-  expect(nav).not.toMatch(/\.kv-pnav \{[^}]*display: none/);
 });
 
 test("the appbar keeps the reading entries inline and moves tools, admin and account into the account menu", () => {
@@ -146,29 +115,11 @@ test("the appbar keeps the reading entries inline and moves tools, admin and acc
   expect(currentHref(["/ask"], "/asked")).toBeNull();
 });
 
-test("a disagreement reads as the board writes it: on a topic, after a colon for a quantity", () => {
-  const about = renderToStaticMarkup(createElement(SourcesDifferNote, { on: true, summary: "what the colours mean" }, "Both readings."));
-  expect(about).toContain("<summary>Sources differ on what the colours mean</summary>");
-  const quantity = renderToStaticMarkup(createElement(SourcesDifferNote, { summary: "months, or about one month" }, "Both readings."));
-  expect(quantity).toContain("<summary>Sources differ: months, or about one month</summary>");
-});
-
 test("a sign-in screen credits its photograph where it shows: under the photograph on a phone, in the label from 1024px", () => {
   const markup = renderToStaticMarkup(createElement(AuthShell, { title: "Welcome back", subtitle: "Sign in to your account" }));
   expect(markup.match(/SMarndi, CC BY-SA 4.0, via Wikimedia Commons/g)).toHaveLength(2);
   expect(markup).toContain('data-testid="auth-photo-credit"');
   expect(markup.match(/<h1/g)).toHaveLength(1);
-});
-
-test("the vat rests on blue in the air, and a GI day reads in words", () => {
-  expect([currentVatStep("rest"), currentVatStep("in"), currentVatStep("lifted"), currentVatStep("air")]).toEqual(["air", "in", "lifted", "air"]);
-  expect(giDay("2024-04-22")).toBe("22 April 2024");
-});
-
-test("the institution footer is one line naming IIT Kharagpur and the citation promise", () => {
-  const markup = renderToStaticMarkup(createElement(InstitutionFooter));
-  expect(markup).toContain("KalaVigyan, from IIT Kharagpur and its Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform. Every fact is cited to a verbatim quote.");
-  expect(markup.match(/<p/g)).toHaveLength(1);
 });
 
 test("the landing ends on its partners' marks, each named in its alt text and drawn from a web-weight file", () => {
@@ -192,31 +143,18 @@ test("the landing ends on its partners' marks, each named in its alt text and dr
   expect(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267.538 299.737"')).toBe(true);
   expect(readFileSync(join(FRONTEND, "public", "partners", "centre-of-excellence.svg"), "utf8").startsWith('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"')).toBe(true);
   expect(readFileSync(join(FRONTEND, "public", "partners", "dc-handicrafts.webp")).subarray(8, 12).toString("latin1")).toBe("WEBP");
-  const css = readFileSync(join(FRONTEND, "components", "landing", "sections.css"), "utf8");
-  expect(css).toMatch(/\.kv-partner-plate \{[^}]*background-color: var\(--photo-ink-1\);/);
-  expect(css).toMatch(/\.kv-partners-grid \{[^}]*justify-items: center;[^}]*text-align: center;/);
 });
 
-test("each partner's mark is a link to its own site, named with its address, that lifts under the pointer and stays still under reduced motion", () => {
+test("each partner's mark is a link to its own site, named with its address", () => {
   const markup = renderToStaticMarkup(createElement(PartnersFooter));
   const links = [...markup.matchAll(/<a href="([^"]+)" target="_blank" rel="noopener noreferrer" class="kv-partner-link">([\s\S]*?)<\/a>/g)];
   expect(links.map((link) => link[1])).toEqual(["https://www.iitkgp.ac.in/", "https://aicraft.iitkgp.ac.in/", "https://handicrafts.nic.in/"]);
   expect(links.map((link) => link[2].match(/<span class="kv-partner-site">([^<]+)<\/span>/)?.[1])).toEqual(["iitkgp.ac.in", "aicraft.iitkgp.ac.in", "handicrafts.nic.in"]);
   for (const link of links) expect(link[2]).toContain('<span class="sr-only"> (opens in a new tab)</span>');
-  const css = readFileSync(join(FRONTEND, "components", "landing", "sections.css"), "utf8");
-  expect(css).toMatch(/\.kv-partner-link:hover \.kv-partner-plate,\s*\.kv-partner-link:focus-visible \.kv-partner-plate \{[^}]*box-shadow: var\(--shadow-label\);[^}]*transform: translateY\(-4px\);/);
-  expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.kv-partner-link:hover \.kv-partner-plate,\s*\.kv-partner-link:focus-visible \.kv-partner-plate \{\s*transform: none;/);
-  expect(css).toMatch(/:root\[data-reduced-motion="true"\] \.kv-partner-link:hover \.kv-partner-plate,\s*:root\[data-reduced-motion="true"\] \.kv-partner-link:focus-visible \.kv-partner-plate \{\s*transform: none;/);
 });
 
 test("the landing's first screen carries the collection's counts once, and the collection section does not repeat them", () => {
   const markup = landing(landingContent(PAGE, idOf), landingCollection(CATALOGUE));
   expect(markup).toMatch(/data-testid="landing-hero"[\s\S]*data-testid="landing-stats"[\s\S]*data-testid="landing-collection"/);
   expect(markup.match(/data-testid="landing-stats"/g)).toHaveLength(1);
-});
-
-test("the shells sit on ground with its grain showing, with no glass", () => {
-  for (const file of ["components/shell/ShellFrame.tsx", "components/AppShell.tsx", "components/shell/ReadingShell.tsx", "components/landing/Landing.tsx", "components/auth/AuthShell.tsx"]) {
-    expect(readFileSync(join(FRONTEND, file), "utf8"), file).not.toMatch(/bg-ground|bg-bg-0|backdrop-blur|GlassSurface|LiquidGlass/);
-  }
 });

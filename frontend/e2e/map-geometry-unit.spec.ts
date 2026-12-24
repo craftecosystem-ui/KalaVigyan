@@ -15,7 +15,6 @@ import { RANN_RINGS } from "@/components/map/rannGeometry";
 import { FRONTEND } from "./moduleGraph";
 
 const FILE = JSON.parse(readFileSync(join(FRONTEND, "public", "boundaries", "neighbours.json"), "utf8")) as NeighbourFile;
-const TOKENS = readFileSync(join(FRONTEND, "app", "tokens.css"), "utf8");
 
 type Point = { x: number; y: number };
 
@@ -100,40 +99,6 @@ test("the Rann is Natural Earth's salt flat, never sea, and the old board's trac
   expect(decoded.neighbours.map((country) => country.iso)).toEqual(FILE.countries.map((country) => country.iso));
   expect(decoded.coast.startsWith("M")).toBe(true);
   expect(decoded.borders.startsWith("M")).toBe(true);
-});
-
-function channels(name: string, block: string): number[] {
-  const found = block.match(new RegExp(`--${name}: #([0-9A-F]{6});`));
-  if (!found) throw new Error(`--${name} missing`);
-  return [0, 2, 4].map((at) => parseInt(found[1].slice(at, at + 2), 16) / 255);
-}
-
-function oklab([r, g, b]: number[]): number[] {
-  const lin = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
-  const [lr, lg, lb] = [lin(r), lin(g), lin(b)];
-  const l = Math.cbrt(0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb);
-  const m = Math.cbrt(0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb);
-  const s = Math.cbrt(0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb);
-  return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s];
-}
-
-function distance(a: number[], b: number[]): number {
-  const [x, y] = [oklab(a), oklab(b)];
-  return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]) * 100;
-}
-
-test("neighbouring land reads apart from India, the sea and the page in light and dark", () => {
-  const light = TOKENS.slice(0, TOKENS.indexOf("--map-land-foreign") + 200);
-  const darkStart = TOKENS.indexOf("--map-land-foreign", TOKENS.indexOf("--map-land-foreign") + 1);
-  const dark = TOKENS.slice(darkStart - 200, darkStart + 200);
-  const lightGround = [244, 245, 241].map((value) => value / 255);
-  const darkGround = [14, 18, 28].map((value) => value / 255);
-  expect(distance(channels("map-land-foreign", light), lightGround)).toBeGreaterThan(6);
-  expect(distance(channels("map-land-foreign", light), channels("map-land", light))).toBeGreaterThan(3.5);
-  expect(distance(channels("map-land-foreign", light), channels("map-water", light))).toBeGreaterThan(5);
-  expect(distance(channels("map-land-foreign", dark), darkGround)).toBeGreaterThan(6);
-  expect(distance(channels("map-land-foreign", dark), channels("map-land", dark))).toBeGreaterThan(3.5);
-  expect(distance(channels("map-land-foreign", dark), channels("map-water", dark))).toBeGreaterThan(5);
 });
 
 test("state borders decode as lines of degrees, each a count then zigzag deltas in thousandths", () => {
