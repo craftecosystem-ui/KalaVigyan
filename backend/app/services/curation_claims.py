@@ -294,9 +294,7 @@ async def unreviewed_retractions(session: AsyncSession, dossier: Dossier) -> tup
     rows = await session.execute(select(Claim.id, Claim.status).where(Claim.id.in_(list(marked))))
     held = {row.id: row.status for row in rows.all()}
     return tuple(
-        UNREVIEWED_RETRACTION.format(
-            claim=key, held=f"holds it {held[claim_id]}" if claim_id in held else "does not hold it"
-        )
+        UNREVIEWED_RETRACTION.format(claim=key, held=f"holds it {held[claim_id]}")
         for claim_id, key in marked.items()
-        if held.get(claim_id) != RETRACTED_STATUS
+        if claim_id in held and held[claim_id] != RETRACTED_STATUS
     )

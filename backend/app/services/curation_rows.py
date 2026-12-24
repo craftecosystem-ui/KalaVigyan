@@ -10,6 +10,7 @@ from app.curation.dossier import Dossier
 from app.curation.entities import Place
 from app.curation.parts import Claim as DossierClaim, Source as DossierSource
 from app.research.quotes import quote_key
+from app.research.review_queue import RETRACTED_STATUS
 
 from .curation_keys import (
     CURATED_PREDICATE,
@@ -169,7 +170,7 @@ def claim_rows(dossier: Dossier, check: CheckFile, concepts: ConceptPlan) -> lis
             "evidenceLevel": claim_level(claim),
             "levelReason": HYPOTHESIS_REASON if claim.hypothesis else verified,
             "origin": "IMPORT",
-            "status": CURATED_STATUS,
+            "status": RETRACTED_STATUS if claim.retracted else CURATED_STATUS,
             "version": dossier.version,
             "createdByKind": "SYSTEM",
             "sensitivity": claim.sensitivity,

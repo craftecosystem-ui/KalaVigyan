@@ -12,7 +12,7 @@ from app.research.composition import ComposedAnswer, ComposedSentence
 from app.research.evidence import Quote, SourceDocument
 from app.research.evidence_pack import EvidencePack, PackedEvidence
 from app.research.quote_renderings import NO_RENDERINGS, read_as
-from app.research.quotes import QUOTE_OVERLAP_MIN, quote_occurs, quote_overlap, trivial_quote
+from app.research.quotes import QUOTE_OVERLAP_MIN, quote_occurs, quote_overlap, short_fact_quote
 from app.research.sections import DISCIPLINE_TITLES
 from app.research.vocabulary import CONCEPT_TYPE_DISCIPLINES
 from app.research.write_back import ClaimWriteBack, FoundBy, WriteBackCitation, WriteBackSubject
@@ -294,7 +294,7 @@ def _passing_quotes(sentence: ComposedSentence, document: SourceDocument) -> lis
     item = document.item
     found: list[Quote] = []
     for span in sentence.spans:
-        if span.ref != item.id or trivial_quote(span.text) or not quote_occurs(span.text, document.text):
+        if span.ref != item.id or short_fact_quote(span.text) or not quote_occurs(span.text, document.text):
             continue
         quote = next((known for known in item.quotes if known.text == span.text), None) or Quote(
             text=span.text

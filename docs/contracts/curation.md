@@ -136,7 +136,7 @@ search stays under `searched`.
 | `quotes` | at least one `{sourceId, locator, quote}`: `quote` verbatim from the text `fetch.py` shows, in the source's language, 25 to 300 characters once normalised; `locator` a page, section, paragraph, line or timestamp |
 | `hypothesis` | true only when the source states it as uncertain, a theory or a legend |
 | `sensitivity` | a stored `SENSITIVITIES` value; `OPEN` unless the claim names a living private person beyond what a published source states |
-| `retracted` | written by the export, never by hand: true for a claim a person's review retracted, which the dossier keeps (the export's `reviewed`); the near-identical rule (check 6) leaves it out, and the import refuses a file that marks a claim the database does not hold retracted (decision 0307) |
+| `retracted` | written by the export, never by hand: true for a claim a person's review retracted, which the dossier keeps (the export's `reviewed`); the near-identical rule (check 6) leaves it out, and the import writes it retracted where the database lacks it and refuses a file that marks a claim the database holds otherwise (decision 0307) |
 
 `corroborated` is computed, never written: two or more quotes from different publishers
 (`curation/index.corroborated`; the publisher is the source's `publisher`, else its URL's host).
@@ -692,9 +692,10 @@ approval (`C161 (native name, approved 2026-11-20) is held by the database and n
 and C014 (approved ...) is held by the database and not by this file`). A `BEHIND` dossier does not
 stop the release. An approved fact leaves its dossier only through review (a retraction).
 **A retraction comes only from review (decision 0307).** A file that marks a claim `retracted`
-while the database holds that fact otherwise, or not at all, is `REFUSED` before anything is
-written, one line a claim (`C002 is marked retracted in this file, but the database holds it
+while the database holds that fact otherwise is `REFUSED` before anything is written, one line a claim (`C002 is marked retracted in this file, but the database holds it
 APPROVED; a fact is retracted only through review`, `curation_claims.unreviewed_retractions`).
+A database that does not hold a marked claim, such as a fresh one, gets it as `RETRACTED`
+(`curation_rows.claim_rows`), so it keeps the review's record and never shows the fact.
 Imported claims and pieces get their vectors from the nightly `embed_knowledge`. The craft page
 that reads all this is `docs/contracts/craft-page.md`.
 

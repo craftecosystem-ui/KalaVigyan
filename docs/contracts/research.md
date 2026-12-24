@@ -1057,7 +1057,8 @@ faster.
   `sentence_keys` has one entry per sentence in `composed_sentences(answer)` order
   (sections, then open questions; each with its heading, `None` for an open question): the dedupe
   key of the claim written for it, or `None` (a held sentence has none). Every span of the sentence found in its cited
-  document's text is a `PASS` citation quote and joins the item's quotes; a citation is `DIRECT`
+  document's text, of at least the 25 characters a fact's quote needs (`quotes.short_fact_quote`,
+  decision 0307), is a `PASS` citation quote and joins the item's quotes; a citation is `DIRECT`
   only when its own quote carries the sentence (`quote_carries`: `quote_overlap` of that quote
   alone at `QUOTE_OVERLAP_MIN`), else `CONTEXTUAL`, and a cited document with no passing span is a
   `CONTEXTUAL` citation with no quote. A section sentence is `QUOTED` when its passing quotes

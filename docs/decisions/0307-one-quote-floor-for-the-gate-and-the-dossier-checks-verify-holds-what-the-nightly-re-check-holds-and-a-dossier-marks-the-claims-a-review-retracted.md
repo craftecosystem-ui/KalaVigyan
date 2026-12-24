@@ -45,11 +45,16 @@ claim fields, checks 5, 6 and 12, Reading and matching, the import), `docs/contr
 
 1. **One floor for a fact's quote.** `research/quotes.FACT_QUOTE_MIN_CHARS` is 25, and
    `short_fact_quote` measures the normalised quote as the checks did. The QUOTES gate
-   (`research/candidate_gates`) refuses a quote under it ("shorter than 25 characters"), check 5
-   reports it, and open work states the same floor. `QUOTE_MIN_CHARS` (20, `trivial_quote`) stays
-   for the composer's spans, testimony, write-backs, term research and artisan turns: those are
-   spans an answer quotes, not quotes a fact is founded on. A stored quote under 25 is not touched;
-   a dossier that carries one is refused until its quote is widened from the source.
+   (`research/candidate_gates`) refuses a quote under it ("shorter than 25 characters") wherever it
+   runs: a proposed fact, source or structure entry, a write-back, a held document's quotes in the
+   answer stream and `read_source`'s preview. Check 5 reports it, and open work states the same
+   floor. A write-back's plan takes only spans that meet it as quotes
+   (`services/write_back_plan`), so a shorter span leaves its citation without a quote instead of
+   refusing the fact. `QUOTE_MIN_CHARS` (20, `trivial_quote`) stays for the composer's spans,
+   testimony, term research and artisan turns: those are spans an answer quotes, not quotes a fact
+   is founded on. A stored quote under 25 is not touched, since nothing runs the gate again on a
+   stored fact; `write_back_report`, a read-only report, now counts one as a refusal. A dossier that
+   carries one is refused until its quote is widened from the source.
 2. **Ids are not text.** `curation/source_rules.personal_data_problems` reads the dossier as its
    model types it and scans only strings, so a value typed as a UUID (a reviewed section's
    `reviewedBy`, the claim ids its sentences cite) is never scanned. Every text field still is. The
@@ -57,9 +62,11 @@ claim fields, checks 5, 6 and 12, Reading and matching, the import), `docs/contr
 3. **A dossier marks the claims a review retracted.** The export writes `retracted: true` on a claim
    the database holds `RETRACTED`; schema 2 gains the optional field, so files without it stay valid.
    Check 6 leaves such a claim out. Before writing anything, the craft and category imports refuse a
-   file that marks a claim retracted while the database holds it otherwise or not at all
+   file that marks a claim retracted while the database holds it otherwise
    (`services/curation_claims.unreviewed_retractions`), so a mark cannot hide a published
-   duplicate. A retracted claim an older file does not mark stays retracted, as before.
+   duplicate. A database that does not hold the claim, such as a fresh one, gets it as `RETRACTED`,
+   so it keeps the review's record and never publishes the fact. A retracted claim an older file
+   does not mark stays retracted, as before.
 4. **`verify.py` matches as the nightly re-check does.** A quote passes when
    `research/quotes.reread_found` finds it in the reading: the strict match, then only the spacing
    decision 0304 item 3 lists. It is the same function, not a copy. Nothing of 0304 item 2 comes with
@@ -80,8 +87,12 @@ nightly re-check, which leaves them strict on purpose).
     C182's journal row was widened to the next row of the same table, and the after texts of P01,
     P07 and P11 were reworded so every word rests on the fact they cite. A critic checked each.
   - Blue Pottery: S14 records a Wayback capture made on 24 December with Save Page Now, which the
-    nightly upkeep also uses, as its `archivedUrl`; every quote of it is found there. S05 reads
-    live again, so no fact lost its source.
+    nightly upkeep also uses, as its `archivedUrl`; every quote of it is found there.
+  - Sanganeri's S05 reads live again, so no fact lost its source.
+  - Five Wikipedia sources carry the title and authors their reading got wrong (a table row or a
+    sentence for a title, the page's "Authority control databases" list for authors). They came in
+    as contributions, so the import aliases them and never writes them; the files carry the
+    corrected values, and the database takes them through a staged `SOURCES` `correct`.
 - A quote of 20 to 24 characters proposed through the API or MCP is now refused at the gate, so the
   contributor quotes the whole row or clause.
 - A hand edit that marks a claim retracted stops that dossier's import until it is undone.
