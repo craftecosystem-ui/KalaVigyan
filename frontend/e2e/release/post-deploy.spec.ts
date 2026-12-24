@@ -73,6 +73,7 @@ test.describe("key pages", () => {
 
 test.describe("published pages", () => {
   test("no published page drops a piece that fails the piece contract", async () => {
+    test.skip(process.env.E2E_PRODUCTION_DATA !== "1", "A pull request cannot change what production stores, so this reads production only after a deploy, nightly and by hand (E2E_PRODUCTION_DATA=1).");
     const { body, problems } = bodyOf(await getJson(`${apiOrigin()}${DROPPED_PATH}`), "the dropped pieces read");
     settle(PIECES_CHECK, "the pieces published pages show", body ? [...problems, ...droppedProblems(body)] : problems);
   });

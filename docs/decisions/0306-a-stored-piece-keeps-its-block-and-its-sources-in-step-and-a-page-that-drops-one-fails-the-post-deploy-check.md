@@ -62,7 +62,8 @@ content, `SOURCES`) and `docs/contracts/nightly-upkeep.md` (Routes, `GET /api/si
    and `.github/scripts/dropped_pieces_summary.sh` copies it into the run summary after the release
    step and after the step that finishes the pages. A clean run says how many pieces were checked.
 6. **The post-deploy check fails.** `GET /api/site/dropped-pieces` serves the same list under the
-   public reading limits. The post-deploy spec reads it after each deploy and every night, and fails
+   public reading limits. The post-deploy spec reads it after each deploy, every night and when run by
+   hand (not for a pull request, which reads production but cannot change what it stores), and fails
    naming each page, section and piece until the list is empty. There is no allowance: a dropped
    piece is a fault to repair, by the merge repair, a dossier import or a rebuild.
 

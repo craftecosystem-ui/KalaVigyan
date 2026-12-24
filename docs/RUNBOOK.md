@@ -926,7 +926,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   Deploy web app?), in full daily at 03:17
   UTC, and by hand: `gh workflow run post-deploy.yml -R craftecosystem-ui/KalaVigyan -f
   commit=<sha>`. It reads 20 key pages, the public MCP tools and `GET /api/site/dropped-pieces` (it
-  fails naming each published page that drops a piece, decision 0306), and keeps two issues: `Production is
+  fails naming each published page that drops a piece, decision 0306; `E2E_PRODUCTION_DATA` keeps it off pull requests), and keeps two issues: `Production is
   not serving main` and `Production pages or MCP tools are failing`, each closed when its check
   passes. Once production serves the deployed commit it starts **MCP client** and **Monograph parity** on
   main. After Deploy backend only (`E2E_SIGN_IN_PROBE`), it also starts one Expert answer with the
