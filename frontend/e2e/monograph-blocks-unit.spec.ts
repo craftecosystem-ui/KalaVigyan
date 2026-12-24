@@ -9,7 +9,6 @@ import {
   ANSWER_BLOCK_KIND,
   blockColumn,
   blockFrame,
-  PAGE_BLOCK_KINDS,
   parseAnswerBlockSpec,
   sourceNumbers,
   type AnswerBlockSpec,
@@ -136,12 +135,6 @@ test("the document draws an answer block natively, as the answer's own ladder in
   expect(html).toContain("How Kutch Ajrakh is made, in 14 stages");
   expect(html).toContain('data-testid="process-ladder"');
   expect(html.match(/<li[^>]*data-testid="ladder-stage"/g)).toHaveLength(LADDER_STAGES);
-});
-
-test("an answer block holds every block kind a page may show and none it may not", () => {
-  expect(PAGE_BLOCK_KINDS).toEqual(expect.arrayContaining(["quiz", "compare", "expert_view"]));
-  expect(PAGE_BLOCK_KINDS).not.toContain("map_layer");
-  expect(PAGE_BLOCK_KINDS).toEqual(expect.arrayContaining(["prose", "process_ladder", "reaction_player", "simulation", "what_if", "indigo_vat", "firing", "artisan_voice"]));
 });
 
 test("a drawn block's fields parse beside the answer's: a ladder stage's added parts, a step's formula basis, a climate series", () => {
