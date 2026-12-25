@@ -11,7 +11,7 @@ NIGHT = datetime(2026, 11, 20, 0, 30, tzinfo=UTC)
 SNAPSHOT_STAMP = "20261120003000"
 
 
-def fetched_page(url: str, text: str, *, truncated: bool = False) -> FetchedPage:
+def fetched_page(url: str, text: str, *, truncated: bool = False, title: str | None = None) -> FetchedPage:
     body = text.encode("utf-8")
     return FetchedPage.model_validate(
         {
@@ -24,7 +24,7 @@ def fetched_page(url: str, text: str, *, truncated: bool = False) -> FetchedPage
             "fetchedAt": NIGHT,
             "text": text,
             "truncated": truncated,
-            "metadata": {},
+            "metadata": {} if title is None else {"title": title},
         }
     )
 
