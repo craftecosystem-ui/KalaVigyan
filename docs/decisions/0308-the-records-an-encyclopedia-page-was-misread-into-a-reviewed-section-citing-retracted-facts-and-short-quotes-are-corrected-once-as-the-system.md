@@ -105,8 +105,8 @@ field).
 - The Sanganeri and Blue Pottery files already carry `Alizarin - Wikipedia` and
   `Tragacanth - Wikipedia`, and the CHEMISTRY section at version 3 without the C174 sentence, so the
   files and the database agree once the step has run.
-- A quote widened by the step may carry what its reading holds: a PDF's line number, an OCR misspelling
-  or a TEI file's markup. Its locator is kept.
+- A quote widened by the step may carry what its reading holds, such as an OCR misspelling, a table's
+  cells, a transcript's speaker label or a TEI file's markup. Its locator is kept.
 - A table-row title is now misread, so the nightly upkeep re-titles one from the page as soon as the
   release ships, which the step then reads as `ALREADY`.
 - The Wikipedia years (a page's last edit) stay, since `SourceFix` cannot clear a year.

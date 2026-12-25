@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "decision": "0308",
-  "reason": "Decision 0308: the reader took this record's title from a table row or a sentence of its page, or its authors from the page's authority box or byline buttons; the title and authors the corrected reader reads replace them.",
+  "reason": "Decision 0308: the reader took this record's title from a table row or a sentence of its page, or its authors from the page's authority box or a byline's button; the page's own title and the people its byline credits replace them.",
   "records": [
     {
       "key": "record A gigantic restoration effort in Konark",

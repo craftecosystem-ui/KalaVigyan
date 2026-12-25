@@ -162,10 +162,13 @@ A refusal stops the run (a SUPPORT check that holds does not); every gate that r
    D sources is refused, except an ECONOMICS fact stating a price (the curation rule). A source
    any record of whose work is stored as RESTRICTED is refused. A source whose title is a file name, a file's path (a
    backslash, or a drive letter and colon first), a layout or document file's name (ending `.pmd`,
-   `.doc`, `.docx`, `.indd` or `.pdf`), still carries a tag, an entity or a footnote mark, or has
-   fewer than three words of letters takes the proposal's title, else, for a PDF, the title its
-   first page states, else the document's first such heading, its footnote marks dropped
-   (`research/source_titles.usable_title`, `candidate_sources.read_title`; decision 0264); one with
+   `.doc`, `.docx`, `.indd` or `.pdf`), still carries a tag, an entity or a footnote mark, is a
+   table row (`| … |`), or has fewer than three words of letters (an encyclopedia article's page
+   title `<article> - Wikipedia` counts whatever its length, decision 0308) takes the proposal's
+   title, else, for a PDF, the title its first page states, else, for a PDF or a text file, the
+   document's first such heading, its footnote marks dropped; an HTML page's title is only its own,
+   never a line of its body, whose first lines are often an infobox's rows
+   (`research/source_titles.usable_title`, `candidate_sources.read_title`; decisions 0264, 0308); one with
    none of them is refused, asking for the work's title, and a stored source with such a title
    takes the next proposal's usable title. A stored title that is a file's path or name, or
    carries markup or a footnote mark, is also re-titled by the nightly quote re-check
