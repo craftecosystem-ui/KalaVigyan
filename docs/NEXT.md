@@ -180,6 +180,32 @@ and released together, each batch verified on production.
   rows stored before decision 0188.
 - **Never flip `field_voices.artisan_images`** before a person has reviewed the held list. It may
   contain Aadhaar cards.
+- **Left after decision 0308** (released at `f7c25933` on 2026-12-25; its corrections ran on
+  production the same day):
+  - **GIA "Turquoise Description"** (source `6376d66d`) keeps a body sentence for its title. The
+    page's own title is two words, which the three-word title rule refuses, and a longer title would
+    be invented. A person decides: keep it, take the two words, or change the rule.
+  - **Frontline "AI Summary" bylines.** The reader still reads the byline's "AI Summary" button into
+    a Frontline page's authors. The two stored records are corrected, but the next Frontline
+    contribution is read the same way. Dropping every button-like element would change the text
+    quotes are checked against, so the fix must target the byline.
+  - **Wikipedia years.** A Wikipedia record keeps the page's last-edit year as its year, because
+    `SourceFix` cannot clear a year.
+  - **Six fact wordings a critic flagged**, all contributed and approved, change only through the
+    Review page with a quote that carries the words:
+    - `914d9cbd`: "2007", "twelve", "Ames" and "Sanganer market" are in the paper but in none of
+      its quotes;
+    - `7c5779d0`: "pond" rests on a passage no quote holds;
+    - `f9ece54a`: "naqqashi" corrects the source's OCR error "n-qqashi";
+    - `190e8751`: "single-crystal" is in no quote;
+    - `20dfbac2`: linking the name to its translation is an inference;
+    - `de193ae0`: the quoted EPCH text reuses Wikipedia's.
+  - **Answer citations.** The re-export re-copied C136 and C137's S07 quotes, so the Sanganeri
+    import replaced their rows. Four stored answer citations of 2026-11-25 lost their link to the
+    row. They keep the quote they show.
+  - **The next batch** removes `app.scripts.apply_release_corrections`,
+    `backend/app/data/release_corrections.json` with its models and services, and the
+    `RELEASE_CORRECTION` system actor in one change. Decision 0308 then records when the step ran.
 
 ## Owner decisions (2026-11-19)
 
