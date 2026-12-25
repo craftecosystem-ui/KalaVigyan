@@ -245,7 +245,7 @@ async def test_a_misread_title_heals_from_its_page_or_its_own_words_and_a_short_
         await cited(session, n, ["the fruit of Terminalia chebula"], url=f"{SITE}/titled-{n}")
         await session.execute(update(Source).where(Source.id == source_id(n)).values(title=title))
     pages = {
-        f"{SITE}/titled-{n}": fetched_page(f"{SITE}/titled-{n}", f"Harde in the dyer's vat\n{TEXT}")
+        f"{SITE}/titled-{n}": fetched_page(f"{SITE}/titled-{n}", TEXT, title="Harde in the dyer's vat")
         for n in titles
     }
     await recheck_quotes(session, ScriptedFetcher(pages), now=NOW, limit=100_000)

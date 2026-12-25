@@ -102,7 +102,8 @@ def recorded(monkeypatch: pytest.MonkeyPatch) -> Recorded:
 
 
 async def test_each_source_records_its_fetch_outcome_and_its_quotes(recorded: Recorded) -> None:
-    fetcher = ScriptedFetcher({PAGE_URL: fetched_page(PAGE_URL, PAGE), GONE_URL: gone(GONE_URL)})
+    titled = fetched_page(PAGE_URL, PAGE, title="Mordants of the Ajrakh printers")
+    fetcher = ScriptedFetcher({PAGE_URL: titled, GONE_URL: gone(GONE_URL)})
     report = await recheck_quotes(recorded, fetcher, now=NIGHT)  # type: ignore[arg-type]
     assert recorded.limits == [QUOTE_SOURCES_PER_NIGHT] == [50]
     assert recorded.fetches == [
