@@ -21,7 +21,7 @@ flowchart LR
   class E accent
 ```
 
-Last reviewed: 2026-11-22.
+Last reviewed: 2026-11-22; its numbers and the entries decisions 0259 to 0262 changed, on 2026-12-26.
 
 ## Infrastructure
 
@@ -33,7 +33,8 @@ Last reviewed: 2026-11-22.
   its own closed models and may answer that page with an error when a later release added a field.
   A kept version (decisions 0210 and 0219) is never rebuilt, and one read in another language is
   validated by the same models, so after a rollback a version the newer release kept may answer
-  that error in that language for as long as it is kept (at most 168 versions of the page later).
+  that error in that language for as long as it is kept, which since decision 0259 is
+  without a limit.
 - **Why left:** the readers of a stored body (`page_translation_serving`,
   `monograph_document.stored_document`, `page_english`) validate strictly, and a lenient read
   protects only releases that ship it; the review lane that found this owned the deploy only.
@@ -51,7 +52,7 @@ Last reviewed: 2026-11-22.
 - **Why left:** TLS ends at CloudFront; there is no custom domain or origin certificate yet, and
   the pattern matches the portals so they can be changed together. Deferred by the owner on
   2026-11-22 ("we will take care of it later on") as D43 of the cross-portal list of decisions
-  deferred to launch (`C:/dev/IIT/docs/DEFERRED_FOR_LAUNCH.md`).
+  deferred to launch.
 - **Clears it:** an origin certificate (custom domain with certbot, already installed and
   unused on the box) and `https-only` origin protocol, done for all three portals in one change,
   with a certificate-expiry check in each post-deploy run.
@@ -69,25 +70,23 @@ Last reviewed: 2026-11-22.
     recorded work with the documented field added, since the recording carries none.
   - The configured `ELSEVIER_API_KEY` may search Scopus but not read abstracts or full text
     without an institution token, so `elsevier` fetch is `not_found` for every record.
-  - OpenAlex without `OPENALEX_API_KEY` allows $0.10 a day per address, about 100 searches; after
-    that it answers 429 until midnight UTC and the shared hold pauses every process.
   - The planner reads a closed DOI from its publisher (`LiveSources.publisher`, decision 0167), but
     no publisher is built until `ELSEVIER_INSTTOKEN` or `SPRINGER_NATURE_API_KEY` is set.
   - Wiley TDM is not read: it serves PDF only, behind a redirect, with its token, and the fetcher
     sends no keys.
-- **Why left:** no `OPENALEX_API_KEY`, `SEMANTIC_SCHOLAR_API_KEY` or `SPRINGER_NATURE_API_KEY` and
+- **Why left:** no `SEMANTIC_SCHOLAR_API_KEY` or `SPRINGER_NATURE_API_KEY` and
   no Elsevier institution token exist yet (the owner's to obtain); Wiley's PDF needs the fetcher to
   carry one host's token.
-- **Clears it:** the owner sets the three keys (Springer Nature's with text-mining terms) and
+- **Clears it:** the owner sets the two keys (Springer Nature's with text-mining terms) and
   `ELSEVIER_INSTTOKEN`, each tested from the settings screen, and the fixtures are recorded then
   (CORE's with `journals`); read Wiley's PDF once the fetcher can carry one host's token.
 
 ## Checks not automated yet
 
 - **Nesting depth** (budget 3) is not measured by the hygiene check.
-- **Frontend size budget** (about 150 lines per component file): 33 `.tsx` files are over it on
-  2026-11-16, the largest `components/ui/SearchableSelect.tsx` (1243),
-  `app/(protected)/admin/access/page.tsx` (813), `components/forms/DateTimeField.tsx` (743).
+- **Frontend size budget** (about 150 lines per component file): 32 `.tsx` files are over it on
+  2026-12-26, the largest `components/ui/SearchableSelect.tsx` (1244),
+  `components/forms/DateTimeField.tsx` (738), `components/admin/RosterFilterBar.tsx` (375).
   Many are ports from the designer portal.
 - **Frontend import boundaries** are not linted.
 - **Geo ETL tests** (`etl/geo/tests`) run, with ruff, only at the start of a Geo ETL dispatch
@@ -101,8 +100,8 @@ Last reviewed: 2026-11-22.
   quotes for the composer is not built, and the links inside a fetched page are not followed.
   (2) Facet coverage counts claims that share a word with the target; it does not judge whether they
   answer it. (3) Every query runs on every source of its tier, including Commons and PubChem for
-  questions they cannot serve (each answers quickly with no hits). Expert research follows cited DOIs
-  and, since decision 0181, OpenAlex reference lists.
+  questions they cannot serve (each answers quickly with no hits). Every depth follows cited DOIs and
+  OpenAlex reference lists (decisions 0181 and 0260).
 - **Why left:** the reader is a model call per document read, and the owner's rule of 2026-11-23
   keeps each answer's model calls and input tokens at today's while answers are measured (decision
   0165); a better coverage judgement and the routing need the known-answer checks to calibrate
@@ -312,12 +311,13 @@ Last reviewed: 2026-11-22.
 
 ## Understanding and depth (decision 0031)
 
-### Comparison questions research the lead craft only
+### A compared craft has no research share of its own
 
 - **What:** since decision 0064 a comparison sets up to three crafts beside the lead one and each
-  section shows a `compare` block, but live research and composition still run for the lead craft;
-  the compared crafts' cells come from what is already stored about them.
-- **Why left:** researching every compared craft multiplies the answer's spend; the curation run
+  section shows a `compare` block. Since decision 0260 every compared craft gets its own query for
+  every facet, after the lead craft's first queries, but all of them come out of the depth's one
+  budget.
+- **Why left:** a share for every compared craft multiplies the answer's spend; the curation run
   fills the stored claims each craft's cells read.
 - **Clears it:** a per-craft research share inside the answer's budget for compared crafts with
   few stored claims in the section's field.
@@ -444,7 +444,7 @@ Last reviewed: 2026-11-22.
 
 ### A redraft can run past the builder's wait
 
-- **What:** the generated explainer drafts within `SIMULATION_BUDGET_SECONDS` (60 s) and redrafts
+- **What:** the generated explainer drafts within `SIMULATION_BUDGET_SECONDS` (150 s) and redrafts
   only when the time left is at least what the first draft took (decision 0142), so the registry's
   wait no longer cuts a redraft, but a slow route can still leave a section without its explainer:
   the builder then records `OUT_OF_TIME` or `NO_TIME_TO_REDRAFT` under `Answer.plan.builds`.

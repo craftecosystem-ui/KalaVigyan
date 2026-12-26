@@ -11,7 +11,11 @@ recorded below or in decisions 0102 and 0103 for review.
 | How to deploy, switch on and roll back | [RUNBOOK.md](RUNBOOK.md) |
 | The owner's standing direction | [PLAN.md](PLAN.md), section 0 |
 
-The current handoff is the quality round of 2026-11-24 to 2026-11-25: the owner judged the pages
+The newest work is in the README's [Status](../README.md#-status) and in
+[decisions 0256 to 0308](decisions/README.md); the sections below are the record of the rounds up to
+28 November 2026, and where a later decision differs, the decision holds.
+
+The handoff of that time is the quality round of 2026-11-24 to 2026-11-25: the owner judged the pages
 built over MCP below the Kutch Ajrakh bar and had every lane that closes the gap built in parallel;
 the lanes before the last four were released one at a time, then in batches (the owner,
 2026-11-25: "Ship all at once only"). Ready lanes are merged into one release branch, checked once
@@ -19,12 +23,21 @@ and released together, each batch verified on production.
 
 ## Live now
 
-- **The owner's direction of 2026-11-28: every craft page is custom-built to the Kutch Ajrakh bar.** The owner rejected the Sanganeri page composed over MCP. Pages are now built by hand, as Ajrakh was, by an unattended nightly run or any contributor's Claude Code. The procedure is the skill `.claude/skills/kalavigyan-craft-monograph`, with the shared memory `.claude/craft-memory/`:
+- **On 26 December 2026** the site and the API serve the same commit, `f7c25933`
+  (`/api/version`, `/health`), with migration head `0132_one_record_per_source`:
+  - Pages across crafts are open to every reader at `/explore` (decisions 0296 to 0302).
+  - Eleven crafts have a page built by hand in `frontend/public/monographs/` (decision 0257).
+  - Every role proposes knowledge (decision 0259); a fact passes five gates, SUPPORT among them
+    (decision 0278).
+  - A source is held once, at one grade (decisions 0284 to 0286), and a quote is failed only by a
+    reading that can judge it (decision 0304).
+
+- **The owner's direction of 2026-11-28: every craft page is custom-built to the Kutch Ajrakh bar.** The owner rejected the Sanganeri page composed over MCP. Pages are now built by hand, as Ajrakh was, by an unattended nightly run or any contributor. The procedure is the skill `.claude/skills/kalavigyan-craft-monograph`, with the shared memory `.claude/craft-memory/`:
   - **Claim:** one craft per `craft/<Slug>` branch.
   - **Phases:** storyboard, research through the gates, a page with a bespoke figure per fact, and a self-review against Ajrakh and the best live page with `review.mjs` and an independent reviewer agent.
   - **Going live:** the `Craft merge` workflow merges a passing craft pull request, and the site serves any `frontend/public/monographs/<slug>/index.html` by itself (decision 0257). No person reviews.
-  - **Sanganeri:** its storyboard (89 figures) is in the memory, and research comes next.
-  - **The audit:** an audit of the decisions made without the owner is at `.lead/data/audit/decisions-without-owner.md`: 109 restrictions in force, 53 to reverse and 36 for the owner.
+  - **Sanganeri:** its page is live, as are ten more.
+  - **The audit:** an audit of the decisions made without the owner found 109 restrictions in force; decisions 0259 to 0262 reversed those it recommended.
 
 - **KalaVigyan `main` with the UX round** (2026-11-26 to 2026-11-27, decisions 0225 to 0255,
   PROGRESS.md, UX round): the page release `7f841c1c` (0227 to 0234, migration head
@@ -145,7 +158,7 @@ and released together, each batch verified on production.
 - **Switches set in the sessions of 2026-11-19 to 2026-11-21:**
   - Parameter Store:
     - `ALERT_DIGEST_ENABLED=true` (SES has production access, and the domain is verified with DKIM);
-    - `ARTISAN_CONVERSATION_ENABLED=true` with `ELEVENLABS_ARTISAN_AGENT_ID=agent_0901m7rcnsz5f379ejhxyd47bbqv`
+    - `ARTISAN_CONVERSATION_ENABLED=true` with `ELEVENLABS_ARTISAN_AGENT_ID` set
       (key permissions checked from the box: all four answer 200; the agent id is also a GitHub secret);
     - `FIELD_VOICES_ENABLED=true` and `FIELD_VOICES_IMAGE_HOSTS`;
     - `MCP_SERVER_ENABLED=true`.
@@ -263,7 +276,7 @@ film). Bringing the other crafts and 9 categories to the Ajrakh level is track 1
   stop. Use Sonnet or low effort for mechanical work. At most five agents per round, on files that do not
   conflict (owner, 2026-11-20), each in its own worktree. Never message a running agent. Ask before any heavy spend, with an estimate.
 - **Ship approved work as built.** Do not plan rebuilds of approved pages.
-- **Commits.** Author and committer are `ankits1802 <ankits1802@gmail.com>`. Never a
+- **Commits.** Author and committer are the owner's GitHub account. Never a
   Co-Authored-By line. Use `GH_TOKEN=$(gh auth token --user ankits1802)` for each gh command.
 - **No code comments** anywhere; `tools/hygiene_check.py` enforces it.
 - **This machine is for development only** (owner, 2026-11-20): no tests, type-checks, builds,

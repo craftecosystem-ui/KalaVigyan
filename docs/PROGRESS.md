@@ -9,9 +9,10 @@ section 17. Everyone building KalaVigyan reads it; a new session starts at [NEXT
 | What is live and how a session starts | [NEXT.md](NEXT.md) |
 | Why each piece was built as it was | [decisions/README.md](decisions/README.md) |
 | What was left below standard | [TECH_DEBT.md](TECH_DEBT.md) |
-| The rounds at a glance | [README.md](../README.md#status) |
+| The rounds at a glance | [README.md](../README.md#-status) |
 
-Last updated: 2026-11-27.
+Last updated: 2026-11-27; the work since then is in the README's [Status](../README.md#-status) and in
+[decisions 0256 to 0308](decisions/README.md).
 
 ## Done
 
@@ -26,7 +27,8 @@ Last updated: 2026-11-27.
   ETL (`etl/geo`: per-district soil, climate, land cover, forest, elevation, water, geology from
   open datasets).
 - **Infrastructure.** EC2 box, CloudFront, private S3 bucket, Supabase project with RLS lockdown,
-  blue/green deploy from `cxacraftecosystem-ui/KalaVigyan` `main` only (`docs/RUNBOOK.md`).
+  blue/green deploy from `cxacraftecosystem-ui/KalaVigyan` `main` only (`docs/RUNBOOK.md`; `craftecosystem-ui/KalaVigyan`
+  since decision 0282).
 - **Practices.** The engineering, backend and frontend practice skills bind the repository, with
   KalaVigyan bindings; architecture, catalogue, decision log and debt register written; the
   hygiene check (import direction, encoding, no Python comments, ratcheted budgets) runs in
@@ -1459,22 +1461,11 @@ narrows or removes its line.
   re-render the box `.env` (`docs/RUNBOOK.md`, Alert digest). Until then the Monday **Alert
   digest** run sends nothing. In-app notes need nothing.
 
-- Professor and Admin E2E accounts: apply the box role's `/kalavigyan/e2e/*` read, run
-  `infra/scripts/seed_e2e_accounts.py`, and after the next backend deploy dispatch **E2E accounts**
-  (`docs/RUNBOOK.md`, Professor and Admin E2E accounts). Until then E2E production skips the
-  `/lessons` and `/admin` screens, and a `questions=true` run fails its lesson pack proof.
-
-- Free OpenAlex, Semantic Scholar and Springer Nature API keys (Settings, API keys); without
-  them OpenAlex shares a small daily allowance per IP, Semantic Scholar's shared pool answers
-  429 often, and Springer Nature stays off. An Elsevier institution token lets Elsevier return
+- Free Semantic Scholar and Springer Nature API keys (Settings, API keys); without them Semantic
+  Scholar's shared pool answers 429 often, and Springer Nature stays off. An Elsevier institution token lets Elsevier return
   abstracts.
 
-- Media (lane 0018): re-run `infra/scripts/seed_secrets.py` once so it generates
-  `MEDIA_BUNDLE_HMAC_KEY` (with the voice keys below); media stays hidden until it exists.
-
-- Voice (lane 0017): re-run `infra/scripts/seed_secrets.py` once so it generates
-  `VOICE_LLM_BEARER`, `VOICE_SESSION_HMAC_KEY` and `TRANSCRIPT_ENCRYPTION_KEY`; voice stays hidden
-  until `TRANSCRIPT_ENCRYPTION_KEY` and `ELEVENLABS_API_KEY` exist. For `AGENT`: run
+- Voice (lane 0017): the keys exist. For `AGENT`: run
   `python -m app.scripts.provision_voice_agent` on the box, store the printed agent id as
   `ELEVENLABS_AGENT_ID`, run the spike, and set `AppSetting` `voice.transport` to `AGENT` only if
   the custom-LLM request proves to carry the conversation id (`docs/contracts/voice.md`); it stays
