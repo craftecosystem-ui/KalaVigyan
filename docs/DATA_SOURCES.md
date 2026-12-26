@@ -152,7 +152,7 @@ running the query again, never edited by hand.
 its private sections, read from `https://publicsuffix.org/list/public_suffix_list.dat` on 2026-11-23 (its header's
 `VERSION: 2026-11-21_04-33-45_UTC`, `COMMIT: 87a2c1b8de5886a133ff4da21b2aa6fec88d8739`). Nothing in it is shown to a
 reader: `research/public_suffixes.registrable_name` reads it to decide whether a web picture and its page share a
-registrable name (`research/images.site_of`, `same_site`), and which site a picture comes from. It is under the
+registrable name (`research/images.site_of`), and which site a picture comes from. It is under the
 Mozilla Public License 2.0, whose notice the file's header carries; it is vendored unchanged and replaced whole by
 a newer copy, never edited by hand.
 
@@ -177,7 +177,7 @@ work by DOI or the service's record URL; what is kept of what it reads is below 
 
 | Adapter | Service | Terms that bind us |
 |---|---|---|
-| `openalex` | OpenAlex works API: search, a work's abstract, in Expert research a read work's reference list (`cited_by`, decision 0181), and the work listed at a cited address or of a cited title and year, to grade a source with no DOI (decision 0267) | Metadata CC0; daily allowance per key or per IP |
+| `openalex` | OpenAlex works API: search, a work's abstract, a read work's reference list (`cited_by`, decisions 0181 and 0260), and the work listed at a cited address or of a cited title and year, to grade a source with no DOI (decision 0267) | Metadata CC0; daily allowance per key or per IP |
 | `crossref` | Crossref REST API, polite pool (`mailto`): search, a DOI's record, and the work of a cited title and year, to grade a source with no DOI (decision 0267) | Metadata free to reuse; abstracts remain the publishers' |
 | `semantic_scholar` | Semantic Scholar Academic Graph | API licence; publishers may elide abstracts |
 | `core` | CORE API v3 | Key required; full texts keep their own licences |

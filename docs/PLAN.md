@@ -12,7 +12,7 @@ reads section 0 first; what exists today is [ARCHITECTURE.md](ARCHITECTURE.md).
 | Every decision taken since | [decisions/README.md](decisions/README.md) |
 | Where the build stands | [PROGRESS.md](PROGRESS.md) |
 
-Repo: `C:/dev/IIT/science-behind-craft`. When this plan was written it held only `.claude/skills/{field-repo-frontend,gsap,motion,naming,security-audit}` and this file. Paths are absolute unless stated. Vendor facts were collected on 2026-11-15 from official docs through fetch summaries. Items marked **(unverified)** must be confirmed live before they go into code constants or budgets.
+When this plan was written the repository held only `.claude/skills/{field-repo-frontend,gsap,motion,naming,security-audit}` and this file. A path that starts with another repository's name is in that repository. Vendor facts were collected on 2026-11-15 from official docs through fetch summaries. Items marked **(unverified)** must be confirmed live before they go into code constants or budgets.
 
 ---
 
@@ -31,7 +31,7 @@ Repo: `C:/dev/IIT/science-behind-craft`. When this plan was written it held only
 
 ## 1. Product and users
 
-KalaVigyan is a web research platform on Indian crafts and the science behind them. It is the operational form of the DCH *Science Behind Craft* programme named in `C:/dev/IIT/inferential-system/README.md:4`. Web only; no Android client.
+KalaVigyan is a web research platform on Indian crafts and the science behind them. It is the operational form of the DCH *Science Behind Craft* programme named in `inferential-system/README.md:4`. Web only; no Android client.
 
 For a question typed or spoken, the platform:
 
@@ -67,19 +67,19 @@ A derived artefact (a balanced equation, a unit conversion) inherits the minimum
 
 | Asset | Path | How |
 |---|---|---|
-| Craft master list (455 crafts, 9 categories, 36 sub-categories) | `C:/dev/IIT/designer-portal/backend/app/data/craft_master_list.json` (byte-identical in documentation-portal); docs copy `C:/dev/IIT/docs/crafts/IIT_Crafts_2026-10-20_Master-List.json` | Vendor into `backend/app/data/`. sha1 in `shared/craft-master.sha1`. `slug` is the craft key. Live sync in §5.1. |
+| Craft master list (455 crafts, 9 categories, 36 sub-categories) | `designer-portal/backend/app/data/craft_master_list.json` (byte-identical in documentation-portal); docs copy `docs/crafts/IIT_Crafts_2026-10-20_Master-List.json` | Vendor into `backend/app/data/`. sha1 in `shared/craft-master.sha1`. `slug` is the craft key. Live sync in §5.1. |
 | Master-list loader | `designer-portal/backend/app/services/craft_master.py:111` (load_master), `:170` (normalise), `:193` (craft_aliases), `:272` (build_catalogue) | Port to `app/services/craft_master.py`; same upsert-by-slug. |
 | Craft tables | `designer-portal/backend/prisma/schema.prisma:886-1017` (CraftStatus, CraftCategory, CraftSubCategory, Craft, CraftCode, CraftSpelling) | Same table and column names (§4 naming rule). |
 | Alias seeds | `designer-portal/backend/app/data/cross_portal_codes.json` (50 codes, 174 spellings), `craft_master_aliases.json`, `craft_vocabulary.txt` (77 lines) | Seed `CraftCode`, `CraftSpelling`, `CraftAlias`. |
-| India outline (Survey of India depiction, checked) | `C:/dev/IIT/cxa-cms/components/map/indiaGeometry.ts:1-34` (provenance), `designer-portal/frontend/components/map/indiaGeometry.ts:1-237` | Copy the DR version (no header comment). Keep the caption. Licence row in §8. |
-| National pin map | `C:/dev/IIT/cxa-cms/components/map/{IndiaMap.tsx,IndiaMapStage.tsx,MapHoverCard.tsx,MapPlaceList.tsx,layout.ts,projection.ts}` | Base craft map: one pin per `CraftLocation`, hover card, accessible list. |
+| India outline (Survey of India depiction, checked) | `cxa-cms/components/map/indiaGeometry.ts:1-34` (provenance), `designer-portal/frontend/components/map/indiaGeometry.ts:1-237` | Copy the DR version (no header comment). Keep the caption. Licence row in §8. |
+| National pin map | `cxa-cms/components/map/{IndiaMap.tsx,IndiaMapStage.tsx,MapHoverCard.tsx,MapPlaceList.tsx,layout.ts,projection.ts}` | Base craft map: one pin per `CraftLocation`, hover card, accessible list. |
 | State/district borders and shapes | `designer-portal/frontend/components/map/{borderGeometry.ts,shapeGeometry.ts}`, `designer-portal/frontend/public/boundaries/*` | Drill-down and district choropleths. |
 | Boundary build and checks | `designer-portal/scripts/build_boundaries.py:108-110,612-667`; tests `designer-portal/backend/tests/test_boundary_assets.py`, `test_coverage_shapes.py` | Copy into `etl/boundaries/`. Re-point `DISTRICTS_URL` to SoI 1:1M once obtained. |
 | LGD register and place resolution | `designer-portal/backend/app/data/lgd_register.json`, `boundaries/district-centroids.json`; `services/lgd.py`, `services/place_atlas.py:308,374` | Key districts by LGD; resolve place text for `CraftLocation`. |
-| cxa-cms coordinates | `C:/dev/IIT/cxa-cms/prisma/corpus/crafts.ts` (42 crafts, ~60 regions with lat/lon) | **Not joinable today**: cxa-cms has no craft-code field and its slugs are kebab-case. A researcher authors `shared/cxa-to-master.json` (cxa slug → master `slug`) and a professor accepts it; only mapped rows import. Unmapped rows are never imported. |
-| Claim-level evidence corpus | `C:/dev/IIT/immersive-episteme/content/traditions/{ajrakh,bagh,bagru,dabu,machilipatnam-kalamkari,sanganeri}/tradition.json`, `content/shared/craft-science.json`, `content/FORMAT.md`, `content/review/source-manifest.tsv` | Import concepts, claims, sources, quotes as provisional with quote check PASS. Schema pattern `immersive-episteme/db/schema/knowledge.ts:147-330`. |
-| Draft science graphs | `C:/dev/IIT/inferential-system/data/seed/{block-printing,terracotta,wood-carving}.json` | Family-level nodes and edges attached to sub-categories; hypothesis, or provisional where an evidence item carries a quote. |
-| Wood chains and sources | `C:/dev/IIT/Research/data/paper1/chains/*.json`, `paper1/sources/wood_handbook_pages.jsonl`, `textile_sources.json` | Corpus chunks plus hypothesis claims (P5 wood crafts). Wood Handbook is a US Government work. |
+| cxa-cms coordinates | `cxa-cms/prisma/corpus/crafts.ts` (42 crafts, ~60 regions with lat/lon) | **Not joinable today**: cxa-cms has no craft-code field and its slugs are kebab-case. A researcher authors `shared/cxa-to-master.json` (cxa slug → master `slug`) and a professor accepts it; only mapped rows import. Unmapped rows are never imported. |
+| Claim-level evidence corpus | `immersive-episteme/content/traditions/{ajrakh,bagh,bagru,dabu,machilipatnam-kalamkari,sanganeri}/tradition.json`, `content/shared/craft-science.json`, `content/FORMAT.md`, `content/review/source-manifest.tsv` | Import concepts, claims, sources, quotes as provisional with quote check PASS. Schema pattern `immersive-episteme/db/schema/knowledge.ts:147-330`. |
+| Draft science graphs | `inferential-system/data/seed/{block-printing,terracotta,wood-carving}.json` | Family-level nodes and edges attached to sub-categories; hypothesis, or provisional where an evidence item carries a quote. |
+| Wood chains and sources | `Research/data/paper1/chains/*.json`, `paper1/sources/wood_handbook_pages.jsonl`, `textile_sources.json` | Corpus chunks plus hypothesis claims (P5 wood crafts). Wood Handbook is a US Government work. |
 | Hybrid retrieval | `inferential-system/backend/app/retrieval/hybrid.py:1-60` (FTS + pgvector + PPR, RRF k=60), `retrieval/embeddings.py:1-121` | Port into `app/retrieval/`. |
 | Review audit pattern | `inferential-system/backend/app/models.py:133-157,411` (Evidence, ValidationEvent), `api/knowledge.py:56-60` | `ReviewEvent` and the guard refusing an unfit promotion. |
 | Provider adapters | `inferential-system/backend/app/providers/{base.py:23-76,registry.py:15-81,presets.py:4-61,anthropic_p.py,gemini_p.py,openai_p.py,usage.py,retry_after.py}`, `app/secrets.py:1-67` | Vendor into `app/providers/` (Anthropic, OpenAI, Gemini, DeepSeek via `presets.py:13`). `hf_local.py` stays out. |
@@ -90,15 +90,15 @@ A derived artefact (a balanced equation, a unit conversion) inherits the minimum
 | Role ranks | `designer-portal/backend/app/core/deps.py:31-260` | MASTER_ADMIN 60, PROFESSOR 40, RESEARCHER 30, STUDENT 15 (new). |
 | Mail settings | `designer-portal/backend/app/core/config.py:96-104` (MAIL_FROM_ADDRESS, MAIL_FROM_NAME, MAIL_REPLY_TO, MAIL_SES_REGION, MAIL_SES_CONFIGURATION_SET) | Same key names so copied auth mail code works. |
 | Query-embedding helper | `designer-portal/backend/app/services/search_embeddings.py:1-40` | LRU cache plus 1.5 s timeout; model gemini-embedding-2 at 1536. |
-| S3 media | `designer-portal/backend/app/services/s3.py:28-250` (DR's three-valued `object_exists`, per `C:/dev/IIT/docs/convergence/DRIFT_0016_2026-11-08.md`), `infra/fix-media-bucket-cors.sh` | Private bucket, presigned GET only. |
+| S3 media | `designer-portal/backend/app/services/s3.py:28-250` (DR's three-valued `object_exists`, per `docs/convergence/DRIFT_0016_2026-11-08.md`), `infra/fix-media-bucket-cors.sh` | Private bucket, presigned GET only. |
 | Gemini HTTP pattern | `designer-portal/backend/app/services/ai_providers.py:307-340` | Model fallback plus ModelDeclined guard; extend for the Interactions API. |
-| Voice orb | `C:/dev/IIT/cxa-cms/components/ui/voice-powered-orb.tsx`, `components/site/ReadAloud.tsx` | Voice panel visual. |
+| Voice orb | `cxa-cms/components/ui/voice-powered-orb.tsx`, `components/site/ReadAloud.tsx` | Voice panel visual. |
 | Hosting and deploy | `designer-portal/backend/DEPLOY_AWS.md:1-40`, `backend/deploy/blue_green.sh`, `infra/terraform/*`, `.github/workflows/{checks.yml,deploy-backend.yml,deploy-frontend.yml,codeql.yml,monitor.yml,keep-supabase-active.yml,backup-db.yml}`, `docs/DEPLOYMENT_VERCEL.md` | Trimmed copies: no Android, questionnaire or parity jobs. |
 | Supabase pooler | `designer-portal/backend/app/core/db.py` (build_runtime_database_url), `docs/ENVIRONMENT.md:168-214` | Session pooler :5432 (§3.3 for limits). |
 | Cross-portal peer | `designer-portal/backend/app/api/routes/cross_portal.py:314-588`, `services/cross_portal_client.py` | Craft catalogue sync (§5.1). |
 | Frontend system | `science-behind-craft/.claude/skills/kalavigyan-design/SKILL.md` (decision 0092; it replaced the portal skills on 2026-11-18) | §14. |
-| Naming | `science-behind-craft/.claude/skills/naming/SKILL.md:10-68`, `C:/dev/IIT/docs/conventions/NAMING_2026-10-18.md` | §14.3. |
-| Provenance helpers | `C:/dev/IIT/cxa-cms/lib/{citation.ts,provenance.ts}` | Citation formatting. |
+| Naming | `science-behind-craft/.claude/skills/naming/SKILL.md:10-68`, `docs/conventions/NAMING_2026-10-18.md` | §14.3. |
+| Provenance helpers | `cxa-cms/lib/{citation.ts,provenance.ts}` | Citation formatting. |
 
 ---
 
@@ -165,7 +165,7 @@ Separate reduced pipeline (§10): no planner, no craft match when the session ha
 
 Postgres 17 on Supabase. Extensions `vector`, `postgis`, `pg_trgm`, `unaccent`, `citext`. ORM SQLAlchemy 2 + Alembic + psycopg 3 (decision S1).
 
-**Naming rule.** Tables use DR's Prisma convention: quoted PascalCase table names and camelCase columns (`__tablename__ = "Craft"`, `mapped_column("sourceSerial", …)`). Where DR has a model (`User` at `schema.prisma:218`, the craft models at `:886-1017`, `ManagedSecret` at `:2805-2825`), KalaVigyan copies its columns and enum values exactly and only adds columns. New tables follow the same convention. P0 adds a KalaVigyan section to `C:/dev/IIT/docs/convergence/DATA_MODEL_DIFF_2026-10-18.md` listing every added table and column.
+**Naming rule.** Tables use DR's Prisma convention: quoted PascalCase table names and camelCase columns (`__tablename__ = "Craft"`, `mapped_column("sourceSerial", …)`). Where DR has a model (`User` at `schema.prisma:218`, the craft models at `:886-1017`, `ManagedSecret` at `:2805-2825`), KalaVigyan copies its columns and enum values exactly and only adds columns. New tables follow the same convention. P0 adds a KalaVigyan section to `docs/convergence/DATA_MODEL_DIFF_2026-10-18.md` listing every added table and column.
 
 Every table: `id uuid pk default gen_random_uuid()`, `createdAt`, `updatedAt` unless noted. RLS enabled on all tables, no policies for `anon` or `authenticated`. Backend connects as the pooled owner role.
 
@@ -364,7 +364,7 @@ Decision S2: the "API Key Manager" is the Settings hub of designer-portal and do
 - **Model catalogue**: `ai_providers.py` `ProviderSpec`/`AiModel`/`AiTask` is the source of which model can do which task; `supports()` guards every route. Add DEEPSEEK (OpenAI-compatible base URL) and the KalaVigyan tasks.
 - **Routing page**: the admin per-task order generalises `settings/transcription-providers` (ordered list, effective vs verified chain, normalisation note, per-row test) into `/admin/routing`, one ordered list per task, stored in `RoutePolicy`.
 - **Wire calls**: DR's Gemini HTTP pattern (`ai_providers.py:307-340`) plus the inferential adapters (`build_adapter`, `Adapter.chat/embed`, `ProviderError.kind/retryable/retry_after`, normalised usage) for Anthropic, OpenAI and DeepSeek, keeping the env-name allowlist from `inferential-system/backend/app/secrets.py`.
-- Every extension (DEEPSEEK, new AiTask values, per-task order) is recorded in `C:/dev/IIT/docs/convergence` so DR and FR can adopt it at the merge.
+- Every extension (DEEPSEEK, new AiTask values, per-task order) is recorded in `docs/convergence` so DR and FR can adopt it at the merge.
 
 `providers/router.py: run(task, messages, schema?, user, budget, stream=False) -> Result`:
 - Walks `RoutePolicy` rows in ordinal order. `rate_limit`/`unavailable`: honour Retry-After up to 2 s, then next row. `auth`: mark secret FAILED, next row. `refusal`/`bad_request`: stop.
@@ -511,7 +511,7 @@ Enforcement: capability sets in `core/deps.py`; `shared/roles.json` ranks with a
 4. **Review queue** `/review`: claim, sources with highlighted quotes, check results, conflicts. ActionGroup: `Approve as verified` (only when an A/B DIRECT PASS source exists), `Approve as reviewed`, `Reject` (data-danger, last). Edits create a new version. J/K/A/R shortcuts. Bulk approve within one source only.
 5. **Invariants** (tested): only a PROFESSOR/MASTER_ADMIN `ReviewEvent` raises a level above provisional; nothing auto-promotes, including derived equations; retraction marks citing answers "Updated" and recomputes on open; `ReviewEvent` append-only; no `Claim` with origin from a live tier exists.
 6. **Throughput**: assumption 30 quote-checked claims per professor-hour, measured in P1a week 1. P1 flagship target ≈120 approvals ≈ 4–6 professor-hours per professor across a panel of ≥2.
-7. **Field transcripts** (P5, O8): `C:/dev/IIT/Research/data/field/export/2026-11-15/`, consent-ledger filtered, joined through FR records, speakers removed, excerpts only, `acl=RESEARCHER`, provisional "field testimony".
+7. **Field transcripts** (P5, O8): `Research/data/field/export/2026-11-15/`, consent-ledger filtered, joined through FR records, speakers removed, excerpts only, `acl=RESEARCHER`, provisional "field testimony".
 
 ## 13a. Cultural governance (P1a)
 
@@ -565,7 +565,7 @@ No Android parity, no ministry ramp, no group tones. Preference key `kalavigyan_
 
 ### 14.3 Naming
 
-Portal token `KalaVigyan`, added to `C:/dev/IIT/docs/conventions/NAMING_2026-10-18.md` with golden rows in `shared/naming-golden.json`; helpers `backend/app/services/naming.py` and `frontend/lib/naming.ts`.
+Portal token `KalaVigyan`, added to `docs/conventions/NAMING_2026-10-18.md` with golden rows in `shared/naming-golden.json`; helpers `backend/app/services/naming.py` and `frontend/lib/naming.ts`.
 
 - Entities: `Research-Answer`, `Generated-Image`, `Generated-Video`, `Voice-Session`, `Source`, `Claim-Export`, `Dataset`, `Database`, `Eval-Run`, `Account`.
 - What: `Answer`, `Citation-Export`, `Image`, `Video`, `Transcript`, `Snapshot`, `District-Stats`, `Report`, `Backup`, `Data-Export`.

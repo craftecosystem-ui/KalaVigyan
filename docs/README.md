@@ -122,6 +122,7 @@ flowchart TD
 |---|---|---|
 | [kalavigyan-design](../.claude/skills/kalavigyan-design/SKILL.md) | The design system as rules: principles, tokens, components, templates, copy and acceptance | Anyone touching a screen or reader copy |
 | [kalavigyan-craft-pages](../.claude/skills/kalavigyan-craft-pages/SKILL.md) | How a craft, family or category page is brought to the Kutch Ajrakh bar through MCP | Contributors, curators |
+| [kalavigyan-craft-monograph](../.claude/skills/kalavigyan-craft-monograph/SKILL.md), [craft-memory](../.claude/craft-memory/README.md) | How a craft page is built by hand, and what those pages share | Contributors, engineers |
 | [kalavigyan-datasets](../.claude/skills/kalavigyan-datasets/SKILL.md) | How open datasets become charts, tables, timelines and map layers | Contributors, engineers |
 | [kalavigyan-interactives](../.claude/skills/kalavigyan-interactives/SKILL.md) | How each craft family's flagship interactive is chosen, storyboarded and proven | Contributors, engineers |
 | [engineering-practices](../.claude/skills/engineering-practices/SKILL.md), [project-bindings.md](../.claude/skills/engineering-practices/references/project-bindings.md) | The house rules for any code, and this repository's folders, budgets, commands and living documents | Engineers |
