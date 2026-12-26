@@ -299,7 +299,7 @@ label {text, model, generatedOn}, altText, visibility}`.
   `ResponseContentDisposition` `inline; filename="<fileName>"; filename*=UTF-8''<fileName>`;
   `urlExpiresAt` says when; the client asks for the job again for a fresh URL. Presigned URLs use
   the regional virtual-hosted host `https://<S3_BUCKET>.s3.<region>.amazonaws.com` (today
-  `https://kalavigyan-media-626159998512.s3.ap-south-1.amazonaws.com`); the web CSP names exactly
+  `https://kalavigyan-media-<account-id>.s3.ap-south-1.amazonaws.com`); the web CSP names exactly
   that host in `connect-src`, `img-src` and `media-src` (`frontend/next.config.ts`, checked against
   `infra/terraform/variables.tf`), so a URL on another host is blocked.
 

@@ -676,7 +676,7 @@ as `successorId`.
   "credits": [{"personId": "cma…", "as": "ARTISAN"}, {"personId": "cmu…", "as": "DESIGNER"}],
   "permission": {"statement": "Shown on KalaVigyan with the consent of the people pictured. Not openly licensed: ask the rights holder before any other use.",
                  "rightsHolder": "…", "licence": null},
-  "image": {"url": "https://designrepo-media-626159998512.s3.dualstack.ap-south-1.amazonaws.com/field-voices/ac43…ad91.jpg?response-content-disposition=inline…&X-Amz-Expires=900&…",
+  "image": {"url": "https://designrepo-media-<account-id>.s3.dualstack.ap-south-1.amazonaws.com/field-voices/ac43…ad91.jpg?response-content-disposition=inline…&X-Amz-Expires=900&…",
             "expiresAt": "2026-11-18T02:15:03Z", "mimeType": "image/jpeg",
             "width": 2400, "height": 1600, "bytes": 812345, "sha256": "ac43…ad91"},
   "scrubbing": {"version": 2,
@@ -715,8 +715,8 @@ query is that same leaf. Its host is the bucket's own (virtual-hosted, dual-stac
 `s3._client()` signs for when `AWS_S3_ENDPOINT` is unset) or the portal's CloudFront media
 distribution: either portal may serve its images from its media distribution with signed URLs, as
 the Field Repository has since 13 December 2026. The production hosts are four:
-`designrepo-media-626159998512.s3.dualstack.ap-south-1.amazonaws.com` and
-`fieldrepo-media-626159998512.s3.dualstack.ap-south-1.amazonaws.com` (the buckets), and
+`designrepo-media-<account-id>.s3.dualstack.ap-south-1.amazonaws.com` and
+`fieldrepo-media-<account-id>.s3.dualstack.ap-south-1.amazonaws.com` (the buckets), and
 `d27edxlp162wzs.cloudfront.net` (the designer portal's media distribution) and
 `d1ijcatn5zmkya.cloudfront.net` (the Field Repository's). `expiresAt` is now plus the
 window `presign_get_url_aged` returns plus 450 seconds (its cache reuses a URL for the first half
@@ -1140,7 +1140,7 @@ Edited shared files: `backend/app/services/cross_portal.py` (`field_voices_activ
 | Web admin control | artisan, media, design workshop and designer pages | artisan, media and workshop pages |
 | Identity photograph mark | the card reader marks a photograph `extraMetadata.identityPhotograph` `{"decision": "PENDING"}` on the server before its card is read (`POST /api/design-workshops/ocr/identity/read`, or `mediaId` on `POST /api/design-workshops/ocr/identity`); keeping (`STORE`) replaces the mark, deleting removes the file. Android keeps a card photograph only on the artisan record, captioned "Identity card — kept on this record by the designer's decision" | none: no card photograph is kept and nothing writes the mark, so its identity cards are recognised by caption or file name only, else held as `artisanLinked` (legal floor, item 3) |
 
-The differences are recorded in `C:/dev/IIT/docs/convergence/DRIFT_<release>_FIELD_VOICES_2026-11-18.md`
+The differences are recorded in `DRIFT_<release>_FIELD_VOICES_2026-11-18.md` of the portals' shared notes
 (the release the batch ships in, as `DRIFT_0007_CRAFT_FEED_2026-11-16.md`). The DB tests pin every
 never-sent field and key, the consent and deletion rules, each tombstone reason, the identity-question
 takes and portraits that now come across, the legal-floor images, the scrub of text and labels,

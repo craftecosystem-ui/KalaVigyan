@@ -64,7 +64,7 @@ and vector are made, and call the reranker after their turn; searches through
   - its **family science**: the concepts its category's curated facts are about (the claims
     `CuratedCategoryClaim` marks for the category of the craft's sub-category, the link the craft
     page's family science and its page stamp read), and the shared concepts named as the category
-    is, which hold the category's contributed facts (`statements._family_science`). The nine
+    is, which hold the category's contributed facts (`statements.family_science`). The nine
     category dossiers' 2,029 facts reach the answers of every craft of their family;
   - the concepts of every craft merged into it, followed through `Craft.mergedIntoId` for up to
     `MERGE_HOPS_MAX` (5) hops (`hybrid.merged_into`), so a merged craft's knowledge stays in the

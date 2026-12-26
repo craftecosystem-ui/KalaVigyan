@@ -690,8 +690,8 @@ it; the answer flow passes `providers/embedding.router_embedder(principal)`.
 | Mode | Tiers | Live tiers run | Queries | Native-language queries | Fetches |
 |---|---|---|---|---|---|
 | `VERIFIED` | T0, T1 | never | 0 | 0 | 0 |
-| `HYBRID` | T0-T4 | only for facets the stored tiers left without a claim | 4 | 2 | 10 |
-| `DEEP` | T0-T4 | always | 8 | 3 | 20 |
+| `HYBRID` | T0-T4 | only for facets the stored tiers left without a claim | 12 | 4 | 32 |
+| `DEEP` | T0-T4 | always | 48 | 12 | 96 |
 
   A plan outside its mode's tiers, query or fetch limits, with tiers out of order or repeated,
   a query on a tier the plan does not run, a query naming a missing facet, or a native-language

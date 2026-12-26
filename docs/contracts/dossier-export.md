@@ -3,7 +3,7 @@
 The database is the source of truth for curated knowledge. The dossiers in
 `backend/app/data/curation` become its versioned export: a backup in git, a diff against what the
 database holds, and the way to bulk import. New facts are written through the Knowledge API, where
-they pass the four gates. Curators and the engineers who run an export or a bulk import read it. The export
+they pass the gates. Curators and the engineers who run an export or a bulk import read it. The export
 lists only pages holding a dossier; a page started by structure (`started: true`, decision 0259) is
 not exported until one is built for it.
 
@@ -22,7 +22,7 @@ flowchart LR
   DB[("Database<br/>the source")] -->|export_dossiers| EX["Dossier export<br/>schema 2"]
   EX --> GIT["Dossiers in git<br/>backup and diff"]
   GIT -->|bulk import on deploy| DB
-  WD["Working dossier"] -->|propose.py| KA["Knowledge API<br/>four gates"]
+  WD["Working dossier"] -->|propose.py| KA["Knowledge API<br/>the gates"]
   KA --> DB
   classDef accent fill:#762CB1,stroke:#5F1C93,color:#FFFFFF
   class DB accent

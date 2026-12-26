@@ -335,8 +335,8 @@ list and the portal craft register, so a curator cannot choose the looser rules.
   - member crafts are referenced by slug in a sentence's `crafts` (master or register crafts
     of that category, merged ones excluded) and never copied: a member craft's own facts belong
     in its dossier, and the category states what its own sources say of the category;
-  - places are centres at the level each source gives; no GI record; at most 250 claims
-    (`limits.CATEGORY_CLAIMS_MAX`) and the category targets above.
+  - places are centres at the level each source gives; no GI record; the category targets above, with
+    no ceiling on claims (decision 0260).
 
 ## Reliability rubric (the checker's table)
 
@@ -421,7 +421,7 @@ already meets every item; the checker catches some, the critic the rest.
     duration (`have long been`), degree or link between facts; tense as in the claims.
 13. **No dataset values.** Rainfall, forest cover, soil and temperature come from the geo ETL by
     district.
-14. **Stop drafting at the claim cap** (150, or 250 for a category), with the coverage targets'
+14. **Aim for the claim target** (150, or 250 for a category; no ceiling since decision 0260), with the coverage targets'
     disciplines filled first.
 15. **Leave `index.json` alone**: run `check.py` on your own dossier; the lead writes the index.
 

@@ -267,7 +267,7 @@ tool stages is applied by the server: a person confirms it on the Review page
 scopes, connectedAt, lastUsedAt}]}`, the person's unrevoked, unexpired connections that the server
 still serves (a password, two-step or role change, a suspension and Sign out everywhere end every
 connection made before them, `oauth_tokens.grant_matches_user`, and with it `review`), each with the
-scopes its next token holds (`held_scopes`, then `live_scopes`), newest first
+scopes its next token holds (`held_scopes`), newest first
 (`clientHost` is the `client_id` host of a published identity, else the first redirect URI's host);
 `serverUrl` is the MCP server's URL while it is on and null otherwise.
 `DELETE /api/oauth/connections/{id}` revokes one of the person's own (204), else 404. The card

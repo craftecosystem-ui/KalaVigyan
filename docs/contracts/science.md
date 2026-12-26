@@ -200,7 +200,7 @@ and `science/process_view.craft_process` builds the view.
 |---|---|
 | The golden answer and every rule above, with hand-worked values | `backend/tests/contracts/test_science_contract.py` |
 | The client's shapes refuse unknown fields and values | `frontend/e2e/contracts-unit.spec.ts` |
-| The producer builds and serves the golden answer | `backend/tests/science/test_process_view.py`, `test_process_route.py` and `backend/tests/db/test_craft_process_db.py` |
+| The producer builds and serves the golden answer | `backend/tests/science/test_process_view.py` and `backend/tests/db/test_craft_process_db.py` |
 | Balancing, units, envelopes, the seed plan and the compound lookup | `backend/tests/science/` |
 | The seed's deletions, and the rows another writer owns that it keeps | `backend/tests/db/test_science_seed_db.py` |
 

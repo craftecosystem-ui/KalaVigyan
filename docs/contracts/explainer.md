@@ -1369,10 +1369,10 @@ fails its checks is redrafted only when the time left is at least the time the f
   data object `{key: value}` together with
   the coefficients of the reactions used (`blocks_play.simulation_data`), so an equation's
   coefficients may be shown and no other figure; then the block's validators (`BLOCK`); then the
-  design's bar (`research/simulation_art.simulation_art_problems`, rule `ART`, decision 0201, The
-  composed figure below). On any problem one
+  design's bar (`research/simulation_art.simulation_art_warnings`, kept as warnings, and
+  `simulation_motion_problems`, rule `MOTION`; decisions 0201 and 0262, The composed figure below). On any problem one
   redraft is asked with every failed check listed (inside an untrusted block); a second failure
-  adds nothing and logs the rules that failed, so an explainer below the bar is left out. `model` is the answering route's model id
+  adds nothing and logs the rules that failed; an explainer below the design's bar is kept with its warnings. `model` is the answering route's model id
   (`StructuredReply.model`); a route that names none fails the build.
 - **Hidden stays hidden.** A draft with the concept and claim set of a hidden piece, in any field,
   adds nothing (logged `HIDDEN`), and the hidden concepts on offer are named to the model.

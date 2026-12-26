@@ -66,10 +66,10 @@ Limits, as named constants in `research/testimony.py` unless noted:
 |---|---|---|
 | `ARTISAN_CRAFTS_MAX` | 12 | a practitioner of related crafts; more is a catalogue, not a practice |
 | `CREDIT_NAME_MAX`, `CREDIT_SHORT_NAME_MAX` | 120, 60 characters | a name in any script |
-| `CONVERSATION_MAX_SECONDS` | `MAX_SESSION_SECONDS` (600) | one sitting; the agent's `max_duration_seconds` |
-| `CONVERSATION_MAX_TURNS` | `MAX_TURNS` (40) | counted as the voice session counts them |
+| `MAX_SESSION_SECONDS` (voice) | 600 | one sitting; the agent's `max_duration_seconds` |
+| `MAX_TURNS` (voice) | 40 | counted as the voice session counts them |
 | `QUESTION_MAX_WORDS` | 40 English words, at most 2 sentences | a spoken question, not a lecture |
-| `ANSWER_MAX_WORDS` | `MAX_SPOKEN_WORDS` (60) | the voice reply cap, for a reply to the artisan's question |
+| `MAX_SPOKEN_WORDS` (voice) | 60 | the voice reply cap, for a reply to the artisan's question |
 | `CLOSING_SECONDS` | 45 | when this much time is left, the closing is spoken |
 | `CONTRIBUTIONS_PER_CONVERSATION_MAX` | 30 | one extraction's output |
 | `EXTRACTION_PART_CHARACTERS` | 40,000 characters of artisan turns per `TESTIMONY` call, at most 3 calls | bounds one conversation's spend |
@@ -146,7 +146,7 @@ stays as the history of what was agreed and when; a withdrawn row is never read 
 ### When the role changes
 
 `services/reader_profiles.apply_role_change(session, user, new_role)` runs in the same transaction
-as every role change: Manage users, `_adopt_admitted_role` and the master admin path.
+as every role change: Manage users, `auth_session.adopt_admitted_role` and the master admin path.
 
 - Leaving `STUDENT` deletes the `StudentProfile`.
 - Becoming `STUDENT` or `ARTISAN` owes that role's first entry.
@@ -361,7 +361,7 @@ gives the reasons.
 
 | Capability | Holders | Rule |
 |---|---|---|
-| `ASK_STANDARD`, `VOICE` (Listen), `GENERATE_IMAGE`, `SAVE_EXPORT` | Student and above, so Artisans too | the ladder (`CAPABILITY_MIN_ROLE`) |
+| `ASK_STANDARD`, `VOICE` (Listen), `GENERATE_IMAGE`, `SAVE_EXPORT`, `PROPOSE_KNOWLEDGE` (decision 0259) | Student and above, so Artisans too | the ladder (`CAPABILITY_MIN_ROLE`) |
 | `CONTRIBUTE_TESTIMONY`: start a conversation and have contributions drawn from it | `ARTISAN` only | role-only (`ROLE_ONLY_CAPABILITIES`) |
 | `REVIEW_TESTIMONY` | Professor and above | the ladder |
 | `CONFIRM_GUARDIAN_CONSENT` | Professor and above | the ladder |
@@ -536,7 +536,7 @@ language or script is missing.
   instead, with no regenerate, so a turn never stalls.
 - **A reply to the artisan's question.** When `asked` is true, the voice turn's `VERIFIED` path
   (`voice/turns.py`, no model) answers the heard question from the conversation's craft pack:
-  - stored claims spoken word for word, with spoken source labels, within `ANSWER_MAX_WORDS`;
+  - stored claims spoken word for word, with spoken source labels, within `MAX_SPOKEN_WORDS`;
   - saved as an `Answer` row (channel `VOICE`) with its cited sentences;
   - then the question follows. When no claim ranks, the voice turn's own no-evidence phrase stands
     in for the answer.
