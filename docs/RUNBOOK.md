@@ -13,18 +13,18 @@ This page lists what is provisioned, how to deploy, and how to roll back. It hol
 
 | Thing | Id / name |
 |---|---|
-| AWS account / region | `626159998512` / `ap-south-1` |
+| AWS account / region | `<account-id>` (the number is not written in this repository's documents) / `ap-south-1` |
 | API box | EC2 `i-0a58a2feb528241aa` (`kalavigyan-api`, t3.large, Ubuntu 26.04, 40 GB gp3 encrypted, IMDSv2 only, no key pair) |
 | Elastic IP | `13.206.8.117` (`ec2-13-206-8-117.ap-south-1.compute.amazonaws.com`). Port 80 answers CloudFront only. Nothing listens publicly on 22 or 443. |
 | Security group | `sg-07ac2689e2bf12426` (`kalavigyan-api`): inbound 80 from prefix list `com.amazonaws.global.cloudfront.origin-facing` only (52 entries today; the list counts as 55 of the 60 rules a group may hold, so a second port from it needs the quota raised, decision 0290) |
 | HTTPS API | `https://d89rsltpszebp.cloudfront.net`, CloudFront `E3J72POLWOPQ8T`, origin `kalavigyan-ec2-origin`, http-only to the origin, header `X-Origin-Verify`, CachingDisabled + AllViewerExceptHostHeader, PriceClass_200 |
-| Media bucket | `kalavigyan-media-626159998512`: private, public access blocked, versioned, SSE-S3, TLS-only policy, CORS for `https://kalavigyan.vercel.app` + localhost:3000 |
-| Terraform state | `s3://kalavigyan-tfstate-626159998512/kalavigyan/infra.tfstate` (versioned, private, S3 lockfile). DR's and FR's state are not touched. |
+| Media bucket | `kalavigyan-media-<account-id>`: private, public access blocked, versioned, SSE-S3, TLS-only policy, CORS for `https://kalavigyan.vercel.app` + localhost:3000 |
+| Terraform state | `s3://kalavigyan-tfstate-<account-id>/kalavigyan/infra.tfstate` (versioned, private, S3 lockfile). DR's and FR's state are not touched. |
 | IAM | role + instance profile `kalavigyan-box` (SSM, release tarballs, environment parameters and the app's media objects), user `kalavigyan-media` (the API's old S3 key, kept until `media_user_enabled` is false; Retire the media key), role `kalavigyan-deploy` (GitHub OIDC, `repo:craftecosystem-ui/KalaVigyan:ref:refs/heads/main`, the two deploy workflows only) and role `kalavigyan-jobs` (the same subject, the twelve scheduled and dispatched workflows only; decision 0290) |
 | Parameter Store | `/kalavigyan/env/*` (SecureString, one parameter per env key, the box's source of truth). `/kalavigyan/db-password` (Supabase DB password backup) |
 | CloudWatch Logs | `/kalavigyan/kv-api`, `kv-worker`, `kv-fetcher`, `kv-contributions`, `kv-renderer`, `nginx-access`, `nginx-error`, each kept 30 days; the box role may write them (inline policy `kalavigyan-box-logs`). See Logs |
-| Database | Supabase project `science-behind-craft`, ref `inqbqiqspgvhfamupwuc`, org `pifvglrcqwrizapmooik`, ap-south-1, Postgres 17.11 on Small compute (`max_connections` 90). Session pooler `aws-1-ap-south-1.pooler.supabase.com:5432`, user `postgres.inqbqiqspgvhfamupwuc`, pool size 45 (raised by the owner from 30 on 2026-11-23; `max_client_conn` 400); see Connection budget |
-| Web | Vercel project `kalavigyan` (`prj_5hRNy7S9CS4fkhVVBRW5mbmAAUSd`), team `team_pcTf4Alb2DCIwq2IZcdu00dS`, root `frontend`, Node 26.x, no Git link, `https://kalavigyan.vercel.app` |
+| Database | Supabase project `science-behind-craft`, ap-south-1; `<project-ref>` below stands for its reference, Postgres 17.11 on Small compute (`max_connections` 90). Session pooler `aws-1-ap-south-1.pooler.supabase.com:5432`, user `postgres.<project-ref>`, pool size 45 (raised by the owner from 30 on 2026-11-23; `max_client_conn` 400); see Connection budget |
+| Web | Vercel project `kalavigyan` (its project and team ids are the repository variables `VERCEL_PROJECT_ID` and `VERCEL_ORG_ID`), root `frontend`, Node 26.x, no Git link, `https://kalavigyan.vercel.app` |
 | Repository | `github.com/craftecosystem-ui/KalaVigyan` (deploys); mirror `github.com/ankits1802/science-behind-craft` (public, no deploys) |
 
 ### On the box
@@ -43,7 +43,7 @@ This page lists what is provisioned, how to deploy, and how to roll back. It hol
 | nginx site `kalavigyan` | `:80`. The snippet `kalavigyan-origin-verify.conf` returns 403 without CloudFront's header; loopback is exempt. |
 | `redis-server` | `127.0.0.1:6379`, 256 MB LRU |
 | Docker `searxng` | `127.0.0.1:8888`, image `searxng/searxng:2026.11.15-2d500cb6b`, settings `/etc/searxng/settings.yml` |
-| `/opt/cpython/<version>+<build>` | Standalone CPython (python-build-standalone, sha256-checked), one directory per interpreter a release has pinned in `infra/deploy/python.pin`: `3.15.2+20261110` from round 7 (decision 0118) beside `3.14.10+20261110`, which the box was built with and the releases before it still run. Nothing removes one. uv 0.13.9 in `/usr/local/bin` |
+| `/opt/cpython/<version>+<build>` | Standalone CPython (python-build-standalone, sha256-checked), one directory per interpreter a release has pinned in `infra/deploy/python.pin`: `3.15.3+20261215` (decision 0118) beside `3.14.10+20261110`, which the box was built with and the releases before it still run. Nothing removes one. uv 0.13.9 in `/usr/local/bin` |
 | `/usr/local/sbin/kv-blue-green`, `kv-render-env` | Installed from `infra/deploy/` on every release |
 | `amazon-cloudwatch-agent`, rsyslog | Ship `/var/log/kalavigyan/*.log` and nginx's logs to CloudWatch Logs; their files are installed from `infra/deploy/logs/` on every release (see Logs) |
 | certbot | Installed, unused: TLS ends at CloudFront. It is there for a custom domain later. |
@@ -136,7 +136,7 @@ run until its 40 minutes were spent; what stalled it is not yet known, and the n
 
 Every process on the box reaches Postgres through the Supabase session pooler, which holds at most
 45 server connections for our user (30 until the owner raised it on 2026-11-23) (the dashboard's Database → Settings → Connection pooling;
-read with `supabase config pull --remote=inqbqiqspgvhfamupwuc`, and only the dashboard can
+read with `supabase config pull --remote=<project-ref>`, and only the dashboard can
 change it). Each process has its own budget (`backend/app/core/connection_budget.py`, decision
 0163): a main pool that keeps a few connections and opens the rest only for a burst, closing them
 when they are returned, and one small counting pool shared by the allowances and the source paces.
@@ -326,13 +326,13 @@ Every secret and every repository variable is in GitHub and in Parameter Store (
 - Copied from the DR box without printing them: `GEMINI_API_KEY`, `ELEVENLABS_API_KEY`, `GOOGLE_CLIENT_ID`, `MASTER_ADMIN_EMAIL`, `MASTER_ADMIN_NAME`.
 - `CROSS_PORTAL_TOKEN`: copied without printing from the shared SSM SecureString `/iit/shared/cross-portal-token` (the designer and documentation portals' value) into `/kalavigyan/env/CROSS_PORTAL_TOKEN` and the GitHub secret on 2026-11-16. `DESIGNER_PORTAL_API_URL` and `FIELD_REPOSITORY_API_URL` are in Parameter Store. The box `.env` gets all three at the next deploy's render.
 
-**The owner still has to add these** (none of them were on the DR box):
+**Keys added after the first set-up**, and how each is made or replaced:
 
 | Name | Where |
 |---|---|
-| `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `DEEPSEEK_API_KEY`, `BRAVE_SEARCH_API_KEY` | GitHub secrets. The next backend deploy copies them into Parameter Store and the box. |
+| `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `DEEPSEEK_API_KEY`, `BRAVE_SEARCH_API_KEY` | GitHub secrets. The next backend deploy copies them into Parameter Store and the box. The OpenAI and DeepSeek keys are not set there yet. |
 | `VOYAGE_API_KEY` | Set on 2026-11-21 (the reranker, Voyage `rerank-3`): a GitHub secret and `/kalavigyan/env/VOYAGE_API_KEY`; each deploy keeps them in step. To rotate it, make a new key at dash.voyageai.com and `gh secret set VOYAGE_API_KEY`; the next deploy copies it. Without it (unset, or refused by Voyage, which marks it FAILED under API keys) answers still work: each search that asks for reranking keeps its fused order, still gives each fact one slot, logs one warning (`the search keeps its fused order: reranking failed (no_key)`, or the failure's kind) and is charged nothing (an unset key reserves nothing; a refused one settles its reservation as an error at $0); stored knowledge is then judged by the fused rule (decision 0125). Reranking resumes on the next search once the key is set, here or as a managed key under Settings, API keys. |
-| `TURNSTILE_SECRET_KEY`, `TURNSTILE_SITE_KEY` | Create a Cloudflare Turnstile widget for `kalavigyan.vercel.app`. The secret is a GitHub secret and the site key a GitHub variable; each deploy copies both into Parameter Store. Until both exist, production email sign-up is closed and the page offers Google only. |
+| `TURNSTILE_SECRET_KEY`, `TURNSTILE_SITE_KEY` | Set. To make them again: create a Cloudflare Turnstile widget for `kalavigyan.vercel.app`. The secret is a GitHub secret and the site key a GitHub variable; each deploy copies both into Parameter Store. Without both, production email sign-up is closed and the page offers Google only. |
 | `WEB_PROXY_SECRET` | Re-run `seed_secrets.py` once: it generates the value and writes Parameter Store, the GitHub secret and the Vercel env (Sensitive). It also deletes the retired names `AWS_S3_BUCKET`, `BRAVE_API_KEY`, `NEXT_PUBLIC_APP_URL`, `DATABASE_USE_TRANSACTION_POOLER`, `TWO_FACTOR_KEY_REQUIRED` and `MEDIA_PRESIGNED_READS` from Parameter Store. |
 | `WEB_REVALIDATE_SECRET` | Set on 2026-11-20 (Parameter Store and the Vercel env, production and preview). To set it from scratch, re-run `seed_secrets.py` once: it generates the value and writes Parameter Store (the box `.env` gets it at the next render; the API sends it as `x-revalidate-secret`) and the Vercel env (Sensitive), where `frontend/app/api/revalidate/route.ts` compares it in constant time. It is not a GitHub secret. Until both sides hold it, hiding a piece or picture, retracting or rejecting a live fact, rejecting testimony and approving structure leave signed-out pages to their daily rebuild, and the API logs that the secret is not set. To rotate it, delete `/kalavigyan/env/WEB_REVALIDATE_SECRET`, re-run the script and redeploy both sides. |
 | `DATA_GOV_IN_API_KEY` | Set on 2026-11-22 (the India data portal, read by the Geo ETL `groundwater` layer, decision 0153): a GitHub secret and `/kalavigyan/env/DATA_GOV_IN_API_KEY`; Deploy backend copies a changed GitHub secret into Parameter Store, and `seed_secrets.py` copies the Parameter Store value to the GitHub secret. To rotate it, make a new key in the data.gov.in account and `gh secret set DATA_GOV_IN_API_KEY`, then run Deploy backend. Without it the `groundwater` part fails, naming the variable. |
@@ -342,7 +342,7 @@ Every secret and every repository variable is in GitHub and in Parameter Store (
 | `CORE_API_KEY` | Rotate it with CORE: a settings error on the laptop printed the start of the old value. The backend now hides input values in settings errors. |
 | `MAIL_FROM_ADDRESS` | Parameter Store, once an SES identity is chosen for KalaVigyan mail |
 | Google OAuth client | Add `https://kalavigyan.vercel.app` to the client's Authorized JavaScript origins |
-| `YAHOO_CLIENT_ID`, `YAHOO_CLIENT_SECRET`, `NEXT_PUBLIC_YAHOO_CLIENT_ID` | Register the Yahoo app and set the three names as in Yahoo sign-in, below. Until then there is no "Continue with Yahoo" button. |
+| `YAHOO_CLIENT_ID`, `YAHOO_CLIENT_SECRET`, `NEXT_PUBLIC_YAHOO_CLIENT_ID` | Set on 2026-11-16, as in Yahoo sign-in, below. Without them there is no "Continue with Yahoo" button. |
 
 To change a secret: `gh secret set NAME --repo craftecosystem-ui/KalaVigyan`, then run **Deploy backend** (re-run its newest run: a run whose commit is older than the release production serves is refused before it copies anything, decision 0186). The deploy copies changed GitHub secrets into Parameter Store and re-renders the box `.env`. For config that is not a GitHub secret:
 
@@ -493,7 +493,7 @@ flowchart TD
   class N accent
 ```
 
-Automatic: a push to `main` that touches `backend/**`, `shared/**`, `infra/deploy/**`, `backend-checks.yml` or `deploy-backend.yml` → **Backend checks** → **Deploy backend**. The web app follows the API (Frontend, below).
+Automatic: a push to `main` that touches `backend/**`, `shared/**`, `infra/deploy/**`, `.claude/skills/**`, `frontend/public/skills/**`, `frontend/public/monographs/kit/**`, `backend-checks.yml` or `deploy-backend.yml` → **Backend checks** → **Deploy backend**. The web app follows the API (Frontend, below).
 
 On that push Backend checks first runs `.github/scripts/checked_tree.sh checked <sha>`: every pull request run records, as its `checked-tree` artifact, a hash of the files its path filter covers as the merge holds them, and when a passing run of the pull request that brought the commit to `main` recorded the same hash, the lint, unit and database jobs are skipped and the run passes, since they would check the same files again. A direct push, a `main` that moved after the pull request was checked, or any lookup that fails runs them all.
 
@@ -510,7 +510,7 @@ Deploy backend (`.github/workflows/deploy-backend.yml`):
    (`release_order.sh current <commit>` prints it; decision 0274).
 2. Assumes `kalavigyan-deploy` through GitHub OIDC (no static AWS keys in GitHub; the role admits only this workflow and Deploy web app).
 3. Copies changed secrets into `/kalavigyan/env`.
-4. Uploads `git archive HEAD backend infra/deploy` to `s3://kalavigyan-media-626159998512/deploy/backend/<sha>/KalaVigyan_API_Release-Build_<sha12>.tar.gz`.
+4. Uploads `git archive HEAD backend infra/deploy` to `s3://kalavigyan-media-<account-id>/deploy/backend/<sha>/KalaVigyan_API_Release-Build_<sha12>.tar.gz`.
 5. Runs `infra/deploy/release.sh <sha>` on the box over SSM `AWS-RunShellScript`, logging to `deploy/logs/<sha>/`. The script installs units, renders the env, ships the logs, installs the renderer's browser (`install_renderer.sh`; a failure is a warning, and previews then say their pictures could not be made), installs and checks the upload scanner (`install_scanner.sh`; a failure is a warning, and uploads are refused until it runs), installs the CPython that `infra/deploy/python.pin` names into `/opt/cpython/<version>+<build>` unless it is there (over https, checksum checked before it is unpacked, staged then moved, root-owned; decision 0118), builds the venv with uv on that interpreter, writes `RELEASE=<sha>` to the release's `release.env` (the API colour reads it, so `/health` names the commit it runs), then `blue_green.sh release <sha> --within <seconds>`:
    1. migrate (`alembic upgrade head`; after three failed tries the live colour is stopped to free its pooler sessions, five more tries follow, and the live colour starts again as soon as one passes, so it serves through the seeds and the checks), seed (`seed_crafts`, `seed_claims`, `seed_districts`), bring the stored dataset records up to the registry (`sync_dataset_registry`, decision 0114) and import the curated dossiers (`import_curation`, decision 0053; a refused dossier exits 2 and stops the release like a failed seed), then rebuild the shared-science explorer's per-term summary (`refresh_shared_terms`, `docs/contracts/learning.md`) while the old colour serves; a non-zero exit of any of these six stops the release with "seeding failed" and nginx keeps the live colour, then sync crafts from both portals (`sync_portal_crafts`; a failure is a warning, the release goes on) and embed what the seeds and the import wrote (`embed_craft_descriptors`, then `embed_knowledge`, each bounded to 240 seconds; a failure is a warning too);
    2. start the other colour;
@@ -582,7 +582,7 @@ No watcher or manual promote is needed. The nightly upkeep does not build the si
 
 To check a branch before it ships, deploy a preview from
 the repository root (the root `.vercelignore` uploads only `frontend/`):
-`VERCEL_ORG_ID=team_pcTf4Alb2DCIwq2IZcdu00dS VERCEL_PROJECT_ID=prj_5hRNy7S9CS4fkhVVBRW5mbmAAUSd vercel deploy --yes`,
+`VERCEL_ORG_ID=<team id> VERCEL_PROJECT_ID=<project id> vercel deploy --yes`,
 then run **Capture screens** or **Monograph parity** with that preview's address as `base_url`; both
 pass the preview protection with `VERCEL_AUTOMATION_BYPASS_SECRET`.
 
@@ -925,7 +925,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   main less than 90 minutes ago, counted from its newest run of Backend checks, Deploy backend or
   Deploy web app?), in full daily at 03:17
   UTC, and by hand: `gh workflow run post-deploy.yml -R craftecosystem-ui/KalaVigyan -f
-  commit=<sha>`. It reads 20 key pages, the public MCP tools and `GET /api/site/dropped-pieces` (it
+  commit=<sha>`. It reads the key pages (`KEY_PAGES`, `frontend/e2e/release/keyPages.ts`), the public MCP tools and `GET /api/site/dropped-pieces` (it
   fails naming each published page that drops a piece, decision 0306; `E2E_PRODUCTION_DATA` keeps it off pull requests), and keeps two issues: `Production is
   not serving main` and `Production pages or MCP tools are failing`, each closed when its check
   passes. Once production serves the deployed commit it starts **MCP client** and **Monograph parity** on
@@ -1300,7 +1300,7 @@ The accounts are `e2e-professor@kalavigyan.example` (Professor) and `e2e-admin@k
    terraform plan -target=aws_iam_role_policy.box
    terraform apply -target=aws_iam_role_policy.box
    ```
-2. Make the secrets on your machine and store them. Use a Python that has `boto3` (`backend/.venv` has it) and AWS credentials for account `626159998512`. `infra/scripts/seed_e2e_accounts.py` makes each password from 32 random bytes (URL-safe) and each TOTP secret from 20 random bytes (base32). It writes `/kalavigyan/e2e/E2E_<ROLE>_PASSWORD` and `/kalavigyan/e2e/E2E_<ROLE>_TOTP_SECRET` as SecureString, then sends all six GitHub secrets to `gh secret set` on stdin, as `ankits1802`. It prints names and sha256 fingerprints, never a value. Run again, it keeps the stored values and sets the GitHub secrets from them. `--rotate` makes new values. From the repository root on Windows (`backend/.venv/bin/python` elsewhere):
+2. Make the secrets on your machine and store them. Use a Python that has `boto3` (`backend/.venv` has it) and AWS credentials for the account above. `infra/scripts/seed_e2e_accounts.py` makes each password from 32 random bytes (URL-safe) and each TOTP secret from 20 random bytes (base32). It writes `/kalavigyan/e2e/E2E_<ROLE>_PASSWORD` and `/kalavigyan/e2e/E2E_<ROLE>_TOTP_SECRET` as SecureString, then sends all six GitHub secrets to `gh secret set` on stdin. It prints names and sha256 fingerprints, never a value. Run again, it keeps the stored values and sets the GitHub secrets from them. `--rotate` makes new values. From the repository root on Windows (`backend/.venv/bin/python` elsewhere):
    ```bash
    backend/.venv/Scripts/python infra/scripts/seed_e2e_accounts.py
    ```
@@ -1342,7 +1342,7 @@ terraform plan      # must read "No changes" before any edit
 - The instance and the bucket have `prevent_destroy`.
 - `ami` and `user_data` are ignored after creation, so an edit to `user_data.sh` only affects a rebuilt box.
 - State holds the media user's secret (until `media_user_enabled` is false) and the origin header value. It lives only in the state bucket.
-- `logs.tf` holds the six log groups (`aws_cloudwatch_log_group.box`, retention `log_retention_days`
+- `logs.tf` holds the seven log groups (`aws_cloudwatch_log_group.box`, retention `log_retention_days`
   = 30) and the box role's `kalavigyan-box-logs` policy (create streams, put events, describe
   streams, on those groups only). Apply it before the first release that ships the agent's files,
   or the agent logs `ResourceNotFoundException` until it is applied; nothing else waits on it.
@@ -1368,7 +1368,7 @@ role's trust is narrowed only after a real token has proved the jobs role's `job
    The deploy role is untouched. The three media targets are named because Terraform refuses a
    targeted plan that leaves the `moved` addresses of the media user, its policy and its key out;
    they show as "has moved" and change nothing.
-2. Set the repository variable `AWS_JOBS_ROLE_ARN` to `arn:aws:iam::626159998512:role/kalavigyan-jobs`
+2. Set the repository variable `AWS_JOBS_ROLE_ARN` to `arn:aws:iam::<account-id>:role/kalavigyan-jobs`
    (`gh variable set AWS_JOBS_ROLE_ARN --repo craftecosystem-ui/KalaVigyan --body ...`). Nothing on
    `main` reads it yet.
 3. Merge the pull request. Deploy backend runs on the unchanged deploy trust and must go green.
@@ -1403,7 +1403,7 @@ fails to load with no refetch (decision 0290, left).
 1. Prove the role on the box, over SSM, with the key hidden from the process:
    `env -u AWS_ACCESS_KEY_ID -u AWS_SECRET_ACCESS_KEY aws sts get-caller-identity` must name
    `assumed-role/kalavigyan-box`; then
-   `env -u AWS_ACCESS_KEY_ID -u AWS_SECRET_ACCESS_KEY aws s3 cp - s3://kalavigyan-media-626159998512/exports/_role-probe/ok.txt --sse AES256 <<< ok`
+   `env -u AWS_ACCESS_KEY_ID -u AWS_SECRET_ACCESS_KEY aws s3 cp - s3://kalavigyan-media-<account-id>/exports/_role-probe/ok.txt --sse AES256 <<< ok`
    and the same `cp` back out must succeed (the probe expires with `exports/` in 7 days). Then,
    as the `kalavigyan` user from the release venv with the key unset, print only the length of a
    link signed with the role: `len(media_bucket().presigned_get(...).url)` for a Listen part and an
@@ -1482,7 +1482,7 @@ Rebuilding the box:
 
 ## Supabase lockdown
 
-`infra/supabase/lockdown.sql` was applied through the Management API (`/v1/projects/inqbqiqspgvhfamupwuc/database/query`):
+`infra/supabase/lockdown.sql` was applied through the Management API (`/v1/projects/<project-ref>/database/query`):
 
 - the extensions in schema `extensions`;
 - all privileges in `public` revoked from `anon` and `authenticated`, including default privileges;
