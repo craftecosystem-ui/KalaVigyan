@@ -68,7 +68,8 @@ are in `docs/RUNBOOK.md`; what the box assumes from the code is in `docs/contrac
 | `shared/` | Files checked by more than one side (`craft-master.sha1`, the `*.golden.*` contract files) |
 | `tools/` | Developer tooling: `hygiene_check.py` and the `hygiene` package; `repo_facts_build.py` and the `repo_facts` package, which write `docs/REPO_FACTS.md`; `curation/` (fetch, verify, check, schema and migrate for curated dossiers, decisions 0051 and 0095); `design/` and `design_tokens.py`, the design token generator that writes `frontend/app/tokens.css`, the skill's references and the server's lists of depicted materials and drawn atoms (decisions 0092 and 0202); their tests |
 | `docs/` | Plan, architecture, catalogue, contracts, decisions, debt, progress, runbook, data sources, the design boards, the contributors' terms, the generated repository facts and the README kit (`docs/README.md` is the index) |
-| `.claude/skills/` | Practice skills (engineering, backend, frontend), naming, the frontend design system (`kalavigyan-design`), the contributor's method skills (`kalavigyan-craft-pages`, `kalavigyan-datasets`, `kalavigyan-interactives`), the vendored security audit, and the retired `motion` pointer |
+| `.claude/skills/` | Practice skills (engineering, backend, frontend), naming, the frontend design system (`kalavigyan-design`), the contributor's method skills (`kalavigyan-craft-pages`, `kalavigyan-datasets`, `kalavigyan-interactives`, and `kalavigyan-craft-monograph` for a page built by hand), the vendored security audit, and the retired `motion` pointer |
+| `.claude/craft-memory/` | What the pages built by hand share: ground rules, lessons, the queue, a folder per craft, the page template, the 3D scans' record and the review tools |
 
 ## Backend layers
 
@@ -323,7 +324,7 @@ sequenceDiagram
    researches its own field within its share of the depth's budget (Basic and Detailed `HYBRID`,
    Expert `DEEP`), the budget going first to the fields the question asks that the craft holds
    fewer than three facts in, which start first and research fresh, and a field the question
-   did not ask writing half the sentences (`services/section_fields`, decision 0138); one read
+   did not ask starting later, with as many sentences (`services/section_fields`, decisions 0138 and 0260); one read
    per document per answer (`planner/reading.ReadCache`): the planner (decision 0009) plans facets and queries for that field and its
    experts (each seat speaking to the field is named with the kinds of source it reads, and those
    kinds take every other early read; decision 0046), searches stored claims (every craft's, for any craft) and, for what they do not cover
@@ -486,7 +487,7 @@ sequenceDiagram
 1. `GET /api/answers/{answerId}/listen` (`api/routes/listen.py`) checks `VOICE` and reads the
    reader's own explainer from `Answer.payload.explainer` (`voice/listen_store.py`); the limit of
    30 in 10 minutes counts only asks that start a making (`api/listen_deps.making_admission`).
-2. `voice/narration.py` picks each block's shown sentences, hypotheses left unread, in reading
+2. `voice/narration.py` picks each block's shown sentences, a hypothesis after the word "Hypothesis:" (decision 0260), in reading
    order and each in its own language, so a quantities sentence the answer already said is read
    once (decision 0168), and the cache id per block (piece content hash, model, voice, language).
    `voice/narration_cache.py` reads each block's manifest from `media/narration/<cacheId>/`.
@@ -620,8 +621,8 @@ sequenceDiagram
    (`research/image_relevance`, `services/craft_picture_context`, decision 0207), stores each once
    as a `MediaRef` with its claims
    (`services/media_ref_store`) and answers an `images` block: inline under an open licence with
-   its author, else a credited link card whose thumbnail the page's own site serves, a site being
-   a registrable name by the vendored Public Suffix List (decision 0166). The answer
+   its author, else a credited link card with the image the search found, whatever host serves it
+   (decision 0261). The answer
    stream calls it for every section with blocks, researched or reused, and for the stored-only
    answer, after those blocks are built (`services/section_enrichment`, decision 0039): the
    pictures already stored for the cited claims first, a search only when none is (decision
@@ -804,8 +805,9 @@ district's yearly series from 1981 with its normal and its Theil-Sen and Mann-Ke
 
 ## Frontend
 
-Next.js App Router. Reading pages are under `app/(reading)/` (crafts, a craft, map, compare,
-field transcripts, shared answers and lessons), whose shell never redirects to sign-in (decision
+Next.js App Router. Reading pages are under `app/(reading)/` (crafts, a craft and how it is made,
+map, compare, field transcripts, shared answers and lessons, and the pages across crafts: explore,
+science, trails, sounds, scans, real; `docs/contracts/frontend.md`, 4.9), whose shell never redirects to sign-in (decision
 0097); asking and the signed-in tools are under `app/(protected)/` (ask, saved, lessons,
 settings, admin, contribute); `app/api/` holds route handlers that proxy auth and session calls; `lib/api.ts` is the
 one API client and `lib/server/apiProxy.ts` the server-side proxy. Generic components are in
@@ -928,10 +930,9 @@ every curated craft since round 6, decisions 0106 and 0108), and otherwise the c
 pre-rendered for the pages `lib/server/readingPages.ts` lists. A monograph document without an
 authored shell (after the document) and a craft without a monograph draw the craft's field voices, read on the
 server from the public list route (`components/craft/FieldVoicesPart.tsx`, decision 0156); the
-authored Kutch Ajrakh page draws none. A document draws every list as one cited list
-(`components/monograph/CitedList.tsx`, decision 0158). The tabbed reference page of
-decision 0071 (`components/craft/CraftReference.tsx` and its claim index `CraftClaims.tsx`) was
-retired in round 6. The page route is parsed by its contract shape and cross-checked at the
+authored Kutch Ajrakh page draws none. A craft with a page built by hand is served that page instead,
+from `public/monographs/<slug>/index.html` (`next.config.ts`, decision 0257). A document draws every list as one cited list
+(`components/monograph/CitedList.tsx`, decision 0158). The page route is parsed by its contract shape and cross-checked at the
 boundary (`lib/craftPageContract.ts`), and so is the region route, which no screen reads since the
 tabbed page went (`lib/craftRegion.ts` with `lib/regionView.ts`, decision 0153), with pure rules
 in `lib/craftPageView.ts` and `lib/craftPlaces.ts`; one
@@ -947,11 +948,7 @@ which runs the consent, session, timer and client-tool checks and takes its tran
 SDK, on demand), and the microphone and speech player (`lib/voiceDevice.ts`). The CSP's
 `connect-src` is `next.config.ts`.
 
-Generated media (decision 0021) had one store per page, `lib/craftMedia.ts`, created by
-`components/craft/useStageMedia.tsx`: it read the media options, created jobs with an idempotency
-key per press, polled them, remembered their ids in session storage and renewed expiring URLs.
-After decision 0071 no screen mounted it (the craft page offers no generator), and both files went
-with the tabbed craft page in round 6. Files reach the browser through `lib/download.ts`; the CSP's
+No screen makes generated media: the craft page offers no generator (decision 0071). Files reach the browser through `lib/download.ts`; the CSP's
 `connect-src`, `img-src` and `media-src` name the media bucket's host. Pictures from the web are
 drawn with no referrer (decision 0034); `img-src` adds `https:` on every page, because a
 client-side move to `/ask` keeps the first page's policy (decision 0039); plain http stays refused.
@@ -977,9 +974,16 @@ frame, interval and timer chain still under either switch, whatever the fragment
 | Craft data | on a pull request: master-list sha1, lint and tests of `etl/crafts`; regeneration on dispatch |
 | Geo ETL | `etl/geo` tests and the district statistics build |
 | Deploy backend | after Backend checks succeed on a push to `main` of `craftecosystem-ui/KalaVigyan`, for a commit that comes after the release production serves (decision 0186) |
+| Deploy web app | on a push to `main` that changes `frontend/**` outside `frontend/e2e/**`, its action or its workflow |
+| Craft page | on a pull request that changes a page built by hand or `.claude/craft-memory/`: the page's own review |
+| Craft merge | after Craft page, Frontend checks or Hygiene on a `craft/**` branch, and hourly: merges a craft's pull request whose checks passed (decisions 0257 and 0305) |
+| Scan posters | on a pull request that changes a 3D scan, its viewer or its record |
+| Map layers | on a pull request and a push to `main` that change `tools/maplayers`, and on Mondays and Thursdays |
+| Web fonts | on a branch that changes `tools/webfonts`, and on dispatch |
+| Design guard | on dispatch |
 
 Scheduled and dispatched runs (craft sync, field voices, coverage enrichment, nightly upkeep, the
-alert digest, the release gate, captures, Monograph parity, open data, the Geo ETL and decision
+alert digest, the post-deploy check, the MCP client, the release gate, captures, Monograph parity, open data, the Geo ETL and decision
 0154's paid checks under a US$5 cap) are in `docs/RUNBOOK.md`.
 
 ## How this document is kept true
@@ -993,6 +997,7 @@ alert digest, the release gate, captures, Monograph parity, open data, the Geo E
 | Every path named here | it exists in the tree: on 2026-11-21 every backticked file name was checked against it and the stale ones fixed |
 
 Last reviewed: 2026-11-18, its paths checked on 2026-11-21, and its flows brought up to decisions
-0153 to 0169 on 2026-11-23. Re-read it when a package is added
+0153 to 0169 on 2026-11-23; the front end, the checks and the reversed limits of decisions 0257 to
+0305 on 2026-12-26. Re-read it when a package is added
 under `backend/app` (it needs a `LAYER_IMPORTS` row), a process is added to the box, an answer step
 or block kind changes, or what reads without signing in changes.
