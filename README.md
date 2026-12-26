@@ -45,13 +45,13 @@ source.
 
 | | |
 |---|---|
-| [What it does](#what-it-does) | the six things KalaVigyan is for |
-| [How it works](#how-it-works) | how knowledge flows, and the system around it |
-| [The MCP studio](#the-mcp-studio) | how a contributor's AI reads, proposes and builds pages |
-| [Built with](#built-with) | the stack, layer by layer |
-| [Quick start](#quick-start) | working on it from a clone |
-| [Documentation](#documentation) | where every question is answered |
-| [Status](#status) | the rounds, and what each shipped |
+| [What it does](#-what-it-does) | the six things KalaVigyan is for |
+| [How it works](#-how-it-works) | how knowledge flows, and the system around it |
+| [The MCP studio](#-the-mcp-studio) | how a contributor's AI reads, proposes and builds pages |
+| [Built with](#-built-with) | the stack, layer by layer |
+| [Quick start](#-quick-start) | working on it from a clone |
+| [Documentation](#-documentation) | where every question is answered |
+| [Status](#-status) | the rounds, and what each shipped |
 
 ## <img src="docs/readme-kit/assets/icons/layers.svg" width="32" align="top" alt="">&nbsp; What it does
 
@@ -62,13 +62,14 @@ source.
 
 | Area | What a reader gets | Read more |
 |---|---|---|
-| Crafts | `/crafts/{slug}`: every craft drawn as its monograph document, a curated craft from the cited sections its dossier publishes; the nine category pages beside them | [craft-page.md](docs/contracts/craft-page.md), [monograph-document.md](docs/contracts/monograph-document.md), [category-page.md](docs/contracts/category-page.md) |
+| Crafts | `/crafts/{slug}`: every craft drawn as its monograph document, a curated craft from the cited sections its dossier publishes, and some crafts as a page built by hand (`frontend/public/monographs/`); the nine category pages beside them | [craft-page.md](docs/contracts/craft-page.md), [monograph-document.md](docs/contracts/monograph-document.md), [category-page.md](docs/contracts/category-page.md) |
+| Across crafts | `/explore` opens them: how a craft is made, one idea of science across crafts, trails, workshop sounds, 3D scans, what to look for on a piece, and a screen for exhibitions | [frontend.md](docs/contracts/frontend.md#49-pages-across-crafts-decisions-0296-to-0301) |
 | Answers | `/ask`: a lede and one section per field the question touches, at Basic, Detailed or Expert depth, in English or twelve Indian languages; a sentence without a source is not shown | [explainer.md](docs/contracts/explainer.md), [research.md](docs/contracts/research.md) |
 | Atlas and map | `/map`: craft places and district layers on the Survey of India outline, with the Natural Earth base, relief, rivers and minerals | [region.md](docs/contracts/region.md), [DATA_SOURCES.md](docs/DATA_SOURCES.md) |
 | The MCP studio | `POST /api/mcp`: tools in six groups for a contributor's AI, signed in with OAuth 2.1 | [knowledge-api.md](docs/contracts/knowledge-api.md), [open-work.md](docs/contracts/open-work.md), [mcp-oauth.md](docs/contracts/mcp-oauth.md) |
 | Lessons and voice | lesson packs, the explainer PDF and citation files; a finished explainer read aloud, each word or sentence marked as it is read | [learning.md](docs/contracts/learning.md), [voice.md](docs/contracts/voice.md) |
 | Open data | `/data`: a reproducible release of the open knowledge under CC BY 4.0, deposited on Zenodo with a DOI | [open-data.md](docs/contracts/open-data.md) |
-| Access | six roles from Student to Master Admin; only accounts on the access roster sign in, and only Researchers and above propose knowledge | [roles-and-contributions.md](docs/contracts/roles-and-contributions.md), [ARCHITECTURE.md](docs/ARCHITECTURE.md#students-and-artisans-decision-0083) |
+| Access | six roles from Student to Master Admin; only accounts on the access roster sign in, and every role may propose knowledge | [roles-and-contributions.md](docs/contracts/roles-and-contributions.md), [ARCHITECTURE.md](docs/ARCHITECTURE.md#students-and-artisans-decision-0083) |
 
 ## <img src="docs/readme-kit/assets/icons/workflow.svg" width="32" align="top" alt="">&nbsp; How it works
 
@@ -80,8 +81,8 @@ source.
 Knowledge is stored as claims, each with its sources and an evidence level stored on the claim,
 never inferred from model text; a fact rests on a quoted passage that passed the gates. Pages and
 answers are built from those stored rows, so a page needs no question. The web app on Vercel reaches
-the API through CloudFront; the API runs in two slots behind nginx, beside three more processes on
-the same box: the media worker, the contribution worker and the fetcher.
+the API through CloudFront; the API runs in two slots behind nginx, beside four more processes on
+the same box: the media worker, the contribution worker, the fetcher and the page renderer.
 
 ```mermaid
 %%{init: {"theme":"base","fontFamily":"Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif","themeVariables":{"fontSize":"15px","primaryColor":"#F2E9FE","primaryTextColor":"#1E1B2E","primaryBorderColor":"#9148D2","secondaryColor":"#FAEECD","secondaryTextColor":"#1E1B2E","secondaryBorderColor":"#CD9200","tertiaryColor":"#F3F1FA","tertiaryTextColor":"#1E1B2E","tertiaryBorderColor":"#A7A3BC","mainBkg":"#F2E9FE","nodeBorder":"#9148D2","nodeTextColor":"#1E1B2E","lineColor":"#AA69E9","textColor":"#857F9E","edgeLabelBackground":"#F9F5FF","clusterBkg":"#F9F5FF","clusterBorder":"#D6B6FB","titleColor":"#762CB1"}}}%%
@@ -100,6 +101,7 @@ flowchart LR
     WK["kv-worker<br/>media queue"]
     CW["kv-contributions<br/>queued gates"]
     FE["kv-fetcher<br/>sandboxed reads"]
+    RE["kv-renderer<br/>page previews"]
     S3[("S3<br/>media bucket")]
   end
   PG[("Postgres 17<br/>Supabase, pgvector")]
@@ -116,6 +118,7 @@ flowchart LR
   WK --> S3
   API --> FE
   CW --> FE
+  API --> RE
   API -->|search| SRC
   FE -->|read| SRC
   API --> AI
@@ -132,7 +135,7 @@ flowchart LR
 | Web | Next.js App Router on Vercel; reading pages never redirect to sign-in, while asking and the signed-in tools need a session | [ARCHITECTURE.md](docs/ARCHITECTURE.md#frontend) |
 | Edge | CloudFront ends HTTPS; port 80 on the box answers CloudFront's prefix list only, and nginx refuses a request without the origin header | [RUNBOOK.md](docs/RUNBOOK.md#what-exists) |
 | API | `kv-api@8000` and `kv-api@8001`: a release starts in the idle slot, passes `/health`, then nginx switches to it | [RUNBOOK.md](docs/RUNBOOK.md#deploy) |
-| Workers | `kv-worker` (generated media), `kv-contributions` (queued proposals and their gates), `kv-fetcher` (address-pinned reads with no database and no AWS) | [ARCHITECTURE.md](docs/ARCHITECTURE.md#backend-layers) |
+| Workers | `kv-worker` (generated media), `kv-contributions` (queued proposals and their gates), `kv-fetcher` (address-pinned reads with no database and no AWS), `kv-renderer` (draws a page preview so its faults are seen before it is proposed) | [ARCHITECTURE.md](docs/ARCHITECTURE.md#backend-layers) |
 | Data | Postgres 17 on Supabase through the session pooler, with pgvector, PostGIS, pg_trgm, unaccent and citext; a private S3 bucket behind presigned links | [RUNBOOK.md](docs/RUNBOOK.md#connection-budget) |
 | Sources | scholarly, reference, web and picture adapters, one per service, plus the field voices of both portals | [DATA_SOURCES.md](docs/DATA_SOURCES.md) |
 
@@ -160,7 +163,8 @@ sequenceDiagram
   A->>M: search_sources, read_source
   A->>M: propose_facts, one to 25
   M-->>A: A ticket for each, QUEUED
-  W->>W: QUOTES, SOURCE, DUPLICATE, NOVELTY
+  W->>W: QUOTES, SOURCE, SUPPORT
+  W->>W: DUPLICATE, NOVELTY
   Note over W,R: The review switch and trust tier<br/>publish it or hold it for review
   W->>R: A fact that waits
   A->>M: get_proposal
@@ -186,7 +190,7 @@ sequenceDiagram
 
 | Layer | Stack |
 |---|---|
-| Web | Next.js 16, React 19, Tailwind 4, framer-motion 15, 3Dmol.js 3.0, TypeScript 6; the Alum & Indigo design system |
+| Web | Next.js 16, React 19, Tailwind 4, framer-motion 15, 3Dmol.js 3.0, TypeScript 7; the Alum & Indigo design system |
 | API | FastAPI on Python 3.15, SQLAlchemy 2.1 with Alembic and psycopg 3, pgvector, Pint, trafilatura and pypdf, citeproc-py, fpdf2 and python-pptx |
 | Models | Anthropic, Gemini, OpenAI and DeepSeek behind one AI router, ElevenLabs for voice and sound |
 | Data | Postgres 17 on Supabase with pgvector, PostGIS, pg_trgm, unaccent and citext; S3; Redis on the box |
@@ -219,7 +223,7 @@ type-checks, builds, dev servers or browsers (owner, 2026-11-20). Every suite ru
    ```
 
    In `frontend/`, `npx eslint <changed files>`.
-4. Push a branch to the `deploy` remote and open a draft pull request; Backend checks, Frontend
+4. Push a branch to this repository and open a draft pull request; Backend checks, Frontend
    checks, Hygiene and the README check run on it.
 5. To see a branch before it ships, deploy a Vercel preview from the repository root and run
    **Capture screens** or **Monograph parity** on it ([RUNBOOK.md](docs/RUNBOOK.md#deploy)).
@@ -248,7 +252,7 @@ type-checks, builds, dev servers or browsers (owner, 2026-11-20). Every suite ru
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme-kit/assets/timeline-dark.svg">
-  <img src="docs/readme-kit/assets/timeline-light.svg" width="100%" alt="Rounds: 1 fields, gates and OAuth; 2 the review queue and uploads; 3 one monograph template; 4 every craft a document; 5 the answer page and every field; 6 curated crafts as documents; 7 knowledge made over MCP">
+  <img src="docs/readme-kit/assets/timeline-light.svg" width="100%" alt="Rounds from 19 November to 25 December 2026: gates, OAuth and one template; every craft a document; debt, review and quality; pages built by hand; one record per source; pages across crafts; faster checks and stored quotes read again">
 </picture>
 
 Before the rounds, the foundation and the answer experience's phases A to D were built by 18
@@ -267,6 +271,10 @@ November 2026 ([PROGRESS.md](docs/PROGRESS.md#done)). Decision 0101's track of r
 | Review round | 23–24 Nov 2026 | two whole-codebase adversarial reviews and their fixes, each release proved on production: the first clean production questions run, generated pages in the approved Kutch Ajrakh form, MCP codes and robots rules hardened, deploys that never go back, and the first answered voice agent turn |
 | Quality round | 24–25 Nov 2026 | every page built over MCP held to the Kutch Ajrakh bar: open-licence pictures found and credited by a tool, the rendered preview, maps from resolved places, the colour key, interactives composed from facts, the art kit and its scenes, answers drawing kit figures, PDF and Word downloads of every page, the phone budget, admins removing and editing published content over MCP, and answers' pictures of the craft's own world, never a shop's; then an adversarial review's fixes and contributors' AI clients looking at the pictures answers show |
 | UX round | 26–27 Nov 2026 | a contributor's AI builds a page at the Kutch Ajrakh bar from one line: pages set as their layout places them, figures that play, maps on the site's own base, figures the AI codes over cited data, a playbook of the design thinking, the MCP server's skills, tasks, questions and file uploads, and every decision confirmed by a person in their own MCP client; then the tool list as Anthropic's Connectors Directory reads it, and the submission |
+| Open limits | 28–29 Nov 2026 | sections of a page proposed over MCP, sessions that last a year, craft pages built by hand and merged once their checks pass, and the limits on roles, research, pictures and page design lifted |
+| Sources round | 2–13 Dec 2026 | every source graded by its registry record and held once, a SUPPORT gate that asks whether a quote states the fact, two reading tools for answers composed elsewhere, the move to this organisation, and the tests cut to what catches a bug |
+| Reading round | 19–23 Dec 2026 | how a craft is made, ideas of science across crafts, trails, workshop sounds, 3D scans, a guide to telling a real piece, the exhibition screen and eleven crafts with a page built by hand; roles on AWS split by purpose |
+| Upkeep round | 24–25 Dec 2026 | faster checks and deploys, every package on its newest release, and stored quotes, sources and pages read again and corrected |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme-kit/assets/divider-dark.svg">

@@ -53,15 +53,15 @@
     ]
   },
   "timeline": {
-    "label": "Rounds: 1 fields, gates and OAuth; 2 the review queue and uploads; 3 one monograph template; 4 every craft a document; 5 the answer page and every field; 6 curated crafts as documents; 7 knowledge made over MCP",
+    "label": "Rounds from 19 November to 25 December 2026: gates, OAuth and one template; every craft a document; debt, review and quality; pages built by hand; one record per source; pages across crafts; faster checks and stored quotes read again",
     "items": [
-      { "date": "19 Nov", "title": "Round 1", "sub": "Fields, gates, OAuth" },
-      { "date": "19 Nov", "title": "Round 2", "sub": "Review queue, uploads" },
-      { "date": "19 Nov", "title": "Round 3", "sub": "One monograph template" },
-      { "date": "20 Nov", "title": "Round 4", "sub": "Every craft a document" },
-      { "date": "20 Nov", "title": "Round 5", "sub": "Answer page, every field" },
-      { "date": "20 Nov", "title": "Round 6", "sub": "Curated crafts as documents" },
-      { "date": "20 Nov", "title": "Round 7", "sub": "Knowledge made over MCP", "now": true }
+      { "date": "19 Nov", "title": "Rounds 1–3", "sub": "Gates, OAuth, one template" },
+      { "date": "20 Nov", "title": "Rounds 4–7", "sub": "Every craft a document" },
+      { "date": "25 Nov", "title": "Quality", "sub": "Debt, review, quality" },
+      { "date": "29 Nov", "title": "Open limits", "sub": "Pages built by hand" },
+      { "date": "13 Dec", "title": "Sources", "sub": "One record per source" },
+      { "date": "23 Dec", "title": "Reading", "sub": "Pages across crafts" },
+      { "date": "25 Dec", "title": "Upkeep", "sub": "Quotes read again", "now": true }
     ]
   },
   "divider": { "label": "Section divider" },
