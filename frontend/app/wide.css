@@ -12,18 +12,22 @@
       grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 
-    .kv-wall > :first-child:has(~ :last-child:nth-child(5n + 1)) {
+    .kv-wall.kv-wall:has(> :last-child:nth-child(5n + 1):not(:nth-child(20n + 1))) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .kv-wall > :first-child:has(~ :last-child:nth-child(20n + 1)) {
       grid-column: span 2;
     }
 
-    .kv-wall > :first-child:has(~ :last-child:nth-child(5n + 1)) > a > :first-child {
+    .kv-wall > :first-child:has(~ :last-child:nth-child(20n + 1)) > a > :first-child {
       position: relative;
       flex: 1 1 0;
       min-height: 0;
       aspect-ratio: auto;
     }
 
-    .kv-wall > :first-child:has(~ :last-child:nth-child(5n + 1)) > a > :first-child img {
+    .kv-wall > :first-child:has(~ :last-child:nth-child(20n + 1)) > a > :first-child img {
       position: absolute;
       inset: 0;
       height: 100%;
@@ -35,18 +39,22 @@
       grid-template-columns: repeat(6, minmax(0, 1fr));
     }
 
-    .kv-wall > :first-child:has(~ :last-child:nth-child(6n + 1)) {
+    .kv-wall.kv-wall:has(> :last-child:nth-child(6n + 1):not(:nth-child(30n + 1))) {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .kv-wall > :first-child:has(~ :last-child:nth-child(30n + 1)) {
       grid-column: span 2;
     }
 
-    .kv-wall > :first-child:has(~ :last-child:nth-child(6n + 1)) > a > :first-child {
+    .kv-wall > :first-child:has(~ :last-child:nth-child(30n + 1)) > a > :first-child {
       position: relative;
       flex: 1 1 0;
       min-height: 0;
       aspect-ratio: auto;
     }
 
-    .kv-wall > :first-child:has(~ :last-child:nth-child(6n + 1)) > a > :first-child img {
+    .kv-wall > :first-child:has(~ :last-child:nth-child(30n + 1)) > a > :first-child img {
       position: absolute;
       inset: 0;
       height: 100%;
@@ -74,7 +82,7 @@
       grid-column: -4 / span 3;
     }
 
-    .kv-shelf:not([data-open], [data-big]) .kv-shelf-lead-end:has(~ :last-child:nth-child(-n + 4)) {
+    .kv-shelf:not([data-open], [data-big]) .kv-shelf-lead-end:is(:last-child, :has(~ :last-child:nth-child(-n + 4))) {
       grid-column: 1 / span 3;
     }
 
@@ -116,7 +124,7 @@
       grid-column: -5 / span 4;
     }
 
-    .kv-shelf:not([data-open], [data-big]) .kv-shelf-lead-end:has(~ :last-child:nth-child(-n + 4)) {
+    .kv-shelf:not([data-open], [data-big]) .kv-shelf-lead-end:is(:last-child, :has(~ :last-child:nth-child(-n + 4))) {
       grid-column: 1 / span 4;
     }
 
@@ -352,7 +360,7 @@
   }
 
   .kv-wide .kv-line {
-    max-width: 28.5em;
+    max-width: 27.5em;
   }
 
   .kv-wide .kv-wall span.text-caption {
