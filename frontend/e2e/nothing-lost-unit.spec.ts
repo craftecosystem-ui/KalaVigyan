@@ -102,7 +102,7 @@ test("a corrected paragraph is seen again under its correction, and only in the 
     await browserPage.setContent(MAIN.replace(`<figure id="${LOOK}"`, `<figure id="${figure}"`).replace("<h3", `<p>${words} in six stages</p><h3`));
     await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
     await browserPage.evaluate(installEyes, { corrections: named, side });
-    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => { name: string }[] } }).kvEyes.seen().map((one) => one.name).find((name) => name.includes("in six stages")));
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => { name: string }[] } }).kvEyes.seen().map((one) => one.name).find((name) => name.startsWith("p ") && name.includes("in six stages")));
   };
   const was = await seen(named[0].was, "was");
   expect(was).toBe("p [corrected: it describes the work] in six stages");

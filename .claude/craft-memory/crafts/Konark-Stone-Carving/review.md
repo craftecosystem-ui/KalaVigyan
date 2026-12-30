@@ -338,7 +338,7 @@ The reviewer passed commit 692b6ecf. What changed after it was not part of that 
 
 - The captions of Figs. 30 and 38 say that the drawing is under the licence of its photograph, CC BY-SA 4.0, with links.
 - Below the older figures `fig-gi-kinds`, `fig-replicas`, `fig-who-buys` and `fig-five-stones` one new line each names the licence of the drawings traced from share-alike photographs. The figures themselves are unchanged.
-- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
 
 The page as released:
 

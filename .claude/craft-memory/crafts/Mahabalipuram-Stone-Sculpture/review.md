@@ -100,7 +100,7 @@ The reviewer passed commit ba1dec90. What changed after it was not part of that 
 - One sentence of the making chapter was put right (640e9d5f).
 - A new line below Fig. 22 names the licence of the lines drawn over its photograph.
 - "1 face" in `pic-goddess-head-and-crown` stands a little further left, so that it is whole at 360 px with larger text.
-- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
 
 The page as released:
 
