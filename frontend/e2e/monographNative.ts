@@ -43,8 +43,33 @@ export function servedMain(): string {
   return page.slice(page.indexOf(MAIN_OPEN) + MAIN_OPEN.length, page.lastIndexOf(MAIN_CLOSE));
 }
 
+const DRAWING_TAG = /<([a-z]+)\b[^>]*\sdata-drawing="[^"]*"[^>]*>/;
+
+export function withoutDrawings(html: string): string {
+  let rest = html;
+  for (let found = DRAWING_TAG.exec(rest); found; found = DRAWING_TAG.exec(rest)) {
+    const same = new RegExp(`<(/?)${found[1]}\\b[^>]*>`, "g");
+    same.lastIndex = found.index;
+    let depth = 0;
+    let end = rest.length;
+    for (let tag = same.exec(rest); tag; tag = same.exec(rest)) {
+      depth += tag[1] ? -1 : 1;
+      if (depth === 0) {
+        end = tag.index + tag[0].length;
+        break;
+      }
+    }
+    rest = rest.slice(0, found.index) + rest.slice(end);
+  }
+  return rest;
+}
+
+export function drawnWhole(document: MonographDocument = goldenDocument()): string {
+  return renderToStaticMarkup(createElement(AuthoredShell, { document, shell: document.shell ?? "" })).replace(REACT_ONLY, "");
+}
+
 export function drawnMain(document: MonographDocument = goldenDocument()): string {
-  const html = renderToStaticMarkup(createElement(AuthoredShell, { document, shell: document.shell ?? "" })).replace(REACT_ONLY, "");
+  const html = withoutDrawings(drawnWhole(document));
   return html.slice(html.indexOf(SHELL_OPEN) + SHELL_OPEN.length, html.lastIndexOf(SHELL_CLOSE));
 }
 

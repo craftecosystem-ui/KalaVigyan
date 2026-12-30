@@ -1,0 +1,196 @@
+{
+ "lane": "C",
+ "craft": "Bagru-Hand-Block-Print",
+ "how": "Set apart by the lead's decision of 2026-12-30. NOT to be sent and not to be used on the page. Each entry has its reason. The quotes have to be read on the publisher's page, or a better study found, before any of them goes back.",
+ "facts": [
+  {
+   "why_held": "The study chose its 250 children on purpose, one of its figures adds up to 96%, the journal is little known, and the subject is grave and touches families.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In a 2023 study of 250 working children in Bagru's block printing, 23% said they had been exposed to bleaching agents and dyes without gloves.",
+   "sources": [
+    {
+     "url": "https://www.allsocialsciencejournal.com/article/1574/download",
+     "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
+     "doi": "10.54660/IJSSER.2023.2.3.18-25",
+     "quotes": [
+      {
+       "text": "responses obtained from 250 respondents selected through purposive sampling",
+       "locator": "methodology, p. 21"
+      },
+      {
+       "text": "23% stated that they have been exposed to bleaching agents and dyes chemicals without gloves",
+       "locator": "Fig 4, p. 23"
+      },
+      {
+       "text": "children engaged in labour in the hand block printing industry of Bagru, Jaipur",
+       "locator": "methodology, p. 21"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-05"
+  },
+  {
+   "why_held": "The study chose its 250 children on purpose, one of its figures adds up to 96%, the journal is little known, and the subject is grave and touches families.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In a 2023 study of 250 working children in Bagru's block printing, chosen on purpose and not by chance, 65% said the work harms their health and 27% said it does not.",
+   "sources": [
+    {
+     "url": "https://www.allsocialsciencejournal.com/article/1574/download",
+     "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
+     "doi": "10.54660/IJSSER.2023.2.3.18-25",
+     "quotes": [
+      {
+       "text": "responses obtained from 250 respondents selected through purposive sampling",
+       "locator": "methodology, p. 21"
+      },
+      {
+       "text": "Majority (65%) of children reported that their work does negatively affect their health. In contrast, 27% stated that they do not experience any such negative effects",
+       "locator": "Fig 1, p. 21"
+      },
+      {
+       "text": "children engaged in labour in the hand block printing industry of Bagru, Jaipur",
+       "locator": "methodology, p. 21"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g56-01"
+  },
+  {
+   "why_held": "The study chose its 250 children on purpose, one of its figures adds up to 96%, the journal is little known, and the subject is grave and touches families.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "In a 2023 study of 250 working children in Bagru's block printing, 118 said they work at night, which the authors tie to orders, and 132 said they do not.",
+   "sources": [
+    {
+     "url": "https://www.allsocialsciencejournal.com/article/1574/download",
+     "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
+     "doi": "10.54660/IJSSER.2023.2.3.18-25",
+     "quotes": [
+      {
+       "text": "118 children said they work at night, while 132 reported that they do not. Working in night totally depends upon their order demand.",
+       "locator": "Fig 5, p. 23"
+      },
+      {
+       "text": "responses obtained from 250 respondents selected through purposive sampling",
+       "locator": "methodology, p. 21"
+      },
+      {
+       "text": "children engaged in labour in the hand block printing industry of Bagru, Jaipur",
+       "locator": "methodology, p. 21"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-14"
+  },
+  {
+   "why_held": "The study chose its 250 children on purpose, one of its figures adds up to 96%, the journal is little known, and the subject is grave and touches families.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "The 2023 study of working children in Bagru says the line between learning the craft and being put to work is blurred there: children wash cloth, prepare dyes, carry and dry.",
+   "sources": [
+    {
+     "url": "https://www.allsocialsciencejournal.com/article/1574/download",
+     "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
+     "doi": "10.54660/IJSSER.2023.2.3.18-25",
+     "quotes": [
+      {
+       "text": "The line between learning a craft and being engaged in labour is blurred in Bagru",
+       "locator": "section 4, p. 20-21"
+      },
+      {
+       "text": "Children assist in activities such as washing fabrics, preparing dyes, carrying materials, drying printed cloth and cleaning workspaces.",
+       "locator": "section 4, p. 20-21"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-15"
+  },
+  {
+   "why_held": "Known only from an abstract that OpenAlex serves as an index of words and a script put back in order; the running text was not seen.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HEALTH"
+   ],
+   "statement": "Meherose Borthwick writes that women who marry into Bagru's Chhipa families wear bright saris both for the house and for printing, and often lament that veiling limits their movements and voices.",
+   "sources": [
+    {
+     "url": "https://api.openalex.org/works/W7134067371",
+     "title": "Borthwick, Wifehood Worn: Veiling and Gendered Dress Practices in a Textile Printing Caste (abstract)",
+     "doi": "10.1080/00141844.2026.2628853",
+     "quotes": [
+      {
+       "text": "Chhipa (printer caste) women who marry into Bagru families, and by extension, the town’s textile craft cottage industry, fashion themselves in adorned, colourful saris for everyday domestic and printing tasks.",
+       "locator": "abstract"
+      },
+      {
+       "text": "Wives often lament, however, that local dress norms, particularly around veiling, constrain their movements and voices at home and elsewhere.",
+       "locator": "abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g59-01"
+  },
+  {
+   "why_held": "Known only from an abstract that OpenAlex serves as an index of words and a script put back in order; the running text was not seen.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "In Bagru's printing community the veil drawn with the sari stands for tradition and respect, writes Meherose Borthwick, and it also marks craft, caste and place.",
+   "sources": [
+    {
+     "url": "https://api.openalex.org/works/W7134067371",
+     "title": "Borthwick, Wifehood Worn: Veiling and Gendered Dress Practices in a Textile Printing Caste (abstract)",
+     "doi": "10.1080/00141844.2026.2628853",
+     "quotes": [
+      {
+       "text": "Veiling with the sari symbolises tradition and respect among Hindus regionally and affirms heritage spheres of craft, caste, and place in Bagru’s printing community.",
+       "locator": "abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g59-02"
+  },
+  {
+   "why_held": "Known only from an abstract that OpenAlex serves as an index of words and a script put back in order; the running text was not seen.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Badshah Miyan and Giriraj Chippa worked with the artist Yunus Khimani to make contemporary art from Bagru's red-black syahi-begar printing and its indigo dabu, a 2025 paper reports.",
+   "sources": [
+    {
+     "url": "https://api.openalex.org/works/W4413024353",
+     "title": "Rustagi, Bagru Textiles: Recontextualizing Traditional Craft as Contemporary Art (abstract, 2025)",
+     "doi": "10.1080/14759756.2025.2525055",
+     "quotes": [
+      {
+       "text": "Badshah Miyan, Giriraj Chippa and artist Yunus Khimani who experimented with traditional Bagru Syahi-Begar (red-black print) and mud-resist indigo Dabu printing",
+       "locator": "abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-08"
+  }
+ ]
+}

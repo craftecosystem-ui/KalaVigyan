@@ -1,0 +1,232 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "To give cloth a blue ground, sometimes done for resist printing, sunken vats 2 metres deep, called math, are used and filled with indigo, lime, molasses and water.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Sometimes, particularly for resist printing, the fabric may be imparted a blue background colour. For this purpose, 2m deep sunken vats (math) are used and filled with indigo, lime, molasses, and water.",
+       "locator": "p. 9"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "A workshop which once had two-feet-long paatiyas (low tables) came to be equipped with twenty-feet-long tables, to accommodate large fabric sizes and larger production volumes.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "growing awareness for handmade, environment friendly products has increased demand for our work. My workshop, which once had two-feet-long paatiyas (low tables) is now equipped with twenty-feet-long tables to accommodate large fabric sizes and larger production volumes.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra Chhipa's earliest memory is of sitting under a four-by-four foot wide wooden table at his father's feet; his own spacious studio was lined with vast tables.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Vijendra Chhipa’s earliest memory is of sitting under a four-by-four foot wide wooden table, at his father’s feet",
+       "locator": "portrait"
+      },
+      {
+       "text": "his own well-lit, airy and spacious studio, which is lined with vast, endless tables, walls covered with shelves that hold blocks of every style and vintage. Born to the fourth generation of a family of dyers and printers, Vijendra always loved fabric",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In the dabu process the cloths are dipped in tubs of indigo dye for 20 minutes, and the fabric is then kept in sunlight to dry the indigo solution.",
+   "sources": [
+    {
+     "url": "https://www.ijsr.net/archive/v14i2/SR25207204004.pdf",
+     "title": "Dabu: A Comprehensive Study of Mud Resist Print's Evolution in Traditional to Contemporary, Anjali Singh, International Journal of Science and Research 14(2), 2025",
+     "licence": "CC BY 4.0",
+     "doi": "10.21275/sr25207204004",
+     "quotes": [
+      {
+       "text": "dip in indigo dyes tubs for 20 minutes hold to absorbed dyes by cloths.",
+       "locator": "Page 657, Dabu process"
+      },
+      {
+       "text": "completion of this step again fabric will be kept in sun light to dry the indigo solution. At last dried prepare fabric will wash till remove extra colour perfectly. The process can be repeated for double dabu",
+       "locator": "Page 657, Dabu process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g20-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The outline block is usually used to print ferrous, and sometimes the background block is applied before the outline block.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "Usually ferrous is printed with the outline block",
+       "locator": "Page 21, Printing"
+      },
+      {
+       "text": "some times the background block is applied before the outline block.",
+       "locator": "Page 21, Printing"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g24-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The colour red doesn't show up as red when printed, so the fabric is boiled in water with alizarin in a tambadi, a copper vessel, which brings out the red.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+     "title": "Bagru Block Print, Rajasthan, Gaatha",
+     "quotes": [
+      {
+       "text": "The colour red doesn’t show up as red when printed. So, the fabric gets boiled in water with alizarin in a tambadi (copper vessel), which brings out the red.",
+       "locator": "Paragraph on red"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g03-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "The process is to be carried out in cold and less vigorously, or else the mud printed motifs may leach out or bleed, spoiling the whole design.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "When washed, the printed motif appears white on dyed background. Process is to be carried out in cold, less vigorously or else mud printed motifs may leach out or bleed, spoiling the whole design.",
+       "locator": "Section 7, Dabu Resist"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g19-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "A 60-year-old woman noted two changes in her 40-year career: the sponge cushion, saanjh, which reduced strain on the hand, and standing tables that replaced sitting platforms.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "A 60-year-old woman noted two changes in her 40-year career. She mentioned introduction of saanjh (sponge cushion), which reduced strain on hand, and standing tables that replaced sitting platforms.",
+       "locator": "section 3.3, p. 8"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "In fieldwork with 47 women artisans in Sanganer and Bagru, standing tables enable the faster production needed for export demands, and women unable or unwilling to adopt them find themselves relegated to the slowest, lowest-paid work.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "Drawing from extended ethnographic fieldwork (2019-2022) in Sanganer and Bagru involving 47 women artisans",
+       "locator": "section 3.3, p. 8"
+      },
+      {
+       "text": "Standing tables enable faster production needed to speed up the export demands and massscale production. Women unable or unwilling to adopt standing tables find themselves relegated to slowest, lowest-paid work.",
+       "locator": "section 3.3, p. 8"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Fabric printed with begar paste is washed, dried and, if needed, printed again with dabu before immersing in neel, or indigo dye, to produce a deep blue colour.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "DABU: A unique style of mud printing, Jasminder Kaur, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "in areas printed with begar paste. The fabric is then washed & dried and if needed, printed again with dabu before immersing in neel or indigo dye to produce a deep blue colour.",
+       "locator": "book page 160, Application of dabu"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g22-01"
+  }
+ ]
+}

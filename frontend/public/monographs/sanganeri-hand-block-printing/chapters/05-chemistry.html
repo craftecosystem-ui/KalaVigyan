@@ -180,7 +180,7 @@
 #fig-sun-bleach .sb-l-cl, #fig-sun-bleach .sb-sec[data-sun="on"][data-wet="on"] .sb-l-st { display: none; }
 #fig-sun-bleach .sb-sec[data-sun="on"][data-wet="on"] .sb-l-cl { display: inline; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-sun-bleach .sb-mol, :root:not([data-reduced-motion="true"]) #fig-sun-bleach .sb-frag, :root:not([data-reduced-motion="true"]) #fig-sun-bleach .sb-gfib { transition: opacity var(--dur-oxidise) var(--ease-inout), fill var(--dur-oxidise) var(--ease-inout), transform var(--dur-panel) var(--ease-out); } }
-@media (min-width: 768px) { #fig-sun-bleach .sb-ctl { grid-template-columns: auto auto minmax(0, 1fr); column-gap: var(--space-6); } #fig-sun-bleach .sb-sec { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); } #fig-sun-bleach .sb-read { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 768px) { #fig-sun-bleach .sb-ctl { display: flex; flex-wrap: wrap; column-gap: var(--space-6); } #fig-sun-bleach .sb-dung { flex: 1 1 9rem; min-width: 0; } #fig-sun-bleach .sb-sec { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); } #fig-sun-bleach .sb-read { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 #fig-pleated-tank .pt-wall { fill: none; stroke: var(--ink-1); stroke-width: 3; stroke-linejoin: round; }
 #fig-pleated-tank .pt-liq { fill: var(--raised); stroke: var(--ink-2); stroke-width: 1; }
 #fig-pleated-tank .pt-cloth { fill: none; stroke: var(--ink-1); stroke-width: 3.2; stroke-linejoin: round; stroke-linecap: round; }

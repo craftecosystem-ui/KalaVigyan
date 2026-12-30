@@ -3,9 +3,10 @@ import { join } from "node:path";
 
 import { expect, test, type Browser, type BrowserContext, type Page } from "@playwright/test";
 
-import { contextOptions, DESKTOP, WIDE, type Scheme } from "../production/matrix";
+import { contextOptions, DESKTOP, SMALL_PHONE, TABLET, WIDE, type Scheme, type Width } from "../production/matrix";
 import { passPreviewProtection } from "../production/preview";
 
+import { setAdditionsAside } from "./parityAdditions";
 import { borrowedCases, pagesToVisit, type SubjectPage } from "./parityBorrowed";
 import { driftSteps, heightDifferences, sectionHeights, type DriftReport } from "./parityDrift";
 import { listedPages, PARITY_CHECK, PARITY_REPORT_DIR, readListing } from "./parityListing";
@@ -13,6 +14,7 @@ import { chapterIds, lineDiff, pixelDifference, type PixelDifference } from "./p
 import { clearedShot, type ClearedPlace, type ClearedShot } from "./parityOverlays";
 import { alignPhase } from "./parityPhase";
 import { placeBorrows, placeFacts, strayBorrows } from "./parityPlaces";
+import { frameLog, repeatedOnDeadlock, repeatLine, type Repeat } from "./parityRepeat";
 import { restingVat } from "./parityRest";
 import { failures, pagePass, type PassReport } from "./parityRun";
 import { ancestorLayers, chapterOffsets, elementStyles, fontReport, selfHostedFaces, servedFaces, styleDifferences, type StyleDifference } from "./parityStyles";
@@ -20,6 +22,7 @@ import { PageVisit, STEP_MS } from "./parityVisit";
 
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
+const ADDITIONS = ["cloth", "river", "star", "vat"];
 const PIXEL_TOLERANCE = 0.02;
 const SHOT_TIMEOUT_MS = 10_000;
 const CHAPTERS_TIMEOUT_MS = 15 * 60_000;
@@ -62,6 +65,10 @@ async function bothPages(context: BrowserContext): Promise<Visits> {
   const approved = await PageVisit.inNewPage(context, APPROVED);
   await servedFaces(approved.page, await rendered.step("list its self-hosted fonts", () => selfHostedFaces(rendered.page)));
   await approved.openSettled();
+  const aside = await rendered.step("set the drawings added since the approval aside", () => setAdditionsAside(rendered.page));
+  report("additions.json", aside);
+  expect([...aside.drawings].sort(), "the drawings added to the approved page").toEqual(ADDITIONS);
+  expect(aside.layoutRules, "the rules that place a chapter's photograph beside its words").toBeGreaterThan(0);
   return { approved, rendered };
 }
 
@@ -171,9 +178,9 @@ test("a citation and the first figure answer as on the approved page", async ({ 
   expect(answers.rendered).toEqual(answers.approved);
 });
 
-async function wideContext(browser: Browser, scheme: Scheme): Promise<BrowserContext> {
+async function ownContext(browser: Browser, width: Width, scheme: Scheme): Promise<BrowserContext> {
   const base = process.env.E2E_BASE_URL ?? "";
-  const context = await browser.newContext({ ...contextOptions(WIDE, scheme), baseURL: base || undefined, reducedMotion: "reduce" });
+  const context = await browser.newContext({ ...contextOptions(width, scheme), baseURL: base || undefined, reducedMotion: "reduce" });
   await passPreviewProtection(context, base, process.env.E2E_VERCEL_BYPASS ?? "");
   await restingVat(context);
   return context;
@@ -192,16 +199,26 @@ for (const visit of VISITS) {
   test(`every component borrowed from Kutch Ajrakh draws on ${visit.path} as on Kutch Ajrakh's page`, async ({ browser, context, viewport }) => {
     test.setTimeout(BORROWED_PAGE_TIMEOUT_MS);
     const cases = CASES.filter((found) => found.page.path === visit.path);
-    const width = viewport?.width ?? 0;
     const scheme: Scheme = test.info().project.use.colorScheme === "dark" ? "dark" : "light";
-    const wide = width === DESKTOP.viewport.width ? await wideContext(browser, scheme) : null;
-    const passes = [{ width, context }, ...(wide ? [{ width: WIDE.viewport.width, context: wide }] : [])];
+    const width = [SMALL_PHONE, TABLET, DESKTOP].find((known) => known.viewport.width === viewport?.width) ?? DESKTOP;
     const reports: Record<string, PassReport> = {};
-    try {
-      for (const pass of passes) reports[String(pass.width)] = await pagePass(pass.context, visit, cases, (name, image) => report(`${pass.width}-${name}`, image));
-    } finally {
-      await wide?.close();
+    const repeats: Repeat[] = [];
+    const told = (repeat: Repeat) => {
+      repeats.push(repeat);
+      console.log(`::warning title=Chrome deadlock, page repeated::${repeatLine(repeat)}`);
+    };
+    for (const drawn of width === DESKTOP ? [DESKTOP, WIDE] : [width]) {
+      const pass = async (repeat: number) => {
+        const own = drawn === width && repeat === 0 ? null : await ownContext(browser, drawn, scheme);
+        try {
+          return await pagePass(own ?? context, visit, cases, (name, image) => report(`${drawn.viewport.width}-${name}`, image));
+        } finally {
+          await own?.close();
+        }
+      };
+      reports[String(drawn.viewport.width)] = await repeatedOnDeadlock(`${visit.path} at ${drawn.viewport.width} px`, frameLog(browser), pass, told);
     }
+    report(`repeats-${visit.slug}.json`, repeats);
     report(`borrowed-${visit.slug}.json`, reports);
     expect(Object.values(reports).flatMap(failures), `borrowed components on ${visit.path} that draw unlike their home (see borrowed-${visit.slug}.json)`).toEqual([]);
   });

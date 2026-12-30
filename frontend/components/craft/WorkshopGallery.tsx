@@ -37,7 +37,7 @@ export function WorkshopGallery({ first }: { first: FieldVoicesList }) {
       <h2 id={headingId} className="font-reading text-h3 text-ink-1">
         {GALLERY_HEADING}
       </h2>
-      <div id={listId} className="grid min-w-0 gap-8">
+      <div id={listId} className="kv-photo-groups grid min-w-0 gap-8">
         {photoGroups(list.shown).map((group) => (
           <section key={group.key} className="grid min-w-0 gap-3" data-testid="photo-group">
             <h3 className="font-ui text-h4 text-ink-1">{group.label}</h3>

@@ -278,3 +278,68 @@ A fresh reviewer who built none of it compared every changed line of the page wi
 Verdict: PASS
 
 Page: a5401f7f686f6b24
+
+## Review: the new drawings, second look, 2026-12-31
+
+Render: run 52817658824 (every figure, five widths, light and dark; 40a84859, which has the same page as 685b6202) and run 52820918635 (the whole page at 360 and 1440; 685b6202 itself). The version judged is 692b6ecf2c8172c9b947a27952d9d845e3aba372, one commit later. It changes only two captions and the sources of Fig. 30; its text was read in full and its pictures were not opened. Its own runs, 52823564150 (Craft page) and 52823564314 (Nothing lost), succeeded.
+
+### Method
+
+- **What is new.** Fig. 30 (`fig-seven-states`), Fig. 34 (`fig-days-in-stone`) and Fig. 38 (`fig-raking-sun`), and five corrected figure numbers. This look judges the mends made since the first review, at 457509e0, and whatever else changed with them in this page's files.
+- **Seen by eye.** Fig. 30 at 390, 1440 and 2560, at rest and with state 5 chosen, and at 360 with text at 130 %. Fig. 34 at 390, 1440 and 2560. Fig. 38 at 390, 1440 and 2560: at rest, cut, with a layer taken off, and in the evening. Light and dark were both seen for each figure; the widest of Figs. 30 and 34 was seen in light only.
+- **Facts.** The facts now named were compared with the quotes read whole in the first review. 0c70f61d and a8ef89fb were read again for 692b6ecf. The sources themselves were not opened.
+- **By script only.** The sun's path and the keys were read in the scripts, not tried on a device.
+- **Not judged.** That the old figures are unchanged: a machine check proves it.
+
+### What was mended
+
+1. **The days of Fig. 34 have their source.** b22cb620 (source 80) stands in place of 460541ff, and the source line names both interviews.
+2. **The first line is pencil.** It is drawn grey in Figs. 30 and 38, and both captions send the reader to the carver of Fig. 28. 298aa044 is named in both figures and a6e43f1e in Fig. 30.
+3. **The simplified carving and the order of work are owned.** Both captions say that rosettes stand where the wheel has figures. Fig. 30 says that the states are those of today's carvers and the GI journal, and that "no source here records how the temple's own wheels were cut".
+4. **The ratio is called a ratio.** The first row of Fig. 34 reads "For each day on the rest, four in the crevices", and the caption says that it is not the time of a whole piece.
+5. **"The rest" on hard stone is given as the page's own reading**, in the caption.
+6. **The words of the states no longer fade.** The chosen state has a heavier line above it.
+7. **The slider's frame clears "early", "noon" and "late"**, seen at 390, 1440 and 2560.
+8. **The drilled holes stand in their own sector.** With state 5 chosen they are clear of the veil.
+9. **The seven buttons carry their names**, and wrap cleanly at 360 with text at 130 %.
+10. **The cells of Fig. 34 have whole shadows and clean curls**, also at 2560.
+11. **The sun goes the right way.** It shines from the right in the morning and from the left in the evening, as on a wall that faces south. The script, the resting picture, its description and the caption agree.
+
+### What holds
+
+- The order of the states is that of Fig. 31. The planes, the drilling to depth and the removal of the tool marks with flat chisels are the GI journal's words.
+- The eight broad and eight thin spokes agree with the photograph.
+- The five corrected figure numbers are right, and the new references to Fig. 28 resolve.
+- Nothing new went wrong in the three figures: no word is cut, no label lies on another, and light and dark are both legible.
+
+### The three small points, mended in 692b6ecf
+
+1. **Fig. 38 now says whose order of work it shows:** "that of today's carvers and the GI journal; no source here records how the temple's own wheels were cut".
+2. **Both captions own the rim as well:** "plain spirals where its rim is carved".
+3. **Fig. 30 names 0c70f61d and a8ef89fb**, and its source line has gained source 29.
+   - a8ef89fb carries state 3 ("We finish roughing out the work. After roughing it out, then we carve it"), state 6 (the jewellery, eyes, lips, nose, body and fingers are shaped) and state 7 ("then we rub it down. Rubbing down means we clean it up"). It does not speak of tool marks; for those the figure has 63305081.
+   - 0c70f61d carries state 7: "Finally, all surfaces are meticulously finished."
+
+Nothing small is left open in the new figures.
+
+### Open, outside the new drawings
+
+The width check of run 52817658824 failed for this page. It lists labels cut in eight older figures: at 360 in `fig-iron-stone`, `fig-record`, `fig-murti-price`, `fig-concept-atlas`, `fig-lost-stones` and `fig-which-mountain`, and at 768 in `fig-masters` and `fig-gi-kinds`. None is in a new figure. In the pictures of 685b6202 at 360 the labels named for the first three stand whole, so the check and the pictures disagree; the other five were not looked at. This is to be settled before release.
+
+### Verdict
+
+All three faults that had to be mended are mended, and so are the small ones. The drawings now say what they are, whose order of work they show and what they simplify.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit 692b6ecf. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- The captions of Figs. 30 and 38 say that the drawing is under the licence of its photograph, CC BY-SA 4.0, with links.
+- Below the older figures `fig-gi-kinds`, `fig-replicas`, `fig-who-buys` and `fig-five-stones` one new line each names the licence of the drawings traced from share-alike photographs. The figures themselves are unchanged.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+
+The page as released:
+
+Page: 42ac6fcb87fbba38

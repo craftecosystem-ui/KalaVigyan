@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 
+import { RIVER_LABEL, RiverDrawing } from "@/components/monograph/kinds/drawings/AjrakhDrawings";
 import { HeldOrUnitText, HeldText } from "@/components/monograph/kinds/plates/HeldText";
 import { heldComponent, type NestingViewProps } from "@/components/monograph/kinds/plates/nesting";
 import { mapSequenceShape, type SequenceCard, type SequenceItem } from "@/lib/componentSpecsData";
@@ -45,6 +46,7 @@ export function MapSequenceView(props: NestingViewProps) {
   return (
     <figure className="fig ws-fig" aria-labelledby={labelledBy(sequence.head)}>
       <FigureHeadView head={sequence.head} renderUnit={renderUnit} />
+      {props.component.label === RIVER_LABEL ? <RiverDrawing /> : null}
       <ol className="ws">
         <Items items={sequence.first} props={props} />
       </ol>

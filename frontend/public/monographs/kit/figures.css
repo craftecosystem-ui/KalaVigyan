@@ -1,0 +1,313 @@
+.kv-fig.full {
+  --fig-side: max(16px, env(safe-area-inset-left, 0px));
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none;
+  margin: 48px calc(50% - 50vw);
+  padding: 0;
+  border: 0;
+  forced-color-adjust: none;
+}
+
+.seg.seg {
+  flex-wrap: wrap;
+}
+
+.seg.seg > button {
+  flex: 1 1 auto;
+}
+
+svg.kv-spare.kv-spare {
+  overflow: visible;
+}
+
+.bx.bx .eq :is(.eq-line, .side),
+body.kv-wide .bx.bx :is(.eq-line, .eq-line .side) {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+main#kv-main:has(.kv-fig.full) {
+  overflow-x: clip;
+}
+
+.kv-fig.full > :not(.fig-stage, style, script) {
+  margin-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2);
+  padding-inline: 0;
+}
+
+.kv-fig.full .fig-no {
+  margin-block: 0 6px;
+  font: 600 var(--text-caption) / 1.2 var(--font-ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums;
+}
+
+.kv-fig.full .chart-title {
+  margin-block: 0;
+  max-width: none;
+  font: 500 var(--text-h3) / 1.25 var(--font-reading);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+  font-variant-numeric: lining-nums;
+}
+
+.kv-fig.full :is(.chart-dek, .fig-cap, .src-line) > * {
+  max-width: var(--measure);
+}
+
+.kv-fig.full .chart-dek {
+  margin-block: 6px 0;
+  font: 400 var(--text-body-sm) / var(--lh-body-sm) var(--font-reading);
+  color: var(--ink-2);
+}
+
+.kv-fig.full .fig-foot {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.kv-fig.full .fig-foot > * {
+  margin: 0;
+  max-width: var(--measure);
+}
+
+.kv-fig.full .fig-cap {
+  font: italic 400 var(--text-figcaption) / var(--lh-figcaption) var(--font-reading);
+  color: var(--ink-2);
+}
+
+.kv-fig.full .src-line {
+  font: 400 var(--text-caption) / 1.5 var(--font-ui);
+  color: var(--ink-3);
+}
+
+.fig-stage {
+  margin-top: 18px;
+  overflow: clip;
+  background: var(--stage-ground, var(--sunk));
+}
+
+.fig-stage.bleed {
+  width: calc(100vw / var(--fig-zoom, 1));
+  margin-inline: calc(50% - 50vw / var(--fig-zoom, 1));
+}
+
+main#kv-main:has(.fig-stage.bleed) {
+  overflow-x: clip;
+}
+
+.fig-art {
+  direction: ltr;
+  position: relative;
+  box-sizing: border-box;
+  width: min(100%, 1600px * var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h)));
+  margin-inline: auto;
+  aspect-ratio: var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h));
+}
+
+.fig-art > :is(svg, img, canvas, picture) {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+.fig-art > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fig-art > .art-lab {
+  position: absolute;
+  left: calc(var(--phone-x, var(--x)) * 1%);
+  top: calc(var(--phone-y, var(--y)) * 1%);
+  margin: 0;
+  font: 500 var(--text-ui) / 1.3 var(--font-ui);
+  font-variant-numeric: lining-nums;
+  color: var(--art-ink, var(--ink-1));
+}
+
+.fig-art > .art-desk {
+  display: none;
+}
+
+.kv-wide .plate .credit {
+  overflow-wrap: break-word;
+}
+
+.kv-wide :is(.gl-e, .wd) dd {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.kv-wide :is(.gl-e, .wd) .nw {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+}
+
+.kv-wide .kv-rail-go {
+  --rail-go-out: min(-4px, 40px - var(--target));
+}
+
+@media (min-width: 640px) {
+  .kv-fig.full {
+    --fig-side: max(24px, env(safe-area-inset-left, 0px));
+  }
+}
+
+@media (min-width: 768px) {
+  .kv-fig.full {
+    --fig-side: max(40px, env(safe-area-inset-left, 0px));
+  }
+
+  .fig-art {
+    width: min(100%, 1600px * var(--art-w) / var(--art-h));
+    aspect-ratio: var(--art-w) / var(--art-h);
+  }
+
+  .fig-art > .art-lab {
+    left: calc(var(--x) * 1%);
+    top: calc(var(--y) * 1%);
+  }
+
+  .fig-art > .art-desk {
+    display: block;
+  }
+
+  .fig-art > .art-phone {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .kv-wide .spread:not(:has(> :not(.wide, style))) {
+    max-width: none;
+  }
+
+  :where(.kv-wide .spread > .kv-fig.wide) p {
+    max-width: 34em;
+  }
+
+  .kv-wide .spread > .kv-fig.wide .fig-notes {
+    columns: 3 18rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .kv-wide .kv-rail-go {
+    --rail-go-out: min(2px, 48px - var(--target));
+  }
+
+  .kv-fig.full {
+    --fig-side: max(48px, env(safe-area-inset-left, 0px));
+    margin-block: 64px;
+  }
+
+  .kv-wide .spread.spread:not(:has(> :not(.wide, style))) > .wide {
+    grid-column: 1 / -1;
+  }
+
+  .kv-wide .kv-fig .fig-notes {
+    columns: 3 18rem;
+  }
+
+  .kv-wide .kv-fig .fig-drawing {
+    max-width: calc(var(--fig-drawing-max, 100%) * 1.2);
+  }
+
+  :where(.kv-wide .kv-fig) p {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-fig .chart-title {
+    max-width: 38em;
+  }
+
+  .kv-wide .kv-fig :is(.m-key, .br-key, .pm-list) > li,
+  .kv-wide .kv-fig :is(.differs-body, .fig-foot, .lg, .htr) > p {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-fig .chart-dek {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-fig .fig-foot > .fig-cap {
+    max-width: 27.5em;
+  }
+
+  .kv-wide .kv-fig .fig-foot > .src-line,
+  .kv-wide .plate .credit {
+    max-width: 30em;
+  }
+
+  body.kv-wide .plate .cap,
+  .kv-wide .fig-body :is(p, li).an,
+  .kv-wide .fig-notes p,
+  .kv-wide .kv-fig .qa details > p,
+  .kv-wide .spread > .wide.op .op-t > p {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-fig[id$="differ"] :is(.dr-by, .dr-e, .dq > .st) {
+    max-width: 32em;
+  }
+}
+
+@media (min-width: 1280px) {
+  .kv-wide .kv-rail-go {
+    --rail-go-out: min(10px, 64px - var(--target));
+  }
+
+  .kv-fig.full {
+    --fig-side: max(64px, env(safe-area-inset-left, 0px));
+  }
+}
+
+@media (min-width: 1536px) {
+  .fig-stage.bleed .art-lab,
+  .kv-fig.full .fig-art .art-lab {
+    font-size: max(var(--text-ui), 0.75vw);
+  }
+
+  .kv-wide .spread.spread:not(:has(> :not(.wide, style))) > .wide,
+  .kv-monograph .bx.bx :is(.wrap, .sec, .op-r) > figure:is(.vat, .fig, .rp, .mols, .model-frame) {
+    --fig-width: min(100vw - 2 * clamp(64px, 5vw, 160px), 2240px);
+    margin-inline: calc(50% - var(--fig-width) / 2 / var(--fig-zoom, 1));
+  }
+}
+
+@media print {
+  .kv-fig.full {
+    width: auto;
+    margin-inline: 0;
+    break-inside: avoid;
+  }
+
+  .kv-fig.full > :not(.fig-stage, style, script) {
+    margin-inline: 0;
+  }
+
+  .fig-stage.bleed {
+    width: auto;
+    margin-inline: 0;
+  }
+
+  .fig-stage {
+    print-color-adjust: exact;
+  }
+
+  .fig-art {
+    width: min(100%, 230mm * var(--art-w) / var(--art-h));
+  }
+}

@@ -233,3 +233,42 @@ Round 1 ended in the failing verdict, for D1, D2 and D3. Round 2, at the top of 
 
 Verdict: PASS
 Page: 80b04172b49763aa
+
+## Review of the new figures, round 2
+
+Render: the figure pictures of run 52819371296 (390, 1440 and 2560, light and dark, and the pressed states), taken from commit 57012e52 of look/agates-of-cambay; the commit photographed differs from it only in the tools that take the pictures. The width measure of the same run passed. The last commit, eef82dbb, changes only the line above Fig. 17 for a page without scripts; it was read whole and looked at in the pictures of run 52823473141, with and without a script.
+
+Read: only what is new, Figs. 1 (`fig-lit-stone`), 14 (`fig-one-stone`) and 17 (`fig-fire-one`), and everything changed in them since round 1. Every new cited sentence was laid beside its quote in `citations.json`. Keyboard and touch were judged from the scripts and the pictures of the pressed states, not by hand.
+
+### The points of round 1
+
+- D1, mended. Fig. 14 on a phone: the label "3 Chipped" stands above the hammer, and head and handle are seen whole.
+- D2, mended. Figs. 14 and 17: the flames are gone. The stone lies in ash and dung cakes that glow, as in "heated with heat ash and goat or cow dung cake" (b388c926). Fig. 14 says that the trench is cut open and only the bed under and beside the stone is drawn; Fig. 17 says that the bed is that of Fig. 18.
+- D3, mended. Fig. 17: the raw stone is cloudy, its bands blurred, and they sharpen as it fires. The raw end of Fig. 14 is blurred too.
+- D4, mended. Fig. 14: the hammer with a buffalo-horn head and the iron spike are cited to 10ff3ad5, the flake to 634e6bc3; each quote carries its sentence.
+- D5, mended. Fig. 17: no seam in the whole stone; the crack appears only when the stone breaks.
+- D6, mended. Fig. 14: one finished hole and one drill coming from the other side, in the drawing and in the alternative text.
+- D7, mended. Fig. 1: the button "As dug" is the dark, cloudy brown of the large stone.
+- D8, mended. Fig. 1 keeps a title and a short phrase for each state and leads to Fig. 2 for what the sources say; Fig. 17 leads to Figs. 2 and 16 in the same way.
+
+### New faults looked for
+
+- None found. The short phrases of Fig. 1 say no more than the cited sentences of Fig. 2 and Fig. 16. Its words read well on all six colours.
+- Fig. 17: raw, salmon, red, colourless, cracked when moist and broken by haste each look like their words, also on a phone.
+- Every figure reference leads to the figure meant. No word is cut or covered at 390, 1440 or 2560, light or dark.
+
+### The last small point
+
+- Mended in eef82dbb. Without a script Fig. 17 now says "One stone after a slow fire that was hot enough. Where scripts run, you can fire it here yourself.", which is what it shows. With a script the old line stands as before.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit eef82dbb. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+
+The page as released:
+
+Page: 716df73e20a6de15
