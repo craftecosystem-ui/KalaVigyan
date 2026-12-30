@@ -5,6 +5,7 @@ import { authoredRoot, drawing, gatedDifferences, generatedRoot, sanityProblems,
 import { pixelDifference } from "./parityMeasure";
 import { clearedShot } from "./parityOverlays";
 import { pageReadiness, READY_TIMEOUT_MS, readinessProblem } from "./parityReady";
+import { evenSourceNumbers } from "./paritySources";
 import type { StyleDifference } from "./parityStyles";
 import { PageVisit, STEP_MS } from "./parityVisit";
 
@@ -61,6 +62,8 @@ function missing(found: BorrowedCase): CaseResult {
 }
 
 async function compareCase(authored: Page, rendered: Page, found: BorrowedCase, save: Shots): Promise<CaseResult> {
+  await evenSourceNumbers(authored);
+  await evenSourceNumbers(rendered);
   const mine = await generatedRoot(rendered, found.label, found.frame, found.root);
   if (!mine || !found.root) return missing(found);
   const text = await mine.evaluate((element) => (element as HTMLElement).innerText ?? "");
