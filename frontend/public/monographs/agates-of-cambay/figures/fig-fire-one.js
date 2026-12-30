@@ -11,7 +11,7 @@ BP.figure('fig-fire-one', function (fig, kit) {
   var fired = FIRED.map(dye);
   var deepest = FIRED.map(function (name) { return name === 'white' ? mix(dye('rosy'), BLOOD, 0.2) : name === 'blood' ? mix(BLOOD, INK, 0.6) : mix(dye(name), mix(BLOOD, INK, 0.2), 0.8); });
   var bands = raw.map(function (_, at) { return Array.prototype.slice.call(one.querySelectorAll('[data-b="' + at + '"]')); });
-  var flame = one.querySelector('[data-flame]'), halves = one.querySelectorAll('[data-half]');
+  var hots = Array.prototype.slice.call(one.querySelectorAll('[data-hot]')), clouds = Array.prototype.slice.call(one.querySelectorAll('[data-cloud]')), whole = one.querySelector('[data-whole]'), halves = one.querySelectorAll('[data-half]'), dim = -1;
   var range = one.querySelector('input'), word = one.querySelector('[data-word]'), count = one.querySelector('[data-count]'), words = one.querySelector('.fo-say');
   var LAST = raw.length - 1;
   var heat, now, most, moist, fires, broken, reached, run, frame = 0, before = 0;
@@ -31,7 +31,11 @@ BP.figure('fig-fire-one', function (fig, kit) {
       c = mix(c, GLOW, now[at] / 100 * 0.42);
       set.forEach(function (n) { n.style.fill = 'rgb(' + c.map(Math.round).join(' ') + ')'; });
     });
-    flame.setAttribute('transform', 'translate(0 800) scale(1 ' + (0.16 + heat / 100 * 1.25).toFixed(3) + ')');
+    hots.forEach(function (n) { n.style.opacity = (0.06 + heat / 100 * 0.94).toFixed(2); });
+    var cloud = Math.round(22 * (1 - Math.max(0, Math.min(1, (most[LAST] - 26) / 26)))) / 2;
+    if (cloud !== dim) { dim = cloud; clouds.forEach(function (n) { n.style.filter = cloud ? 'blur(' + cloud + 'px)' : ''; }); }
+    whole.toggleAttribute('hidden', broken);
+    halves.forEach(function (n) { n.toggleAttribute('hidden', !broken); });
     halves[0].setAttribute('transform', broken ? 'translate(-20 6) rotate(-2.5 520 740)' : '');
     halves[1].setAttribute('transform', broken ? 'translate(22 4) rotate(3 520 740)' : '');
     var said = heat < 21 ? 'none' : heat < 42 ? 'too little' : heat < 80 ? 'right' : 'too much';
