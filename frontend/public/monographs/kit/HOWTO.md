@@ -66,6 +66,10 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    check knows an added figure by it. A new cited figure may number figures and sources anew: "Fig. 7" is
    read as the figure it names and a source's number as the source itself, so a number that names the wrong
    one fails. "Supports n sentences and m figures" and "lights n sentences" may grow, never shrink.
+   A mistake that stands on main may be mended only by name: `tools/nothing_lost/corrections.json` holds
+   the page, the figure's id, the exact text on main, the exact text now and the reason, "Fig. 7" written
+   as `Fig. #id-of-the-figure`; both texts must stand in that figure as often as they are named, or the
+   check fails. One not made yet, or already on main, excuses nothing.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced:
    edit `tools/wide_pictures/mode.json` on your branch (pages, widths, states, shots) and push; the
    workflow "Wide pictures" returns the pictures and `measured.json`. No page scrolls sideways.
