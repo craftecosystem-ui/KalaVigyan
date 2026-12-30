@@ -26,44 +26,6 @@
     zoom: 1;
   }
 
-  :where(.kv-wide .kv-fig) p {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig .chart-title {
-    max-width: 38em;
-  }
-
-  .kv-wide .kv-fig :is(.m-key, .br-key, .pm-list) > li,
-  .kv-wide .kv-fig :is(.differs-body, .fig-foot, .lg, .htr) > p {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig .chart-dek {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig .fig-foot > .fig-cap {
-    max-width: 27.5em;
-  }
-
-  .kv-wide .kv-fig .fig-foot > .src-line,
-  .kv-wide .plate .credit {
-    max-width: 30em;
-  }
-
-  .kv-wide .plate .cap,
-  .kv-wide .fig-body :is(p, li).an,
-  .kv-wide .fig-notes p,
-  .kv-wide .kv-fig .qa details > p,
-  .kv-wide .spread > .wide.op .op-t > p {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig[id$="differ"] :is(.dr-by, .dr-e, .dq > .st) {
-    max-width: 32em;
-  }
-
   .kv-wide .cr-list {
     display: block;
     max-width: none;
@@ -74,5 +36,130 @@
   .kv-wide .cr-list > li {
     break-inside: avoid;
     margin-bottom: 6px;
+  }
+
+  :root:has(body.kv-wide) {
+    --content-max: min(100vw - 2 * clamp(64px, 5vw, 160px), 2240px);
+  }
+
+  body.kv-wide .spread.spread {
+    grid-template-columns: calc(var(--rail) - 20px) minmax(0, 1fr) clamp(240px, 14vw, 340px);
+    column-gap: 48px;
+  }
+
+  body.kv-wide .spread.spread > .margin {
+    margin-inline-start: 0;
+  }
+
+  body.kv-wide .spread.spread > .margin > ul {
+    columns: auto;
+  }
+
+  body.kv-wide .spread > .main:has(> .t-h2) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, var(--reading-col));
+    grid-template-rows: repeat(14, auto) 1fr;
+    column-gap: 56px;
+    align-items: start;
+  }
+
+  body.kv-wide .spread > .main > .t-h2 {
+    grid-column: 1;
+    grid-row: 1 / -1;
+  }
+
+  body.kv-wide .spread > .main:has(> .t-h2) > :not(.t-h2, style, script) {
+    grid-column: 2;
+  }
+
+  body.kv-wide .spread > .main:has(> .t-h2) > .chapter-no + .t-h2 + * {
+    margin-top: 0;
+  }
+
+  body.kv-wide .spread > .main.prose {
+    columns: 2;
+    column-gap: 56px;
+    max-width: calc(2 * var(--reading-col) + 56px);
+    orphans: 4;
+    widows: 4;
+  }
+
+  body.kv-wide .spread > .main.prose > :is(h3, h4) {
+    break-after: avoid;
+  }
+
+  body.kv-wide .spread > .main.prose > :is(details, figure, blockquote, ul) {
+    break-inside: avoid;
+  }
+
+  body.kv-wide .kv-fig > figcaption:has(> .chart-title + .chart-dek) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+
+  body.kv-wide .kv-fig > figcaption:has(> .chart-title + .chart-dek) > :not(.chart-title, .chart-dek) {
+    grid-column: 1 / -1;
+  }
+
+  body.kv-wide .kv-fig > figcaption > .chart-title:has(+ .chart-dek) {
+    grid-column: 1;
+    grid-row: 2 / span 6;
+  }
+
+  body.kv-wide .kv-fig > figcaption > .chart-title ~ .chart-dek {
+    grid-column: 2;
+    margin-top: 0;
+  }
+
+  body.kv-wide .kv-fig > figcaption > .chart-dek + .chart-dek {
+    margin-top: 6px;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px var(--space-6);
+    align-items: flex-start;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-cap {
+    flex: 1 1 18em;
+    margin: 0;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .src-line {
+    flex: 1 1 24em;
+    max-width: 37em;
+    margin: 0;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-table[open] {
+    flex: 1 1 100%;
+  }
+
+  @container style(--fig-drawing-max) and (not style(--fig-drawing-max: 100%)) {
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) {
+      display: block;
+      columns: 2;
+      column-gap: var(--space-6);
+    }
+
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) > .fig-drawing {
+      margin: 0 auto var(--space-5);
+    }
+
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) > :not(.fig-notes) {
+      break-inside: avoid;
+    }
+
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) > .fig-notes.fig-notes {
+      columns: auto;
+    }
+  }
+
+  :where(.kv-wide main) :where(p, li, dd, blockquote, figcaption, td):where(:not(:has(p, li, dd, ul, ol, div, figure, svg, img))) {
+    max-width: 30em;
   }
 }

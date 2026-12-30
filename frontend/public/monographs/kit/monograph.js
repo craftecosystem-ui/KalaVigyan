@@ -981,6 +981,7 @@ KV.boot('chem', function (document) {
     var dipLis = arr(fig.querySelectorAll('.dips li'));
     if (!mv) { initDips(fig); return; }
     if (!btn) return;
+    var great = fig.querySelector('[data-drawing="vat"]'), held = fig.querySelector('[data-vat-cloth]');
     var DIP = 316, SY = 0.6, TOT = 2600;
     var S = { dips: Math.min(4, Math.max(1, +fig.getAttribute('data-dips') || 1)), dy: 0, sy: 1, g: 1, f: 1.08, pose: 'air' };
     var names = { vat: 'In the vat', lifted: 'Lifted', air: 'In the air' };
@@ -1005,6 +1006,7 @@ KV.boot('chem', function (document) {
       });
       var my = 64 + S.dy + (176 - 64) * S.sy;
       zc.setAttribute('cy', my.toFixed(1)); zl.setAttribute('d', 'M406 ' + (my - 3).toFixed(1) + ' L517 152');
+      if (great) { great.style.setProperty('--vat-y', (S.dy / DIP).toFixed(4)); great.style.setProperty('--vat-green', S.g.toFixed(3)); great.style.setProperty('--vat-air', S.f.toFixed(4)); }
       fig.setAttribute('data-pose', S.pose); fig.setAttribute('data-dips', S.dips);
       strip.forEach(function (li) { if (li.getAttribute('data-pose') === S.pose) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current'); });
       dipLis.forEach(function (li) { li.classList.toggle('on', +li.getAttribute('data-n') === S.dips); });
@@ -1025,6 +1027,24 @@ KV.boot('chem', function (document) {
       else { k = inOut(Math.min(1, (el - 1100) / 1500)); S.dy = 0; S.sy = 1; S.g = 1; S.f = -0.1 + 1.18 * k; S.pose = 'air'; }
     }
     function finish() { S.dy = 0; S.sy = 1; S.g = 1; S.f = 1.08; S.pose = 'air'; anim = null; apply(); status.textContent = rest(); label(); }
+    function pushUnder() {
+      var from = null;
+      held.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'touch' || e.button) return;
+        if (btn.getAttribute('aria-pressed') === 'true') auto.press();
+        if (anim) finish();
+        from = e.clientY; held.setPointerCapture(e.pointerId); e.preventDefault();
+      });
+      held.addEventListener('pointermove', function (e) {
+        if (from === null) return;
+        var far = Math.max(0, Math.min(1, (e.clientY - from) / (held.offsetHeight * 0.92)));
+        if (far < 0.6) { S.dy = DIP * far; S.sy = 1 - (1 - SY) * far; apply(); return; }
+        from = null; dip();
+        if (anim) anim.t0 -= 330;
+      });
+      function drop() { if (from === null) return; from = null; finish(); }
+      held.addEventListener('pointerup', drop); held.addEventListener('pointercancel', drop);
+    }
     function step(now) {
       if (!anim) return;
       var el = now - anim.t0;
@@ -1043,6 +1063,7 @@ KV.boot('chem', function (document) {
       requestAnimationFrame(step);
     }
     btn.addEventListener('click', function () { if (!auto.press()) dip(); });
+    if (held) pushUnder();
     apply(); label();
     auto.start(label);
   }
@@ -2069,6 +2090,38 @@ KV.boot('pt', function (document) {
 
 });
 KV.boot('mb', function (document) {
+  function initCloth(fig) {
+    var win = fig.querySelector('[data-cloth-window]'), img = win && win.querySelector('img'), go = fig.querySelector('[data-cloth-go]');
+    if (!win || !img || !go) return;
+    var NEAR = 2.6, S = { z: 1, x: 0, y: 0 }, grab = null, into = go.textContent;
+    function hold() { S.x = Math.min(0, Math.max(win.clientWidth * (1 - S.z), S.x)); S.y = Math.min(0, Math.max(win.clientHeight * (1 - S.z), S.y)); }
+    function draw() { hold(); img.style.transform = S.z === 1 ? '' : 'translate(' + S.x.toFixed(1) + 'px,' + S.y.toFixed(1) + 'px) scale(' + S.z + ')'; }
+    function set(near) {
+      S.z = near ? NEAR : 1; S.x = near ? win.clientWidth * -0.3 : 0; S.y = near ? win.clientHeight * -0.3 : 0;
+      fig.toggleAttribute('data-in', near); go.setAttribute('aria-pressed', near ? 'true' : 'false');
+      go.textContent = near ? go.getAttribute('data-back') : into;
+      if (near) win.setAttribute('tabindex', '0'); else win.removeAttribute('tabindex');
+      draw();
+    }
+    go.hidden = false;
+    go.addEventListener('click', function () { set(S.z === 1); });
+    win.addEventListener('pointerdown', function (e) {
+      if (S.z === 1 || e.button) return;
+      grab = { px: e.clientX, py: e.clientY, x: S.x, y: S.y }; win.setPointerCapture(e.pointerId); fig.setAttribute('data-held', '');
+    });
+    win.addEventListener('pointermove', function (e) { if (!grab) return; S.x = grab.x + e.clientX - grab.px; S.y = grab.y + e.clientY - grab.py; draw(); });
+    function drop() { grab = null; fig.removeAttribute('data-held'); }
+    win.addEventListener('pointerup', drop); win.addEventListener('pointercancel', drop);
+    win.addEventListener('keydown', function (e) {
+      if (S.z === 1) return;
+      if (e.key === 'Escape') { set(false); go.focus(); return; }
+      var d = { ArrowLeft: [90, 0], ArrowRight: [-90, 0], ArrowUp: [0, 90], ArrowDown: [0, -90] }[e.key];
+      if (!d) return;
+      e.preventDefault(); S.x += d[0]; S.y += d[1]; draw();
+    });
+    window.addEventListener('resize', draw);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-cloth]'), initCloth);
 (function () {
   var root = document.documentElement;
   var osReduce = window.matchMedia('(prefers-reduced-motion: reduce)');

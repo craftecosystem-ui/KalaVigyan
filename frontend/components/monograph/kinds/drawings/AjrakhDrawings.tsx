@@ -1,0 +1,162 @@
+import type { CSSProperties } from "react";
+
+import type { StagePlayerSpec } from "@/lib/componentSpecsSciencePlayers";
+
+const FILES = "/monographs/kutch-ajrakh/drawings";
+const BAND_ENDS = [7.1, 14.3, 22.9, 28.6, 37.6, 46.7, 55.2, 68.1, 75.2, 85.2, 100];
+const LIGHT_BANDS_FROM = 7;
+
+export const STAR_LABEL = "kutch-ajrakh/process/cloth-after-each-stage";
+export const VAT_LABEL = "shared/chemistry/indigo-vat-dip";
+export const RIVER_LABEL = "kutch-ajrakh/geography/suran-earthquake-ajrakhpur-cards";
+export const CLOTH_LABEL = "kutch-ajrakh/design/indigo-ground-specimen";
+
+type Place = { x: number; y: number; phoneX: number; phoneY: number };
+
+function placed({ x, y, phoneX, phoneY }: Place): CSSProperties {
+  return { "--x": x, "--y": y, "--phone-x": phoneX, "--phone-y": phoneY } as CSSProperties;
+}
+
+export function StarDrawing({ stages }: { stages: StagePlayerSpec["stages"] }) {
+  return (
+    <div className="fig-stage bleed aj-star" data-drawing="star">
+      <div className="fig-art">
+        <picture>
+          <source media="(max-width: 767px)" srcSet={`${FILES}/star-phone-760.webp`} />
+          <img
+            src={`${FILES}/star-desk-1440.webp`}
+            srcSet={`${FILES}/star-desk-1440.webp 1440w, ${FILES}/star-desk-2560.webp 2560w`}
+            sizes="100vw"
+            width={2560}
+            height={1600}
+            alt="One eight-pointed star on a cloth, read from the top downwards: each of eleven bands shows the cloth after one more stage, from bright white to deep blue, red and black."
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+        <ol className="aj-stages" aria-hidden="true">
+          {stages.map((stage, index) => (
+            <li
+              key={stage.name}
+              className={index >= LIGHT_BANDS_FROM ? "art-lab on-dark" : "art-lab"}
+              style={{ top: `${index ? BAND_ENDS[index - 1] : 0}%`, height: `${BAND_ENDS[index] - (index ? BAND_ENDS[index - 1] : 0)}%` }}
+            >
+              <b>{index + 1}</b>
+              <span>
+                <i>{stage.name}</i>
+                <small>{stage.after}</small>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  );
+}
+
+export function VatDrawing() {
+  return (
+    <div className="fig-stage bleed aj-vat" data-drawing="vat" aria-hidden="true">
+      <div className="aj-hang">
+        <div className="aj-rod" />
+        <div className="aj-cloth" data-vat-cloth="">
+          <img
+            src={`${FILES}/vat-cloth-640.webp`}
+            srcSet={`${FILES}/vat-cloth-640.webp 640w, ${FILES}/vat-cloth-1200.webp 1200w`}
+            sizes="(min-width: 1200px) 42vw, 84vw"
+            width={1200}
+            height={1131}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            draggable={false}
+          />
+        </div>
+      </div>
+      <div className="aj-liquor">
+        <svg viewBox="0 0 1440 34" preserveAspectRatio="none">
+          <path d="M0 18C90 6 170 27 280 17S470 8 590 19S800 27 930 15S1180 9 1290 20S1400 22 1440 16V34H0Z" />
+        </svg>
+      </div>
+    </div>
+  );
+}
+
+const PLACES: readonly (Place & { name: string; look?: string })[] = [
+  { name: "Khavda", x: 30.6, y: 2.6, phoneX: 18.5, phoneY: 2.9 },
+  { name: "The Rann", x: 50, y: 14, phoneX: 62, phoneY: 14, look: "on-salt" },
+  { name: "Bhuj", x: 21.6, y: 60.6, phoneX: 2, phoneY: 54.6 },
+  { name: "Ajrakhpur", x: 35.8, y: 61.6, phoneX: 28.5, phoneY: 59.6 },
+  { name: "Dhamadka", x: 56, y: 52.4, phoneX: 77.5, phoneY: 49.6 },
+  { name: "The dam", x: 54.4, y: 62.2, phoneX: 75.5, phoneY: 59.4 },
+  { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 47, look: "on-line" },
+  { name: "20 km", x: 67, y: 52.4, phoneX: 38, phoneY: 38.6, look: "on-line" }
+];
+
+export function RiverDrawing() {
+  return (
+    <div className="fig-stage bleed aj-river" data-drawing="river">
+      <div className="fig-art">
+        <picture>
+          <source media="(max-width: 767px)" srcSet={`${FILES}/river-and-well-phone.svg`} />
+          <img
+            src={`${FILES}/river-and-well.svg`}
+            width={1440}
+            height={900}
+            alt="Map of Kachchh above a cut through the ground. The river at Dhamadka runs north into the white Rann; a dam stands upstream; a line leads 40 km west to Ajrakhpur, where a well goes down, water at 200 feet, the later borewell at 450."
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+        {PLACES.map((place) => (
+          <p key={place.name} className={place.look ? `art-lab ${place.look}` : "art-lab"} style={placed(place)} aria-hidden="true">
+            {place.name}
+          </p>
+        ))}
+        <p className="art-lab aj-depth aj-above" style={placed({ x: 5, y: 78.3, phoneX: 42, phoneY: 75.6 })} aria-hidden="true">
+          <b>200 feet</b>
+          <span>where water once rose</span>
+        </p>
+        <p className="art-lab aj-depth" style={placed({ x: 42.4, y: 96.6, phoneX: 42, phoneY: 93.5 })} aria-hidden="true">
+          <b>450 feet</b>
+          <span>where a later borewell had to go</span>
+        </p>
+      </div>
+    </div>
+  );
+}
+
+export function ClothDrawing() {
+  return (
+    <figure className="kv-fig full aj-whole" data-drawing="cloth" data-cloth="">
+      <div className="fig-stage">
+        <div className="aj-window" data-cloth-window="" role="group" aria-label="The whole cloth. When you have gone in, drag it or use the arrow keys">
+          <img
+            src={`${FILES}/whole-cloth-1440.webp`}
+            srcSet={`${FILES}/whole-cloth-760.webp 760w, ${FILES}/whole-cloth-1440.webp 1440w, ${FILES}/whole-cloth-2560.webp 2560w`}
+            sizes="100vw"
+            width={2560}
+            height={1668}
+            alt="A whole ajrakh laid flat: a field of small stars on indigo, framed by border inside border in rose, black and blue."
+            loading="lazy"
+            decoding="async"
+            draggable={false}
+          />
+        </div>
+        <button className="btn aj-go" type="button" data-cloth-go="" data-back="See the whole cloth" aria-pressed="false" hidden>
+          Go into the cloth
+        </button>
+      </div>
+      <figcaption className="fig-foot">
+        <p className="fig-cap">The cloth held up in the photograph at the head of this page, straightened and cropped to the cloth.</p>
+        <p className="credit">
+          Photo:{" "}
+          <a href="https://commons.wikimedia.org/wiki/File:Ajrak_Craft.jpeg" rel="noopener" target="_blank">
+            Visdaviva, CC BY-SA 3.0, via Wikimedia Commons
+          </a>
+          , perspective straightened, cropped
+        </p>
+      </figcaption>
+    </figure>
+  );
+}

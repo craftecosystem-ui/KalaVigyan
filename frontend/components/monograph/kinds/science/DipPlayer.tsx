@@ -5,6 +5,8 @@ import type { ComponentViewProps } from "@/lib/componentViewContract";
 import { dipPlayerShape, type DipPhase, type DipPlayerSpec } from "@/lib/componentSpecsSciencePlayers";
 import { parseShape } from "@/lib/shape";
 
+import { VAT_LABEL, VatDrawing } from "@/components/monograph/kinds/drawings/AjrakhDrawings";
+
 import { EquationView } from "./parts/Chemistry";
 import { Drawing } from "./parts/Drawing";
 import { swatchStyle } from "./parts/props";
@@ -70,6 +72,7 @@ export function DipPlayer({ component, spec, renderUnit }: ComponentViewProps) {
       <figcaption className="vat-head">
         <FigureHeadLines head={player.head} renderUnit={renderUnit} />
       </figcaption>
+      {component.label === VAT_LABEL ? <VatDrawing /> : null}
       <div className="vat-scene">
         <p className="vat-phase" aria-hidden="true">
           {renderUnit(player.phase)}
