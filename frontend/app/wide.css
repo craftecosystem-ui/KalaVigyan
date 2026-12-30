@@ -105,6 +105,10 @@
       margin-top: 28px;
     }
 
+    .bx.bx .tl-grid {
+      grid-template-columns: minmax(0, min(56.7%, calc((100vh - 340px) * 1.11))) minmax(0, 1fr);
+    }
+
     .bx .kv-chelate .chemfig {
       max-width: none;
     }
