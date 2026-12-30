@@ -467,4 +467,27 @@
   .kv-wide .bx-pt .rec-list:has(> :last-child:is(:nth-child(7), :nth-child(8))) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+
+  .kv-wide .kv-trail-step figcaption {
+    max-width: 26em;
+  }
+
+  .kv-wide .kv-trail-why section p {
+    max-width: 27em;
+  }
+
+  .kv-wide .kv-trail-step section p,
+  .kv-wide .kv-idea-card > p {
+    max-width: 28em;
+  }
+
+  .kv-wide .kv-trail-step p.text-body-sm,
+  .kv-wide .kv-trail-ask > dd,
+  .kv-wide figcaption > span.text-body-sm {
+    max-width: 29em;
+  }
+
+  .kv-wide .kv-idea-card > :is(p.text-label, p.text-caption) {
+    max-width: 33em;
+  }
 }

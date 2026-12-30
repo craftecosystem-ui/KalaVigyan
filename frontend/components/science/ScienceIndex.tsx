@@ -17,7 +17,7 @@ import { ideasByCraft, joinedSources, scienceHref, type CraftIdeas, type IdeaCar
 function Card({ card, priority }: { card: IdeaCard; priority: boolean }) {
   const { lane } = card;
   return (
-    <li className="grid min-w-0 content-start gap-2" data-testid="science-idea">
+    <li className="kv-idea-card grid min-w-0 content-start gap-2" data-testid="science-idea">
       <SiteLink href={scienceHref(card.slug)} tabIndex={-1} aria-hidden className="block min-w-0">
         <ChangeCover lane={lane} priority={priority} />
       </SiteLink>
