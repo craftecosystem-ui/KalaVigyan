@@ -1,0 +1,122 @@
+<section class="kv-ch" id="water" data-label="Water" data-rail="Water" aria-labelledby="water-h">
+<style>
+#water h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#water .fig-notes > div { break-inside: avoid; }
+#fig-wet-steps .ws { display: grid; }
+#fig-wet-steps .ws li { display: grid; grid-template-columns: 34px 22px minmax(0, 1fr); column-gap: 8px; align-items: center; padding-block: 4px; border-bottom: 1px solid var(--rule); font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-wet-steps .ws svg { width: 34px; grid-row: 1 / span 2; }
+#fig-wet-steps .ws b { font-weight: 600; font-size: var(--text-label); }
+#fig-wet-steps .ws-h { grid-column: 3; font-weight: 400; font-size: var(--text-label); color: var(--ink-2); }
+#fig-wet-steps .ws-d { fill: none; stroke: var(--ink-3); stroke-width: 1.4; }
+#fig-wet-steps .is-wet .ws-d { fill: var(--series-rain); stroke: var(--series-rain); }
+#fig-wet-steps .ws-t { margin-top: var(--space-6); }
+#fig-dry-river .dr { display: grid; gap: var(--space-6); }
+#fig-dry-river blockquote p { font: 400 var(--text-h4, 22px)/1.35 var(--font-display, var(--font-reading)); color: var(--ink-1); }
+#fig-dry-river .dr > div > p, #fig-dry-river .dr-n, #fig-after-the-wash li p { margin-top: 10px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-dry-river svg { margin-top: var(--space-4); border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-dry-river .dr-s { fill: var(--dye-harda); stroke: var(--dye-bgr-black); stroke-width: 1.4; }
+#fig-dry-river .dr-w { fill: var(--dye-bgr-blue-3); }
+#fig-dry-river .dr-r { fill: none; stroke: var(--dye-bgr-rim); stroke-width: 2; }
+#fig-dry-river .dr-c { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
+#fig-dry-river .dr-t { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.4; }
+#fig-dry-river .dr-k { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; }
+#fig-dry-river .dr-n { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
+#fig-after-the-wash .aw-v { max-width: 150px; margin-inline: auto; }
+#fig-after-the-wash .aw-t { fill: none; stroke: var(--dye-bgr-line); stroke-width: 3; }
+#fig-after-the-wash .aw-w { fill: var(--dye-bgr-blue-2); }
+#fig-after-the-wash .aw-l { fill: none; stroke: var(--dye-bgr-blue-2); stroke-width: 7; stroke-linecap: round; }
+#fig-after-the-wash .aw-a { fill: none; stroke: var(--dye-bgr-line); stroke-width: 2.4; }
+#fig-after-the-wash ol { display: grid; gap: var(--space-5); margin-top: var(--space-4); }
+#fig-after-the-wash li { padding-top: var(--space-3); border-top: 3px solid var(--series-rain); }
+#fig-after-the-wash li.plan { border-top-style: dashed; }
+#fig-after-the-wash li.bad { border-top-color: var(--madder); }
+#fig-after-the-wash .aw-s { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#fig-after-the-wash h4 { margin-top: 4px; }
+@media (min-width: 640px) {
+#fig-dry-river .dr, #fig-after-the-wash ol { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+}
+@media (min-width: 1024px) {
+#fig-wet-steps .ws { grid-template-columns: repeat(11, minmax(0, 1fr)); column-gap: 8px; }
+#fig-wet-steps .ws li { grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: start; text-align: center; border-bottom: 0; font-size: var(--text-label); row-gap: 4px; }
+#fig-wet-steps .ws svg { grid-row: auto; width: 46px; }
+#fig-wet-steps .ws-h { grid-column: 1; font-size: var(--text-caption); }
+#fig-after-the-wash ol { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
+#fig-after-the-wash .aw-v { max-width: 200px; }
+}
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="water-h">What the cloth takes from the water, and what it leaves in it</h2>
+<p class="t-lede"><span class="s" data-src="fd028210">The application for the registered name praises Bagru’s water as ideal for dyeing and printing.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-wet-steps" data-facts="284cbae1 0ebf94a0 a2e81cf7 dc74090a 5bcb879a 96963c6a 5cd2db8f 890892bd" aria-labelledby="fig-wet-steps-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-wet-steps-t">Seven of the eleven steps put the cloth in water</h3>
+<p class="chart-dek"><span class="s" data-src="973d790a">Raj and Choudhuri call plenty of water and sun the first need of the craft: at almost every stage the cloth is washed, and dried again.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="ws"><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>1</b><span class="ws-n">Scouring</span><span class="ws-h">wetted five or six times a day</span></li><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>2</b><span class="ws-n">Harda</span><span class="ws-h">soaked</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>3</b><span class="ws-n">Mordant printing</span><span class="ws-h">dry</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>4</b><span class="ws-n">Ageing</span><span class="ws-h">dry</span></li><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>5</b><span class="ws-n">Washing</span><span class="ws-h">running water</span></li><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>6</b><span class="ws-n">Dyeing</span><span class="ws-h">half a day in the pot</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>7</b><span class="ws-n">Mud printing</span><span class="ws-h">dry</span></li><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>8</b><span class="ws-n">Indigo</span><span class="ws-h">in the vat</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>9</b><span class="ws-n">Yellow</span><span class="ws-h">rubbed on</span></li><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>10</b><span class="ws-n">Alum</span><span class="ws-h">in a vessel</span></li><li class="is-wet"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="ws-d" transform="translate(20 24) scale(1.15)" d="M0 -13C-7 -3 -9 1 -9 5A9 9 0 0 0 9 5C9 1 7 -3 0 -13Z"/></svg><b>11</b><span class="ws-n">Final washing</span><span class="ws-h">three to four hours, or more</span></li></ol>
+<div class="fig-notes ws-t"><div><h4>Scouring</h4><p><span class="s" data-src="0ebf94a0">The cloth lies on open ground and is sprinkled again before it can dry, five or six times a day.</span></p></div><div><h4>Harda</h4><p><span class="s" data-src="a2e81cf7">It is soaked in harda and water, and squeezed.</span></p></div><div><h4>Washing</h4><p><span class="s" data-src="dc74090a">Running water takes the extra paste away.</span></p></div><div><h4>Dyeing</h4><p><span class="s" data-src="5bcb879a">It stays in the copper vessel for about half a day.</span></p></div><div><h4>Indigo</h4><p><span class="s" data-src="96963c6a">It is let down into the tank, pleat by pleat.</span></p></div><div><h4>Alum</h4><p><span class="s" data-src="5cd2db8f">Thin alum water in a big copper vessel makes the yellow fast.</span></p></div><div><h4>Final washing</h4><p><span class="s" data-src="890892bd">In big tanks for at least three to four hours, till the mud goes smooth.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The steps are the Registry’s, and the count is ours. A full drop is a step in which the source puts the cloth in water. No source we found gives the litres.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-dry-river" data-facts="548d7321 728c9180 88c0f2d5" aria-labelledby="fig-dry-river-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-dry-river-t">The river that stopped</h3>
+<p class="chart-dek">Two accounts of one river, less than thirty years apart.</p>
+</figcaption>
+<div class="fig-body">
+<div class="dr"><div><blockquote><p>“the Sanjaria River with its perennial water stream and stretches of sandy bed”</p></blockquote><p><span class="s" data-src="548d7321">Mohanty and Mohanty name flowing water and a clean, sunny bed as what printing needs, and say this river had both.</span></p>
+<svg viewBox="0 0 328 130" data-fit role="img" aria-labelledby="fig-dry-river-a-st fig-dry-river-a-sd"><title id="fig-dry-river-a-st">The river with water</title><desc id="fig-dry-river-a-sd">Water between two banks, a flat stone at its edge and cloth spread on the sand.</desc><path class="dr-s" d="M0 60H60L96 98H238L276 54H328V130H0Z"/><path class="dr-w" d="M78 78H254L238 98H96Z"/><path class="dr-c" d="M8 56H54L50 62H4Z"/><path class="dr-t" d="M252 78l20 -4l8 8l-24 6z"/><path class="dr-r" d="M110 86q8 -5 16 0t16 0M170 90q8 -5 16 0t16 0"/></svg></div>
+<div><blockquote><p>“Today though the river runs dry”</p></blockquote><p><span class="s" data-src="728c9180">Raj and Choudhuri, in 2011, add that the printers thrive in Bagru all the same, by the ways of the past.</span></p>
+<svg viewBox="0 0 328 130" data-fit role="img" aria-labelledby="fig-dry-river-b-st fig-dry-river-b-sd"><title id="fig-dry-river-b-st">The river without water</title><desc id="fig-dry-river-b-sd">The same banks and the same stone. The bed between them is cracked and empty.</desc><path class="dr-s" d="M0 60H60L96 98H238L276 54H328V130H0Z"/><path class="dr-k" d="M112 98l6 14l-5 12M150 98l-4 12l8 14M190 98l5 10l-6 16M222 98l-3 13"/><path class="dr-t" d="M252 78l20 -4l8 8l-24 6z"/></svg></div></div>
+<p class="dr-n"><span class="s" data-src="88c0f2d5">The mud is beaten out of the cloth on a flat stone, generally, says the journal, where water flows.</span> Which year the Sanjaria failed, no source we found says.</p>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The first account is from their book of 1983, quoted in the Registry’s journal. The drawings are ours.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-after-the-wash" data-facts="4664a90a 28afa68e da1c0d37 32beacc0" aria-labelledby="fig-after-the-wash-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-after-the-wash-t">After the wash</h3>
+<p class="chart-dek">Where the used water goes depends on who is asked, and when.</p>
+</figcaption>
+<div class="fig-body">
+<div class="aw"><div class="aw-v"><svg viewBox="0 0 120 200" data-fit role="img" aria-labelledby="fig-after-the-wash-st fig-after-the-wash-sd"><title id="fig-after-the-wash-st">Water leaving a wash tank</title><desc id="fig-after-the-wash-sd">Coloured water runs from a tank and parts in four.</desc><path class="aw-t" d="M20 14H100V62H20Z"/><path class="aw-w" d="M24 28H96V58H24Z"/><path class="aw-l" d="M60 62V110M60 110C60 140 18 130 18 176M60 110C60 140 46 140 46 176M60 110C60 140 74 140 74 176M60 110C60 140 102 130 102 176"/><path class="aw-a" d="M12 170l6 10l6 -10M40 170l6 10l6 -10M68 170l6 10l6 -10M96 170l6 10l6 -10"/></svg></div>
+<ol><li class="on"><span class="aw-s">Said to be done, 2011</span><h4>To the drain, and to fields</h4><p><span class="s" data-src="4664a90a">The printers’ application says each unit treats its waste water first, and that the town’s board hands treated water on for farming.</span></p></li>
+<li class="plan"><span class="aw-s">Planned, 2011</span><h4>To one plant for all</h4><p><span class="s" data-src="28afa68e">The same application says every unit was then planning a common plant, so that the water could be used again.</span></p></li>
+<li class="on"><span class="aw-s">Reported, 2011</span><h4>Round again, or into the ground</h4><p><span class="s" data-src="da1c0d37">Raj and Choudhuri write that it is treated for reuse or let down underground.</span></p></li>
+<li class="bad"><span class="aw-s">Reported, 2025</span><h4>Pollution</h4><p><span class="s" data-src="32beacc0">Kathju and Kashyap write that heavy use of chemical dyes, and poorer materials, bring pollution to the place itself.</span></p></li></ol></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">No fact on this page says whether the common plant was built, and none measures the water.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>
