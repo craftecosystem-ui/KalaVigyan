@@ -3,6 +3,7 @@
 @import "../components/monograph/kinds/general/themes.css";
 @import "../components/artkit/artkit.css";
 @import "../components/monograph/authoredShell.css";
+@import "../components/monograph/kinds/drawings/drawings.css";
 @import "../components/monograph/documentLanguage.css";
 @import "../components/monograph/documentPage.css";
 @import "../components/monograph/kinds/blocks/answerBlock.css";

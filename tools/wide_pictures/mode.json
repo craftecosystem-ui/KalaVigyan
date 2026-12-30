@@ -1,6 +1,6 @@
 {
  "pages": {
-  "nizamabad": "/crafts/Nizamabad-Black-Pottery"
+  "ajrakh": "/crafts/Kutch-Ajrakh/monograph"
  },
  "widths": [
   360,
@@ -9,9 +9,11 @@
   2560
  ],
  "text": true,
- "probe": "nizamabad",
  "shots": [
-  "#fig-probe"
+  "[data-drawing=\"star\"]",
+  "#fig1",
+  "[data-drawing=\"river\"]",
+  "[data-drawing=\"cloth\"]"
  ],
- "slices": 0
+ "slices": 99
 }
