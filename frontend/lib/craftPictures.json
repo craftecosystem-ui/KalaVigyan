@@ -28,6 +28,20 @@
     "changes": "resized",
     "focus": "50% 30%"
   },
+  "Applique": {
+    "file": "applique.jpg",
+    "width": 852,
+    "height": 1178,
+    "alt": "Round chandua hangings from Odisha on a yellow wall, with rings of cut and stitched cloth in red, blue and yellow",
+    "note": null,
+    "author": "SRADHA SUMAN RATH",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Chandua.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Applique-Khatwa-Work-Of-Bihar": {
     "file": "applique-khatwa-work-of-bihar.jpg",
     "width": 960,
@@ -256,6 +270,20 @@
     "changes": "cropped and resized",
     "focus": "50% 25%"
   },
+  "Bengal-Dokra": {
+    "file": "bengal-dokra.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": "Rows of small cast brass figures, people and animals, on a sheet at the Saturday market of Sonajhuri in Birbhum, West Bengal",
+    "note": null,
+    "author": "Biswarup Ganguly",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dhokra_Art_-_Saturday_Haat_-_Sonajhuri_-_Birbhum_2014-06-28_5276.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Bengal-Patachitra": {
     "file": "bengal-patachitra.jpg",
     "width": 960,
@@ -270,6 +298,20 @@
     "changes": "resized",
     "focus": null,
     "objectNumber": "IS.107:6-1955"
+  },
+  "Bhootakola-Craft": {
+    "file": "bhootakola-craft.jpg",
+    "width": 960,
+    "height": 794,
+    "alt": "A dancer’s metal headpiece in the shape of a boar’s head, the spirit Panjurli, with a crest of leaves",
+    "note": "A bhuta dancer's headpiece of the eighteenth century. The museum places it in Kerala, not in Karnataka.",
+    "author": "Los Angeles County Museum of Art",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_(boar_spirit_deity)_LACMA_M.2005.49a-b_(1_of_3).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Bishnupur-Terracotta-Craft": {
     "file": "bishnupur-terracotta-craft.jpg",
@@ -312,6 +354,34 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 60%"
+  },
+  "Bodo-Gongona": {
+    "file": "bodo-gongona.jpg",
+    "width": 960,
+    "height": 368,
+    "alt": "Three narrow bamboo jaw harps from Assam, side by side on a pale cloth",
+    "note": "Gogona, the bamboo jaw harp of Assam. The source does not say that these are Bodo pieces.",
+    "author": "Abhi kal",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A6%97%E0%A6%A3%E0%A6%BE.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Bodo-Jotha": {
+    "file": "bodo-jotha.jpg",
+    "width": 960,
+    "height": 708,
+    "alt": "A pair of small brass cymbals from Assam with raised centres and black cords",
+    "note": "Khuti taal, small cymbals of Assam. The source does not say that this pair is Bodo.",
+    "author": "Aniruddha Buragohain",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Khuti_taal.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Bodo-Kham": {
     "file": "bodo-kham.jpg",
@@ -496,6 +566,20 @@
     "focus": "50% 50%",
     "objectNumber": "IS.458:1&2-2019"
   },
+  "Copperware": {
+    "file": "copperware.jpg",
+    "width": 870,
+    "height": 509,
+    "alt": "The hands of two coppersmiths of Tambat Ali in Pune beating patterns into round copper pots, with finished pots stacked beside them",
+    "note": null,
+    "author": "कल्याणी कोतकर",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%E0%A4%A4%E0%A4%BE%E0%A4%82%E0%A4%AC%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE_%E0%A4%AD%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%80%E0%A4%82%E0%A4%B5%E0%A4%B0_%E0%A4%A8%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80_%E0%A4%AA%E0%A4%A1%E0%A4%A4%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A4%BE.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": null
+  },
   "Cow-Dung-Craft": {
     "file": "cow-dung-craft.jpg",
     "width": 960,
@@ -594,6 +678,20 @@
     "site": "Flickr",
     "changes": "cropped and resized",
     "focus": "50% 85%"
+  },
+  "Flute-Making": {
+    "file": "flute-making.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A row of bamboo flutes of falling length, bound with blue, yellow and red thread, one for each scale",
+    "note": null,
+    "author": "Vamsivadrevu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bansuri_set_of_different_scales_natural_and_sharp_scales.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Ganjapa-Painted-Playing-Cards": {
     "file": "ganjapa-painted-playing-cards.jpg",
@@ -728,6 +826,21 @@
     "changes": "resized",
     "focus": "50% 90%"
   },
+  "Hand-Batik": {
+    "file": "hand-batik.jpg",
+    "width": 960,
+    "height": 573,
+    "alt": "The border of a yellow batik sari by Jamuna Sen, with brown and white scrolls and the fine cracks of the wax",
+    "note": null,
+    "author": "Sumita Arup",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jamuna_Sen_Batikshari_Border.png",
+    "site": "Wikimedia Commons",
+    "changes": "converted from PNG to JPEG, resized",
+    "focus": null,
+    "maker": "Jamuna Sen"
+  },
   "Hand-Made-Carpet-Of-Bhadohi": {
     "file": "hand-made-carpet-of-bhadohi.jpg",
     "width": 960,
@@ -742,6 +855,20 @@
     "changes": "resized",
     "focus": null,
     "objectNumber": "IS.954-1883"
+  },
+  "Handmade-Knitted-Goods": {
+    "file": "handmade-knitted-goods.jpg",
+    "width": 883,
+    "height": 1178,
+    "alt": "A pair of feet in hand-knitted woollen socks from Himachal Pradesh, with red toes and bands of small patterns in many colours",
+    "note": null,
+    "author": "Rajani Gairshail",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hand-knitted_Himachali_socks,3.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Immitation-Jewellery": {
     "file": "immitation-jewellery.jpg",
@@ -787,6 +914,20 @@
     "changes": "resized",
     "focus": "50% 55%",
     "objectNumber": "7843(IS)"
+  },
+  "Jodhpur-Bandhej-Craft": {
+    "file": "jodhpur-bandhej-craft.jpg",
+    "width": 720,
+    "height": 1280,
+    "alt": "Bandhani cloths from Jaipur, still twisted and tied, in blue, pink, green and red",
+    "note": "Bandhani cloths from Jaipur in Rajasthan, not from Jodhpur.",
+    "author": "Swapnil.Karambelkar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bandhani_tie_and_dye_work_on_cloth,jaipur_rajasthan_India.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Kaavi-Art": {
     "file": "kaavi-art.jpg",
@@ -962,6 +1103,20 @@
     "changes": "resized",
     "focus": "50% 40%"
   },
+  "Khasi-Garo-Musical-Instruments": {
+    "file": "khasi-garo-musical-instruments.jpg",
+    "width": 960,
+    "height": 643,
+    "alt": "A tangmuri, the reed pipe of the Khasi of Meghalaya, with finger holes along a wooden pipe that opens into a bell",
+    "note": null,
+    "author": "Bogman",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tangmuri_1.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Khurja-Pottery": {
     "file": "khurja-pottery.jpg",
     "width": 960,
@@ -1119,6 +1274,34 @@
     "focus": null,
     "objectNumber": "IS.171-2007"
   },
+  "Lahauli-Knitted-Socks-Gloves": {
+    "file": "lahauli-knitted-socks-gloves.jpg",
+    "width": 883,
+    "height": 1178,
+    "alt": "Hand-knitted socks from Himachal Pradesh with red toes, turquoise legs and patterned bands, worn on a stone floor",
+    "note": "Hand-knitted socks of the kind made in Lahaul-Spiti and Kullu. The source does not say in which of the two this pair was made.",
+    "author": "Rajani Gairshail",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hand-knitted_Himachali_socks,1.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Lantana-Craft": {
+    "file": "lantana-craft.jpg",
+    "width": 812,
+    "height": 812,
+    "alt": "Life-size elephants, two grown and one calf, built from strips of lantana wood, on a lawn among trees",
+    "note": null,
+    "author": "Shyamal L.",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lantana_elephants_4.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Lavancha-Craft": {
     "file": "lavancha-craft.jpg",
     "width": 960,
@@ -1144,6 +1327,20 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Man%27s_%27wave%27_turban_%28laharia%29,_India,_Rajasthan,_19th_century,_cotton,_coil-resist-dyed,_metallic_thread_-_Royal_Ontario_Museum_-_DSC04475.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Lucknow-Chikan-Craft": {
+    "file": "lucknow-chikan-craft.jpg",
+    "width": 960,
+    "height": 784,
+    "alt": "The end of an early nineteenth-century cotton sari from Lucknow, embroidered in white with two large paisley peacocks and a flowered border",
+    "note": null,
+    "author": "Los Angeles County Museum of Art",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Woman%27s_Wrapped_Garment_(Sari)_LACMA_M.83.105.27_(1_of_21).jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
@@ -1320,6 +1517,20 @@
     "changes": "resized",
     "focus": "50% 50%"
   },
+  "Miniature-Painting": {
+    "file": "miniature-painting.jpg",
+    "width": 735,
+    "height": 906,
+    "alt": "A Pahari miniature from Sirmour, 1840 to 1850: Krishna plays the flute under a dark tree among women and cows",
+    "note": null,
+    "author": "SpeakingArch",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Krishna_Playing_Flute,_Sirmour_Kalam_of_Pahari_Art,_1840-50_CE,_Himachal_State_Museum,_Shimla.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": null
+  },
   "Miraj-Tanpura": {
     "file": "miraj-tanpura.jpg",
     "width": 960,
@@ -1333,6 +1544,21 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 88%"
+  },
+  "Mithila-Painting": {
+    "file": "mithila-painting.jpg",
+    "width": 960,
+    "height": 606,
+    "alt": "A Mithila painting of a yellow cow with a patterned coat among flowers on a red ground",
+    "note": null,
+    "author": "Shrishej",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Craft-3-from-Sunaina-Thakur.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null,
+    "maker": "Sunaina Thakur"
   },
   "Mizo-Hat-Topi-Craft": {
     "file": "mizo-hat-topi-craft.jpg",
@@ -1434,6 +1660,34 @@
     "changes": "resized",
     "focus": "50% 18%"
   },
+  "Nachiarkoil-Kuthuvilakku-Nachiarkoil-Lamp": {
+    "file": "nachiarkoil-kuthuvilakku-nachiarkoil-lamp.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A tall brass standing lamp with a ringed stem, a shallow oil bowl with several lips and a pointed finial",
+    "note": "A kuthuvilakku, the standing lamp of Tamil Nadu. The source does not say that it was made at Nachiarkoil.",
+    "author": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_depiction_of_Kuththu_Vilakku_(light).JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Nagada": {
+    "file": "nagada.jpg",
+    "width": 960,
+    "height": 636,
+    "alt": "A large round drum with a laced skin, the dhumsa or nagara of the Chhau dance, on show in Odisha",
+    "note": null,
+    "author": "Subhashish Panigrahi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dhumasa_(Nagara).JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Nagina-Wood-Craft": {
     "file": "nagina-wood-craft.jpg",
     "width": 960,
@@ -1449,6 +1703,20 @@
     "focus": null,
     "objectNumber": "01169(IS)",
     "maker": "Muhammad Abdullah"
+  },
+  "Nakshi-Kantha": {
+    "file": "nakshi-kantha.jpg",
+    "width": 960,
+    "height": 686,
+    "alt": "A kantha bed cover from West Bengal, late nineteenth or early twentieth century: a red lotus in the middle, with stitched people, animals and trees around it",
+    "note": null,
+    "author": "Hiart",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kantha_(bed_cover),_West_BengalHonolulu_Museum_of_Art_3928.1.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Nala-Drawstrings": {
     "file": "nala-drawstrings.jpg",
@@ -1492,6 +1760,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 25%"
+  },
+  "Nettippatam": {
+    "file": "nettippatam.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Rows of golden elephant forehead ornaments laid out on red cloth at Thrissur, below fans and parasols",
+    "note": null,
+    "author": "Manojk",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:904_Chamayam_By_ManojK.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Nirmal-Furniture": {
     "file": "nirmal-furniture.jpg",
@@ -1579,6 +1861,20 @@
     "changes": "resized",
     "focus": null,
     "objectNumber": "IS.18F-1989"
+  },
+  "Painting-Of-Lanjia-Saura-Idital": {
+    "file": "painting-of-lanjia-saura-idital.jpg",
+    "width": 960,
+    "height": 452,
+    "alt": "An idital, the wall painting of the Saura of Odisha: rows of small white people, houses and animals in a patterned frame on dark red",
+    "note": null,
+    "author": "Hpsatapathy",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Idital_Wall_Painting.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Palm-Leaf-Engraving": {
     "file": "palm-leaf-engraving.jpg",
@@ -1680,6 +1976,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Pilibhit-Bansuri": {
+    "file": "pilibhit-bansuri.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Bamboo flutes seen from their ends, with finger holes and bindings of black, blue and yellow thread",
+    "note": "Bamboo flutes of the same kind. The source does not say that they were made at Pilibhit.",
+    "author": "Vamsivadrevu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bansuri_set_of_different_scales.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Pipli-Applique-Work": {
     "file": "pipli-applique-work.jpg",
     "width": 960,
@@ -1736,6 +2046,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Pung-Making-Craft": {
+    "file": "pung-making-craft.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "A Manipuri pung, a long drum that narrows to both ends, wrapped in white cloth and with a dark red carrying strap",
+    "note": null,
+    "author": "Leitanthem Santosh Singh",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Meitei_Pung_(%EA%AF%83%EA%AF%A9%EA%AF%87%EA%AF%A9_%EA%AF%84%EA%AF%A8%EA%AF%A1),_the_traditional_Manipuri_Pung_(a_spindle-shaped_percussion_musical_instrument),_kept_in_horizontal_position.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Purulia-Chau-Mask": {
     "file": "purulia-chau-mask.jpg",
     "width": 960,
@@ -1750,6 +2074,20 @@
     "changes": "resized",
     "focus": "40% 60%"
   },
+  "Raja-Rani-Dolls": {
+    "file": "raja-rani-dolls.jpg",
+    "width": 932,
+    "height": 1280,
+    "alt": "A pair of dark wooden marapachi dolls, a king and a queen, dressed in pink and gold cloth",
+    "note": null,
+    "author": "Nvvchar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Marapachi_dolls_of_King_and_Queen.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 0%"
+  },
   "Rath-Craft": {
     "file": "rath-craft.jpg",
     "width": 960,
@@ -1763,6 +2101,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "60% 50%"
+  },
+  "Ravan-Hatha": {
+    "file": "ravan-hatha.jpg",
+    "width": 960,
+    "height": 531,
+    "alt": "A ravanahatha from Udaipur: a bamboo neck with pegs set into a coconut shell, lying beside its curved bow",
+    "note": null,
+    "author": "Serg Childed",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ravanahatha_from_Udaipur.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Sadeli-Craft": {
     "file": "sadeli-craft.jpg",
@@ -1833,6 +2185,20 @@
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Saura-Painting": {
+    "file": "saura-painting.jpg",
+    "width": 960,
+    "height": 452,
+    "alt": "A Saura wall painting from Odisha: rows of small white people and animals within a patterned frame on a dark red ground",
+    "note": null,
+    "author": "Hpsatapathy",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Idital_Wall_Painting.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
@@ -1908,6 +2274,34 @@
     "site": "Wikimedia Commons",
     "changes": null,
     "focus": "45% 60%"
+  },
+  "Sikki-Grass-Products-Of-Bihar": {
+    "file": "sikki-grass-products-of-bihar.jpg",
+    "width": 960,
+    "height": 443,
+    "alt": "Coiled baskets and bangles of dyed sikki grass in purple, pink, yellow and green, made by Nazda Khatun of Bihar",
+    "note": null,
+    "author": "Goutam1962",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sikki_Grass_Craft_by_artisan_Nazda_Khatun_of_Bihar_12.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Silver-Jewellery": {
+    "file": "silver-jewellery.jpg",
+    "width": 960,
+    "height": 746,
+    "alt": "Two views of a nineteenth-century silver belt from Tamil Nadu, its clasp worked with flowers and birds",
+    "note": null,
+    "author": "Hiart",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Belt_(araipatti),_India,_Tamil_Nadu,_19th_century,_silver,_HAA.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Sital-Pati": {
     "file": "sital-pati.jpg",
@@ -2012,6 +2406,20 @@
     "focus": "50% 20%",
     "objectNumber": "4485(IS)"
   },
+  "Swamimalai-Bronze-Icons": {
+    "file": "swamimalai-bronze-icons.jpg",
+    "width": 853,
+    "height": 1280,
+    "alt": "Hands at Swamimalai hold an opened clay mould with a bronze figure of a god lying in it",
+    "note": null,
+    "author": "Rainer Halama",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Panchaloha-Lost-wax_casting-Swamimalai-WUS-03154.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Tarkashi": {
     "file": "tarkashi.jpg",
     "width": 960,
@@ -2026,6 +2434,20 @@
     "changes": "cropped and resized",
     "focus": null,
     "objectNumber": "IS.33-1881"
+  },
+  "Terracota-Toys": {
+    "file": "terracota-toys.jpg",
+    "width": 960,
+    "height": 857,
+    "alt": "Two painted clay dolls from Krishnanagar, a woman in a pink sari and a man in a turban, whose heads nod",
+    "note": null,
+    "author": "Salil Kumar Mukherjee",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Neck-shaking_doll_(Ghar_Nara_Putul)_01.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Thanjavur-Art-Plate": {
     "file": "thanjavur-art-plate.jpg",
@@ -2097,6 +2519,20 @@
     "changes": "resized",
     "focus": "50% 60%",
     "objectNumber": "IS.23-2008"
+  },
+  "Tie-Dye": {
+    "file": "tie-dye.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "Purple cloth of a bandhani sari, covered with leafy sprays drawn in small white tie-dyed dots",
+    "note": null,
+    "author": "Mandayamr",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bandhani_print_open.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Tikuli-Painting": {
     "file": "tikuli-painting.jpg",
@@ -2186,6 +2622,34 @@
     "changes": "cropped and resized",
     "focus": "60% 50%"
   },
+  "Veena-Making": {
+    "file": "veena-making.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "A veena of pale wood with a round body, a long fretted neck, a gourd and a carved head, lying on the floor",
+    "note": null,
+    "author": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_image_of_Veena.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Warli-Painting": {
+    "file": "warli-painting.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": "A wall at Sanskriti Kendra in New Delhi with a Warli painting: small white figures, trees and animals on red earth",
+    "note": null,
+    "author": "Abhishekjoshi",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Painted_prayers,_Warli_paintings,_at_Sanskriti_Kendra,_Anandagram,_New_Delhi.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Willow-Cricket-Bat": {
     "file": "willow-cricket-bat.jpg",
     "width": 724,
@@ -2244,6 +2708,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 30%"
+  },
+  "Wooden-Toys": {
+    "file": "wooden-toys.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A heap of small round toy grindstones of wood, painted in rings of yellow, blue, red and green, at a workshop in Sawantwadi",
+    "note": null,
+    "author": "Art Projects MKCL KF",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Colorful_wooden_toys_workshop_in_Sawantwadi.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Wrought-Iron-Crafts-Of-Dindori": {
     "file": "wrought-iron-crafts-of-dindori.jpg",

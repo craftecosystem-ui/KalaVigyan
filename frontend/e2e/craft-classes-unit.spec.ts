@@ -41,7 +41,14 @@ const UNPROVEN = [
   "Narasinghapettai-Nagaswaram",
   "Pokaran-Pottery",
   "Cow-Dung-Craft",
-  "Willow-Cricket-Bat"
+  "Willow-Cricket-Bat",
+  "Bhootakola-Craft",
+  "Bodo-Gongona",
+  "Bodo-Jotha",
+  "Jodhpur-Bandhej-Craft",
+  "Lahauli-Knitted-Socks-Gloves",
+  "Nachiarkoil-Kuthuvilakku-Nachiarkoil-Lamp",
+  "Pilibhit-Bansuri"
 ];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
 
