@@ -2962,6 +2962,11 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-real .re { display: grid; gap: var(--space-6); }
 #fig-real .q { transition: opacity var(--dur-state); }
 #fig-real .re-c { margin-top: var(--space-3); }
+@media (min-width: 640px) {
+#pic-covered-bowl-whole-auckland .q1 .pl { text-anchor: end; transform: translate(156px, 20px); }
+#pic-covered-bowl-whole-auckland .q2 .pl { transform: translateY(-16px); }
+#pic-covered-bowl-whole-auckland .q3 .pl { text-anchor: start; transform: translate(-176px, 24px); }
+}
 #fig-real .re-l { font-size: var(--text-lede); line-height: 1.4; margin-bottom: var(--space-5); }
 #fig-real .re-q { display: grid; gap: var(--space-4); counter-reset: q; }
 #fig-real .re-q li { counter-increment: q; position: relative; padding-inline-start: 34px; }
