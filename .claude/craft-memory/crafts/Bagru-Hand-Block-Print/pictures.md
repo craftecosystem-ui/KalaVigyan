@@ -92,6 +92,22 @@ Seven, each 1800 × 2400, 22 June 2026, at `https://kalavigyan.vercel.app/api/fi
 | P25 | `fig-motifs` | [Google Arts & Culture, Bagru motifs](https://artsandculture.google.com/asset/bagru-motifs/2AHBzm2B5ua7Ww) | Craft Revival Trust; found in a search, not opened; no open licence seen. Link only |
 | P32 | `fig-overnight`, `fig-after-the-wash` | [the clay paste](https://artsandculture.google.com/asset/preparing-the-dabu-clay-paste-for-the-printing-process/VQFFJHFdXbUdVQ), [washing at Kaladera](https://artsandculture.google.com/asset/washing-vegetable-dyed-fabrics-in-kaladera/HQHvfUTLKvH0cQ), [a contemporary Bagru cloth](https://artsandculture.google.com/asset/contemperoray-clay-resist-hand-block-print-from-bagru/6QH1D5RWj6rWoQ) | As P25; these three were opened. The owner could ask the Trust |
 
+## Added on 30 December 2026, after the comparison with the finished pages
+
+Each file's home, size, author and licence stand in the page folder's own `pictures.md`; its page in `img/credits.json`.
+
+| File | What its page says | What it does not say |
+|---|---|---|
+| `mud-cloth-kaladera` | mud resist printed with a wooden block, Kaladera, May 2013 | which mud; what was done next |
+| `drill-at-kaladera` | "Borewells go deeper at Kaladera", May 2013 | any depth |
+| `pastes-by-hand`, `pale-cloth` | field documentation of the toolkit workshop, June 2026 | what is in the buckets; what was done to the cloth |
+| `resist-fragment-met` | Met 448531, found in Egypt, 13th to 14th century, block printed, resist dyed | which resist |
+| `dabu-three-blues` | dabu-printed trousers, the uploader's own | place, maker, dye |
+| `ghagra-rajasthan` | V&A O475764, Rajasthan, about 1855 to 1879 | the town |
+| `block-jaipur` | V&A O1317648, shisham, Jaipur, 2015 | any tie to Bagru |
+
+V&A pictures are 2 of 18, both at most 768 px.
+
 ## Slots still empty
 
 | Slot | For | What is wanted |

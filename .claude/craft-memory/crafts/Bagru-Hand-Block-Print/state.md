@@ -32,22 +32,22 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | Chapter | Stands now | Waits |
 |---|---|---|
 | answer | whole | nothing (G03 stays unknown) |
-| cloth | old-sari, motifs, round-skirt, who-wears | leaf-canopy (leave for P01); the museum's own record of the sari (B: G46); who-wears deepens with G47, motifs with G68 |
+| cloth | old-sari, motifs, round-skirt (an old skirt beside it), who-wears | leaf-canopy (leave for P01); the museum's own record of the sari (B: G46); who-wears deepens with G47, motifs with G68 |
 | table | wrong-colours, red-pot, horseshoes, rekh-guide, block | A's drafts on the strike, blocks and days in the pot |
 | order | all six | hands-off and three-orders deepen with C (G59, G55) |
-| mud | all eight | A's drafts deepen three-muds, three-dusts, second-mud, no-fine-line |
-| colour | iron-harda, copper-pot, vat, feed-the-vat, two-greens | metal-mix (A: G11) |
-| ground | cream-or-white told without a cause, ground-words | the cause (A: G01), harda-tint (A: G02), ground-measured (five cloths a town, by permission) |
+| mud | all eight, and mud-cloth (printed cloth at Kaladera) | A's drafts deepen three-muds, three-dusts, second-mud, no-fine-line |
+| colour | iron-harda, copper-pot, red-lake, vat, feed-the-vat, two-greens, dye-plants | metal-mix (A: G11) |
+| ground | cream-or-white told without a cause, sunlight, ground-words | the cause (A: G01), harda-tint (A: G02), ground-measured (five cloths a town, by permission) |
 | place | four-answers, island, two-families, clay-from | under-bagru (B: G31, G33) |
 | water | wet-steps, dry-river, after-the-wash | well-falls (B: G33), effluent (B: G35) |
 | year | mud-year (the site's own rain data), drying | sky-budget (B: G40) |
 | history | ages-told, dabu-roads, dye-change, market-turns | what-survives (B: G43, G44, G46) |
-| people | men-women, how-many, makers; the name is in the lede | one-month and the field's own makers (C: G65); counts by household and worker (C) |
-| body | reach | the three figures of findings (C: G53, G54, G56). **The chapter is one figure until then** |
+| people | men-women, round-the-chhipa, how-many, makers; the name is in the lede | one-month and the field's own makers (C: G65); counts by household and worker (C) |
+| body | reach, postures | the three figures of findings (C: G53, G54, G56) |
 | market | dye-shares, gi-unused, seventeen | metre (C: G60), five-in-hundred (C: G65, G74) |
 | what-if | whole | G04 and G08 stay unknown |
 | kin | neighbour, mud-kin, same-science | keep-out (no published fact for knots and clamps); mud-kin deepens with B (G51) |
-| reading | read-back on three drawn cloths, purple as a card, ask, words | read-back on real cloths (leave from the makers), maker-speaks (C: G65), purple's two orders (A: G22; B: G45) |
+| reading | read-back on three drawn cloths, read-real on one photographed cloth, purple as a card, ask, words | read-back on real cloths (leave from the makers), maker-speaks (C: G65), purple's two orders (A: G22; B: G45) |
 | sources | differ, twelve questions | fig-pictures: the credit list stands in its place |
 
 ## Done
@@ -70,9 +70,24 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52742137505 | 1d1c5d73 | passed | cloth, ground, body, kin, reading, differ, and water and people after repairs; repairs made |
 | 52742888414 | 82b05cab | passed | table, colour, ground, what-if, reading, market (first part) and differ after repairs |
 | 52743510132 | 99c3c65c | passed | at 360: kin, ground, reading and differ in light; answer, order, mud, place, market, table in dark. |
-| 52744517338 | 23d8ea97 | passed | cloth (foot), body and kin at 360 light, after their last changes. **This is the page as it stands** |
+| 52744517338 | 23d8ea97 | passed | cloth (foot), body and kin at 360 light, after their last changes. |
+| 52748515221 | 653f08d1 | passed | after the comparison: cloth, table, order, mud, colour, ground, water, history, people, body, kin, reading at 1440; cloth, colour, body in dark and water, people in light at 360; repairs made |
 
-Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes still open, all looked at: blank columns beside `fig-vat` and `fig-working-cloth`; strokes and fills of the drawn cloth that are dark by nature, inside light rims.
+Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark; the ones that did sink into the dark page are mended (fig-round-skirt now lies on a light sheet).
+
+### Against the bar (30 December)
+
+| Page | Cited sentences | Works | Figures |
+|---|---|---|---|
+| Agates of Cambay | 649 | 83 | 68 |
+| Mahabalipuram | 652 | 94 | 61 |
+| Bidriware | 594 | 107 | 75 |
+| Bagru, before | 346 | 29 | 60 |
+| Bagru, now | 367 | 41 | 67 |
+
+Pictures went from 10 to 18. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the 371 facts waiting to be sent are for (`sending-order.md`).
+
+**Facts told more than once** (54 before, 52 now by the runner's count). All were gone through. Repeats with nothing new were cut or turned into links (fig-read-back, fig-wet-steps, fig-reach, fig-hands-off, fig-three-orders, fig-dye-change, fig-same-science, fig-copper-pot). Of the 52, 22 are a fact in one home and otherwise only in the opening, the answer, what-if, the rules of the working cloth or fig-wrong-colours, which retell on purpose. The other 30 stand in two or more chapters, each for its own question (how long, how wet, how dry, by whom). New figures made some of these.
 
 **Statements against speakers.** Every sentence that names Kaur, or Raj and Choudhuri, was compared by script with the author and page in its fact's citation; the journal, IANS, Mathur, the Mohantys, Kathju and Global InCH were compared by source. Three sentences were given to the wrong speaker and put right (the eleven motifs, geru as iron oxide, "light coloured"). Sources 1 and 6 on the page are one book held as two records, one per craft, so the number alone does not tell Kaur from Raj and Choudhuri: read the citation's page.
 
