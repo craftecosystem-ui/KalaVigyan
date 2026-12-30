@@ -440,3 +440,140 @@ main#kv-main:has(.fig-stage.bleed) {
     width: min(100%, 230mm * var(--art-w) / var(--art-h));
   }
 }
+
+.kv-field {
+  border-top: 1px solid var(--rule);
+}
+
+.kf-in {
+  display: grid;
+  gap: var(--space-8);
+  padding-block: var(--space-8);
+}
+
+.kf-in > section {
+  display: grid;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.kf-v,
+.kf-ph,
+.kf-gs,
+.kf-g {
+  display: grid;
+  gap: var(--space-5) var(--space-6);
+  min-width: 0;
+}
+
+.kf-v figure,
+.kf-v blockquote {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  min-width: 0;
+}
+
+.kf-v figure {
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--rule);
+}
+
+.kf-q {
+  font: 400 var(--text-body)/1.6 var(--font-reading);
+  color: var(--ink-1);
+}
+
+.kf-en {
+  font: 400 var(--text-body-sm)/1.5 var(--font-reading);
+  color: var(--ink-2);
+}
+
+.kf-mt,
+.kf-s,
+.kf-v figcaption {
+  font: 400 var(--text-label)/1.45 var(--font-ui);
+  color: var(--ink-3);
+}
+
+.kf-v figcaption {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-1);
+  overflow-wrap: anywhere;
+}
+
+.kf-v a {
+  color: var(--indigo);
+  text-underline-offset: 3px;
+}
+
+.kf-v audio {
+  width: 100%;
+  max-width: 34rem;
+}
+
+.kf-g h4 {
+  font: 600 var(--text-ui)/1.4 var(--font-ui);
+  color: var(--ink-1);
+}
+
+.kf-s:empty {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .kf-ph {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .kf-v {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kf-ph {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1920px) {
+  .kf-v {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .kf-ph {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (pointer: coarse) {
+  .kf-v a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--target);
+  }
+}
+
+@media print {
+  .kf-m,
+  .kf-s,
+  .kf-v audio {
+    display: none;
+  }
+
+  .kv-fig figcaption,
+  .kv-fig svg,
+  .plate,
+  .kf-v li,
+  .src {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+}

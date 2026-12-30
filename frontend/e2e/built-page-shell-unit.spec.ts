@@ -1,0 +1,78 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
+import { expect, test, type Page } from "@playwright/test";
+
+import { builtPageInShell, FIELD_SCRIPT, makersChapter, PRINT_LABEL, PRINT_SCRIPT } from "@/lib/server/builtPageShell";
+
+import { builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
+
+const FIELD = readFileSync(join(MONOGRAPHS_FOLDER, "kit", "field.js"), "utf8");
+const PRINT = readFileSync(join(MONOGRAPHS_FOLDER, "kit", "print.js"), "utf8");
+const page = (name: string) => readFileSync(join(MONOGRAPHS_FOLDER, name, "index.html"), "utf8");
+
+const voice = (at: number) => ({ itemId: `v${at}`, quote: `शब्द ${at}`, language: "hi", english: `Word ${at}`, englishSource: "MACHINE", citation: `Recording ${at}`, recordingId: null, audioPath: null, workshop: "a place not shown" });
+const photo = (at: number) => ({ itemId: `p${at}`, imageUrl: `https://field.test/${at}.jpg`, width: 4, height: 3, caption: null, alt: `Photo ${at}`, credit: `Credit ${at}`, credited: ["a name not shown"], workshop: "a workshop not shown", takenOn: "2026-01-01", groups: [{ kind: "TOOL", key: "t", label: "Tools" }], statement: "All rights reserved.", rightsHolder: "The Centre", licence: null });
+
+async function opened(browserPage: Page, answers: (kind: string, cursor: string | null) => object | null): Promise<void> {
+  await browserPage.route("**/*", (route) => {
+    const url = new URL(route.request().url());
+    if (url.pathname === "/") return route.fulfill({ contentType: "text/html; charset=utf-8", body: `<!doctype html><html><body><main><details><summary>More</summary><p>Folded</p></details><button data-kv-print><span>${PRINT_LABEL}</span></button><div data-kv-field="a-craft" hidden></div></main><script>${FIELD}</script><script>${PRINT}</script></body></html>` });
+    if (!url.pathname.startsWith("/api/crafts/a-craft/field-voices")) return route.fulfill({ status: 404, body: "" });
+    const answer = answers(url.searchParams.get("kind") ?? "", url.searchParams.get("cursor"));
+    return answer ? route.fulfill({ json: answer }) : route.fulfill({ status: 503, body: "" });
+  });
+  await browserPage.goto("http://page.test/");
+}
+
+test("every handmade page has its makers' chapter, and the recorded words, Print and both scripts are written once", () => {
+  for (const name of builtMonographs()) {
+    const served = builtPageInShell(name, page(name));
+    const { end } = makersChapter(name, page(name));
+    expect(served.slice(end).startsWith(`<div class="kv-field" data-kv-field="${name}" hidden></div>`), name).toBe(true);
+    expect(served.split("data-kv-print").length - 1, name).toBe(1);
+    for (const script of [FIELD_SCRIPT, PRINT_SCRIPT]) expect(served.split(script).length - 1, `${name} ${script}`).toBe(1);
+  }
+});
+
+test("the first recorded words and pictures stand in the page, the rest open on request, and nothing the old page left out is shown", async ({ page: browserPage }) => {
+  await opened(browserPage, (kind, cursor) => {
+    const from = cursor ? 25 : 0;
+    if (kind === "quotes") return { total: 30, nextCursor: cursor ? null : "25", quotes: Array.from({ length: cursor ? 5 : 25 }, (_, at) => voice(from + at)), images: [] };
+    return { total: 2, nextCursor: null, quotes: [], images: [photo(1), photo(2)] };
+  });
+  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(6);
+  await expect(browserPage.locator("[data-field-photo]")).toHaveCount(2);
+  await expect(browserPage.locator("[data-field-voice]").first()).toContainText("Machine translation");
+  await expect(browserPage.locator("[data-kv-field] audio")).toHaveCount(0);
+  await browserPage.getByRole("button", { name: "Show all 30 quotes" }).click();
+  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(30);
+  await browserPage.getByRole("button", { name: "Show fewer" }).click();
+  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(6);
+  expect(await browserPage.locator("[data-kv-field]").textContent()).not.toContain("not shown");
+});
+
+test("a craft without recordings shows nothing, and an endpoint that does not answer is said in one line", async ({ page: browserPage }) => {
+  await opened(browserPage, (kind) => ({ total: 0, nextCursor: null, quotes: [], images: [], kind }));
+  await browserPage.waitForTimeout(500);
+  await expect(browserPage.locator("[data-kv-field]")).toBeHidden();
+  await browserPage.unrouteAll();
+  await opened(browserPage, () => null);
+  await expect(browserPage.locator("[data-kv-field] [role=status]")).toContainText("could not be read just now");
+  await expect(browserPage.getByRole("button", { name: "Try again" })).toBeVisible();
+});
+
+test("Print opens what is folded and prints in light, then puts the page back", async ({ page: browserPage }) => {
+  await browserPage.addInitScript(() => {
+    window.print = () => {
+      const folded = document.querySelector("details");
+      document.body.dataset.printed = `${document.documentElement.getAttribute("data-theme")} ${folded?.open}`;
+    };
+  });
+  await opened(browserPage, () => null);
+  await browserPage.evaluate(() => document.documentElement.setAttribute("data-theme", "dark"));
+  await browserPage.locator("[data-kv-print]").click();
+  await expect(browserPage.locator("body")).toHaveAttribute("data-printed", "light true");
+  await expect(browserPage.locator("[data-kv-print]")).toHaveText(PRINT_LABEL);
+  expect(await browserPage.evaluate(() => [document.documentElement.getAttribute("data-theme"), document.querySelector("details")?.open])).toEqual(["dark", false]);
+});
