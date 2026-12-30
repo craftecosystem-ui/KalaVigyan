@@ -2160,7 +2160,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-petal-lamp .lamp, :root:not([data-reduced-motion="true"]) #fig-petal-lamp .pl-dark { transition: opacity 500ms ease; } :root:not([data-reduced-motion="true"]) #fig-petal-lamp .pt.set { animation: stones-pl-set 380ms ease; } }
 @keyframes stones-pl-set { from { transform: scale(1.07); } }
 #fig-beds .bd-w text.st-h[y="290"] { transform: translateY(-5px); }
-@media (min-width: 1024px) { #fig-stone-roads .sr { display: block; columns: 2; column-gap: var(--space-7); } #fig-stone-roads .sr > svg { margin-bottom: var(--space-5); break-inside: avoid; } #fig-stone-roads .sr-h { break-after: avoid; } #fig-stone-roads .sr-key li { break-inside: avoid; } }
+@media (min-width: 1024px) { #fig-stone-roads .sr { display: block; columns: 2; column-gap: var(--space-7); } #fig-stone-roads .sr > svg { margin-bottom: var(--space-5); break-inside: avoid; } #fig-stone-roads .sr-h { break-after: avoid; } #fig-stone-roads .sr-key { break-inside: avoid; } #fig-stone-roads .sr-key + .sr-txt { break-before: column; margin-top: 0; } }
 #marble .c-carn { fill: var(--dye-agra-carnelian, var(--sunk)); }
 #marble .c-lapis { fill: var(--dye-agra-lapis, var(--sunk)); }
 #marble .c-marble { fill: var(--dye-agra-makrana, var(--raised)); }
@@ -3217,7 +3217,7 @@ body.kv-has-player #toasts { bottom: 112px; }
   #fig-ppl-line .vo-row { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
   #fig-ppl-dust .du-pair, #fig-ppl-dust .du-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
 }
-#fig-ppl-body .bd-svg text.lab[y="498"] { transform: translateY(-5px); } #fig-ppl-body .bd-svg text.lab[y="515"] { transform: translateY(-7px); } #fig-ppl-body .bd-svg text.lab[y="531"] { transform: translateY(-9px); }
+#fig-ppl-body .bd-svg text.lab[y="498"] { transform: translateY(-5px); } #fig-ppl-body .bd-svg text.lab[y="515"] { transform: translateY(-7px); } #fig-ppl-body .bd-svg text.lab[y="531"] { transform: translateY(-9px); paint-order: stroke; stroke: var(--sunk); stroke-width: 3px; stroke-linejoin: round; }
 #fig-what-if .slab { fill: var(--dye-agra-makrana, var(--raised)); stroke: var(--dye-agra-soot); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-what-if .pc { stroke: var(--dye-agra-soot); stroke-width: 0.7; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-what-if .c-carn { fill: var(--dye-agra-carnelian, var(--sunk)); }
