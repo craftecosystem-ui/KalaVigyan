@@ -33,6 +33,12 @@
 #fig-two-cloths-drawn .tc-side { display: grid; gap: var(--space-4); align-content: start; font: 400 var(--text-body)/1.5 var(--font-reading); color: var(--ink-1); }
 #fig-two-cloths-drawn .tc-side p { margin: 0; }
 @media (min-width: 1024px) { #fig-two-cloths-drawn .tc-row { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: var(--space-7); align-items: center; } }
+
+#fig-two-cloths-drawn .tc-g { position: absolute; inset-block-start: 50%; inset-inline-start: var(--at); width: 44px; height: 44px; margin: -22px 0 0 -22px; pointer-events: none; z-index: 2; } #fig-two-cloths-drawn .tc-g circle { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 2; } #fig-two-cloths-drawn .tc-g path { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+#fig-two-cloths .tq { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; } #fig-two-cloths .tq[hidden] { display: none; } #fig-two-cloths .tq p { margin: 0; flex: 1 1 24ch; }
+#fig-two-cloths .tq-n { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border: 0; background: none; border-radius: 50%; cursor: pointer; padding: 0; } #fig-two-cloths .tq-n:focus-visible { outline: 3px solid var(--indigo); }
+#fig-two-cloths .keep.is-shut h4 ~ p { display: none; } #fig-two-cloths .keep .tq-b { min-height: var(--target); padding: 0 14px; border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 600 var(--text-label)/1.2 var(--font-ui); cursor: pointer; }
+@media print { #fig-two-cloths-drawn .tc-g, #fig-two-cloths .tq, #fig-two-cloths .tq-b { display: none; } #fig-two-cloths .keep.is-shut h4 ~ p { display: block; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -71,14 +77,14 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-two-cloths-drawn-t">One large flower, torn between the table and the wash</h3>
-<p class="chart-dek"><a class="kv-figref inline" href="#fig-two-cloths" data-fig-ref></a> marks five places on a patch of cloth. This is the same change on a single flower, large enough to follow every line and every crack, with a seam that can be dragged across it.</p>
+<p class="chart-dek"><a class="kv-figref inline" href="#fig-two-cloths" data-fig-ref></a> marks five places on a patch of cloth. This is the same change on a single flower, large enough to follow every line and every crack, with a seam that can be dragged across it. Take hold of the seam and draw it to the left.</p>
 </figcaption>
 <div class="fig-body">
 <div class="tc-row">
 <div>
-<div class="tc" data-tc>
+<div class="tc" data-tc style="--at:88%">
 <svg class="tc-a" viewBox="0 0 1280 1280" role="img" aria-labelledby="fig-two-cloths-drawn-at fig-two-cloths-drawn-ad"><title id="fig-two-cloths-drawn-at">The patch as printed, before any dye</title><desc id="fig-two-cloths-drawn-ad">open ground yellow with harda, leaves yellow with harda, rounds yellow with harda, petals the brown-red of the paste, outlines black.</desc><rect width="1280" height="1280" style="fill:var(--dye-harda-dry)"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#petal" style="fill:var(--dye-bgr-paste)" x="-5" y="4"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#line" style="fill:var(--dye-bgr-black)"/></svg>
-<div class="tc-e" aria-hidden="true"></div>
+<div class="tc-e" aria-hidden="true"></div><span class="tc-g" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20"/><path d="M18 14L10 22L18 30M26 14L34 22L26 30"/></svg></span>
 <div class="tc-b"><svg class="" viewBox="0 0 1280 1280" role="img" aria-labelledby="fig-two-cloths-drawn-bt fig-two-cloths-drawn-bd"><title id="fig-two-cloths-drawn-bt">The same patch, finished and washed</title><desc id="fig-two-cloths-drawn-bd">open ground light blue, leaves pale sky blue, rounds cream, petals red, outlines black, fine blue lines where the mud cracked.</desc><rect width="1280" height="1280" style="fill:var(--dye-bgr-blue-2)"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#rim" style="fill:var(--dye-bgr-cream)"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#leaf" style="fill:var(--dye-bgr-blue-1)"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#petal" style="fill:var(--dye-bgr-red)" x="-5" y="4"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#crack" style="fill:var(--dye-bgr-blue-1)"/><use href="/monographs/bagru-hand-block-print/drawings/flower.svg#line" style="fill:var(--dye-bgr-black)"/></svg></div>
 
 </div>
@@ -87,7 +93,7 @@
 <div class="tc-side">
 <p><b>Left of the seam, on the table:</b> yellow of harda everywhere, the outline black, the petals the brown-red of their paste.</p>
 <p><b>Right of it, washed and dry:</b> the petals red, the rounds cream, the ground light blue, the leaves the paler blue of the first dip, and fine blue lines where the mud cracked.</p>
-<label class="tc-l" data-tc-l hidden><span>Slide between the two</span><input type="range" min="0" max="100" value="50" step="1" aria-valuetext="Left of the seam, on the table. Right of it, washed and dry." data-tc-r></label>
+<label class="tc-l" data-tc-l hidden><span>Slide between the two</span><input type="range" min="0" max="100" value="88" step="1" aria-valuetext="Left of the seam, on the table. Right of it, washed and dry." data-tc-r></label>
 </div>
 </div>
 </div>
@@ -115,12 +121,12 @@
 </div>
 <div class="tc-ends" aria-hidden="true"><span>On the table</span><span>Washed and dry</span></div>
 <label class="tc-l" data-tc-l hidden><span>Slide between the two</span><input type="range" min="0" max="100" value="50" step="1" data-tc-r></label></div>
-<div class="fig-notes">
-<div class="keep"><h4>1 · The outline</h4><p><span class="s" data-src="b705626e">Printed in iron, it is black at once.</span> It is the only colour here that shows itself on the table.</p></div>
-<div class="keep"><h4>2 · The petals</h4><p><span class="s" data-src="a8df033b">They go on as a paste of alum, red earth and gum.</span> <span class="s" data-src="eccaa4c2">The dye pot gives alum its red.</span></p></div>
-<div class="keep"><h4>3 · The round of bare cloth</h4><p><span class="s" data-src="0451cf5c">Harda has tinted it a creamish yellow.</span> <span class="s" data-src="e3dc7783">On a finished Bagru print the ground is mostly off-white, or cream.</span></p></div>
-<div class="keep"><h4>4 · The open ground</h4><p><span class="s" data-src="9fe651b2">Indigo colours whatever the mud does not cover.</span> The mud goes on at a later turn, so it does not show in the first state.</p></div>
-<div class="keep"><h4>5 · The leaves</h4><p><span class="s" data-src="47a437ea">Mud printed between two dips keeps the paler blue of the first.</span></p></div>
+<div class="fig-notes"><div class="fig-key tq" data-keys hidden><p>What colour will this be? Five places are numbered. Say it to yourself, then press the number.</p><button type="button" data-all>Show all</button></div>
+<div class="keep" data-ans="1"><h4>1 · The outline</h4><p><span class="s" data-src="b705626e">Printed in iron, it is black at once.</span> It is the only colour here that shows itself on the table.</p></div>
+<div class="keep" data-ans="2"><h4>2 · The petals</h4><p><span class="s" data-src="a8df033b">They go on as a paste of alum, red earth and gum.</span> <span class="s" data-src="eccaa4c2">The dye pot gives alum its red.</span></p></div>
+<div class="keep" data-ans="3"><h4>3 · The round of bare cloth</h4><p><span class="s" data-src="0451cf5c">Harda has tinted it a creamish yellow.</span> <span class="s" data-src="e3dc7783">On a finished Bagru print the ground is mostly off-white, or cream.</span></p></div>
+<div class="keep" data-ans="4"><h4>4 · The open ground</h4><p><span class="s" data-src="9fe651b2">Indigo colours whatever the mud does not cover.</span> The mud goes on at a later turn, so it does not show in the first state.</p></div>
+<div class="keep" data-ans="5"><h4>5 · The leaves</h4><p><span class="s" data-src="47a437ea">Mud printed between two dips keeps the paler blue of the first.</span></p></div>
 </div>
 </div>
 </div>

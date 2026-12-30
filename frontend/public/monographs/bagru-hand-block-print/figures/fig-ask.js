@@ -47,4 +47,10 @@ BP.figure('fig-ask', function (fig, kit) {
     cards.forEach(on ? open : close);
     kit.say(on ? 'Pick the step that comes first in each pair.' : 'The step that comes first is marked in each pair.');
   });
+  var TRY = hide.textContent;
+  hide.addEventListener('click', function () { hide.textContent = hide.getAttribute('aria-pressed') === 'true' ? 'Show all' : TRY; });
+  var tell = kit.say;
+  kit.say = function () {};
+  hide.click();
+  kit.say = tell;
 });
