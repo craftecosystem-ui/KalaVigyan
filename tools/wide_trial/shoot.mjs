@@ -4,7 +4,7 @@ import { chromium } from "@playwright/test";
 
 const { OUT, TODAY, TRIAL } = process.env;
 const MODE = JSON.parse(readFileSync("../tools/wide_trial/mode.json", "utf8"));
-const HEIGHTS = { 1366: 768, 1440: 900, 1920: 1080, 2560: 1440 };
+const HEIGHTS = { 1366: 768, 1440: 900, 1536: 864, 1680: 1050, 1920: 1080, 2560: 1440 };
 const PAGES = {
   crafts: { path: "/crafts", places: { "1-top": null, "2-collection": '[data-testid="atlas-collection"]', "3-further": '[data-testid="collection-shelf"]:nth-of-type(4)' } },
   ajrakh: {
