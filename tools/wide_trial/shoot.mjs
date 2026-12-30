@@ -9,7 +9,7 @@ const PAGES = {
   crafts: { path: "/crafts", places: { "1-top": null, "2-collection": '[data-testid="atlas-collection"]', "3-further": '[data-testid="collection-shelf"]:nth-of-type(4)' } },
   ajrakh: {
     path: "/crafts/Kutch-Ajrakh/monograph",
-    places: { "1-title": null, "2-text-and-sources": "#chem", "3-stages": ".lc-steps", "4-large-figure": "#rp-red", "5-map": ".rs-grid", "6-pair": ".mol-split", "7-land": '[id^="kv-why-here"].grid', "8-photo": ".plate-row.lone", "9-timeline": ".tl-grid" }
+    places: { "1-title": null, "2-text-and-sources": "#chem", "3-stages": ".lc-steps", "4-large-figure": "#rp-red", "5-map": ".rs-grid", "6-pair": ".mol-split", "7-land": '[id^="kv-why-here"].grid', "8-photo": ".plate-row.lone", "9-timeline": ".tl-grid", "10-materials": "#materials > .mats", "11-other-crafts": ".kv-results" }
   }
 };
 

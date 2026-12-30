@@ -78,7 +78,7 @@
     }
 
     .bx .plate-row.lone {
-      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       align-items: center;
     }
 
@@ -125,8 +125,16 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .bx :is(.rp-p, .rs-t, .mk-t, .tl-t, .note-p, .mol-notes p, .reading p, .lc-fin p, .both p, .lab-same p, .lab-res p, .built li, .voice-q2 p) {
-      max-width: 31em;
+    .bx.bx :is(.rp-p, .rs-t, .mk-t, .tl-t, .ws-t, .ch-t, .ch-inf, .res-s, .lc-s, .note-p, .mol-notes p, .reading p, .lc-fin p, .both p, .lab-same p, .lab-res p, .built li, .voice-q2 p, .qcard blockquote) {
+      max-width: calc(31 * var(--text-body-sm));
+    }
+
+    .bx.bx .plate .cap {
+      max-width: calc(33 * var(--text-figcaption));
+    }
+
+    .bx .voice-q p {
+      max-width: 29em;
     }
 
     .bx .twin-lede {
