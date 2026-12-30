@@ -1,5 +1,18 @@
 <section class="kv-ch" id="body" data-label="The body" data-rail="Body" aria-labelledby="body-h">
 <style>
+#fig-short-handle .sh, #fig-short-handle .sh-t { display: grid; gap: var(--space-6); }
+#fig-short-handle .sh-b { max-width: 260px; width: 100%; margin-inline: auto; }
+#fig-short-handle .sh-f circle { fill: var(--ink-1); }
+#fig-short-handle .sh-f path { fill: none; stroke: var(--ink-1); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+#fig-short-handle .sh-r { fill: var(--madder); stroke: var(--raised); stroke-width: 2.4; }
+#fig-short-handle .sh-n { font: 700 14px/1 var(--font-ui); fill: var(--raised); }
+#fig-short-handle ol { display: grid; gap: var(--space-4); }
+#fig-short-handle li p { display: flex; justify-content: space-between; gap: 12px; font: 400 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-short-handle li p b { font-weight: 600; }
+#fig-short-handle li i { display: block; height: 12px; margin-top: 4px; border: 1px solid var(--ink-2); background: var(--raised); }
+#fig-short-handle li i b { display: block; height: 100%; background: var(--madder); }
+#body #fig-short-handle h4 + p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+@media (min-width: 768px) { #fig-short-handle .sh { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); column-gap: var(--space-7); align-items: center; } }
 #fig-postures .pt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); }
 #fig-postures svg { max-width: 260px; }
 #fig-postures .pt-g { fill: none; stroke: var(--ink-1); stroke-width: 2; }
@@ -71,11 +84,33 @@
 </figcaption>
 <div class="fig-body">
 <ol class="pt"><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M74 72H150V80H74ZM82 80V121M142 80V121"/><circle class="pt-h" cx="44" cy="20" r="9"/><path class="pt-b" d="M44 34V74M44 74L36 120M44 74L54 120M44 42L78 60"/><rect class="pt-k" x="74" y="60" width="17" height="12"/></svg><h4>Stand</h4><p class="pt-w">Printing at the mej</p><p>Standing at the long table, and walking round it.</p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M80 98H150V106H80ZM88 106V121M142 106V121"/><circle class="pt-h" cx="54" cy="48" r="9"/><path class="pt-b" d="M50 62L40 98M40 98L66 84L58 120M48 70L84 86"/><rect class="pt-k" x="80" y="86" width="17" height="12"/></svg><h4>Squat</h4><p class="pt-w">Printing at the low bench</p><p><span class="s" data-src="fac892a3">At a low padded bench, with the dye in a pan alongside.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M78 104H150V111H78ZM86 111V121M142 111V121"/><circle class="pt-h" cx="44" cy="58" r="9"/><path class="pt-b" d="M44 72V116M44 116H74L84 121M44 82L82 92"/><rect class="pt-k" x="78" y="92" width="17" height="12"/></svg><h4>Sit</h4><p class="pt-w">Printing mud</p><p><span class="s" data-src="fb4f67e8 03837b84">On the floor at the pathiya, or at a single table. Mud is printed at a running table as well, as the space and the printer’s comfort allow.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-m" d="M22 121C34 98 116 98 134 121Z"/><circle class="pt-h" cx="70" cy="16" r="9"/><path class="pt-b" d="M70 30V68M70 68L58 108M70 68L88 92L82 104M70 40L94 58M70 40L48 58"/></svg><h4>Tread</h4><p class="pt-w">Making the mud</p><p><span class="s" data-src="7c8e62a9">Mixed with the feet, while gum water is poured on.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M94 98H150L142 120H100Z"/><circle class="pt-h" cx="60" cy="25" r="9"/><path class="pt-b" d="M56 40L48 80M48 80L38 120M48 80L64 120M56 46L80 26L98 20"/><path class="pt-c" d="M98 20C122 14 132 50 122 96"/></svg><h4>Beat</h4><p class="pt-w">The last wash</p><p><span class="s" data-src="88c0f2d5">The cloth is beaten on a flat stone until the mud is out.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><circle class="pt-h" cx="126" cy="34" r="9"/><circle class="pt-h" cx="34" cy="34" r="9"/><path class="pt-b" d="M34 48V84M34 84L26 120M34 84L42 120M34 54L56 62M126 48V84M126 84L118 120M126 84L134 120M126 54L104 62"/><path class="pt-c" d="M56 62Q80 74 104 62"/></svg><h4>Hold</h4><p class="pt-w">The yellow</p><p><span class="s" data-src="92cccda1">Four people hold the cloth out while a fifth rubs.</span></p></li></ol>
-<p class="pt-n">What this work does to a printer’s back, hands, eyes and lungs over the years is not told here: no fact on this page has measured it yet.</p>
+<p class="pt-n">What such work does to hands, shoulders and back is in <a class="kv-figref inline" href="#fig-short-handle" data-fig-ref></a>. For eyes and lungs, no fact on this page has measured it yet.</p>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">Drawn after the words of the sources, not after photographs. The journal prints the pathiya’s height as 4 feet, which cannot be right for someone sitting on the floor, so the low table is drawn without a measure.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-short-handle" data-facts="f34a673c e3a987cf 6b6041eb d24421f1" aria-labelledby="fig-short-handle-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-short-handle-t">Where it hurts, and one short handle</h3>
+<p class="chart-dek"><span class="s" data-src="f34a673c">Of 80 hand block printers asked in one study, 66.3 per cent had trouble in the wrists or hands, 61.3 in the shoulders, 53.8 in the elbows and 48.8 in the lower back.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="sh"><div class="sh-b"><svg viewBox="0 0 220 340" data-fit role="img" aria-labelledby="fig-short-handle-st fig-short-handle-sd"><title id="fig-short-handle-st">Four parts of the body that hurt</title><desc id="fig-short-handle-sd">A standing figure from behind, with rings at the wrist, the shoulder, the elbow and the lower back.</desc><g class="sh-f"><circle cx="110" cy="28" r="18"/><path d="M110 52V170M78 62H142M78 62L56 130L62 200M142 62L164 130L158 200M110 170L90 240L88 322M110 170L130 240L132 322"/></g><circle class="sh-r" cx="62" cy="208" r="13"/><text class="sh-n" x="62" y="213" text-anchor="middle">1</text><circle class="sh-r" cx="84" cy="62" r="13"/><text class="sh-n" x="84" y="67" text-anchor="middle">2</text><circle class="sh-r" cx="56" cy="130" r="13"/><text class="sh-n" x="56" y="135" text-anchor="middle">3</text><circle class="sh-r" cx="110" cy="158" r="13"/><text class="sh-n" x="110" y="163" text-anchor="middle">4</text></svg></div>
+<div class="sh-t"><ol><li><p><b>1 · Wrists and hands</b><span>66.3 in 100</span></p><i aria-hidden="true"><b style="width:66.3%"></b></i></li><li><p><b>2 · Shoulders</b><span>61.3 in 100</span></p><i aria-hidden="true"><b style="width:61.3%"></b></i></li><li><p><b>3 · Elbows</b><span>53.8 in 100</span></p><i aria-hidden="true"><b style="width:53.8%"></b></i></li><li><p><b>4 · Lower back</b><span>48.8 in 100</span></p><i aria-hidden="true"><b style="width:48.8%"></b></i></li></ol>
+<div><h4>What the handle does</h4><p><span class="s" data-src="e3a987cf">The common block has a handle of 30 to 50 millimetres. It is too short: it presses into the middle of the palm and bends the wrist.</span></p></div>
+<div><h4>What a longer one did</h4><p><span class="s" data-src="6b6041eb">With a round handle of about 109 millimetres, complaints of the wrist and hand among the same 80 fell from 66.3 to 36.3 per cent.</span></p></div>
+<div><h4>How long at a stretch</h4><p><span class="s" data-src="d24421f1">They mostly stood for 30 minutes to 2 hours at a time, and up to 8 to 10 hours when the work asked for it.</span></p></div></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The study was made by engineers in Jaipur and printed in 2015. It does not say in which towns the 80 worked, so this is the trade’s trouble, not a count for Bagru. One person can be in more than one row.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

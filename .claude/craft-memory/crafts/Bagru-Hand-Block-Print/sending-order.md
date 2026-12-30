@@ -1,6 +1,6 @@
 # Sending order
 
-371 facts in 19 batches: lane A 93, lane B 102, lane C 176. Nothing has been sent. The chapters that wait most come first.
+380 facts in 20 batches: lane A 93, lane B 102, lane C 176, and 9 added on 30 December 2026 (batch 20). Nothing has been sent. The chapters that wait most come first.
 
 ## What to do
 
@@ -20,6 +20,8 @@
 `held-back-b.json` and `held-back-c.json`. The `proposals-*.json` files are the lanes' own records of the same facts: change a fact there and in its batch.
 
 ## Afterwards
+
+Three figures stand ready in `waiting/`; its README says which batches they need.
 
 Run the settle pass, then `stitch.mjs --fetch`, and build the figures that `state.md` says are waiting.
 
@@ -46,3 +48,4 @@ Run the settle pass, then `stitch.mjs --fetch`, and build the figures that `stat
 | 17 | `to-send/17.json` | 20 | history, year, cloth, kin, place | `c-g75-03` to `a-g60-12` | |
 | 18 | `to-send/18.json` | 20 | cloth, kin, place | `a-g60-13` to `c-g70-09` | |
 | 19 | `to-send/19.json` | 11 | cloth, kin, place | `b-g51-01` to `b-g30-04` | |
+| 20 | `to-send/20.json` | 9 | year, place, people, mud, body | `d-g80-01` to `d-g80-09` | |

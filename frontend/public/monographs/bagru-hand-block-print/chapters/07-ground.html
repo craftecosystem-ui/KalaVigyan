@@ -1,5 +1,8 @@
 <section class="kv-ch" id="ground" data-label="The ground" data-rail="Ground" aria-labelledby="ground-h">
 <style>
+#ground .kv-fig .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#ground .kv-fig .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-cream-or-white .cw-p { display: grid; gap: var(--space-6); margin-bottom: var(--space-6); }
 #fig-sunlight .su, #fig-sunlight .su-n { display: grid; gap: var(--space-6); }
 #fig-sunlight .su-n { align-content: center; }
 #fig-sunlight ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
@@ -21,7 +24,7 @@
 #fig-ground-words .gw li { padding-top: 10px; border-top: 1px solid var(--ink-1); }
 #ground #fig-ground-words .gw-w { font: 400 32px/1.15 var(--font-display, var(--font-reading)); color: var(--ink-1); }
 #fig-ground-words h4 { margin-top: 6px; }
-@media (min-width: 640px) { #fig-cream-or-white ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 640px) { #fig-cream-or-white .cw-p { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); align-items: start; } #fig-cream-or-white ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { #fig-ground-words .gw { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); align-items: start; } }
 </style>
 <div class="kv-wrap kv-chapter">
@@ -35,20 +38,26 @@
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-cream-or-white" data-facts="83031700 e3dc7783 997943d7 8554c29f 3e760c08" aria-labelledby="fig-cream-or-white-t">
+<figure class="kv-fig wide" id="fig-cream-or-white" data-facts="83031700 e3dc7783 997943d7 8554c29f 3e760c08 1683035f" aria-labelledby="fig-cream-or-white-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-cream-or-white-t">A white ground at Sanganer, a pale one at Bagru</h3>
 <p class="chart-dek"><span class="s" data-src="83031700">Kamlesh Mathur, quoted in the journal, finds one difference between the two towns’ prints: Sanganer’s ground is white and Bagru’s is off-white or fawn.</span></p>
 </figcaption>
 <div class="fig-body">
-<div class="cw"><section><h3>Bagru</h3><ol><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-harda-dry)"/></svg><h4>Harda</h4><p><span class="s" data-src="0451cf5c">The bath leaves a creamish yellow.</span></p></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-harda-dry)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-paste)"/></svg><h4>Printed</h4></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-cream)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></svg><h4>Out of the pot</h4></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-cream)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></svg><h4>Left so</h4><p><span class="s" data-src="e3dc7783">The finished ground is mostly off-white, or a shade of fawn.</span></p></li></ol></section>
+<div class="cw-p"><figure class="plate" id="pic-leaf-canopy">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/leaf-canopy-960.jpg" srcset="/monographs/bagru-hand-block-print/img/leaf-canopy-360.jpg 360w, /monographs/bagru-hand-block-print/img/leaf-canopy-960.jpg 960w" sizes="(min-width: 768px) 480px, 100vw" width="960" height="596" alt="Cotton covered with leaves, outlined in thin black and half filled with red stripes, on a ground the colour of pale cream." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The pale ground: a cloth by Giriraj Prasad Chhipa of Jaipur, whose workshop calls it Bagru work.</p><p class="credit" data-credit="leaf-canopy"></p></figcaption>
+</figure><figure class="plate" id="pic-sanganer-white">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/sanganer-white-768.jpg" srcset="/monographs/bagru-hand-block-print/img/sanganer-white-360.jpg 360w, /monographs/bagru-hand-block-print/img/sanganer-white-768.jpg 768w" sizes="(min-width: 768px) 480px, 100vw" width="768" height="476" alt="Small red flowers on dark stalks, in even rows on a clean white ground." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The white ground: a cotton from Sanganer, about 1850.</p><p class="credit" data-credit="sanganer-white"></p></figcaption>
+</figure></div><div class="cw"><section><h3>Bagru</h3><ol><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-harda-dry)"/></svg><h4>Harda</h4><p><span class="s" data-src="0451cf5c">The bath leaves a creamish yellow.</span></p></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-harda-dry)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-paste)"/></svg><h4>Printed</h4></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-cream)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></svg><h4>Out of the pot</h4></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-cream)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></svg><h4>Left so</h4><p><span class="s" data-src="e3dc7783">The finished ground is mostly off-white, or a shade of fawn.</span></p></li></ol></section>
 <section><h3>Sanganer</h3><ol><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-harda-dry)"/></svg><h4>Harda</h4></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-harda-dry)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-paste)"/></svg><h4>Printed</h4></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-cream)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></svg><h4>Out of the pot</h4><p><span class="s" data-src="997943d7">Alizarin often tints the bare ground, and dulls the print.</span></p></li><li><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-cloth)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></svg><h4>Laid in the sun</h4><p><span class="s" data-src="8554c29f 3e760c08">Sun and the alkali of cow dung, sprinkled on again and again, bleach it white.</span></p></li></ol></section></div>
-<p class="cw-n">Whitening has its own name at Sanganer, and its own place on <a href="/crafts/Sanganeri-Hand-Block-Printing">the page of Sanganeri printing</a>. No source we found describes that step in Bagru’s order of work, and none says that its absence is what keeps Bagru’s ground cream.</p>
+<p class="cw-n"><span class="s" data-src="1683035f">At Sanganer whitening in the sun has a name, tapai, and the town’s application calls it the most typical step of its printing.</span> It has its own place on <a href="/crafts/Sanganeri-Hand-Block-Printing">the page of Sanganeri printing</a>. No source we found describes that step in Bagru’s order of work, and none says that its absence is what keeps Bagru’s ground cream.</p>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">Both rows are drawn in the same colours, chosen by eye. For Sanganer the last two steps rest on the application for its registered name; the harda and the print before them are only drawn, to set the two rows side by side.</p>
+<p class="fig-cap">The photographs were made in different light, of cloths more than a century and a half apart: they show the two looks, and measure nothing. Both drawn rows are in the same colours, chosen by eye. For Sanganer the last two steps rest on the application for its registered name; the harda and the print before them are only drawn, to set the two rows side by side.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

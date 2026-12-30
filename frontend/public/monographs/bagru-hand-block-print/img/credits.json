@@ -227,17 +227,18 @@
     },
     "ghagra-rajasthan": {
       "files": [
-        "ghagra-rajasthan-500.jpg",
-        "ghagra-rajasthan-576.jpg"
+        "ghagra-rajasthan-360.jpg",
+        "ghagra-rajasthan-937.jpg"
       ],
       "shows": "Part of a gathered cotton skirt from Rajasthan, about 1855 to 1879: black, with rows of red, white-dotted fruits or flowers on mustard-yellow stalks",
-      "author": "© Victoria and Albert Museum, London",
-      "licence": "V&A non-commercial terms",
-      "licenceUrl": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+      "author": "© Victoria and Albert Museum, London, 6568(IS)",
+      "licence": "used with permission",
+      "licenceUrl": null,
       "source": "https://collections.vam.ac.uk/item/O475764/",
       "via": null,
       "retrieved": "2026-12-30",
-      "changes": "resized"
+      "changes": "resized",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
     },
     "block-jaipur": {
       "files": [
@@ -252,6 +253,305 @@
       "via": null,
       "retrieved": "2026-12-30",
       "changes": "resized"
+    },
+    "cobalt-vines": {
+      "files": [
+        "cobalt-vines-360.jpg",
+        "cobalt-vines-960.jpg",
+        "cobalt-vines-1529.jpg"
+      ],
+      "shows": "Printed cloth: blue vines with red and cream flowers on black",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-cobalt-vines.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "crimson-net": {
+      "files": [
+        "crimson-net-360.jpg",
+        "crimson-net-720.jpg"
+      ],
+      "shows": "Printed cloth: crimson and pink flowers in a net of cream",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-crimson-jaal.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "ochre-vines": {
+      "files": [
+        "ochre-vines-360.jpg",
+        "ochre-vines-720.jpg"
+      ],
+      "shows": "Printed cloth: ochre stems, white and blue flowers on black",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-ochre-vines.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "indigo-lattice": {
+      "files": [
+        "indigo-lattice-360.jpg",
+        "indigo-lattice-720.jpg"
+      ],
+      "shows": "Printed cloth: a cream lattice round dark blue panes with pale blue flowers",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-indigo-lattice.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "peacocks-fish": {
+      "files": [
+        "peacocks-fish-360.jpg",
+        "peacocks-fish-720.jpg"
+      ],
+      "shows": "Printed cloth: cream peacocks and fish on red",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-peacocks-fish.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "sprigs": {
+      "files": [
+        "sprigs-360.jpg",
+        "sprigs-960.jpg"
+      ],
+      "shows": "Printed cloth: rows of black sprigs, some lying and some upright, on a red and cream crosshatch",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-sprigs.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "leaf-canopy": {
+      "files": [
+        "leaf-canopy-360.jpg",
+        "leaf-canopy-960.jpg"
+      ],
+      "shows": "Printed cloth: leaves outlined in black and striped in red on a cream ground",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-leaf-canopy.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "leaf-line": {
+      "files": [
+        "leaf-line-360.jpg",
+        "leaf-line-600.jpg"
+      ],
+      "shows": "The same cloth, close: thin black outlines round leaves striped in red",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-leaf-canopy.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "lotus-rows": {
+      "files": [
+        "lotus-rows-360.jpg",
+        "lotus-rows-960.jpg",
+        "lotus-rows-1529.jpg"
+      ],
+      "shows": "Printed cloth: rows of lotus flowers in two blues on cream",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-lotus-rows.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "indigo-waves": {
+      "files": [
+        "indigo-waves-360.jpg",
+        "indigo-waves-940.jpg"
+      ],
+      "shows": "Printed cloth: pale waving bands with dots, and mid-blue flowers, on dark blue",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-indigo-waves.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "olive-suns": {
+      "files": [
+        "olive-suns-360.jpg",
+        "olive-suns-900.jpg"
+      ],
+      "shows": "Printed cloth: olive-green suns and crosses on a white ground crossed by fine green lines",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-olive-sunbursts.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "penn-cloth": {
+      "files": [
+        "penn-cloth-360.jpg",
+        "penn-cloth-960.jpg",
+        "penn-cloth-1600.jpg"
+      ],
+      "shows": "A long printed cotton from Bagru, mid to late 19th century, laid flat, its face red on purple",
+      "author": "Penn Museum, object 88-16-37",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://collections.penn.museum/collections/object/304133",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "resized",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "penn-front": {
+      "files": [
+        "penn-front-360.jpg",
+        "penn-front-960.jpg"
+      ],
+      "shows": "The same cotton, close: small red flowers set tight on a purple-blue ground",
+      "author": "Penn Museum, object 88-16-37",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://collections.penn.museum/collections/object/304133",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "penn-back": {
+      "files": [
+        "penn-back-360.jpg",
+        "penn-back-960.jpg"
+      ],
+      "shows": "The same cotton, its back and a turned corner: blue, with the flowers showing through",
+      "author": "Penn Museum, object 88-16-37",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://collections.penn.museum/collections/object/304133",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "resized",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "bagru-swatches": {
+      "files": [
+        "bagru-swatches-360.jpg",
+        "bagru-swatches-512.jpg"
+      ],
+      "shows": "Fifteen small pieces of printed cotton with small flowers, sprigs and stripes, Bagru, 2009",
+      "author": "Craft Revival Trust Archive, New Delhi",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://artsandculture.google.com/asset/bagru-motifs/2AHBzm2B5ua7Ww",
+      "via": "Google Arts & Culture",
+      "retrieved": "2026-12-30",
+      "changes": "resized",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "clay-strained": {
+      "files": [
+        "clay-strained-366.jpg"
+      ],
+      "shows": "Grey clay strained through a hanging cloth into a tub, with broken clay on the ground, Bagru, 2009",
+      "author": "Craft Revival Trust Archive, New Delhi",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://artsandculture.google.com/asset/preparing-the-dabu-clay-paste-for-the-printing-process/VQFFJHFdXbUdVQ",
+      "via": "Google Arts & Culture",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "zigzag-cotton": {
+      "files": [
+        "zigzag-cotton-343.jpg"
+      ],
+      "shows": "Clay-resist printed cotton from Bagru, 2009: zigzag bands in brown, green, blue and buff",
+      "author": "Craft Revival Trust Archive, New Delhi",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://artsandculture.google.com/asset/contemperoray-clay-resist-hand-block-print-from-bagru/6QH1D5RWj6rWoQ",
+      "via": "Google Arts & Culture",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "washing-kaladera": {
+      "files": [
+        "washing-kaladera-360.jpg",
+        "washing-kaladera-512.jpg"
+      ],
+      "shows": "Dyed cloth being washed and beaten beside tanks at Kaladera, 2005",
+      "author": "Siddhartha Das, JD Centre of Art, Bhubaneshwar",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://artsandculture.google.com/asset/washing-vegetable-dyed-fabrics-in-kaladera/HQHvfUTLKvH0cQ",
+      "via": "Google Arts & Culture",
+      "retrieved": "2026-12-30",
+      "changes": "resized",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "sanganer-white": {
+      "files": [
+        "sanganer-white-360.jpg",
+        "sanganer-white-768.jpg"
+      ],
+      "shows": "Printed cotton from Sanganer, about 1850: small red flowers on black stalks on a white ground",
+      "author": "© Victoria and Albert Museum, London, 823A-1852",
+      "licence": "V&A non-commercial terms",
+      "licenceUrl": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+      "source": "https://collections.vam.ac.uk/item/O77745/",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "bagru-from-above": {
+      "files": [
+        "bagru-from-above-360.jpg",
+        "bagru-from-above-1000.jpg"
+      ],
+      "shows": "Bagru and its fields from a satellite, 2016",
+      "author": "EOxCloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://cloudless.eox.at",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
     }
   }
 }

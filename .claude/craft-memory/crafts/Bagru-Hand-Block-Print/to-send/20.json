@@ -1,0 +1,199 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "statement": "Wide drying fields, shared by all, join up the printers' quarter of Bagru, the Chhipa Mohalla, wrote The Kindcraft in 2017.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "walk through the vast communal drying fields that connect the Chhipa Mohalla",
+       "locator": "paragraph 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "In the hot, dry months Bagru's courtyards fill with drying cloth, until the monsoon halts the work, wrote The Kindcraft in 2017.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "During the hot and dry months, workers fill the courtyards with fabrics — until monsoon season brings work to a halt.",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "The Kindcraft wrote in 2017 that rain had been less plentiful in recent years and that the water table round Bagru had dropped, a threat to its printing.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "Those rains haven't been as plentiful in recent years and the region's water table has dropped, threatening the long-term production of textiles in the village.",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Villagers at Bagru use the water left from printing again on their crops, wrote The Kindcraft in 2017.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "villagers now reuse production water to irrigate crops",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "OVERVIEW"
+   ],
+   "statement": "At least sixteen families worked regularly for Bagru Textiles in 2017, says The Kindcraft: printers, dyers, block carvers, washers and designers.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "At least sixteen families regularly work as the master printers, dyers, block carvers, dhobiwalas (laundry people), and designers",
+       "locator": "paragraph 4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Gaatha's account of a Bagru workshop, published in 2020, puts the dryness of the Sanjaria at fifty years.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/?p=5199",
+     "title": "Amidst Rays of Hope and Sunlight: Bagru Block Print, Gaatha, 17 July 2020",
+     "quotes": [
+      {
+       "text": "with fifty years of dryness of river Sanjaria, was a huge hurdle in the lives of the printers",
+       "locator": "paragraph on the river Sanjaria"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "CLIMATE"
+   ],
+   "statement": "Dabu workshops each work out their own mud by the weather, the water and the kind of cloth, says ELLE's 2026 article on the mud printing done at Bagru.",
+   "sources": [
+    {
+     "url": "https://elle.in/fashion/elle-weaves-dabu-printing-by-jayati-goenka-11847828",
+     "title": "ELLE Weaves: Inside The Earth-Stained World Of Dabu Printing, Anamm Inamdar, 18 May 2026",
+     "quotes": [
+      {
+       "text": "Every workshop develops its own formula depending on weather, water quality, and textile type.",
+       "locator": "paragraph on the mud mixture"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "In dabu, wrote ELLE in 2026, heat fixes the mud on the cloth, wind changes how fast it dries, and damp air changes how much dye goes in.",
+   "sources": [
+    {
+     "url": "https://elle.in/fashion/elle-weaves-dabu-printing-by-jayati-goenka-11847828",
+     "title": "ELLE Weaves: Inside The Earth-Stained World Of Dabu Printing, Anamm Inamdar, 18 May 2026",
+     "quotes": [
+      {
+       "text": "Heat seals the mud onto the cloth. Wind alters drying speed. Humidity changes absorption levels.",
+       "locator": "paragraph on drying"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "statement": "Of 80 hand block printing workers using the usual block, 41.3% reported trouble in the neck, 38.8% in the upper back, 27.5% in the ankles or feet and 23.8% in the knees, a 2015 study found.",
+   "sources": [
+    {
+     "url": "https://www.wireilla.com/engg/ijmech/papers/4415ijmech02.pdf",
+     "title": "An Ergonomic Approach to Design Hand Block Tool for Textile Printing Handicraft Industry, Meena, Dangayach and Bhardwaj, IJMECH 4(4), 2015",
+     "quotes": [
+      {
+       "text": "Neck 33 41.3 18 22.5 45.5",
+       "locator": "p. 25, Table 2"
+      },
+      {
+       "text": "Upper back 31 38.8 19 23.8 38.7",
+       "locator": "p. 25, Table 2"
+      },
+      {
+       "text": "Knees 19 23.8 12 15.0 36.8",
+       "locator": "p. 25, Table 2"
+      },
+      {
+       "text": "Ankles/feet 22 27.5 16 20.0 27.3",
+       "locator": "p. 25, Table 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-09"
+  }
+ ]
+}

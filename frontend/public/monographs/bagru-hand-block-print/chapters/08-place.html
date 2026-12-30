@@ -1,5 +1,8 @@
 <section class="kv-ch" id="place" data-label="Bagru" data-rail="Bagru" aria-labelledby="place-h">
 <style>
+#fig-from-above .ab-n { margin-top: var(--space-6); }
+#place #fig-from-above .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#place #fig-from-above .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
 #place h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #place .fig-notes > div { break-inside: avoid; }
 #fig-four-answers { --fig-drawing-max: 560px; }
@@ -22,10 +25,6 @@
 #fig-two-families .tf, #fig-clay-from .cf { display: grid; gap: var(--space-6); }
 #fig-two-families .tf-p h4 { padding-bottom: 6px; border-bottom: 1px solid var(--ink-1); }
 #fig-two-families li { margin-top: 8px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-two-families .tf-d { max-width: 340px; width: 100%; margin-inline: auto; }
-#fig-two-families .tf-a { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-rim); stroke-width: 2.4; stroke-linejoin: round; }
-#fig-two-families .tf-b { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-line); stroke-width: 1.8; stroke-linejoin: round; }
-#fig-two-families .tf-g { fill: none; stroke: var(--dye-bgr-line); stroke-width: 2; }
 #fig-two-families .tf-n { display: grid; gap: var(--space-3); margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
 #fig-two-families .tf-n p, #fig-clay-from .cf p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-clay-from svg { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
@@ -39,7 +38,7 @@
 #fig-two-families .tf-n { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
 }
 @media (min-width: 1024px) {
-#fig-two-families .tf { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+#fig-two-families .tf { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); align-items: start; }
 }
 @media print { #fig-island .is-k { display: none; } }
 </style>
@@ -52,6 +51,28 @@
 <p class="t-lede"><span class="s" data-src="0aab4505">In 1908 the Imperial Gazetteer knew Bagru as a small town, famous for its dyed and stamped chintzes.</span> <span class="s" data-src="ed6a373c">It is known, write Raj and Choudhuri, for no palace and no fort, but for its printing.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-from-above" data-facts="37035038" aria-labelledby="fig-from-above-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-from-above-t">The town from above</h3>
+<p class="chart-dek">A town of close-set houses among fields, with a block of big roofs grown up beside it.</p>
+</figcaption>
+<div class="fig-body">
+<div class="ab"><figure class="plate" id="pic-bagru-from-above">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg" srcset="/monographs/bagru-hand-block-print/img/bagru-from-above-360.jpg 360w, /monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg 1000w" sizes="(min-width: 1200px) 990px, 100vw" width="1000" height="700" alt="Seen from far above: orange-brown and green fields all round, a pale grey patch of close-set houses left of the middle, and a darker block of large roofs to its right." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Bagru and the land round it in 2016, about seven and a half kilometres from side to side. North is up.</p><p class="credit" data-credit="bagru-from-above"></p></figcaption>
+</figure></div>
+<div class="fig-notes ab-n"><div><h4>What can be seen</h4><p>The houses of the town are the pale grey patch left of the middle. The big roofs to the right of it stand in straight blocks. Fields lie on every side.</p></div><div><h4>What cannot</h4><p>We could not make out the Sanjaria. The picture is put together from many days of one year, so it shows no season and no single day.</p></div><div><h4>Why water matters</h4><p><span class="s" data-src="37035038">Mud printing was popular, writes Kaur, in all those centres of Rajasthan that had plenty of water.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Made by satellite, with each dot ten metres of ground: too coarse to find a workshop or a drying field.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
 </div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-four-answers" data-facts="650a1d0e 7ba30fd1 a17253d9 0aab4505" aria-labelledby="fig-four-answers-t">
@@ -119,13 +140,12 @@
 </figcaption>
 <div class="fig-body">
 <div class="tf"><div class="tf-p"><h4>The lord’s welcome</h4><ul><li><span class="s" data-src="abbb65a6">One group told Raj and Choudhuri that it was the Thakur, holding the village on lease, who chose to make Bagru a printing town.</span></li><li><span class="s" data-src="30d058ea">Mohanty and Mohanty think royal favour perhaps drew them.</span></li></ul></div>
-<div class="tf-d"><svg viewBox="0 0 300 200" data-fit role="img" aria-labelledby="fig-two-families-st fig-two-families-sd"><title id="fig-two-families-st">Two houses, then more</title><desc id="fig-two-families-sd">Two dark houses stand in front; lighter houses fill in behind them.</desc><g><path class="tf-b" d="M40 62h26v20h-26zM36 62l17 -15l17 15z"/><path class="tf-b" d="M84 54h26v20h-26zM80 54l17 -15l17 15z"/><path class="tf-b" d="M128 50h26v20h-26zM124 50l17 -15l17 15z"/><path class="tf-b" d="M172 54h26v20h-26zM168 54l17 -15l17 15z"/><path class="tf-b" d="M216 62h26v20h-26zM212 62l17 -15l17 15z"/><path class="tf-b" d="M62 96h26v20h-26zM58 96l17 -15l17 15z"/><path class="tf-b" d="M108 90h26v20h-26zM104 90l17 -15l17 15z"/><path class="tf-b" d="M152 90h26v20h-26zM148 90l17 -15l17 15z"/><path class="tf-b" d="M198 96h26v20h-26zM194 96l17 -15l17 15z"/><path class="tf-a" d="M92 142h26v20h-26zM88 142l17 -15l17 15z"/><path class="tf-a" d="M150 142h26v20h-26zM146 142l17 -15l17 15z"/></g><path class="tf-g" d="M14 172H286"/></svg></div>
 <div class="tf-p"><h4>The water</h4><ul><li><span class="s" data-src="cf834dc6">Another group told them it was the brimming river and its clean, sunny bed.</span></li><li><span class="s" data-src="30d058ea">Mohanty and Mohanty hold this the stronger reason, since the water was plentiful and good for dyeing.</span></li></ul></div></div>
 <div class="tf-n"><p><span class="s" data-src="9f8ac521">They also name where the printers had been before: the districts of Sawai Madhopur, Alwar, Jhunjhunu and Sikar.</span></p><p><span class="s" data-src="d09c7cae">The legend puts Isarda four miles from Jaipur.</span> The villages that Wikidata lists under that name lie some 85 kilometres to the south-east. We do not know which place the legend means.</p></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">The houses are signs: two, then many. No source counts them. How long ago this is said to have been is in the chapter on age.</p>
+<p class="fig-cap">How long ago this is said to have been is in the chapter on age.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

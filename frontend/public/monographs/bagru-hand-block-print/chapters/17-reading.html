@@ -1,5 +1,9 @@
 <section class="kv-ch" id="reading" data-label="Read a cloth" data-rail="Reading" aria-labelledby="reading-h">
 <style>
+#reading .kv-fig .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#reading .kv-fig .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-purple .pp-v { display: grid; gap: var(--space-6); margin-bottom: var(--space-6); }
+@media (min-width: 640px) { #fig-purple .pp-v { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
 #reading h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #reading .fig-key[hidden], #reading [data-read][hidden], #reading [data-show][hidden], #reading .wd [hidden], #reading .wd-t[hidden], #reading .aq p[hidden] { display: none; }
 #fig-read-real .rr { display: grid; gap: var(--space-6); }
@@ -116,11 +120,17 @@
 <p class="chart-dek"><span class="s" data-src="3af57cdf">The Penn Museum keeps a cotton from Bagru, made for a woman’s kagra in the middle or later 1800s.</span></p>
 </figcaption>
 <div class="fig-body">
-<div class="pp"><div class="pp-c"><p class="pp-h">Textile, object number 88-16-37</p><ul><li>block printed</li><li>mud resist</li><li>resist dyed</li><li>mordant dyed</li></ul><p>Purple ground, covered with small single red flowers.</p></div><div><div><h4>What the card tells a reader of cloth</h4><p>Mordant dyed: something was printed to hold the red. Mud resist: something was kept covered while the rest went into the dye. Both on one cloth, more than a century ago.</p></div><div><h4>What it leaves open</h4><p>Whether the purple is one dye or two laid over each other. We have not read that from a photograph, and we do not guess it here.</p></div></div></div>
+<div class="pp-v"><figure class="plate" id="pic-penn-front">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/penn-front-960.jpg" srcset="/monographs/bagru-hand-block-print/img/penn-front-360.jpg 360w, /monographs/bagru-hand-block-print/img/penn-front-960.jpg 960w" sizes="(min-width: 768px) 480px, 100vw" width="960" height="731" alt="Small red flowers, each on a short stalk with two leaves, set close together on purple-blue twill." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The face, close. Each flower has a darker shadow at one edge.</p><p class="credit" data-credit="penn-front"></p></figcaption>
+</figure><figure class="plate" id="pic-penn-back">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/penn-back-960.jpg" srcset="/monographs/bagru-hand-block-print/img/penn-back-360.jpg 360w, /monographs/bagru-hand-block-print/img/penn-back-960.jpg 960w" sizes="(min-width: 768px) 480px, 100vw" width="960" height="640" alt="The blue back of the cloth with pinkish flowers showing through, and one corner folded over beside a fringe of loose threads." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The back, with a corner turned. Here the ground is blue, and the flowers show through in pink.</p><p class="credit" data-credit="penn-back"></p></figcaption>
+</figure></div><div class="pp"><div class="pp-c"><p class="pp-h">Textile, object number 88-16-37</p><ul><li>block printed</li><li>mud resist</li><li>resist dyed</li><li>mordant dyed</li></ul><p>Purple ground, covered with small single red flowers.</p></div><div><div><h4>What the card tells a reader of cloth</h4><p>Mordant dyed: something was printed to hold the red. Mud resist: something was kept covered while the rest went into the dye. Both on one cloth, more than a century ago.</p></div><div><h4>What it leaves open</h4><p>Whether the purple is one dye or two laid over each other. The back is bluer than the face, but a photograph cannot tell one dye from another, and we do not guess it here.</p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">The words on the card are the museum’s. Its photograph is not shown, because we have not asked for leave to print it; it can be seen on the museum’s own page, through the source below.</p>
+<p class="fig-cap">The words on the card are the museum’s, and the photographs too. The whole cloth is in <a class="kv-figref inline" href="#fig-ages-told" data-fig-ref></a>.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

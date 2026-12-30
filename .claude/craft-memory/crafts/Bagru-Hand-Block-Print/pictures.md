@@ -11,9 +11,29 @@ Picture slots for the figures in `storyboard.md`, with real candidates. Checked 
 - People: `people-rule.md`. Someone of unrecorded age who may be young is shown as hands and work only, cut into the file with a 40 px margin. Lanyards, identity cards and phone numbers are cut out.
 - Each file goes in `img/` at build time with licence, author and source.
 
-## Needs the owner's word first
+## Used by permission
 
-Ten photographs of Bagru and Dabu cloths printed by **Giriraj Prasad Chhipa, Jaipur**, are in the team's public repository `craftecosystem-ui/virtual-walkthrough` (`public/artworks/<name>.jpg`, listed in `src/museum/config/workshopTextiles.ts`). **The repository has no licence file.** The page's strongest figures rest on five of them. Wanted: permission to use them on the site, the credit line for photographer and maker, and the maker's own words on how each was made. Descriptions are the team's captions.
+**Permission confirmed by the site's owner in chat, 30 December 2026**, for: Penn Museum 88-16-37, the ten cloths printed by Giriraj Prasad Chhipa, the four Google Arts pictures below, and the V&A's pictures at full size. We hold no written document and were told no terms or end date. They are **not openly licensed**: their credit reads "used with permission", as InsideWood's does on Udayagiri's page (lesson 47), and `img/credits.json` keeps the sentence above in each entry.
+
+**Missing in the repository's rules:** decision 0258 keeps unknown terms refused, and no decision or check knows a picture shown by permission: whether it may be cropped, handed on in a file, or must come down on a date. A new decision should say so. Until then these files are not to be handed on.
+
+| Picture | Rights holder | File used | Where |
+|---|---|---|---|
+| Penn 88-16-37, three of its five views (595940, 595964, 595942; 595974 is the first view again, 595941 the back at full length) | Penn Museum, Philadelphia | the 1600 px files its own page of object images links to | How old, Reading |
+| Ten cloths | Giriraj Prasad Chhipa, Jaipur; photographer not recorded | 1529 px, from the team's repository | Answer, Cloth, Table, Mud, Ground |
+| Bagru motifs, 2009 | Craft Revival Trust, New Delhi | 512 px share picture | Cloth |
+| The clay paste, 2009 | Craft Revival Trust, New Delhi | 512 px, cut to clay, tub and a hand: three people's faces are left out, one of whom may be young | Mud |
+| A contemporary Bagru cloth, 2009 | Craft Revival Trust, New Delhi | 512 px | Cloth |
+| Washing at Kaladera, 2005 | JD Centre of Art, Bhubaneshwar; photograph by Siddhartha Das | 512 px | Water |
+| Skirt 6568(IS) | Victoria and Albert Museum, London | 1875 × 2500 from the museum's own picture address, saved at 937 | Cloth |
+
+**Only small files are to be had (ask the owner):** the four Google Arts pictures (512 px); V&A block IS.24:1,2-2015 (768 × 576, still under the V&A's standard terms). The V&A's note stands: relicense or remove by December 2031, for the skirt too, since the term of the permission is not known.
+
+Added the same day: `sanganer-white`, V&A 823A-1852 (O77745), under the V&A's standard terms at 768 px; `bagru-from-above`, EOxCloudless 2016 layer, CC BY 4.0, asked of its map service for the box 75.485 to 75.605 east, 26.765 to 26.840 north.
+
+## The ten cloths: what was asked, before the permission
+
+Ten photographs of Bagru and Dabu cloths printed by **Giriraj Prasad Chhipa, Jaipur**, are in the team's public repository `craftecosystem-ui/virtual-walkthrough` (`public/artworks/<name>.jpg`, listed in `src/museum/config/workshopTextiles.ts`). The repository has no licence file. Permission has since been given (above). Still wanted: the photographer's name, and the maker's own words on how each was made. Descriptions are the team's captions.
 
 | Slot | For | File | Pixels | What it shows |
 |---|---|---|---|---|
@@ -84,7 +104,7 @@ Seven, each 1800 × 2400, 22 June 2026, at `https://kalavigyan.vercel.app/api/fi
 | P27b | spare | [Commons, page 51599454](https://commons.wikimedia.org/w/index.php?curid=51599454) | Dinesh Valke, CC BY-SA 2.0 | 3264 × 2448 | The same plant |
 | **P29** | `fig-same-science` | [Commons, InkErosion.jpg](https://commons.wikimedia.org/wiki/File:InkErosion.jpg) | Ceinturion, public domain | 1600 × 1200 | A manuscript at Evora eaten through by iron gall ink. It also suits the facts on iron-tannate cloth growing weak |
 
-## By permission or by link only
+## By permission or by link only (permission given on 30 December 2026: see "Used by permission")
 
 | Slot | For | Page | State |
 |---|---|---|---|
@@ -106,7 +126,7 @@ Each file's home, size, author and licence stand in the page folder's own `pictu
 | `ghagra-rajasthan` | V&A O475764, Rajasthan, about 1855 to 1879 | the town |
 | `block-jaipur` | V&A O1317648, shisham, Jaipur, 2015 | any tie to Bagru |
 
-V&A pictures are 2 of 18, both at most 768 px.
+V&A pictures are now 3 of 38.
 
 ## Slots still empty
 
