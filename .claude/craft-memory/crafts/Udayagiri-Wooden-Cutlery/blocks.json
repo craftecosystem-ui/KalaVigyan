@@ -17,7 +17,7 @@
      "src": "1fcf614b-0494-4f37-8fa3-a9028d2150d6"
     },
     {
-     "t": "AIACA’s guide for buyers expects slight imperfections and variations in genuine Udayagiri cutlery, with a natural, smooth polish, often filed by hand or smoothed by machine.",
+     "t": "AIACA’s page on the craft expects slight imperfections and variations in genuine Udayagiri cutlery, with a natural, smooth polish, often filed by hand or smoothed by machine.",
      "src": "69d7fbdb-2de1-4a0e-8cd4-08da1968bb98"
     }
    ]
@@ -350,8 +350,7 @@
     {
      "t": "Fuzzy grain was the commonest fault when two woods of Borneo, Kempili and Ubar, were bored. Drying them from 14 to 10 per cent moisture cut it by about 23 per cent in the one and 55 per cent in the other.",
      "src": "a61229b4-e174-4834-9f75-a9a698befa0a"
-    },
-    "No such test has been read for this page on Udayagiri’s own woods, which are drilled after soaking and drying."
+    }
    ],
    [
     {
@@ -682,7 +681,7 @@
        "src": "ed1e9def-285e-4b52-b08f-496f349c5a0d"
       },
       {
-       "t": "The district’s survey traces a belt of Dharwar rocks about 25 km wide from north of Udayagiri to south of Gudur.",
+       "t": "The state’s mines department traces, in its survey of the district, a belt of Dharwar rocks about 25 km wide from north of Udayagiri to south of Gudur.",
        "src": "a4d40dbc-10e3-427d-887e-fc9454dcf70e"
       },
       {
@@ -874,6 +873,7 @@
        "t": "The district says Langula Gajapati, a chieftain of the Gajapatis of Orissa, built it around the 14th century.",
        "src": "d9744190-fd89-41f8-be50-697d6ca2d953"
       },
+      "That is the century in which the census handbook, cited above, already has a Vijayanagara prince’s capital here.",
       {
        "t": "It is of massive blocks of granite, with walls, bastions and gateways, some still standing.",
        "src": "8c5c2ea1-f07d-4949-98a9-556e1750ee0e"
@@ -905,7 +905,7 @@
     ]
    },
    {
-    "title": "A saint comes by Udayagiri’s fort",
+    "title": "The saint of Rahmatabad",
     "p": [
      [
       {
@@ -925,7 +925,7 @@
        "src": "9bb92966-a89f-474e-a5bf-4cbacf6ffa15"
       },
       {
-       "t": "The dargah, 53 km from Nellore and 10 km from Atmakur, is one of the district’s most visited places.",
+       "t": "The dargah, at A.S. Peta, 53 km from Nellore and 10 km from Atmakur, is one of the district’s most visited places.",
        "src": "762e2bd6-cca3-4491-8d13-77bbf5322db9"
       }
      ]
@@ -936,7 +936,7 @@
     "p": [
      [
       {
-       "t": "The district says he put up a makeshift mosque in 1748 and made it a grand one in 1762; Boswell, in 1873, puts the building about 120 years earlier; and Butterworth’s translation of the Persian inscription gives Hijra 1176, AD 1762-63.",
+       "t": "The district says he put up a makeshift mosque, the Madina Masjid, in 1748 and made it a grand one in 1762; Boswell, in 1873, puts the building about 120 years earlier; and Butterworth’s translation of the Persian inscription gives Hijra 1176, AD 1762-63.",
        "src": "e38f46e7-e138-4776-ab91-853beb44a2f0 af6aba18-c70e-407b-bbd7-bd15969b8fa4 4e6759d4-0fc1-4016-a902-d9d7300854fa"
       },
       {
@@ -986,7 +986,7 @@
        "src": "f8ee667d-8cc3-426f-92b2-26faa8d799b6"
       },
       {
-       "t": "The GI application tells of a Sandal Festival, held every year at Udayagiri itself on the 26th of Rabi-ul-Aval for the same 18th-century saint, who it says was absorbed in the higher self there.",
+       "t": "The GI application tells of a Sandal Festival, held every year on the 26th of Rabi-ul-Aval at Udayagiri itself, where it says an 18th-century Sufi saint, Rahamathulla Nayab Rasool, was absorbed in the higher self.",
        "src": "999a603e-2417-4784-b7eb-cee151f090c3"
       }
      ]
@@ -1148,6 +1148,7 @@
   "kind": "open",
   "id": "told-what-if",
   "chapter": "14-what-if",
+  "before": "<div class=\"spread\">\n<div class=\"wide wi-nm\" id=\"not-measured\"",
   "title": "Where should a machine stop?",
   "p": [
    [
@@ -1172,6 +1173,7 @@
   "kind": "more",
   "id": "more-what-if",
   "chapter": "14-what-if",
+  "before": "<div class=\"spread\">\n<div class=\"wide wi-nm\" id=\"not-measured\"",
   "title": "More the sources tell about how a new tool should be tried",
   "groups": [
    {
