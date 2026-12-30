@@ -100,7 +100,7 @@
 @media (min-width: 1200px) {
   .kv-monograph .sec-head > .margin:has(> ul):has(> .margin-plate) {
     display: grid;
-    grid-template-columns: minmax(0, 13fr) minmax(0, 10fr);
+    grid-template-columns: minmax(0, min(480px, 56%)) minmax(0, 1fr);
     column-gap: 24px;
     align-items: start;
   }
@@ -120,11 +120,5 @@
 @media (min-width: 1200px) and (max-width: 1535.98px) {
   .kv-monograph .bx .sec-head:has(> .margin > ul ~ .margin-plate) {
     grid-template-columns: var(--rail) minmax(0, 1fr) minmax(0, 500px);
-  }
-}
-
-@media (min-width: 1760px) {
-  .kv-monograph .sec-head > .margin:has(> ul):has(> .margin-plate) {
-    grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
   }
 }
