@@ -72,6 +72,7 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52743510132 | 99c3c65c | passed | at 360: kin, ground, reading and differ in light; answer, order, mud, place, market, table in dark. |
 | 52744517338 | 23d8ea97 | passed | cloth (foot), body and kin at 360 light, after their last changes. |
 | 52748515221 | 653f08d1 | passed | after the comparison: cloth, table, order, mud, colour, ground, water, history, people, body, kin, reading at 1440; cloth, colour, body in dark and water, people in light at 360; repairs made |
+| 52749389069 | 7f93a40a | passed | the repairs at 1440 (table, order, mud, colour, history, people); history in dark, and table, ground and mud in light at 360. **This is the page as it stands** |
 
 Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark; the ones that did sink into the dark page are mended (fig-round-skirt now lies on a light sheet).
 
