@@ -33,6 +33,18 @@
 #fig-who-mines .rail4 { list-style: none; margin: 0; padding: 0; } #fig-who-mines li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); padding: var(--space-4) 0; border-top: 1px solid var(--rule-strong); } #fig-who-mines li:first-child { border-top: 0; padding-top: 0; } #fig-who-mines li > * { min-width: 0; }
 @media (min-width: 768px) { #fig-who-mines li { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr) minmax(0, 8fr); gap: var(--space-5); } }
 #fig-who-mines .yr { font: 500 var(--text-h2)/1.1 var(--font-reading); } #fig-who-mines li h4 { font: 600 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); } #fig-who-mines li div p { margin-top: 4px; font: 400 var(--text-body)/1.5 var(--font-reading); }
+#gravel .thread { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin: var(--space-5) 0 0; padding: 0; list-style: none; max-width: 640px; }
+#gravel .thread li { min-width: 0; text-align: center; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-3); }
+#gravel .thread svg { display: block; width: 100%; height: auto; }
+#gravel .thread .th-to .th-s { fill: none; stroke: var(--ink-3); stroke-width: 1.5; }
+#gravel .thread .th-was .th-s { fill-opacity: 0.45; }
+#gravel .thread .th-on { color: var(--ink-1); font-weight: 600; }
+#gravel .thread .th-on svg { border-bottom: 3px solid var(--dye-akik-red-line); }
+#gravel .thread .th-l { fill: none; stroke: var(--ink-3); stroke-width: 2.4; }
+#gravel .thread .th-on .th-l { stroke: var(--dye-akik-ink); }
+#gravel .thread .th-w { fill: none; stroke: var(--dye-akik-white); stroke-width: 2.4; stroke-linecap: round; }
+#gravel .thread .th-to .th-w { stroke: none; }
+@media (max-width: 639px) { #gravel .thread li:not(.th-on) span { display: none; } #gravel .thread li span { display: block; margin-inline: -14px; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -41,6 +53,7 @@
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="gravel-h">Out of old rivers</h2>
 <p class="t-lede"><span class="s" data-src="1a71a7f2">A bead begins with somebody digging, and with somebody choosing among the stones.</span> What a bubble in lava, a river and a bed of gravel did long before either is in <a class="kv-figref inline" href="#fig-journey" data-fig-ref></a>.</p>
+<ol class="thread" aria-label="Where the stone is in this chapter: dug"><li class="th-on"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M8 24C6 13 18 7 32 6C48 4 64 8 72 16C78 25 70 37 54 40C36 43 12 39 8 24Z" fill="var(--dye-akik-raw)"/></svg><span>Dug</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M8 24C6 13 18 7 32 6C48 4 64 8 72 16C78 25 70 37 54 40C36 43 12 39 8 24Z" fill="var(--dye-akik-maize)"/></svg><span>Dried</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M8 24C6 13 18 7 32 6C48 4 64 8 72 16C78 25 70 37 54 40C36 43 12 39 8 24Z" fill="var(--dye-akik-red)"/></svg><span>Fired</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 24L14 14L22 16L29 10L38 14L47 9L56 14L64 12L70 24L64 34L55 32L46 38L37 33L28 37L20 31L13 33Z" fill="var(--dye-akik-red)"/></svg><span>Chipped</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-rosy)"/></svg><span>Ground</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-rosy)"/><path class="th-l" d="M10 24H38M42 24H70"/></svg><span>Drilled</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-orange)"/><path class="th-w" d="M22 17Q36 12 52 15"/></svg><span>Polished</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-orange)"/><path class="th-l" d="M-10 24H10M70 24H90"/></svg><span>Strung</span></li></ol>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
