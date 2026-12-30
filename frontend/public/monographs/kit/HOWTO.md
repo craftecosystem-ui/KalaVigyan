@@ -70,7 +70,7 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    the page, the figure's id, the exact text on main, the exact text now and the reason, "Fig. 7" written
    as `Fig. #id-of-the-figure`; both texts must stand in that figure as often as they are named, or the
    check fails. One not made yet, or already on main, excuses nothing.
-3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced:
-   edit `tools/wide_pictures/mode.json` on your branch (pages, widths, states, shots) and push; the
-   workflow "Wide pictures" returns the pictures and `measured.json`. No page scrolls sideways.
+3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced: the
+   workflow "Craft page", started by hand on your branch with the craft's slug, returns pictures at 1440
+   and 360. No page scrolls sideways.
 4. The first load at 360 stays under 3,000,000 bytes: drawings load lazily.

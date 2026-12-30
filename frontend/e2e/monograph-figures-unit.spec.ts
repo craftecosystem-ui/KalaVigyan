@@ -8,7 +8,7 @@ import { builtPageWide } from "@/lib/server/builtPageWide";
 import { builtMonographs } from "../next.config";
 
 const PUBLIC = join(process.cwd(), "public");
-const PROBE = readFileSync(join(process.cwd(), "..", "tools", "wide_pictures", "probe.html"), "utf8");
+const PROBE = readFileSync(join(__dirname, "monograph-figures-probe.html"), "utf8");
 const CRAFTS = join(process.cwd(), "..", ".claude", "craft-memory", "crafts");
 const WIDTHS = [360, 834, 1440, 1920, 2560];
 const TYPES: Record<string, string> = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json" };
