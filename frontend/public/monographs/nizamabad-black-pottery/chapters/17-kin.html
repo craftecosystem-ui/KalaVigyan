@@ -100,6 +100,21 @@
 #fig-scan-longpi .credit { margin-top: 8px; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
 #fig-scan-longpi .credit a { color: var(--indigo); text-underline-offset: 2px; }
 @media print { #fig-scan-longpi .scan-canvas, #fig-scan-longpi .scan-pick, #fig-scan-longpi .scan-ctl { display: none; } #fig-scan-longpi .scan-stage > img { visibility: visible; } }
+#kin .kn-end { display: grid; gap: var(--space-5); }
+#kin .kn-end-pot { background: var(--dye-cloth); padding: var(--space-5); }
+#kin .kn-end-pot svg { display: block; width: 100%; max-height: 720px; }
+#kin .ke-shade { fill: var(--dye-nbp-black); opacity: 0.18; }
+#kin .ke-body { fill: var(--dye-nbp-black); }
+#kin .ke-gls { fill: var(--dye-nbp-sheen); opacity: 0.34; }
+#kin .ke-ln { fill: none; stroke: var(--dye-quartz-white); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+#kin .ke-lip { fill: color-mix(in srgb, var(--dye-nbp-black) 80%, var(--dye-nbp-sheen)); }
+#kin .ke-mouth { fill: var(--dye-nbp-black); }
+body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
+#kin .kn-end-h { margin: 0; font: 500 var(--text-h3, 1.25rem)/1.3 var(--font-headline); color: var(--ink-2); }
+#kin .kn-end blockquote { margin: var(--space-4) 0 0; }
+#kin .kn-end blockquote p { margin: 0; font: 400 clamp(1.75rem, 3.4vw, 3rem)/1.15 var(--font-headline); color: var(--ink-1); }
+#kin .kn-end blockquote .kn-end-by { margin-top: var(--space-4); font: 400 var(--text-body-sm)/1.5 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1024px) { #kin .kn-end { grid-column: 1 / -1; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); column-gap: var(--space-6); align-items: end; } }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -305,5 +320,9 @@
 </figure>
 </div>
 
+<div class="spread"><section class="kn-end" aria-labelledby="kn-end-h">
+<div class="kn-end-pot"><svg viewBox="100 40 560 680" role="img" aria-labelledby="kn-end-st kn-end-sd"><title id="kn-end-st">The finished pot</title><desc id="kn-end-sd">The pot of the eleven steps, large, black and shining, with its silver lines. Lines carved by the reader in that figure appear on this pot too.</desc><defs><clipPath id="kn-end-clip"><use href="#fig-one-pot-grows-body"/></clipPath><filter id="kn-end-soft" x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="5"/></filter></defs><path class="ke-shade" d="M190 684A190 20 0 1 0 570 684A190 20 0 1 0 190 684Z"/><use class="ke-body" href="#fig-one-pot-grows-body"/><g clip-path="url(#kn-end-clip)"><path class="ke-gls" filter="url(#kn-end-soft)" d="M226 250Q190 330 214 430Q240 520 292 596Q300 590 288 560Q240 470 238 400Q230 340 262 250Q250 226 226 250Z"/><path class="ke-gls" filter="url(#kn-end-soft)" d="M236 270Q212 340 232 420Q240 430 240 400Q230 330 252 268Q250 256 236 270ZM320 106Q310 130 318 152L332 152Q326 128 334 104Z"/><g class="ke-ln"><use href="#fig-one-pot-grows-edge"/><use class="ke-vn" href="#fig-one-pot-grows-vine"/><use href="#fig-one-pot-grows-mine"/></g></g><use href="#fig-one-pot-grows-body" fill="url(#fig-one-pot-grows-side)"/><path class="ke-lip" d="M260 70A120 15.6 0 1 0 500 70A120 15.6 0 1 0 260 70Z"/><path class="ke-mouth" d="M272 71A108 12.4 0 1 0 488 71A108 12.4 0 1 0 272 71Z"/></svg></div>
+<div class="kn-end-t"><h3 class="kn-end-h" id="kn-end-h">The pot is finished. A potter asks how long the teaching takes.</h3><blockquote><p><span class="s" data-src="a335bb11">“Now, what can we possibly explain or teach them in 10 days?”</span></p><p class="kn-end-by">A Nizamabad black potter at the Centre’s 2026 workshop, in <a class="kv-figref inline" href="#fig-in-their-words" data-fig-ref></a></p></blockquote><p class="kn-end-by">This is the pot of <a class="kv-figref inline" href="#fig-one-pot-grows" data-fig-ref></a>. A line you carve there appears here.</p></div>
+</section></div>
 </div>
 </section>
