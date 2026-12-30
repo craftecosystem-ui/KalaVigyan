@@ -481,6 +481,32 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 }
 
+.kv-actions .kv-earlier {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  flex-basis: 100%;
+  margin: 0;
+  font: 400 var(--text-label)/1.45 var(--font-ui);
+  color: var(--ink-3);
+}
+
+.kv-earlier button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: var(--indigo);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.kv-earlier button[aria-disabled] {
+  cursor: progress;
+}
+
 .kv-field {
   border-top: 1px solid var(--rule);
 }
@@ -606,6 +632,12 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media (pointer: coarse) {
+  .kv-earlier button {
+    min-width: var(--target);
+    min-height: var(--target);
+    text-align: start;
+  }
+
   .kf-v a {
     display: inline-flex;
     align-items: center;
@@ -614,6 +646,7 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media print {
+  .kv-earlier,
   .kf-m,
   .kf-s,
   .kf-v audio {
