@@ -3,7 +3,7 @@ name: Wide pictures
 on:
   push:
     branches: [monograph-looks, "looks/**"]
-    paths: ["tools/wide_pictures/**", "frontend/**", ".github/workflows/wide-pictures.yml"]
+    paths: ["tools/wide_pictures/mode.json", "tools/wide_pictures/shoot.mjs", ".github/workflows/wide-pictures.yml"]
 
 permissions:
   contents: read
