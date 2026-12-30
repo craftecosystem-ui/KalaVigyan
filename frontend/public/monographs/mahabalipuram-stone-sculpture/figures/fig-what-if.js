@@ -21,6 +21,8 @@ BP.figure('fig-what-if', function (fig, kit) {
   var title = fig.querySelector('.wi-hero title');
   var note = fig.querySelector('.wi-hero desc');
   var rows = all('.wi-six li');
+  var him = fig.querySelector('.wi-now');
+  var well = ['src', 'srcset', 'alt'].map(function (name) { return him.getAttribute(name); });
   var first = live.innerHTML;
   var plain = note.textContent;
   buttons.forEach(function (button) {
@@ -30,6 +32,8 @@ BP.figure('fig-what-if', function (fig, kit) {
       buttons.forEach(function (other) { other.setAttribute('aria-pressed', String(other === button)); });
       rows.forEach(function (item) { item.classList.toggle('on', item === row); });
       live.innerHTML = row ? row.querySelector('.wi-s').outerHTML : first;
+      var other = row && row.querySelector('.wi-him img');
+      ['src', 'srcset', 'alt'].forEach(function (name, at) { him.setAttribute(name, other ? other.getAttribute(name) : well[at]); });
       title.textContent = row ? button.textContent : 'The slab as it should be';
       note.textContent = row ? row.querySelector('p').textContent : plain;
       kit.say(row ? button.textContent + '. ' + row.querySelector('p').textContent : 'Drawn with a dark skin and a pale necklace.');

@@ -29,5 +29,22 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-forge",
     "reason": "The five steps, before only words, are now five pictures of one chisel on its way round"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-what-if",
+    "was": "Change one thing, and see how we drew the same slab.",
+    "now": "Change one thing, and see how we drew the poet and the same slab.",
+    "reason": "The poet now stands beside each slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-what-if",
+    "reason": "The poet of the first figure stands beside each slab in his four other endings"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-one-slip",
+    "reason": "The poet, whole and broken, stands beside the slab"
   }
 ]

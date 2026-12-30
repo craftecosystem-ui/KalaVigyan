@@ -37,7 +37,7 @@ BP.figure('fig-one-figure', function (fig, kit) {
   var rows = Array.prototype.slice.call(way.querySelectorAll('li'));
   var says = rows.map(function (row) { return row.querySelector('.of-say'); });
   var names = rows.map(function (row) { return row.querySelector('.of-n').lastChild.textContent; });
-  var size = Math.min(window.innerWidth, 760) * (window.devicePixelRatio || 1) > 760 ? 1200 : 700;
+  var size = window.innerWidth >= 1024 || window.innerWidth * (window.devicePixelRatio || 1) > 1000 ? 1200 : 700;
   var pictures = [];
   var at = 0;
   var part = 0;
