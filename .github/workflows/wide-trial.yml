@@ -3,7 +3,7 @@ name: Wide layout trial pictures
 on:
   push:
     branches: [wide-screens]
-    paths: ["tools/wide_trial/**", "frontend/app/wide.css", ".github/workflows/wide-trial.yml"]
+    paths: ["tools/wide_trial/**", "frontend/app/**", "frontend/components/**", "frontend/lib/**", ".github/workflows/wide-trial.yml"]
 
 permissions:
   contents: read
@@ -32,12 +32,26 @@ jobs:
         working-directory: frontend
         run: npm ci && npx playwright install --with-deps chromium
 
+      - name: Build the site of this branch on the live site's public data
+        working-directory: frontend
+        env:
+          API_ORIGIN: ${{ vars.API_BASE_URL }}
+          NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: npm run build > build.log 2>&1 || { tail -60 build.log; exit 1; }
+
       - name: Take the pictures
         working-directory: frontend
         env:
-          BASE_URL: ${{ vars.WEB_ORIGIN || 'https://kalavigyan.vercel.app' }}
+          API_ORIGIN: ${{ vars.API_BASE_URL }}
+          NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
+          TODAY: ${{ vars.WEB_ORIGIN || 'https://kalavigyan.vercel.app' }}
+          TRIAL: http://localhost:3000
           OUT: ${{ github.workspace }}/wide-run
-        run: cp ../tools/wide_trial/shoot.mjs ./wide-shoot.mjs && node wide-shoot.mjs
+        run: |
+          npm run start > start.log 2>&1 &
+          for try in $(seq 60); do curl -sf -o /dev/null http://localhost:3000/crafts && break; sleep 2; done
+          cp ../tools/wide_trial/shoot.mjs ./wide-shoot.mjs && node wide-shoot.mjs || { tail -40 start.log; exit 1; }
 
       - name: Keep the pictures
         if: always()

@@ -146,7 +146,8 @@ export function familyShelf(catalogue: CraftCatalogue, category: CraftCatalogueC
   const crafts = familyCrafts(catalogue, category);
   const lead = shelfLead(crafts);
   const big = category.readerCount >= BIG_SHELF;
-  const rest = crafts.filter((craft) => craft !== lead).slice(0, big ? BIG_SHELF_PLATES : SMALL_SHELF_PLATES);
+  const shown = big ? BIG_SHELF_PLATES : SMALL_SHELF_PLATES;
+  const plates = crafts.filter((craft) => craft !== lead).map((craft) => atlasPlate(category, craft));
   return {
     id: category.id,
     slug: category.slug,
@@ -155,8 +156,8 @@ export function familyShelf(catalogue: CraftCatalogue, category: CraftCatalogueC
     count: category.readerCount,
     subFamilies: subFamilyCounts(category),
     lead: lead ? atlasPlate(category, lead) : null,
-    plates: rest.map((craft) => atlasPlate(category, craft)),
-    more: [],
+    plates: plates.slice(0, shown),
+    more: plates.slice(shown),
     big,
     leadEnd: at % 2 === 1
   };

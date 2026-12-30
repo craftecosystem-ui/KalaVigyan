@@ -14,7 +14,7 @@ export function ledFamilyShelves(catalogue: CraftCatalogue): AtlasShelf[] {
     const family = families[at];
     if (shelf.lead || !family) return shelf;
     const pool = familyCrafts(catalogue, family).map((craft) => atlasPlate(family, craft));
-    return { ...withPlateLead(shelf, pool), more: shelf.more };
+    return withPlateLead(shelf, pool);
   });
 }
 

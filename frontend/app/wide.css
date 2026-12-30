@@ -1,3 +1,92 @@
 :root:has([data-testid="craft-atlas"], [data-subject="craft:Kutch-Ajrakh"]) {
-  --content-max: max(1280px, min(calc(1280px + (100vw - 1440px) * 0.6667), calc(1600px + (100vw - 1920px) * 0.375), 1840px));
+  --wide: clamp(0px, calc((100vw - 1440px) / 1120), 1px);
+  --content-max: calc(1280px + min(746 * var(--wide), 140px + 420 * var(--wide)));
+  --margin-rail: calc(240px + 240 * var(--wide));
+  --reading-col: calc(680px + 110 * var(--wide));
+  --text-figcaption: calc(clamp(0.9375rem, calc(0.9167rem + 0.09259vw * var(--text-zoom)), 1rem) + 1 * var(--wide));
+  --text-quote: calc(clamp(1rem, calc(0.9792rem + 0.09259vw * var(--text-zoom)), 1.062rem) + 1.5 * var(--wide));
+  --text-body-sm: calc(clamp(1rem, calc(0.9792rem + 0.09259vw * var(--text-zoom)), 1.062rem) + 1.5 * var(--wide));
+  --text-body: calc(clamp(1.062rem, calc(1.021rem + 0.1852vw * var(--text-zoom)), 1.188rem) + 3 * var(--wide));
+  --text-lede: calc(clamp(1.25rem, calc(1.188rem + 0.2778vw * var(--text-zoom)), 1.438rem) + 3.5 * var(--wide));
+}
+
+.kv-shelf-wide {
+  display: none;
+}
+
+@media (min-width: 1536px) {
+  .kv-shelf {
+    container: kv-shelf / inline-size;
+  }
+
+  @container kv-shelf (min-width: 1500px) {
+    .kv-shelf-grid {
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+
+    .kv-shelf-lead-end {
+      grid-column: -3 / span 2;
+    }
+
+    .kv-shelf-wide[data-wide-step="1"] {
+      display: block;
+    }
+  }
+
+  @container kv-shelf (min-width: 1760px) {
+    .kv-shelf-grid {
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+    }
+
+    .kv-shelf-wide[data-wide-step="2"] {
+      display: block;
+    }
+  }
+}
+
+@media (min-width: 1200px) {
+  [data-subject="craft:Kutch-Ajrakh"] .bx .spread:is(.spread) {
+    grid-template-columns: var(--rail) minmax(0, var(--reading-col)) var(--margin-rail);
+  }
+}
+
+@media (min-width: 1536px) {
+  [data-subject="craft:Kutch-Ajrakh"] {
+    .opener > .op-l {
+      position: sticky;
+      top: calc(var(--rail-h) + 1rem);
+    }
+
+    .bx .lc-steps.lc-steps {
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    }
+
+    .bx .plate-row.lone {
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    }
+
+    .bx .kv-chelate .chemfig {
+      max-width: none;
+    }
+
+    .kv-results {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .kv-results .res-list.res-list {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    div:has(> [id^="kv-why-here"].grid) {
+      grid-template-columns: minmax(0, 13fr) minmax(0, 15fr);
+    }
+
+    [id^="kv-why-here"].grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    [id^="kv-why-here"].grid > :not(article) {
+      grid-column: 1 / -1;
+    }
+  }
 }
