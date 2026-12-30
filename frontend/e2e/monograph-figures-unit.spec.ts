@@ -43,6 +43,7 @@ test("from 1440 a figure alone in its row uses the page's width while the text b
     for (const [width, share] of [[1440, 0.88], [1920, 0.88], [2560, 0.86]] as const) {
       await opened(page, name, width);
       const found = await page.evaluate(() => {
+        document.querySelector("main")!.style.overflowX = "visible";
         const alone = [...document.querySelectorAll<HTMLElement>(".spread > .kv-fig.wide")].filter((figure) => figure.parentElement!.children.length === 1 && figure.getBoundingClientRect().width > 0);
         const text = [...document.querySelectorAll(".spread > .main.prose > p")].flatMap((words) => [...words.getClientRects()].map((part) => part.width)).filter((wide) => wide > 0);
         return { figures: alone.map((figure) => ({ id: figure.id, wide: figure.getBoundingClientRect().width })), text: Math.max(0, ...text), over: document.documentElement.scrollWidth - document.documentElement.clientWidth };

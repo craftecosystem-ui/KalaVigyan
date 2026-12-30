@@ -74,3 +74,9 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    workflow "Craft page", started by hand on your branch with the craft's slug, returns pictures at 1440
    and 360. No page scrolls sideways.
 4. The first load at 360 stays under 3,000,000 bytes: drawings load lazily.
+5. No word, label or button is cut or stands over the window's edge, at 360, 768 and 1440 px, with
+   ordinary text, the site's larger text and text at 130 %:
+   `npx playwright test --project=unit monograph-width-unit` in `frontend/`. It reads each word's own edges
+   (`tools/page_width/cutWords.mjs`), because the page's own width says nothing where the kit clips a full
+   figure. A label in a drawing that has `data-fit` grows with the reader's text only as far as the
+   drawing has room; at ordinary size it has to fit by itself.

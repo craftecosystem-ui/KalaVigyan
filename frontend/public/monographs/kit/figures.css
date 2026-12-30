@@ -232,7 +232,7 @@ main#kv-main:has(.fig-stage.bleed) {
     max-width: 30em;
   }
 
-  .kv-wide .plate .cap,
+  body.kv-wide .plate .cap,
   .kv-wide .fig-body :is(p, li).an,
   .kv-wide .fig-notes p,
   .kv-wide .kv-fig .qa details > p,
