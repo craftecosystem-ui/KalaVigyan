@@ -194,3 +194,51 @@ D1 waits on the pipeline.
 Verdict: PASS
 
 Page: 54211e68d30e0330
+
+## Review of the new figures, round 2
+
+Render: the figure pictures of run 52825641013 (390, 1440 and 2560, light and dark, the pressed states, and 360 and 768 with ordinary and larger text), taken from commit 94bf6762 of look/agra-marble-inlay, and the whole page at 360 in the dark from the page's own run 52825658232 on the same commit. The width measure passed, and so did the page's gates and the check that nothing is lost (52825647167).
+
+Read: only what is new, Figs. 1 (`fig-ladder`), 4 (`fig-joints`), 11 (`fig-petal-lamp`) and 28 (`fig-ten-petals`), and everything changed since round 1, also the small shifts of labels in the maps, the air chapter and the history chapter. Every cited sentence of the four figures was laid beside its quote in `citations.json`. Keyboard and touch were judged from the scripts and the pictures of the pressed states, not by hand.
+
+### The points of round 1
+
+- D1, mended. Fig. 4: the pale veins are gone from the red jasper, the title says "every thin pale line", and the caption names the broad stripes as the agate's and the malachite's own bands. Seen at 390, 1440 and 2560: every thin line is a joint.
+- D2, mended. Fig. 1: label and alternative text say agate, cornelian, jasper, onyx, bloodstone, in the order of the drawing.
+- D3, mended. Fig. 11: the lamp's slider is hidden until the lamp is there.
+- D4, mended. Fig. 1: the onyx is grey with white bands and no longer looks like a gap.
+- D5, mended. Fig. 1: the caption says that mother of pearl and black marble are missing, and why.
+- D6, mended. Fig. 4: "its joints are drawn wider than the hairline joins of real work".
+- D7, mended. Fig. 1: alternative text, caption and spoken line give the diamond tip to Outlook Traveller and the flat chisel to the GI, and own that the file is taken as hardened steel.
+- D8, mended. Fig. 11: lapis lazuli "stays dark, as the dark stones do in the photograph", and then the source's words.
+- D9, mended. Fig. 11: the spoken line names the stones that are set, and says so when every bed is empty.
+- D10, mended. Fig. 11: by daylight a short phrase for each stone and a link to Fig. 10 for the GI's words.
+
+### New faults looked for
+
+- None that must be mended. At 360 and 768, with ordinary and with larger text, `fig-petal-lamp`, `fig-ladder` and `pic-hist-interior` stand whole; the stones of Fig. 11 go from four to three in a row when the text needs it.
+- `fig-hardness`, the older ladder, is as it was, light, dark and with the file pressed.
+- In the dark no link stands on a surface that stays light. The whole page at 360 was searched for the colour of links on a light ground, and every place found was a drawing, a photograph or a pressed button.
+- In `fig-agra-map` at 360, light and dark, "Thana Nai Ki Mandi" is whole, about 9 px inside the map's left edge and clear of its mark; "Itimad-ud-Daulah" is whole too.
+- Every figure reference leads to the figure meant.
+
+### Small, open
+
+- `pic-hist-colonnade` at 768 with text at 130 %: the column beside the picture is so narrow that the credit breaks inside a word, "commercia-l terms". At 360 it is whole.
+- With the reader's own letters in place of the page's, and text at 130 %: at 360 in Fig. 1 the label of the quartz stones touches the label of the file; at 768 the heading "Photographed" of `pic-hist-interior` reaches the very edge.
+- Fig. 11 without a script still says "Pick a stone, then the bed it goes into", with nothing to pick. Agates' Fig. 17 shows the mend. The picture of this state shows an empty slab; the drawings are in the page's code and the picture was taken without waiting for them, so this is most likely the camera, but it has not been seen whole.
+- Fig. 11: the slider is in the browser's own blue, that of Fig. 5 in the page's.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit 94bf6762. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- Three of the small open points were mended (e3e839de): Fig. 11 without a script shows its flower with a line of its own, and its slider has the page's blue; the label of the quartz stones in Fig. 1 stands a little higher; the picture of the colonnade leaves its words a column wide enough for a whole word.
+- In `fig-agra-map` below 768 px "Itimad-ud-Daulah" stands 4 px further left and 2 px higher.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+
+The page as released:
+
+Page: 301ae86fc3eb38fc

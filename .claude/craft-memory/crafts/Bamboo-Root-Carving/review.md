@@ -332,3 +332,48 @@ The owner added on 2026-12-11 that the bamboo pieces are not from Tripura, so th
 Verdict: PASS
 
 Page: 1703d104d2544e24
+
+## Review: the new drawings, third look, 2026-12-31
+
+Version: 34bcde45 of `look/bamboo-root-carving`. Its `Craft page` run (52825769349) and its `Nothing lost` run (52825759862) are green.
+
+### Method
+
+- **What is new.** Fig. 26 (`fig-block-marks`), Fig. 30 (`fig-root-turns`), Fig. 32 (`fig-carve-root`) and their words. The first look named ten findings, all mended by the second; the second named six more, checked here.
+- **Read.** Every change of words, style and script since 639ca6b5.
+- **Seen by eye.** The three figures at 390 light and dark, 1440 dark and 2560 light. Fig. 32 also after five and ten presses, laid down half carved, cut deeper, hurried at the eyes, and with the neck left. These pictures were taken about a minute and a half before the commit; they show its words and drawings.
+- **Measured.** The outlines of the three drawings of Fig. 32, set one on another. The script's own steps, run by its buttons outside a browser.
+- **Facts.** The cited sentences have not changed since the first look, where c8b39b40, aa40dda1, 6fdc3f3f, 427330cf and a81a0b0d were read whole. The recordings and the toolkit file themselves were not opened.
+- **Not judged.** That the old figures are unchanged: a machine check proves it.
+
+### The second look's findings
+
+1. Fig. 26, the link lost in the dark: **mended.** "Fig. 31" now stands in the panel's own dark ink, underlined, at 390 and at 1440.
+2. Tree rings on the cut end: **mended.** The cut end is pale with small dark dots, closer together towards the outside, in Figs. 30 and 32. It agrees with chapter 4: "In a bamboo stem the vascular bundles lie scattered through the ground tissue".
+3. No press for the eyes: **mended.** By the buttons the eyes stay uncut through the eleventh press, under "Leave the eyes for last", and the twelfth carves them.
+4. The hidden function in the script: **mended.** The list has its own name, and the last press ends without an error.
+5. Cream patches before the first cut: **mended.** Skin closes the swollen end.
+6. "Drawn as dug" when half carved: **mended.** "Laid down again, half carved. Turn it a quarter to go on." The picture's name follows: "The half carved root, lying".
+
+No part of the block or the face lies outside the dug root; the count is still 0 for both.
+
+### Small, and no bar to release
+
+1. Figs. 30 and 32: at the cut end a little skin still shows at the two corners beyond the pale face, so the cut looks set into the end and not right across it. When the root is next drawn, let the cut face reach the outline on both sides.
+
+### Verdict
+
+All six findings are answered, and nothing new went wrong that a reader would be misled by. The three figures add what the old ones do not show: the marks on a bare block, one root through five states, and the order of the cuts under the reader's own hand.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit 34bcde45. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- Seven pictures of the root were drawn again, for the one small point named above: the cut face now reaches the outline on both sides (fb2c95ff).
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+
+The page as released:
+
+Page: f0d1fcebb3cf681d

@@ -467,3 +467,49 @@ A fresh reviewer who built none of it compared every changed line of the page wi
 Verdict: PASS
 
 Page: fe424ff94a931923
+
+## Review of the new figures, round 2
+
+Render: the figure pictures of run 52819393716 (390, 1440 and 2560, light and dark, and the pressed states), taken from commit e4847c65 of look/nizamabad-black-pottery; the commit photographed differs from it only in the tools that take the pictures.
+
+Read: only what is new, Figs. 1 (`fig-close-the-lid-drawn`), 3 (`fig-story-drawn`), 44 (`fig-two-blacks-drawn`) and 54 (`fig-thumb-work-drawn`), and everything changed since round 1: the four figures, the two sentences that spoke of "the first figure", and the last mark of the time scale in `fig-ring`. Every new cited sentence was laid beside its quote in `citations.json`. Keyboard and touch were judged from the scripts and the pictures of the pressed states, not by hand.
+
+### The points of round 1
+
+- D1, mended. Fig. 1: with the lid sealed the cuts are dark with a faint edge, on the phone too; with the lid open they are as before.
+- D2, mended. Fig. 3: step 2 is ridged above and smooth below, in the tall drawing and in the phone's.
+- D3, mended. Fig. 54: the washing has its own sentence, cited to 209d014e, whose words carry it ("washed with water and polished ... silvery hue against the black background"; "sticks permanently on the carved design").
+- D4, mended. Fig. 44: "Air at the face"; the description no longer says "then".
+- D5, mended. Fig. 44: the key names the conference paper on Nizamabad's pottery and cites it (bdb177bb), explains the dashed line and the red tint, and says "How deep the black or the red goes has not been measured: the depths are ours."
+- D6, mended. The what-if chapter and Fig. 101 now say "traced in Fig. 2", and Fig. 2 is that figure.
+- D7, mended. Fig. 1 says "Drawn, not to scale" and that one pot stands for the several that are packed.
+- D8, mended. Fig. 54 names lead, zinc and mercury (2b7069f4), gives the potter's words "our thumb gets injured and it hurts" (42c8b33f), and leads to Figs. 58 and 59.
+- D9, mended. Fig. 3: the alternative text counts eight bands and names the smeared one.
+- D10, mended. Fig. 3: the dried band is dull.
+- D11, mended. Fig. 44: the clay that air reached has the same tint in the first and the third wall.
+- D12, mended. Fig. 54: "step 13 of the Centre's film".
+- D13, mended. Fig. 1: the clay round the lid and the dung cake are "as in the Centre's film", with a link to Fig. 36.
+
+### New faults looked for
+
+- None found in the four figures: no word cut or covered, at 390, 1440 or 2560, light or dark; the lid, the rubbing, the washing, iron alone and carbon alone all show what their words say.
+- `fig-ring`: the last mark, "1.0 s", now stands whole inside its drawing.
+- Fig. 45, an older figure, had the label "air at the outer face, after" in the commit reviewed. The word "after" is to go, and rightly: 288f2a9a tells only of parts that received air and parts that did not, and no other fact held for this page tells of air let in after the sealed fire.
+
+### Small, open
+
+- "Fig. 2" in the what-if chapter and in Fig. 101 is typed by hand, not a link that numbers itself. It will be wrong again if a figure is put before it.
+- The width measure of the same run failed on older figures of this page, not on the new ones: labels stand past the edge of their drawing, on a window of 360 by up to 20 px (`fig-six-ages`, `fig-thumb-work`, `fig-eight-recipes`, `fig-exposure`, `fig-carbon-sources` and others), and a few by 1 to 6 px at 768 and 1440. This is outside this review, but it is still to be settled.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit e4847c65. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- The label in Fig. 45 lost the word "after", as the review asks (56a02cb7).
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and  from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room.
+
+The page as released:
+
+Page: ef06bbfc5265ff5e
