@@ -158,7 +158,7 @@ A Python test is a `test_` function in a `test_` file; a frontend test is a `tes
 | `frontend/lib` | 433 | 42,237 |
 | `frontend/e2e` | 402 | 45,617 |
 | `etl` | 80 | 11,546 |
-| `tools` | 146 | 14,450 |
+| `tools` | 146 | 14,453 |
 | `infra` | 20 | 2,847 |
 
 Code files are `.py`, `.ts`, `.tsx`, `.mjs`, `.css`, `.sh`, `.tf` and `.sql`; lines are newlines.
