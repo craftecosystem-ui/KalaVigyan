@@ -32,6 +32,7 @@ BP.figure('fig-eighty', function (fig, kit) {
     var teeth = [];
     set.forEach(function (part) { for (var i = 0; i < part[1]; i += 1) teeth.push(part[0]); });
     grid.querySelectorAll('.tt').forEach(function (tooth, index) { tooth.className = 'tt ' + teeth[index]; });
+    grid.parentNode.toggleAttribute('data-plain', choice === 'who' || choice === 'tob' || choice === 'cig');
     key.textContent = '';
     set.forEach(function (part) {
       var item = document.createElement('span');

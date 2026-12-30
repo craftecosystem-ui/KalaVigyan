@@ -48,6 +48,14 @@
 #fig-other-benches .ob, #fig-other-benches .ob-m { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 #fig-exposure .fig-body > .ex-b { margin-top: 0; }
+#fig-eighty .ei { display: grid; }
+#fig-eighty .ei-c:not([hidden]) { order: -1; margin-bottom: var(--space-5); }
+#fig-eighty .ei-g { justify-items: center; gap: 12px 6px; }
+#fig-eighty .tt { position: relative; width: min(40px, 100%); border-color: var(--rule-strong); background: linear-gradient(105deg, var(--photo-ink-1) 55%, var(--dye-bidri-white)); }
+#fig-eighty .tt.a::before, #fig-eighty .tt.b::before { content: ""; position: absolute; inset: -5px -5px auto; height: 9px; border-radius: 9px 9px 3px 3px; background: var(--dye-bdr-cuprite); }
+#fig-eighty .tt.b::before { background: repeating-linear-gradient(90deg, var(--dye-bdr-cuprite) 0 4px, transparent 4px 7px); }
+#fig-eighty [data-plain] .tt.a::before { background: var(--indigo); }
+#fig-eighty .ei-k .tt { width: 24px; margin-top: 4px; }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">

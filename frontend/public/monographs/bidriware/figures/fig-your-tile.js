@@ -242,7 +242,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
     run(3800, function (at) {
       if (at < 0.38) level = start + (20 - start) * (at / 0.38);
       else if (at < 0.6) { level = 20; bathed = true; } else { bathed = true; level = 20 + (H - 20) * ((at - 0.6) / 0.4); }
-    }, function () { level = H; bathed = true; paintTabs(); told('Out of the bath: the metal has gone black, and your silver has kept its colour.'); if (then) then(); });
+    }, function () { level = H; bathed = true; paintTabs(); told('Out of the bath, under a film of mud: the metal has gone black, and your silver has kept its colour.'); if (then) then(); });
   }
   function doWhole(then) {
     if (busy) return;

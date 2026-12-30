@@ -40,5 +40,59 @@
     "was": "The buffing that follows the bath shakes the soft gold out.",
     "now": "Buffing and polishing shake the soft gold out, so it waits until the last colouring is done.",
     "reason": "source 25 puts the gold in after the final colouring, because buffing and polishing loosen it; the page said the opposite order in one place"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-surface",
+    "reason": "the three small drawings became one large surface that the reader dips; words, facts and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-flask",
+    "reason": "the eight small drawings stay as buttons under one large cut-open mould"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-vanish",
+    "reason": "the same tile, with the groove from the side joined to its slider"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-what-if",
+    "reason": "it begins with the answers covered, and the workshop’s own tile stands beside the dipped one"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-dendrite",
+    "reason": "the branches are drawn like those of the bath figure; the scale and its numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath",
+    "was": "1. Lift one strip out clean",
+    "now": "1. Which will turn black? Press a strip",
+    "reason": "the strips hang above the bath now, so nothing is lifted out; the question is the one the reader answers"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "A narrow metal tile with one silver flower hangs on a thread above a vessel of brown bath. The chosen change is made to the tile, and the tile is dipped.",
+    "now": "A narrow metal tile with one silver flower hangs on a thread in a tall vessel. The chosen change is made to the tile, and the brown bath rises over it and sinks again.",
+    "reason": "the drawing changed: the tile is larger, and the bath rises over it"
   }
 ]

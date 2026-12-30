@@ -118,6 +118,21 @@ html[data-reduced-motion="true"] #fig-hands .pp { transition: none; }
 #fig-next .nx-f li + li::before { left: calc(-100% + 44px); right: calc(100%); width: auto; top: 21px; height: 0; border-left: 0; border-top: 2px solid var(--dye-bdr-line); }
 #fig-next .nx-f .an { align-self: start; }
 }
+@media screen {
+#fig-words.live .wo { grid-template-columns: minmax(0, 1fr); }
+#fig-words.live .wo-a { display: grid; gap: var(--space-5) var(--space-7); }
+#fig-words.live .wo-c { margin: 0; }
+#fig-words .wo-big { display: grid; align-content: center; gap: var(--space-4); min-height: 15em; }
+#fig-words .wo-big blockquote { font: 400 clamp(25px, 2.5vw, 34px)/1.28 var(--font-headline); }
+#fig-words .wo-turn { display: flex; gap: var(--space-2); margin-bottom: var(--space-3); }
+#fig-words.live .wo-q { gap: var(--space-4) var(--space-5); }
+#fig-words.live .wo-q blockquote { font-size: var(--text-body-sm); }
+#fig-words.live .wo-q .now { background: var(--indigo-wash); box-shadow: 0 0 0 var(--space-2) var(--indigo-wash); }
+}
+@media screen and (min-width: 1024px) {
+#fig-words.live .wo-a { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; }
+#fig-words.live .wo-q { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -136,7 +151,7 @@ html[data-reduced-motion="true"] #fig-hands .pp { transition: none; }
 <p class="chart-dek">Lines in quotation marks are the makers’ own, as reporters printed them. The rest is what a reporter wrote down.</p>
 </figcaption>
 <div class="fig-body"><div class="wo"><div class="wo-a"><figure class="plate " id="pic-maker-at-bench-bidar">
-<div class="ph"><img src="/monographs/bidriware/img/maker-at-bench-bidar-896.jpg" srcset="/monographs/bidriware/img/maker-at-bench-bidar-500.jpg 500w, /monographs/bidriware/img/maker-at-bench-bidar-896.jpg 896w" sizes="(min-width: 1024px) 460px, 100vw" width="896" height="1036" alt="A maker in glasses sits on a workshop floor at Bidar, bent close over a small vice on a wooden block. Finished plates and a blue jug stand at the edge of the step." loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/monographs/bidriware/img/maker-at-bench-bidar-896.jpg" srcset="/monographs/bidriware/img/maker-at-bench-bidar-500.jpg 500w, /monographs/bidriware/img/maker-at-bench-bidar-896.jpg 896w" sizes="(min-width: 1024px) 680px, 100vw" width="896" height="1036" alt="A maker in glasses sits on a workshop floor at Bidar, bent close over a small vice on a wooden block. Finished plates and a blue jug stand at the edge of the step." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A maker at Bidar. The work is held in a small vice on a block of wood, close to the eye.</p><p class="credit" data-credit="maker-at-bench-bidar"></p></figcaption>
 </figure><div class="wo-c" hidden><div class="kv-pick" role="toolbar" aria-label="Hear about" hidden><button class="kv-btn sm" type="button" data-c="all" aria-pressed="true">All</button><button class="kv-btn sm" type="button" data-c="day" aria-pressed="false">The day</button><button class="kv-btn sm" type="button" data-c="pay" aria-pressed="false">The pay</button><button class="kv-btn sm" type="button" data-c="orders" aria-pressed="false">The orders</button><button class="kv-btn sm" type="button" data-c="learn" aria-pressed="false">Learning it</button></div></div></div>
 <ul class="wo-q"><li data-g="learn"><blockquote><span class="s" data-src="eb241d57">“My father didn’t want me to learn the art of Bidri as we struggled to make a living from it.”</span></blockquote><p class="wo-b"><span class="s" data-src="9295485c">Shah Rasheed Ahmed Quadri, who began at ten</span>, 2023</p></li>
