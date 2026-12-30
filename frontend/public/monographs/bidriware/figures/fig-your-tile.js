@@ -219,7 +219,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
   function touch(p, first) {
     var x = inside(p.x - EDGE), y = inside(p.y - EDGE), ox = inside(down.x - EDGE), oy = inside(down.y - EDGE), far = Math.hypot(x - ox, y - oy);
     if (step === 0) { if (!first && far < 5) return false; nick(first ? x - 1 : ox, first ? y : oy, x, y, 7, true); }
-    if (step === 1 || step === 2) { var n = Math.max(1, Math.ceil(far / 20)); for (var i = 1; i <= n; i += 1) (step === 1 ? strike : rub)(ox + (x - ox) * i / n, oy + (y - oy) * i / n); blow = Math.abs(Math.sin((x + y) / 26)); }
+    if (step === 1 || step === 2) { var n = Math.max(1, Math.ceil(far / (step === 1 ? 20 : 6))); for (var i = 1; i <= n; i += 1) (step === 1 ? strike : rub)(ox + (x - ox) * i / n, oy + (y - oy) * i / n); blow = Math.abs(Math.sin((x + y) / 26)); }
     if (step === 3 && !bathed) { level = Math.max(30, Math.min(SIDE, SIDE - (p.y - down.from) * 1.7)); }
     return true;
   }
