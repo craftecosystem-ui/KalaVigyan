@@ -85,6 +85,15 @@ test("only a named correction passes, and only where both its texts really stand
   expect(await losses(browserPage, twice(page(GROWN)), twice(MAIN), [...named, ...named])).toEqual([]);
 });
 
+test("a correction may name a section, for words that stand in no figure", async ({ page: browserPage }) => {
+  const chapter = (html: string, words: string) => html.replace("<main>", `<main><section id="what-if"><p>${words}</p></section>`);
+  const named = [{ page: "a-craft", figure: "what-if", was: "the vase of the first figure", now: `the vase of Fig. #${LOOK}`, reason: "a new figure stands before it" }];
+  const now = chapter(page(GROWN), "Drawn on the vase of Fig. 2.");
+  const was = chapter(MAIN, "Drawn on the vase of the first figure.");
+  expect(await losses(browserPage, now, was)).not.toEqual([]);
+  expect(await losses(browserPage, now, was, named)).toEqual([]);
+});
+
 test("a correction names its page, its figure, both texts and its reason", async () => {
   const { correctionsFor } = (await import(join(TOOL, "corrections.mjs"))) as Tool;
   const whole = { page: "a-craft", figure: LOOK, was: "a", now: "b", reason: "c" };
