@@ -126,6 +126,30 @@ Pictures went from 10 to 18, and then to 38. In cited sentences and works the pa
 
 **To edit from here:** the committed files in `chapters/` and `engine/` are the source. The small scripts that first wrote them lived on the laptop only and are not needed.
 
+### Figures for the hand (30 December, evening)
+
+| Figure | What the hand does | Where it is made |
+| --- | --- | --- |
+| `fig-working-cloth` | prints and dyes in any order | `engine/bench.js` |
+| `fig-travel` | six stops, or drag and zoom | `fig-travel.js` |
+| `fig-mud-year` | one slider: rain, heat, yard, mud block | `fig-mud-year.js` |
+| `fig-old-sari`, `fig-lotus-near`, `fig-purple` | goes into a real cloth, four marks each | `engine/zoom.js` |
+| `fig-seventeen` | guesses, then the tags sort | `fig-seventeen.js` |
+| `fig-molecule` | turns indigo, puts it in the vat | `fig-molecule.js` |
+| `fig-wells` | lets three buckets down | `fig-wells.js` |
+
+Each has its own CSS variables at the figure's root (colours, type, press size) and a container rule for a wide window.
+Marks lie on the sari only. The lotus cloth and the Penn cloth are shown by permission and nothing is drawn on them (decision 0311).
+
+**Left out, with the reason**
+
+- A raindrop's way from Bagru to the sea: no published fact carries it, and the licence of the route data is not verified.
+- White indigo bent out of flat: one source says so, but PubChem's computed shape is flat. The figure says both and draws only the computed shape.
+- Who among the seventeen gave which answers: the paper gives totals only, so tags are mixed anew each time.
+
+**A wish to the makers.** One real cloth photographed twice from one place, first with the mud on, then washed off.
+With it a reader could wipe the mud away. We have no such pair, and no drawing stands in for it.
+
 ## Why this craft
 
 The first in `queue.md` with no page. The queue asks for an idea of its own, since its process is Sanganeri's.
