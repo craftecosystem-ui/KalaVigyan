@@ -269,15 +269,15 @@ BP.figure('fig-working-cloth', function (fig, kit) {
     });
     list('[data-shift]').forEach(function (b) {
       b.addEventListener('click', function () {
-        var by = Number(b.getAttribute('data-shift')), from = mark || view, held = steps.splice(from - 1, 1)[0];
+        var by = Number(b.getAttribute('data-shift')), from = mark || view, was = [].concat.apply([], worked(steps.length).lines), held = steps.splice(from - 1, 1)[0];
         run += 1;
         settle();
         if (by) steps.splice(from - 1 + by, 0, held);
         mark = by ? from + by : 0;
         view = steps.length;
         show(1);
-        if (by) say(name(held) + ' is now step ' + mark, shown.lines[mark - 1], 'The cloth above is worked again to its end.');
-        else say(name(held) + ' is taken out', [], 'The cloth above is worked again without it.');
+        var other = [].concat.apply([], shown.lines).filter(function (key, i, all) { return key !== 'nothing' && was.indexOf(key) < 0 && all.indexOf(key) === i; }).slice(0, 2);
+        say(name(held) + (by ? ' is now step ' + mark : ' is taken out'), other, other.length ? '' : 'The cloth above is worked again to its end.');
       });
     });
     air.addEventListener('input', function () { run += 1; settle(); paint(Number(air.value) / 100); });
