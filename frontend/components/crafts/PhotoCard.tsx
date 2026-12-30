@@ -34,7 +34,7 @@ export function PhotoCard({ plate, picture, size, priority = false, className }:
           <PlateTags plate={plate} />
         </span>
         {picture.note ? <span className="font-ui text-caption text-ink-2">{picture.note}</span> : null}
-        <span className="font-ui text-caption text-ink-3">{picture.credit}</span>
+        <span className="font-ui text-caption text-ink-3 [overflow-wrap:anywhere]">{picture.credit}</span>
       </span>
     </SiteLink>
   );
