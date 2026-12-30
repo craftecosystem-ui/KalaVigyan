@@ -34,7 +34,7 @@ BP.figure('fig-wall', function (fig, kit) {
       set(tile, !raw(tile));
       reach(index);
       mark();
-      kit.say(raw(tile) ? 'Before the fire: the cobalt and the copper are nearly black, the body a dull white.' : 'After the fire: cobalt deep blue, copper turquoise, the body white.');
+      kit.say(raw(tile) ? 'Before the fire: the cobalt and the copper are nearly black, the white coat a dull white.' : 'After the fire: cobalt deep blue, copper turquoise, the coat white under the glaze.');
     });
     tile.addEventListener('keydown', function (event) {
       var n = columns(), step = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: n, ArrowUp: -n }[event.key];
@@ -50,17 +50,17 @@ BP.figure('fig-wall', function (fig, kit) {
     halt();
     var on = !tiles.every(raw);
     all(on);
-    kit.say(on ? 'Before the fire: the whole wall is painted, and there is no blue on it.' : 'After the fire: cobalt deep blue, copper turquoise, the body white.');
+    kit.say(on ? 'Before the fire: the whole wall is painted, and there is no blue on it.' : 'After the fire: cobalt deep blue, copper turquoise, the coat white under the glaze.');
   });
   play.addEventListener('click', function () {
     halt();
-    if (kit.reduced()) { all(false); kit.say('Fired: cobalt deep blue, copper turquoise, the body white.'); return; }
+    if (kit.reduced()) { all(false); kit.say('Fired: cobalt deep blue, copper turquoise, the coat white under the glaze.'); return; }
     all(true);
     kit.say('In the kiln.');
     tiles.forEach(function (tile, index) {
       timers.push(window.setTimeout(function () { set(tile, false); }, 1300 + ((index * 7) % 15) * 110));
     });
-    timers.push(window.setTimeout(function () { mark(); kit.say('Fired: cobalt deep blue, copper turquoise, the body white.'); }, 4000));
+    timers.push(window.setTimeout(function () { mark(); kit.say('Fired: cobalt deep blue, copper turquoise, the coat white under the glaze.'); }, 4000));
   });
   kit.onMotion(function () { if (kit.reduced() && timers.length) { halt(); all(false); } });
   wall.classList.add('wl-near');

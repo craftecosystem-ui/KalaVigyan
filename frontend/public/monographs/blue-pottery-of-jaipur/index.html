@@ -1383,6 +1383,8 @@
   --dye-cobalt-oxide-black: #1E1E24;
   --dye-cobalt-glazed: #17228C;
   --dye-copper-glazed: #17A4B7;
+  --dye-coat-dull: #E5E0D4;
+  --dye-coat-glazed: #F6F9F8;
   --dye-chromia-green: #5E8C3F;
   --dye-iron-oxide-red-light: #C23B22;
   --dye-iron-oxide-red-deep: #6B2737;
@@ -1912,6 +1914,8 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media print { #fig-wall .dnc-controls { display: none; } }
 #fig-wall .fig-status { min-height: 1.4em; margin: 0 0 var(--space-3); }
 #fig-wall .fig-body { background: none; }
+#fig-wall .k-coat-raw { fill: var(--dye-coat-dull); }
+#fig-wall .k-coat { fill: var(--dye-coat-glazed); }
 #fig-gi-pot .gp-grid { display: grid; gap: var(--space-5); align-items: start; }
 #fig-gi-pot .gp-stage { position: relative; width: 100%; max-width: 400px; margin-inline: auto; touch-action: pan-y; }
 #fig-gi-pot .gp-stage[data-live] { cursor: grab; }
@@ -2433,6 +2437,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-oxide-lab .step { margin-top: var(--space-3); margin-bottom: var(--space-2); font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
 #fig-oxide-lab .fig-key button b { font-weight: 400; color: var(--ink-2); }
 #fig-oxide-lab .act { display: flex; justify-content: center; margin-top: var(--space-3); }
+#fig-oxide-lab .fig-foot > .step, #fig-oxide-lab .fig-foot > .fig-key { flex: 0 0 100%; max-width: none; }
 #fig-oxide-lab .strip { display: grid; gap: 0 var(--space-6); margin: var(--space-3) 0 0; padding: 0; list-style: none; }
 #fig-oxide-lab .strip li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-3); align-items: start; padding-block: var(--space-3); border-top: 1px solid var(--rule); }
 #fig-oxide-lab .strip .sw { width: 64px; height: 30px; }
@@ -2666,6 +2671,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-oxide-brush .ol-tx .t-raw [data-ox="none"] .pt-fill { fill: url(#fig-oxide-brush-x-none-raw); }
 #fig-oxide-brush .ol-tx .t-fired [data-ox="none"] .pt-fill { fill: url(#fig-oxide-brush-x-none-fired); }
 #fig-oxide-brush .ol-step { min-width: 0; }
+#fig-oxide-brush .ol-pair .lab.strong { font-size: calc(max(var(--text-ui), 0.75vw) * var(--k, 1)); }
 #fire .s.inf { text-decoration: underline dotted var(--turmeric-text); text-underline-offset: 3px; }
 #fire .inf-tag { font: 500 var(--text-caption)/1 var(--font-ui); color: var(--turmeric-text); white-space: nowrap; }
 #pic-sanganer-kiln { max-width: 360px; }
@@ -3913,7 +3919,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <ul class="dnc-key">
 <li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-co-raw" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-co" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>Cobalt oxide</b>: black as painted, deep blue fired</span></li>
 <li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-cu-raw" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-cu" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>Copper oxide</b>: brownish-black as painted, turquoise fired</span></li>
-<li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-body" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-body" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>The white coat</b>, where no oxide is painted: dull white, then white under the glaze</span></li>
+<li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-coat-raw" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-coat" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>The white coat</b>, where no oxide is painted: dull white, then white under the glaze</span></li>
 </ul>
 </div>
 <div class="fig-foot">
