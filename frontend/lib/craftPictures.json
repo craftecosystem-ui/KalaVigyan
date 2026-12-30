@@ -1,4 +1,18 @@
 {
+  "Adilabad-Dokra": {
+    "file": "adilabad-dokra.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Two hands hold a small figure that drips with wet clay, a step in dhokra casting",
+    "note": "Dhokra casting in Odisha, not in Adilabad.",
+    "author": "Government of Odisha",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Dhokra_cast_being_made_by_a_Dharua_tribal_woman.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Ahmedabad-Sodagari-Block-Print": {
     "file": "ahmedabad-sodagari-block-print.jpg",
     "width": 812,
@@ -13,6 +27,20 @@
     "changes": "resized",
     "focus": null,
     "objectNumber": "IS.45-1960"
+  },
+  "Alleppey-Coir": {
+    "file": "alleppey-coir.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Heaps of loose coconut fibre in front of a coir workshop with a tiled roof in Kerala",
+    "note": "Coir work in Kerala. The source does not say that it is at Alappuzha.",
+    "author": "Fotokannan",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Coir_industry_scene_in_Kerala4.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Andhra-Pradesh-Leather-Puppetry": {
     "file": "andhra-pradesh-leather-puppetry.jpg",
@@ -71,6 +99,20 @@
     "changes": "resized",
     "focus": "50% 40%"
   },
+  "Ari-Work": {
+    "file": "ari-work.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Close view of a cashmere shawl with red and pink flowers filled in rows of fine chain stitch",
+    "note": null,
+    "author": "Kritzolina",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Embroidery_on_a_cashmere_shawl_09.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Art-Metalware": {
     "file": "art-metalware.jpg",
     "width": 960,
@@ -85,6 +127,34 @@
     "changes": "resized",
     "focus": "50% 62%",
     "objectNumber": "151&A-1852"
+  },
+  "Arumbavur-Wood-Carvings": {
+    "file": "arumbavur-wood-carvings.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Unfinished carved wooden figures of gods stacked in a workshop in Tamil Nadu",
+    "note": "Wood carving from Tamil Nadu. The source does not say that it was made at Arumbavur.",
+    "author": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_wood_work_13.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Arunachal-Pradesh-Monpa-Handmade-Paper": {
+    "file": "arunachal-pradesh-monpa-handmade-paper.jpg",
+    "width": 643,
+    "height": 671,
+    "alt": "A paper maker at Tawang sets out framed screens of wet handmade paper to dry in the sun",
+    "note": null,
+    "author": "M. A. Rather and others",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "pageUrl": "https://www.frontiersin.org/articles/10.3389/fpls.2022.831589/full",
+    "site": "Frontiers in Plant Science",
+    "changes": "cropped and resized",
+    "focus": "50% 30%"
   },
   "Assam-Asharikandi-Terracotta-Craft": {
     "file": "assam-asharikandi-terracotta-craft.jpg",
@@ -183,6 +253,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 86%"
+  },
+  "Banaras-Wood-Carving": {
+    "file": "banaras-wood-carving.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "A carved wooden door panel with leaves around an oval at the Faculty of Arts of Banaras Hindu University",
+    "note": null,
+    "author": "AKS.9955",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_Arts,_BHU_(wood_carving_on_door).JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Banaras-Zardozi": {
     "file": "banaras-zardozi.jpg",
@@ -311,6 +395,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_(boar_spirit_deity)_LACMA_M.2005.49a-b_(1_of_3).jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
+    "focus": null
+  },
+  "Bikaner-Usta-Kala-Craft": {
+    "file": "bikaner-usta-kala-craft.jpg",
+    "width": 714,
+    "height": 1280,
+    "alt": "A double door from the Anup Mahal in Bikaner covered with raised and gilded ornament, shown at Delhi in 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n368/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
     "focus": null
   },
   "Bishnupur-Terracotta-Craft": {
@@ -594,6 +692,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Crewel": {
+    "file": "crewel.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Close view of a woollen shawl from Kashmir with large flowers worked in coloured wool",
+    "note": null,
+    "author": "Kritzolina",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Embroidery_on_a_wollen_shawl_from_Kashmir_02.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Cut-Glass-Work": {
     "file": "cut-glass-work.jpg",
     "width": 960,
@@ -636,6 +748,20 @@
     "changes": null,
     "focus": null
   },
+  "Dashavatar-Cards": {
+    "file": "dashavatar-cards.jpg",
+    "width": 670,
+    "height": 599,
+    "alt": "Eleven round painted playing cards of the Dashavatar ganjapa, each with a figure in a coloured ring",
+    "note": null,
+    "author": "Vaigupta",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ganjapa.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": null
+  },
   "Etikoppaka-Toys": {
     "file": "etikoppaka-toys.jpg",
     "width": 960,
@@ -664,6 +790,20 @@
     "changes": "resized",
     "focus": "50% 40%",
     "objectNumber": "IS.1097-1883"
+  },
+  "Filigree-Silverware": {
+    "file": "filigree-silverware.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A tarakasi necklace from Odisha, made of fine twisted silver wire",
+    "note": null,
+    "author": "SpeakingArch",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tarakasi_necklace,_Odisha.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": "50% 85%"
   },
   "Firozabad-Glass": {
     "file": "firozabad-glass.jpg",
@@ -722,6 +862,20 @@
     "focus": "50% 48%",
     "objectNumber": "IS.472:60-1993",
     "maker": "Raghupathi Bhat"
+  },
+  "Gesso-Painting": {
+    "file": "gesso-painting.jpg",
+    "width": 960,
+    "height": 952,
+    "alt": "A round table top from Nossam with raised and painted gesso ornament, beside panels and a fan, Delhi exhibition of 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n368/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": null
   },
   "Ghurni-Clay-Doll-Craft": {
     "file": "ghurni-clay-doll-craft.jpg",
@@ -866,6 +1020,20 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Hand-knitted_Himachali_socks,3.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Hyderabad-Lac-Bangles": {
+    "file": "hyderabad-lac-bangles.jpg",
+    "width": 960,
+    "height": 443,
+    "alt": "A bangle maker holds a stick of lac over glowing coals beside a dark stone slab at the Aadi Mahotsav fair",
+    "note": "Lac bangles being made at the Aadi Mahotsav fair. The source does not say that the maker is from Hyderabad.",
+    "author": "Goutam1962",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lac_Bangles_making_at_Aadi_Mahotsav_25.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
@@ -1145,6 +1313,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Kite-Making": {
+    "file": "kite-making.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Paper kites in many colours hung for sale in a street, with stacks of folded kites below",
+    "note": null,
+    "author": "pradeep kumar chatte…",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_kite_seller_say_sales_are_down_this_year._-_panoramio.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Kolhapuri-Chappal": {
     "file": "kolhapuri-chappal.jpg",
     "width": 960,
@@ -1187,6 +1369,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 50%"
+  },
+  "Kota-Pottery-Of-Nilgiri": {
+    "file": "kota-pottery-of-nilgiri.jpg",
+    "width": 960,
+    "height": 1161,
+    "alt": "Kota women of the Nilgiris sit on the ground and shape pots in front of thatched houses, about 1871",
+    "note": null,
+    "author": "J. W. Breeks, An Account of the Primitive Tribes, 1873",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/india.history.resource.117639/page/n182/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": "50% 80%"
   },
   "Krishnanagar-Terracotta": {
     "file": "krishnanagar-terracotta.jpg",
@@ -1274,6 +1470,20 @@
     "focus": null,
     "objectNumber": "IS.171-2007"
   },
+  "Lace": {
+    "file": "lace.jpg",
+    "width": 960,
+    "height": 655,
+    "alt": "Pieces of white lace and network with flowers, scrolls and borders, shown at the Delhi exhibition of 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n574/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": null
+  },
   "Lahauli-Knitted-Socks-Gloves": {
     "file": "lahauli-knitted-socks-gloves.jpg",
     "width": 883,
@@ -1343,6 +1553,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Woman%27s_Wrapped_Garment_(Sari)_LACMA_M.83.105.27_(1_of_21).jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
+    "focus": null
+  },
+  "Lucknow-Clay-Work": {
+    "file": "lucknow-clay-work.jpg",
+    "width": 960,
+    "height": 619,
+    "alt": "Four clay statuettes from Lucknow of thin old people with sticks, modelled with great exactness, about 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n656/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
     "focus": null
   },
   "Lucknow-Zardozi": {
@@ -1614,6 +1838,20 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2018-07-18_kutch_mud_work.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Mural-Painting": {
+    "file": "mural-painting.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": "The painter P. K. Sadanandan at work on a large wall painting in the Kerala style, Kochi, 2016",
+    "note": null,
+    "author": "Fotokannan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pk_sadanandan_in_KM_biennale_2016.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
@@ -1890,6 +2128,34 @@
     "changes": "resized",
     "focus": null
   },
+  "Paper-Machie": {
+    "file": "paper-machie.jpg",
+    "width": 916,
+    "height": 1280,
+    "alt": "Kashmir papier-mache: a tray, a plate, a vase, a ewer and a dish with fine flower patterns, shown at Delhi in 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n288/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": "50% 70%"
+  },
+  "Pashmina-Wool-Of-Ladakh": {
+    "file": "pashmina-wool-of-ladakh.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "Pale pashmina wool in a combing machine at a wool plant in Leh, Ladakh",
+    "note": null,
+    "author": "Yann Forget",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Processing_of_pashmina_wool,_Leh,_5.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Pattamadai-Pai-Pattamadai-Mat": {
     "file": "pattamadai-pai-pattamadai-mat.jpg",
     "width": 960,
@@ -1988,6 +2254,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Bansuri_set_of_different_scales.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
+    "focus": null
+  },
+  "Pinjra-Kari": {
+    "file": "pinjra-kari.jpg",
+    "width": 960,
+    "height": 631,
+    "alt": "Folding screens, small tables and a wall bracket of lattice work, called pinjra, shown at Delhi in 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n276/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
     "focus": null
   },
   "Pipli-Applique-Work": {
@@ -2131,6 +2411,20 @@
     "focus": null,
     "objectNumber": "01146:1, 2/(IS)",
     "maker": "Bhowanis Hanker Hariuvlubb"
+  },
+  "Saharanpur-Wood-Craft": {
+    "file": "saharanpur-wood-craft.jpg",
+    "width": 943,
+    "height": 1280,
+    "alt": "An old carved wooden door at Saharanpur under a scalloped arch, with rich borders of leaves, about 1903",
+    "note": null,
+    "author": "J. L. Maffey, A Monograph on Wood Carving, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/monographonwoodc00maffrich/page/n54/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": "50% 12%"
   },
   "Sandur-Lambani-Embroidery": {
     "file": "sandur-lambani-embroidery.jpg",
@@ -2420,6 +2714,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Tapestry": {
+    "file": "tapestry.jpg",
+    "width": 960,
+    "height": 431,
+    "alt": "A long Kashmir shawl of about 1885, woven in twill tapestry with small figures and animals",
+    "note": null,
+    "author": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "pageUrl": "https://clevelandart.org/art/2006.200",
+    "site": "clevelandart.org",
+    "changes": "resized",
+    "focus": null
+  },
   "Tarkashi": {
     "file": "tarkashi.jpg",
     "width": 960,
@@ -2593,6 +2901,20 @@
     "focus": null,
     "objectNumber": "02808(IS)"
   },
+  "Tribal-Jewellery": {
+    "file": "tribal-jewellery.jpg",
+    "width": 853,
+    "height": 1280,
+    "alt": "Heavy silver anklets worn by a Bhil woman at Jhabua in Madhya Pradesh",
+    "note": null,
+    "author": "Suyash Dwivedi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bhil_community_women_wearing_traditional_silver_anklets_in_Jhabua,_Madhya_Pradesh,_India_(14).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Udaipur-Koftgari-Metal-Craft": {
     "file": "udaipur-koftgari-metal-craft.jpg",
     "width": 960,
@@ -2650,6 +2972,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Water-Hyacinth-Craft": {
+    "file": "water-hyacinth-craft.jpg",
+    "width": 812,
+    "height": 1084,
+    "alt": "Bags, baskets and boxes plaited from dried water hyacinth stems on a stall in Assam",
+    "note": null,
+    "author": "AjayDas",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Products_of_Pani_Meteka_craft_01.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Willow-Cricket-Bat": {
     "file": "willow-cricket-bat.jpg",
     "width": 724,
@@ -2678,6 +3014,20 @@
     "changes": "resized",
     "focus": "50% 60%",
     "objectNumber": "IM.51-1934"
+  },
+  "Wood-Turning-Lacquerware": {
+    "file": "wood-turning-lacquerware.jpg",
+    "width": 960,
+    "height": 622,
+    "alt": "Turned bed legs, plates, boxes and bottles with patterns in lac, shown at the Delhi exhibition of 1903",
+    "note": null,
+    "author": "George Watt, Indian Art at Delhi, 1903",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n352/mode/1up",
+    "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": null
   },
   "Wooden-Block-Making": {
     "file": "wooden-block-making.jpg",
@@ -2735,6 +3085,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Wrought_iron_craft_from_Barga-Dindori_by_Agariya_tribe_of_Madhya_Pradesh._IMG_8565_02.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
+    "focus": null
+  },
+  "Zalakdozi": {
+    "file": "zalakdozi.jpg",
+    "width": 900,
+    "height": 897,
+    "alt": "A square shawl from Kashmir, about 1850 to 1870, embroidered all over in chain stitch with silk, silver and wool",
+    "note": null,
+    "author": "The Cleveland Museum of Art",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "pageUrl": "https://clevelandart.org/art/1940.600",
+    "site": "clevelandart.org",
+    "changes": "compressed",
     "focus": null
   },
   "Zari-Zardozi": {
