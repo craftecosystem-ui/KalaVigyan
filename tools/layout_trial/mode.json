@@ -1,5 +1,9 @@
 {
   "pages": ["ajrakh", "bidriware"],
-  "widths": [360, 1440, 1920],
+  "widths": [360, 834, 1200, 1920],
+  "states": [
+    { "name": "dark", "scheme": "dark", "set": { "kv-theme": "dark" } },
+    { "name": "large", "scheme": "light", "set": { "kv-text": "true", "kv-contrast": "true", "kv-motion": "true" } }
+  ],
   "whole": true
 }

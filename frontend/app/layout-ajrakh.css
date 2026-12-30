@@ -232,7 +232,8 @@
     }
 
     .bx .lc .lc-src {
-      padding-inline: calc(var(--part) / 2);
+      margin-block: 12px 28px;
+      padding-inline: 28px;
     }
 
     .bx .lc .lc-steps.lc-steps {
@@ -249,7 +250,7 @@
     .bx .lc .lc-sh.lc-sh {
       grid-template-columns: auto minmax(0, 1fr);
       align-items: baseline;
-      column-gap: 14px;
+      gap: 14px;
     }
 
     .bx .lc .lc-tile.lc-tile {
