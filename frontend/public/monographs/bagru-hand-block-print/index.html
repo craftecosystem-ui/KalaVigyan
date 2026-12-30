@@ -2277,7 +2277,9 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-ground-words h4 { margin-top: 6px; }
 @media (min-width: 640px) { #fig-cream-or-white .cw-p { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); align-items: start; } #fig-cream-or-white ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { #fig-ground-words .gw { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); align-items: start; } }
-#fig-from-above .ab-n { margin-top: var(--space-6); }
+#fig-from-above .ab { display: grid; gap: var(--space-6); }
+#fig-from-above .ab-n { display: grid; gap: var(--space-5); align-content: center; }
+@media (min-width: 768px) { #fig-from-above .ab { grid-template-columns: 1fr 1fr; } }
 #place #fig-from-above .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
 #place #fig-from-above .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
 #place h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
@@ -3895,11 +3897,11 @@ a[data-fig-ref] { white-space: nowrap; }
 <p class="chart-dek">A town of close-set houses among fields, with a block of big roofs grown up beside it.</p>
 </figcaption>
 <div class="fig-body">
-<div class="ab"><figure class="plate" id="pic-bagru-from-above">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg" srcset="/monographs/bagru-hand-block-print/img/bagru-from-above-360.jpg 360w, /monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg 1000w" sizes="(min-width: 1200px) 990px, 100vw" width="1000" height="700" alt="Seen from far above: orange-brown and green fields all round, a pale grey patch of close-set houses left of the middle, and a darker block of large roofs to its right." loading="lazy" decoding="async"></div>
+<div class="ab"><div><figure class="plate" id="pic-bagru-from-above">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg" srcset="/monographs/bagru-hand-block-print/img/bagru-from-above-360.jpg 360w, /monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg 1000w" sizes="(min-width: 768px) 480px, 100vw" width="1000" height="700" alt="Seen from far above: orange-brown and green fields all round, a pale grey patch of close-set houses left of the middle, and a darker block of large roofs to its right." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">Bagru and the land round it in 2016, about seven and a half kilometres from side to side. North is up.</p><p class="credit" data-credit="bagru-from-above">Photo: <a href="https://cloudless.eox.at" rel="noopener" target="_blank">EOxCloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, cropped</p></figcaption>
 </figure></div>
-<div class="fig-notes ab-n"><div><h4>What can be seen</h4><p>The houses of the town are the pale grey patch left of the middle. The big roofs to the right of it stand in straight blocks. Fields lie on every side.</p></div><div><h4>What cannot</h4><p>We could not make out the Sanjaria. The picture is put together from many days of one year, so it shows no season and no single day.</p></div><div><h4>Why water matters</h4><p><span class="s" data-src="37035038">Mud printing was popular, writes Kaur, in all those centres of Rajasthan that had plenty of <span class="nw">water.<button class="kcite" type="button" data-c="f:37035038-da9a-5ad6-a64c-05ae7337ffc4" data-g="g7" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 7" aria-description="Book of Abstracts, National Workshop and Seminar on Vegetable dye and…">7</button></span></span></p></div></div>
+<div class="ab-n"><div><h4>What can be seen</h4><p>The houses of the town are the pale grey patch left of the middle. The big roofs to the right of it stand in straight blocks. Fields lie on every side.</p></div><div><h4>What cannot</h4><p>We could not make out the Sanjaria. The picture is put together from many days of one year, so it shows no season and no single day.</p></div><div><h4>Why water matters</h4><p><span class="s" data-src="37035038">Mud printing was popular, writes Kaur, in all those centres of Rajasthan that had plenty of <span class="nw">water.<button class="kcite" type="button" data-c="f:37035038-da9a-5ad6-a64c-05ae7337ffc4" data-g="g7" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 7" aria-description="Book of Abstracts, National Workshop and Seminar on Vegetable dye and…">7</button></span></span></p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
