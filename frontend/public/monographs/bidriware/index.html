@@ -1772,7 +1772,7 @@ a[data-fig-ref] { white-space: nowrap; }
 .fig-notes a { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .fig-notes a:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
 @media (max-width: 639px) { .kv-btn.sm, .seg button, .fig-table > summary, .fig-key button { min-height: var(--target); } }
-.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: calc(50% - 380px); overflow-x: clip; }
+.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: max(50% - 380px, 200px); overflow-x: clip; }
 .lc-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 .lc-key span { display: inline-flex; align-items: center; gap: 8px; }
 .lc-key i { width: 26px; height: 14px; border: 1px solid var(--ink-2); box-shadow: inset 0 0 0 2px var(--raised); }
@@ -1788,19 +1788,20 @@ a[data-fig-ref] { white-space: nowrap; }
 #opening .lc-key i { border-color: var(--dye-bidri-silver); box-shadow: inset 0 0 0 2px var(--dye-bidri-black); }
 #opening .plate .ph { border-radius: 0; border-block-start: 2px solid var(--dye-bidri-silver); }
 #opening .kv-mast-grid > .plate > :not(.ph) { margin-inline: var(--gutter) var(--gutter-r); }
+#opening .plate > figcaption > * { max-width: 34rem; }
 #opening .kv-mast-lede { margin: 32px var(--gutter-r) 0 var(--gutter); }
 @media (min-width: 1024px) {
   #opening .kv-mast-grid { --edge: max(48px, calc((var(--page) - var(--content-max)) / 2)); grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr auto auto 1fr; }
-  #opening .kv-mast-grid::before { content: ""; grid-area: 1 / 1 / 4 / 2; align-self: stretch; background: var(--dye-bidri-black); }
+  #opening .kv-mast-grid::before { content: ""; grid-area: 1 / 1 / 4 / 3; align-self: stretch; background: var(--dye-bidri-black); }
   #opening .kv-mast-lede, #opening .plate { display: contents; }
   #opening .mast-label { grid-area: 1 / 1; padding: 40px 48px 0 var(--edge); }
   #opening .kv-mast-lede > :is(.t-lede, .kv-actions) { --ink-1: var(--photo-ink-1); --indigo: var(--photo-ink-1); --rule-strong: var(--photo-quiet-edge); --raised: var(--dye-bidri-black); color: var(--photo-ink-1); }
   #opening .kv-mast-lede > .t-lede { grid-area: 2 / 1; align-self: end; margin: 32px 48px 0 var(--edge); }
-  #opening .kv-mast-lede > .kv-actions { grid-area: 3 / 1; margin: 24px 48px 40px var(--edge); }
+  #opening .kv-mast-lede > .kv-actions { grid-area: 3 / 1; margin: 22px 48px 32px var(--edge); }
   #opening .plate .ph { grid-area: 1 / 2 / 4 / 3; align-self: start; border-block-start: 0; border-inline-start: 2px solid var(--dye-bidri-silver); }
   #opening .kv-mast-lede > .mast-parts { grid-area: 4 / 1 / 6 / 2; margin: 40px 48px 0 var(--edge); }
   #opening .kv-mast-grid > .plate > .mast-dip { grid-area: 4 / 2; margin: 40px var(--edge) 0 40px; }
-  #opening .kv-mast-grid > .plate > figcaption { grid-area: 5 / 2; align-self: start; margin: 20px var(--edge) 0 40px; }
+  #opening .kv-mast-grid > .plate > figcaption:not(.ph) { grid-area: 5 / 2; align-self: start; margin: 20px var(--edge) 0 40px; }
 }
 @media (min-width: 1200px) {
   .kv-ch .spread > .rail .numeral { font-size: calc(2 * var(--text-title)); margin-block-start: -0.06em; }
@@ -1983,8 +1984,9 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-pandan .pn { margin-inline: var(--bleed); gap: 0; align-items: start; grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr); }
 #fig-pandan .pn .ph { border-radius: 0; }
 #fig-pandan .pn-b { gap: 0; }
+#fig-pandan .pn-b figcaption { padding-block-end: 16px; }
 #fig-pandan .pn figcaption, #fig-pandan .pn .kv-pick { padding-inline: 28px; }
-#fig-pandan .pn-a figcaption, #fig-pandan .pn-a .kv-pick { margin-inline-start: calc(var(--page) / 2 - 380px); padding-inline: 0; }
+#fig-pandan .pn-a figcaption, #fig-pandan .pn-a .kv-pick { margin-inline-start: max(var(--page) / 2 - 380px, 248px); padding-inline: 0; }
 }
 #inlay .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 #inlay .kv-pick button { min-height: var(--target); }
@@ -3558,10 +3560,10 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 <div class="kv-pick" role="toolbar" aria-label="Light one material" hidden><button class="kv-btn sm" type="button" data-c="all" aria-pressed="true">As it is</button><button class="kv-btn sm" type="button" data-c="silver" aria-pressed="false">The silver</button><button class="kv-btn sm" type="button" data-c="black" aria-pressed="false">The black</button></div><figcaption><p class="cap">A pandan, or betel box: eight sides, a domed lid, silver in zigzags.</p><p class="credit" data-credit="pandan-chevrons-cleveland">Photo: <a href="https://clevelandart.org/art/2020.206" rel="noopener" target="_blank">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Cleveland Museum of Art Open Access, cropped to the subject; resized</p></figcaption>
 </figure></div>
 <div class="pn-b"><figure class="plate " id="pic-pandan-base-cleveland">
-<div class="ph"><img src="/monographs/bidriware/img/pandan-base-cleveland-960.jpg" srcset="/monographs/bidriware/img/pandan-base-cleveland-500.jpg 500w, /monographs/bidriware/img/pandan-base-cleveland-960.jpg 960w" sizes="(min-width: 1200px) 320px, 50vw" width="960" height="694" alt="The base of the box without its lid. Its inside is rough and dark brown; its outside carries the silver zigzags." loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/monographs/bidriware/img/pandan-base-cleveland-960.jpg" srcset="/monographs/bidriware/img/pandan-base-cleveland-500.jpg 500w, /monographs/bidriware/img/pandan-base-cleveland-960.jpg 960w" sizes="(min-width: 1200px) 30vw, 50vw" width="960" height="694" alt="The base of the box without its lid. Its inside is rough and dark brown; its outside carries the silver zigzags." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">Lid off: the dark, plain metal of the body.</p><p class="credit" data-credit="pandan-base-cleveland">Photo: <a href="https://clevelandart.org/art/2020.206.a" rel="noopener" target="_blank">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Cleveland Museum of Art Open Access, cropped to the subject; resized</p></figcaption>
 </figure><figure class="plate " id="pic-pandan-lid-cleveland">
-<div class="ph"><img src="/monographs/bidriware/img/pandan-lid-cleveland-960.jpg" srcset="/monographs/bidriware/img/pandan-lid-cleveland-500.jpg 500w, /monographs/bidriware/img/pandan-lid-cleveland-960.jpg 960w" sizes="(min-width: 1200px) 320px, 50vw" width="960" height="928" alt="The lid seen from above: an eight-pointed star of silver zigzags round a small leafed centre." loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/monographs/bidriware/img/pandan-lid-cleveland-960.jpg" srcset="/monographs/bidriware/img/pandan-lid-cleveland-500.jpg 500w, /monographs/bidriware/img/pandan-lid-cleveland-960.jpg 960w" sizes="(min-width: 1200px) 30vw, 50vw" width="960" height="928" alt="The lid seen from above: an eight-pointed star of silver zigzags round a small leafed centre." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The lid from above: the zigzags close into a star.</p><p class="credit" data-credit="pandan-lid-cleveland">Photo: <a href="https://clevelandart.org/art/2020.206.b" rel="noopener" target="_blank">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Cleveland Museum of Art Open Access, cropped to the subject; resized</p></figcaption>
 </figure></div></div>
 <div class="fig-notes"><div class="keep"><h4>Where the black comes from</h4><p><span class="s" data-src="e275a3c4">One paper puts the deep matt finish down to three steps together: the alloy, the engraving and an oxidising <span class="nw">bath.<button class="kcite" type="button" data-c="f:e275a3c4-f612-5b6f-b1f1-1a5b9fac7e57" data-g="g10" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 10" aria-description="Bidri crafts and its enduring impact on Indian culture">10</button></span></span></p></div><div class="keep"><h4>What the eye gets</h4><p><span class="s" data-src="c96ffd62">Matt black against bright silver: its beauty is in that contrast, the GI application <span class="nw">says.<button class="kcite" type="button" data-c="f:c96ffd62-cf88-505f-8056-e4620dd021a0" data-g="g2 g6" aria-haspopup="dialog" aria-expanded="false" aria-label="Sources 2, 6" aria-description="GI application for Bidriware: Form GI-1, statement of case; The technical examination of Bidri ware">2,6</button></span></span></p></div><div class="keep"><h4>Its name</h4><p><span class="s" data-src="e6f4f7db">Bidri is called after the city of Bidar, where the technique is thought to have <span class="nw">begun.<button class="kcite" type="button" data-c="f:e6f4f7db-624a-51a7-b961-6b508b0d2f1c" data-g="g2 g3 g4" aria-haspopup="dialog" aria-expanded="false" aria-label="Sources 2, 3, 4" aria-description="GI application for Bidriware: Form GI-1, statement of case; Huqqa base, Bidar, about 1850, 136-1852; Census of India 1961, Selected Crafts of Andhra Pradesh (surveyed 1966…">2,3,4</button></span></span></p></div><div class="keep"><h4>No brass here</h4><p>Only silver shows on this box. Two-metal pieces are in <a class="kv-figref inline" href="#fig-brass" data-fig-ref>Fig. 11</a>.</p></div></div></div>
