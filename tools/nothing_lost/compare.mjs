@@ -32,6 +32,18 @@ export function compareItems(before, after) {
   return { missing, moved, added: [...spare].flatMap(([item, times]) => Array(times).fill(item)) };
 }
 
+export function comparePages(was, is) {
+  const items = compareItems(was.items, is.items);
+  const quotes = new Set(is.quotes);
+  items.missing.push(...was.quotes.filter((quote) => !quotes.has(quote)));
+  return { items, figures: compareFigures(was.figures, is.figures), fallen: compareTallies(was.tallies, is.tallies) };
+}
+
+export function compareTallies(before, after) {
+  const now = new Map(after);
+  return before.filter(([name, counts]) => counts.some((count, at) => (now.get(name)?.[at] ?? 0) < count)).map(([name, counts]) => `${name}: ${counts.join(" and ")} before, ${(now.get(name) ?? []).join(" and ") || "none"} now`);
+}
+
 export function compareFigures(before, after) {
   const left = after.map((figure) => ({ ...figure }));
   const take = (test) => {
@@ -62,6 +74,7 @@ export function compareUses(before, after) {
     else if (one.skipped) return;
     else if (now.skipped) problems.push(`"${one.name}" can no longer be used`);
     else if (one.reached && !now.reached) problems.push(`"${one.name}" is covered`);
+    else if (one.lit.some((count, place) => (now.lit[place] ?? 0) < count)) problems.push(`"${one.name}" lights ${now.lit.join(", ")} sentences, ${one.lit.join(", ")} before`);
     else if (one.words !== now.words || one.marks !== now.marks || one.overlays !== now.overlays) problems.push(`"${one.name}" ends differently: ${firstDifference(one, now)}`);
   });
   return problems;

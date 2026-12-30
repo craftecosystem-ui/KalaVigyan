@@ -3,12 +3,8 @@
   "ajrakh": "/crafts/Kutch-Ajrakh/monograph"
  },
  "widths": [
-  360,
   1200,
-  1440,
-  1536,
-  1920,
-  2560
+  1536
  ],
  "text": true,
  "shots": [
@@ -17,7 +13,7 @@
   "[data-drawing=\"river\"]",
   "[data-drawing=\"cloth\"]"
  ],
- "slices": 60,
+ "slices": 10,
  "presses": [],
  "states": [
   {

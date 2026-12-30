@@ -8,7 +8,8 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
 import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
-import { compareFigures, compareItems, compareSeen, compareUses } from "./compare.mjs";
+import { comparePages, compareSeen, compareUses } from "./compare.mjs";
+import { namesOf } from "./names.mjs";
 import { installEyes, servedItems } from "./page.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -18,6 +19,7 @@ const { values, positionals } = parseArgs({ allowPositionals: true, options: { a
 const local = !values.new;
 const WIDTHS = [360, 1440, 1920];
 const PER_LIST = values.all ? Infinity : 25;
+const NAMES = `void (window.kvNamesOf = ${namesOf})`;
 const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
 
 function mainFolder() {
@@ -45,7 +47,7 @@ function serve(folder, page) {
   return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
 }
 
-async function opened(browser, url, width, ids, still = false) {
+async function opened(browser, url, width, known, still = false) {
   const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
   const page = await context.newPage();
   const errors = [];
@@ -70,8 +72,16 @@ async function opened(browser, url, width, ids, still = false) {
   }
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
   await page.clock.fastForward(6000);
-  await page.evaluate(installEyes, ids);
+  await page.evaluate(NAMES);
+  await page.evaluate(installEyes, known);
   return { context, page, errors };
+}
+
+async function settled(page) {
+  for (let tries = 0; tries < 100 && (await page.locator("main [aria-busy=true]").count()); tries += 1) {
+    await page.waitForTimeout(100);
+    await page.clock.runFor(60);
+  }
 }
 
 async function used(page) {
@@ -85,6 +95,7 @@ async function used(page) {
     if (!one.skipped) {
       await page.clock.fastForward(5000);
       await page.clock.runFor(60);
+      await settled(page);
       Object.assign(one, await page.evaluate((index) => window.kvEyes.after(index), at));
       await page.keyboard.press("Escape");
     }
@@ -116,13 +127,12 @@ async function drawn(browser, url) {
 async function checked(browser, blank, name, before, now) {
   const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
   const [was, is] = [await blank.evaluate(servedItems, oldHtml), await blank.evaluate(servedItems, newHtml)];
-  const items = compareItems(was.items, is.items);
-  const figures = compareFigures(was.figures, is.figures);
-  const report = { name, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, hidden: {}, uses: [], errors: [] };
+  const { items, figures, fallen } = comparePages(was, is);
+  const report = { name, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
   for (const width of WIDTHS) {
     const old = await opened(browser, before, width);
-    const ids = await old.page.evaluate(() => window.kvEyes.ids());
-    const fresh = await opened(browser, now, width, ids);
+    const known = await old.page.evaluate(() => window.kvEyes.known());
+    const fresh = await opened(browser, now, width, known);
     const seen = compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen()));
     report.hidden[width] = seen;
     if (width === 1440) {
@@ -134,10 +144,11 @@ async function checked(browser, blank, name, before, now) {
     await old.context.close();
     await fresh.context.close();
   }
-  const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
+  const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + fallen.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
   console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
   told("missing", items.missing);
   told("out of their order", items.moved);
+  told("tallies fallen", fallen);
   told("figures missing", figures.missing.map((figure) => `${figure.id} ${figure.name}`));
   told("figures changed", figures.changed.map((figure) => `${figure.id} ${figure.name}`));
   for (const [width, seen] of Object.entries(report.hidden)) told(`seen on main, not now, at ${width}`, seen.hidden);
@@ -157,6 +168,7 @@ if (local) {
 
 const browser = await chromium.launch();
 const blank = await browser.newPage();
+await blank.evaluate(NAMES);
 mkdirSync(values.out, { recursive: true });
 let failed = 0;
 for (const [name, before, now] of bases) {
