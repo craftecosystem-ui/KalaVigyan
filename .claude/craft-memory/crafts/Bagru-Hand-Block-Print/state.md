@@ -1,6 +1,6 @@
 # Bagru Hand Block Print (Bagru, Rajasthan): state
 
-**Phase:** RESEARCH (lane B still out), and BUILD of what stands on published facts. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
+**Phase:** RESEARCH (lane B still out; nothing sent or published), and BUILD: every chapter stands on published facts and deepens as more publish. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
 
 ## Blocked on a signed-in connection
 
@@ -25,38 +25,49 @@ Lane A stays with the laptop's first helper, with the shell and this file. Lanes
 - Several works come from one team or one house (seven addresses are Studio Bagru's own). The page names the speaker each time.
 - The Kathju and Kashyap shares for Bagru rest on 17 people: never without that number.
 
-## What can be built now, and what waits
+## The chapters: what stands, and what waits
 
-A chapter cites published facts only. Drafted facts do not count until KalaVigyan publishes them.
+All 18 chapters are on the page, on published facts only. Drafted facts do not count until KalaVigyan publishes them. A chapter is "looked at" when a person or agent has seen the runner's pictures of it, not when the gates pass.
 
-| Chapter | On published facts now | Waits |
+| Chapter | Stands now | Waits |
 |---|---|---|
 | answer | whole | nothing (G03 stays unknown) |
-| cloth | leaf-canopy, motifs, round-skirt, who-wears | old-sari (B: G46); who-wears deepens with G47, motifs with G68 |
+| cloth | old-sari, motifs, round-skirt, who-wears | leaf-canopy (leave for P01); the museum's own record of the sari (B: G46); who-wears deepens with G47, motifs with G68 |
 | table | wrong-colours, red-pot, horseshoes, rekh-guide, block | A's drafts on the strike, blocks and days in the pot |
-| order | all six | hands-off deepens with C (G59), three-orders with C (G55) |
+| order | all six | hands-off and three-orders deepen with C (G59, G55) |
 | mud | all eight | A's drafts deepen three-muds, three-dusts, second-mud, no-fine-line |
 | colour | iron-harda, copper-pot, vat, feed-the-vat, two-greens | metal-mix (A: G11) |
-| ground | ground-words, ground-measured | cream-or-white (A: G01) and harda-tint (A: G02): the chapter's own answer |
+| ground | cream-or-white told without a cause, ground-words | the cause (A: G01), harda-tint (A: G02), ground-measured (five cloths a town, by permission) |
 | place | four-answers, island, two-families, clay-from | under-bagru (B: G31, G33) |
 | water | wet-steps, dry-river, after-the-wash | well-falls (B: G33), effluent (B: G35) |
-| year | mud-year, drying | sky-budget (B: G40) |
+| year | mud-year (the site's own rain data), drying | sky-budget (B: G40) |
 | history | ages-told, dabu-roads, dye-change, market-turns | what-survives (B: G43, G44, G46) |
-| people | men-women, name-chhipa, makers, how-many | one-month (C: G65) |
-| body | reach only | the whole chapter (C: G53, G54, G56) |
+| people | men-women, how-many, makers; the name is in the lede | one-month and the field's own makers (C: G65); counts by household and worker (C) |
+| body | reach | the three figures of findings (C: G53, G54, G56). **The chapter is one figure until then** |
 | market | dye-shares, gi-unused, seventeen | metre (C: G60), five-in-hundred (C: G65, G74) |
-| what-if | whole, by the rules of `fig-working-cloth` | G04 and G08 stay unknown |
-| kin | all four | mud-kin deepens with B (G51) |
-| reading | read-back, words, ask | maker-speaks (C: G65), purple (A: G22; B: G45) |
-| sources | last, when every other chapter stands | all |
+| what-if | whole | G04 and G08 stay unknown |
+| kin | neighbour, mud-kin, same-science | keep-out (no published fact for knots and clamps); mud-kin deepens with B (G51) |
+| reading | read-back on three drawn cloths, purple as a card, ask, words | read-back on real cloths (leave from the makers), maker-speaks (C: G65), purple's two orders (A: G22; B: G45) |
+| sources | differ, twelve questions | fig-pictures: the credit list stands in its place |
 
 ## Done
 
-- Chapters on the page: answer, order, mud. Looked at in the runner's pictures: answer and order (run 52737894001, all hard gates passed; repairs made after it). Mud is in run 52738594914 and has not been looked at yet.
 - Stitch with `--with Dabu-Hand-Block-Printing --with Sanganeri-Hand-Block-Printing`: the page cites facts those two crafts hold.
 - `engine/cloth.js` draws the cloth by region in SVG, not on the storyboard's 96 by 96 canvas: sharper at every size, and complete without script. `fig-three-orders` is told as "the list is a straight line; the work goes round", since only one full order is a held fact.
-- Storyboard: 18 chapters, 80 figures. Research gaps: 76. Pictures: slots with candidates; those used so far are in `img/` with `credits.json`.
-- The empty frame, the stitch and the chapter contract are on this branch (merged from `craft-lane/bgr-shell`).
+- Rain and warmth in `fig-mud-year` are the site's own district data for Jaipur (`/api/map/districts/102`, CHIRPS 3.0 and CHELSA 2.1), credited in `chapters/data-credits.html`. The choice of June to September is ours and the caption says so.
+- The journal puts Isarda four miles from Jaipur; Wikidata's Isarda is some 85 km off. The page says we do not know which place is meant.
+- Pictures needing leave before use: the ten workshop cloths (P01 and others) and the Penn cloth (P16).
+- The empty frame, the stitch and the chapter contract are on this branch (merged from `craft-lane/bgr-shell`). Storyboard: 18 chapters, 80 figures. Research gaps: 76.
+
+### Looked at, in the runner's pictures
+
+| Run | Commit | Hard gates | Seen |
+|---|---|---|---|
+| 52737894001 | 691169ab | passed | answer, order |
+| 52738594914 | 2f42396e | passed | answer, order, mud; repairs made |
+| 52739995461 | f117ebb5 | passed | table, mud repaired, colour; repairs made |
+| 52740969610 | 98620480 | passed | place, water, year, history, people, market, what-if; repairs made |
+| 52742137505 | 1d1c5d73 | see below | all, after repairs; cloth, ground, body, kin, reading, differ for the first time |
 
 ## Why this craft
 
