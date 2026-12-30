@@ -1,7 +1,7 @@
 <section class="kv-ch" id="answer" data-label="The answer" data-rail="Answer" aria-labelledby="answer-h">
 <style>
 .kv-mast:has(+ #answer) { overflow-x: clip; }
-.kv-mast:has(+ #answer) .kv-fig.mast-wheel { margin: 0 calc(50% - 50vw); padding: 0; border: 0; }
+.kv-mast:has(+ #answer) .kv-fig.mast-wheel { box-sizing: border-box; width: 100vw; max-width: none; margin: 0 calc(50% - 50vw); padding: 0; border: 0; }
 .kv-mast:has(+ #answer) .mw-t { margin: 2px 0 8px; font: 600 var(--text-body)/1.3 var(--font-ui); }
 .kv-mast:has(+ #answer) .mw-stage { position: relative; overflow: hidden; height: min(150vw, 74vh); min-height: 400px; background: var(--dye-ksc-khadi); }
 .kv-mast:has(+ #answer) .mw-art { position: absolute; left: 0; top: 50%; width: 100%; aspect-ratio: 960 / 1575; transform: translateY(-50%); }
@@ -20,7 +20,7 @@
 .kv-mast:has(+ #answer) .mast-more { flex: 1 1 100%; margin: var(--space-3) 0 0; max-width: 60ch; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); }
 @media (max-width: 1023px) { .kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { order: 1; } .kv-mast:has(+ #answer) .kv-mast-grid > .mast-wheel { order: 0; } .kv-mast:has(+ #answer) .kv-mast-grid > .plate { order: 3; } .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { order: 2; } .kv-mast:has(+ #answer) { padding-top: 0; } }
 @media (min-width: 768px) {
-.kv-mast:has(+ #answer) .mw-stage { height: auto; min-height: 0; aspect-ratio: 1440 / 640; max-height: 74vh; }
+.kv-mast:has(+ #answer) .mw-stage { box-sizing: border-box; width: 100%; max-width: none; height: min(44.45vw, 88vh); min-height: 0; margin-inline: 0; }
 .kv-mast:has(+ #answer) .mw-art { aspect-ratio: 1440 / 700; top: auto; bottom: -3%; transform: none; }
 .kv-mast:has(+ #answer) .mw-bare { background-image: url(/monographs/konark-stone-carving/drawings/wheel-uncut-1440.webp); -webkit-mask-image: conic-gradient(from 270deg at 50% 94%, transparent 0 var(--mw), #000 var(--mw) 180deg, transparent 0); mask-image: conic-gradient(from 270deg at 50% 94%, transparent 0 var(--mw), #000 var(--mw) 180deg, transparent 0); }
 .kv-mast:has(+ #answer) .mw-cap { padding-inline: calc(50vw - 50% + 32px); max-width: none; }
@@ -31,13 +31,14 @@
 .kv-mast:has(+ #answer) .kv-mast-grid > .mast-wheel { grid-column: 1 / -1; grid-row: 1; }
 .kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { grid-column: 1; grid-row: 1; align-self: end; position: relative; z-index: 1; margin-bottom: 24px; }
 .kv-mast:has(+ #answer) .mw-cap { min-height: 170px; padding: 18px 0 0; margin-inline: calc(50vw - min(50vw - 32px, var(--mw-half, 640px))); }
-.kv-mast:has(+ #answer) .mw-cap > * { margin-left: calc(41.67% + 60px); }
+.kv-mast:has(+ #answer) .mw-cap > *, .kv-mast:has(+ #answer) .mw-cap > .credit { margin-left: calc(41.67% + 60px); }
 .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { grid-column: 1; grid-row: 2 / span 2; }
 .kv-mast:has(+ #answer) .kv-mast-grid > .plate { grid-column: 2; grid-row: 2; }
 }
 @media print { .kv-mast:has(+ #answer) .mast-wheel { margin-inline: 0; } .kv-mast:has(+ #answer) .mw-act, .kv-mast:has(+ #answer) .mw-light { display: none; } .kv-mast:has(+ #answer) .mw-stage { max-height: 90mm; } }
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: 4 / 5; }
 .kv-mast:has(+ #answer) .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+@media (min-width: 1024px) { .kv-mast:has(+ #answer) .plate .ph { width: 100%; aspect-ratio: auto; height: min(56vw, 860px); } .kv-mast:has(+ #answer) .plate .ph img { object-fit: contain; object-position: 50% 50%; } }
 @media (min-width: 1024px) {
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: auto; }
 .kv-mast:has(+ #answer) .plate .ph img { height: auto; }
