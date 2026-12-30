@@ -672,6 +672,10 @@ main#kv-main:has(.fig-stage.bleed) {
   margin: 10px 0 0;
 }
 
+.mk-open > .plate {
+  margin-top: 20px;
+}
+
 .mk-ask ul {
   margin: var(--space-4) 0 0;
   padding: 0;
@@ -704,7 +708,7 @@ main#kv-main:has(.fig-stage.bleed) {
   color: var(--indigo);
 }
 
-.mk-more > summary {
+.mk-more summary {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -716,11 +720,11 @@ main#kv-main:has(.fig-stage.bleed) {
   color: var(--indigo);
 }
 
-.mk-more > summary::-webkit-details-marker {
+.mk-more summary::-webkit-details-marker {
   display: none;
 }
 
-.mk-more > summary::before {
+.mk-more summary::before {
   content: "+";
   flex: none;
   width: 1em;
@@ -728,11 +732,11 @@ main#kv-main:has(.fig-stage.bleed) {
   font: 400 1.25em / 1 var(--font-ui);
 }
 
-.mk-more[open] > summary::before {
+.mk-more details[open] > summary::before {
   content: "−";
 }
 
-.mk-more > summary:hover {
+.mk-more summary:hover {
   color: var(--indigo-hover);
 }
 
@@ -798,6 +802,17 @@ main#kv-main:has(.fig-stage.bleed) {
     font: 500 var(--text-caption) / 1.5 var(--font-ui);
     color: var(--ink-3);
   }
+
+  .mk-cmp td:has(> .mk-num) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: var(--space-4);
+  }
+
+  .mk-cmp td > .mk-bar {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 768px) {
@@ -831,6 +846,19 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 }
 
+@media (min-width: 768px) {
+  .mk-place {
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+  }
+
+  .kv-wide .kv-fig.kv-made .fig-foot > :is(.src-line, .mk-data) {
+    max-width: none;
+    columns: 3 18rem;
+    column-gap: var(--space-6);
+  }
+}
+
 @media (min-width: 1200px) {
   .mk-climate:has(> :nth-child(4)) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -839,7 +867,7 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media print {
-  .mk-more::details-content,
+  .mk-more details::details-content,
   .mk-quiz details::details-content {
     display: block;
     height: auto;
