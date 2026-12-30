@@ -63,7 +63,8 @@
     + '.kvm-key{min-height:44px;min-width:44px;margin:0 0 0 -1px;padding:4px 12px;border:1px solid var(--rule-strong);background:var(--raised);color:var(--ink-1);font:600 var(--text-label)/1.25 var(--font-ui);cursor:pointer;text-align:center}'
     + '.kvm-key:hover{background:var(--indigo-wash)}.kvm-key:focus-visible{outline:3px solid var(--indigo);outline-offset:2px;position:relative;z-index:1}.kvm-key[aria-pressed="true"]{background:var(--indigo-wash);box-shadow:inset 0 0 0 2px var(--indigo)}'
     + '.kvm-key.is-main{margin:0;border-color:var(--indigo);background:var(--indigo);color:var(--ground)}.kvm-key.is-main[aria-pressed="true"]{background:var(--indigo-wash);color:var(--ink-1)}.kvm-key[disabled]{opacity:.45;cursor:default}'
-    + '.kvm-said{margin:6px 0 0!important;max-width:none!important;font:400 var(--text-label)/1.45 var(--font-ui)!important;color:var(--ink-2)!important}.kvm-hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'
+    + '.kvm-said{margin:6px 0 0!important;max-width:none!important;font:400 var(--text-label)/1.45 var(--font-ui)!important;color:var(--ink-2)!important}.kvm-more{display:inline}.kvm-more summary{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;margin:-14px 0;list-style:none;cursor:pointer;font:italic 600 var(--text-body-sm)/1 var(--font-reading);color:var(--indigo)}.kvm-more summary::before{content:"";position:absolute;width:20px;height:20px;border:1.5px solid var(--indigo);border-radius:50%}.kvm-more summary::-webkit-details-marker{display:none}.kvm-more summary:focus-visible{outline:3px solid var(--indigo);outline-offset:-6px}.kvm-more p{margin:4px 0 0!important;max-width:60ch!important;font:inherit!important;color:inherit!important}.kvm-hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'
+    + '@media (max-width:639px){.kvm-bar{gap:8px}.kvm-set.is-steps{flex-wrap:nowrap;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:3px}.kvm-set.is-steps .kvm-key{flex:none}}'
     + '@media print{.kvm-bar,.kvm-said{display:none}}';
   function dressed() {
     if (document.getElementById('kvm-style')) return;
@@ -198,33 +199,55 @@
       while (names.firstChild) names.removeChild(names.firstChild);
       if (!out) return;
       names.style.display = '';
-      var size = 13 * (parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1) * k, taken = spots.map(function (spot) { return [spot[0] - 9 * k, spot[1] - 9 * k, spot[0] + 9 * k, spot[1] + 9 * k]; });
-      function free(box) { return box[0] > now[0] + 4 * k && box[2] < now[0] + now[2] - 4 * k && box[1] > now[1] + 4 * k && box[3] < now[1] + now[3] - 4 * k && taken.every(function (other) { return box[2] < other[0] || box[0] > other[2] || box[3] < other[1] || box[1] > other[3]; }); }
-      function put(text, kind, spots, room) {
-        var el = make('text', { 'class': kind, 'font-size': size, 'stroke-width': 3.4 * k }, names);
-        el.textContent = text;
-        var w = el.getComputedTextLength(), pad = 3 * k;
-        if (room && w > room) { names.removeChild(el); return; }
-        for (var i = 0; i < spots.length; i += 1) {
-          var side = spots[i][2] || 0, cx = spots[i][0] + side * w / 2, cy = spots[i][1], box = [cx - w / 2 - pad, cy - size * 0.62, cx + w / 2 + pad, cy + size * 0.62];
-          if (free(box)) { el.setAttribute('x', cx); el.setAttribute('y', cy + size * 0.34); taken.push(box); return; }
-        }
-        names.removeChild(el);
+      var em = (parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1) * k, framed = frame.style.display !== 'none';
+      var taken = spots.map(function (spot) { return [spot[0] - 9 * k, spot[1] - 9 * k, spot[0] + 9 * k, spot[1] + 9 * k]; });
+      if (framed) {
+        var l = home[0], t = home[1], r = l + home[2], b = t + home[3];
+        taken.push([l - k, t, l + k, b], [r - k, t, r + k, b], [l, t - k, r, t + k], [l, b - k, r, b + k]);
       }
-      var half = home[2] / 2, gap = Math.max(GAP * k + 4 * k, 0), framed = frame.style.display !== 'none';
+      function inside(box) { return box[0] > now[0] + 3 * k && box[2] < now[0] + now[2] - 3 * k && box[1] > now[1] + 3 * k && box[3] < now[1] + now[3] - 3 * k; }
+      function clear(box) { return taken.every(function (other) { return box[2] < other[0] || box[0] > other[2] || box[3] < other[1] || box[1] > other[3]; }); }
+      function written(text, kind, size) {
+        var el = make('text', { 'class': kind, 'font-size': size, 'stroke-width': 3.2 * k }, names), wide = 0;
+        var rows = text.split('\n').map(function (row) { var line = make('tspan', {}, el); line.textContent = row; wide = Math.max(wide, line.getComputedTextLength()); return line; });
+        return { el: el, rows: rows, w: wide, h: rows.length * size * 1.12, size: size };
+      }
+      function put(text, kind, spots, room, must) {
+        var broken = text.lastIndexOf(' ') < 0 ? null : text.replace(/^(.{4,}?) (?=\S)(?!and )/, '$1\n'), size = (kind === 'is-place' ? 13 : kind ? 12.5 : 11.5) * em, first = null;
+        var forms = broken && broken !== text ? [text, broken] : [text];
+        for (var f = 0; f < forms.length; f += 1) {
+          var set = written(forms[f], kind, size), pad = 2 * k;
+          if (!room || set.w <= room * (f ? 1.9 : 1.15)) for (var i = 0; i < spots.length; i += 1) {
+            var cx = spots[i][0] + (spots[i][2] || 0) * set.w / 2, cy = spots[i][1], box = [cx - set.w / 2 - pad, cy - set.h / 2 - pad, cx + set.w / 2 + pad, cy + set.h / 2 + pad];
+            if (inside(box) && !first) first = [forms[f], cx, cy, box];
+            if (inside(box) && clear(box)) { stand(set, cx, cy, box); return; }
+          }
+          names.removeChild(set.el);
+        }
+        if (must && first) stand(written(first[0], kind, size), first[1], first[2], first[3]);
+      }
+      function stand(set, cx, cy, box) {
+        set.rows.forEach(function (line, at) { line.setAttribute('x', cx); line.setAttribute('y', cy - set.h / 2 + set.size * (0.9 + at * 1.12)); });
+        taken.push(box);
+      }
+      var gap = 14 * k, half = home[2] / 2 + 6 * k;
       places.forEach(function (one, index) {
-      var spot = spots[index], side = framed ? half + 6 * k : gap, mid = framed ? [home[0] + half, home[1] + home[3] / 2] : spot, tall = framed ? home[3] / 2 + 12 * k : 20 * k;
-      if (places.length > 1) { put(one.name, 'is-place', [[spot[0] + gap, spot[1], 1], [spot[0] - gap, spot[1], -1], [spot[0], spot[1] + 20 * k], [spot[0], spot[1] - 20 * k]]); return; }
-      put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', [[mid[0] + side, spot[1], 1], [mid[0] - side, spot[1], -1], [mid[0], mid[1] + tall], [mid[0], mid[1] - tall], [spot[0] + gap, spot[1], 1], [spot[0], spot[1] + 20 * k]]);
+        var spot = spots[index], mid = home[0] + home[2] / 2, near = [[spot[0] + gap, spot[1], 1], [spot[0] - gap, spot[1], -1], [spot[0], spot[1] + 20 * k], [spot[0], spot[1] - 20 * k]];
+        if (places.length > 1) { put(one.name, 'is-place', near, 0, index === 0); return; }
+        put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', (framed ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]] : []).concat(near), 0, true);
       });
-      doc.states.slice().sort(function (a, b) { return (within.indexOf(b.name) > -1) - (within.indexOf(a.name) > -1) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
-        var p = at(state.at[0], state.at[1]), a = at(state.box[0], state.box[3]), b = at(state.box[2], state.box[1]), h = (b[1] - a[1]) / 5, w = (b[0] - a[0]) / 6;
-        put(state.name, within.indexOf(state.name) > -1 ? 'is-own' : '', [[p[0], p[1]], [p[0], p[1] - h], [p[0], p[1] + h], [p[0] - w, p[1]], [p[0] + w, p[1]], [p[0], p[1] + 2 * h], [p[0], p[1] - 2 * h]], (b[0] - a[0]) * 0.92);
+      function rank(state) { return within.indexOf(state.name) > -1 ? 3 : /^(Jammu and Kashmir|Ladakh)$/.test(state.name) ? 2 : 0; }
+      doc.states.slice().sort(function (a, b) { return rank(b) - rank(a) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
+        var ours = within.indexOf(state.name) > -1, p = at(state.at[0], state.at[1]), a = at(state.box[0], state.box[3]), b = at(state.box[2], state.box[1]), h = (b[1] - a[1]) / 5, w = (b[0] - a[0]) / 6, mid = (a[1] + b[1]) / 2;
+        var spots = [[p[0], p[1]], [p[0], p[1] - h], [p[0], p[1] + h], [p[0] - w, p[1]], [p[0] + w, p[1]], [p[0], p[1] + 2 * h], [p[0], p[1] - 2 * h], [p[0] - w, p[1] - h], [p[0] + w, p[1] + h], [p[0] - w, p[1] + h], [p[0] + w, p[1] - h]];
+        if (ours) spots.push([a[0] - 4 * k, mid, -1], [b[0] + 4 * k, mid, 1], [(a[0] + b[0]) / 2, b[1] + 10 * k], [(a[0] + b[0]) / 2, a[1] - 10 * k]);
+        put(state.name, ours ? 'is-own' : '', spots, ours ? 0 : rank(state) ? 1e9 : b[0] - a[0], ours);
       });
     }
     function mark(step) {
       here = step;
       keys.forEach(function (key, index) { key.setAttribute('aria-pressed', String(index === step)); });
+      if (step > 0) set.scrollLeft = keys[step].offsetLeft - set.offsetLeft - 40;
       if (o.stepped) o.stepped(step, step < 0 ? null : steps[step]);
     }
     function fly(to, done) {
@@ -261,9 +284,10 @@
     }
 
     var starts = steps.reduce(function (found, step, index) { return step.start ? index : found; }, -1);
-    var bar = document.createElement('div'), set = document.createElement('div'), sizes = document.createElement('div'), hear = document.createElement('p'), said = document.createElement('p');
+    var bar = document.createElement('div'), set = document.createElement('div'), sizes = document.createElement('div'), hear = document.createElement('p'), said = document.createElement('div');
     [bar, hear, said].forEach(function (el) { el.setAttribute('data-drawing', 'map'); });
     bar.className = 'kvm-bar'; set.className = sizes.className = 'kvm-set'; hear.className = 'kvm-hear'; said.className = 'kvm-said';
+    set.classList.add('is-steps');
     set.setAttribute('role', 'group'); set.setAttribute('aria-label', 'From India to the place');
     sizes.setAttribute('role', 'group'); sizes.setAttribute('aria-label', 'Nearer or farther');
     hear.setAttribute('role', 'status');
@@ -281,8 +305,16 @@
     minus.addEventListener('click', function () { took(); fly(near(1 / 0.6)); });
     rest.addEventListener('click', back);
     if (o.sizes !== false) { sizes.appendChild(minus); sizes.appendChild(plus); bar.appendChild(sizes); }
-    bar.appendChild(rest);
-    said.textContent = (window.matchMedia('(pointer: coarse)').matches ? 'Drag the map sideways; two fingers bring it nearer. ' : 'Drag the map. Press it once, and the wheel brings it nearer. ') + doc.credit;
+    if (o.sizes !== false) sizes.parentNode.appendChild(rest);
+    var more = document.createElement('details'), sign = document.createElement('summary'), told = document.createElement('p'), touch = window.matchMedia('(pointer: coarse)').matches;
+    more.className = 'kvm-more';
+    sign.textContent = 'i';
+    sign.setAttribute('aria-label', 'About this map');
+    told.textContent = (touch ? 'One finger moves the map sideways, two fingers bring it nearer and move it every way. ' : 'Press the map once, and the wheel brings it nearer; elsewhere the wheel turns the page. With the keyboard: the arrows, + and −, and 0 for the start. ') + doc.credit;
+    more.appendChild(sign);
+    more.appendChild(told);
+    said.textContent = touch ? 'Drag it, or use two fingers.' : 'Drag it, or press it and turn the wheel.';
+    said.appendChild(more);
     var after = o.after || stage;
     after.parentNode.insertBefore(bar, after.nextSibling);
     bar.parentNode.insertBefore(hear, bar.nextSibling);
