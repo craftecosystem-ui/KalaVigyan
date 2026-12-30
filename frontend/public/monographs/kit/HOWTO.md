@@ -63,7 +63,9 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    order; whatever is seen on main at 360, 1440 and 1920 must still be seen; every control of main is used on
    both pages at 1440 and must be free to press and end the same. It prints what is missing and fails. Every
    push of a monograph runs it on GitHub as "Nothing lost". Give a new figure an `id` of its own: the
-   check knows an added figure by it.
+   check knows an added figure by it. A new cited figure may number figures and sources anew: "Fig. 7" is
+   read as the figure it names and a source's number as the source itself, so a number that names the wrong
+   one fails. "Supports n sentences and m figures" and "lights n sentences" may grow, never shrink.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced:
    edit `tools/wide_pictures/mode.json` on your branch (pages, widths, states, shots) and push; the
    workflow "Wide pictures" returns the pictures and `measured.json`. No page scrolls sideways.
