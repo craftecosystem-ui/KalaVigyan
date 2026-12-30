@@ -68,7 +68,7 @@ export function CollectionShelf({ id, shelf, level = 3, all, names, priority = f
   const wide = href ? widePlates(shelf) : [];
   const more = { href, expandable: expand.length > 0, open, onToggle: () => setOpen((value) => !value), gridId };
   return (
-    <section id={id} aria-label={shelf.name} className="kv-shelf min-w-0 scroll-mt-6" data-testid="collection-shelf" data-big={shelf.big || undefined}>
+    <section id={id} aria-label={shelf.name} className={cn("min-w-0 scroll-mt-6", href && "kv-shelf")} data-testid="collection-shelf" data-big={shelf.big || undefined}>
       <ShelfHead shelf={shelf} level={level} more={more} />
       <div id={gridId} className={cn("kv-shelf-grid", GRID)}>
         <Lead shelf={shelf} names={names} priority={priority} />

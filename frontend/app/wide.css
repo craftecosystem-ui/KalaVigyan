@@ -2,12 +2,12 @@
   --wide: clamp(0px, calc((100vw - 1440px) / 1120), 1px);
   --content-max: calc(1280px + min(746 * var(--wide), 140px + 420 * var(--wide)));
   --margin-rail: calc(240px + 240 * var(--wide));
-  --reading-col: calc(680px + 110 * var(--wide));
+  --reading-col: calc(680px + 20 * var(--wide));
   --text-figcaption: calc(clamp(0.9375rem, calc(0.9167rem + 0.09259vw * var(--text-zoom)), 1rem) + 1 * var(--wide));
   --text-quote: calc(clamp(1rem, calc(0.9792rem + 0.09259vw * var(--text-zoom)), 1.062rem) + 1.5 * var(--wide));
   --text-body-sm: calc(clamp(1rem, calc(0.9792rem + 0.09259vw * var(--text-zoom)), 1.062rem) + 1.5 * var(--wide));
-  --text-body: calc(clamp(1.062rem, calc(1.021rem + 0.1852vw * var(--text-zoom)), 1.188rem) + 3 * var(--wide));
-  --text-lede: calc(clamp(1.25rem, calc(1.188rem + 0.2778vw * var(--text-zoom)), 1.438rem) + 3.5 * var(--wide));
+  --text-body: calc(clamp(1.062rem, calc(1.021rem + 0.1852vw * var(--text-zoom)), 1.188rem) + 4 * var(--wide));
+  --text-lede: calc(clamp(1.25rem, calc(1.188rem + 0.2778vw * var(--text-zoom)), 1.438rem) + 4 * var(--wide));
 }
 
 .kv-shelf-wide {
@@ -28,6 +28,14 @@
       grid-column: -3 / span 2;
     }
 
+    .kv-shelf-grid:not(:has(> .kv-shelf-wide)) > :first-child {
+      grid-column: span 3;
+    }
+
+    .kv-shelf-grid:not(:has(> .kv-shelf-wide)) > .kv-shelf-lead-end:first-child {
+      grid-column: -4 / span 3;
+    }
+
     .kv-shelf-wide[data-wide-step="1"] {
       display: block;
     }
@@ -36,6 +44,14 @@
   @container kv-shelf (min-width: 1760px) {
     .kv-shelf-grid {
       grid-template-columns: repeat(8, minmax(0, 1fr));
+    }
+
+    .kv-shelf-grid:not(:has(> [data-wide-step="2"])) > :first-child {
+      grid-column: span 3;
+    }
+
+    .kv-shelf-grid:not(:has(> [data-wide-step="2"])) > .kv-shelf-lead-end:first-child {
+      grid-column: -4 / span 3;
     }
 
     .kv-shelf-wide[data-wide-step="2"] {
@@ -63,6 +79,30 @@
 
     .bx .plate-row.lone {
       grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      align-items: center;
+    }
+
+    #materials {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 40px;
+      align-items: start;
+    }
+
+    #materials > * {
+      grid-column: 1 / -1;
+    }
+
+    #materials > .mats {
+      grid-column: 1 / span 2;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #materials > .mat-plate {
+      grid-column: 3;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+      margin-top: 28px;
     }
 
     .bx .kv-chelate .chemfig {
@@ -77,16 +117,24 @@
       grid-template-columns: minmax(0, 1fr);
     }
 
-    div:has(> [id^="kv-why-here"].grid) {
+    [data-testid="why-here"] > div:has([id^="kv-why-here"]) {
       grid-template-columns: minmax(0, 13fr) minmax(0, 15fr);
     }
 
-    [id^="kv-why-here"].grid {
+    [data-testid="why-here"] [id^="kv-why-here"] {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    [id^="kv-why-here"].grid > :not(article) {
-      grid-column: 1 / -1;
+    .bx :is(.rp-p, .rs-t, .mk-t, .tl-t, .note-p, .mol-notes p, .reading p, .lc-fin p, .both p, .lab-same p, .lab-res p, .built li, .voice-q2 p) {
+      max-width: 31em;
+    }
+
+    .bx .twin-lede {
+      max-width: 29em;
+    }
+
+    .bx :is(.src-line, .rs-cap, .tl-cap, .op-credit) {
+      max-width: 60em;
     }
   }
 }
