@@ -19,7 +19,7 @@ export function shelfNames(names: readonly NamedCraft[]): ShelfNames {
 export type ShelfAll = { href: string } | { expand: AtlasPlate[] };
 
 const GRID =
-  "grid grid-flow-col auto-cols-[72%] gap-3 overflow-x-auto overscroll-x-contain snap-x snap-mandatory pb-2.5 [scrollbar-width:thin] sm:auto-cols-auto sm:grid-flow-row sm:grid-cols-2 sm:overflow-visible sm:pb-0 md:grid-flow-row-dense md:grid-cols-4 md:gap-3.5 lg:grid-cols-6 lg:gap-4";
+  "relative grid grid-flow-col auto-cols-[72%] gap-3 overflow-x-auto overscroll-x-contain snap-x snap-mandatory pb-2.5 [scrollbar-width:thin] sm:auto-cols-auto sm:grid-flow-row sm:grid-cols-2 sm:overflow-visible sm:pb-0 md:grid-flow-row-dense md:grid-cols-4 md:gap-3.5 lg:grid-cols-6 lg:gap-4";
 
 export function leadPlacement(big: boolean, end: boolean): string {
   if (big) return end ? "sm:col-span-full md:col-[3/span_2] md:row-[1/span_2] lg:col-[5/span_2]" : "sm:col-span-full md:col-span-2 md:row-span-2";

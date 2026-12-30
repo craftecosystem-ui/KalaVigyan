@@ -55,8 +55,8 @@ async function picturesDrawn(page: Page): Promise<void> {
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
 }
 
-async function noSidewaysScroll(page: Page): Promise<void> {
-  expect.soft(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), "sideways scroll").toBeLessThanOrEqual(0);
+async function noSidewaysScroll(page: Page, width: Width): Promise<void> {
+  expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), "the page is wider than the screen").toBeLessThanOrEqual(width.viewport.width);
 }
 
 const whole = (page: Page, name: string) => page.screenshot({ path: test.info().outputPath(`${name}.png`), fullPage: true, animations: "disabled" });
@@ -71,7 +71,7 @@ test("the atlas opens with the handmade monographs only, each with its own pictu
     await expect(page.getByTestId("atlas-collection").getByTestId("photo-card")).toHaveCount(handmade);
     expect(new URL(page.url()).search).toBe("");
     await picturesDrawn(page);
-    await noSidewaysScroll(page);
+    await noSidewaysScroll(page, width);
     await whole(page, `atlas-opens-${width.key}`);
     expect(outside).toEqual([]);
     await page.context().close();
@@ -111,12 +111,13 @@ test("with every class shown each craft can be reached, handmade first, then com
     await expect(shown(page)).toHaveText(`Showing all ${ALL} crafts`);
     expect(await classes(page)).toEqual(["handmade", "compiled", "open"]);
     await picturesDrawn(page);
-    await noSidewaysScroll(page);
+    await noSidewaysScroll(page, width);
     await whole(page, `atlas-all-${width.key}`);
     const folded = page.getByTestId("collection-shelf").locator('button[aria-expanded="false"]');
     while ((await folded.count()) > 0) await folded.first().click();
     const reached = await cards(page).evaluateAll((found) => found.map((one) => one.getAttribute("href")));
     expect(new Set(reached).size).toBe(ALL);
+    await noSidewaysScroll(page, width);
     expect(outside).toEqual([]);
     await page.getByRole("button", { name: "Show handmade monographs only" }).click();
     await expect(shown(page)).toHaveText(`Showing ${handmade} of ${ALL} crafts`);

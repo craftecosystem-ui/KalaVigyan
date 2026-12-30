@@ -1,4 +1,18 @@
 {
+  "Aranmula-Kannadi": {
+    "file": "aranmula-kannadi.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "An Aranmula kannadi, a special type of mirror produced at Aranmula, a village in Kerala",
+    "note": null,
+    "author": "Rajesh Nair from Bangalore, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Aranmula_kannadi.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 40%"
+  },
   "Assam-Bihu-Dhol": {
     "file": "assam-bihu-dhol.jpg",
     "width": 960,
@@ -29,8 +43,8 @@
   },
   "Bagh-Prints-Of-Madhya-Pradesh": {
     "file": "bagh-prints-of-madhya-pradesh.jpg",
-    "width": 960,
-    "height": 1280,
+    "width": 812,
+    "height": 1082,
     "alt": "A Bagh hand block printed silk stole with dark motifs on a light ground",
     "note": null,
     "author": "Mrqd9",
@@ -55,6 +69,20 @@
     "changes": "resized",
     "focus": "50% 40%"
   },
+  "Bastar-Dhokra": {
+    "file": "bastar-dhokra.jpg",
+    "width": 640,
+    "height": 768,
+    "alt": "Hands building the clay core of a tall figure at a workshop in Kondagaon, Bastar, in 2006",
+    "note": null,
+    "author": "Sushilsakhuja",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:AT_WORKSHOP.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": "50% 25%"
+  },
   "Bobbili-Veena": {
     "file": "bobbili-veena.jpg",
     "width": 960,
@@ -68,6 +96,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 60%"
+  },
+  "Cane-Bamboo-Craft": {
+    "file": "cane-bamboo-craft.jpg",
+    "width": 687,
+    "height": 915,
+    "alt": "Cane handicrafts as sold in a market in Manipur",
+    "note": null,
+    "author": "Ishani Nath",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cane_Craft_at_market_in_Manipur.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 45%"
   },
   "Chamba-Rumal": {
     "file": "chamba-rumal.jpg",
@@ -83,6 +125,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Channapatna-Toys-Dolls": {
+    "file": "channapatna-toys-dolls.jpg",
+    "width": 685,
+    "height": 1023,
+    "alt": "Lacquered Channapatna toys and beads in bright, glossy colours",
+    "note": null,
+    "author": "HPNadig",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Channapatna-toys.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 25%"
+  },
   "Dabu-Hand-Block-Printing": {
     "file": "dabu-hand-block-printing.jpg",
     "width": 868,
@@ -97,6 +153,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Firozabad-Glass": {
+    "file": "firozabad-glass.jpg",
+    "width": 570,
+    "height": 685,
+    "alt": "Piles of glass bangles in red, blue, green and violet at Firozabad in 1955",
+    "note": null,
+    "author": "Wim Dussel (collection IISG)",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "pageUrl": "https://www.flickr.com/photos/29780762@N07/4929397431",
+    "site": "Flickr",
+    "changes": "cropped and resized",
+    "focus": "50% 85%"
+  },
   "Ganjapa-Painted-Playing-Cards": {
     "file": "ganjapa-painted-playing-cards.jpg",
     "width": 960,
@@ -110,6 +180,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 50%"
+  },
+  "Ghurni-Clay-Doll-Craft": {
+    "file": "ghurni-clay-doll-craft.jpg",
+    "width": 960,
+    "height": 534,
+    "alt": "Clay models prepared at Ghurni, Krishnanagar: five seated figures of village people, painted and partly dressed in cloth",
+    "note": null,
+    "author": "Aman6496",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Krishnanagar_Clay_Models.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Kaavi-Art": {
     "file": "kaavi-art.jpg",
@@ -181,6 +265,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Krishnanagar-Terracotta": {
+    "file": "krishnanagar-terracotta.jpg",
+    "width": 960,
+    "height": 534,
+    "alt": "Clay models prepared at Ghurni, Krishnanagar: five seated figures of village people, painted and partly dressed in cloth",
+    "note": null,
+    "author": "Aman6496",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Krishnanagar_Clay_Models.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Kundan-Meenakari": {
     "file": "kundan-meenakari.jpg",
     "width": 960,
@@ -223,6 +321,34 @@
     "changes": "resized",
     "focus": null
   },
+  "Machilipatnam-Kalamkari": {
+    "file": "machilipatnam-kalamkari.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A round 18th-century kalamkari table cloth from Machilipatnam, printed with floral designs in red and blue, at the Bapu Museum, Vijayawada",
+    "note": null,
+    "author": "$nowPearl",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalamkari_Table_Cloth.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 48%"
+  },
+  "Madhubani-Paintings": {
+    "file": "madhubani-paintings.jpg",
+    "width": 844,
+    "height": 576,
+    "alt": "Madhubani paintings on the platform wall of Madhubani railway station, Bihar",
+    "note": null,
+    "author": "Sntshkumar750",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Madhubani_paintings_(Madhubani_Railway_Station).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": "0% 50%"
+  },
   "Manipuri-Doll": {
     "file": "manipuri-doll.jpg",
     "width": 822,
@@ -237,6 +363,20 @@
     "changes": "resized",
     "focus": "50% 22%"
   },
+  "Meghalaya-Stone-Carving": {
+    "file": "meghalaya-stone-carving.jpg",
+    "width": 960,
+    "height": 539,
+    "alt": "Standing and table stones among trees at Nartiang, West Jaintia Hills",
+    "note": null,
+    "author": "Sreesarkar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Stone_Memorial_of_U-Maw_Thodur-Briew,_Nartiang,_West_Jaintia_Hills,_Meghalaya,_India.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 50%"
+  },
   "Morchang": {
     "file": "morchang.jpg",
     "width": 960,
@@ -247,6 +387,20 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Morsing2.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Mud-Mirror-Work-Lippon-Painting": {
+    "file": "mud-mirror-work-lippon-painting.jpg",
+    "width": 960,
+    "height": 962,
+    "alt": "A circular Kutch mud work panel set with mirror and coloured glass pieces, photographed at the bhunga that houses the Khavda post office",
+    "note": null,
+    "author": "b sarangi",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:2018-07-18_kutch_mud_work.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
@@ -265,6 +419,20 @@
     "changes": "resized",
     "focus": "50% 60%"
   },
+  "Mysuru-Stone-Carving": {
+    "file": "mysuru-stone-carving.jpg",
+    "width": 784,
+    "height": 1177,
+    "alt": "A carved figure at the Keshava temple, Somanathapura, detailed down to the rings and fingernails",
+    "note": null,
+    "author": "Nagarjun Kandukuru",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:12th_century_carving_exquisite_detail,_right_down_to_her_fingernails_Chennakesava_temple_at_Somanathapura,_Karnataka,_India.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 18%"
+  },
   "Nirmal-Toys-And-Craft": {
     "file": "nirmal-toys-and-craft.jpg",
     "width": 960,
@@ -278,6 +446,34 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "45% 55%"
+  },
+  "Orissa-Pattachitra": {
+    "file": "orissa-pattachitra.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A painter’s hand at work on a pattachitra in Raghurajpur",
+    "note": null,
+    "author": "Sumit Surai",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Raghurajpur_Artist.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Other-Stone-Carving": {
+    "file": "other-stone-carving.jpg",
+    "width": 960,
+    "height": 368,
+    "alt": "White stone figures and blocks outside a carving workshop in Jaipur",
+    "note": null,
+    "author": "Davide Mauro",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Stone_activity_in_Jaipur.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": "70% 50%"
   },
   "Payyannur-Pavithra-Ring": {
     "file": "payyannur-pavithra-ring.jpg",
@@ -419,6 +615,20 @@
     "changes": "resized",
     "focus": "50% 85%"
   },
+  "Stone-Others": {
+    "file": "stone-others.jpg",
+    "width": 960,
+    "height": 539,
+    "alt": "A sila batta grinding stone",
+    "note": null,
+    "author": "Sailesh Patnaik",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sila_batta.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "40% 50%"
+  },
   "Thanjavur-Art-Plate": {
     "file": "thanjavur-art-plate.jpg",
     "width": 960,
@@ -474,6 +684,34 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 70%"
+  },
+  "Tikuli-Painting": {
+    "file": "tikuli-painting.jpg",
+    "width": 960,
+    "height": 600,
+    "alt": "Square tikuli pieces in progress on a work table, beside small tins of paint and brushes.",
+    "note": null,
+    "author": "Kislaykomal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:TIkuli_Art.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Uttarakhand-Ringal-Craft": {
+    "file": "uttarakhand-ringal-craft.jpg",
+    "width": 922,
+    "height": 686,
+    "alt": "A ringal basket being woven by hand in Chamoli district, the loose splits standing up from its base",
+    "note": null,
+    "author": "Drashokk",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ringal_Basket_weaver_in_Chamoli_district_01.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": "60% 50%"
   },
   "Wooden-Mask-Of-Kushmandi": {
     "file": "wooden-mask-of-kushmandi.jpg",
