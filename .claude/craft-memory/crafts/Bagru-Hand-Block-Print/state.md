@@ -73,7 +73,9 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 
 Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes still open, all looked at: blank columns beside `fig-vat` and `fig-working-cloth`; strokes and fills of the drawn cloth that are dark by nature, inside light rims.
 
-**Statements against speakers.** A script compared every sentence that names a speaker with the source it cites; two places gave Raj and Choudhuri's words to the Registry's journal, and one Kaur's. All three were put right.
+**Statements against speakers.** Every sentence that names Kaur, or Raj and Choudhuri, was compared by script with the author and page in its fact's citation; the journal, IANS, Mathur, the Mohantys, Kathju and Global InCH were compared by source. Three sentences were given to the wrong speaker and put right (the eleven motifs, geru as iron oxide, "light coloured"). Sources 1 and 6 on the page are one book held as two records, one per craft, so the number alone does not tell Kaur from Raj and Choudhuri: read the citation's page.
+
+**To edit from here:** the committed files in `chapters/` and `engine/` are the source. The small scripts that first wrote them lived on the laptop only and are not needed.
 
 ## Why this craft
 
