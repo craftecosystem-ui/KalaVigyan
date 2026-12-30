@@ -44,23 +44,32 @@ const UNPROVEN = [
   "Willow-Cricket-Bat",
   "Adilabad-Dokra",
   "Alleppey-Coir",
+  "Amroha-Dholak",
   "Arumbavur-Wood-Carvings",
   "Ayodhya-Khadau",
   "Bakhira-Brassware",
+  "Banaras-Mukhote",
   "Bareilly-Cane-Bamboo-Craft",
   "Bhootakola-Craft",
   "Bodo-Gongona",
   "Bodo-Jotha",
+  "Chhattisgarh-Teer-Kaman-Craft-Bow-Arrow",
   "Hyderabad-Lac-Bangles",
   "Jalesar-Dhatu-Shilp-Metal-Craft",
   "Jodhpur-Bandhej-Craft",
   "Lahauli-Knitted-Socks-Gloves",
+  "Mandar",
+  "Miraj-Sitar",
   "Mudha-Making",
   "Nachiarkoil-Kuthuvilakku-Nachiarkoil-Lamp",
   "Narsapur-Crochet-Lace-Products",
   "Nettle-Fibre",
   "Pilibhit-Bansuri",
-  "Split-Ply-Braiding"
+  "Sambhal-Horn-Craft",
+  "Sanjhi-Art",
+  "Sea-Shell-Craft",
+  "Split-Ply-Braiding",
+  "Temple-Jewellery-Of-Nagercoil"
 ];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
 
@@ -152,8 +161,8 @@ test("every listed picture is a small copy on this site under terms the site may
     expect(picture.alt.length, slug).toBeGreaterThan(20);
     if (picture.licence === USED_BY_PERMISSION) continue;
     expect(picture.licence, slug).toMatch(OPEN_TERMS);
-    expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/|clevelandart\.org\/art\/|archive\.org\/details\/|www\.frontiersin\.org\/articles\/)/);
-    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr|clevelandart\.org|Internet Archive|Frontiers in Plant Science)(, (converted from PNG to JPEG, )?(cropped and )?resized|, compressed)?$/);
+    expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/|clevelandart\.org\/art\/|www\.metmuseum\.org\/art\/collection\/search\/|archive\.org\/details\/|www\.frontiersin\.org\/articles\/)/);
+    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr|clevelandart\.org|metmuseum\.org|Internet Archive|Frontiers in Plant Science)(, (converted from PNG to JPEG, )?(cropped and )?resized|, compressed)?$/);
   }
 });
 
