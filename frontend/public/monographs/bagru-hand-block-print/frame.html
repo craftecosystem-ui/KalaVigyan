@@ -1364,6 +1364,22 @@
 <style id="kv-page-tokens">
 :root {
   --dye-bgr-line: #232326;
+  --dye-bgr-cream: #F0E7D0;
+  --dye-bgr-black: #2C1E1D;
+  --dye-bgr-paste: #C07F58;
+  --dye-bgr-red: #A5301F;
+  --dye-bgr-mud: #8F877B;
+  --dye-bgr-blue-1: #A9C3DA;
+  --dye-bgr-blue-2: #6F95BB;
+  --dye-bgr-blue-3: #4C739F;
+  --dye-bgr-blue-4: #395A85;
+  --dye-bgr-blue-5: #2D4468;
+  --dye-bgr-blue-6: #253045;
+  --dye-bgr-green: #5B6A35;
+  --dye-bgr-yellow: #DDBB4A;
+  --dye-bgr-rim: #F4F2EA;
+  --dye-bgr-wood: #9B6B3E;
+  --dye-bgr-copper: #B4673F;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --dye-bgr-line: #D6D5CE; }
@@ -1784,6 +1800,22 @@ a[data-fig-ref] { white-space: nowrap; }
 </div>
 </section>
 <kv-slot chapter="01-answer"></kv-slot>
+<kv-slot chapter="02-cloth"></kv-slot>
+<kv-slot chapter="03-table"></kv-slot>
+<kv-slot chapter="04-order"></kv-slot>
+<kv-slot chapter="05-mud"></kv-slot>
+<kv-slot chapter="06-colour"></kv-slot>
+<kv-slot chapter="07-ground"></kv-slot>
+<kv-slot chapter="08-place"></kv-slot>
+<kv-slot chapter="09-water"></kv-slot>
+<kv-slot chapter="10-year"></kv-slot>
+<kv-slot chapter="11-history"></kv-slot>
+<kv-slot chapter="12-people"></kv-slot>
+<kv-slot chapter="13-body"></kv-slot>
+<kv-slot chapter="14-market"></kv-slot>
+<kv-slot chapter="15-what-if"></kv-slot>
+<kv-slot chapter="16-kin"></kv-slot>
+<kv-slot chapter="17-reading"></kv-slot>
 <section class="kv-ch" id="sources" data-label="Sources" data-rail="Sources" aria-labelledby="sources-h">
 <div class="kv-wrap kv-sec">
 <div class="spread">
@@ -1794,7 +1826,7 @@ a[data-fig-ref] { white-space: nowrap; }
 <p class="t-lede">First, the places where the sources disagree, each reading in its own words; then every source, numbered as it first appears on this page, the same in every chapter. Press a source to light the sentences it supports.</p>
 </div>
 </div>
-<kv-slot chapter="21-differ"></kv-slot>
+<kv-slot chapter="18-differ"></kv-slot>
 <div class="kv-src-status" role="status" id="kv-src-status"></div>
 <div class="sources kv-sources" id="kv-sources"></div>
 <section class="kv-credits" aria-labelledby="credits-h"><h3 class="cr-sub" id="credits-h">Pictures</h3><ul class="cr-list" id="kv-credit-list"></ul><kv-slot part="data-credits"></kv-slot></section>
@@ -1826,7 +1858,7 @@ a[data-fig-ref] { white-space: nowrap; }
   var motion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
   function reduced() { return motion.matches || root.getAttribute('data-reduced-motion') === 'true'; }
   function all(selector, scope) { return Array.prototype.slice.call((scope || document).querySelectorAll(selector)); }
-  var VENDOR = { d3: '/monographs/kit/vendor/d3-7.9.2.min.js', three: '/monographs/kit/vendor/three-0.187.0.min.js', rough: '/monographs/kit/vendor/rough-4.6.6.min.js', anime: '/monographs/kit/vendor/anime-3.2.2.min.js' };
+  var VENDOR = { d3: '/monographs/kit/vendor/d3-7.9.2.min.js', three: '/monographs/kit/vendor/three-0.187.0.min.js', rough: '/monographs/kit/vendor/rough-4.6.6.min.js', anime: '/monographs/kit/vendor/anime-3.2.2.min.js', cloth: '/monographs/bagru-hand-block-print/engine/cloth.js' };
   var requested = {};
   function load(src) {
     if (!requested[src]) requested[src] = new Promise(function (done, failed) {

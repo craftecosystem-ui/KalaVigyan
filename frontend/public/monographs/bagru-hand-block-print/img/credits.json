@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "pictures": {
+    "printer-at-bagru": {
+      "files": [
+        "printer-at-bagru-500.jpg",
+        "printer-at-bagru-960.jpg"
+      ],
+      "shows": "A woman block printing at a long table in a workshop at Bagru village, Jaipur: a dark border block beside its last strikes, a pale filling between them",
+      "author": "Anildiggiwal",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_doing_Block_Printing_at_Bagru_village,_Jaipur,_India.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    }
+  }
+}
