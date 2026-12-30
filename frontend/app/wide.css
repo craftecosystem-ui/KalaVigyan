@@ -447,4 +447,16 @@
   .kv-wide .kv-two-tongues > :first-child {
     grid-column: 1 / -1;
   }
+
+  .kv-wide .bx-pt .rec-list:has(> :nth-child(7)) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .kv-wide .bx-pt .rec-list:has(> :last-child:is(:nth-child(9), :nth-child(10), :nth-child(13), :nth-child(14), :nth-child(15), :nth-child(19))) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .kv-wide .bx-pt .rec-list:has(> :last-child:is(:nth-child(7), :nth-child(8))) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
