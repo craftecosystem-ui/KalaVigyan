@@ -12,6 +12,7 @@ type Tool = {
   correctionsFor: (list: Correction[], name: string) => Correction[];
   comparePages: (was: unknown, is: unknown) => Loss;
   servedItems: (given: unknown) => { corrected: unknown };
+  installEyes: (given: { corrections?: Correction[]; side?: string }) => void;
   namesOf: (page: Document) => unknown;
 };
 
@@ -92,6 +93,22 @@ test("a correction may name a section, for words that stand in no figure", async
   const was = chapter(MAIN, "Drawn on the vase of the first figure.");
   expect(await losses(browserPage, now, was)).not.toEqual([]);
   expect(await losses(browserPage, now, was, named)).toEqual([]);
+});
+
+test("a corrected paragraph is seen again under its correction, and only in the figure that is named", async ({ page: browserPage }) => {
+  const { installEyes, namesOf, correctedIn } = { ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
+  const named = [{ page: "a-craft", figure: LOOK, was: "The journal makes a piece", now: "The journal says a piece is made", reason: "it describes the work" }];
+  const seen = async (words: string, side: string, figure = LOOK) => {
+    await browserPage.setContent(MAIN.replace(`<figure id="${LOOK}"`, `<figure id="${figure}"`).replace("<h3", `<p>${words} in six stages</p><h3`));
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, { corrections: named, side });
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => { name: string }[] } }).kvEyes.seen().map((one) => one.name).find((name) => name.includes("in six stages")));
+  };
+  const was = await seen(named[0].was, "was");
+  expect(was).toBe("p [corrected: it describes the work] in six stages");
+  expect(await seen(named[0].now, "now")).toBe(was);
+  expect(await seen("The journal sells a piece", "now")).not.toBe(was);
+  expect(await seen(named[0].now, "now", "fig-other")).toBe("p The journal says a piece is made in six stages");
 });
 
 test("a correction names its page, its figure, both texts and its reason", async () => {

@@ -92,7 +92,9 @@ export function installEyes({ known: before, corrections = [], side = "was" } = 
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
-    return `${el.localName}${el.id ? `#${el.id}` : ""} ${flat(named.getAttribute("aria-label") || named.getAttribute("alt") || named.textContent || el.getAttribute("class") || "").slice(0, 90)}`;
+    const said = flat(named.getAttribute("aria-label") || named.getAttribute("alt") || named.textContent || el.getAttribute("class") || "");
+    const corrected = corrections.filter((one) => el.closest(`[id="${one.figure}"]`)).reduce((text, one) => text.replace(one[side], () => `[corrected: ${one.reason}]`), said);
+    return `${el.localName}${el.id ? `#${el.id}` : ""} ${corrected.slice(0, 90)}`;
   };
   const CONTROLS = "button:not(.kcite, .kcite *), summary, select, input:not([type=hidden]), [role=button]:not(.kcite, .kcite *), [role=tab], [role=slider]";
   const listed = (el) => (el.matches(".kv-sources .src[data-g]") ? names.sourceOf(el.getAttribute("data-g")) : undefined);
