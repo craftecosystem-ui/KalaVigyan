@@ -1,0 +1,49 @@
+name: Wide layout trial pictures
+
+on:
+  push:
+    branches: [wide-screens]
+    paths: ["tools/wide_trial/**", "frontend/app/wide.css", ".github/workflows/wide-trial.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wide-trial
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    name: Pictures of today's pages and of the trial
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: frontend/package.json
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install
+        working-directory: frontend
+        run: npm ci && npx playwright install --with-deps chromium
+
+      - name: Take the pictures
+        working-directory: frontend
+        env:
+          BASE_URL: ${{ vars.WEB_ORIGIN || 'https://kalavigyan.vercel.app' }}
+          OUT: ${{ github.workspace }}/wide-run
+        run: cp ../tools/wide_trial/shoot.mjs ./wide-shoot.mjs && node wide-shoot.mjs
+
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: wide-trial
+          path: wide-run
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,3 @@
+:root:has([data-testid="craft-atlas"], [data-subject="craft:Kutch-Ajrakh"]) {
+  --content-max: max(1280px, min(calc(1280px + (100vw - 1440px) * 0.6667), calc(1600px + (100vw - 1920px) * 0.375), 1840px));
+}
