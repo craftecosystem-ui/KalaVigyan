@@ -4,7 +4,7 @@ import { chromium } from "@playwright/test";
 
 const { OUT, TRIAL } = process.env;
 const MODE = JSON.parse(readFileSync("../tools/layout_trial/mode.json", "utf8"));
-const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1440: 900, 1920: 1080, 2560: 1440 };
+const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1920: 1080, 2560: 1440 };
 const PATHS = { ajrakh: "/crafts/Kutch-Ajrakh/monograph", bidriware: "/crafts/Bidriware" };
 const STATES = MODE.states ?? [{ name: "", scheme: "light", set: {} }];
 
