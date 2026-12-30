@@ -1,10 +1,12 @@
-export function servedItems(html) {
+export function servedItems(given) {
+  const { html, corrections = [], side = "was" } = typeof given === "string" ? { html: given } : given;
   const page = new DOMParser().parseFromString(html, "text/html");
   const root = page.querySelector("main");
   if (!root) throw new Error("no main");
   const names = window.kvNamesOf(page);
   const [quotes, tallies] = [names.quotes(), names.tallies()];
   names.rewritten(root);
+  const corrected = corrections.length ? window.kvCorrectedIn(root, corrections, side) : [];
   const flat = (text) => text.replace(/\s+/g, " ").trim();
   const hash = (text) => {
     let sum = 5381;
@@ -50,20 +52,25 @@ export function servedItems(html) {
   };
   root.normalize();
   visit(root);
-  return { items, figures, quotes, tallies };
+  return { items, figures, quotes, tallies, corrected };
 }
 
-export function installEyes(before) {
+export function installEyes({ known: before, corrections = [], side = "was" } = {}) {
   const root = document.querySelector("main");
   const known = before && new Set(before.ids);
   const knownSources = before && new Set(before.sources);
+  const knownCredits = before && new Set(before.credits);
   const names = window.kvNamesOf(document);
   const newSource = (el) => {
     const row = el.closest(".kv-src-li")?.querySelector(".src[data-g]");
     return Boolean(knownSources && row && !knownSources.has(names.sourceOf(row.getAttribute("data-g"))));
   };
-  const added = (el) => Boolean(el.closest("[data-drawing]")) || newSource(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
   const flat = (text) => text.replace(/\s+/g, " ").trim();
+  const added = (el) => Boolean(el.closest("[data-drawing]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
+  const newCredit = (el) => {
+    const line = el.closest("#kv-credit-list > *");
+    return Boolean(knownCredits && line && !knownCredits.has(flat(line.textContent)));
+  };
   const shown = (el) => {
     const box = el.getBoundingClientRect();
     return box.width > 0 && box.height > 0 && el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
@@ -74,9 +81,12 @@ export function installEyes(before) {
     copy.append(el.cloneNode(true));
     for (const part of copy.querySelectorAll("[data-drawing], script, style")) part.remove();
     for (const row of copy.querySelectorAll(".kv-src-li")) if (newSource(row)) row.remove();
+    for (const line of [...copy.querySelectorAll("#kv-credit-list > *")]) if (newCredit(line)) line.remove();
     for (const svg of copy.querySelectorAll("svg")) svg.replaceWith([...svg.querySelectorAll("text")].map((part) => flat(part.textContent)).sort().join(" "));
     if (known) for (const figure of copy.querySelectorAll("figure[id]")) if (!known.has(figure.id)) figure.remove();
-    return flat(names.rewritten(copy).textContent);
+    names.rewritten(copy);
+    window.kvCorrectedIn(copy, corrections, side);
+    return flat(copy.textContent);
   };
   const called = (el) => {
     const copy = document.createElement("div");
@@ -100,7 +110,7 @@ export function installEyes(before) {
     return { words: words(room), lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks: marks.join(" "), overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
   };
   window.kvEyes = {
-    known: () => ({ ids: [...root.querySelectorAll("figure[id]")].map((el) => el.id), sources: names.sourceIds() }),
+    known: () => ({ ids: [...root.querySelectorAll("figure[id]")].map((el) => el.id), sources: names.sourceIds(), credits: [...root.querySelectorAll("#kv-credit-list > *")].map((line) => flat(line.textContent)) }),
     seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ name: called(el), shown: shown(el) })),
     count: () => controls.length,
     near: (at) => controls[at].isConnected && controls[at].scrollIntoView({ block: "center", behavior: "instant" }),
