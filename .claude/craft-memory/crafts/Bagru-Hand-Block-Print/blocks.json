@@ -745,6 +745,12 @@
    ],
    [
     {
+     "t": "Made alizarin and made indigo are the same substances as the plants’ own, but far cheaper, surer and easier to use, writes Eiluned Edwards of the ajrakh printers.",
+     "src": "288bf009"
+    }
+   ],
+   [
+    {
      "t": "The root holds many more colouring matters than the made dye. That is why madder often leaves a pinkish tinge on the white parts, says the journal for the ajrakh of Kachchh.",
      "src": "a2695dd4"
     }
@@ -956,6 +962,12 @@
      ],
      [
       {
+       "t": "In Kachchh, too, made indigo is now set with sodium hydrosulphite and caustic soda in a vessel of clay, and is left three or four days.",
+       "src": "94ec92f4"
+      }
+     ],
+     [
+      {
        "t": "The blue itself comes from the leaves of a shrub, Indigofera tinctoria, or from a factory, and then printers call it German indigo.",
        "src": "e0d47fdd b45637e8"
       }
@@ -1088,7 +1100,7 @@
   "kind": "ground",
   "id": "fig-ground",
   "chapter": "08-place",
-  "title": "The ground of Bagru’s district, and of four that printers came from",
+  "title": "The ground of Bagru’s district, and of four that printers are said to have left",
   "corner": "Measured",
   "dek": "These are values of whole districts or of their middle points. They describe the country round the towns, not a workshop’s yard.",
   "places": [
@@ -2188,6 +2200,12 @@
      ],
      [
       {
+       "t": "The name was asked for on 10 August 2009 by a society with a long name of its own: Bagru Haath Thappa Chhapai Dastkar Sanrakshan Avvam Vikas Samiti, a registered cooperative, number 640.",
+       "src": "0527d07d 342b6404"
+      }
+     ],
+     [
+      {
        "t": "To see that the name is used rightly, the applicants set up an independent committee of seven, under the general manager of RUDA, an undertaking of the state.",
        "src": "19b25afd"
       }
@@ -2326,7 +2344,7 @@
     ]
    },
    {
-    "name": "The first bath",
+    "name": "Before the print",
     "cells": [
      {
       "t": "Harda. Its tannic acid draws the mordants to the cloth.",
@@ -2340,7 +2358,10 @@
       "t": "Myrobalan, which is harda. Its tannin enters the cotton and helps the mordants to hold.",
       "src": "5feb2829"
      },
-     null
+     {
+      "t": "Khara: the cloth is beaten on river stones and dried for hours in the sun.",
+      "src": "745db08b"
+     }
     ]
    },
    {
@@ -2436,7 +2457,10 @@
        "src": "0c67eab6"
       }
      ],
-     null,
+     {
+      "t": "A resist of gum, and then the indigo.",
+      "src": "b23e32f3"
+     },
      {
       "t": "Some pieces are dyed over: harada with 5 kg of alum for red, or of iron sulphate for black, in 10 litres of boiling water, two or three pieces at a time.",
       "src": "260874c6"
@@ -2450,7 +2474,10 @@
       "t": "Mud keeps it out, and mud is used only for patterns with indigo.",
       "src": "9fe651b2"
      },
-     null,
+     {
+      "t": "“German” indigo from a factory, as at Bagru and Kaladera.",
+      "src": "2c0d3330"
+     },
      [
       {
        "t": "10 to 15 minutes in a vat dug into the ground, where the indigo has ripened for months.",
@@ -2461,13 +2488,16 @@
        "src": "512daf80"
       }
      ],
-     null
+     {
+      "t": "Once from indigo leaves, lime and sajji, left three days in an earthen pot in a pit; now from powder, with caustic and hydro.",
+      "src": "03be06e6"
+     }
     ]
    }
   ],
   "cap": [
    {
-    "t": "The chemistry behind the rows is one. Alizarin, C14H8O4, meets aluminium sulphate, Al2(SO4)3, which dissolves in water.",
+    "t": "The chemistry behind the rows is one. Alizarin, C<sub>14</sub>H<sub>8</sub>O<sub>4</sub>, meets aluminium sulphate, Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, which dissolves in water.",
     "src": "a334d52f 0b9f7bcc"
    },
    {
