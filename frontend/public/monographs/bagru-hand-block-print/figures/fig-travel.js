@@ -15,7 +15,7 @@ BP.figure('fig-travel', function (fig, kit) {
       m.el.style.left = x * 100 + '%';
       m.el.style.top = y * 100 + '%';
     });
-    var fits = [200, 100, 50, 20, 10, 5, 2, 1, 0.5].filter(function (km) { return km * KM / now[2] < 0.32; })[0] || 0.5;
+    var fits = [1000, 500, 200, 100, 50, 20, 10, 5, 2, 1, 0.5].filter(function (km) { return km * KM / now[2] < 0.32; })[0] || 0.5;
     scale.style.width = fits * KM / now[2] * 100 + '%';
     scale.firstElementChild.textContent = fits < 1 ? '500 m' : fits + ' km';
     var box = one('box'), dot = one('dot');
@@ -131,6 +131,7 @@ BP.figure('fig-travel', function (fig, kit) {
       geo: [75, 27, 0, 0, 76, 26, 891.8, 1000],
       home: FRAMES[0].concat(FRAMES[0][2]),
       nearest: 16,
+      sizes: false,
       place: { name: 'Bagru', at: [75.54231, 26.8088], state: 'Rajasthan' },
       steps: [
         { name: 'Rajasthan', state: 'Rajasthan' },
@@ -149,7 +150,7 @@ BP.figure('fig-travel', function (fig, kit) {
         layers();
         if (stop > 0) show(fig.querySelector('[data-stop-text="6"]')); else welcome();
       }
-    }).then(function (made) { chart = made; if (made) fig.querySelector('.tv-zoom').hidden = true; });
+    }).then(function (made) { chart = made; });
   }
   function welcome() {
     card.textContent = '';

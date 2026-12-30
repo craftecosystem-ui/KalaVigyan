@@ -23,9 +23,8 @@
     return el;
   }
   function decoded(doc) {
-    doc.states.forEach(function (state) {
-      var x = 0, y = 0;
-      state.points = state.rings.map(function (text) {
+    [{ rings: doc.around }].concat(doc.states).forEach(function (state, index) {
+      var x = 0, y = 0, points = state.rings.map(function (text) {
         var at = 0, ring = [];
         function next() {
           var shift = 0, sum = 0, value;
@@ -35,6 +34,7 @@
         while (at < text.length) { x += next(); y += next(); ring.push([x / doc.scale, y / doc.scale]); }
         return ring;
       });
+      if (index) state.points = points; else doc.near = points;
     });
     return doc;
   }
@@ -56,14 +56,14 @@
   var CSS = '.kvm-stage{touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}.kvm-stage.is-held{cursor:grabbing}.kvm-stage:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}'
     + '.kvm-stage.is-taken{box-shadow:0 0 0 2px var(--indigo)}'
     + '.kvm-land path{fill:var(--map-land);stroke:var(--map-border-state);stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}.kvm-land path.is-own{fill:color-mix(in srgb,var(--terracotta) 16%,var(--map-land));stroke:var(--terracotta);stroke-width:1.6}'
-    + '.kvm-sea{fill:var(--map-water)}.kvm-frame{fill:none;stroke:var(--terracotta);stroke-width:1.6;vector-effect:non-scaling-stroke}'
+    + '.kvm-land .kvm-around{fill:var(--map-land-foreign);stroke:var(--map-border-intl);stroke-width:.6}.kvm-sea{fill:var(--map-water)}.kvm-frame{fill:none;stroke:var(--terracotta);stroke-width:1.6;vector-effect:non-scaling-stroke}'
     + '.kvm-names text{font-family:var(--font-ui);font-weight:500;fill:var(--map-label-minor);stroke:var(--map-label-halo);paint-order:stroke;stroke-linejoin:round;text-anchor:middle}.kvm-names text.is-own{font-weight:600;fill:var(--map-label)}.kvm-names text.is-place{font-weight:700;fill:var(--map-label)}'
-    + '.kvm-dot{fill:var(--terracotta);stroke:var(--map-label-halo)}.kvm-dot.is-district{fill:none;stroke:var(--terracotta)}'
+    + '.kvm-over .kvm-dot{fill:var(--terracotta);stroke:var(--map-label-halo);stroke-width:2.4px;vector-effect:non-scaling-stroke}.kvm-over .kvm-dot.is-district{fill:none;stroke:var(--terracotta)}'
     + '.kvm-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:12px}.kvm-set{display:flex;flex-wrap:wrap;row-gap:4px;min-width:0}'
     + '.kvm-key{min-height:44px;min-width:44px;margin:0 0 0 -1px;padding:4px 12px;border:1px solid var(--rule-strong);background:var(--raised);color:var(--ink-1);font:600 var(--text-label)/1.25 var(--font-ui);cursor:pointer;text-align:center}'
     + '.kvm-key:hover{background:var(--indigo-wash)}.kvm-key:focus-visible{outline:3px solid var(--indigo);outline-offset:2px;position:relative;z-index:1}.kvm-key[aria-pressed="true"]{background:var(--indigo-wash);box-shadow:inset 0 0 0 2px var(--indigo)}'
     + '.kvm-key.is-main{margin:0;border-color:var(--indigo);background:var(--indigo);color:var(--ground)}.kvm-key.is-main[aria-pressed="true"]{background:var(--indigo-wash);color:var(--ink-1)}.kvm-key[disabled]{opacity:.45;cursor:default}'
-    + '.kvm-said{margin:6px 0 0;font:400 var(--text-label)/1.4 var(--font-ui);color:var(--ink-2)}.kvm-hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'
+    + '.kvm-said{margin:6px 0 0!important;max-width:none!important;font:400 var(--text-label)/1.45 var(--font-ui)!important;color:var(--ink-2)!important}.kvm-hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'
     + '@media print{.kvm-bar,.kvm-said{display:none}}';
   function dressed() {
     if (document.getElementById('kvm-style')) return;
@@ -126,20 +126,22 @@
     var first = camera ? camera.get() : svg.getAttribute('viewBox').split(/[\s,]+/).map(Number);
     var home = (o.home || first).slice(), aspect = home[3] / home[2], at = placing(o.geo, o.projection), spot = at(place.at[0], place.at[1]);
     var now = first.slice(), run = 0, here = -1, held = null, fingers = {}, spread = 0, taken = false, settle = 0;
-    var own = o.own === false ? null : make('g', { 'class': 'kvm-own' });
-    if (own) {
+    var ready = svg.querySelector(':scope > [data-kvm-own]'), own = o.own === false ? null : ready || make('g', { 'class': 'kvm-own' });
+    if (own && !ready) {
       Array.prototype.slice.call(svg.childNodes).forEach(function (node) { if (!/^(title|desc|defs|style)$/i.test(node.nodeName)) own.appendChild(node); });
       svg.appendChild(own);
     }
     var under = make('g', { 'class': 'kvm-land', 'aria-hidden': 'true' }), over = make('g', { 'class': 'kvm-over', 'aria-hidden': 'true' });
     var holder = own || o.before || svg.querySelector(':scope > :not(title):not(desc):not(defs):not(style)');
+    [under, over].forEach(function (el) { el.setAttribute('data-kvm-part', ''); });
     svg.insertBefore(under, holder && holder.parentNode === svg ? holder : null);
     svg.appendChild(over);
     over.style.pointerEvents = 'none';
     make('rect', { 'class': 'kvm-sea', x: -1e6, y: -1e6, width: 2e6, height: 2e6 }, under);
+    function drawing(rings) { return rings.map(function (ring) { return 'M' + ring.map(function (p) { var q = at(p[0], p[1]); return q[0].toFixed(2) + ' ' + q[1].toFixed(2); }).join('L') + 'Z'; }).join(''); }
+    make('path', { d: drawing(doc.near), 'fill-rule': 'evenodd', 'class': 'kvm-around' }, under);
     doc.states.forEach(function (state) {
-      var d = state.points.map(function (ring) { return 'M' + ring.map(function (p) { var q = at(p[0], p[1]); return q[0].toFixed(2) + ' ' + q[1].toFixed(2); }).join('L') + 'Z'; }).join('');
-      make('path', { d: d, 'fill-rule': 'evenodd', 'class': state.name === place.state ? 'is-own' : '' }, under);
+      make('path', { d: drawing(state.points), 'fill-rule': 'evenodd', 'class': state.name === place.state ? 'is-own' : '' }, under);
     });
     var frame = make('rect', { 'class': 'kvm-frame', x: home[0], y: home[1], width: home[2], height: home[3] }, over);
     var dot = make('circle', { 'class': 'kvm-dot' + (place.district ? ' is-district' : ''), cx: spot[0], cy: spot[1] }, over), names = make('g', { 'class': 'kvm-names' }, over);
@@ -183,7 +185,6 @@
       frame.style.display = out && home[2] / k > 26 ? '' : 'none';
       dot.style.display = out ? '' : 'none';
       dot.setAttribute('r', (place.district ? 9 : 6) * k);
-      dot.style.strokeWidth = 2.4 * k;
       names.style.display = 'none';
       window.clearTimeout(settle);
       settle = window.setTimeout(function () { name(out, k); }, 60);
@@ -256,6 +257,7 @@
 
     var starts = steps.reduce(function (found, step, index) { return step.start ? index : found; }, -1);
     var bar = document.createElement('div'), set = document.createElement('div'), sizes = document.createElement('div'), hear = document.createElement('p'), said = document.createElement('p');
+    [bar, hear, said].forEach(function (el) { el.setAttribute('data-kvm-part', ''); });
     bar.className = 'kvm-bar'; set.className = sizes.className = 'kvm-set'; hear.className = 'kvm-hear'; said.className = 'kvm-said';
     set.setAttribute('role', 'group'); set.setAttribute('aria-label', 'From India to the place');
     sizes.setAttribute('role', 'group'); sizes.setAttribute('aria-label', 'Nearer or farther');
@@ -275,7 +277,7 @@
     rest.addEventListener('click', back);
     if (o.sizes !== false) { sizes.appendChild(minus); sizes.appendChild(plus); bar.appendChild(sizes); }
     bar.appendChild(rest);
-    said.textContent = 'Drag the map to move it. Press it once and the wheel brings it nearer; on a phone, use two fingers. ' + doc.credit;
+    said.textContent = (window.matchMedia('(pointer: coarse)').matches ? 'Drag the map sideways; two fingers bring it nearer. ' : 'Drag the map. Press it once, and the wheel brings it nearer. ') + doc.credit;
     var after = o.after || stage;
     after.parentNode.insertBefore(bar, after.nextSibling);
     bar.parentNode.insertBefore(hear, bar.nextSibling);

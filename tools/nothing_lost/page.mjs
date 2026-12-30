@@ -66,7 +66,7 @@ export function installEyes({ known: before, corrections = [], side = "was" } = 
     return Boolean(knownSources && row && !knownSources.has(names.sourceOf(row.getAttribute("data-g"))));
   };
   const flat = (text) => text.replace(/\s+/g, " ").trim();
-  const added = (el) => Boolean(el.closest("[data-drawing]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
+  const added = (el) => Boolean(el.closest("[data-drawing], [data-kvm-part]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
   const newCredit = (el) => {
     const line = el.closest("#kv-credit-list > *");
     return Boolean(knownCredits && line && !knownCredits.has(flat(line.textContent)));
@@ -79,7 +79,7 @@ export function installEyes({ known: before, corrections = [], side = "was" } = 
   const words = (el) => {
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
-    for (const part of copy.querySelectorAll("[data-drawing], script, style")) part.remove();
+    for (const part of copy.querySelectorAll("[data-drawing], [data-kvm-part], script, style")) part.remove();
     for (const row of copy.querySelectorAll(".kv-src-li")) if (newSource(row)) row.remove();
     for (const line of [...copy.querySelectorAll("#kv-credit-list > *")]) if (newCredit(line)) line.remove();
     for (const svg of copy.querySelectorAll("svg")) svg.replaceWith([...svg.querySelectorAll("text")].map((part) => flat(part.textContent)).sort().join(" "));
