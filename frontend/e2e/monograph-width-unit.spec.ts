@@ -4,11 +4,12 @@ import { expect, test, type Page } from "@playwright/test";
 
 import { builtMonographs } from "../next.config";
 import { openedBuiltPage } from "./builtPageBrowser";
+import { steadyVisit, type Step } from "./steadyVisit";
 
 type Cut = { by: number; in: string; part: string; words: string; where: string };
 
 const MEASURE = join(__dirname, "..", "..", "tools", "page_width", "cutWords.mjs");
-const WIDTHS = [360, 768, 1440];
+const WIDTHS = [360, 768, 1024, 1440];
 const TEXTS = ["ordinary text", "the site's larger text", "text at 130 %"] as const;
 
 async function drawnThrough(page: Page): Promise<void> {
@@ -43,20 +44,29 @@ async function cut(page: Page): Promise<Cut[]> {
   return found.length > 0 || over <= 0 ? found : [{ by: over, in: "", part: "the page", words: "", where: "at the window's edge" }];
 }
 
+type Measured = { sizes: number[]; faults: string[] };
+
+async function measured(page: Page, step: Step, name: string, width: number): Promise<Measured> {
+  const found: Measured = { sizes: [], faults: [] };
+  await step("opening it", openedBuiltPage(page, name, width));
+  await step("reading down it", drawnThrough(page));
+  for (const text of TEXTS) {
+    await step(text, setText(page, text));
+    found.sizes.push(await step("reading its size", page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize))));
+    const cuts = await step("measuring it", cut(page));
+    found.faults.push(...cuts.slice(0, 6).map((one) => `${width}, ${text}: ${one.by} px in #${one.in}, ${one.part} "${one.words}" ${one.where}`));
+  }
+  return found;
+}
+
 for (const name of builtMonographs()) {
-  test(`${name} shows every word and control whole inside its window, also with larger text`, async ({ page }) => {
-    test.setTimeout(240_000);
+  test(`${name} shows every word and control whole inside its window, also with larger text`, async ({ browser }) => {
+    test.setTimeout(600_000);
     const faults: string[] = [];
     for (const width of WIDTHS) {
-      await openedBuiltPage(page, name, width);
-      await drawnThrough(page);
-      const sizes: number[] = [];
-      for (const text of TEXTS) {
-        await setText(page, text);
-        sizes.push(await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize)));
-        faults.push(...(await cut(page)).slice(0, 6).map((one) => `${width}, ${text}: ${one.by} px in #${one.in}, ${one.part} "${one.words}" ${one.where}`));
-      }
-      expect(sizes, `${width}: the text really grows`).toEqual([16, 18, 20.8]);
+      const found = await steadyVisit(browser, `${name} at ${width} px`, (page, step) => measured(page, step, name, width));
+      expect(found.sizes, `${width}: the text really grows`).toEqual([16, 18, 20.8]);
+      faults.push(...found.faults);
     }
     expect(faults).toEqual([]);
   });
