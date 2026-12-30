@@ -160,6 +160,138 @@
     "reason": "The green cloth now follows the drawing it is an example of, in the same figure"
   },
   {
+    "page": "bidriware",
+    "figure": "black",
+    "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc",
+    "now": "Blackening starts with a loss: the ammonium chloride in the bath helps the zinc",
+    "reason": "said more plainly"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "Bidar and Hyderabad, and the line between",
+    "now": "1956: a border moves, and many makers move too",
+    "reason": "the heading says the finding"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "Who has looked, and with what",
+    "now": "Four ways of looking, and none settles the black alone",
+    "reason": "the heading says the finding"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "The fort’s walls, read",
+    "now": "A wall of the same red rock it stands on",
+    "reason": "the heading says the finding"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exposure",
+    "was": "What the bench gives off",
+    "now": "What the bench may give off",
+    "reason": "the source says only that workers may be exposed"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "The buffing that follows the bath shakes the soft gold out.",
+    "now": "Buffing and polishing shake the soft gold out, so it waits until the last colouring is done.",
+    "reason": "source 25 puts the gold in after the final colouring, because buffing and polishing loosen it; the page said the opposite order in one place"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-surface",
+    "reason": "the three small drawings became one large surface that the reader dips; words, facts and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-flask",
+    "reason": "the eight small drawings stay as buttons under one large cut-open mould"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-vanish",
+    "reason": "the same tile, with the groove from the side joined to its slider"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-what-if",
+    "reason": "it begins with the answers covered, and the workshop’s own tile stands beside the dipped one"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-dendrite",
+    "reason": "the branches are drawn like those of the bath figure; the scale and its numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath",
+    "was": "1. Lift one strip out clean",
+    "now": "1. Which will turn black? Press a strip",
+    "reason": "the strips hang above the bath now, so nothing is lifted out; the question is the one the reader answers"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "A narrow metal tile with one silver flower hangs on a thread above a vessel of brown bath. The chosen change is made to the tile, and the tile is dipped.",
+    "now": "A narrow metal tile with one silver flower hangs on a thread in a tall vessel. The chosen change is made to the tile, and the brown bath rises over it and sinks again.",
+    "reason": "the drawing changed: the tile is larger, and the bath rises over it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-gold-last",
+    "reason": "the eight small tiles became two large flowers that go through the same steps together; the small ones stay as the still picture"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "6. Tilted, and poured",
+    "now": "7. Tilted, and poured",
+    "reason": "in the census the worker already stands on the box while the metal is poured, so holding down comes first"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "7. Held down",
+    "now": "6. Held down",
+    "reason": "in the census the worker already stands on the box while the metal is poured, so holding down comes first"
+  },
+  {
+    "page": "bidriware",
+    "moved": "Tilted, and pouredThe frame leans",
+    "reason": "the pouring stands after the holding down, as the census tells it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-map",
+    "reason": "the same map can be drawn back to the map of India; lines, names and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath",
+    "was": "Four strips, each half in the bath. Look for the one with a line across it.",
+    "now": "Four strips, one bath. Look for the one that ends with a line across it.",
+    "reason": "the strips hang above the bath until the reader dips them"
+  },
+  {
     "page": "sanganeri-hand-block-printing",
     "redrawn": "fig-one-bath",
     "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
