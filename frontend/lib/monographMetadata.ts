@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 
+import { ownPagePicture } from "@/lib/cardPicture";
 import { commonsThumb, isCommonsFile } from "@/lib/commonsPicture";
 import { documentLanguagePath, languageAlternates, type PageLanguages } from "@/lib/documentLanguages";
 import { ENGLISH, type MonographDocument } from "@/lib/monographDocument";
 import { mastheadPhoto } from "@/lib/monographMasthead";
 import { nodesText } from "@/lib/monographRender";
 import { pagePlan } from "@/lib/monographRenderLayout";
+import { SITE_ORIGIN } from "@/lib/siteOrigin";
 
 export const SHARED_PICTURE_WIDTH = 1280;
 export const CRAFT_READING_PATH = (slug: string) => `/crafts/${slug}`;
@@ -20,6 +22,8 @@ export function documentDescription(document: MonographDocument): string | undef
 }
 
 export function documentPicture(document: MonographDocument): SharedPicture | null {
+  const own = ownPagePicture(document.subjectSlug);
+  if (own?.width) return { url: `${SITE_ORIGIN}${encodeURI(own.src)}`, width: own.width, alt: `${own.alt} ${own.credit}` };
   const plan = pagePlan(document);
   const photo = mastheadPhoto(document, plan.label?.picture ?? null);
   if (!photo || !isCommonsFile(photo.src)) return null;

@@ -10,6 +10,7 @@ export type CardPicture = {
   note?: string | null;
   credit: string;
   pageUrl: string;
+  licenceUrl?: string | null;
   focus: string | null;
 };
 
@@ -24,7 +25,7 @@ export type ListedPicture = {
   licenceUrl: string | null;
   pageUrl: string;
   site: string;
-  changes: string;
+  changes: string | null;
   focus: string | null;
 };
 
@@ -36,7 +37,7 @@ const COMMONS_SITE = /commons\.wikimedia\.org|wikimedia commons/i;
 
 let read: { from: string; pictures: Record<string, CardPicture> } | null = null;
 
-function handmade(slug: string): CardPicture | null {
+export function ownPagePicture(slug: string): CardPicture | null {
   const from = process.env.NEXT_PUBLIC_HANDMADE_PICTURES || NONE;
   if (read?.from !== from) read = { from, pictures: JSON.parse(from) as Record<string, CardPicture> };
   return read.pictures[slug.toLowerCase()] ?? null;
@@ -49,8 +50,9 @@ export function listedPicture(picture: ListedPicture): CardPicture {
     height: picture.height,
     alt: picture.alt,
     note: picture.note,
-    credit: `Photo: ${picture.author}, ${picture.licence}, via ${picture.site}, ${picture.changes}`,
+    credit: [`Photo: ${picture.author}`, picture.licence, `via ${picture.site}`, picture.changes].filter(Boolean).join(", "),
     pageUrl: picture.pageUrl,
+    licenceUrl: picture.licenceUrl,
     focus: picture.focus
   };
 }
@@ -61,11 +63,11 @@ export function heroCredit(hero: CatalogueHero): string {
 }
 
 function heroPicture(hero: CatalogueHero): CardPicture {
-  return { src: hero.url, width: hero.width, height: hero.height, alt: hero.alt, credit: heroCredit(hero), pageUrl: hero.pageUrl, focus: null };
+  return { src: hero.url, width: hero.width, height: hero.height, alt: hero.alt, credit: heroCredit(hero), pageUrl: hero.pageUrl, licenceUrl: hero.licenceUrl, focus: null };
 }
 
 export function cardPicture(craft: Pick<CatalogueCraft, "slug" | "hero">): CardPicture | null {
-  const own = handmade(craft.slug);
+  const own = ownPagePicture(craft.slug);
   if (own) return own;
   const found = LISTED[craft.slug];
   if (found) return listedPicture(found);

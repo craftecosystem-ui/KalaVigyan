@@ -2,7 +2,11 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 
+import { AtlasLists } from "@/components/crafts/AtlasLists";
+import { craftHref, readerCrafts } from "@/lib/atlasCollection";
 import { cardPicture, listedPicture, type CardPicture, type ListedPicture } from "@/lib/cardPicture";
 import { atlasAddress, classCounts, classLabel, craftClass, shownClasses, shownLine } from "@/lib/craftClasses";
 import { parseCraftCatalogue, type CatalogueCraft } from "@/lib/craftCatalogueContract";
@@ -107,7 +111,7 @@ test("every listed picture is a small copy on this site under terms the site may
     expect(picture.licence, slug).toMatch(OPEN_TERMS);
     expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/)/);
     expect(picture.alt.length, slug).toBeGreaterThan(20);
-    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr), /);
+    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr)(, (cropped and )?resized)?$/);
   }
 });
 
@@ -119,4 +123,19 @@ test("a built page is shared with the picture of its card, at its full address",
   expect(page).toContain("A &quot;good&quot; pot Photo: A, CC0");
   expect(page.indexOf("og:image")).toBeLessThan(page.indexOf("</head>"));
   expect(() => builtPageWithCard("<body></body>", picture)).toThrow(/share card/);
+});
+
+test("a picture under non-commercial terms does not leave the site in a share card (decision 0258)", () => {
+  const picture: CardPicture = { src: "/a.jpg", width: 960, height: 720, alt: "A bead", credit: "Photo: © Victoria and Albert Museum, London, V&A non-commercial terms", pageUrl: "https://example.org/", focus: null };
+  const page = builtPageWithCard("<head><title>A</title></head>", picture);
+  expect(page).toContain('property="og:title"');
+  expect(page).not.toContain("og:image");
+  expect(page).toContain('<meta name="twitter:card" content="summary">');
+});
+
+test("the page as the server writes it links every craft by its address, whatever is shown", () => {
+  const body = parseCraftCatalogue(JSON.parse(readFileSync(GOLDEN, "utf8")));
+  const html = renderToStaticMarkup(createElement(AtlasLists, { catalogue: body }));
+  for (const craft of readerCrafts(body)) expect(html, craft.slug).toContain(`href="${craftHref(craft)}"`);
+  expect(html).toContain("https://creativecommons.org/licenses/");
 });

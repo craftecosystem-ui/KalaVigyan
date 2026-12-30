@@ -43,6 +43,11 @@ export function AtlasLists({ catalogue }: { catalogue: CraftCatalogue }) {
                   {craft.displayName}
                 </TextLink>
                 <span className="block text-caption text-ink-3 [overflow-wrap:anywhere]">{picture.credit}</span>
+                {picture.licenceUrl ? (
+                  <TextLink href={picture.licenceUrl} external>
+                    {`Licence of the photograph of ${craft.displayName}`}
+                  </TextLink>
+                ) : null}
               </li>
             ))}
           </ul>

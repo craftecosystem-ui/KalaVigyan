@@ -115,6 +115,11 @@ test("with every class shown each craft can be reached, handmade first, then com
     await whole(page, `atlas-all-${width.key}`);
     const folded = page.getByTestId("collection-shelf").locator('button[aria-expanded="false"]');
     while ((await folded.count()) > 0) await folded.first().click();
+    const last = page.getByTestId("collection-shelf").last();
+    await last.scrollIntoViewIfNeeded();
+    await last.evaluate((node) => window.scrollTo({ top: node.getBoundingClientRect().top + window.scrollY, behavior: "instant" }));
+    await page.screenshot({ path: test.info().outputPath(`atlas-shelf-open-${width.key}.png`) });
+    expect.soft(await last.locator("[id]").first().evaluate((node) => node.scrollWidth - node.clientWidth), "an opened shelf still runs sideways").toBeLessThanOrEqual(0);
     const reached = await cards(page).evaluateAll((found) => found.map((one) => one.getAttribute("href")));
     expect(new Set(reached).size).toBe(ALL);
     await noSidewaysScroll(page, width);

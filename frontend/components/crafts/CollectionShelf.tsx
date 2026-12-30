@@ -18,8 +18,10 @@ export function shelfNames(names: readonly NamedCraft[]): ShelfNames {
 
 export type ShelfAll = { href: string } | { expand: AtlasPlate[] };
 
+const ROW = "grid-flow-col auto-cols-[72%] overflow-x-auto overscroll-x-contain snap-x snap-mandatory pb-2.5 [scrollbar-width:thin] sm:auto-cols-auto sm:grid-flow-row sm:overflow-visible sm:pb-0";
+const WRAPPED = "grid-cols-2";
 const GRID =
-  "relative grid grid-flow-col auto-cols-[72%] gap-3 overflow-x-auto overscroll-x-contain snap-x snap-mandatory pb-2.5 [scrollbar-width:thin] sm:auto-cols-auto sm:grid-flow-row sm:grid-cols-2 sm:overflow-visible sm:pb-0 md:grid-flow-row-dense md:grid-cols-4 md:gap-3.5 lg:grid-cols-6 lg:gap-4";
+  "relative grid gap-3 sm:grid-cols-2 md:grid-flow-row-dense md:grid-cols-4 md:gap-3.5 lg:grid-cols-6 lg:gap-4";
 
 export function leadPlacement(big: boolean, end: boolean): string {
   if (big) return end ? "sm:col-span-full md:col-[3/span_2] md:row-[1/span_2] lg:col-[5/span_2]" : "sm:col-span-full md:col-span-2 md:row-span-2";
@@ -78,7 +80,7 @@ export function CollectionShelf({ id, shelf, level = 3, all, names, priority = f
   return (
     <section id={id} aria-label={shelf.name} className="min-w-0 scroll-mt-6" data-testid="collection-shelf" data-big={shelf.big || undefined}>
       <ShelfHead shelf={shelf} level={level} more={more} />
-      <div id={gridId} className={GRID}>
+      <div id={gridId} className={cn(GRID, open ? WRAPPED : ROW)}>
         <Lead shelf={shelf} names={names} priority={priority} />
         {[...shelf.plates, ...extra].map((plate) => (
           <ShelfPlate key={plate.craft.id} plate={plate} names={names} />

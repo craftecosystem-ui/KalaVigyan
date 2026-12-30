@@ -95,7 +95,8 @@ reader to sign in and back, any other failure is thrown), titled "Preview: <titl
   `NEXT_PUBLIC_HANDMADE_PICTURES` holds each such page's card picture, read from the page by
   `lib/server/handmadePictures.ts`: its title picture, or the one its `<meta name="card-picture"
   content="<key of img/credits.json>" data-focus="50% 30%">` names (empty `content` keeps the title
-  picture and sets the crop only). The served page carries the same picture as `og:image`
+  picture and sets the crop only). The served page carries the same picture as `og:image`,
+  unless its terms are non-commercial (decision 0258)
   (`lib/server/builtPageCard.ts`), added when it is served, not in its file.
   `/monographs/:path*` stays `noindex`; the craft's address does not.
   The rewrite serves a document request only: the client router's `RSC: 1` fetch of the address

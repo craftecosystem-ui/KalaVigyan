@@ -46,7 +46,8 @@ the picture of a finished page was the one its old record held.
 9. A page built by hand gives its card its title picture, with the alternative text and credit written
    there. A page that wants another names it in one field of its own head, `card-picture`, by its key in
    the page's `img/credits.json`; `data-focus` says which part a crop keeps. The page is shared with the
-   same picture (`og:image`). The build fails by name when the picture, its size or its credit is missing.
+   same picture (`og:image`), except one under non-commercial terms, which does not leave the site
+   ([decision 0258](0258-kalavigyan-is-non-commercial-so-nc-and-nd-terms-are-shown-on-its-pages-nc-never-leaves-them-and-nd-is-never-cropped.md)). The build fails by name when the picture, its size or its credit is missing.
 10. Any other craft takes its card's picture from `lib/craftPictures.json`: a copy of at most 960 px in
     `public/craft-pictures/`, with maker, licence, page address and what was changed. The site calls no
     other site to draw it. A picture there shows the craft itself; one of its nearest kin or its

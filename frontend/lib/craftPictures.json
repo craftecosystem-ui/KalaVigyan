@@ -136,7 +136,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Channapatna-toys.jpg",
     "site": "Wikimedia Commons",
-    "changes": "resized",
+    "changes": null,
     "focus": "50% 25%"
   },
   "Dabu-Hand-Block-Printing": {
@@ -150,7 +150,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dabu_Printed_Fabric.jpg",
     "site": "Wikimedia Commons",
-    "changes": "resized",
+    "changes": null,
     "focus": null
   },
   "Firozabad-Glass": {
@@ -228,13 +228,13 @@
     "width": 775,
     "height": 548,
     "alt": "Chinar leaves carved in relief inside a pointed frame on a walnut wood panel",
-    "note": null,
+    "note": "Carved walnut wood. Its place of making is not recorded.",
     "author": "Ehsan Quddusi",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Walnut_wood_carving.jpg",
     "site": "Wikimedia Commons",
-    "changes": "resized",
+    "changes": null,
     "focus": null
   },
   "Khurja-Pottery": {
@@ -304,7 +304,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Traditionalkhombhi.jpg",
     "site": "Wikimedia Commons",
-    "changes": "resized",
+    "changes": null,
     "focus": null
   },
   "Leheriya": {
@@ -354,7 +354,7 @@
     "width": 822,
     "height": 1280,
     "alt": "Dolls of Radha and Krishna in the dress of the Manipuri Ras Leela",
-    "note": null,
+    "note": "Dolls in the Manipuri style, shown in a museum in Chennai.",
     "author": "Ssriram mt",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -382,7 +382,7 @@
     "width": 960,
     "height": 720,
     "alt": "An iron morchang with its frame and long steel tongue, on a white ground",
-    "note": null,
+    "note": "A jaw harp of the same kind, called a morsing. Its place of making is not recorded.",
     "author": "Charukeshi",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -531,20 +531,6 @@
     "changes": "resized",
     "focus": "40% 60%"
   },
-  "Sanjhi-Art": {
-    "file": "sanjhi-art.jpg",
-    "width": 960,
-    "height": 720,
-    "alt": "Sanjhi Mata set on a brick wall in painted clay pieces: face, arms, ornaments and a purple cloth",
-    "note": null,
-    "author": "Veer jindal",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sanjhi_mata.jpg",
-    "site": "Wikimedia Commons",
-    "changes": "resized",
-    "focus": "50% 40%"
-  },
   "Sankheda-Furniture": {
     "file": "sankheda-furniture.jpg",
     "width": 960,
@@ -598,7 +584,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pair_of_Topor.jpg",
     "site": "Wikimedia Commons",
-    "changes": "resized",
+    "changes": null,
     "focus": "45% 60%"
   },
   "Sitar": {
@@ -682,7 +668,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Thewa_jhumkis,_Rajasthan.jpg",
     "site": "Wikimedia Commons",
-    "changes": "resized",
+    "changes": null,
     "focus": "50% 70%"
   },
   "Tikuli-Painting": {
