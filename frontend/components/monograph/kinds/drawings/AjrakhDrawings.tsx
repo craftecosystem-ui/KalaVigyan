@@ -60,6 +60,7 @@ export function VatDrawing() {
       <div className="aj-hang">
         <div className="aj-rod" />
         <div className="aj-cloth" data-vat-cloth="">
+          {/* eslint-disable-next-line @next/next/no-img-element -- drawn in fixed widths for this place, nothing for next/image to optimise */}
           <img
             src={`${FILES}/vat-cloth-640.webp`}
             srcSet={`${FILES}/vat-cloth-640.webp 640w, ${FILES}/vat-cloth-1200.webp 1200w`}
@@ -131,6 +132,7 @@ export function ClothDrawing() {
     <figure className="kv-fig full aj-whole" data-drawing="cloth" data-cloth="">
       <div className="fig-stage">
         <div className="aj-window" data-cloth-window="" role="group" aria-label="The whole cloth. When you have gone in, drag it or use the arrow keys">
+          {/* eslint-disable-next-line @next/next/no-img-element -- drawn in fixed widths for this place, nothing for next/image to optimise */}
           <img
             src={`${FILES}/whole-cloth-1440.webp`}
             srcSet={`${FILES}/whole-cloth-760.webp 760w, ${FILES}/whole-cloth-1440.webp 1440w, ${FILES}/whole-cloth-2560.webp 2560w`}
