@@ -63,6 +63,7 @@ async function reach(page, id) {
 }
 const shot = (target, name) => target.screenshot({ path: `${OUT}/${name}.jpg`, type: "jpeg", quality: 82 }).catch((error) => note(`${name} no picture: ${error.message.split("\n")[0]}`));
 const said = (page, id) => page.locator(`#${id} [data-fig-status]`).textContent();
+for (const w of [834, 1024, 1200]) { const { context, page } = await open({ name: "main-large", w, h: 900, large: true, was: true }); note(`main itself, larger text, ${w}: page ${await page.evaluate(() => document.documentElement.scrollWidth)} wide`); await context.close(); }
 for (const look of LOOKS) {
   const { context, page } = await open(look);
   if (!look.still) {
@@ -86,11 +87,6 @@ for (const look of LOOKS) {
       });
       if (faults.length) note(`${look.name} ${id}: ${faults.join("; ")}`);
     }
-  }
-  if (!uday && look.w >= 1200) {
-    await page.locator("#history").scrollIntoViewIfNeeded();
-    const b = await page.locator("#history .yr-wrap").boundingBox(), y = await page.evaluate(() => scrollY);
-    await page.screenshot({ path: `${OUT}/history-${look.name}.jpg`, type: "jpeg", quality: 85, fullPage: true, clip: { x: 0, y: b.y + y - 260, width: look.w, height: b.height + 420 } });
   }
   if (look.still && look.w > 700) {
     await page.emulateMedia({ media: "print" });
@@ -154,7 +150,7 @@ for (const look of [{ name: "mouse", w: 1440, h: 1000 }, { name: "big", w: 2560,
     for (const k of ["2", "turned", "6"]) { await press(slice.locator(`.os-keys [data-k="${k}"]`)); await page.waitForTimeout(200); await shot(slice.locator(".os-stage"), `work-${look.name}-slice-${k}`); note(`${look.name} slice ${k}: ${await said(page, "fig-six-stages")}`); }
     await page.keyboard.press("Enter"); note(`${look.name} slice again: ${await said(page, "fig-six-stages")}`);
     const rock = await reach(page, "fig-rock-of-years");
-    for (const v of ["dated", "said", "raw", "all"]) { await press(rock.locator(`button[data-v="${v}"]`)); await page.waitForTimeout(200); await shot(look.w >= 1200 ? page.locator("#history .yr-wrap") : rock.locator(".stage"), `work-${look.name}-rock-${v}`); note(`${look.name} rock ${v}: ${await said(page, "fig-rock-of-years")}`); }
+    for (const v of ["dated", "said", "raw", "all"]) { await press(rock.locator(`button[data-v="${v}"]`)); await page.waitForTimeout(200); await shot(rock.locator(".stage"), `work-${look.name}-rock-${v}`); note(`${look.name} rock ${v}: ${await said(page, "fig-rock-of-years")}`); }
   }
   await context.close();
 }
@@ -176,6 +172,7 @@ for (const look of [{ w: 390, h: 844 }, { w: 1440, h: 900 }, { w: 2560, h: 1300 
   const name = `${look.w}${look.dark ? "-dark" : ""}`;
   const now = await open({ ...look, name: `same-${name}`, reduced: true }), was = await open({ ...look, name: `was-${name}`, reduced: true, was: true });
   await quiet(now.page); await quiet(was.page);
+  const mine = uday ? ["fig-spoon-twice", "fig-mk-boards", "fig-gr-length", "fig-gr-plank"] : ["fig-great-eye", "fig-stopped-stone", "fig-six-stages", "fig-rock-of-years"];
   const ids = await was.page.locator("main figure[id]").evaluateAll((all) => all.map((one) => one.id));
   let alike = 0, pixels = 0, pressed = 0; const markup = [], size = [], seen = [], work = [];
   for (const id of ids) {
@@ -185,6 +182,12 @@ for (const look of [{ w: 390, h: 844 }, { w: 1440, h: 900 }, { w: 2560, h: 1300 
     const p = await a.boundingBox(), q = await b.boundingBox();
     if (!p || !q) continue;
     if (Math.abs(p.width - q.width) > 0.6 || Math.abs(p.height - q.height) > 0.6) { size.push(`${id} ${Math.round(p.width)}x${Math.round(p.height)} now ${Math.round(q.width)}x${Math.round(q.height)}`); continue; }
+  }
+  await now.page.evaluate((list) => list.forEach((id) => document.getElementById(id).parentElement.remove()), mine);
+  await now.page.waitForTimeout(800);
+  for (const id of ids) {
+    const a = was.page.locator(`[id="${id}"]`), b = now.page.locator(`[id="${id}"]`);
+    if (!(await b.count()) || !(await a.boundingBox())) continue;
     try { if ((await print(a)) === (await print(b))) pixels += 1; else seen.push(id); } catch (error) { seen.push(`${id} ${error.message.slice(0, 60)}`); }
   }
   note(`MAIN ${name}: ${ids.length} figures, same markup ${alike}, same size and picture ${pixels}`);
