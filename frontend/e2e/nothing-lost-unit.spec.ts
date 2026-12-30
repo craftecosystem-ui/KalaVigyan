@@ -5,7 +5,15 @@ import { expect, test, type Page } from "@playwright/test";
 const TOOL = join(__dirname, "..", "..", "tools", "nothing_lost");
 
 type Loss = { items: { missing: string[]; moved: string[]; added: string[] }; figures: { changed: unknown[]; missing: unknown[] }; fallen: string[] };
-type Tool = { comparePages: (was: unknown, is: unknown) => Loss; servedItems: (html: string) => unknown; namesOf: (page: Document) => unknown };
+type Correction = { page: string; figure: string; was: string; now: string; reason: string };
+type Tool = {
+  correctedIn: (scope: Element, list: Correction[], side: string) => unknown;
+  sortedCorrections: (list: Correction[], onMain: unknown, onPage: unknown) => { made: Correction[]; idle: string[]; faults: string[] };
+  correctionsFor: (list: Correction[], name: string) => Correction[];
+  comparePages: (was: unknown, is: unknown) => Loss;
+  servedItems: (given: unknown) => { corrected: unknown };
+  namesOf: (page: Document) => unknown;
+};
 
 type Shown = { marks: Record<string, number>; figures: string[]; link?: number; quoteFrom?: string; supports?: number };
 
@@ -25,11 +33,15 @@ function page({ marks, figures, link, quoteFrom = "journal", supports = 3 }: Sho
 const MAIN = page({ marks: { gazetteer: 1, journal: 2 }, figures: [LOOK] });
 const GROWN: Shown = { marks: { census: 1, gazetteer: 2, journal: 3 }, figures: ["fig-new", LOOK], supports: 4 };
 
-async function losses(browserPage: Page, now: string, was = MAIN): Promise<string[]> {
-  const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
-  await browserPage.evaluate(`void (window.kvNamesOf = ${tool.namesOf})`);
-  const { items, figures, fallen } = tool.comparePages(await browserPage.evaluate(tool.servedItems, was), await browserPage.evaluate(tool.servedItems, now));
-  return [...items.missing, ...items.moved, ...figures.missing.map(() => "figure missing"), ...figures.changed.map(() => "figure changed"), ...fallen];
+async function losses(browserPage: Page, now: string, was = MAIN, corrections: Correction[] = []): Promise<string[]> {
+  const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
+  await browserPage.evaluate(`void (window.kvNamesOf = ${tool.namesOf}, window.kvCorrectedIn = ${tool.correctedIn})`);
+  const read = async (list: Correction[]) => [await browserPage.evaluate(tool.servedItems, { html: was, corrections: list, side: "was" }), await browserPage.evaluate(tool.servedItems, { html: now, corrections: list, side: "now" })];
+  const [onMain, onPage] = await read(corrections);
+  const { made, faults } = corrections.length ? tool.sortedCorrections(corrections, onMain.corrected, onPage.corrected) : { made: [], faults: [] };
+  const [old, fresh] = await read(made);
+  const { items, figures, fallen } = tool.comparePages(old, fresh);
+  return [...items.missing, ...items.moved, ...figures.missing.map(() => "figure missing"), ...figures.changed.map(() => "figure changed"), ...fallen, ...faults];
 }
 
 test("a page that gains a cited figure has lost nothing, though its figures and sources are numbered anew", async ({ page: browserPage }) => {
@@ -56,6 +68,39 @@ test("a figure of a quoted paper is compared to the letter, a figure of the page
   expect(await losses(browserPage, quoting(page(GROWN)), quoting(MAIN))).toEqual([]);
   expect((await losses(browserPage, quoting(page(GROWN), "3"), quoting(MAIN))).join("\n")).toContain("shown in Fig. 2 of the study");
   expect((await losses(browserPage, quoting(page(GROWN)).replace("The tracing is Fig. 2", "The tracing is Fig. 1"), quoting(MAIN))).join("\n")).toContain(`The tracing is Fig. #${LOOK}`);
+});
+
+test("only a named correction passes, and only where both its texts really stand", async ({ page: browserPage }) => {
+  const typed = (html: string, words: string) => html.replace(`>${LOOK}</h3>`, `>${LOOK}</h3><p>${words}</p>`);
+  const was = "The new stone, Fig. 1";
+  const named = [{ page: "a-craft", figure: LOOK, was: `The new stone, Fig. #${LOOK}`, now: "The new stone, Fig. #fig-new", reason: "the new stone is drawn in the new figure" }];
+  expect(await losses(browserPage, typed(page(GROWN), was), typed(MAIN, was))).not.toEqual([]);
+  expect(await losses(browserPage, typed(page(GROWN), was), typed(MAIN, was), named)).toEqual([]);
+  expect((await losses(browserPage, typed(page(GROWN), was), typed(MAIN, "The new stone"), named)).join("\n")).toContain("the old text stands 0 times");
+  expect(await losses(browserPage, typed(page(GROWN), "The new stone, Fig. 2"), typed(MAIN, was), named)).toEqual([]);
+  expect(await losses(browserPage, typed(page(GROWN), "The old stone"), typed(MAIN, was), named)).not.toEqual([]);
+  expect(await losses(browserPage, typed(page(GROWN), was).replace("Stone is cut", "Stone is sawn"), typed(MAIN, was), named)).not.toEqual([]);
+  const twice = (html: string) => typed(typed(html, was), was);
+  expect(await losses(browserPage, twice(page(GROWN)), twice(MAIN), named)).not.toEqual([]);
+  expect(await losses(browserPage, twice(page(GROWN)), twice(MAIN), [...named, ...named])).toEqual([]);
+});
+
+test("a correction names its page, its figure, both texts and its reason", async () => {
+  const { correctionsFor } = (await import(join(TOOL, "corrections.mjs"))) as Tool;
+  const whole = { page: "a-craft", figure: LOOK, was: "a", now: "b", reason: "c" };
+  expect(correctionsFor([whole], "a-craft")).toEqual([whole]);
+  expect(correctionsFor([whole], "another")).toEqual([]);
+  for (const field of ["page", "figure", "was", "now", "reason"]) expect(() => correctionsFor([{ ...whole, [field]: "" }], "a-craft"), field).toThrow(field);
+  expect(() => correctionsFor([{ ...whole, now: "a" }], "a-craft")).toThrow("changes nothing");
+});
+
+test("a picture's new credit is no loss, a credit that is gone or changed is one", async ({ page: browserPage }) => {
+  const credited = (html: string, lines: string[]) => html.replace('<div class="kv-sources">', `<ul id="kv-credit-list">${lines.map((line) => `<li>${line}</li>`).join("")}</ul><div class="kv-sources">`);
+  const [spoon, bowl, saw] = ["A spoon. Photo: One Maker", "A bowl. Photo: Another Maker", "A saw. Photo: A Third Maker"];
+  const was = credited(MAIN, [spoon, bowl]);
+  expect(await losses(browserPage, credited(page(GROWN), [spoon, saw, bowl]), was)).toEqual([]);
+  expect((await losses(browserPage, credited(page(GROWN), [spoon, saw]), was)).join("\n")).toContain(bowl);
+  expect((await losses(browserPage, credited(page(GROWN), [spoon, saw, "A bowl. Photo: Nobody"]), was)).join("\n")).toContain(bowl);
 });
 
 test("a sentence, a figure or a tally that is smaller than on main is a loss", async ({ page: browserPage }) => {
