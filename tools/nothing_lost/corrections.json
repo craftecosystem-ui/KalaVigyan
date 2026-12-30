@@ -1,1 +1,615 @@
-[]
+[
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-one-bath",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-gi-clauses",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-printed-through",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-motif-sizes",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-offset-rows",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-garments-scale",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-six-cuts",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-three-blocks",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-long-cloth",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-invisible-alum",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-chem-one-bath",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-dhawai",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-one-cloth",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-hands",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-kin-buti",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-story",
+  "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-five-yellow",
+  "reason": "The five ovals are drawn as five people seen from above; the numbers, the cloth, the path and the controls stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-body",
+  "reason": "The printer is drawn as a person bent over the table, after the printer photographed at Sanganer in 2011; rings and numbers stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-body",
+  "was": "The body is drawn standing at the table, as the study describes the work.",
+  "now": "The body is drawn standing at the table, as the study describes the work; the lean and the two hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.",
+  "reason": "says whose posture the new drawing follows"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hands",
+  "was": "as D’source draws the first wash at Sanganer.",
+  "now": "as D’source draws the first wash at Sanganer. The person it draws is a man; the washing the GI journal describes is generally the women’s.",
+  "reason": "the picture under The women who do the washing shows a man"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "redrawn": "fig-place-map",
+  "reason": "The same map can now be drawn out to Rajasthan and to India; its drawing, words and choice stay."
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "sources",
+  "was": ". Used for the Rajasthan inset of the map of the place.",
+  "now": ". Used for the Rajasthan inset of the map of the place and for Jaipur and the ten districts around it.",
+  "reason": "the boundaries now also draw the eleven districts"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "sources",
+  "was": ". CC BY 4.0. Used for monthly and yearly rain, through the district records.",
+  "now": ". CC BY 4.0. Used for monthly and yearly rain, for the 45 years of rain and for the eleven districts, through the district records.",
+  "reason": "the rain data now also draw two more figures"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-motif-sizes",
+  "was": "A gauge to print: one Sanganer cloth’s buta and sprig in the frames the sources give",
+  "now": "A gauge you can print",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-block-drawer",
+  "was": "Blocks of many shapes, set to one shared inch by the grid each was photographed on",
+  "now": "Blocks of many shapes, on one ruler",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-block-woods",
+  "was": "Five woods for a block, cut across and weighed where Gamble describes them: ardu the lightest, gurjun and shisham the heaviest",
+  "now": "Five woods for a block",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-three-blocks",
+  "was": "Rekh and datai: one buti in two blocks, and the two prints in register",
+  "now": "One small flower needs two blocks",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-tray-strike",
+  "was": "The tray and the strike: a pad to charge the block, a pad to print on",
+  "now": "The tray and the strike",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-long-cloth",
+  "was": "One length of cloth through thirteen stages, from scoured white to green and blue",
+  "now": "One cloth, thirteen stages",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-three-accounts",
+  "was": "Three accounts of the work, a century apart: what lasted and what changed",
+  "now": "Three accounts, a century apart",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-dabu-recipes",
+  "was": "Dabu by two recipes: clay or silt, lime and gum, with wheat or with molasses",
+  "now": "Dabu by two recipes",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-five-yellow",
+  "was": "Five people for yellow: four hold the corners, the fifth rubs the dye on",
+  "now": "Five people for one yellow",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "making",
+  "was": "One length of cloth through thirteen stages: yellow, then tinged, white, blue and green",
+  "now": "One cloth goes through thirteen stages",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-fortnight-pot",
+  "was": "The fortnight pot: syahi ferments for about two weeks, and kasim, studied in 2025, was strongly acid by day 14",
+  "now": "The pot that waits a fortnight",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-invisible-alum",
+  "was": "Alum prints clear, so a pinch of red earth shows the printer where it went",
+  "now": "Alum prints clear",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-chem-one-bath",
+  "was": "One bath, two colours: strike the two blocks yourself, and the red and the black come only where each block went",
+  "now": "One bath, two colours",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-madder-molecules",
+  "was": "Madder’s two colourants in three dimensions: purpurin carries one hydroxyl more than alizarin",
+  "now": "Madder’s two colourants in three dimensions",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-red-lake",
+  "was": "Five published formulas for the red lake, side by side: they disagree on which oxygens hold the aluminium, on the calcium and on the count",
+  "now": "Five formulas for one red",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-dhawai",
+  "was": "A flower boiled with the alizarin keeps the red even: without it, the GI warns of patches and staining",
+  "now": "A flower that keeps the red even",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-sun-bleach",
+  "was": "The bleach that chooses: on the wet ground the sun breaks the loose alizarin, while the lake on the print holds",
+  "now": "The sun takes the stain, not the print",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-pleated-tank",
+  "was": "Pleated into the tank: every fold is opened under the liquor, or the air keeps the blue out",
+  "now": "Air in a fold keeps the blue out",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-dabu-cracks",
+  "was": "Dabu cracks as it dries, and the indigo enters only by the cracks: thin crusts stay whole, thick ones crack fewer and wider",
+  "now": "The blue enters by the cracks",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-yellow-fix",
+  "was": "The yellow runs unless alum holds it: a few minutes in the alum, then days in the dark",
+  "now": "The yellow runs unless alum holds it",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-iron-tannin",
+  "was": "Black at once: harda’s tannin holds the iron, and the air darkens it",
+  "now": "Black at once",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "chemistry",
+  "was": "Two mordants, one red bath, and a sun that clears the ground but spares the print",
+  "now": "One bath gives two colours",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-place-map",
+  "was": "One river under five names, from the hills north of Jaipur past Sanganer to the Dhund, and where the clusters' wastewater ends",
+  "now": "One river under five names",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-ground-section",
+  "was": "Under Sanganer, up to 100 m of sand and gravel lie on fractured quartzite, and pooled wastewater sinks through the sandy soil",
+  "now": "Sand and gravel under the town",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-water-draw",
+  "was": "Sanganer block's groundwater development stands at 272.49 per cent; the city's lake has dried, and its water is piped from 120 km away",
+  "now": "More water drawn than the ground gets",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-printers-year",
+  "was": "The printer's year: 91 per cent of the rain falls from June to September, and May and June pass 33 °C",
+  "now": "Four months bring nearly all the rain",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-sun-river-bed",
+  "was": "Over the river bed the sun brings 7.20 kWh a square metre a day in May and 3.83 in December, against 5.44 over the year",
+  "now": "Nearly twice as much sun in May",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-bleach-greens",
+  "was": "Europe cleared its printed cloth on grass by night, out of strong sunshine; Sanganer lays it on the river bed by day",
+  "now": "Europe bleached by night, Sanganer by day",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-why-here",
+  "was": "Why here, in the sources' own words: six claims, two with a measurement beside them, one with a dataset, three with none",
+  "now": "Why here? Six claims",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "why-sanganer",
+  "was": "Water, sun and ground: why the sources say Sanganer, and what they measure there now",
+  "now": "Water, sun and ground",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-dams-to-channel",
+  "was": "A perennial river with a dozen dams, then a nala, then a concrete channel fed by five treatment plants",
+  "now": "From river to nala to concrete",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-nallah-bridges",
+  "was": "Along the nallah, dissolved solids, conductivity, copper and chromium peak at the Sanganer Road bridge, where the units' wastewater comes in",
+  "now": "The nallah is worst at one bridge",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-eleven-wells",
+  "was": "Under the nallah no well has iron within the desirable limit, only three have nitrate within it, and two have too much fluoride",
+  "now": "No well here has its iron right",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-market-dyes",
+  "was": "Eleven of twelve dyes bought in the Sanganer market were mutagenic in 2007; Black and Parrot green reached ratios of 94.5 and 120.6, where 2.0 is the threshold",
+  "now": "Eleven of twelve bazaar dyes were mutagenic",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-who-pays",
+  "was": "Who pays for clean water: the High Court orders the plants built from RIICO’s fines and RIICO’s and the State’s resources, the Tribunal makes the State pay Rs 100 crore, and the units’ share falls from 30 coins in 100 in 2008 to 25 in 2015",
+  "now": "Who pays for clean water",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-thirty-years",
+  "was": "Thirty years of orders: a 1991 survey of 240 units without treatment, a deadline to move in 2004, and a Tribunal committee in 2023",
+  "now": "Thirty years of orders",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-plant-scale",
+  "was": "A plant built for 12.3 million litres a day receives 0.15, while the units make about 24",
+  "now": "A treatment plant that stands nearly empty",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "river",
+  "was": "The river that became a nallah, thirty years of orders, and a treatment plant that stands nearly empty",
+  "now": "The river that became a nallah",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-age",
+  "was": "Twelve answers to how old the printing is, reaching back to the 14th century; the dated record begins in 1703",
+  "now": "How old is it? Twelve answers",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-arrivals",
+  "was": "Printers came from Gujarat, Kathiawar, Malwa and Andhra; carvers from Farrukhabad; screen printers from Sind",
+  "now": "The printers came from elsewhere",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-cloths",
+  "was": "Cloths that dated themselves: thirteen Sanganer cloths hung at their years and drawn at one scale, from a head-dress sealed in 1799 to a dupatta sealed in 1906",
+  "now": "Cloths that dated themselves",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-world",
+  "was": "A flower came in by Company trade; the cloth earned a name in Europe, America and Japan",
+  "now": "A flower came in, a name went out",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-watt",
+  "was": "Watt’s two pages of 1903: the metropolis of calico printing, in a town of dilapidated hovels",
+  "now": "Watt’s two pages of 1903",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-1851",
+  "was": "Two Sanganer cottons of about 1850, the kind whose flat decoration British critics praised at the Great Exhibition",
+  "now": "The kind of cotton Britain praised in 1851",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hist-screen",
+  "was": "Screen printing came around 1960, was recognised by the mid 1970s, and by 2016 did almost four-fifths of Jaipur’s printing",
+  "now": "The screen overtook the block",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "history",
+  "was": "Claimed for five centuries, dated by papers from 1703 and by its own cloth from 1799",
+  "now": "Claimed for centuries, dated from 1703",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-mkt-gi-record",
+  "was": "The record: application 147, the society that holds it, and 253 authorised users",
+  "now": "What the registry holds",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-mkt-export",
+  "was": "Sanganer’s ₹100 crore was almost 15% of India’s ₹690 crore hand block print exports in 2012",
+  "now": "A seventh of India’s printed exports",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-mkt-sari",
+  "was": "A sari, from hands to price: ₹9,000 of labour in a ₹20,000 sari",
+  "now": "Where the price of a sari goes",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-mkt-wages",
+  "was": "Of 681 Chhipa men, 353 earned ₹5,000 to 10,000 a month; of 34 women, 9 earned less than ₹5,000",
+  "now": "What a month of printing pays",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-mkt-counts",
+  "was": "Counts of units run from 52 to 1,255, and of people from 1,500 to 2 lakh, because each counter counted something else",
+  "now": "Nobody counts the same thing",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-one-cloth",
+  "was": "One cloth, six changes: skip the sun and the ground stays tinged; each other slip leaves its own mark on the same cloth",
+  "now": "One cloth, six changes",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-hands",
+  "was": "Six stations, from the washers to the yellow: who does each job, as the sources name them",
+  "now": "Who does which job",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-survey",
+  "was": "715 Chhipa printers, one bar per answer: the 34 women were more often settled in Jaipur, less often schooled, older, and less often content with their pay",
+  "now": "What 715 printers answered",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-voices",
+  "was": "In their own words: the cloth in demand, cloth sent from abroad to be printed, the turn to synthetic dyes, and a plant too costly for small units",
+  "now": "In their own words",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "people",
+  "was": "A skill learnt at home, passed from hand to hand down the length of a cloth, in workshops so small that every worker knows the employer",
+  "now": "A skill learnt at home",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-kin-buti",
+  "was": "One buti, four grounds: white at Sanganer, cream at Bagru, white with red and black in turn at Bagh, indigo at Kutch Ajrakh",
+  "now": "One buti, four grounds",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-kin-steps",
+  "was": "Where Bagru and Kutch Ajrakh part from Sanganer, step by step: the harda, the black and the red drawn, the rest in each craft’s own sources’ words",
+  "now": "Where Bagru and Ajrakh part ways",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-kin-days",
+  "was": "Days in the pot and days in the sun: Sanganer’s iron ferments about a fortnight, and its tapai, at eight to ten days, is the longest whitening after the red drawn here",
+  "now": "Days in the pot, days in the sun",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-same-science",
+  "was": "The same science, named in other crafts’ pages: six mechanisms this page draws, as Bagru, Bagh, Machilipatnam, Dabu and Akola’s sources tell them",
+  "now": "The same science in other crafts",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-body",
+  "was": "What block printing asks of any printer’s body: 66.3% of 80 hand block printers studied reported wrist or hand disorders, and a longer, rounded handle brought that to 36.3%",
+  "now": "What block printing asks of the body",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "kin",
+  "was": "Bagru prints Sanganer’s steps on a cream ground; Kutch Ajrakh clears its whites with dung and sun on a river bank",
+  "now": "How Bagru and Ajrakh differ",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-words",
+  "was": "Words of the workshop: 39 terms, each glossed as its source glosses it, the dye plants with their pictures",
+  "now": "Words of the workshop",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-story",
+  "was": "One cloth through its days, from a night in cow dung to a white ground in the sun, in eight drawn panels",
+  "now": "One cloth through its days",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-quiz",
+  "was": "Check yourself: 16 blanks, each a word from a sentence this page cites",
+  "now": "Check yourself",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "reading",
+  "was": "The page again in sixteen sentences, in English, Hindi and Urdu, with the workshop’s words, one cloth’s days in eight drawn panels, and sixteen questions to test it",
+  "now": "The page again in sixteen sentences",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-field-recipe",
+  "was": "A dyestuff kit and its printed card: fourteen plant materials, from two grams of harsingar flowers for half an hour to a night’s soak of sapan wood, and eight of the kit’s tubs numbered to the rows they look like",
+  "now": "A dyestuff kit and its printed card",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "field",
+  "was": "What the field team photographed in Jaipur: a dyestuff kit with its printed recipe of fourteen plants, read and translated",
+  "now": "What the field team photographed",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "fig-differ",
+  "was": "26 questions on which this page’s sources disagree, each with every reading in its source’s words",
+  "now": "Twenty-six questions the sources answer differently",
+  "reason": "a short heading; what it said stands in the line below it"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
+  "figure": "differ",
+  "was": "Where the sources differ, every reading stands in its own words, beginning with the white",
+  "now": "Where the sources differ",
+  "reason": "a short heading; what it said stands in the line below it"
+ }
+]

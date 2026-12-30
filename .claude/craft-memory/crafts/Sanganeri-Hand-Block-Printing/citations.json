@@ -25930,6 +25930,23 @@
           "locator": "§ \"Introduction\""
         }
       ]
+    },
+    "3b496f4d-f5c3-410c-b58f-098b6f3eb372": {
+      "text": "In a study of dyeing cotton with madder, 20% harda and 20% potash alum in combination impaired the colour fastness to washing and crocking, and 10% of each, applied in sequence, was the better option.",
+      "field": "CHEMISTRY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "ae30fce8-f590-5cb5-9a8f-f979f376f118",
+          "quote": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+          "locator": "page 20, section 2.2.3"
+        },
+        {
+          "sourceId": "ae30fce8-f590-5cb5-9a8f-f979f376f118",
+          "quote": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+          "locator": "page 18, heading"
+        }
+      ]
     }
   },
   "sources": {
@@ -29300,6 +29317,18 @@
       "kind": "PAPER",
       "reliability": "B",
       "page": "Block-Printing-Of-Akola"
+    },
+    "ae30fce8-f590-5cb5-9a8f-f979f376f118": {
+      "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles",
+      "authors": [
+        "Ashis Kumar Samanta"
+      ],
+      "publisher": "IntechOpen",
+      "year": 2020,
+      "url": "https://doi.org/10.5772/intechopen.92601",
+      "kind": "BOOK_CHAPTER",
+      "reliability": null,
+      "page": "Bagru-Hand-Block-Print"
     }
   }
 }
