@@ -40,5 +40,12 @@
     "was": "The vase traced in the first figure, drawn at each step",
     "now": "The vase traced in Fig. #fig-close-the-lid, drawn at each step",
     "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "what-if",
+    "was": "drawn on the vase traced in the first figure.",
+    "now": "drawn on the vase traced in Fig. #fig-close-the-lid.",
+    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
   }
 ]
