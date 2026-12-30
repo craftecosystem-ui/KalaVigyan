@@ -1770,7 +1770,8 @@ a[data-fig-ref] { white-space: nowrap; }
 .fig-notes a { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .fig-notes a:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
 @media (max-width: 639px) { .kv-btn.sm, .seg button, .fig-table > summary, .fig-key button { min-height: var(--target); } }
-.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: max(50% - 380px, 200px); overflow-x: clip; }
+.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: max(50% - 380px, 200px); --field-edge: max(var(--page) / 2 - 380px, 248px); --run-off: calc(100% - 380px - var(--page) / 2); overflow-x: clip; }
+@media (min-width: 1536px) { .kv-ch { --field: 260px; --field-edge: calc((var(--page) - var(--content-max)) / 2 + 260px); --run-off: calc((100% + 260px - var(--page)) / 2); } }
 .lc-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 .lc-key span { display: inline-flex; align-items: center; gap: 8px; }
 .lc-key i { width: 26px; height: 14px; border: 1px solid var(--ink-2); box-shadow: inset 0 0 0 2px var(--raised); }
