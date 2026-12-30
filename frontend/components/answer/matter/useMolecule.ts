@@ -5,7 +5,7 @@ import { useInView } from "framer-motion";
 
 import { ApiError } from "@/lib/api";
 import { fetchConformer } from "@/lib/conformer";
-import { loadMoleculeViewer, webglAvailable, type MoleculeScene } from "@/lib/moleculeViewer";
+import { inTurn, loadMoleculeViewer, webglAvailable, type MoleculeScene } from "@/lib/moleculeViewer";
 import { isGone } from "@/lib/placeView";
 import { ShapeError } from "@/lib/shape";
 
@@ -36,11 +36,13 @@ export function useMolecule(frameRef: RefObject<HTMLDivElement | null>, pubchemC
     let scene: MoleculeScene | null = null;
     setShown({ status: "loading", scene: null });
     Promise.all([fetchConformer(pubchemCid), loadMoleculeViewer()])
-      .then(([sdf, viewer]) => {
-        if (cancelled) return;
-        scene = viewer.show(element, sdf);
-        setShown({ status: scene ? "ready" : "hidden", scene });
-      })
+      .then(([sdf, viewer]) =>
+        inTurn(() => {
+          if (cancelled) return;
+          scene = viewer.show(element, sdf);
+          setShown({ status: scene ? "ready" : "hidden", scene });
+        })
+      )
       .catch((cause: unknown) => {
         if (cancelled) return;
         if (!(cause instanceof ApiError)) console.error(cause);

@@ -862,7 +862,8 @@ with one Play/Pause (`components/ui/PlayPauseButton`, `aria-pressed`) and its st
 its stored name, local names, role, formula (a PubChem link only with a CID) and cited facts and
 handling. A molecule loads 3Dmol.js (`lib/moleculeViewer.ts`, the one adapter, imported only when
 the block nears the viewport) and the SDF of `GET /api/molecules/{pubchemCid}/conformer`, checked
-as the PubChem adapter checks it (`lib/conformer.ts`), and turns slowly (15 degrees a second,
+as the PubChem adapter checks it (`lib/conformer.ts`), is drawn once when it is first shown, one
+molecule to a task (`inTurn`), and turns slowly (15 degrees a second,
 `MoleculeScene.spin`) once in view, holding still under the pointer, while anything in it has focus,
 while explored and when its Turn button, which reads Pause while it turns, is pressed; under either
 switch Turn turns a quarter at once (`useMoleculeTurn`, decision 0238); without WebGL, on a 404 or

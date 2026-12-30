@@ -130,7 +130,18 @@ chapter within a minute, its readiness within 75 s, and the scroll through it on
 each within 15 s, all within 60 s and at most 400 screens. A page that stalls fails its own test
 with the page, the step, and whether its script still runs or the call frames it is stuck in. Twice,
 on 28 and 29 November, a borrowing page at 360 or 834 stalled in the scroll through it and held the
-run until its 40 minutes were spent; what stalled it is not yet known, and the next stall names it.
+run until its 40 minutes were spent; what stalled it was not known then.
+
+On 30 December the same stall was traced on `/crafts/Bagru-Hand-Block-Print`, `/crafts/Kutch-Bandhani` and
+the Textiles category page. Chrome 161's compositor finishes a frame's tiles, never reports them done
+(`TileManager::DidFinishRunningTileTasksRequiredForActivation` does not come), and the page waits in
+`LayerTreeHost::WaitForCommitCompletion` for good. It came in about 1 visit in 100 with software drawing
+on GitHub's Linux runners; whether it can come with a real graphics chip is not known. So each borrowed
+page is visited with Chrome's `cc` trace on, and visited again, in a fresh context, only when the page
+stalled and that trace shows this very wait and lost report (`e2e/parity/parityDeadlock.ts`,
+`parityRepeat.ts`), at most twice a width. Each repeat is a warning on the run and is listed in
+`repeats-<slug>.json`; any other stall, a stall without a readable trace, and every other failure
+fails at once.
 
 ## Connection budget
 
