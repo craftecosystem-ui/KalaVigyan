@@ -44,11 +44,12 @@
 #fig-metre .x-g { display: grid; gap: var(--space-6); }
 #fig-metre .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-metre .fig-body .x-t p, #fig-metre .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-metre .x-t > li > svg { margin-bottom: 8px; }
+#fig-metre .x-t > li > svg, #fig-metre .x-t > div > svg { margin-bottom: 8px; }
+#fig-metre .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
 #fig-metre .mt { display: grid; gap: var(--space-4); }
 #fig-metre .mt li { display: grid; gap: 4px; }
 #fig-metre .mt li p { font: 500 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
-#fig-metre .mt-l { fill: none; stroke: var(--ink-3); stroke-width: 1.4; }
+#fig-metre .mt-l { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.4; }
 @media (min-width: 768px) { #fig-metre .mt li { grid-template-columns: 220px minmax(0, 1fr); column-gap: var(--space-6); align-items: center; } }
 #fig-sold .x-bg { fill: var(--dye-bgr-cream); }
 #fig-sold .x-man { fill: var(--dye-bgr-blue-5); }
@@ -65,10 +66,38 @@
 #fig-sold .x-g { display: grid; gap: var(--space-6); }
 #fig-sold .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-sold .fig-body .x-t p, #fig-sold .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-sold .x-t > li > svg { margin-bottom: 8px; }
+#fig-sold .x-t > li > svg, #fig-sold .x-t > div > svg { margin-bottom: 8px; }
+#fig-sold .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+@media (max-width: 639px) { #fig-sold .x-pic text { font-size: 13px; } }
 @media (min-width: 768px) { #fig-sold .x-c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 #fig-sold .sl-a { fill: none; stroke: var(--dye-bgr-blue-5); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 #fig-sold .sl-r { fill: none; stroke: var(--dye-bgr-red); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 9 7; }
+#fig-day .x-bg { fill: var(--dye-bgr-cream); }
+#fig-day .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-day .x-fem { fill: var(--dye-bgr-red); }
+#fig-day .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-day .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-day .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-day .x-red { fill: var(--dye-bgr-red); }
+#fig-day .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-day .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-day .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-day .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-day .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-day .x-g { display: grid; gap: var(--space-6); }
+#fig-day .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-day .fig-body .x-t p, #fig-day .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-day .x-t > li > svg, #fig-day .x-t > div > svg { margin-bottom: 8px; }
+#fig-day .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-day .dy { display: grid; gap: var(--space-4); }
+#fig-day .dy li { display: grid; gap: 4px; }
+#fig-day .dy li p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-day .dy-l { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.4; }
+#fig-day .dy-p { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-day .dy-p svg { max-width: 360px; }
+#fig-day .dy-on { fill: var(--madder); stroke: var(--madder); stroke-width: 1.4; }
+#fig-day .dy-off { fill: none; stroke: var(--ink-2); stroke-width: 1.6; }
+@media (min-width: 768px) { #fig-day .dy li { grid-template-columns: 300px minmax(0, 1fr); column-gap: var(--space-6); align-items: center; } #fig-day .dy-p { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -108,12 +137,31 @@
 <p class="chart-dek"><span class="s" data-src="a99f9b31">It has been reported that a metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, and that a screen print costs only 8.</span></p>
 </figcaption>
 <div class="fig-body">
-<ol class="mt"><li><p><b>By hand, natural dyes</b><br>up to Rs 90</p><svg viewBox="0 0 560 48" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="540" height="28" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li><li><p><b>By hand, synthetic pigments</b><br>Rs 18 to 50</p><svg viewBox="0 0 560 48" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="108" height="28" fill="var(--dye-bgr-blue-4)" stroke="var(--dye-bgr-rim)" stroke-width="2"/><rect x="114" y="8" width="192" height="28" fill="var(--dye-bgr-blue-4)" fill-opacity="0.45" stroke="var(--dye-bgr-blue-4)" stroke-width="2"/></svg></li><li><p><b>By screen</b><br>Rs 8</p><svg viewBox="0 0 560 48" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="48" height="28" fill="var(--dye-bgr-mud)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li></ol>
-<div class="fig-notes"><div><h4>What most then used</h4><p><span class="s" data-src="171996ff">Only 19 per cent of the printers in that survey of 80 workers used vegetable dyes. The other 81 had gone over to synthetic ones, as the market asked.</span></p></div></div>
+<ol class="mt"><li><p><b>By hand, natural dyes</b><br>up to Rs 90</p><svg class="x-pic" viewBox="-6 0 566 50" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="540" height="28" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li><li><p><b>By hand, synthetic pigments</b><br>Rs 18 to 50</p><svg class="x-pic" viewBox="-6 0 566 50" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="108" height="28" fill="var(--dye-bgr-blue-4)" stroke="var(--dye-bgr-rim)" stroke-width="2"/><rect x="114" y="8" width="192" height="28" fill="var(--dye-bgr-blue-4)" fill-opacity="0.45" stroke="var(--dye-bgr-blue-4)" stroke-width="2"/></svg></li><li><p><b>By screen</b><br>Rs 8</p><svg class="x-pic" viewBox="-6 0 566 50" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="48" height="28" fill="var(--dye-bgr-mud)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li></ol>
+<div class="x-n x-t"><div><h4>What most then used</h4><p><span class="s" data-src="171996ff">Only 19 per cent of the printers in that survey of 80 workers used vegetable dyes. The other 81 had gone over to synthetic ones, as the market asked.</span></p></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">The survey was printed in 2010 and repeats these prices from others. They are prices of that time, and not Bagru’s alone. The pale part of the second bar runs from the lowest price to the highest.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-day" data-facts="8e12cba0 e108c000 64d0dc5c 5d2294c2" aria-labelledby="fig-day-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-day-t">How much is printed, and what is left of it</h3>
+<p class="chart-dek">Metres of cloth, drawn to one scale. Look at the unit of time beside each.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="dy"><li><p><span class="s" data-src="8e12cba0">In a week, Vijendra’s father, by hand: about 35 to 40 metres, sold at the local fair.</span></p><svg class="x-pic" viewBox="-6 0 566 44" aria-hidden="true" focusable="false"><path class="dy-l" d="M6 36H546"/><rect x="6" y="6" width="12.6" height="24" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="1.6"/><rect x="18.6" y="6" width="1.8" height="24" fill="var(--dye-bgr-red)" fill-opacity="0.45" stroke="var(--dye-bgr-red)" stroke-width="2"/></svg></li><li><p><span class="s" data-src="e108c000">In a day, a small unit that prints by hand: 200 to 400 metres.</span></p><svg class="x-pic" viewBox="-6 0 566 44" aria-hidden="true" focusable="false"><path class="dy-l" d="M6 36H546"/><rect x="6" y="6" width="72.0" height="24" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="1.6"/><rect x="78.0" y="6" width="72.0" height="24" fill="var(--dye-bgr-red)" fill-opacity="0.45" stroke="var(--dye-bgr-red)" stroke-width="2"/></svg></li><li><p><span class="s" data-src="e108c000">In a day, a small unit that prints with screens: 1,000 to 1,500 metres.</span></p><svg class="x-pic" viewBox="-6 0 566 44" aria-hidden="true" focusable="false"><path class="dy-l" d="M6 36H546"/><rect x="6" y="6" width="360.0" height="24" fill="var(--dye-bgr-mud)" stroke="var(--dye-bgr-rim)" stroke-width="1.6"/><rect x="366.0" y="6" width="180.0" height="24" fill="var(--dye-bgr-mud)" fill-opacity="0.45" stroke="var(--dye-bgr-mud)" stroke-width="2"/></svg></li></ol>
+<div class="dy-p x-g x-t"><div><h4>Of 100 rupees, about 15</h4><svg viewBox="0 0 360 96" role="img" aria-label="Twenty coins of five rupees; three are filled."><circle class="dy-on" cx="20" cy="24" r="14"/><circle class="dy-on" cx="55" cy="24" r="14"/><circle class="dy-on" cx="90" cy="24" r="14"/><circle class="dy-off" cx="125" cy="24" r="14"/><circle class="dy-off" cx="160" cy="24" r="14"/><circle class="dy-off" cx="195" cy="24" r="14"/><circle class="dy-off" cx="230" cy="24" r="14"/><circle class="dy-off" cx="265" cy="24" r="14"/><circle class="dy-off" cx="300" cy="24" r="14"/><circle class="dy-off" cx="335" cy="24" r="14"/><circle class="dy-off" cx="20" cy="68" r="14"/><circle class="dy-off" cx="55" cy="68" r="14"/><circle class="dy-off" cx="90" cy="68" r="14"/><circle class="dy-off" cx="125" cy="68" r="14"/><circle class="dy-off" cx="160" cy="68" r="14"/><circle class="dy-off" cx="195" cy="68" r="14"/><circle class="dy-off" cx="230" cy="68" r="14"/><circle class="dy-off" cx="265" cy="68" r="14"/><circle class="dy-off" cx="300" cy="68" r="14"/><circle class="dy-off" cx="335" cy="68" r="14"/></svg><p>One coin is 5 rupees.</p></div><div class="x-g"><div><h4>On a saree</h4><p><span class="s" data-src="64d0dc5c">A woman of 60 in Bagru said that she used to print 4 or 5 sarees a day at Rs 100 each. Once the materials were paid for, the family was left with about 15.</span></p></div><div><h4>On a design</h4><p><span class="s" data-src="5d2294c2">When a design of Mahila Print is sold, 5 per cent of its value goes straight to the woman who drew it.</span></p></div></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The pale part of a bar runs from the lowest number to the highest. A whole unit has many hands, and the father was one printer, so the first bar cannot be set against the other two as speed.</p>
 <p class="src-line" data-src-line></p>
 
 </div>
@@ -129,7 +177,7 @@
 <div class="fig-body">
 <div class="x-g x-c2 x-t"><div><svg viewBox="0 0 328 128" class="x-pic" data-fit role="img" aria-labelledby="fig-sold-a-st fig-sold-a-sd"><title id="fig-sold-a-st">Selling at the weekly market</title><desc id="fig-sold-a-sd">An arrow runs from the maker straight to the buyer.</desc><rect class="x-bg" width="328" height="128"/><rect class="x-wh" x="14" y="40" width="92" height="40" rx="3"/><text class="lab" x="60" y="65" text-anchor="middle">maker</text><path class="sl-a" d="M118 60H208M199 53L208 60L199 67"/><rect class="x-wh" x="220" y="40" width="94" height="40" rx="3"/><text class="lab" x="267" y="65" text-anchor="middle">buyer</text></svg><h4>The hatwara</h4><p><span class="s" data-src="96f80cce">At Jaipur’s weekly markets makers sold to local buyers face to face. As export grew in the 1970s and 1980s, export houses came in between.</span></p></div>
 <div><svg viewBox="0 0 328 128" class="x-pic" data-fit role="img" aria-labelledby="fig-sold-b-st fig-sold-b-sd"><title id="fig-sold-b-st">Selling through an export house</title><desc id="fig-sold-b-sd">Arrows run from the maker to the export house and on to the buyer. A broken red arrow brings goods back to the maker.</desc><rect class="x-bg" width="328" height="128"/><rect class="x-wh" x="10" y="26" width="70" height="40" rx="3"/><text class="lab" x="45" y="51" text-anchor="middle">maker</text><path class="sl-a" d="M84 46H108M99 39L108 46L99 53"/><rect class="x-wh" x="112" y="26" width="104" height="40" rx="3"/><text class="lab" x="164" y="51" text-anchor="middle">export house</text><path class="sl-a" d="M220 46H244M235 39L244 46L235 53"/><rect class="x-wh" x="248" y="26" width="70" height="40" rx="3"/><text class="lab" x="283" y="51" text-anchor="middle">buyer</text><path class="sl-r" d="M164 72V104H45V74"/><path class="sl-r" style="stroke-dasharray:none" d="M37 83L45 72L53 83"/></svg><h4>When the goods come back</h4><p><span class="s" data-src="3bf25e50">One Bagru family had printed suit pieces worth Rs 15,000 returned for small faults, or what were called so. Nothing had been paid in advance, and the family bore all the loss.</span></p></div></div>
-<div class="fig-notes"><div><h4>Why a name was wanted</h4><p><span class="s" data-src="0781721d">Vijendra Chhipa pressed the local representatives for a registered name, so that no middleman or cheat could take the credit for the craft.</span></p></div></div>
+<div class="x-n x-t"><div><h4>Why a name was wanted</h4><p><span class="s" data-src="0781721d">Vijendra Chhipa pressed the local representatives for a registered name, so that no middleman or cheat could take the credit for the craft.</span></p></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>

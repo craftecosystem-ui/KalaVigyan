@@ -64,7 +64,9 @@
 #fig-wells .x-g { display: grid; gap: var(--space-6); }
 #fig-wells .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-wells .fig-body .x-t p, #fig-wells .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-wells .x-t > li > svg { margin-bottom: 8px; }
+#fig-wells .x-t > li > svg, #fig-wells .x-t > div > svg { margin-bottom: 8px; }
+#fig-wells .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+@media (max-width: 639px) { #fig-wells .x-pic text { font-size: 13px; } }
 #fig-wells .wl-e { fill: var(--dye-bgr-wood); }
 #fig-wells .wl-s { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
 #fig-wells .wl-t { fill: none; stroke: var(--dye-bgr-rim); stroke-width: 1.4; }
@@ -90,7 +92,8 @@
 #fig-measured .x-g { display: grid; gap: var(--space-6); }
 #fig-measured .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-measured .fig-body .x-t p, #fig-measured .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-measured .x-t > li > svg { margin-bottom: 8px; }
+#fig-measured .x-t > li > svg, #fig-measured .x-t > div > svg { margin-bottom: 8px; }
+#fig-measured .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
 #fig-measured .ms { display: grid; gap: var(--space-5); }
 #fig-measured .ms-l { fill: none; stroke: var(--ink-3); stroke-width: 1.4; }
 #fig-measured .ms-b { fill: var(--madder); }
@@ -112,11 +115,13 @@
 #fig-wheat .x-g { display: grid; gap: var(--space-6); }
 #fig-wheat .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-wheat .fig-body .x-t p, #fig-wheat .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-wheat .x-t > li > svg { margin-bottom: 8px; }
+#fig-wheat .x-t > li > svg, #fig-wheat .x-t > div > svg { margin-bottom: 8px; }
+#fig-wheat .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
 @media (min-width: 640px) { #fig-wheat .x-c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 #fig-wheat .wt-s { fill: var(--dye-bgr-wood); }
 #fig-wheat .wt-g { fill: none; stroke: var(--dye-bgr-green); stroke-width: 2.4; stroke-linecap: round; }
 #fig-wheat .wt-r { fill: none; stroke: var(--dye-bgr-wood); stroke-width: 4; stroke-linecap: round; }
+#fig-wheat .wt-n svg { max-width: 190px; }
 #fig-wheat .wt-n { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
 @media (min-width: 640px) { #fig-wheat .wt-n { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1fr); align-items: center; } }
 </style>
@@ -152,7 +157,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-dry-river" data-facts="548d7321 728c9180 88c0f2d5" aria-labelledby="fig-dry-river-t">
+<figure class="kv-fig wide" id="fig-dry-river" data-facts="548d7321 728c9180 88c0f2d5 7f46fb4f" aria-labelledby="fig-dry-river-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-dry-river-t">The river that stopped</h3>
@@ -163,7 +168,7 @@
 <svg viewBox="0 0 328 130" data-fit role="img" aria-labelledby="fig-dry-river-a-st fig-dry-river-a-sd"><title id="fig-dry-river-a-st">The river with water</title><desc id="fig-dry-river-a-sd">Water between two banks, a flat stone at its edge and cloth spread on the sand.</desc><path class="dr-s" d="M0 60H60L96 98H238L276 54H328V130H0Z"/><path class="dr-w" d="M78 78H254L238 98H96Z"/><path class="dr-c" d="M8 56H54L50 62H4Z"/><path class="dr-t" d="M252 78l20 -4l8 8l-24 6z"/><path class="dr-r" d="M110 86q8 -5 16 0t16 0M170 90q8 -5 16 0t16 0"/></svg></div>
 <div><blockquote><p>“Today though the river runs dry”</p></blockquote><p><span class="s" data-src="728c9180">Raj and Choudhuri, in 2011, add that the printers thrive in Bagru all the same, by the ways of the past.</span></p>
 <svg viewBox="0 0 328 130" data-fit role="img" aria-labelledby="fig-dry-river-b-st fig-dry-river-b-sd"><title id="fig-dry-river-b-st">The river without water</title><desc id="fig-dry-river-b-sd">The same banks and the same stone. The bed between them is cracked and empty.</desc><path class="dr-s" d="M0 60H60L96 98H238L276 54H328V130H0Z"/><path class="dr-k" d="M112 98l6 14l-5 12M150 98l-4 12l8 14M190 98l5 10l-6 16M222 98l-3 13"/><path class="dr-t" d="M252 78l20 -4l8 8l-24 6z"/></svg></div></div>
-<p class="dr-n"><span class="s" data-src="88c0f2d5">The mud is beaten out of the cloth on a flat stone, generally, says the journal, where water flows.</span> Which year the Sanjaria failed, no source we found says.</p>
+<p class="dr-n"><span class="s" data-src="88c0f2d5">The mud is beaten out of the cloth on a flat stone, generally, says the journal, where water flows.</span> <span class="s" data-src="7f46fb4f">An older account has printed pieces sent to Sanganer or to “Bagroo” for this, to be washed in the river after a soak of nearly two weeks, from which they came out with an odd rosy tint.</span> Which year the Sanjaria failed, no source we found says.</p>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>

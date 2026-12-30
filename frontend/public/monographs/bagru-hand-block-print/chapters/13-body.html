@@ -44,7 +44,28 @@
 #fig-reach .rc-n { display: grid; gap: var(--space-5); align-content: center; }
 #body .rc-n p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 @media (min-width: 1024px) { #fig-reach .rc { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); } }
-@media print { #fig-reach .rc-s { display: none; } }#fig-safer-table .x-bg { fill: var(--dye-bgr-cream); }
+@media print { #fig-reach .rc-s { display: none; } }#fig-tables-grew .x-bg { fill: var(--dye-bgr-cream); }
+#fig-tables-grew .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-tables-grew .x-fem { fill: var(--dye-bgr-red); }
+#fig-tables-grew .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-tables-grew .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-tables-grew .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-tables-grew .x-red { fill: var(--dye-bgr-red); }
+#fig-tables-grew .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-tables-grew .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-tables-grew .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-tables-grew .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-tables-grew .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-tables-grew .x-g { display: grid; gap: var(--space-6); }
+#fig-tables-grew .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-tables-grew .fig-body .x-t p, #fig-tables-grew .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-tables-grew .x-t > li > svg, #fig-tables-grew .x-t > div > svg { margin-bottom: 8px; }
+#fig-tables-grew .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+@media (max-width: 639px) { #fig-tables-grew .x-pic text { font-size: 30px; } }
+#fig-tables-grew .x-t { margin-top: var(--space-5); }
+#fig-tables-grew .tg-c { fill: var(--dye-bgr-red); }
+@media (min-width: 640px) { #fig-tables-grew .x-c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#fig-safer-table .x-bg { fill: var(--dye-bgr-cream); }
 #fig-safer-table .x-man { fill: var(--dye-bgr-blue-5); }
 #fig-safer-table .x-fem { fill: var(--dye-bgr-red); }
 #fig-safer-table .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
@@ -59,7 +80,9 @@
 #fig-safer-table .x-g { display: grid; gap: var(--space-6); }
 #fig-safer-table .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-safer-table .fig-body .x-t p, #fig-safer-table .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-safer-table .x-t > li > svg { margin-bottom: 8px; }
+#fig-safer-table .x-t > li > svg, #fig-safer-table .x-t > div > svg { margin-bottom: 8px; }
+#fig-safer-table .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+@media (max-width: 639px) { #fig-safer-table circle.sf-n { r: 16px; } #fig-safer-table .x-pic text.sf-t { font-size: 18px; } }
 #fig-safer-table .sf-n { fill: var(--dye-bgr-black); stroke: var(--dye-bgr-rim); stroke-width: 2; }
 #fig-safer-table .sf-t { font: 700 14px/1 var(--font-ui); fill: var(--dye-bgr-rim); }
 #fig-safer-table .sf-a { fill: none; stroke: var(--dye-bgr-red); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
@@ -81,7 +104,8 @@
 #fig-fourteen .x-g { display: grid; gap: var(--space-6); }
 #fig-fourteen .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-fourteen .fig-body .x-t p, #fig-fourteen .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-fourteen .x-t > li > svg { margin-bottom: 8px; }
+#fig-fourteen .x-t > li > svg, #fig-fourteen .x-t > div > svg { margin-bottom: 8px; }
+#fig-fourteen .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
 #fig-fourteen .ft-r + .ft-r { margin-top: var(--space-6); }
 #fig-fourteen .ft-r > h4 { margin-bottom: var(--space-3); padding-bottom: 6px; border-bottom: 1px solid var(--ink-1); }
 #fig-fourteen .ft-r ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
@@ -133,6 +157,29 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">Drawn after the words of the sources, not after photographs. The journal prints the pathiya’s height as 4 feet, which cannot be right for someone sitting on the floor, so the low table is drawn without a measure.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-tables-grew" data-facts="ba75f10f 3643da9d 48750ba3 c08c12b4" aria-labelledby="fig-tables-grew-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-tables-grew-t">From two feet to twenty</h3>
+<p class="chart-dek"><span class="s" data-src="ba75f10f">A workshop that once had low tables two feet long came to be fitted with tables of twenty feet, for large pieces of cloth and larger orders.</span></p>
+</figcaption>
+<div class="fig-body">
+<svg viewBox="0 0 760 200" class="x-pic" data-fit role="img" aria-labelledby="fig-tables-grew-st fig-tables-grew-sd"><title id="fig-tables-grew-st">Three tables to one scale</title><desc id="fig-tables-grew-sd">A table two feet long, close to the ground; one four feet long; and one twenty feet long, all standing on one floor. A person sits at the first.</desc><rect class="x-bg" width="760" height="200"/><path class="x-ln" d="M8 160H752"/>
+<path class="x-wood" d="M52 142H100V149H52ZM56 149V160H61V149M91 149V160H96V149"/><rect class="tg-c" x="54" y="138" width="44" height="4"/><circle fill="var(--dye-bgr-blue-5)" cx="30" cy="104" r="9"/><path fill="none" stroke="var(--dye-bgr-blue-5)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M28 118V146H48M30 122L58 134"/>
+<path class="x-wood" d="M140 104H236V111H140ZM146 111V160H152V111M224 111V160H230V111"/>
+<path class="x-wood" d="M268 96H748V103H268ZM278 103V160H285V103M428 103V160H435V103M581 103V160H588V103M731 103V160H738V103"/><path class="tg-c" d="M270 91H746V96H270Z"/>
+<text class="lab" x="76" y="188" text-anchor="middle">2 feet</text><text class="lab" x="188" y="188" text-anchor="middle">4 feet</text><text class="lab" x="508" y="188" text-anchor="middle">20 feet</text></svg>
+<div class="x-t"><div><h4>Under the table</h4><p><span class="s" data-src="3643da9d">Vijendra Chhipa’s first memory is of sitting under a table four feet square, at the feet of his father. His own large studio is lined with vast tables.</span></p></div><div><h4>Kinder to the hand</h4><p><span class="s" data-src="48750ba3">In 40 years at the work a woman of 60 had seen two changes: the sponge cushion, saanjh, which eased the strain on the hand, and tables to stand at in place of the sitting platform.</span></p></div><div><h4>And who is left behind</h4><p><span class="s" data-src="c08c12b4">Standing tables print faster, as export asks. A study of 47 women artisans of Sanganer and Bagru found that those who could not or would not use them were left with the slowest work and the lowest pay.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Lengths are to scale. No height is given for any of them, so the heights are ours.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

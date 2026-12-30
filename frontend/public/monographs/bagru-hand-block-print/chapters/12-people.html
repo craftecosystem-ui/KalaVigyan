@@ -57,7 +57,8 @@
 #fig-learned .x-g { display: grid; gap: var(--space-6); }
 #fig-learned .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-learned .fig-body .x-t p, #fig-learned .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-learned .x-t > li > svg { margin-bottom: 8px; }
+#fig-learned .x-t > li > svg, #fig-learned .x-t > div > svg { margin-bottom: 8px; }
+#fig-learned .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
 @media (min-width: 768px) { #fig-learned .x-c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 #fig-learned .ln-n { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
 #fig-learned .ln-n > div { display: contents; }
@@ -78,7 +79,9 @@
 #fig-museum .x-g { display: grid; gap: var(--space-6); }
 #fig-museum .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-museum .fig-body .x-t p, #fig-museum .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-museum .x-t > li > svg { margin-bottom: 8px; }
+#fig-museum .x-t > li > svg, #fig-museum .x-t > div > svg { margin-bottom: 8px; }
+#fig-museum .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+@media (max-width: 639px) { #fig-museum circle.mu-n { r: 25px; } #fig-museum .x-pic text.mu-t { font-size: 32px; transform: translateY(6px); } }
 #fig-museum .mu-e { fill: var(--dye-bgr-wood); }
 #fig-museum .mu-r { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 2; }
 #fig-museum .mu-s { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-black); stroke-width: 2; }
@@ -100,7 +103,7 @@
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-men-women" data-facts="4473f752 fb4f67e8 e2f1afd6" aria-labelledby="fig-men-women-t">
+<figure class="kv-fig wide" id="fig-men-women" data-facts="4473f752 e2f1afd6" aria-labelledby="fig-men-women-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-men-women-t">Colour to the men, mud to the women, and then not</h3>
@@ -108,7 +111,7 @@
 </figcaption>
 <div class="fig-body">
 <div class="mw"><div><svg viewBox="0 0 320 220" data-fit role="img" aria-labelledby="fig-men-women-a-st fig-men-women-a-sd"><title id="fig-men-women-a-st">By custom</title><desc id="fig-men-women-a-sd">At the colour table stand men, at the mud table women.</desc><rect width="320" height="220" class="mw-g"/><rect x="24" y="72" width="120" height="58" rx="3" style="fill:var(--dye-bgr-paste)" class="mw-t"/><text class="lab" x="84" y="206" text-anchor="middle">colour</text><rect x="176" y="72" width="120" height="58" rx="3" style="fill:var(--dye-bgr-mud)" class="mw-t"/><text class="lab" x="236" y="206" text-anchor="middle">mud</text><g transform="translate(54 46)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(112 46)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(84 162)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(206 46)" class="mw-f"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(264 46)" class="mw-f"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(236 162)" class="mw-f"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g></svg><h4>By custom</h4></div><div><svg viewBox="0 0 320 220" data-fit role="img" aria-labelledby="fig-men-women-b-st fig-men-women-b-sd"><title id="fig-men-women-b-st">In 2011</title><desc id="fig-men-women-b-sd">At the colour table stand men; at the mud table stand women and men.</desc><rect width="320" height="220" class="mw-g"/><rect x="24" y="72" width="120" height="58" rx="3" style="fill:var(--dye-bgr-paste)" class="mw-t"/><text class="lab" x="84" y="206" text-anchor="middle">colour</text><rect x="176" y="72" width="120" height="58" rx="3" style="fill:var(--dye-bgr-mud)" class="mw-t"/><text class="lab" x="236" y="206" text-anchor="middle">mud</text><g transform="translate(54 46)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(112 46)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(84 162)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(206 46)" class="mw-f"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(264 46)" class="mw-f"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g><g transform="translate(236 162)" class="mw-m"><path d="M-13 20V6Q-13 -4 0 -4T13 6V20Z"/><circle cy="-13" r="8"/></g></svg><h4>In 2011</h4></div></div><ul class="mw-k"><li><i class="m"></i>men</li><li><i class="f"></i>women</li></ul>
-<p class="mw-p"><span class="s" data-src="fb4f67e8">Mud also has a low table of its own, the pathiya, used mostly by older printers and by women who cannot stand for long.</span></p><p class="mw-p"><span class="s" data-src="e2f1afd6">Years later a study of 47 women artisans of Sanganer and Bagru found women gathered in mud printing, the hardest work and the worst paid, and shut out of screen printing but for the side jobs.</span></p>
+<p class="mw-p"><span class="s" data-src="e2f1afd6">Years later a study of 47 women artisans of Sanganer and Bagru found women gathered in mud printing, the hardest work and the worst paid, and shut out of screen printing but for the side jobs.</span></p>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
@@ -184,7 +187,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-makers" data-facts="9ca678a8 16e015b9 85bb2eaf afc0559a a2eac2da 2a7643d3 6ac1ee3a 5759d640" aria-labelledby="fig-makers-t">
+<figure class="kv-fig wide" id="fig-makers" data-facts="9ca678a8 16e015b9 afc0559a a2eac2da 2a7643d3 6ac1ee3a 5759d640" aria-labelledby="fig-makers-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-makers-t">Printers the sources name</h3>
@@ -192,8 +195,7 @@
 </figcaption>
 <div class="fig-body">
 <div class="mk"><blockquote><p>“so we have to fit some 20 per cent of them with 80 per cent of natural dyes”</p><footer>Ramkishore Derawala to IANS, 2019, on chemical colours</footer></blockquote>
-<div><div><h4>What Derawala remembers</h4><p><span class="s" data-src="85bb2eaf">While the cloth sold only within the district, says Derawala, block and colour went by caste; IANS dates the end of that to the early 1970s.</span></p></div>
-<div><h4>What the journal adds</h4><p><span class="s" data-src="16e015b9">It counts Ram Kishor Chhipa among the artisans whose vision and skill carried Bagru’s cloth out to the world.</span></p></div>
+<div><div><h4>Out into the world</h4><p><span class="s" data-src="16e015b9">It counts Ram Kishor Chhipa among the artisans whose vision and skill carried Bagru’s cloth out to the world.</span></p></div>
 <div><h4>Lalchand Derawala</h4><p><span class="s" data-src="a2eac2da 2a7643d3">An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans and coloured its cloth with natural dyes.</span></p></div>
 <div><h4>Vijendra Chhipa</h4><p><span class="s" data-src="5759d640">Secretary, from 2008 to 2011, of the society the community formed.</span></p></div></div></div>
 </div>

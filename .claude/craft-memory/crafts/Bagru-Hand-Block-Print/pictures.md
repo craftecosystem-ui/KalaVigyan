@@ -15,7 +15,7 @@ Picture slots for the figures in `storyboard.md`, with real candidates. Checked 
 
 **Permission confirmed by the site's owner in chat, 30 December 2026**, for: Penn Museum 88-16-37, the ten cloths printed by Giriraj Prasad Chhipa, the four Google Arts pictures below, and the V&A's pictures at full size. We hold no written document and were told no terms or end date. They are **not openly licensed**: their credit reads "used with permission", as InsideWood's does on Udayagiri's page (lesson 47), and `img/credits.json` keeps the sentence above in each entry.
 
-**Missing in the repository's rules:** decision 0258 keeps unknown terms refused, and no decision or check knows a picture shown by permission: whether it may be cropped, handed on in a file, or must come down on a date. A new decision should say so. Until then these files are not to be handed on.
+**The rule for them** is [decision 0311](../../../../docs/decisions/0311-a-page-built-by-hand-may-show-pictures-used-with-permission-named-by-their-holder-and-never-handed-on.md): shown on the page only, never handed on in a file, a share card or an answer; the V&A's come down or are licensed anew by December 2031.
 
 | Picture | Rights holder | File used | Where |
 |---|---|---|---|
