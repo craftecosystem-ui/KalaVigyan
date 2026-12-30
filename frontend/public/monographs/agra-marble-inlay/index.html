@@ -2159,6 +2159,8 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (min-width: 1100px) and (max-width: 1599px) { #fig-petal-lamp .pl { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-petal-lamp .lamp, :root:not([data-reduced-motion="true"]) #fig-petal-lamp .pl-dark { transition: opacity 500ms ease; } :root:not([data-reduced-motion="true"]) #fig-petal-lamp .pt.set { animation: stones-pl-set 380ms ease; } }
 @keyframes stones-pl-set { from { transform: scale(1.07); } }
+#fig-beds .bd-w text.st-h[y="290"] { transform: translateY(-5px); }
+@media (min-width: 1024px) { #fig-stone-roads .sr { display: block; columns: 2; column-gap: var(--space-7); } #fig-stone-roads .sr > svg { margin-bottom: var(--space-5); break-inside: avoid; } #fig-stone-roads .sr-h { break-after: avoid; } #fig-stone-roads .sr-key li { break-inside: avoid; } }
 #marble .c-carn { fill: var(--dye-agra-carnelian, var(--sunk)); }
 #marble .c-lapis { fill: var(--dye-agra-lapis, var(--sunk)); }
 #marble .c-marble { fill: var(--dye-agra-makrana, var(--raised)); }
@@ -2258,6 +2260,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (min-width: 768px) { #marble .rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } #fig-glow .pics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { #marble .two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; } #marble .rows.r3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } #fig-grains .gr-two { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: var(--space-7); align-items: start; } }
 @media print { #fig-double .db-ctl { display: none; } }
+#marble #fig-glow .pics + .two { margin-top: var(--space-6); }
 #makrana .mk-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 @media (min-width: 768px) { #makrana .mk-open { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; } }
 #makrana .fig-cap { margin-top: var(--space-3); font-size: var(--text-body-sm); }
@@ -2376,6 +2379,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-mak-cost .sl-lbox { fill: var(--raised); stroke: var(--rule-strong); stroke-width: 0.8; }
 #fig-mak-cost [data-on] .mx-row { opacity: 0.35; }
 #fig-mak-cost [data-on="0"] .mx-row[data-r="0"], #fig-mak-cost [data-on="1"] .mx-row[data-r="1"], #fig-mak-cost [data-on="2"] .mx-row[data-r="2"], #fig-mak-cost [data-on="3"] .mx-row[data-r="3"], #fig-mak-cost [data-on="4"] .mx-row[data-r="4"], #fig-mak-cost [data-on="5"] .mx-row[data-r="5"] { opacity: 1; }
+#fig-mak-pit svg text.ax[y="50"] { transform: translateY(9px); } #fig-mak-cost svg text.lab[y="210"] { transform: translateY(-6px); }
 #making .st-a { fill: var(--dye-agra-carnelian, var(--rule-strong)); stroke: var(--ink-1); stroke-width: 1; stroke-linejoin: round; }
 #making .st-b { fill: var(--dye-agra-black-marble, var(--ink-2)); stroke: var(--ink-1); stroke-width: 1; stroke-linejoin: round; }
 #making .mk-key { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
@@ -3213,6 +3217,7 @@ body.kv-has-player #toasts { bottom: 112px; }
   #fig-ppl-line .vo-row { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
   #fig-ppl-dust .du-pair, #fig-ppl-dust .du-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
 }
+#fig-ppl-body .bd-svg text.lab[y="498"] { transform: translateY(-5px); } #fig-ppl-body .bd-svg text.lab[y="515"] { transform: translateY(-7px); } #fig-ppl-body .bd-svg text.lab[y="531"] { transform: translateY(-9px); }
 #fig-what-if .slab { fill: var(--dye-agra-makrana, var(--raised)); stroke: var(--dye-agra-soot); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-what-if .pc { stroke: var(--dye-agra-soot); stroke-width: 0.7; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-what-if .c-carn { fill: var(--dye-agra-carnelian, var(--sunk)); }
@@ -3316,6 +3321,7 @@ body.kv-has-player #toasts { bottom: 112px; }
   #kin .kn-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
   #fig-kin-shared .sh-list { columns: 2; column-gap: var(--space-7); }
 }
+#fig-kin-ladder .kl-svg text.lab[transform] { paint-order: stroke; stroke: var(--sunk); stroke-width: 8px; stroke-linejoin: round; }
 #reading .rd-block { margin-top: var(--space-2); }
 #reading .htr { padding: var(--space-5) var(--space-4); background: var(--sunk); border-top: 1px solid var(--ink-1); }
 #reading .htr .rd-d { margin-top: var(--space-1); }

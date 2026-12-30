@@ -203,6 +203,8 @@
 @media (min-width: 1100px) and (max-width: 1599px) { #fig-petal-lamp .pl { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-petal-lamp .lamp, :root:not([data-reduced-motion="true"]) #fig-petal-lamp .pl-dark { transition: opacity 500ms ease; } :root:not([data-reduced-motion="true"]) #fig-petal-lamp .pt.set { animation: stones-pl-set 380ms ease; } }
 @keyframes stones-pl-set { from { transform: scale(1.07); } }
+#fig-beds .bd-w text.st-h[y="290"] { transform: translateY(-5px); }
+@media (min-width: 1024px) { #fig-stone-roads .sr { display: block; columns: 2; column-gap: var(--space-7); } #fig-stone-roads .sr > svg { margin-bottom: var(--space-5); break-inside: avoid; } #fig-stone-roads .sr-h { break-after: avoid; } #fig-stone-roads .sr-key li { break-inside: avoid; } }
 </style>
 <div class="kv-wrap kv-chapter">
 
