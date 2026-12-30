@@ -49,6 +49,15 @@
 .kv-mast:has(+ #answer) .mp-k { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
 .kv-mast:has(+ #answer) .mp-t { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
 @media print { .kv-mast:has(+ #answer) .mast-dip { display: none; } }
+@media screen and (min-width: 1024px) and (max-width: 1151px) {
+  .kv-mast:has(+ #answer) .kv-mast-grid { display: flow-root; --mast-gap: clamp(40px, 4.4vw, 80px); }
+  .kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { float: left; width: calc((100% - var(--mast-gap)) * 5 / 12 - 12px); }
+  .kv-mast:has(+ #answer) .kv-mast-grid > .plate { float: right; width: calc((100% - var(--mast-gap)) * 7 / 12); }
+  .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { display: contents; }
+  .kv-mast:has(+ #answer) .kv-mast-lede > .t-lede { float: left; clear: left; width: calc((100% - var(--mast-gap)) * 5 / 12); margin-top: 32px; }
+  .kv-mast:has(+ #answer) .kv-mast-lede > .mast-parts { float: right; clear: right; width: calc((100% - var(--mast-gap)) * 7 / 12); }
+  .kv-mast:has(+ #answer) .kv-mast-lede > .kv-actions { float: left; clear: left; width: calc((100% - var(--mast-gap)) * 5 / 12); }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">

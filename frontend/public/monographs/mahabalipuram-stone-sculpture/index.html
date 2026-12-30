@@ -1827,6 +1827,15 @@ a[data-fig-ref] { white-space: nowrap; }
 .kv-mast:has(+ #answer) .mp-k { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
 .kv-mast:has(+ #answer) .mp-t { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
 @media print { .kv-mast:has(+ #answer) .mast-dip { display: none; } }
+@media screen and (min-width: 1024px) and (max-width: 1151px) {
+  .kv-mast:has(+ #answer) .kv-mast-grid { display: flow-root; --mast-gap: clamp(40px, 4.4vw, 80px); }
+  .kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { float: left; width: calc((100% - var(--mast-gap)) * 5 / 12 - 12px); }
+  .kv-mast:has(+ #answer) .kv-mast-grid > .plate { float: right; width: calc((100% - var(--mast-gap)) * 7 / 12); }
+  .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { display: contents; }
+  .kv-mast:has(+ #answer) .kv-mast-lede > .t-lede { float: left; clear: left; width: calc((100% - var(--mast-gap)) * 5 / 12); margin-top: 32px; }
+  .kv-mast:has(+ #answer) .kv-mast-lede > .mast-parts { float: right; clear: right; width: calc((100% - var(--mast-gap)) * 7 / 12); }
+  .kv-mast:has(+ #answer) .kv-mast-lede > .kv-actions { float: left; clear: left; width: calc((100% - var(--mast-gap)) * 5 / 12); }
+}
 #work .plate .ph { position: relative; }
 #work .ov { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
 #work .pin circle { r: calc(11px * var(--k, 1)); fill: var(--dye-mss-card); stroke: var(--dye-mss-ink); stroke-width: 2; vector-effect: non-scaling-stroke; }
@@ -1856,6 +1865,8 @@ a[data-fig-ref] { white-space: nowrap; }
 #work .ui { font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
 @media (min-width: 1024px) { #work svg[data-fit] .tag { display: block; } }
 #fig-one-street { --fig-drawing-max: 100%; }
+#fig-one-street svg[data-fit] .tag[x="165"] { transform: translate(calc(-14px * var(--k, 1)), calc(27px * var(--k, 1))); }
+#fig-one-street svg[data-fit] .tag[x="1195"] { transform: translate(calc(-10px * var(--k, 1)), calc(-17px * var(--k, 1))); }
 #fig-one-street .os2-keys, #fig-signs-on-a-face .sf-keys, #fig-plain-and-ornate .po-keys { margin-bottom: var(--space-4); }
 #fig-one-street .os2-list { margin-top: var(--space-4); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2) var(--space-3); font: 400 var(--text-label)/1.4 var(--font-ui); }
 #fig-one-street .os2-list li + li { margin-top: 0; }
@@ -2589,6 +2600,9 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-where-gods-went { --fig-drawing-max: 640px; } #fig-price-cubes { --fig-drawing-max: 540px; } @media (min-width: 1024px) { #fig-price-cubes .fig-dn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; } #fig-price-cubes .fig-notes { margin: 0; columns: 1; } }
 #market .m-pol.bar { stroke: var(--dye-mss-card); stroke-width: 2.6; }
 #fig-where-gods-went .way, #fig-where-gods-went .waye { transition: none; }
+#fig-where-gods-went svg[data-fit] .ml[x="163.5"] { text-anchor: start; transform: translate(16.5px, clamp(-18px, calc(40px - 58px * var(--k, 1)), 0px)); }
+#fig-where-gods-went svg[data-fit] .ml[x="139"] { transform: translateX(calc(-3px - 5px * var(--k, 1))); }
+#fig-where-gods-went svg[data-fit] .ml[x="6"] { transform: translateY(max(0px, calc(131px * var(--k, 1) - 50px))); }
 #fig-where-gods-went [data-v="named"] [data-t="open"], #fig-where-gods-went [data-v="open"] [data-t="named"] { opacity: 0.15; } #fig-where-gods-went [data-v="named"] [data-t="open"] text, #fig-where-gods-went [data-v="open"] [data-t="named"] text, #fig-where-gods-went [data-v="named"] text[data-t="open"], #fig-where-gods-went [data-v="open"] text[data-t="named"] { visibility: hidden; }
 @media (min-width: 768px) { #market .gr { grid-template-columns: repeat(2, minmax(0, 1fr)); } #market .gr + .gr .gb, #market .gb { border-inline-start: 1px solid var(--dye-mss-line); } }
 @media (max-width: 767px) { #market .shop .ph { aspect-ratio: 1 / 1; } #market .shop .ph img { height: 100%; } }
