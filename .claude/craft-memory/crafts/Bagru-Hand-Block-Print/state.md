@@ -12,9 +12,11 @@ New facts enter only through KalaVigyan's own server (`propose_facts`). The lapt
 
 | | Drafted | Sent | Published |
 |---|---|---|---|
-| Lane A | 0 | 0 | 0 |
+| Lane A | 72 (`proposals-a.json`, log in `research-a.md`) | 0 | 0 |
 | Lane B | 0 | 0 | 0 |
 | Lane C | 0 | 0 | 0 |
+
+Lane A stays with the laptop's first helper, with the shell and this file. Lanes B and C went to two other helpers on 30 December, on the branches `craft-lane/bgr-research-b` and `craft-lane/bgr-research-c`; they are merged here when the lead says so.
 
 ## Done
 
