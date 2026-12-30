@@ -15,8 +15,8 @@ from app.services.monograph_generated_why_here import (
     ground_hash,
     kept_refs,
     note_readings,
-    why_here_label,
     why_here_entry,
+    why_here_label,
     with_why_here,
 )
 
