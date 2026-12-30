@@ -2,6 +2,15 @@
 <style>
 #mud .fig-notes > div { break-inside: avoid; }
 #mud h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-mud-cloth .mc, #fig-mud-cloth .mc-n, #fig-overnight .on-w { display: grid; gap: var(--space-6); }
+#fig-mud-cloth .mc-a { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2.4; }
+#fig-mud-cloth svg { max-width: 300px; border: 2px solid var(--dye-bgr-rim); border-radius: 3px; }
+#fig-mud-cloth h4 { margin-top: 10px; }
+#fig-mud-cloth .mc-n p, #fig-overnight .on-w h4 + p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-overnight .on-w { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-overnight .on-w > div { display: grid; gap: var(--space-5); align-content: center; }
+@media (min-width: 640px) { #fig-mud-cloth .mc-n { grid-template-columns: repeat(2, minmax(0, 1fr)); } #fig-overnight .on-w { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); } }
+@media (min-width: 1024px) { #fig-mud-cloth .mc { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: var(--space-7); } #fig-mud-cloth .mc-n { grid-template-columns: minmax(0, 1fr); align-content: space-between; } }
 #fig-three-muds { --fig-drawing-max: 640px; }
 #fig-three-muds .tm { width: 100%; table-layout: fixed; }
 #fig-three-muds .tm th { padding: 4px 8px 4px 0; text-align: start; vertical-align: middle; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
@@ -100,6 +109,29 @@
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
+<figure class="kv-fig wide" id="fig-mud-cloth" data-facts="155bfcff 0227e893 da08681e 26b28010" aria-labelledby="fig-mud-cloth-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-mud-cloth-t">Printed in mud, and waiting</h3>
+<p class="chart-dek"><span class="s" data-src="26b28010">Dabu takes its name from dabana, a Hindi word for pressing.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="mc"><figure class="plate" id="pic-mud-cloth-kaladera">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/mud-cloth-kaladera-500.jpg" srcset="/monographs/bagru-hand-block-print/img/mud-cloth-kaladera-500.jpg 500w, /monographs/bagru-hand-block-print/img/mud-cloth-kaladera-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="720" alt="A heap of thin pale cotton printed in brown: sprays of leaves across the middle, and borders of suns, flowers, zigzags and dots." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Mud resist printed with a wooden block at Kaladera, May 2013. By the look of it, the mud is still on.</p><p class="credit" data-credit="mud-cloth-kaladera"></p></figcaption>
+</figure>
+<div class="mc-n"><div><svg viewBox="0 0 240 120" data-fit role="img" aria-labelledby="fig-mud-cloth-tor-st fig-mud-cloth-tor-sd"><title id="fig-mud-cloth-tor-st">Mud on the outline</title><desc id="fig-mud-cloth-tor-sd">A leaf edged with a band of mud, and the same leaf blue on a pale ground.</desc><rect width="240" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(6 2) scale(0.95)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-mud);stroke-width:7;stroke-linejoin:round"/></g><path d="M124 60H140M134 53l7 7l-7 7" class="mc-a"/><g transform="translate(140 0)"><rect width="100" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(-4 8) scale(0.88)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-blue-3);stroke:var(--dye-bgr-black);stroke-width:4"/></g></g></svg><div><h4>Tor datai: guard the line</h4><p><span class="s" data-src="155bfcff">The mud covers the outline that the iron paste drew. The motif takes colour, and the cloth round it stays as it was.</span></p></div></div>
+<div><svg viewBox="0 0 240 120" data-fit role="img" aria-labelledby="fig-mud-cloth-podh-st fig-mud-cloth-podh-sd"><title id="fig-mud-cloth-podh-st">Mud on the leaf</title><desc id="fig-mud-cloth-podh-sd">A leaf filled with mud, and the same leaf pale on a blue ground.</desc><rect width="240" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(6 2) scale(0.95)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-mud);stroke:var(--dye-bgr-black);stroke-width:7;stroke-linejoin:round"/></g><path d="M124 60H140M134 53l7 7l-7 7" class="mc-a"/><g transform="translate(140 0)"><rect width="100" height="120" style="fill:var(--dye-bgr-blue-3)"/><g transform="translate(-4 8) scale(0.88)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-black);stroke-width:4"/></g></g></svg><div><h4>Podh datai: guard the plant</h4><p><span class="s" data-src="0227e893">The mud covers a leaf or a stem before the blue. The ground takes colour, and the motif keeps what it had.</span></p></div></div></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The two leaves are drawn, in one blue, by the names Kaur gives. The photograph’s page says where and how the cloth was printed; it does not say which mud it is, or what was done to it next.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
 <figure class="kv-fig wide" id="fig-three-muds" data-facts="2e92fe19" aria-labelledby="fig-three-muds-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
@@ -185,7 +217,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-overnight" data-facts="725edad7 836be213 7c8e62a9 7b517c38 647b6412" aria-labelledby="fig-overnight-t">
+<figure class="kv-fig wide" id="fig-overnight" data-facts="725edad7 836be213 7c8e62a9 7b517c38 647b6412 da08681e" aria-labelledby="fig-overnight-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-overnight-t">Trodden, left for a night, strained</h3>
@@ -198,10 +230,14 @@
 <li class="dark"><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path class="on-c" d="M40 62H120L112 102H48Z"/><path class="on-l" d="M36 58H124M44 104H116"/><path class="on-m" d="M112 14A18 18 0 1 0 130 38A15 15 0 0 1 112 14Z"/></svg><h4>A second night</h4><p>The paste rests before it is strained.</p></li>
 <li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path class="on-n" d="M30 30Q80 74 130 30"/><path class="on-c" d="M44 40Q80 66 116 40Z"/><path class="on-dr" d="M66 66V84M80 70V90M94 66V84"/><path class="on-c" d="M50 92H110L104 112H56Z"/><path class="on-l" d="M46 90H114"/></svg><h4>Strained into its pot</h4><p><span class="s" data-src="836be213 7b517c38">It goes through fine muslin, and the finished mud is kept in a clay pot called mardia.</span></p></li>
 </ol>
+<div class="on-w"><figure class="plate" id="pic-pastes-by-hand">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/pastes-by-hand-500.jpg" srcset="/monographs/bagru-hand-block-print/img/pastes-by-hand-500.jpg 500w, /monographs/bagru-hand-block-print/img/pastes-by-hand-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="983" alt="Two hands stir a dark paste in a bucket on a green sheet; round it stand buckets of white and of grey-brown paste." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Pastes stirred by hand at the Centre’s toolkit workshop for block printing, June 2026.</p><p class="credit" data-credit="pastes-by-hand"></p></figcaption>
+</figure><div><div><h4>Where the mud lay before</h4><p><span class="s" data-src="da08681e">Apparel magazine tells of mud dug from a dry pond, and soaked overnight in a tank of its own.</span></p></div><div><h4>What a hand can tell</h4><p>Lumps would block the fine cut of a block, and paste that is too thin runs. Our sources give no measure for when the mud is right: they give nights, feet and a cloth to strain it through.</p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">The steps are Kaur’s, for kalidar dabu as it is made in Rajasthan. The second night and the straining are in Raj and Choudhuri’s account too. The drawings are ours.</p>
+<p class="fig-cap">The steps are Kaur’s, for kalidar dabu as it is made in Rajasthan. The second night and the straining are in Raj and Choudhuri’s account too. The drawings are ours. The photograph’s record does not say what is in the buckets.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

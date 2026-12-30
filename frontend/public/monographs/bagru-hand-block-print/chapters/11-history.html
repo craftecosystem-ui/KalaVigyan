@@ -27,6 +27,10 @@
 #fig-dabu-roads .dr-n { fill: var(--ink-3); }
 #fig-dabu-roads .dr-p { fill: var(--dye-bgr-blue-2); stroke: var(--ink-1); stroke-width: 2; }
 #fig-dabu-roads .dr-r { fill: none; stroke: var(--ink-1); stroke-width: 2.4; }
+#fig-dabu-roads .dw-g { display: grid; gap: var(--space-6); margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-dabu-roads .dw-g > div { display: grid; gap: var(--space-5); align-content: center; }
+#fig-dabu-roads .dw-g h4 { margin-block: 0 4px; padding-top: 0; border-top: 0; }
+#fig-dabu-roads .dw-g h4 + p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-dabu-roads .is-dot { stroke-dasharray: 3 6; }
 #fig-dabu-roads h4 { margin-block: var(--space-3) 4px; padding-top: 8px; border-top: 1px solid var(--ink-1); }
 #fig-dye-change ol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-block: var(--space-3); }
@@ -44,6 +48,7 @@
 #fig-market-turns .mt-y { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
 @media (min-width: 640px) {
 #fig-dabu-roads .dw { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-dabu-roads .dw-g { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
 #fig-market-turns .mt { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #fig-dye-change .dc-n { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
 }
@@ -93,7 +98,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-dabu-roads" data-facts="f365de20 282436be da503561" aria-labelledby="fig-dabu-roads-t">
+<figure class="kv-fig wide" id="fig-dabu-roads" data-facts="f365de20 282436be da503561 237951f2" aria-labelledby="fig-dabu-roads-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-dabu-roads-t">Three stories of where mud printing began</h3>
@@ -105,6 +110,10 @@
 <li class=""><svg viewBox="0 0 300 90" data-fit role="img" aria-labelledby="fig-dabu-roads-b-st fig-dabu-roads-b-sd"><title id="fig-dabu-roads-b-st">From India to Central Asia</title><desc id="fig-dabu-roads-b-sd">An arrow runs from India to Central Asia, where a piece of cloth is drawn.</desc><path class="dr-r" d="M84 40H196M188 33l9 7l-9 7"/><circle cx="66" cy="40" r="13" class="dr-on"/><text class="lab" x="66" y="78" text-anchor="middle">India</text><rect class="dr-p" x="212" y="22" width="36" height="36"/><text class="lab" x="230" y="78" text-anchor="middle">Central Asia</text></svg><h4>Carried out of India</h4><p><span class="s" data-src="282436be">Kaur tells of a dabu piece of the eighth century, found in Central Asia and believed to have been printed in India.</span></p></li>
 <li class=""><svg viewBox="0 0 300 90" data-fit role="img" aria-labelledby="fig-dabu-roads-c-st fig-dabu-roads-c-sd"><title id="fig-dabu-roads-c-st">From China to India</title><desc id="fig-dabu-roads-c-sd">A dotted arrow runs from China to India.</desc><path class="dr-r is-dot" d="M212 40H92"/><path class="dr-r" d="M100 33l-9 7l9 7"/><circle cx="66" cy="40" r="8" class="dr-n"/><text class="lab" x="66" y="78" text-anchor="middle">India</text><circle cx="230" cy="40" r="13" class="dr-on"/><text class="lab" x="230" y="78" text-anchor="middle">China</text></svg><h4>Brought from China</h4><p><span class="s" data-src="da503561">IANS writes that the print is believed to have come from China, and does not say who believes it.</span></p></li>
 </ol>
+<div class="dw-g"><figure class="plate" id="pic-resist-fragment-met">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/resist-fragment-met-500.jpg" srcset="/monographs/bagru-hand-block-print/img/resist-fragment-met-500.jpg 500w, /monographs/bagru-hand-block-print/img/resist-fragment-met-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="822" alt="A torn piece of blue cotton covered with small pale wheels and crosses in slanting rows." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">What has lasted: a cotton found in Egypt, dated by the Metropolitan Museum to the 13th or 14th century. Its record says block printed and resist dyed.</p><p class="credit" data-credit="resist-fragment-met"></p></figcaption>
+</figure><div><div><h4>A resist, but which?</h4><p>The pale wheels were covered while the rest took the blue: that much can be read from the cloth. The record does not say if the cover was mud, wax or something else, so this piece settles none of the three stories.</p></div><div><h4>Two words in old books</h4><p><span class="s" data-src="237951f2">Kaur points to writings of the medieval age. They have a word for the printing trade, uchcho, and one for the printer, champai.</span></p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
@@ -115,7 +124,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-dye-change" data-script="/monographs/bagru-hand-block-print/figures/fig-dye-change.js" data-facts="2373db17 0176028f 3fe36ff7 877223a4" aria-labelledby="fig-dye-change-t">
+<figure class="kv-fig wide" id="fig-dye-change" data-script="/monographs/bagru-hand-block-print/figures/fig-dye-change.js" data-facts="2373db17 0176028f 877223a4" aria-labelledby="fig-dye-change-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-dye-change-t">The root became a powder, and the steps stayed</h3>
@@ -126,7 +135,7 @@
 <div><h4>Red</h4><ol><li>harda</li><li>alum print</li><li>wait, wash</li><li class="x red" data-bead><span data-a>madder root</span><span data-b>synthetic alizarin</span></li><li>copper pot</li></ol><p><span class="s" data-src="2373db17">In 2011 the journal describes the bath as madder’s, and says that synthetic alizarin was then in use because the plant kind was short.</span></p></div>
 <div><h4>Blue</h4><ol><li>mud print</li><li>dry</li><li class="x blue" data-bead><span data-a>plant indigo</span><span data-b>synthetic granules</span></li><li>vat</li><li>air</li></ol><p><span class="s" data-src="0176028f">The same journal has synthetic indigo, bought as granules, in use as well.</span></p></div>
 <div class="fig-key" data-keys hidden role="group" aria-label="The dye"><button type="button" aria-pressed="true" data-s="both">Both</button><button type="button" aria-pressed="false" data-s="a">From the plant</button><button type="button" aria-pressed="false" data-s="b">From the factory</button></div></div>
-<div class="dc-n"><p><span class="s" data-src="877223a4">The printer Ramkishore Derawala told IANS what goes into the workshop’s own dyes: pomegranate rind, onion leftovers, turmeric, alum and iron horseshoes.</span></p><p><span class="s" data-src="3fe36ff7">Kathju and Kashyap, who quote the craft house Gaatha, wrote in 2025 that chemical dyes are used in abundance at Bagru and Sanganer, and natural ones only to order.</span></p></div>
+<div class="dc-n"><p><span class="s" data-src="877223a4">The printer Ramkishore Derawala told IANS what goes into the workshop’s own dyes: pomegranate rind, onion leftovers, turmeric, alum and iron horseshoes.</span></p><p>How much of Bagru’s colour is natural now has three answers, side by side in <a class="kv-figref inline" href="#fig-dye-shares" data-fig-ref></a>.</p></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>

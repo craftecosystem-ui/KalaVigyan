@@ -13,7 +13,7 @@ New facts enter only through KalaVigyan's own server (`propose_facts`). The lapt
 | | Drafted | Sent | Published |
 |---|---|---|---|
 | Lane A, closed as drafted | 93 from 23 works (`proposals-a.json`, log in `research-a.md`; the target was 140 from 42, and the log says what was searched and not found) | 0 | 0 |
-| Lane B, drafted and read a second time | 102 ready from 36 works (`proposals-b.json`, log in `notes-b.md`); 5 set apart in `held-back-b.json`, 5 dropped as repeats | 0 | 0 |
+| Lane B, drafted and read a second time | 102 ready from 34 web addresses (`proposals-b.json`, log in `notes-b.md`); 5 set apart in `held-back-b.json`, 5 dropped as repeats | 0 | 0 |
 | Lane C, drafted and read a second time | 176 ready from 32 addresses (`proposals-c.json`, log in `notes-c.md`; 19 statements put right in the second reading); 7 more set apart in `held-back-c.json`, not to be sent | 0 | 0 |
 
 Lane A stays with the laptop's first helper, with the shell and this file. Lanes B and C went to two other helpers on 30 December, on the branches `craft-lane/bgr-research-b` and `craft-lane/bgr-research-c`; they are merged here when the lead says so. Both were merged on 30 December.

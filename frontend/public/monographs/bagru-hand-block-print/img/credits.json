@@ -140,6 +140,118 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-30",
       "changes": "made smaller"
+    },
+    "mud-cloth-kaladera": {
+      "files": [
+        "mud-cloth-kaladera-500.jpg",
+        "mud-cloth-kaladera-960.jpg"
+      ],
+      "shows": "A heap of thin pale cotton printed all over with brown mud: sprays of leaves in the middle, and borders of suns, flowers and zigzags, photographed at Kaladera in May 2013",
+      "author": "India Water Portal",
+      "licence": "CC BY-NC-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "source": "https://www.flickr.com/photos/21623815@N03/14696093472",
+      "via": "Flickr",
+      "retrieved": "2026-12-30",
+      "changes": "resized"
+    },
+    "drill-at-kaladera": {
+      "files": [
+        "drill-at-kaladera-500.jpg",
+        "drill-at-kaladera-960.jpg"
+      ],
+      "shows": "A red and yellow drilling rig with a tall mast stands on bare ground among trees at Kaladera, one person beside it, photographed in May 2013",
+      "author": "India Water Portal",
+      "licence": "CC BY-NC-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "source": "https://www.flickr.com/photos/21623815@N03/14696475885",
+      "via": "Flickr",
+      "retrieved": "2026-12-30",
+      "changes": "resized"
+    },
+    "pastes-by-hand": {
+      "files": [
+        "pastes-by-hand-500.jpg",
+        "pastes-by-hand-960.jpg"
+      ],
+      "shows": "Two hands stirring a dark paste in a bucket, beside buckets of white and of brown paste, at the Centre's toolkit workshop, 22 June 2026",
+      "author": "Sanjay Chhipa",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/0a0a9b1b-e1df-52d4-9e20-47940b6064b0",
+      "via": "Field Repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "pale-cloth": {
+      "files": [
+        "pale-cloth-500.jpg",
+        "pale-cloth-960.jpg"
+      ],
+      "shows": "A square of thin pale cotton lying on a cover stained with black strikes of blocks, at the Centre's toolkit workshop, 22 June 2026",
+      "author": "Sanjay Chhipa",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/a7875cfc-47b9-526d-8fc5-664225a37332",
+      "via": "Field Repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "resist-fragment-met": {
+      "files": [
+        "resist-fragment-met-500.jpg",
+        "resist-fragment-met-960.jpg"
+      ],
+      "shows": "A torn piece of old cotton, blue with small pale wheels and crosses in rows, 13th to 14th century, found in Egypt",
+      "author": "The Metropolitan Museum of Art",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.metmuseum.org/art/collection/search/448531",
+      "via": "The Met Open Access",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "dabu-three-blues": {
+      "files": [
+        "dabu-three-blues-500.jpg",
+        "dabu-three-blues-868.jpg"
+      ],
+      "shows": "Dabu-printed cotton in three tones: near-white leaves and lines, mid-blue leaves and zigzags, and a dark blue ground",
+      "author": "Aayushimundada",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dabu_Printed_Fabric.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "resized"
+    },
+    "ghagra-rajasthan": {
+      "files": [
+        "ghagra-rajasthan-500.jpg",
+        "ghagra-rajasthan-576.jpg"
+      ],
+      "shows": "Part of a gathered cotton skirt from Rajasthan, about 1855 to 1879: black, with rows of red, white-dotted fruits or flowers on mustard-yellow stalks",
+      "author": "© Victoria and Albert Museum, London",
+      "licence": "V&A non-commercial terms",
+      "licenceUrl": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+      "source": "https://collections.vam.ac.uk/item/O475764/",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "resized"
+    },
+    "block-jaipur": {
+      "files": [
+        "block-jaipur-500.jpg",
+        "block-jaipur-768.jpg"
+      ],
+      "shows": "A block of shisham wood carved with rows of small flowers, its handle showing behind, cut at Jaipur in 2015",
+      "author": "© Victoria and Albert Museum, London",
+      "licence": "V&A non-commercial terms",
+      "licenceUrl": "https://www.vam.ac.uk/info/va-websites-terms-conditions",
+      "source": "https://collections.vam.ac.uk/item/O1317648/",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "resized"
     }
   }
 }

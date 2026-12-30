@@ -1,5 +1,19 @@
 <section class="kv-ch" id="body" data-label="The body" data-rail="Body" aria-labelledby="body-h">
 <style>
+#fig-postures .pt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); }
+#fig-postures svg { max-width: 260px; }
+#fig-postures .pt-g { fill: none; stroke: var(--ink-1); stroke-width: 2; }
+#fig-postures .pt-h { fill: var(--ink-1); }
+#fig-postures .pt-b { fill: none; stroke: var(--ink-1); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+#fig-postures .pt-t { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-wood); stroke-width: 4; }
+#fig-postures .pt-k { fill: var(--madder); stroke: var(--raised); stroke-width: 1.4; }
+#fig-postures .pt-m { fill: var(--dye-bgr-mud); }
+#fig-postures .pt-c { fill: none; stroke: var(--madder); stroke-width: 6; stroke-linecap: round; }
+#fig-postures h4 { margin-top: 8px; }
+#fig-postures .pt-w { font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-postures .pt-w + p, #fig-postures .pt-n { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-postures .pt-n { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
+@media (min-width: 640px) { #fig-postures .pt { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-6); } }
 #body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-reach .rc { display: grid; gap: var(--space-6); }
 #fig-reach .rc-g { fill: none; stroke: var(--ink-1); stroke-width: 2; }
@@ -30,7 +44,7 @@
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-reach" data-script="/monographs/bagru-hand-block-print/figures/fig-reach.js" data-facts="ef7b2fef fb4f67e8 fac892a3" aria-labelledby="fig-reach-t">
+<figure class="kv-fig wide" id="fig-reach" data-script="/monographs/bagru-hand-block-print/figures/fig-reach.js" data-facts="ef7b2fef" aria-labelledby="fig-reach-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-reach-t">Across a five-foot table</h3>
@@ -38,11 +52,30 @@
 </figcaption>
 <div class="fig-body">
 <div class="rc"><div><svg viewBox="0 0 330 310" data-fit role="img" aria-labelledby="fig-reach-a-st fig-reach-a-sd"><title id="fig-reach-a-st">The mej from its end, with a printer beside it</title><desc id="fig-reach-a-sd">A standing figure at the left of a table five feet wide. An arm runs to a block at the near edge; a dashed line shows the way to the middle and to the far edge.</desc><path class="rc-g" d="M4 300H326"/><rect class="rc-t" x="80" y="153" width="210" height="12"/><path class="rc-t2" d="M94 165V300M276 165V300"/><g transform="translate(58 0)" class="rc-p"><circle cx="0" cy="90.0" r="12"/><path d="M0 104.69999999999999V186.6M0 186.6L-9 300M0 186.6L9 300"/></g><path class="rc-f" d="M58 117.30000000000001L185 139M58 117.30000000000001L277.4 139"/><path class="rc-a" data-arm d="M58 117.30000000000001L113.6 139"/><rect class="rc-b" data-block x="100.6" y="137" width="26" height="15"/><path class="rc-l" d="M80 35H290M80 29V41M290 29V41"/><text class="lab" x="185" y="27" text-anchor="middle">5 feet</text><text class="lab" x="185" y="231" text-anchor="middle">3½ feet high</text></svg><label class="rc-s" data-row hidden><span>Move the block across</span><input type="range" min="3" max="47" value="8" step="1" data-range aria-valuetext="0.8 feet from the near edge"></label></div>
-<div class="rc-n"><div><h4>Half way is 2½ feet</h4><p>From one side a printer must lean over the cloth to reach the middle. By walking round, the far half becomes the near half.</p></div><div><h4>The colour comes too</h4><p><span class="s" data-src="ef7b2fef">Its pots stand on a trolley, the gadi, that is moved round the table with the work.</span></p></div><div><h4>Or the work comes low</h4><p><span class="s" data-src="fac892a3">In another way the journal describes, the printer squats at a low padded bench, with the dye in a pan alongside.</span> <span class="s" data-src="fb4f67e8">For mud there is the pathiya, at which the printer sits on the floor.</span></p></div></div></div>
+<div class="rc-n"><div><h4>Half way is 2½ feet</h4><p>From one side a printer must lean over the cloth to reach the middle. By walking round, the far half becomes the near half.</p></div><div><h4>The colour comes too</h4><p><span class="s" data-src="ef7b2fef">Its pots stand on a trolley, the gadi, that is moved round the table with the work.</span></p></div><div><h4>Or the work comes low</h4><p>Not every table asks the printer to stand: see <a class="kv-figref inline" href="#fig-postures" data-fig-ref></a>.</p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">The table is drawn to scale. The person is 5 feet 3 inches, chosen by us. The journal prints the pathiya’s height as 4 feet, which cannot be right for someone sitting on the floor, so it is not drawn.</p>
+<p class="fig-cap">The table is drawn to scale. The person is 5 feet 3 inches, chosen by us.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-postures" data-facts="fac892a3 fb4f67e8 03837b84 7c8e62a9 88c0f2d5 92cccda1" aria-labelledby="fig-postures-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-postures-t">Stand, squat, sit; tread, beat, hold</h3>
+<p class="chart-dek">Three ways to print, and three other jobs of the same cloth. Read them as a day’s work for the legs, the back and the arms.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="pt"><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M74 72H150V80H74ZM82 80V121M142 80V121"/><circle class="pt-h" cx="44" cy="20" r="9"/><path class="pt-b" d="M44 34V74M44 74L36 120M44 74L54 120M44 42L78 60"/><rect class="pt-k" x="74" y="60" width="17" height="12"/></svg><h4>Stand</h4><p class="pt-w">Printing at the mej</p><p>Standing at the long table, and walking round it.</p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M80 98H150V106H80ZM88 106V121M142 106V121"/><circle class="pt-h" cx="54" cy="48" r="9"/><path class="pt-b" d="M50 62L40 98M40 98L66 84L58 120M48 70L84 86"/><rect class="pt-k" x="80" y="86" width="17" height="12"/></svg><h4>Squat</h4><p class="pt-w">Printing at the low bench</p><p><span class="s" data-src="fac892a3">At a low padded bench, with the dye in a pan alongside.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M78 104H150V111H78ZM86 111V121M142 111V121"/><circle class="pt-h" cx="44" cy="58" r="9"/><path class="pt-b" d="M44 72V116M44 116H74L84 121M44 82L82 92"/><rect class="pt-k" x="78" y="92" width="17" height="12"/></svg><h4>Sit</h4><p class="pt-w">Printing mud</p><p><span class="s" data-src="fb4f67e8 03837b84">On the floor at the pathiya, or at a single table. Mud is printed at a running table as well, as the space and the printer’s comfort allow.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-m" d="M22 121C34 98 116 98 134 121Z"/><circle class="pt-h" cx="70" cy="16" r="9"/><path class="pt-b" d="M70 30V68M70 68L58 108M70 68L88 92L82 104M70 40L94 58M70 40L48 58"/></svg><h4>Tread</h4><p class="pt-w">Making the mud</p><p><span class="s" data-src="7c8e62a9">Mixed with the feet, while gum water is poured on.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M94 98H150L142 120H100Z"/><circle class="pt-h" cx="60" cy="25" r="9"/><path class="pt-b" d="M56 40L48 80M48 80L38 120M48 80L64 120M56 46L80 26L98 20"/><path class="pt-c" d="M98 20C122 14 132 50 122 96"/></svg><h4>Beat</h4><p class="pt-w">The last wash</p><p><span class="s" data-src="88c0f2d5">The cloth is beaten on a flat stone until the mud is out.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><circle class="pt-h" cx="126" cy="34" r="9"/><circle class="pt-h" cx="34" cy="34" r="9"/><path class="pt-b" d="M34 48V84M34 84L26 120M34 84L42 120M34 54L56 62M126 48V84M126 84L118 120M126 84L134 120M126 54L104 62"/><path class="pt-c" d="M56 62Q80 74 104 62"/></svg><h4>Hold</h4><p class="pt-w">The yellow</p><p><span class="s" data-src="92cccda1">Four people hold the cloth out while a fifth rubs.</span></p></li></ol>
+<p class="pt-n">What this work does to a printer’s back, hands, eyes and lungs over the years is not told here: no fact on this page has measured it yet.</p>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn after the words of the sources, not after photographs. The journal prints the pathiya’s height as 4 feet, which cannot be right for someone sitting on the floor, so the low table is drawn without a measure.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

@@ -4,7 +4,7 @@
 #fig-old-sari .os { display: grid; gap: var(--space-6); }
 #fig-old-sari .os > .plate { max-width: 420px; width: 100%; margin-inline: auto; }
 #fig-old-sari .os-r, #fig-old-sari .os-t { display: grid; gap: var(--space-5); align-content: start; }
-#cloth .os-t p, #cloth .mf-n p, #cloth .rs-n, #cloth .rs > div > p, #cloth .ww-t p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#cloth .os-t p, #cloth .mf-n p, #cloth .rs > div > p, #cloth .ww-t p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-motifs .mf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
 #fig-motifs .mf svg { max-width: 170px; }
 #fig-motifs .mt-r { fill: var(--madder); }
@@ -14,19 +14,25 @@
 #fig-motifs .mf-n ul { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 10px; }
 #fig-motifs .mf-n li { padding: 6px 14px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raised); font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-1); }
 #fig-round-skirt .rs { display: grid; gap: var(--space-6); }
-#fig-round-skirt .rs-f { fill: var(--dye-bgr-blue-5); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
-#fig-round-skirt .rs-d { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
+#fig-round-skirt .rs-f { fill: var(--dye-bgr-blue-5); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-round-skirt .rs-d { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
 #fig-round-skirt .rs-x { fill-opacity: 0.5; }
-#fig-round-skirt .rs-l { fill: none; stroke: var(--ink-1); stroke-width: 2; }
+#fig-round-skirt .rs-l { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; }
 #fig-round-skirt .rs-h { fill: var(--dye-bgr-blue-5); stroke: var(--dye-bgr-red); stroke-width: 7; }
-#fig-round-skirt .rs-w { fill: var(--sunk); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
+#fig-round-skirt .rs-w { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
 #fig-round-skirt .rs-g { fill: none; stroke: var(--dye-bgr-blue-2); stroke-width: 1.4; }
 #fig-round-skirt .rs-k { display: flex; flex-wrap: wrap; gap: 8px var(--space-5); margin-top: 8px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-round-skirt .rs-k li { display: flex; align-items: center; gap: 8px; }
 #fig-round-skirt .rs-k i { width: 22px; height: 12px; border: 1.6px solid var(--dye-bgr-rim); }
 #fig-round-skirt .rs-k .f { background: var(--dye-bgr-blue-5); }
 #fig-round-skirt .rs-k .d { background: var(--dye-bgr-red); }
-#fig-round-skirt .rs-n { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-round-skirt svg { padding: 10px; background: var(--dye-bgr-rim); border-radius: 3px; }
+#fig-round-skirt svg .ax { fill: var(--dye-bgr-black); }
+#fig-round-skirt .rs-w2 { display: grid; gap: var(--space-6); margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-round-skirt .rs-w2 > div { display: grid; gap: var(--space-5); align-content: center; }
+#fig-round-skirt .rs-w2 > .plate { max-width: 400px; width: 100%; margin-inline: auto; }
+#cloth .rs-w2 h4 + p, #cloth .ww-n p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-who-wears .ww-n { margin-top: var(--space-6); }
 #fig-who-wears .ww { display: grid; gap: var(--space-5); }
 #fig-who-wears .ww > li { display: grid; gap: 10px; }
 #fig-who-wears svg { max-width: 260px; }
@@ -42,7 +48,7 @@
 #cloth .ww-t .ww-w { margin-top: 0; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 @media (min-width: 640px) {
 #fig-motifs .mf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-#fig-round-skirt .rs, #fig-who-wears .ww { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
+#fig-round-skirt .rs, #fig-round-skirt .rs-w2, #fig-who-wears .ww { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
 }
 @media (min-width: 1024px) {
 #fig-old-sari .os { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
@@ -108,7 +114,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-round-skirt" data-facts="80f03197 8ebc7cef" aria-labelledby="fig-round-skirt-t">
+<figure class="kv-fig wide" id="fig-round-skirt" data-facts="80f03197 8ebc7cef b34ac7f1" aria-labelledby="fig-round-skirt-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-round-skirt-t">Four metres round the hem</h3>
@@ -117,7 +123,10 @@
 <div class="fig-body">
 <div class="rs"><div><svg viewBox="0 0 328 150" data-fit role="img" aria-labelledby="fig-round-skirt-a-st fig-round-skirt-a-sd"><title id="fig-round-skirt-a-st">The two lengths, to one scale</title><desc id="fig-round-skirt-a-sd">The fadat's strip is a little over half as long as the longest dhabli.</desc><rect x="4" y="6" width="183.2" height="42" class="rs-f rs-x"/><rect x="4" y="6" width="174.7" height="42" class="rs-f"/><rect x="4" y="74" width="319.5" height="42" class="rs-d rs-x"/><rect x="4" y="74" width="213.0" height="42" class="rs-d"/><path class="rs-l" d="M4 130H46.6M4 126V134M46.6 126V134"/><text class="ax" x="54" y="134">1 metre</text></svg><ul class="rs-k"><li><i class="f"></i>fadat, for the skirt</li><li><i class="d"></i>dhabli, for the dhoti</li></ul></div>
 <div><svg viewBox="0 90 328 140" data-fit role="img" aria-labelledby="fig-round-skirt-b-st fig-round-skirt-b-sd"><title id="fig-round-skirt-b-st">The fadat as a hem, seen from above</title><desc id="fig-round-skirt-b-sd">A ring with fine gathers running in to a small waist.</desc><circle cx="164" cy="160" r="49.5" class="rs-h"/><circle cx="164" cy="160" r="9.6" class="rs-w"/><path class="rs-g" d="M178.0 160.0L207.5 160.0"/><path class="rs-g" d="M177.6 163.1L206.4 169.7"/><path class="rs-g" d="M176.6 166.1L203.2 178.9"/><path class="rs-g" d="M174.9 168.7L198.0 187.1"/><path class="rs-g" d="M172.7 170.9L191.1 194.0"/><path class="rs-g" d="M170.1 172.6L182.9 199.2"/><path class="rs-g" d="M167.1 173.6L173.7 202.4"/><path class="rs-g" d="M164.0 174.0L164.0 203.5"/><path class="rs-g" d="M160.9 173.6L154.3 202.4"/><path class="rs-g" d="M157.9 172.6L145.1 199.2"/><path class="rs-g" d="M155.3 170.9L136.9 194.0"/><path class="rs-g" d="M153.1 168.7L130.0 187.1"/><path class="rs-g" d="M151.4 166.1L124.8 178.9"/><path class="rs-g" d="M150.4 163.1L121.6 169.7"/><path class="rs-g" d="M150.0 160.0L120.5 160.0"/><path class="rs-g" d="M150.4 156.9L121.6 150.3"/><path class="rs-g" d="M151.4 153.9L124.8 141.1"/><path class="rs-g" d="M153.1 151.3L130.0 132.9"/><path class="rs-g" d="M155.3 149.1L136.9 126.0"/><path class="rs-g" d="M157.9 147.4L145.1 120.8"/><path class="rs-g" d="M160.9 146.4L154.3 117.6"/><path class="rs-g" d="M164.0 146.0L164.0 116.5"/><path class="rs-g" d="M167.1 146.4L173.7 117.6"/><path class="rs-g" d="M170.1 147.4L182.9 120.8"/><path class="rs-g" d="M172.7 149.1L191.1 126.0"/><path class="rs-g" d="M174.9 151.3L198.0 132.9"/><path class="rs-g" d="M176.6 153.9L203.2 141.1"/><path class="rs-g" d="M177.6 156.9L206.4 150.3"/></svg><p>Join the two ends and lay the hem out flat: the ring is 1.34 metres across.</p></div></div>
-<p class="rs-n"><span class="s" data-src="8ebc7cef">Kamlesh Mathur, quoted by the journal, writes of blue skirts five yards round, with cuckoos and frogs printed along the hem.</span></p>
+<div class="rs-w2"><figure class="plate" id="pic-ghagra-rajasthan">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/ghagra-rajasthan-500.jpg" srcset="/monographs/bagru-hand-block-print/img/ghagra-rajasthan-500.jpg 500w, /monographs/bagru-hand-block-print/img/ghagra-rajasthan-576.jpg 576w" sizes="(min-width: 1024px) 460px, 100vw" width="576" height="768" alt="Close view of a black cotton skirt printed with rows of red, white-spotted rounds on mustard-yellow stalks, with a red edge below." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Part of a gathered cotton skirt from Rajasthan, about 1855 to 1879. The museum’s record does not name a town.</p><p class="credit" data-credit="ghagra-rajasthan"></p></figcaption>
+</figure><div><div><h4>Blue, with frogs</h4><p><span class="s" data-src="8ebc7cef">Kamlesh Mathur, quoted by the journal, writes of blue skirts five yards round, with cuckoos and frogs printed along the hem.</span></p></div><div><h4>Mud on skirts and veils</h4><p><span class="s" data-src="b34ac7f1">Impart’s entry on dabu says it was widely known on ghagras, women’s skirts, and was used too on the skirt called fetiya and on the lugda, a long cloth draped over the head.</span></p></div><div><h4>What to see in the old one</h4><p>Three colours stand on black, and each red round is sprinkled with small pale spots that nobody dyed. The black goes round every stalk and leaves it clean.</p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
@@ -128,7 +137,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-who-wears" data-facts="eb2e77f8 733e26c2 22dadbe0 85bb2eaf 8ebc7cef" aria-labelledby="fig-who-wears-t">
+<figure class="kv-fig wide" id="fig-who-wears" data-facts="eb2e77f8 733e26c2 22dadbe0 85bb2eaf 8ebc7cef 4c835e66 614e6cc6" aria-labelledby="fig-who-wears-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-who-wears-t">A cloth that said who you were</h3>
@@ -136,6 +145,7 @@
 </figcaption>
 <div class="fig-body">
 <ol class="ww"><li class=""><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Banjaras</h4><p class="ww-w">dhotis and turbans</p><p><span class="s" data-src="733e26c2">A family of printers from Jahota settled at Bagru and printed camels, horses, doves and the chaupar board for the Banjaras of Nagore, writes Mathur.</span></p></div></li><li class=""><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Women of those families</h4><p class="ww-w">red or black odhanis</p><p><span class="s" data-src="8ebc7cef">Large bonsali flowers were printed for their head cloths.</span></p></div></li><li class=""><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Jats, Gujars, Meenas, Malis and Rajputs</h4><p class="ww-w">the same prints, later</p><p><span class="s" data-src="22dadbe0">What began with the Banjaras became liked far beyond them.</span></p></div></li><li class="off"><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Nobody’s mark any more</h4><p class="ww-w">early 1970s</p><p><span class="s" data-src="85bb2eaf">IANS puts the end of printing by caste in those years.</span></p></div></li></ol>
+<div class="fig-notes ww-n"><div><h4>Mud prints too</h4><p><span class="s" data-src="4c835e66">Kaur writes that each dabu motif, though taken from plants and flowers, belongs to one community and tells who its wearer is.</span></p></div><div><h4>Who they were printed for</h4><p><span class="s" data-src="614e6cc6">Kaur names Patel, Meghwal, Sindhi, Muslim, Mali, Raika, Rabari, Jat and Bishnoi buyers of the Chhipas’ dense dabu prints.</span></p></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>

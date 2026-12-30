@@ -87,7 +87,7 @@
 #fig-hands-off .ho-p { fill: var(--chart-series); }
 #fig-hands-off .ho-p.one { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-rim); stroke-width: 2; }
 #fig-hands-off .ho-h { fill: var(--dye-bgr-black); stroke: var(--dye-bgr-rim); stroke-width: 2; }
-#fig-hands-off .ho-c { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-line); stroke-width: 1.4; }
+#fig-hands-off .ho-c { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-black); stroke-width: 1.4; }
 #fig-hands-off .ho-b { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-line); stroke-width: 1.4; }
 #fig-hands-off .ho-w { fill: none; stroke: var(--dye-bgr-line); stroke-width: 2.4; }
 #fig-hands-off .ho-k { fill: none; stroke: var(--dye-bgr-line); stroke-width: 4; stroke-linecap: round; }
@@ -100,8 +100,9 @@
 }
 @media (min-width: 1024px) {
 #fig-working-cloth .wk { grid-template-columns: minmax(0, 1fr) 280px; column-gap: var(--space-6); }
-#fig-working-cloth .wk-modes, #fig-working-cloth .wk-views, #fig-working-cloth .wk-said, #fig-working-cloth .wk-tools { grid-column: 1; }
-#fig-working-cloth .wk-diary { grid-column: 2; grid-row: 1 / span 4; }
+#fig-working-cloth .wk-modes, #fig-working-cloth .wk-views, #fig-working-cloth .wk-said { grid-column: 1; }
+#fig-working-cloth .wk-diary { grid-column: 2; grid-row: 1 / span 3; }
+#fig-working-cloth .wk-tools { grid-column: 1 / -1; grid-template-columns: repeat(8, minmax(0, 1fr)); }
 #fig-working-cloth .wk:not(.is-live) { grid-template-columns: minmax(0, 1fr); }
 #fig-arrivals .ar-r { grid-template-columns: 150px minmax(0, 1fr) 300px; gap: var(--space-5); align-items: center; }
 #fig-arrivals .ar-ax { margin-inline: 178px 328px; }
@@ -233,7 +234,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-hari-sarana" data-facts="0ebf94a0 640cae2f 688478c6 8aee21e6 4ea2e776" aria-labelledby="fig-hari-sarana-t">
+<figure class="kv-fig wide" id="fig-hari-sarana" data-facts="0ebf94a0 640cae2f 8aee21e6 4ea2e776 fb47f0bf 3325b71f" aria-labelledby="fig-hari-sarana-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-hari-sarana-t">Wetted five or six times a day, for three to six days</h3>
@@ -243,8 +244,8 @@
 <div class="fig-dn">
 <div class="fig-drawing"><ol class="hs"><li class=""><svg viewBox="0 0 160 108" aria-hidden="true" focusable="false"><path class="hs-arc" d="M14 88A66 66 0 0 1 146 88"/><path class="hs-g" d="M6 88H154"/><path class="hs-c" d="M34 88L46 74H114L126 88Z"/><path d="M27.8 68C32.8 74 32.2 79 27.8 79C23.4 79 22.8 74 27.8 68Z" class="hs-d"/><path d="M41.8 43.8C46.8 49.8 46.199999999999996 54.8 41.8 54.8C37.4 54.8 36.8 49.8 41.8 43.8Z" class="hs-d"/><path d="M66 29.799999999999997C71 35.8 70.4 40.8 66 40.8C61.6 40.8 61 35.8 66 29.799999999999997Z" class="hs-d"/><path d="M94 29.799999999999997C99 35.8 98.4 40.8 94 40.8C89.6 40.8 89 35.8 94 29.799999999999997Z" class="hs-d"/><path d="M118.2 43.8C123.2 49.8 122.60000000000001 54.8 118.2 54.8C113.8 54.8 113.2 49.8 118.2 43.8Z" class="hs-d"/><path d="M132.2 68C137.2 74 136.6 79 132.2 79C127.79999999999998 79 127.19999999999999 74 132.2 68Z" class="hs-m"/></svg><p>Day 1</p></li><li class=""><svg viewBox="0 0 160 108" aria-hidden="true" focusable="false"><path class="hs-arc" d="M14 88A66 66 0 0 1 146 88"/><path class="hs-g" d="M6 88H154"/><path class="hs-c" d="M34 88L46 74H114L126 88Z"/><path d="M27.8 68C32.8 74 32.2 79 27.8 79C23.4 79 22.8 74 27.8 68Z" class="hs-d"/><path d="M41.8 43.8C46.8 49.8 46.199999999999996 54.8 41.8 54.8C37.4 54.8 36.8 49.8 41.8 43.8Z" class="hs-d"/><path d="M66 29.799999999999997C71 35.8 70.4 40.8 66 40.8C61.6 40.8 61 35.8 66 29.799999999999997Z" class="hs-d"/><path d="M94 29.799999999999997C99 35.8 98.4 40.8 94 40.8C89.6 40.8 89 35.8 94 29.799999999999997Z" class="hs-d"/><path d="M118.2 43.8C123.2 49.8 122.60000000000001 54.8 118.2 54.8C113.8 54.8 113.2 49.8 118.2 43.8Z" class="hs-d"/><path d="M132.2 68C137.2 74 136.6 79 132.2 79C127.79999999999998 79 127.19999999999999 74 132.2 68Z" class="hs-m"/></svg><p>Day 2</p></li><li class=""><svg viewBox="0 0 160 108" aria-hidden="true" focusable="false"><path class="hs-arc" d="M14 88A66 66 0 0 1 146 88"/><path class="hs-g" d="M6 88H154"/><path class="hs-c" d="M34 88L46 74H114L126 88Z"/><path d="M27.8 68C32.8 74 32.2 79 27.8 79C23.4 79 22.8 74 27.8 68Z" class="hs-d"/><path d="M41.8 43.8C46.8 49.8 46.199999999999996 54.8 41.8 54.8C37.4 54.8 36.8 49.8 41.8 43.8Z" class="hs-d"/><path d="M66 29.799999999999997C71 35.8 70.4 40.8 66 40.8C61.6 40.8 61 35.8 66 29.799999999999997Z" class="hs-d"/><path d="M94 29.799999999999997C99 35.8 98.4 40.8 94 40.8C89.6 40.8 89 35.8 94 29.799999999999997Z" class="hs-d"/><path d="M118.2 43.8C123.2 49.8 122.60000000000001 54.8 118.2 54.8C113.8 54.8 113.2 49.8 118.2 43.8Z" class="hs-d"/><path d="M132.2 68C137.2 74 136.6 79 132.2 79C127.79999999999998 79 127.19999999999999 74 132.2 68Z" class="hs-m"/></svg><p>Day 3</p></li><li class="hs-late"><svg viewBox="0 0 160 108" aria-hidden="true" focusable="false"><path class="hs-arc" d="M14 88A66 66 0 0 1 146 88"/><path class="hs-g" d="M6 88H154"/><path class="hs-c" d="M34 88L46 74H114L126 88Z"/><path d="M27.8 68C32.8 74 32.2 79 27.8 79C23.4 79 22.8 74 27.8 68Z" class="hs-d"/><path d="M41.8 43.8C46.8 49.8 46.199999999999996 54.8 41.8 54.8C37.4 54.8 36.8 49.8 41.8 43.8Z" class="hs-d"/><path d="M66 29.799999999999997C71 35.8 70.4 40.8 66 40.8C61.6 40.8 61 35.8 66 29.799999999999997Z" class="hs-d"/><path d="M94 29.799999999999997C99 35.8 98.4 40.8 94 40.8C89.6 40.8 89 35.8 94 29.799999999999997Z" class="hs-d"/><path d="M118.2 43.8C123.2 49.8 122.60000000000001 54.8 118.2 54.8C113.8 54.8 113.2 49.8 118.2 43.8Z" class="hs-d"/><path d="M132.2 68C137.2 74 136.6 79 132.2 79C127.79999999999998 79 127.19999999999999 74 132.2 68Z" class="hs-m"/></svg><p>Day 4</p></li><li class="hs-late"><svg viewBox="0 0 160 108" aria-hidden="true" focusable="false"><path class="hs-arc" d="M14 88A66 66 0 0 1 146 88"/><path class="hs-g" d="M6 88H154"/><path class="hs-c" d="M34 88L46 74H114L126 88Z"/><path d="M27.8 68C32.8 74 32.2 79 27.8 79C23.4 79 22.8 74 27.8 68Z" class="hs-d"/><path d="M41.8 43.8C46.8 49.8 46.199999999999996 54.8 41.8 54.8C37.4 54.8 36.8 49.8 41.8 43.8Z" class="hs-d"/><path d="M66 29.799999999999997C71 35.8 70.4 40.8 66 40.8C61.6 40.8 61 35.8 66 29.799999999999997Z" class="hs-d"/><path d="M94 29.799999999999997C99 35.8 98.4 40.8 94 40.8C89.6 40.8 89 35.8 94 29.799999999999997Z" class="hs-d"/><path d="M118.2 43.8C123.2 49.8 122.60000000000001 54.8 118.2 54.8C113.8 54.8 113.2 49.8 118.2 43.8Z" class="hs-d"/><path d="M132.2 68C137.2 74 136.6 79 132.2 79C127.79999999999998 79 127.19999999999999 74 132.2 68Z" class="hs-m"/></svg><p>Day 5</p></li><li class="hs-late"><svg viewBox="0 0 160 108" aria-hidden="true" focusable="false"><path class="hs-arc" d="M14 88A66 66 0 0 1 146 88"/><path class="hs-g" d="M6 88H154"/><path class="hs-c" d="M34 88L46 74H114L126 88Z"/><path d="M27.8 68C32.8 74 32.2 79 27.8 79C23.4 79 22.8 74 27.8 68Z" class="hs-d"/><path d="M41.8 43.8C46.8 49.8 46.199999999999996 54.8 41.8 54.8C37.4 54.8 36.8 49.8 41.8 43.8Z" class="hs-d"/><path d="M66 29.799999999999997C71 35.8 70.4 40.8 66 40.8C61.6 40.8 61 35.8 66 29.799999999999997Z" class="hs-d"/><path d="M94 29.799999999999997C99 35.8 98.4 40.8 94 40.8C89.6 40.8 89 35.8 94 29.799999999999997Z" class="hs-d"/><path d="M118.2 43.8C123.2 49.8 122.60000000000001 54.8 118.2 54.8C113.8 54.8 113.2 49.8 118.2 43.8Z" class="hs-d"/><path d="M132.2 68C137.2 74 136.6 79 132.2 79C127.79999999999998 79 127.19999999999999 74 132.2 68Z" class="hs-m"/></svg><p>Day 6</p></li></ol><p class="hs-sum">Between 15 and 36 wettings for one cloth <span>(computed: 5 × 3 and 6 × 6)</span></p></div>
 <div class="fig-notes">
-<div><h4>What goes on first</h4><p><span class="s" data-src="640cae2f">Raj and Choudhuri saw the paste take two days to prepare: cow dung, soda ash and sesame oil, called hari sarana.</span> <span class="s" data-src="688478c6">The cloth lay in dung and water overnight, and the long washing was generally women’s work.</span></p></div>
-<div><h4>What it has to remove</h4><p><span class="s" data-src="4ea2e776">Mill or handloom cloth brings starch, oil and dust with it, and they would keep the colours from going in evenly.</span></p></div>
+<div><h4>What goes on first</h4><p><span class="s" data-src="640cae2f">Raj and Choudhuri saw the paste take two days to prepare: cow dung, soda ash and sesame oil, called hari sarana.</span></p></div>
+<div><h4>What it has to remove</h4><p><span class="s" data-src="4ea2e776">Mill or handloom cloth brings starch, oil and dust with it, and they would keep the colours from going in evenly.</span> <span class="s" data-src="3325b71f">The starch was put on the warp threads for weaving.</span> <span class="s" data-src="fb47f0bf">Cotton has wax, fat and pectin of its own as well, and these throw water off.</span></p></div>
 <div><h4>Why it is rare now</h4><p><span class="s" data-src="8aee21e6">By 2011 soap had replaced the dung, because the old way was tedious and slow.</span></p></div>
 </div>
 </div>
@@ -283,7 +284,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-three-orders" data-facts="284cbae1 47a437ea c57da5a0 7ca93d96" aria-labelledby="fig-three-orders-t">
+<figure class="kv-fig wide" id="fig-three-orders" data-facts="284cbae1 7ca93d96" aria-labelledby="fig-three-orders-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-three-orders-t">The list is a straight line; the work goes round</h3>
@@ -304,7 +305,7 @@
 <li class=""><b>11</b><span>Final washing</span></li>
 </ol>
 <div class="to-loops">
-<div class="to-loop"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>7 and 8, again and again</h4><p><span class="s" data-src="47a437ea">More mud goes on between dips, wherever a shade should stay as it is.</span> <span class="s" data-src="c57da5a0">A cloth can go into the vat six times at most.</span></p></div></div>
+<div class="to-loop"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>7 and 8, again and again</h4><p>Mud and dip take turns, by rules 7 and 9 of <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a>, and nothing in the list says so.</p></div></div>
 <div class="to-loop"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>Back to 7 before 9</h4><p><span class="s" data-src="7ca93d96">A cloth meant to be green is printed with mud once more before its yellow, so that some places stay blue.</span></p></div></div>
 </div></div>
 </div>
@@ -317,7 +318,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-hands-off" data-facts="688478c6 ff32f1b8 4473f752 fb4f67e8 92cccda1 a31765eb" aria-labelledby="fig-hands-off-t">
+<figure class="kv-fig wide" id="fig-hands-off" data-facts="688478c6 ff32f1b8 92cccda1 a31765eb" aria-labelledby="fig-hands-off-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-hands-off-t">One cloth, many pairs of hands</h3>
@@ -327,8 +328,8 @@
 <ol class="ho">
 <li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><path class="ho-w" d="M10 84Q30 74 50 84T90 84T130 84T152 84"/><g transform="translate(56 42)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g><g transform="translate(98 42)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g><rect class="ho-c" x="38" y="60" width="78" height="14"/></svg><h4>The washers</h4><p><span class="s" data-src="688478c6">The overnight dung bath and its long washing were generally done by women.</span></p></li>
 <li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect class="ho-b" x="52" y="58" width="56" height="26" rx="3"/><path class="ho-k" d="M96 30L82 58"/><g transform="translate(118 48)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g><path class="ho-w" d="M108 52L94 34"/></svg><h4>The block makers</h4><p><span class="s" data-src="ff32f1b8">Turners called Kharadiyes cut the blocks from shisham, gurjan, mango, teak or ardu.</span></p></li>
-<li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect class="ho-c" x="22" y="58" width="116" height="16"/><g transform="translate(62 38)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g><rect class="ho-b" x="82" y="44" width="22" height="13" rx="2"/><path class="ho-w" d="M30 74V98M130 74V98"/></svg><h4>The printers</h4><p><span class="s" data-src="4473f752">In 2011 men mostly printed the colours. Mud had been women’s printing, and men were taking it up.</span></p></li>
-<li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect class="ho-c" x="60" y="74" width="80" height="10"/><path class="ho-w" d="M68 84V96M132 84V96M10 98H152"/><g transform="translate(40 78)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g></svg><h4>At the low table</h4><p><span class="s" data-src="fb4f67e8">Older printers, and women who cannot stand for long, sit on the floor and print mud at a low table, the pathiya.</span></p></li>
+<li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect class="ho-c" x="22" y="58" width="116" height="16"/><g transform="translate(62 38)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g><rect class="ho-b" x="82" y="44" width="22" height="13" rx="2"/><path class="ho-w" d="M30 74V98M130 74V98"/></svg><h4>The printers</h4><p>Who prints colour and who prints mud has changed: <a class="kv-figref inline" href="#fig-men-women" data-fig-ref></a>.</p></li>
+<li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect class="ho-c" x="60" y="74" width="80" height="10"/><path class="ho-w" d="M68 84V96M132 84V96M10 98H152"/><g transform="translate(40 78)"><circle class="ho-p" cy="-8" r="8"/><path class="ho-p" d="M-15 20C-15 4 -9 2 0 2C9 2 15 4 15 20Z"/></g></svg><h4>At the low table</h4><p>Mud can be printed sitting down, at the pathiya. How each table asks for the body is in <a class="kv-figref inline" href="#fig-postures" data-fig-ref></a>.</p></li>
 <li><svg viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect class="ho-c" x="40" y="26" width="80" height="58"/><g transform="translate(46 18)"><ellipse class="ho-p" rx="15" ry="8"/><circle class="ho-h" r="6.5"/></g><g transform="translate(114 18)"><ellipse class="ho-p" rx="15" ry="8"/><circle class="ho-h" r="6.5"/></g><g transform="translate(46 92)"><ellipse class="ho-p" rx="15" ry="8"/><circle class="ho-h" r="6.5"/></g><g transform="translate(114 92)"><ellipse class="ho-p" rx="15" ry="8"/><circle class="ho-h" r="6.5"/></g><g transform="translate(80 55)"><ellipse class="ho-p one" rx="15" ry="8"/><circle class="ho-h" r="6.5"/></g></svg><h4>The yellow, five at once</h4><p><span class="s" data-src="92cccda1">Four people hold the cloth while a fifth rubs the dye in with a loose woollen cloth.</span></p></li>
 </ol>
 </div>
