@@ -89,8 +89,10 @@
 #fig-travel .tv-key li { display: flex; align-items: center; gap: 10px; } #fig-travel .tv-key i { width: 28px; height: 0; border-top: 3px solid var(--tv-route); } #fig-travel .tv-key .k-river { border-color: var(--map-river); } #fig-travel .tv-key .k-home { height: 16px; border: 2px solid var(--tv-place); background: color-mix(in srgb, var(--tv-place) 12%, transparent); }
 #fig-travel .tv-more ul { display: grid; gap: var(--space-3) var(--space-6); }
 @media (min-width: 640px) { #fig-travel .tv-more ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1024px) { #fig-travel .tv { grid-template-columns: minmax(0, 1fr) var(--tv-side); column-gap: var(--space-6); } }
-@media print { #fig-travel .tv-keys, #fig-travel .tv-card { display: none !important; } #fig-travel .tv-list[hidden] { display: grid !important; } }
+@media (min-width: 1024px) { #fig-travel .tv { grid-template-columns: minmax(0, 1fr) var(--tv-side); column-gap: var(--space-6); } #fig-travel .tv-steps { display: none; } }
+#fig-travel .tv-names { display: none; margin-top: var(--space-4); border-top: 1px solid var(--tv-frame); } #fig-travel .tv-names button { display: grid; grid-template-columns: 1.6em 1fr; width: 100%; min-height: var(--tv-press); align-items: center; padding: 4px 8px; border: 0; border-bottom: 1px solid var(--tv-hair); background: none; color: var(--tv-text); font: var(--tv-name); line-height: 1.35; font-weight: 500; text-align: start; cursor: pointer; } #fig-travel .tv-names b { color: var(--tv-route); } #fig-travel .tv-names [aria-current="step"] { background: var(--tv-pick-ground); box-shadow: inset 3px 0 0 var(--tv-pick); }
+@media (min-width: 1024px) { #fig-travel .tv-names { display: block; } }
+@media print { #fig-travel .tv-names, #fig-travel .tv-keys, #fig-travel .tv-card { display: none !important; } #fig-travel .tv-list[hidden] { display: grid !important; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -151,6 +153,7 @@
 </div>
 <div class="tv-side">
 <div class="tv-card" data-card aria-live="polite" hidden></div>
+<ol class="tv-names" data-tools hidden><li><button type="button" data-go="1"><b>1</b><span>The printers came from four districts</span></button></li><li><button type="button" data-go="2"><b>2</b><span>The town is on the road to Ajmer</span></button></li><li><button type="button" data-go="3"><b>3</b><span>Three sources send you three ways</span></button></li><li><button type="button" data-go="4"><b>4</b><span>One name covers four places</span></button></li><li><button type="button" data-go="5"><b>5</b><span>Sanganer is the neighbour</span></button></li><li><button type="button" data-go="6"><b>6</b><span>And here is the town</span></button></li></ol>
 <ol class="tv-list" data-list><li data-stop-text="1"><h4><b>1</b> The printers came from four districts</h4><p><span class="s" data-src="9f8ac521">Mohanty and Mohanty write that the Chhipa printers came from Sawai Madhopur, Alwar, Jhunjhunu and Sikar districts, some 300 years ago.</span> Each arrow starts at the district’s main town, since the source names no village.</p></li>
 <li data-stop-text="2"><h4><b>2</b> The town is on the road to Ajmer</h4><p><span class="s" data-src="a17253d9">Raj and Choudhuri put it 30 to 35 kilometres from Jaipur, on the road to Ajmer.</span> Measured in a straight line on this map it is 30.</p></li>
 <li data-stop-text="3"><h4><b>3</b> Three sources send you three ways</h4><p><span class="s" data-src="650a1d0e">One: 32 kilometres east of Jaipur.</span> <span class="s" data-src="7ba30fd1">Two: 30 kilometres south.</span> <span class="s" data-src="0aab4505">Three, the Gazetteer of 1908: some 18 miles south-west.</span> The town itself lies west and a little south.</p></li>
