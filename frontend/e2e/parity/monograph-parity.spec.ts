@@ -6,6 +6,7 @@ import { expect, test, type Browser, type BrowserContext, type Page } from "@pla
 import { contextOptions, DESKTOP, SMALL_PHONE, TABLET, WIDE, type Scheme, type Width } from "../production/matrix";
 import { passPreviewProtection } from "../production/preview";
 
+import { setAdditionsAside } from "./parityAdditions";
 import { borrowedCases, pagesToVisit, type SubjectPage } from "./parityBorrowed";
 import { driftSteps, heightDifferences, sectionHeights, type DriftReport } from "./parityDrift";
 import { listedPages, PARITY_CHECK, PARITY_REPORT_DIR, readListing } from "./parityListing";
@@ -21,6 +22,7 @@ import { PageVisit, STEP_MS } from "./parityVisit";
 
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
+const ADDITIONS = ["cloth", "river", "star", "vat"];
 const PIXEL_TOLERANCE = 0.02;
 const SHOT_TIMEOUT_MS = 10_000;
 const CHAPTERS_TIMEOUT_MS = 15 * 60_000;
@@ -63,6 +65,10 @@ async function bothPages(context: BrowserContext): Promise<Visits> {
   const approved = await PageVisit.inNewPage(context, APPROVED);
   await servedFaces(approved.page, await rendered.step("list its self-hosted fonts", () => selfHostedFaces(rendered.page)));
   await approved.openSettled();
+  const aside = await rendered.step("set the drawings added since the approval aside", () => setAdditionsAside(rendered.page));
+  report("additions.json", aside);
+  expect([...aside.drawings].sort(), "the drawings added to the approved page").toEqual(ADDITIONS);
+  expect(aside.layoutRules, "the rules that place a chapter's photograph beside its words").toBeGreaterThan(0);
   return { approved, rendered };
 }
 

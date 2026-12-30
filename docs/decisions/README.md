@@ -350,6 +350,7 @@ flowchart LR
 | [0309](0309-crafts-stand-in-one-order-everywhere-pages-built-by-hand-then-populated-then-the-rest.md) | Crafts stand in one order everywhere: pages built by hand, then populated, then the rest | [0310](0310-a-museum-s-picture-may-be-used-by-permission-and-an-unproven-picture-says-on-the-card-what-it-shows.md) |
 | [0310](0310-a-museum-s-picture-may-be-used-by-permission-and-an-unproven-picture-says-on-the-card-what-it-shows.md) | A museum's picture may be used by permission, and an unproven picture says on the card what it shows | · |
 | [0311](0311-a-page-built-by-hand-may-show-pictures-used-with-permission-named-by-their-holder-and-never-handed-on.md) | A page built by hand may show pictures used with permission, named by their holder and never handed on | · |
+| [0312](0312-the-handmade-monographs-use-the-whole-window-new-drawings-stand-beside-the-old-and-nothing-on-the-live-page-is-lost.md) | The handmade monographs use the whole window, new drawings stand beside the old, and nothing on the live page is lost | · |
 
 ## How this document is kept true
 
