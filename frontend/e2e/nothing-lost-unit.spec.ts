@@ -51,6 +51,13 @@ test("a figure's number that now names another figure, or a link that leads to o
   expect((await losses(browserPage, page(GROWN).replace(`href="#${LOOK}"`, 'href="#fig-new"'))).join("\n")).toContain(`link | #${LOOK}`);
 });
 
+test("a figure of a quoted paper is compared to the letter, a figure of the page is not", async ({ page: browserPage }) => {
+  const quoting = (html: string, number = "2") => html.replace("<p>Stone is cut", `<blockquote><p>The rainfall is shown in Fig. ${number} of the study.</p></blockquote><p>It says “as in Fig. 1”, drawn from the paper’s Fig. 1 and (Jiyas et al. 2023, Reports, Fig. 1).</p><p>The tracing is Fig. ${html === MAIN ? 1 : 2}’s.</p><p>Stone is cut`);
+  expect(await losses(browserPage, quoting(page(GROWN)), quoting(MAIN))).toEqual([]);
+  expect((await losses(browserPage, quoting(page(GROWN), "3"), quoting(MAIN))).join("\n")).toContain("shown in Fig. 2 of the study");
+  expect((await losses(browserPage, quoting(page(GROWN)).replace("The tracing is Fig. 2", "The tracing is Fig. 1"), quoting(MAIN))).join("\n")).toContain(`The tracing is Fig. #${LOOK}`);
+});
+
 test("a sentence, a figure or a tally that is smaller than on main is a loss", async ({ page: browserPage }) => {
   expect(await losses(browserPage, page({ ...GROWN, supports: 2 }))).toHaveLength(2);
   expect(await losses(browserPage, page({ ...GROWN, figures: ["fig-new"] }))).toContain("figure missing");

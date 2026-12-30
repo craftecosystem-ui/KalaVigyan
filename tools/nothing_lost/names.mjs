@@ -9,8 +9,10 @@ export function namesOf(page) {
   const source = (number) => sources.get(`g${number}`) ?? `unknown source ${number}`;
   const known = sources.size > 0;
   const inOrder = (list) => [...list].sort();
-  const text = (words) => {
-    let said = words.replace(/\b(Figs?\.) ?(\d+)/g, (whole, mark, number) => (figures.size ? `${mark} #${figures.get(number) ?? `unknown ${number}`}` : whole));
+  const ofAPaper = (words, at, end) => /[a-z]/i.test(words[end] ?? "") || /(paper’s|\([^()]*(et al\.|edition)[^()]*(\([^()]*\)[^()]*)*) ?$/.test(words.slice(0, at));
+  const text = (words) => words.split(/(“[^”]*”)/).map((part, at) => (at % 2 ? part : ownText(part))).join("");
+  const ownText = (words) => {
+    let said = words.replace(/\b(Figs?\.) ?(\d+)/g, (whole, mark, number, at) => (figures.size && !ofAPaper(words, at, at + whole.length) ? `${mark} #${figures.get(number) ?? `unknown ${number}`}` : whole));
     if (known) said = said.replace(/\bSources? (\d+(?:, ?\d+)*)(?!\d)/g, (_, numbers) => `Source ${inOrder(numbers.split(/, ?/).map(source)).join(" + ")}`);
     return said
       .replace(/Supports \d+ (sentence|figure)s?( and \d+ figures?)? here/g, "Supports … here")
@@ -46,10 +48,11 @@ export function namesOf(page) {
     for (const mark of root.querySelectorAll("[data-fig-no]")) mark.textContent = "its own number";
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.replaceChildren();
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.removeAttribute("aria-label");
-    for (const el of root.querySelectorAll("[aria-label], [alt], [title]")) for (const name of ["aria-label", "alt", "title"]) if (el.hasAttribute(name)) el.setAttribute(name, text(el.getAttribute(name)));
+    const quoted = (el) => Boolean(el?.closest("blockquote, q"));
+    for (const el of root.querySelectorAll("[aria-label], [alt], [title]")) if (!quoted(el)) for (const name of ["aria-label", "alt", "title"]) if (el.hasAttribute(name)) el.setAttribute(name, text(el.getAttribute(name)));
     root.normalize();
     const walker = page.createTreeWalker(root, 4);
-    while (walker.nextNode()) if (/\d/.test(walker.currentNode.data)) walker.currentNode.data = text(walker.currentNode.data);
+    while (walker.nextNode()) if (/\d/.test(walker.currentNode.data) && !quoted(walker.currentNode.parentElement)) walker.currentNode.data = text(walker.currentNode.data);
     return root;
   };
   const numbersIn = (words, pattern) => Number(pattern.exec(words)?.[1] ?? 0);
