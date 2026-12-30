@@ -33,5 +33,12 @@
     "was": "The marks stand at the district centres, as on Fig. #fig-forest-quarry",
     "now": "The marks stand at the district centres, as on Fig. #fig-stone-map",
     "reason": "The stone map's key says its circles stand at their district's centre."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-story",
+    "was": "The vase traced in the first figure, drawn at each step",
+    "now": "The vase traced in Fig. #fig-close-the-lid, drawn at each step",
+    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
   }
 ]
