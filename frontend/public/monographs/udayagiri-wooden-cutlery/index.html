@@ -3392,7 +3392,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-words .gl-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #fig-words .gl-pic figcaption { margin: 0; min-width: 0; }
 #fig-words .gl-pic .cap { font: italic 400 var(--text-caption)/1.4 var(--font-reading); color: var(--ink-2); }
-#fig-words .gl-pic .credit { margin-top: 4px; padding-top: 4px; }
+#fig-words .gl-pic .credit { margin-top: 4px; padding-top: 4px; overflow-wrap: anywhere; }
 #fig-words .gl-by + .gl-g { display: block; margin-top: var(--space-2); }
 #fig-words .gl-te span + span::before { content: " · "; color: var(--ink-3); }
 #fig-words .gl-by { display: block; margin-top: 2px; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
@@ -3400,7 +3400,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (pointer: coarse) { #fig-lang .tl-bar button { min-height: var(--segment-h-touch); } #fig-quiz .qz-opts button { min-height: var(--chip-h-touch); } }
 @media (forced-colors: active) { #fig-lang .tl-bar button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; } }
 @media (min-width: 640px) { #fig-story .sp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); } #fig-story .sp-wide { grid-column: 1 / -1; } #fig-story .sp-wide .sp-ph { aspect-ratio: 2 / 1; } #fig-words .gl-e { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: var(--space-3); } }
-@media (min-width: 768px) { #fig-words .gl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 768px) { #fig-words .gl { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(20rem, (100% - var(--space-6)) / 2)), 1fr)); } }
 @media (min-width: 1024px) { #fig-quiz .qz-list { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; } #fig-quiz .qz-list > .qz:last-child:nth-child(odd) { grid-column: 1 / -1; } #fig-lang .tl-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-7); } }
 @media print { #fig-words .fig-key { display: none; } #fig-words .gl-e[hidden] { display: grid; } #fig-quiz .qz-ans > summary { display: none; } #fig-quiz .qz-ans::details-content { content-visibility: visible; display: block; } #fig-lang .tl-bar { display: none; } #fig-lang .tl-panel[hidden] { display: block; } #fig-lang[data-tl-on] .tl-lang { display: block; } }
 #fig-differ .fig-key { margin-bottom: var(--space-5); }
