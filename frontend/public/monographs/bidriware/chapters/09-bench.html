@@ -198,6 +198,25 @@
 #fig-poppy-bath .vn-ctl > .vn-e { margin-top: var(--space-2); }
 @media print { #fig-poppy-bath .vn-grip { display: none; } }
 #fig-poppy-bath .fig-body { background: none; }
+#fig-your-tile .yt { display: grid; gap: var(--space-6); }
+#fig-your-tile .yt > * { min-width: 0; }
+#fig-your-tile .yt-stage { position: relative; aspect-ratio: 1; background: var(--dye-bidri-black); border-radius: var(--radius-plate); overflow: hidden; }
+#fig-your-tile .yt-stage > img, #fig-your-tile .yt-stage > canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+#fig-your-tile .yt-stage > canvas { visibility: hidden; }
+#fig-your-tile .yt-stage.at-work > canvas { visibility: visible; touch-action: none; cursor: crosshair; }
+#fig-your-tile .yt-take { position: absolute; inset: auto 0 12%; margin-inline: auto; width: max-content; max-width: 88%; min-height: 52px; padding: 12px 22px; border: 2px solid var(--photo-ink-1); border-radius: var(--radius-control, 6px); background: var(--dye-bidri-black); color: var(--photo-ink-1); font: 600 var(--text-body-sm)/1.3 var(--font-ui); cursor: pointer; }
+#fig-your-tile .yt-take:hover { background: var(--photo-ink-1); color: var(--dye-bidri-black); }
+#fig-your-tile .yt-side { display: grid; gap: var(--space-5); align-content: start; }
+#fig-your-tile .yt-rows { display: grid; gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+#fig-your-tile .yt-rows li { padding: 0 0 var(--space-3) var(--space-4); border-inline-start: 3px solid var(--rule-strong); }
+#fig-your-tile .yt-rows li.on { border-color: var(--indigo); }
+#fig-your-tile .yt-do { display: grid; gap: var(--space-3); margin-top: var(--space-4); }
+#fig-your-tile .fig-status { min-height: 2.8em; margin: 0; }
+#fig-your-tile .yt-hand { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-4); align-items: center; }
+#fig-your-tile .yt-hand .ph { background: none; }
+#fig-your-tile .yt-hand img { width: 84px; height: auto; }
+@media (min-width: 900px) { #fig-your-tile .yt { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); } }
+@media print { #fig-your-tile .yt-stage > canvas, #fig-your-tile .yt-take { display: none; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -209,6 +228,27 @@
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
+<div class="spread"><figure class="kv-fig wide" id="fig-your-tile" data-script="/monographs/bidriware/figures/fig-your-tile.js" data-facts="2b90646f 31b59f80 301fd438 1bbc056a 654d3cf4 5daf44e5" aria-labelledby="fig-your-tile-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-your-tile-t">Make a tile yourself</h3>
+<p class="chart-dek">Draw what you like. You will hammer silver into it, file it until you can hardly see it, and lower it into the bath.</p>
+</figcaption>
+<div class="fig-body"><div class="yt"><div><div class="yt-stage"><img src="/monographs/bidriware/drawings/tile-five-states-1200.webp" width="1200" height="1200" alt="One square tile with a flower and a zigzag border, shown in five upright strips. From the left: pale cut lines on a dark face; silver wire lying on the lines; silver hammered in and dented; the face filed pale, the flower almost gone; and the face deep black with the silver bright." loading="lazy" decoding="async"><canvas width="1000" height="1000" role="img" aria-label="Your tile"></canvas><button class="yt-take" type="button" data-take hidden>Take the chisel</button></div>
+<div class="yt-do" data-acts hidden><p class="fig-status" data-fig-status role="status" aria-live="polite">Four steps, one tile. Take the chisel to begin.</p>
+<div class="kv-pick" role="group" aria-label="The four steps"><button class="kv-btn sm" type="button" data-step="0" aria-pressed="true">1. Cut</button><button class="kv-btn sm" type="button" data-step="1" aria-pressed="false">2. Set the wire</button><button class="kv-btn sm" type="button" data-step="2" aria-pressed="false">3. File</button><button class="kv-btn sm" type="button" data-step="3" aria-pressed="false">4. Dip</button></div>
+<div class="kv-pick"><button class="kv-btn sm" type="button" data-a="whole">Cut a flower for me</button><button class="kv-btn sm" type="button" data-a="save">Save my tile</button><button class="kv-btn sm" type="button" data-a="new">A new tile</button></div></div></div>
+<div class="yt-side"><ol class="yt-rows">
+<li data-row="0"><p class="ah">1. Cut</p><p class="an"><span class="s" data-src="2b90646f">A black that will not last goes on first, so that the maker can see the line while cutting it.</span> <span class="s" data-src="31b59f80 301fd438">The chisel sits in the left hand, the hammer in the right, and the cut runs from right to left.</span></p></li>
+<li data-row="1"><p class="ah">2. Set the wire</p><p class="an"><span class="s" data-src="1bbc056a">A flat chisel holds the wire on the line, and the hammer drives it in.</span> See it from the side in <a class="kv-figref inline" href="#fig-groove" data-fig-ref></a>.</p></li>
+<li data-row="2"><p class="ah">3. File</p><p class="an"><span class="s" data-src="654d3cf4">Silver and metal come to one level, the passing black goes with the dust, and the face is left smooth and white as zinc.</span> Can you still find your drawing?</p></li>
+<li data-row="3"><p class="ah">4. Dip</p><p class="an"><span class="s" data-src="5daf44e5">The boiling bath of fort earth and ammonium chloride turns the alloy black. The silver keeps its colour.</span></p></li></ol>
+<figure class="plate yt-hand" id="pic-hand-and-chisel"><div class="ph"><img data-hand src="/monographs/bidriware/img/hand-and-chisel-600.webp" width="600" height="640" alt="A brown hand holds a short, dark iron chisel upright between thumb and fingers." loading="lazy" decoding="async"></div><figcaption><p class="cap">The hand that works here belongs to a maker in Hyderabad. The whole photograph is in <a class="kv-figref inline" href="#fig-bench" data-fig-ref></a>.</p><p class="credit" data-credit="hand-and-chisel"></p></figcaption></figure></div></div></div>
+<div class="fig-foot">
+<p class="fig-cap">The metal, the wax, the hammer, the file and the mud are drawn, and the work goes far faster than on a bench. One chisel stands in here for two: cutting and setting each have their own, in <a class="kv-figref inline" href="#fig-kalams" data-fig-ref></a>. In the still picture the five strips show the steps from left to right, the wire laid and the wire hammered apart.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
 <div class="spread">
 <figure class="kv-fig full" id="fig-poppy-bath" data-script="/monographs/bidriware/figures/fig-poppy-bath.js" data-facts="2b90646f 654d3cf4 5daf44e5" aria-labelledby="fig-poppy-bath-t">
 <figcaption>

@@ -54,6 +54,7 @@ Every file is in `img/` with its entry in `img/credits.json`. The stitch writes 
 | P30a | `salver-worn-lacma` | fig-ageing or fig-towns | 2 | 500 × 500, 960 × 960, 1600 × 1601 | Los Angeles County Museum of Art, Public domain |
 | P18 | `engraving-disc-in-wax` | fig-bench | 2 | 500 × 333, 960 × 640, 1600 × 1067 | Footlooseinme, CC BY-SA 4.0 |
 | P33 | `hands-setting-wire-hyderabad` | fig-bench, and the opener of Draw, cut | 2 | 500 × 332, 960 × 638, 1600 × 1062 | TWAS, CC BY-SA 2.0 |
+| P33b | `hand-and-chisel` | fig-your-tile | 2 | 600 × 640 | TWAS, CC BY-SA 2.0; cropped and cut out, under the same licence |
 | P24 | `madrasa-minaret-tiles` | fig-chevron | 2 | 500 × 593, 960 × 1138, 1600 × 1898 | Sngmsh8666, CC BY-SA 4.0 |
 | P24b | `madrasa-wall-minaret` | fig-chevron | 2 | 500 × 333, 960 × 640, 1600 × 1067 | Sharvarism, CC BY-SA 4.0 |
 | P25 | `madrasa-deen-dayal-cleveland` | fig-chevron | 2 | 500 × 670, 960 × 1287, 1600 × 2144 | Cleveland Museum of Art, CC0 |

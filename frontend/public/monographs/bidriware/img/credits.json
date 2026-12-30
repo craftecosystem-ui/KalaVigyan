@@ -412,6 +412,19 @@
             "retrieved": "2026-12-23",
             "changes": "resized"
         },
+        "hand-and-chisel": {
+            "files": [
+                "hand-and-chisel-600.webp"
+            ],
+            "shows": "One hand with its chisel, cut out of the photograph of silver wire being set at Hyderabad",
+            "author": "TWAS",
+            "licence": "CC BY-SA 2.0",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Bidri_craft,_Hyderabad,_India.jpg",
+            "via": "Wikimedia Commons",
+            "retrieved": "2026-12-23",
+            "changes": "cropped and cut out; the cut-out is under the same licence"
+        },
         "engraving-disc-in-wax": {
             "files": [
                 "engraving-disc-in-wax-500.jpg",
