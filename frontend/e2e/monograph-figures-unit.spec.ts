@@ -3,32 +3,15 @@ import { join } from "node:path";
 
 import { expect, test, type Page } from "@playwright/test";
 
-import { builtPageWide } from "@/lib/server/builtPageWide";
-
 import { builtMonographs } from "../next.config";
+import { openedBuiltPage } from "./builtPageBrowser";
 
-const PUBLIC = join(process.cwd(), "public");
 const PROBE = readFileSync(join(__dirname, "monograph-figures-probe.html"), "utf8");
 const CRAFTS = join(process.cwd(), "..", ".claude", "craft-memory", "crafts");
 const WIDTHS = [360, 834, 1440, 1920, 2560];
-const TYPES: Record<string, string> = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json" };
 
 async function opened(page: Page, name: string, width: number): Promise<void> {
-  const file = readFileSync(join(PUBLIC, "monographs", name, "index.html"), "utf8");
-  const html = builtPageWide(name, file).replace('<div class="spread">', () => `${PROBE}<div class="spread">`);
-  await page.route("**/*", async (route) => {
-    const { pathname, hostname } = new URL(route.request().url());
-    if (hostname !== "page.test") return route.abort();
-    if (pathname === "/") return route.fulfill({ contentType: "text/html; charset=utf-8", body: html });
-    try {
-      const suffix = pathname.split(".").pop() ?? "";
-      return await route.fulfill({ contentType: TYPES[suffix] ?? "application/octet-stream", body: readFileSync(join(PUBLIC, pathname)) });
-    } catch {
-      return route.fulfill({ status: 404, body: "" });
-    }
-  });
-  await page.setViewportSize({ width, height: 900 });
-  await page.goto("http://page.test/", { waitUntil: "domcontentloaded" });
+  await openedBuiltPage(page, name, width, (html) => html.replace('<div class="spread">', () => `${PROBE}<div class="spread">`));
 }
 
 test("a full drawing reaches both edges, its words keep the page's margins, and its label is in the page's own face", async ({ page }) => {
