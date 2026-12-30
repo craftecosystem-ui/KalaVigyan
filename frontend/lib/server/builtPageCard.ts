@@ -3,7 +3,7 @@ import { SITE_ORIGIN } from "../siteOrigin";
 
 import { escaped } from "./builtPageWays";
 
-const KEPT_HERE = /non-commercial|\bNC\b/i;
+const KEPT_HERE = /non-commercial|\bNC\b|used by permission/i;
 const HEAD_END = "</head>";
 
 function headText(page: string, pattern: RegExp): string {

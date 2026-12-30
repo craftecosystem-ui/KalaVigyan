@@ -4,7 +4,8 @@ Every list of crafts a reader sees puts the pages built by hand first, then the 
 populated, then the rest. The atlas opens with the first class alone, and a filter brings in the others.
 A craft's card takes its picture from the page built by hand, then from this site's own small copies.
 
-Date: 2026-12-30. Status: accepted (the owner's orders of 2026-12-30).
+Date: 2026-12-30. Status: accepted (the owner's orders of 2026-12-30). Amended by
+[decision 0310](0310-a-museum-s-picture-may-be-used-by-permission-and-an-unproven-picture-says-on-the-card-what-it-shows.md) (item 10: pictures used by permission or not proven to show their craft).
 
 | For | Read |
 |---|---|

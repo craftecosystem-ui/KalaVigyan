@@ -7,7 +7,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import { AtlasLists } from "@/components/crafts/AtlasLists";
 import { craftHref, readerCrafts } from "@/lib/atlasCollection";
-import { cardPicture, listedPicture, type CardPicture, type ListedPicture } from "@/lib/cardPicture";
+import { cardPicture, listedPicture, USED_BY_PERMISSION, type CardPicture, type ListedPicture } from "@/lib/cardPicture";
 import { atlasAddress, classCounts, classLabel, craftClass, shownClasses, shownLine } from "@/lib/craftClasses";
 import { parseCraftCatalogue, type CatalogueCraft } from "@/lib/craftCatalogueContract";
 import listed from "@/lib/craftPictures.json";
@@ -21,6 +21,16 @@ const PUBLIC = join(FRONTEND, "public");
 const GOLDEN = join(FRONTEND, "..", "shared", "craft.catalogue.golden.json");
 const LISTED = Object.entries(listed as Record<string, ListedPicture>);
 const OPEN_TERMS = /^(CC0( 1\.0)?|Public domain|CC BY(-SA)? \d\.\d( [a-z]{2})?)$/;
+const UNPROVEN = [
+  "Ahmedabad-Sodagari-Block-Print",
+  "Hand-Made-Carpet-Of-Bhadohi",
+  "Nirmal-Furniture",
+  "Sandur-Lambani-Embroidery",
+  "Lavancha-Craft",
+  "Ganjifa-Cards-Of-Mysore",
+  "Kolhapuri-Saj",
+  "Tortoise-Shell-Carving"
+];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
 
 function crafts(): CatalogueCraft[] {
@@ -108,11 +118,32 @@ test("every listed picture is a small copy on this site under terms the site may
     expect(readFileSync(file).byteLength, `${slug} weighs too much`).toBeLessThan(260_000);
     expect(picture.width, slug).toBeLessThanOrEqual(960);
     expect(picture.author.trim(), slug).not.toBe("");
-    expect(picture.licence, slug).toMatch(OPEN_TERMS);
-    expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/)/);
     expect(picture.alt.length, slug).toBeGreaterThan(20);
-    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr)(, (cropped and )?resized)?$/);
+    if (picture.licence === USED_BY_PERMISSION) continue;
+    expect(picture.licence, slug).toMatch(OPEN_TERMS);
+    expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/|clevelandart\.org\/art\/)/);
+    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr|clevelandart\.org)(, (converted from PNG to JPEG, )?(cropped and )?resized)?$/);
   }
+});
+
+test("a museum's picture used by permission says so with its object number, is never called a licence, and names its artist (decision 0310)", () => {
+  const permitted = LISTED.filter(([, picture]) => picture.licence === USED_BY_PERMISSION);
+  expect(permitted).toHaveLength(56);
+  for (const [slug, picture] of permitted) {
+    expect(picture.licenceUrl, slug).toBeNull();
+    expect(picture.pageUrl, slug).toMatch(/^https:\/\/collections\.vam\.ac\.uk\/item\/O\d+\/$/);
+    expect(picture.objectNumber, slug).toBeTruthy();
+    expect(listedPicture(picture).credit, slug).toContain(`Photo: © Victoria and Albert Museum, London, used by permission, ${picture.objectNumber}`);
+  }
+  const credit = (slug: string) => listedPicture((listed as Record<string, ListedPicture>)[slug]).credit;
+  expect(credit("Ganjifa-Cards-Of-Mysore")).toMatch(/^Work: Raghupathi Bhat\. Photo: /);
+  expect(credit("Srikalahasthi-Kalamkari")).toMatch(/^Work: Sri Jonnalagadda Gurappa Chetty\. Photo: /);
+  expect(credit("Sujini-Embroidery-Work-Of-Bihar")).toMatch(/^Work: Swati Kalsi for Jiyo!, /);
+});
+
+test("a picture that is not proven to show its craft says on the card what it shows", () => {
+  const notes = listed as Record<string, ListedPicture>;
+  for (const slug of UNPROVEN) expect(notes[slug]?.note?.length ?? 0, slug).toBeGreaterThan(20);
 });
 
 test("a built page is shared with the picture of its card, at its full address", () => {
@@ -131,6 +162,11 @@ test("a picture under non-commercial terms does not leave the site in a share ca
   expect(page).toContain('property="og:title"');
   expect(page).not.toContain("og:image");
   expect(page).toContain('<meta name="twitter:card" content="summary">');
+});
+
+test("a picture used by permission does not leave the site in a share card", () => {
+  const picture: CardPicture = { src: "/a.jpg", width: 960, height: 720, alt: "A bead", credit: "Photo: © Victoria and Albert Museum, London, used by permission, IS.1-1983", pageUrl: "https://example.org/", focus: null };
+  expect(builtPageWithCard("<head><title>A</title></head>", picture)).not.toContain("og:image");
 });
 
 test("the page as the server writes it links every craft by its address, whatever is shown", () => {

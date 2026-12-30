@@ -23,7 +23,8 @@ Earth not used as non-commercial), [decision 0114](0114-kinds-and-datasets.md) (
 contributed dataset open and redistributable),
 [decision 0192](0192-open-licence-pictures-placed-by-their-page.md) (item 3, only four licence
 families) and [decision 0208](0208-every-page-downloaded-from-the-page-with-its-pictures-and-its-words.md)
-(item 2, NC, ND and "Contributed to KalaVigyan" pictures never copied). The contracts are
+(item 2, NC, ND and "Contributed to KalaVigyan" pictures never copied). It is
+amended by [decision 0310](0310-a-museum-s-picture-may-be-used-by-permission-and-an-unproven-picture-says-on-the-card-what-it-shows.md) (item 2, for museum pictures used by permission). The contracts are
 `docs/contracts/image-contributions.md`, `mcp-ask-and-upload.md`, `knowledge-api.md`, `research.md`,
 `explainer.md`, `monograph-document.md` and `component-specs-plates.md`; the rules an agent follows
 are in the sources and dataset references and the contributor skill.
