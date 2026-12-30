@@ -17,6 +17,69 @@
     }
   ],
   "facts": {
+    "64d0dc5c-4cb4-4ad1-ac2c-4c2b8ec39601": {
+      "text": "A 60-year-old woman in Bagru said that she used to print 4-5 sarees daily at Rs 100 per saree; after material costs, the family cleared approximately Rs 15 per saree.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "A 60-year-old woman in Bagru said while working on a traditional sitting table (patta) that she used to print 4-5 sarees daily at Rs 100 per saree. After material costs, the family clears approximately Rs 15 per saree",
+          "locator": "section 3.1, p. 6"
+        }
+      ]
+    },
+    "3bf25e50-723a-48aa-93bf-e4422b20f456": {
+      "text": "A Bagru family had Rs 15,000 worth of printed suit pieces returned for alleged minor defects and, having received no advance payment, bore the entire loss.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "A Bagru family had Rs 15,000 worth of printed suit pieces returned for alleged minor defects. Having received no advance payment and invested in materials and labour, the family bore the entire loss",
+          "locator": "section 3.2, p. 7"
+        }
+      ]
+    },
+    "3ef7e9e5-4507-4e75-a6d6-2817d624d29e": {
+      "text": "About 3000 households once engaged in the craft with vegetable dyes only; hand block printing has declined in Bagru, where only about 600 to 800 households remained.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "Thus, the hand block printing practice has declined in Bagru (only about 600-800 households remain now), while screen printing has spread to more urban neighbourhoods in Sanganer (300 units) and Jaipur.",
+          "locator": "p. 7"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "There were about 3000 households who engaged in the craft using only vegetable dyes.",
+          "locator": "p. 7"
+        }
+      ]
+    },
+    "3f3b7d13-cb0f-449d-b734-a867f77c1363": {
+      "text": "According to the story, some warriors became a caste of dyers and tailors: a goddess handed one of a pair of brothers hiding in her temple a needle and thread, the other a red betel leaf to make pigment.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "one pair of Kshatriya brothers hid themselves in the temple of a goddess. Sympathetic to their mortal plight, she offered them a chance at redemption by handing one a needle and thread, and the other, the leaf of a red betel plant to make pigment with.",
+          "locator": "portrait"
+        },
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "According to the story, when the entire Kshatriya (warrior) caste was facing genocide at the hands of a vengeful lord called Parashuram, one pair of Kshatriya brothers hid themselves in the temple of a goddess.",
+          "locator": "portrait"
+        },
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "it was thus that some warriors were transformed into a caste of “dyers”, or those who make colors with natural pigments, and tailors",
+          "locator": "portrait"
+        }
+      ]
+    },
     "cc7485df-b670-580a-89d3-3db834c22e46": {
       "text": "Alum paste fixes the red dye only where it was applied.",
       "field": "OVERVIEW",
@@ -26,6 +89,52 @@
           "sourceId": "1b0ab105-f720-5bd5-b273-caddd5389033",
           "quote": "The red printed fabric was block printed with a paste of the mordant alum, which fixes the red dye to the cotton fiber, but only in the areas where it was applied (fig.",
           "locator": "§ \"Indian Block-Printed Textiles: Past and Present\""
+        }
+      ]
+    },
+    "33404889-7be3-4732-b61c-3315cf73fb00": {
+      "text": "As well as the young men from nearby farming villages who came to Bagru, many even travelled from other parts of the country, predominantly Bihar and Uttar Pradesh, and were trained to be printers.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "cfd94ecc-46af-575f-b3b4-aa4d6e0885b5",
+          "quote": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days. xlvii Many even travelled from other parts of the country, predominantly Bihar and Uttar Pradesh and were trained to be printers.",
+          "locator": "section 5, Impact on Labour"
+        }
+      ]
+    },
+    "40be30d6-75ca-4d80-a1ec-4aaeab2040f1": {
+      "text": "Asked about the future of block printing, Titanwala, a master printer in Bagru, pointed out that there were not enough skilled artisans and said that the young generation wanted easy work.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7a2f3ac1-814b-5849-ad7f-4536480f7b4b",
+          "quote": "When asked about the future of block printing, he points out that there aren't enough skilled artisans. \"The young generation wants easy work,\" he says. Skilled artisans like Titanwala are increasingly rare.",
+          "locator": "article"
+        },
+        {
+          "sourceId": "7a2f3ac1-814b-5849-ad7f-4536480f7b4b",
+          "quote": "Suraj Narain Titanwala, a master printer in the block-printing town of Bagru",
+          "locator": "article"
+        }
+      ]
+    },
+    "d44bada3-d347-49e0-9e76-c5cbb6c79923": {
+      "text": "Asked if he expected his own children to join the family profession someday, Vijendra said that it depends on what their dreams are.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "Vijendra’s eyes mist over when asked if he expects them to join the family profession someday, “That depends on what their dreams are,” he says.",
+          "locator": "portrait"
+        },
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "Today, Vijendra’s own children",
+          "locator": "portrait, the sentence before"
         }
       ]
     },
@@ -50,6 +159,18 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "Bagru Prints are mostly on cotton and sometimes on cotton x silk. A wide range of Made ups, Home furnishings and Ga rments are produced from Bagru Printed cloth.",
           "locator": "Application 183, (G) description of goods, p. 14"
+        }
+      ]
+    },
+    "17dc9b27-ba63-462e-a873-bf068e6a0f7d": {
+      "text": "Block Shop invested 5% of its profits into long-term healthcare projects developed with the community, and co-sponsored a mobile healthcare clinic for the entire Bagru community.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "Block Shop invests 5% of their profits into long-term healthcare projects they develop with the community. Last year they co-sponsored a mobile healthcare clinic for the entire Bagru community",
+          "locator": "portrait of Vijendra Chhipa"
         }
       ]
     },
@@ -118,6 +239,30 @@
         }
       ]
     },
+    "5d2294c2-7fde-4f6d-bf3f-4dc79ac6cc5f": {
+      "text": "Every sale of a Mahila Print design pays its designer 5% of its value, directly.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "cae25980-0076-5b44-bffe-daa8963d3e64",
+          "quote": "Every public use of a design carries the same line: Name of the design, created by Name of the Artisan, year of development, ©Mahila Print. Every sale pays the designer 5% of its value, directly.",
+          "locator": "opening"
+        }
+      ]
+    },
+    "9eec58fd-0ba1-4922-8d30-d74117bea27b": {
+      "text": "Fabrics from Bagru Textiles have been used by international brands like Block Shop, Beastly Threads, Molly Mahon, Penny Sage and Rekh & Datta.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "Fabrics from Bagru Textiles have been used by international brands like Block Shop, Beastly Threads, Molly Mahon, Penny Sage, and Rekh & Datta",
+          "locator": "profile"
+        }
+      ]
+    },
     "dd91a048-3ae2-596c-9700-665a996b2402": {
       "text": "Ferrous ions with hydrolysable tannins form blue-black iron(III)-tannate.",
       "field": "OVERVIEW",
@@ -130,6 +275,132 @@
         }
       ]
     },
+    "7d829f40-40ff-46c6-bc5d-b6cda11e9ba8": {
+      "text": "If the customer demands other colours, synthetic pigments may be used, which are cheaper and easier to procure.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "If other colours are demanded by the customer, then synthetic pigments may be used which are cheaper and easier to procure.",
+          "locator": "p. 9"
+        }
+      ]
+    },
+    "d4375051-834e-44a2-924f-3192ef089cc5": {
+      "text": "In Sanganer, Jaipur, Barmer and Bagru, the most important centres for block printing, the daily production of printed textiles ran to 250 bales of 1,000 meters each.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "ac17e0ec-f40d-561f-a0e2-7743a6dff5a6",
+          "quote": "Sanganer, Jaipur, Barmer and Bagru are today the most important centres for block-printing, with about 6,000 printers and dyers engaged in this industry. The daily production of Printed textiles in these four places runs to 250 bales of 1,000 meters each.",
+          "locator": "Chapter on Rajasthan, printed textiles"
+        }
+      ]
+    },
+    "52508d19-d252-4e85-8ebb-4aaeab9219a1": {
+      "text": "In a dabu unit, skilled \"first round\" workers earned Rs 1.5 per meter; a skilled woman printing 10-12 cloth lengths daily earned Rs 150-180 maximum, against men's Rs 30-40 per saree for comparable work.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "In a dabu unit 10 where 11 women work, skilled \"first round\" workers (placing initial blocks requiring precision) earn Rs 1.5 per meter. A skilled woman printing 10-12 cloth lengths daily earns Rs 150-180 maximum. Comparing this to men’s earning Rs 30-40 per saree for comparable work",
+          "locator": "section 3.3"
+        }
+      ]
+    },
+    "171996ff-0b05-41b5-b8e1-a213d3d401e9": {
+      "text": "In a survey of 80 workers in 14 units, only 19% of the surveyed printers used vegetable dyes, while the remaining 81% had switched over to synthetic chemicals in response to market demands.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+          "locator": "p. 15"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "only 19% of the surveyed printers use vegetable dyes, while the remaining 81% have switched over to synthetic chemicals in response to market demands",
+          "locator": "p. 15"
+        }
+      ]
+    },
+    "e2f1afd6-b062-4f54-ac89-fad26d5efded": {
+      "text": "In fieldwork with 47 women artisans in Sanganer and Bagru, changes in the work resulted in women being concentrated in dabu printing, the most labour-intensive and lowest-paid, and excluded from screen printing, where they are only seen in associate jobs.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "Cumulative effect of these changes resulted in women being concentrated in dabu printing (most labour-intensive, lowest-paid); excluded from screen printing entirely (only seen in associate jobs in such units)",
+          "locator": "section 3.3, p. 8"
+        },
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "Drawing from extended ethnographic fieldwork (2019-2022) in Sanganer and Bagru involving 47 women artisans",
+          "locator": "section 3.3, p. 8"
+        }
+      ]
+    },
+    "3d9577c1-7319-431e-af07-f09974ebb823": {
+      "text": "In the 14 units visited a few good practices were seen, such as cold drinking water, strings for placing the blocks, cut-out patterns and registration dowels on the blocks, but they were few and far between.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+          "locator": "p. 16"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "A few good practices were observed, such as provision of cold drinking water, placer strings for positioning the blocks, cut-out patterns, registration dowels on the blocks",
+          "locator": "p. 16"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "But these were few and far between with safety evidently not being a serious consideration for the industry.",
+          "locator": "p. 16"
+        }
+      ]
+    },
+    "6cbf78a3-710a-44ae-a727-6af7e5595db5": {
+      "text": "In the 14 units visited, where 80 workers were interviewed, few facilities were seen to be provided for the workers at the work-site, among them toilets, rooms for resting and eating, washing places and first aid.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+          "locator": "p. 16"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "Few facilities were observed to be provided to the workers at the work-site, including toilets, rooms for resting and eating, washing places, natural or artificial exhaust systems for fresh air circulation, adequate lighting, and first-aid facilities.",
+          "locator": "p. 16"
+        }
+      ]
+    },
+    "f9ba4860-1d74-40fe-aa9c-4e465b703dbe": {
+      "text": "In the 14 units visited, where 80 workers were interviewed, the washers, thread cutters and tailors work in closed environments where the odours of various chemicals are clearly discernible, and the printers are always exposed to the pigments being used.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "the washers, thread cutters, and tailors work in closed environments where the odours of various chemicals are clearly discernible, and the printers are always exposed to the pigments being used",
+          "locator": "p. 16"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+          "locator": "p. 16"
+        }
+      ]
+    },
     "5e1f44c7-0aee-57d1-a221-1532d8e8eba8": {
       "text": "Iron with tannins gives deep blacks, greys and browns.",
       "field": "OVERVIEW",
@@ -139,6 +410,83 @@
           "sourceId": "aa1e909e-9bd5-52bc-b7eb-9a9b4a04cd01",
           "quote": "Iron mordant and tannins, combined to achieve dark colours (deep blacks, greys, and browns), have a long history together.",
           "locator": "PDF p. 1"
+        }
+      ]
+    },
+    "a99f9b31-f7c8-4d6a-9a0b-605a13418e73": {
+      "text": "It has been reported that hand block printed cloth with natural dyes costs as much as Rs 90 a metre, with synthetic pigments Rs 18 to 50, and screen printing only Rs 8.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "It has been reported that while hand block printed cloth using natural dyes costs as much as Rs. 90/m, the use of synthetic pigments brings down the cost to Rs 18-50/m, while screen printing costs only Rs 8/m.",
+          "locator": "p. 10"
+        }
+      ]
+    },
+    "a2eac2da-96d4-4cda-b3b5-ef677bbc97fa": {
+      "text": "Lalchand Derawala is an artisan-entrepreneur with a National Award for block-printing.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "c3965eee-4560-51d1-835f-e1f9d3179941",
+          "quote": "We were there to meet Lalchand 'Chippa' Derawala, an artisan-entrepreneur with a National Award for block-printing.",
+          "locator": "words of Lalchand Derawala"
+        }
+      ]
+    },
+    "2a7643d3-d4c3-4ce2-9e9a-10bb1e3167b1": {
+      "text": "Lalchand Derawala ran a hand block printing studio that employed 30 artisans, who printed with wooden blocks and coloured fabric in natural dyes.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "c3965eee-4560-51d1-835f-e1f9d3179941",
+          "quote": "We were there to meet Lalchand 'Chippa' Derawala, an artisan-entrepreneur with a National Award for block-printing. He runs a thriving hand block printing studio that employs 30 artisans who print with wooden blocks and colour fabric in natural dyes",
+          "locator": "caption, with the text that follows"
+        }
+      ]
+    },
+    "cc48db8d-d052-4e4d-bd56-33627f7681b1": {
+      "text": "Lalchand Derawala's father would travel to Jaipur to sell the cloth they printed.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "c3965eee-4560-51d1-835f-e1f9d3179941",
+          "quote": "This is Lalchand Derawala's story of block printing, in his own words: My father would travel to Jaipur to sell the cloth we printed.",
+          "locator": "words of Lalchand Derawala"
+        }
+      ]
+    },
+    "bd289453-1156-4987-8f6a-3e4aa10fbabc": {
+      "text": "Of 80 workers interviewed in the 14 units visited, about 13 to 23% in different categories said that they smoked, and this probably weakens the state of their lungs further.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "About 13-23% of different categories of workers claimed to be smoking, and this probably contributes to further weakening of the state of their lungs",
+          "locator": "p. 16"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+          "locator": "p. 16"
+        }
+      ]
+    },
+    "ceacfcf6-a1a2-4f2f-b569-2083e1c20136": {
+      "text": "Of the 50,000 people in the village, nearly 5,000 were directly involved in printing and 10,000 in supplying and dyeing, and during summers farmers also turned to printing.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "Of the 50,000 people in the village, nearly 5,000 are directly involved in printing while 10,000 are involved in supplying and dyeing. During summers, farmers also turn to printing for livelihood.",
+          "locator": "section The conflicts of growth"
         }
       ]
     },
@@ -171,6 +519,23 @@
         }
       ]
     },
+    "876fc549-fa07-4180-9701-5003961c3b35": {
+      "text": "Periodic medical check-ups of all workers can identify the early signs of pulmonary distress, and rotation of jobs lets exposed workers reduce the duration and intensity of their exposure.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "(c) periodic medical check-ups of all workers to identify the early signs of pulmonary distress; and (d) rotation of jobs so that exposed workers are able to reduce the duration and intensity of their exposure",
+          "locator": "p. 16"
+        },
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "The precautions to be taken in such situations are to (a) use pigments and cleaning agents that do not emit vapours known to be injurious; (b) install exhaust systems which ensure proper ventilation in the sheds and a regular supply of fresh air",
+          "locator": "p. 16"
+        }
+      ]
+    },
     "e91fb82b-6585-5836-936d-34ccdfc03ee5": {
       "text": "Raj and Choudhuri describe Bagru printing as a traditional technique of printing with natural colour by the chippas, transferring motifs onto light grounds with wooden blocks in direct and resist styles.",
       "field": "OVERVIEW",
@@ -200,6 +565,93 @@
         }
       ]
     },
+    "68666299-34ae-420f-ba5b-b5b9c73f7253": {
+      "text": "Safety measures for block and screen printing are regular rest periods, better grips for the blocks and screens, suitable placers and registration guides, and table heights that let pressure go directly on to the blocks.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "The safety measures comprise (a) regular rest periods to avoid muscle fatigue; (b) better designs of grips for the blocks and screens; (c) design of suitable placers and registration guides; and (d) table heights that enable pressure to be applied directly on to the blocks.",
+          "locator": "p. 17"
+        }
+      ]
+    },
+    "0b25d770-78c6-4cb9-a0b7-d3600a416ca8": {
+      "text": "Sanganer, Jaipur, Barmer and Bagru were the most important centres for block printing, with about 6,000 printers and dyers engaged in the industry.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "01f721aa-598b-53e4-a118-8012604bc913",
+          "quote": "Sanganer, Jaipur, Barmer and Bagru are today the most important centres for block-printing, with about 6,000 printers and dyers engaged in this industry.",
+          "locator": "Chapter on Rajasthan, printed textiles"
+        }
+      ]
+    },
+    "21e280c5-3e86-48f1-954f-612231543bfa": {
+      "text": "Screen printing had spread to more urban neighbourhoods in Sanganer, with 300 units, and in Jaipur.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "Thus, the hand block printing practice has declined in Bagru (only about 600-800 households remain now), while screen printing has spread to more urban neighbourhoods in Sanganer (300 units) and Jaipur.",
+          "locator": "p. 7"
+        }
+      ]
+    },
+    "96f80cce-4bfe-4749-925b-3515ba5fb31f": {
+      "text": "Selling finished products at weekly markets (hatwaras) in Jaipur city kept direct connections between artisan-producers and local buyers; in the 1970s-1980s, with export market expansion, export houses emerged as intermediaries.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "The transformation began in the 1970s-1980s with export market expansion and government policies promoting handicraft exports. Export houses emerged as intermediaries",
+          "locator": "section 3.1, p. 5"
+        },
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "selling finished products at weekly markets (hatwaras) in Jaipur city. This system required minimal capital investment, relied entirely on family labour, and maintained direct connections between artisan-producers and local buyers.",
+          "locator": "section 3.1, p. 5"
+        }
+      ]
+    },
+    "4b692968-7356-4e0e-aa3c-b52d35c9c9fc": {
+      "text": "Suraj Narain Titanwala conceived the idea of a museum in the 1990s, on getting the opportunity to visit a folk textile museum in Tokyo to conduct printing demonstrations, and started designing it with son Deepak from the year 2012.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "Suraj Narain Titanwala, a national awardee, conceived the idea of doing his own museum way back in 1990s when he got the opportunity to visit Hiroko Iwatate’s Folk Textile Museum in Tokyo-Japan to conduct printing demonstrations.",
+          "locator": "history of the museum"
+        },
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "from the year 2012, Suraj Narain Titanwala and son Deepak started designing the museum themselves",
+          "locator": "history of the museum"
+        }
+      ]
+    },
+    "bd0b1279-0be2-4162-927a-582ff2082e3b": {
+      "text": "Suraj Narain, the patriarch of the Tirtanwala family at Bagru, was a national awardee, and so was Jugal Kishore, who had a tiny showroom.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "53e24594-ecee-558d-bdb5-0060529e5ca3",
+          "quote": "At Bagru, I had the good fortune to meet the Tirtanwala family, whose brand, “Sunrise”, has been catering to the needs of some of India’s best-known boutiques for many years. The patriarch of the family, Suraj Narain, a national awardee, has recently created a museum in the basement of his home.",
+          "locator": "picture caption"
+        },
+        {
+          "sourceId": "53e24594-ecee-558d-bdb5-0060529e5ca3",
+          "quote": "From the Tirtanwala family, I visited the tiny showroom of another national awardee, Jugal Kishore.",
+          "locator": "picture caption"
+        }
+      ]
+    },
     "dbec6a69-bcb1-5922-9a41-df786c00efab": {
       "text": "The GI application describes the colours used for Bagru Hand Block Print as mostly vegetable dyes, and Meitei and Ahemad write that the printing is done using natural dyes.",
       "field": "OVERVIEW",
@@ -222,6 +674,52 @@
         }
       ]
     },
+    "7dfdcac7-1f36-49e5-8069-e7d4f5b66f78": {
+      "text": "The Titanwala Museum is in the basement of a traditional family home, and the museum, which Suraj Narain Titanwala and son Deepak started designing themselves, was opened on 25th Feb. 2019.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "from the year 2012, Suraj Narain Titanwala and son Deepak started designing the museum themselves and curating their collection dating back to 300 years. The museum was opened on 25th Feb. 2019 by the Textile Minister Smt. Smriti Irani.",
+          "locator": "history of the museum"
+        },
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "Nested in the basement of a traditional family home built in stone masonry, the Titanwala Museum showcases the wooden hand block printing tradition of the Namdev followers of the Chippa community of Bagru",
+          "locator": "history of the museum"
+        }
+      ]
+    },
+    "31d4c277-9b2a-4046-8025-5f5e2887274d": {
+      "text": "The creative director of Anokhee said that its work was spread across various printing villages and towns, although its relationship with Bagru was the longest standing.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "“The work is spread across various printing villages/towns although our relationship with Bagru is the longest standing,” says Rachel Bracken- Singh, creative director, Anokhee.",
+          "locator": "section Tricks of the trade"
+        }
+      ]
+    },
+    "7ebb2585-da75-4bba-90b9-7618bdb91901": {
+      "text": "The first gallery of the museum gives an insight into the art of wooden block-making, and the second gallery houses the old wooden blocks which are Suraj Titanwala's family heirloom.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "The second gallery houses the old wooden blocks which are Suraj Titanwala’s family heirloom",
+          "locator": "galleries"
+        },
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "The museum has two galleries that explain the step-by-step process of producing a hand-block printed fabric. The first gallery gives an insight into the art of wooden block-making",
+          "locator": "galleries"
+        }
+      ]
+    },
     "e3dc7783-9008-5568-9b68-4d7015fa7750": {
       "text": "The ground colour of Bagru hand block prints is mostly off-white, or cream.",
       "field": "OVERVIEW",
@@ -231,6 +729,88 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "The ground colour of Bagru Hand Block Prints are mostly off white (cream).",
           "locator": "Application 183, (E) specification, p. 13"
+        }
+      ]
+    },
+    "ce33ad9f-755e-4369-9186-96da4ba6e97b": {
+      "text": "The label Mahila, a word that means woman, grew out of design training for women printers in Bagru that began in 2016, and by 2018 ten of them had drawn designs of their own.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "cae25980-0076-5b44-bffe-daa8963d3e64",
+          "quote": "Mahila means woman. The label grew out of design training for women printers in Bagru that began in 2016. By 2018 ten of them had drawn designs of their own.",
+          "locator": "The label"
+        }
+      ]
+    },
+    "1489a8b5-cac1-4474-89c3-7e5edaf0bb9d": {
+      "text": "The name of Bagru's Chhipa comes either from a Gujarati word meaning \"to print\" or from two Nepal Bhasa words, chhi, \"to dye\", and pa, \"to leave something to bask in sun\".",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "Bagru has been home to the Chhipa — a clan whose name comes either from a Gujarati word meaning “to print” or from combining two Nepal Bhasa words: ‘chhi’ (“to dye”) and ‘pa’ (“to leave something to bask in sun”)",
+          "locator": "profile"
+        }
+      ]
+    },
+    "e108c000-f995-4f2b-a6ab-cbe0fa85d969": {
+      "text": "The small scale or cottage units that were studied typically handled 200 to 400 metres of cloth a day in a hand printing unit and 1000 to 1500 in a screen printing unit.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52",
+          "quote": "The study covered small scale or cottage industry units, typically handling 2000-4000 m/d cloth in a dyeing unit, 200-400 m/d cloth in a hand printing unit, and 1000-1500 m/d in a screen printing unit.",
+          "locator": "p. 7"
+        }
+      ]
+    },
+    "abdb95b0-4ba7-4d72-a958-c025b3a355e7": {
+      "text": "The special attractions of the museum are the 300 year old ancestral wooden blocks and the printed samples from 1974 onwards preserved by Titanwala.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "The museum houses real samples of printed textile, wooden blocks, utensils and tools used in the craft. Special attractions are the 300 year old ancestral wooden blocks and printed samples since 1974 onwards preserved by Titanwala.",
+          "locator": "collection"
+        }
+      ]
+    },
+    "ee3fdf00-92f1-4078-b328-ab27f2b12a44": {
+      "text": "The traditional method of production has made the cluster vulnerable to fabrics that are screen-printed mechanically in larger volumes with chemical dyes, often sold as if genuinely handmade.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "8b9db5b4-8711-59c8-95c4-5b6af7ba85f9",
+          "quote": "Fabrics produced in the Bagru hand block-printing cluster in the state of Rajasthan are protected under Indian GI law.",
+          "locator": "section 10.3"
+        },
+        {
+          "sourceId": "8b9db5b4-8711-59c8-95c4-5b6af7ba85f9",
+          "quote": "The traditional method of production has made the cluster vulnerable to fabrics that are screen-printed mechanically in larger volumes (as opposed to block-printing by hand) and relying on chemical dyes (as opposed to natural ones).113 These are often sold as if genuinely handmade.",
+          "locator": "section 10.3"
+        }
+      ]
+    },
+    "4e5cccb2-0c53-4e49-aeaa-5905ba73703f": {
+      "text": "The traditional motifs and colour combinations are easily replicable by screen printing and digital printing, and consumers cannot distinguish products screen-printed with chemical dyes from authentic block-printed ones.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "109570a3-cf9f-54d9-aa0e-7027a766b770",
+          "quote": "Consumers are unaware of these nuances and buy products based on aesthetic recognition. They cannot distinguish between products that are screen-printed with chemical dyes versus authentic block-printed",
+          "locator": "p. 151"
+        },
+        {
+          "sourceId": "109570a3-cf9f-54d9-aa0e-7027a766b770",
+          "quote": "incessant copying as the traditional motif language and colour combination are easily replicable through mediums like screen printing and digital printing",
+          "locator": "p. 151"
         }
       ]
     },
@@ -246,6 +826,52 @@
         }
       ]
     },
+    "e79cfb4e-c078-4d36-adf7-e6c437b6359f": {
+      "text": "The villagers also engaged in barter: farmers, for instance, exchanged food for Bagru prints.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "The villagers also engaged in the barter system. Farmers, for instance, exchanged food for Bagru prints.",
+          "locator": "section Tricks of the trade"
+        }
+      ]
+    },
+    "93101f93-43a7-4722-8d1f-1400e319c107": {
+      "text": "There were about fifty to sixty block printing workshops in Bagru, with a community of over five thousand workers.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "d41f74b5-9ad3-59bb-9612-fecd5ca24b64",
+          "quote": "Today, there are about fifty to sixty blockprinting workshops in Bagru, with a community of over five thousand workers.",
+          "locator": "article, last section"
+        }
+      ]
+    },
+    "181e5ec2-df15-4953-8818-31b282d95e35": {
+      "text": "Titanwala, a master printer in Bagru, learned the craft from his father when he was 11; for seven generations he and his forebears had been block printing in or near Jaipur.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7a2f3ac1-814b-5849-ad7f-4536480f7b4b",
+          "quote": "For seven generations, Mr. Titanwala and his forebears have been block printing in or near Jaipur",
+          "locator": "article"
+        },
+        {
+          "sourceId": "7a2f3ac1-814b-5849-ad7f-4536480f7b4b",
+          "quote": "Suraj Narain Titanwala, a master printer in the block-printing town of Bagru",
+          "locator": "article"
+        },
+        {
+          "sourceId": "7a2f3ac1-814b-5849-ad7f-4536480f7b4b",
+          "quote": "A slight, gray-haired man, Titan­wala learned the craft from his father when he was 11.",
+          "locator": "article"
+        }
+      ]
+    },
     "5e2ee059-505a-5b66-8b31-47551c0ac0bc": {
       "text": "Traditional Bagru hand block prints are dominated by two colours, red and black, and the black of Bagru prints has a reddish tinge.",
       "field": "OVERVIEW",
@@ -255,6 +881,59 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "Traditional Bagru Hand Block Prints are dominated by two colours viz. Red and Black. Black colour of Bagru Prints impart reddish tinge.",
           "locator": "Application 183, (E) specification, p. 13"
+        }
+      ]
+    },
+    "f1f4368e-88d5-4f0e-9738-2a7cde374a8f": {
+      "text": "Until the 1970s, 400 Chhipa families in Bagru, roughly 5,000 individuals, participated in printing-related activities.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "51c44318-0368-5597-8746-cc40f04eeb16",
+          "quote": "Historically, until the 1970s, production was largely organised within households where approximately 95% of Chhipa families in Sanganer and 400 Chhipa families (roughly 5,000 individuals) in Bagru participated in printing-related activities.",
+          "locator": "section 3.1, p. 5"
+        }
+      ]
+    },
+    "8e12cba0-36fb-4b54-a266-be46e2bd1134": {
+      "text": "Vijendra recalls that they printed fabric to barter, giving some cloth to a farmer for wheat, and that his father printed about 35 to 40 metres of cloth every week, which they sold at the local fair.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "My father printed about 35 to 40 metres of cloth every week, and we’d sell that at the local fair every week” he says. Studying hard to fulfill his dream of becoming an air force pilot, Vijendra continued to read",
+          "locator": "portrait"
+        },
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "When he was a young boy, Vijendra recalls , printing and dyeing wasn’t much of an industry anyway. “We printed fabric to barter for provisions, for instance we’d give some cloth to a farmer in exchange for wheat.",
+          "locator": "portrait"
+        }
+      ]
+    },
+    "f3b94044-ee38-438e-bdc1-461850cc10ce": {
+      "text": "What one sees in the museum is demonstrated outside in Titanwala's workshop, where one can try a hand at the printing table.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9",
+          "quote": "what you see in the Museum is all being demonstrated outside in Titanwala’s workshop. One could try their hand at the printing table",
+          "locator": "workshops"
+        }
+      ]
+    },
+    "a90c35e6-1ca9-4784-9420-55ad4fa32110": {
+      "text": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days.",
+      "field": "OVERVIEW",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "cfd94ecc-46af-575f-b3b4-aa4d6e0885b5",
+          "quote": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days.",
+          "locator": "section 5, Impact on Labour"
         }
       ]
     },
@@ -1888,6 +2567,28 @@
         }
       ]
     },
+    "3ef96a2b-01b1-4c51-87a1-a50c8e7ab532": {
+      "text": "Samples dyed with Kasim, a fermented black dye, had good to excellent colour fastness to washing, and while fastness to rubbing was very good to excellent, the dyed samples' fastness to light was poor.",
+      "field": "CHEMISTRY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "af6e9c09-6f34-56f8-b4a3-939d6de20300",
+          "quote": "These documentations record the widespread use of Kasim, which is the fermented black dye, for making black outlines of motifs in designs by means of hand painting and printing.",
+          "locator": "Page 35, Introduction"
+        },
+        {
+          "sourceId": "af6e9c09-6f34-56f8-b4a3-939d6de20300",
+          "quote": "The color fastness of Kasim dyed samples to wash was observed to be good to excellent.",
+          "locator": "Page 40, section 3.4"
+        },
+        {
+          "sourceId": "af6e9c09-6f34-56f8-b4a3-939d6de20300",
+          "quote": "The color fastness to wet and dry rubbing were also found to be very good to excellent. However, the color fastness to light of the dyed samples was poor.",
+          "locator": "Page 40, section 3.4"
+        }
+      ]
+    },
     "fb47f0bf-0665-5524-bd2a-73c50e41424a": {
       "text": "Scouring removes the hydrophobic impurities of the cotton primary wall (pectin, proteins, organic acids) and cuticle (waxes, fats).",
       "field": "CHEMISTRY",
@@ -2295,6 +2996,18 @@
           "sourceId": "1ceea0f9-f7ab-5146-9161-83f1778903f1",
           "quote": "The impression of cracks is equal and clear in this dabu in comparison with mitti dabu, where the cracks are arbitrary and not in control.",
           "locator": "Kaur, p. 159"
+        }
+      ]
+    },
+    "d8c9f9da-5c7d-460e-a8f3-d57cc3fbfdeb": {
+      "text": "A study aimed to identify native accumulator plants grown in the Bagru area and to assess their uptake capacity of heavy metals.",
+      "field": "MATERIALS",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "53b0f230-b565-5a95-b9d6-a88290efd43e",
+          "quote": "the aim of present study is to identify native accumulator plants grown in Bagru area and to assess their uptake capacity of heavy metals at different pH",
+          "locator": "Motivation/Justification"
         }
       ]
     },
@@ -2923,6 +3636,47 @@
       "page": "Bagru-Hand-Block-Print",
       "citations": []
     },
+    "1d446a09-901e-4ef2-b0f7-6a143ea465be": {
+      "text": "A sample of waste water of harda dye showed a pH of 4.46, indicating that it must be acidic.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Exception was sample W13 wastewater of harda dye which has shown the pH 4.46, indicating that it must be acidic in nature.",
+          "locator": "Page 59, Results, pH"
+        }
+      ]
+    },
+    "49b4bb94-ee33-41c4-9c3a-f7efe29c1902": {
+      "text": "A study showed that units in the region, well known for using natural dyes, were using some synthetic dyes and mordants as colour fixers, and that these mordants employed heavy metals.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "53b0f230-b565-5a95-b9d6-a88290efd43e",
+          "quote": "the study shows that these units are using some synthetic dyes and mordents as colour fixer. These mordents employs heavy metals, thus polluting the land and water of this area.",
+          "locator": "Motivation/Justification"
+        },
+        {
+          "sourceId": "53b0f230-b565-5a95-b9d6-a88290efd43e",
+          "quote": "Various printing and textile units are located in this region. These units are called as clusters. They are well known for using natural dyes and thus considered as eco-friendly. But the study shows that these units are using some synthetic dyes and mordents as colour fixer.",
+          "locator": "Motivation/Justification"
+        }
+      ]
+    },
+    "a9146fa5-e449-43e4-9dd9-058761e53f1a": {
+      "text": "As water preservation in Rajasthan is crucial and the dyes are mostly derived from plants and minerals, villagers now reuse production water to irrigate crops.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "Water preservation in Rajasthan is crucial and, since the dyes here are mostly derived from plants and minerals, villagers now reuse production water to irrigate crops.",
+          "locator": "Place: The Final Process"
+        }
+      ]
+    },
     "7815e0a7-f5f6-5331-82c2-2e3a85aa86e1": {
       "text": "Bagru Hand Block Print is produced only in a limited area of Bagru, Kaladera, Jahota and Jairampura, with Bagru town the main production centre.",
       "field": "GEOGRAPHY",
@@ -2937,6 +3691,59 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "Geographical Areas of production of Bagru Hand Block Print is Bagru, Kaladera, Jahota and Jairampura. Of these Bagru town is the main production centre.",
           "locator": "Application 183, (H) geographical area, p. 16"
+        }
+      ]
+    },
+    "d7a1e51f-105e-4c3a-a353-419115b61c9a": {
+      "text": "Bodhu Ram, a resident of Kaladera, a village known for its mud resist printing, said that where water could be reached at just 20 ft in 1999, there was no water even up to 500 ft when he spoke.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "0e7708fd-f09f-56c2-a7e0-636992b54649",
+          "quote": "Bodhu Ram, a resident of Kaladera, says that where water could be reached at just 20 ft in 1999, there is no water even up to 500 ft today.",
+          "locator": "Under 'Open Unhappiness'"
+        },
+        {
+          "sourceId": "0e7708fd-f09f-56c2-a7e0-636992b54649",
+          "quote": "Kaladera, a small village about 40 km from Jaipur has always been known for its chaubandi (mud resist printing) and natural dyeing",
+          "locator": "Under 'Open Unhappiness'"
+        }
+      ]
+    },
+    "c5b268be-fc93-43a2-ae6a-03fb016f9e5e": {
+      "text": "Dhami Kalan was included in Bagru town, and the revenue area of the town with settlement was 41.65 square kilometres.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9fda82fa-ebc6-558e-a637-7eb28f00e2d5",
+          "quote": "Dhami Kalan is included in Bagru town. The revenue area of the town with settlement is 41.65 sq.km.",
+          "locator": "Section on Bagru, before Demography"
+        }
+      ]
+    },
+    "2f7c25f4-0ee4-41dd-ae5f-087181b10f53": {
+      "text": "During July to August 2013 the chemical oxygen demand of the samples ranged between 30 and 2217 mg/l and was highest for dyeing effluent.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "32bae578-f7a3-52ac-9575-f464c7755e41",
+          "quote": "Chemical oxygen demand: COD ranged between 30-2217 mg/l during July to august 2013 and highest for dyeing effluent",
+          "locator": "page 64, Discussion"
+        }
+      ]
+    },
+    "44a66b32-2258-4af0-be29-66fc61d739ea": {
+      "text": "Heat seals the mud onto the cloth, wind alters the drying speed and humidity changes absorption levels: Rajasthan's desert climate shapes the outcome as strongly as the artisan's hand.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "6c123812-42da-587f-afac-aa9a7a4b292c",
+          "quote": "Rajasthan’s desert climate shapes the outcome as strongly as the artisan’s hand. Heat seals the mud onto the cloth. Wind alters drying speed. Humidity changes absorption levels.",
+          "locator": "paragraph on drying"
         }
       ]
     },
@@ -2983,6 +3790,91 @@
           "sourceId": "1ceea0f9-f7ab-5146-9161-83f1778903f1",
           "quote": "came to Bagru from Sawai Madhopur (Alwar ), and settled in Bagru. Even today, their community works to gether in a place ca lled Chhippa Mohalla (Printer's Quarters) by the Sanjaria riverside.",
           "locator": "Raj and Choudhuri, history, p. 25"
+        }
+      ]
+    },
+    "f229d011-0888-45f5-86f4-8cb51262d246": {
+      "text": "In a test of textile waste water on wheat, effluent with lower concentration showed higher seedling growth than the control.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+          "locator": "Page 58, Abstract"
+        },
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Effluent with lower concentration showed seedling growth higher than the control.",
+          "locator": "Page 58, Abstract"
+        }
+      ]
+    },
+    "0259447e-8171-4e51-970b-e86297b7c05c": {
+      "text": "In a test on wheat, germination was 46.66% in seeds irrigated with waste water of kashish dye, as compared to 100% in the control.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+          "locator": "Page 58, Abstract"
+        },
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%) (Table 3) followed by W7 (46.66%) and W1 (50%). Samples W7 and W1 were wastewater of Kashish dye and Effluent of various textile dye respectively.",
+          "locator": "Page 60, Seed Germination"
+        }
+      ]
+    },
+    "79f38a4e-d32c-4f8d-984a-4c41c7299710": {
+      "text": "In a test on wheat, textile waste water had an inhibitory effect on seedling growth: the minimum root length was up to 1.03 cm, in contrast with 6.48 cm in the control.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+          "locator": "Page 58, Abstract"
+        },
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "the wastewater showed inhibitory effect on seedling growth with minimum length of root up to 1.03+0.1 cm and shoot up to 0.74+0.05 cm in contrast with control with 6.48+0.01 cm root length and 5.65+0.04 cm shoot length",
+          "locator": "Page 58, Abstract"
+        }
+      ]
+    },
+    "f39f3efa-b5ec-44f5-82f4-f63c7921f73a": {
+      "text": "In a test on wheat, the lowest germination, 36.66%, was recorded in seeds irrigated with highly concentrated waste water of harda dye, as compared to 100% in the control.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%)",
+          "locator": "Page 60, Seed Germination"
+        },
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+          "locator": "Page 58, Abstract"
+        }
+      ]
+    },
+    "542a4f9b-c7bc-44e8-a48e-5b95fdf4d65b": {
+      "text": "In the three clusters, Sanganer, Bagru and Barmer, poor infrastructure led to seasonal business, with activities stopped during the monsoon as major activities were carried out in the open.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "016d8a84-b53a-5054-af86-8d16014ea8c1",
+          "quote": "all the three clusters are either on agricultural land or household in residential areas, which deprive them of better infrastructure facilities and Govt. incentives. Poor infrastructure leads to seasonal business with activities stopped during monsoon as major activities are carried out in open.",
+          "locator": "Page 18, section 15, threats"
+        },
+        {
+          "sourceId": "016d8a84-b53a-5054-af86-8d16014ea8c1",
+          "quote": "THE ETHNIC PRINTING CLUSTERS – SANGANER, BAGRU AND BARMER",
+          "locator": "Title line"
         }
       ]
     },
@@ -3034,6 +3926,23 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "The study carried out by B.C. Mohanty and J.P. Mohanty resulted in publication of their findings in a book \"Block Printing and Dyeing of Bagru, Rajasthan\"",
           "locator": "Application 183, (I) proof of origin, p. 17"
+        }
+      ]
+    },
+    "5112df0b-c470-46ac-b199-173f453fcc3e": {
+      "text": "Most of the printing units, being small scale, hardly possessed any kind of effluent treatment plant, and its high installation cost made it difficult for small-scale industries to adopt.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "9fda82fa-ebc6-558e-a637-7eb28f00e2d5",
+          "quote": "Most of the printing units being small scale hardly posses any kind of effluent treatment plant.",
+          "locator": "Section after Table 1"
+        },
+        {
+          "sourceId": "9fda82fa-ebc6-558e-a637-7eb28f00e2d5",
+          "quote": "the treatment plant has high installation cost for controlling the toxicity due to the waste water produced by the printing units it becomes difficult for small-scale industries to adopt",
+          "locator": "Section after Table 1"
         }
       ]
     },
@@ -3109,6 +4018,168 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "The Sanjaria river, with its origin some 5 kms from Bagru westwards, was th en watering this village town",
           "locator": "Application 183, (I) proof of origin, p. 18"
+        }
+      ]
+    },
+    "3ea721ef-6c9f-46a9-b649-ba8bba5899e9": {
+      "text": "The biological oxygen demand of the samples ranged between 21 and 495 mg/l, and all of them except BG-4, the water sample away from the area, had the higher concentration.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "32bae578-f7a3-52ac-9575-f464c7755e41",
+          "quote": "sample collection point (BG-1= dye wash water sample, BG-2= dyeing effluent, BG-3= water sample near dyeing unit, BG-4= water sample away from area)",
+          "locator": "page 62, Figure 1"
+        },
+        {
+          "sourceId": "32bae578-f7a3-52ac-9575-f464c7755e41",
+          "quote": "Biological oxygen demand: BOD concentration ranged between 21-495 mg/l for all sample (BG-1,BG-2,BG-3,BG-4) except BG -4 all other samples having higher concentration which is higher than the prescribed limit by Pollution- Control Board, Rajasthan (India)",
+          "locator": "page 64, Discussion"
+        }
+      ]
+    },
+    "d84ed896-ecee-41bd-b508-c28ecebf2bea": {
+      "text": "The chloride content of the samples of textile waste water ranged from 284 to 4650.5 mg/L, above the permissible standard by WHO and the Indian Standard Specification for Drinking Water.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Chloride content exceeds’ the permissible standard by WHO and Indian Standard Specification for Drinking Water. The chloride content of the samples ranges from 284-4650.5 mg/L. Chloride in textile wastewater also increases due to water softening process",
+          "locator": "Page 60, Results, Chloride"
+        }
+      ]
+    },
+    "9b469114-d63f-421a-8c1f-646496e95a9e": {
+      "text": "The rains had not been as plentiful in recent years and the region's water table had dropped, threatening the long-term production of textiles in the village.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "Those rains haven't been as plentiful in recent years and the region's water table has dropped, threatening the long-term production of textiles in the village.",
+          "locator": "Place: The Final Process"
+        }
+      ]
+    },
+    "e4947213-1934-40c1-bb2e-3d48f7cef72a": {
+      "text": "The region of Bagru, with its magnificent history of dyeing and printing work, did not possess many waste water treatment plants.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "The craftsmen of Bagru have preserved the traditional crafts for centuries. With magnificent history of dyeing and printing work, this region does not possess much wastewater treatment plants.",
+          "locator": "Page 58, Study Area"
+        }
+      ]
+    },
+    "75818335-5323-48d8-82ec-1913472a433b": {
+      "text": "The samples were dye wash water, dyeing effluent, water near a dyeing unit and water away from the area, and they were collected in the months of June, July and August.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "32bae578-f7a3-52ac-9575-f464c7755e41",
+          "quote": "samples were collected in the month of June, July and August for comparative study of the leaching concentration",
+          "locator": "page 61, Introduction"
+        },
+        {
+          "sourceId": "32bae578-f7a3-52ac-9575-f464c7755e41",
+          "quote": "sample collection point (BG-1= dye wash water sample, BG-2= dyeing effluent, BG-3= water sample near dyeing unit, BG-4= water sample away from area)",
+          "locator": "page 62, Figure 1"
+        }
+      ]
+    },
+    "9f0a9dcf-bba6-4c8b-9e80-c4675bce4907": {
+      "text": "The seasons drive production in Bagru block printing: during the hot and dry months workers fill the courtyards with fabrics, until the monsoon season brings work to a halt.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "The seasons which drive production here are natural, not industrial: During the hot and dry months, workers fill the courtyards with fabrics — until monsoon season brings work to a halt.",
+          "locator": "Place: The Final Process"
+        },
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "The natural environment is, in the end, what makes Bagru block printing so identifiable.",
+          "locator": "Place: The Final Process"
+        }
+      ]
+    },
+    "4ab5a202-d039-443c-8b0f-85bfbd703f4d": {
+      "text": "The total dissolved solids in textile waste waters from Bagru ranged from 2320 to 9840, indicating a high amount of inorganic salts.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "The value of TDS ranges from 2320 to 9840, indicating the presence of high amount of inorganic salts.",
+          "locator": "Page 59, Results, Total Dissolved Solids"
+        },
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Total Dissolved Solids comprise mainly of inorganic salts",
+          "locator": "Page 59, Results, Total Dissolved Solids"
+        },
+        {
+          "sourceId": "7ed3014d-76e5-5ab8-80cf-255529d1240a",
+          "quote": "Table 1: Chemical Analysis of Various textile wastewaters from Bagru (Rajasthan). TDS ppm 2320 9840 4046",
+          "locator": "Page 61, Table 1, title and row TDS: lowest, highest, mean"
+        }
+      ]
+    },
+    "6ac1ee3a-3480-46ec-a7f6-ca42dc4e8a7a": {
+      "text": "The water was 110 to 115 feet below the surface and went down by one metre every year, said the Bagru artist Vijendra.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "“My father would print 35-40 metres of clothes every week to sell at the weekly fairs in Jaipur,” says Bagru artist Vijendra Chhippa",
+          "locator": "before the section The blocks of Bagru"
+        },
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "“The water here is 110-115 feet below the surface and every year it goes down by one metre,” concerns Vijendra.",
+          "locator": "section The blocks of Bagru, last paragraph"
+        }
+      ]
+    },
+    "14541d8b-bb2e-41b0-8eb9-28c80b6b946e": {
+      "text": "To prevent wastage of water in the dry conditions of Rajasthan, the water used in the printing process was recycled and reused until it was no longer usable, and then used for irrigation.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "Owing to the dry conditions of Rajasthan and to prevent the wastage of water, the water used in the printing process is recycled and reused until it is no longer usable when it is used for irrigation.",
+          "locator": "section The blocks of Bagru"
+        }
+      ]
+    },
+    "0853dc41-3c2d-48ea-9956-9fd94ffc37ef": {
+      "text": "Vast communal drying fields connect the Chhipa Mohalla, the quarters of the village's printers.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "5babfae7-78db-553f-b982-2e43ff5e3139",
+          "quote": "walk through the vast communal drying fields that connect the Chhipa Mohalla —the village printers’ quarters.",
+          "locator": "paragraph 2"
+        }
+      ]
+    },
+    "2e2be1f5-e4b3-4f7d-b9b0-9013428cb714": {
+      "text": "With market demand at an all-time high, fifty years of dryness of the river Sanjaria was a huge hurdle in the lives of the printers.",
+      "field": "GEOGRAPHY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "551b51e3-6cd5-5444-8327-a8cf972d9a99",
+          "quote": "The demands of the market being at an all-time high, with fifty years of dryness of river Sanjaria, was a huge hurdle in the lives of the printers.",
+          "locator": "paragraph on the river Sanjaria"
         }
       ]
     },
@@ -3384,6 +4455,30 @@
         }
       ]
     },
+    "d7f5776b-85da-4c6e-883f-d0e7d294002f": {
+      "text": "Bagru prints did not sell well, owing to the presence of cheap imitations in the bazaar, which hurt the interests of Sanganer and Bagru prints alike.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "bccbd10f-bd68-5416-ba7d-e135572cd152",
+          "quote": "Bagru prints, do not now, as is too well-known to require mention, sell well owing to the presence of cheap imitations in the Bazar, a circumstance extremely prejudicial to the interests of Sanganer and Bagru prints.",
+          "locator": "Page 27, on occupations"
+        }
+      ]
+    },
+    "5cbb443a-0a62-4140-91d7-293be899cfa1": {
+      "text": "English calicoes had for many years almost driven the local cloth out of the market, but a reaction in its favour set in owing to the inferiority of the imported cloth.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "ccd0cc6f-4dde-50e4-8d4b-1e72fa6c7a42",
+          "quote": "English Calicoes have for many years past almost driven the local material out of the market. There is now, however, a reaction in its favour owing to the inferiority of the imported oversized cloth.",
+          "locator": "Chapter XII, Textiles, page 49"
+        }
+      ]
+    },
     "6717b712-1947-5a3e-a1f0-b16a475fafa9": {
       "text": "Handcrafted Indian Textiles (2000) records that by the early 1980s demand for Bagru fabrics in local haats had declined, while new export channels bolstered the industry.",
       "field": "HISTORY",
@@ -3415,6 +4510,18 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "According to Dr. G.N. Sharma, Bagru was famous and known for its Dyed or Printed Chintzes.",
           "locator": "Application 183, (I) proof of origin, p. 16"
+        }
+      ]
+    },
+    "c6071524-5a51-481d-85dd-45cde516dbb8": {
+      "text": "In the opinion of Rachel from Anokhee, the park at Bagru was an example of water conservation, where over 90 per cent was recyclable.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "However, Rachel from Anokhee differs, “In my opinion, the park at Bagru is an example of how the craft can be more sustainable – for one, it is an example of water conservation where over 90 pc is recyclable.",
+          "locator": "section The conflicts of growth"
         }
       ]
     },
@@ -3493,6 +4600,30 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "The hand printers, known as chhipa , came from Sawai Madhopur, Alwar, Jhunjhunu and Siker districts of Rajasthan to settle in Bagru and make it their home some 300 years ago.",
           "locator": "Application 183, (I) proof of origin, p. 18"
+        }
+      ]
+    },
+    "23639721-8e16-42c0-a43e-d2d8b884244e": {
+      "text": "Namdeo, the patron of the craft, was worshipped at Sanganir and Bagroo.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "fb896158-3984-5667-ad7d-2448d0a2b714",
+          "quote": "the art was introduced from Panderpur in Gujerat, where Namdeo, the patron of the craft, was first taught it by revelation. He is now worshipped at Sanganir and Bagroo.",
+          "locator": "Chapter XII, Textiles, page 49"
+        }
+      ]
+    },
+    "e66f3df7-8f03-4839-943d-338a50e412e9": {
+      "text": "Of the two types of printing work done in Jaipur, Bagru's was sold wholly in Jaipur, generally on Saturday, the market day.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a352b04e-8115-5d93-a5c9-16519627cbd1",
+          "quote": "Of the two types of printing work done in Jaipur, the market for Bagru dye-stamp work is entirely Jaipur. It is generally sold on the market day i.e., on Saturday.",
+          "locator": "Page 35"
         }
       ]
     },
@@ -3608,6 +4739,18 @@
         }
       ]
     },
+    "5bb0210a-9ce5-4a06-9498-e2f8bbd506e4": {
+      "text": "The Chhipas said that they were descended from Namdeva, who lived in Pindalpur.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "24eff206-5a88-5248-9a03-6c9e38b0bd32",
+          "quote": "The Chhipas here say that they are descended from Namdeva who lived in the Pindalpur in the",
+          "locator": "Page 291, answers on origin"
+        }
+      ]
+    },
     "8e9a647f-2d69-58f1-b892-025ffa2e63d4": {
       "text": "The GI journal describes Bagru as an early 16th-century town near Jaipur that became a flourishing textile production centre, at its peak in the 19th century.",
       "field": "HISTORY",
@@ -3658,6 +4801,95 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "Because hand block printing was the main source of revenue during 18 th and 19th century, the town became known for its famous textile and continued to be known for Bagru Hand Block Print.",
           "locator": "Application 183, (M) others, p. 26"
+        }
+      ]
+    },
+    "1c3122a5-388c-4504-96c8-091183a59e92": {
+      "text": "The chintz pieces of Begru did not command a good price, because their colours were not lasting.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a352b04e-8115-5d93-a5c9-16519627cbd1",
+          "quote": "The Begru chintz pieces are prepared in a similar manner but the colours are not lasting and this is why these do not command good price.",
+          "locator": "Page 34"
+        }
+      ]
+    },
+    "549a799e-13e6-4dcb-abc3-3867729397af": {
+      "text": "The first textile park devoted to hand block printing and craft was inaugurated at Bagru near Jaipur.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "e3874ba8-7979-5b3a-a47e-a09c17550fe7",
+          "quote": "First Textile Park devoted to hand block printing and craft was inaugurated at Bagru near Jaipur.",
+          "locator": "article"
+        }
+      ]
+    },
+    "fa0d48b3-53f8-473b-a236-db8098cfc2d7": {
+      "text": "The printing industries were in decline, for competition and rivalry had hit them considerably, and scarce water and imitation goods were making matters worse.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "1a7857cc-c331-5110-b4c7-dbf869ef2b37",
+          "quote": "But these industries are now on decline, for competition, rivalry and disputes etc., have affected the industry considerably and matters are becoming more worse owing to the Scarcity of water and owing to the growing competition with imitation goods.",
+          "locator": "Page 35"
+        }
+      ]
+    },
+    "0781721d-45f4-4987-b3fd-06e59fc548e8": {
+      "text": "Vijendra Chhipa lobbied with local representatives to get Bagru's artisans a Geographical Index tag, so no middlemen or frauds could claim credit for their craft.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "Humming to himself on the way home from a temple, Vijendra Chhipa beams as he spots visitors.",
+          "locator": "portrait"
+        },
+        {
+          "sourceId": "a887cc66-f760-5e73-b2aa-fe19a463e3cc",
+          "quote": "He lobbied with local representatives to get Bagru’s artisans a Geographical Index tag, so no middlemen or frauds could claim credit for their craft. Vijendra dreamed of expanding his small workshop into a cooperative of many printers",
+          "locator": "portrait"
+        }
+      ]
+    },
+    "7f46fb4f-5b1b-4995-be71-92f366014a40": {
+      "text": "When the printed pieces were dry they were sent to Sanganer or Bagroo to be washed in the river after nearly two weeks of soaking, in which they took on a peculiar rosy tint.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "a352b04e-8115-5d93-a5c9-16519627cbd1",
+          "quote": "When such pieces are dry, these are sent to Sanganer or Bagroo for being washed in the river after being soaked for nearly two weeks. In this period they receive a peculiar rosy tint which is very lovely to behold.",
+          "locator": "Page 34"
+        }
+      ]
+    },
+    "e59bb2f8-33ac-4761-9603-293cb7173ee5": {
+      "text": "Where registered GI status makes traditional textiles more visible and eases access to new markets, this often generates pressures to scale up production volumes while reducing production times.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "8b9db5b4-8711-59c8-95c4-5b6af7ba85f9",
+          "quote": "To the extent that registered GI status increases the visibility of traditional textiles and facilitates access to new markets, this often generates associated pressures to scale up production volumes while reducing production times.",
+          "locator": "section 10.3, after the Bagru example"
+        }
+      ]
+    },
+    "5759d640-555a-428a-a7cf-1601db8680f0": {
+      "text": "“In place of the textile park, we had proposed to build a shilpgram” with exhibition space for the artists, said Vijendra, secretary of the society formed by the community from 2008 to 2011.",
+      "field": "HISTORY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "564c416a-db6a-5b7c-b76a-c993f41ce21e",
+          "quote": "“In place of the textile park, we had proposed to build a shilpgram that would have offered exhibition space to the artists independently,” says Vijendra, who was the secretary of the society formed by the community, from 2008 to 2011.",
+          "locator": "section The conflicts of growth"
         }
       ]
     },
@@ -4094,6 +5326,40 @@
         }
       ]
     },
+    "c8e1df9d-3f8f-4f66-9df2-7ab131d6a022": {
+      "text": "A 19th century cotton cloth from Bagru has a purple background covered with small individual red flowers.",
+      "field": "DESIGN",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "650eb314-9569-5659-805d-fecb99b845a6",
+          "quote": "Materials | Cotton | | Technique | Block Printed \\| Mud Resist \\| Resist Dyed \\| Mordant Dyed \\| Woven | | Iconography | Floral \\| Butti | | Description | For Kagra, to be worn only by a woman. Cotton. Purple background covered with small individual red flowers.",
+          "locator": "Record, details and description"
+        },
+        {
+          "sourceId": "650eb314-9569-5659-805d-fecb99b845a6",
+          "quote": "Provenience | India \\| Rajasthan \\| Bagru | | Period | 19th Century | | Date Made | Mid to Late 19th Century | | Section | Asian | | Materials | Cotton",
+          "locator": "Record, details and description"
+        }
+      ]
+    },
+    "6dbb65a1-71fd-4229-ade4-7a5165f19e8b": {
+      "text": "Bagru had its simple floral, linear and zigzag patterns, and a bold herringbone pattern came from Bagru too.",
+      "field": "DESIGN",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "ac17e0ec-f40d-561f-a0e2-7743a6dff5a6",
+          "quote": "Bagru has its simple floral, linear, and zigzag mots were introduced to J Won much Popularity for Patterns",
+          "locator": "Chapter on Rajasthan, printed textiles (two columns run together in the scan)"
+        },
+        {
+          "sourceId": "ac17e0ec-f40d-561f-a0e2-7743a6dff5a6",
+          "quote": "a bold herring bone pattern from Bagru",
+          "locator": "Chapter on Rajasthan, caption, page 171"
+        }
+      ]
+    },
     "4f5ca2b5-07ab-55fb-9a8d-8b999cfc06d9": {
       "text": "Bagru is known for its green, obtained either by indigo followed by pomegranate-peel and alum rinses, or by potai, a pomegranate, turmeric and sesame oil paste.",
       "field": "DESIGN",
@@ -4150,6 +5416,18 @@
         }
       ]
     },
+    "f0ba2e69-5d22-4086-8868-819dc3876305": {
+      "text": "Every public use of a Mahila Print design carries the name of the design, the name of the artisan who created it and the year of development.",
+      "field": "DESIGN",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "cae25980-0076-5b44-bffe-daa8963d3e64",
+          "quote": "Every public use of a design carries the same line: Name of the design, created by Name of the Artisan, year of development, ©Mahila Print.",
+          "locator": "caption and the label"
+        }
+      ]
+    },
     "64deafc6-bf77-5f07-9beb-3268f89bfb6b": {
       "text": "Handcrafted Indian Textiles (2000) contrasts Bagru prints, rooted in the local folk milieu with a limited design and colour range, with the courtly Sanganer work.",
       "field": "DESIGN",
@@ -4164,6 +5442,18 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "In contrast to th e courtly sensibility of th e Sanganer work, the Bagru Hand Block Prints are deeply rooted in th e local folk milieu. Their limited design and colour range is associated with traditional caste-and-custom-bound end uses of the area.",
           "locator": "Application 183, (I) proof of origin, p. 17"
+        }
+      ]
+    },
+    "89dfa5b0-acad-41ee-834c-5554456053e5": {
+      "text": "In the past, printing was on coarse, hardy reja cotton for local peasant and pastoral communities, for garments such as ghagras, odhnis, sarees and pagdis.",
+      "field": "DESIGN",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "d41f74b5-9ad3-59bb-9612-fecd5ca24b64",
+          "quote": "In the past, chippas were printed on coarse, hardy reja cotton for local peasant and pastoral communities for garments such as ghagras, odhnis, sarees and pagdis.",
+          "locator": "Paragraph on garments"
         }
       ]
     },
@@ -4203,6 +5493,30 @@
           "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
           "quote": "Motifs of cuckoo and frog were printed on blue \"long skirt\" (ghaghra) measuring five yards at the bottom periphery and large bonsali flower s were printed on the red or block odhanies used by their women folk.",
           "locator": "Application 183, (I) proof of origin, p. 19"
+        }
+      ]
+    },
+    "9a35bc86-80c6-46b9-be32-933db905ed71": {
+      "text": "On a cloth with a purple background covered with small red flowers, the size of the block looks to be approximately 8 cm long and 10 cm wide.",
+      "field": "DESIGN",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "650eb314-9569-5659-805d-fecb99b845a6",
+          "quote": "Purple background covered with small individual red flowers. The weave structure is a 1/2 warp-faced S twill. The size of the block looks to be approximately L: 8 cm W: 10 cm.",
+          "locator": "Description"
+        }
+      ]
+    },
+    "9a5ff71b-5d86-42e4-9f86-ef02dfa04b93": {
+      "text": "Printers thump the wooden blocks onto the cloth, and it can take three to 16 blocks to complete one design.",
+      "field": "DESIGN",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "7a2f3ac1-814b-5849-ad7f-4536480f7b4b",
+          "quote": "Printers dip carved wooden blocks into trays of ink made from natural ingredients. With great precision, they loudly thump the wooden blocks onto the cloth. It can take three to 16 blocks to complete one design.",
+          "locator": "article"
         }
       ]
     },
@@ -16063,6 +17377,40 @@
       "reliability": "A",
       "page": "Bagru-Hand-Block-Print"
     },
+    "32bae578-f7a3-52ac-9575-f464c7755e41": {
+      "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+      "authors": [
+        "IOSR"
+      ],
+      "publisher": null,
+      "year": 2014,
+      "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "016d8a84-b53a-5054-af86-8d16014ea8c1": {
+      "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+      "authors": [],
+      "publisher": null,
+      "year": 2007,
+      "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "5babfae7-78db-553f-b982-2e43ff5e3139": {
+      "title": "Profile: Bagru Textiles' Indian Blockprints",
+      "authors": [
+        "The Kind Craft (unsigned)"
+      ],
+      "publisher": "thekindcraft.com",
+      "year": 2017,
+      "url": "https://thekindcraft.com/bagru/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
     "650eb314-9569-5659-805d-fecb99b845a6": {
       "title": "Textile, object number 88-16-37 (Bagru, Rajasthan)",
       "authors": [],
@@ -16215,6 +17563,64 @@
       "reliability": "A",
       "page": "Dabu-Hand-Block-Printing"
     },
+    "51c44318-0368-5597-8746-cc40f04eeb16": {
+      "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+      "authors": [
+        "Bhuvaneshwari"
+      ],
+      "publisher": null,
+      "year": 2026,
+      "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "bdacaf4c-a085-5a24-ae45-bd11a7e0bc52": {
+      "title": "Environment, Occupational Health &",
+      "authors": [],
+      "publisher": null,
+      "year": 2010,
+      "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "a887cc66-f760-5e73-b2aa-fe19a463e3cc": {
+      "title": "Vijendra Chhipa - Friends of Friends / Freunde von Freunden (FvF)",
+      "authors": [
+        "Bagru"
+      ],
+      "publisher": "Friends of Friends / Freunde von Freunden (FvF)",
+      "year": 2015,
+      "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "cfd94ecc-46af-575f-b3b4-aa4d6e0885b5": {
+      "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+      "authors": [
+        "Sakshi Tokas"
+      ],
+      "publisher": null,
+      "year": 2022,
+      "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "7a2f3ac1-814b-5849-ad7f-4536480f7b4b": {
+      "title": "India reinvents its vibrant colors",
+      "authors": [
+        "Amy Yee"
+      ],
+      "publisher": "The Christian Science Monitor",
+      "year": null,
+      "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
     "25b2adbf-078b-530c-a17f-0e57c59610c1": {
       "title": "Chintz, eight process samples, Coromandel Coast, c.1919, T.1-1920",
       "authors": [],
@@ -16223,6 +17629,16 @@
       "url": "https://collections.vam.ac.uk/item/O472037/chintz-unknown",
       "kind": "OTHER",
       "reliability": "A",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "cae25980-0076-5b44-bffe-daa8963d3e64": {
+      "title": "Mahila Print · Studio Bagru",
+      "authors": [],
+      "publisher": "Studio Bagru",
+      "year": 2026,
+      "url": "https://www.studiobagru.com/mahila-print",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Bagru-Hand-Block-Print"
     },
     "30f3c371-d27f-5a6e-ba07-337d11d27324": {
@@ -16239,6 +17655,18 @@
       "reliability": "A",
       "page": "Bagru-Hand-Block-Print"
     },
+    "ac17e0ec-f40d-561f-a0e2-7743a6dff5a6": {
+      "title": "Indian Crafts Development And Potential By D N Saraf Handicrafts New Delhi 1982 Vikas Publishing House Pvt Ltd",
+      "authors": [
+        "Vikas Publishing House Pvt Ltd"
+      ],
+      "publisher": null,
+      "year": null,
+      "url": "https://dn710207.ca.archive.org/0/items/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
     "aa1e909e-9bd5-52bc-b7eb-9a9b4a04cd01": {
       "title": "Experimental Treatment for Black-dyed Cotton Textiles Using Japanese Adhesives Funori and Nikawa",
       "authors": [
@@ -16253,6 +17681,98 @@
       "url": "https://www.tobunken.go.jp/ccr/pdf/63/6302.pdf",
       "kind": "PAPER",
       "reliability": "A",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "c3965eee-4560-51d1-835f-e1f9d3179941": {
+      "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist",
+      "authors": [
+        "India Kala"
+      ],
+      "publisher": "The Better India",
+      "year": 2016,
+      "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "564c416a-db6a-5b7c-b76a-c993f41ce21e": {
+      "title": "Bagru Printers - Media India Group",
+      "authors": [
+        "Shweta Keshri"
+      ],
+      "publisher": "Media India Group",
+      "year": 2015,
+      "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "01f721aa-598b-53e4-a118-8012604bc913": {
+      "title": "Indian Crafts Development And Potential By D N Saraf Handicrafts New Delhi 1982 Vikas Publishing House Pvt Ltd",
+      "authors": [
+        "Vikas Publishing House Pvt Ltd"
+      ],
+      "publisher": null,
+      "year": null,
+      "url": "https://ia800701.us.archive.org/14/items/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "9aaab4d8-8bbf-58ce-b0ff-558f7be942d9": {
+      "title": "तीतानवाला संग्रहालय (Titanwala Museum)",
+      "authors": [],
+      "publisher": "shop.museumsofindia.org",
+      "year": 2000,
+      "url": "https://shop.museumsofindia.org/node/670",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "53e24594-ecee-558d-bdb5-0060529e5ca3": {
+      "title": "The sun-baked legacy of Bagru's Chippa-made dyed textile prints",
+      "authors": [
+        "Shona Adhikari"
+      ],
+      "publisher": "The Asian Age",
+      "year": 2019,
+      "url": "https://www.asianage.com/india/all-india/030419/the-sun-baked-legacy-of-bagrus-chippa-made-dyed-textile-prints.html",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "8b9db5b4-8711-59c8-95c4-5b6af7ba85f9": {
+      "title": "Gangjee, Threads That Last: Geographical Indications for Textiles (Cambridge University Press, 2025)",
+      "authors": [
+        "Threads That Last"
+      ],
+      "publisher": null,
+      "year": 2025,
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/85DEE59854F3F9A195ECA2AF6E8CA9F9/9781009519601c10_283-315.pdf/threads-that-last.pdf",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "109570a3-cf9f-54d9-aa0e-7027a766b770": {
+      "title": "Lack of Post-Registration Exploitation of GI: A Case Study from Bagru and Sanganer Hand-Block Prints (Kathju and Kashyap, IIS University Journal of Arts 14(2), 2025)",
+      "authors": [
+        "Block Prints"
+      ],
+      "publisher": null,
+      "year": 2025,
+      "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "d41f74b5-9ad3-59bb-9612-fecd5ca24b64": {
+      "title": "Bagru Printing | Techniques & Processes, Textile | Impart",
+      "authors": [],
+      "publisher": "Impart",
+      "year": 2026,
+      "url": "https://imp-art.org/articles/bagru/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Bagru-Hand-Block-Print"
     },
     "21edf3c5-ed15-558e-bdf4-7cb3a2caf634": {
@@ -16462,6 +17982,20 @@
       "reliability": "A",
       "page": "Bagru-Hand-Block-Print"
     },
+    "af6e9c09-6f34-56f8-b4a3-939d6de20300": {
+      "title": "Fermenting Kasim with Diverse Sugars - A Novel Approach to an Ancient Natural Dye",
+      "authors": [
+        "Aakanksha Agrawal",
+        "Sunita Aggarwal",
+        "Charu Gupta"
+      ],
+      "publisher": "Tekstil ve Mühendis (Journal of Textiles and Engineer), UCTEA Chamber of Textile Engineers",
+      "year": 2025,
+      "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Bagru-Hand-Block-Print"
+    },
     "7adb6ddf-3aec-5eaf-86ec-779286e6b2da": {
       "title": "Enzymatic desizing of cotton: a review",
       "authors": [
@@ -16484,6 +18018,18 @@
       "reliability": "D",
       "page": "Bagru-Hand-Block-Print"
     },
+    "53b0f230-b565-5a95-b9d6-a88290efd43e": {
+      "title": "An innovative and cost effective phyto remediation technique for removal of heavy metals from the textile polluted soil and water of Bagru region",
+      "authors": [
+        "Sudesh"
+      ],
+      "publisher": null,
+      "year": 2018,
+      "url": "https://dn710309.ca.archive.org/0/items/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
     "0aa663f8-2fc4-5e95-a244-a9540fafac3d": {
       "title": "Comprehensive Review on Fruit of Terminalia chebula: Traditional Uses, Phytochemistry, Pharmacology, Toxicity, and Pharmacokinetics",
       "authors": [
@@ -16494,6 +18040,148 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643145/",
       "kind": "GOVERNMENT_REPORT",
       "reliability": "A",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "7ed3014d-76e5-5ab8-80cf-255529d1240a": {
+      "title": "IJBST Journal Group (a 100% Free Non Profit Scientific Publishing Service)",
+      "authors": [
+        "IJBST Journal Group"
+      ],
+      "publisher": null,
+      "year": null,
+      "url": "https://dn760106.eu.archive.org/0/items/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "0e7708fd-f09f-56c2-a7e0-636992b54649": {
+      "title": "People of a semi-arid Rajasthan village battle Coca Cola",
+      "authors": [
+        "Amita Bhaduri"
+      ],
+      "publisher": "India Water Portal",
+      "year": 2014,
+      "url": "https://www.indiawaterportal.org/drinking-water/people-semi-arid-rajasthan-village-battle-coca-cola",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "9fda82fa-ebc6-558e-a637-7eb28f00e2d5": {
+      "title": "Study on decentralised printing cluster of Bagru Jaipur and Its impact on soil and aquatic environment",
+      "authors": [
+        "Rena Mehta"
+      ],
+      "publisher": null,
+      "year": 2018,
+      "url": "https://dn721908.ca.archive.org/0/items/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "6c123812-42da-587f-afac-aa9a7a4b292c": {
+      "title": "ELLE Weaves: Inside The Earth-Stained World Of Dabu Printing",
+      "authors": [
+        "Anamm Inamdar"
+      ],
+      "publisher": "ELLE India",
+      "year": 2026,
+      "url": "https://elle.in/fashion/elle-weaves-dabu-printing-by-jayati-goenka-11847828",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "551b51e3-6cd5-5444-8327-a8cf972d9a99": {
+      "title": "Bagru Print | Story of Indian crafts and craftsmen (chippa Mohalla )",
+      "authors": [
+        "Gaatha Home"
+      ],
+      "publisher": "Story of Indian crafts and craftsmen",
+      "year": 2020,
+      "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "bccbd10f-bd68-5416-ba7d-e135572cd152": {
+      "title": "Census Report For Jaipur State",
+      "authors": [
+        "Not Available"
+      ],
+      "publisher": null,
+      "year": 1903,
+      "url": "https://ia801500.us.archive.org/0/items/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "ccd0cc6f-4dde-50e4-8d4b-1e72fa6c7a42": {
+      "title": "London Indo Colonial Exhibition Of 1886",
+      "authors": [
+        "T.h. Hendley"
+      ],
+      "publisher": null,
+      "year": 1886,
+      "url": "https://dn710607.ca.archive.org/0/items/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "fb896158-3984-5667-ad7d-2448d0a2b714": {
+      "title": "London Indo Colonial Exhibition Of 1886",
+      "authors": [
+        "T.h. Hendley"
+      ],
+      "publisher": null,
+      "year": 1886,
+      "url": "https://ia801409.us.archive.org/7/items/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "a352b04e-8115-5d93-a5c9-16519627cbd1": {
+      "title": "Journal Of Indian Museums Vol X Ed By Dr. Moti Chandra 1954 Bombay Museums Association Of India",
+      "authors": [
+        "Arya Samaj Foundation Chennai"
+      ],
+      "publisher": null,
+      "year": null,
+      "url": "https://ia801400.us.archive.org/20/items/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "24eff206-5a88-5248-9a03-6c9e38b0bd32": {
+      "title": "Census Report For Jaipur State",
+      "authors": [
+        "Not Available"
+      ],
+      "publisher": null,
+      "year": 1903,
+      "url": "https://ia601500.us.archive.org/0/items/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "e3874ba8-7979-5b3a-a47e-a09c17550fe7": {
+      "title": "First Textile Park inaugurated at Bagru near Jaipur",
+      "authors": [],
+      "publisher": "gktoday.in",
+      "year": 2013,
+      "url": "https://www.gktoday.in/textile-park-inaugurated-bagru-jaipur/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "1a7857cc-c331-5110-b4c7-dbf869ef2b37": {
+      "title": "Journal Of Indian Museums Vol X Ed By Dr. Moti Chandra 1954 Bombay Museums Association Of India",
+      "authors": [
+        "Arya Samaj Foundation Chennai"
+      ],
+      "publisher": null,
+      "year": null,
+      "url": "https://ia601400.us.archive.org/20/items/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Bagru-Hand-Block-Print"
     },
     "2f582950-2d77-5d46-8074-9f4ef029e7aa": {
@@ -16777,18 +18465,6 @@
       "reliability": "A",
       "page": "Sanganeri-Hand-Block-Printing"
     },
-    "7a2f3ac1-814b-5849-ad7f-4536480f7b4b": {
-      "title": "India reinvents its vibrant colors",
-      "authors": [
-        "Amy Yee"
-      ],
-      "publisher": "The Christian Science Monitor",
-      "year": null,
-      "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
-      "kind": "OTHER",
-      "reliability": "C",
-      "page": "Sanganeri-Hand-Block-Printing"
-    },
     "8dc9d8a1-8b9c-5b4e-b309-cffef5a11d98": {
       "title": "Sanganeri Hand Block Printing",
       "authors": [],
@@ -17014,18 +18690,6 @@
       "reliability": "C",
       "page": "Sanganeri-Hand-Block-Printing"
     },
-    "109570a3-cf9f-54d9-aa0e-7027a766b770": {
-      "title": "Lack of Post-Registration Exploitation of GI: A Case Study from Bagru and Sanganer Hand-Block Prints (Kathju and Kashyap, IIS University Journal of Arts 14(2), 2025)",
-      "authors": [
-        "Block Prints"
-      ],
-      "publisher": null,
-      "year": 2025,
-      "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
-      "kind": "OTHER",
-      "reliability": "C",
-      "page": "Sanganeri-Hand-Block-Printing"
-    },
     "8d9d7fde-3477-5333-9de4-188141761ea6": {
       "title": "Block Printing in Transition: Economic Viability and Artisan Livelihoods in Sanganer, Rajasthan",
       "authors": [
@@ -17212,20 +18876,6 @@
       "publisher": "MDPI",
       "year": 2023,
       "url": "https://www.mdpi.com/2079-6447/2/4/31",
-      "kind": "PAPER",
-      "reliability": "A",
-      "page": "Sanganeri-Hand-Block-Printing"
-    },
-    "af6e9c09-6f34-56f8-b4a3-939d6de20300": {
-      "title": "Fermenting Kasim with Diverse Sugars - A Novel Approach to an Ancient Natural Dye",
-      "authors": [
-        "Aakanksha Agrawal",
-        "Sunita Aggarwal",
-        "Charu Gupta"
-      ],
-      "publisher": "Tekstil ve Mühendis (Journal of Textiles and Engineer), UCTEA Chamber of Textile Engineers",
-      "year": 2025,
-      "url": "https://dergipark.org.tr/en/download/article-file/4246551",
       "kind": "PAPER",
       "reliability": "A",
       "page": "Sanganeri-Hand-Block-Printing"

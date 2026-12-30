@@ -29,7 +29,46 @@
 #fig-dye-shares .ds { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #fig-dye-shares .ds-a { min-height: 132px; }
 #fig-gi-unused .gt { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
-}
+}#fig-metre .x-bg { fill: var(--dye-bgr-cream); }
+#fig-metre .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-metre .x-fem { fill: var(--dye-bgr-red); }
+#fig-metre .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-metre .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-metre .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-metre .x-red { fill: var(--dye-bgr-red); }
+#fig-metre .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-metre .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-metre .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-metre .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-metre .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-metre .x-g { display: grid; gap: var(--space-6); }
+#fig-metre .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-metre .fig-body .x-t p, #fig-metre .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-metre .x-t > li > svg { margin-bottom: 8px; }
+#fig-metre .mt { display: grid; gap: var(--space-4); }
+#fig-metre .mt li { display: grid; gap: 4px; }
+#fig-metre .mt li p { font: 500 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-metre .mt-l { fill: none; stroke: var(--ink-3); stroke-width: 1.4; }
+@media (min-width: 768px) { #fig-metre .mt li { grid-template-columns: 220px minmax(0, 1fr); column-gap: var(--space-6); align-items: center; } }
+#fig-sold .x-bg { fill: var(--dye-bgr-cream); }
+#fig-sold .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-sold .x-fem { fill: var(--dye-bgr-red); }
+#fig-sold .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-sold .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-sold .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-sold .x-red { fill: var(--dye-bgr-red); }
+#fig-sold .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-sold .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-sold .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-sold .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-sold .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-sold .x-g { display: grid; gap: var(--space-6); }
+#fig-sold .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-sold .fig-body .x-t p, #fig-sold .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-sold .x-t > li > svg { margin-bottom: 8px; }
+@media (min-width: 768px) { #fig-sold .x-c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#fig-sold .sl-a { fill: none; stroke: var(--dye-bgr-blue-5); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+#fig-sold .sl-r { fill: none; stroke: var(--dye-bgr-red); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 9 7; }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -56,6 +95,45 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">One drop is one part in a hundred of the colour in one workshop’s cloth. It does not count workshops, and it must not be read as a share of the town.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-metre" data-facts="a99f9b31 171996ff" aria-labelledby="fig-metre-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-metre-t">One metre of cloth, three prices</h3>
+<p class="chart-dek"><span class="s" data-src="a99f9b31">It has been reported that a metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, and that a screen print costs only 8.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="mt"><li><p><b>By hand, natural dyes</b><br>up to Rs 90</p><svg viewBox="0 0 560 48" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="540" height="28" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li><li><p><b>By hand, synthetic pigments</b><br>Rs 18 to 50</p><svg viewBox="0 0 560 48" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="108" height="28" fill="var(--dye-bgr-blue-4)" stroke="var(--dye-bgr-rim)" stroke-width="2"/><rect x="114" y="8" width="192" height="28" fill="var(--dye-bgr-blue-4)" fill-opacity="0.45" stroke="var(--dye-bgr-blue-4)" stroke-width="2"/></svg></li><li><p><b>By screen</b><br>Rs 8</p><svg viewBox="0 0 560 48" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="48" height="28" fill="var(--dye-bgr-mud)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li></ol>
+<div class="fig-notes"><div><h4>What most then used</h4><p><span class="s" data-src="171996ff">Only 19 per cent of the printers in that survey of 80 workers used vegetable dyes. The other 81 had gone over to synthetic ones, as the market asked.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The survey was printed in 2010 and repeats these prices from others. They are prices of that time, and not Bagru’s alone. The pale part of the second bar runs from the lowest price to the highest.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-sold" data-facts="96f80cce 3bf25e50 0781721d" aria-labelledby="fig-sold-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-sold-t">From the weekly market to the export house</h3>
+<p class="chart-dek">Between the one who prints and the one who wears, a third came in.</p>
+</figcaption>
+<div class="fig-body">
+<div class="x-g x-c2 x-t"><div><svg viewBox="0 0 328 128" class="x-pic" data-fit role="img" aria-labelledby="fig-sold-a-st fig-sold-a-sd"><title id="fig-sold-a-st">Selling at the weekly market</title><desc id="fig-sold-a-sd">An arrow runs from the maker straight to the buyer.</desc><rect class="x-bg" width="328" height="128"/><rect class="x-wh" x="14" y="40" width="92" height="40" rx="3"/><text class="lab" x="60" y="65" text-anchor="middle">maker</text><path class="sl-a" d="M118 60H208M199 53L208 60L199 67"/><rect class="x-wh" x="220" y="40" width="94" height="40" rx="3"/><text class="lab" x="267" y="65" text-anchor="middle">buyer</text></svg><h4>The hatwara</h4><p><span class="s" data-src="96f80cce">At Jaipur’s weekly markets makers sold to local buyers face to face. As export grew in the 1970s and 1980s, export houses came in between.</span></p></div>
+<div><svg viewBox="0 0 328 128" class="x-pic" data-fit role="img" aria-labelledby="fig-sold-b-st fig-sold-b-sd"><title id="fig-sold-b-st">Selling through an export house</title><desc id="fig-sold-b-sd">Arrows run from the maker to the export house and on to the buyer. A broken red arrow brings goods back to the maker.</desc><rect class="x-bg" width="328" height="128"/><rect class="x-wh" x="10" y="26" width="70" height="40" rx="3"/><text class="lab" x="45" y="51" text-anchor="middle">maker</text><path class="sl-a" d="M84 46H108M99 39L108 46L99 53"/><rect class="x-wh" x="112" y="26" width="104" height="40" rx="3"/><text class="lab" x="164" y="51" text-anchor="middle">export house</text><path class="sl-a" d="M220 46H244M235 39L244 46L235 53"/><rect class="x-wh" x="248" y="26" width="70" height="40" rx="3"/><text class="lab" x="283" y="51" text-anchor="middle">buyer</text><path class="sl-r" d="M164 72V104H45V74"/><path class="sl-r" style="stroke-dasharray:none" d="M37 83L45 72L53 83"/></svg><h4>When the goods come back</h4><p><span class="s" data-src="3bf25e50">One Bagru family had printed suit pieces worth Rs 15,000 returned for small faults, or what were called so. Nothing had been paid in advance, and the family bore all the loss.</span></p></div></div>
+<div class="fig-notes"><div><h4>Why a name was wanted</h4><p><span class="s" data-src="0781721d">Vijendra Chhipa pressed the local representatives for a registered name, so that no middleman or cheat could take the credit for the craft.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The arrows show who sells to whom, and not how much. The one returned order is a single family’s case; who sent it back is not drawn from the source.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

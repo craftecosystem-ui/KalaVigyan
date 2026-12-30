@@ -16,7 +16,24 @@
 #fig-one-mistake [hidden] { display: none; }
 @media (min-width: 640px) { #fig-one-mistake .om { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { #fig-one-mistake .om { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--space-5); } }
-@media print { #fig-one-mistake .om-k { display: none; } }
+@media print { #fig-one-mistake .om-k { display: none; } }#fig-outside-change .x-bg { fill: var(--dye-bgr-cream); }
+#fig-outside-change .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-outside-change .x-fem { fill: var(--dye-bgr-red); }
+#fig-outside-change .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-outside-change .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-outside-change .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-outside-change .x-red { fill: var(--dye-bgr-red); }
+#fig-outside-change .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-outside-change .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-outside-change .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-outside-change .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-outside-change .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-outside-change .x-g { display: grid; gap: var(--space-6); }
+#fig-outside-change .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-outside-change .fig-body .x-t p, #fig-outside-change .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-outside-change .x-t > li > svg { margin-bottom: 8px; }
+@media (min-width: 480px) { #fig-outside-change .x-c4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-outside-change .x-c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -41,6 +58,24 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">The drawings are signs for the mistake. Only the first is worked out by the rules of the working cloth; for the others the sources say why the step is there, and not what the spoilt cloth would look like.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-outside-change" data-facts="e59bb2f8 7d829f40 ee3fdf00 3ef96a2b" aria-labelledby="fig-outside-change-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-outside-change-t">Now change one thing outside the workshop’s rules</h3>
+<p class="chart-dek">The name, the colour asked for, the tool, the place where the cloth hangs.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="x-g x-c4 x-t"><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-wh" d="M24 42L56 14H100V70H56Z"/><circle class="x-red" cx="54" cy="42" r="6"/><path class="x-ln" d="M68 32H90M68 42H90M68 52H84"/></svg><h4>A name on the register</h4><p><span class="s" data-src="e59bb2f8">Cloth is easier to see and to sell. That often presses its makers to turn out more, in less time.</span></p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><rect class="x-wh" x="22" y="26" width="76" height="40"/><path fill="var(--dye-bgr-blue-2)" d="M28 32H92V60H28Z"/><path class="x-wood" d="M48 12H72V32H48Z"/></svg><h4>A colour the old dyes do not give</h4><p><span class="s" data-src="7d829f40">If a customer asks for one, synthetic pigment may be used: it costs less and is easier to get.</span></p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-wood" fill-rule="evenodd" d="M18 14H102V70H18ZM28 24H92V60H28Z"/><path class="x-red" d="M44 30q12 12 0 24q-12 -12 0 -24ZM76 30q12 12 0 24q-12 -12 0 -24Z"/></svg><h4>A screen in place of the block</h4><p><span class="s" data-src="ee3fdf00">More cloth, printed faster, and often sold as though a hand had made it. That puts the old way at risk.</span></p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path fill="var(--dye-bgr-black)" d="M16 20H62V70H16Z"/><path fill="var(--dye-bgr-mud)" d="M62 20H104V70H62Z"/><circle fill="var(--dye-bgr-yellow)" stroke="var(--dye-bgr-black)" stroke-width="1.6" cx="92" cy="18" r="12"/></svg><h4>The black, out in the light</h4><p><span class="s" data-src="3ef96a2b">Samples dyed with kasim, the fermented black, held well in the wash and under rubbing. In light they held poorly.</span></p></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The drawings are signs. The first is said of traditional textiles with a registered name in general, not of Bagru.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

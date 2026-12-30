@@ -44,7 +44,51 @@
 #fig-reach .rc-n { display: grid; gap: var(--space-5); align-content: center; }
 #body .rc-n p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 @media (min-width: 1024px) { #fig-reach .rc { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); } }
-@media print { #fig-reach .rc-s { display: none; } }
+@media print { #fig-reach .rc-s { display: none; } }#fig-safer-table .x-bg { fill: var(--dye-bgr-cream); }
+#fig-safer-table .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-safer-table .x-fem { fill: var(--dye-bgr-red); }
+#fig-safer-table .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-safer-table .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-safer-table .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-safer-table .x-red { fill: var(--dye-bgr-red); }
+#fig-safer-table .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-safer-table .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-safer-table .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-safer-table .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-safer-table .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-safer-table .x-g { display: grid; gap: var(--space-6); }
+#fig-safer-table .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-safer-table .fig-body .x-t p, #fig-safer-table .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-safer-table .x-t > li > svg { margin-bottom: 8px; }
+#fig-safer-table .sf-n { fill: var(--dye-bgr-black); stroke: var(--dye-bgr-rim); stroke-width: 2; }
+#fig-safer-table .sf-t { font: 700 14px/1 var(--font-ui); fill: var(--dye-bgr-rim); }
+#fig-safer-table .sf-a { fill: none; stroke: var(--dye-bgr-red); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+#fig-safer-table .sf-b { fill: none; stroke: var(--dye-bgr-blue-5); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+#fig-safer-table .sf-l { display: grid; gap: var(--space-4); align-content: center; }
+@media (min-width: 768px) { #fig-safer-table .x-g { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: var(--space-7); } }
+#fig-fourteen .x-bg { fill: var(--dye-bgr-cream); }
+#fig-fourteen .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-fourteen .x-fem { fill: var(--dye-bgr-red); }
+#fig-fourteen .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-fourteen .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-fourteen .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-fourteen .x-red { fill: var(--dye-bgr-red); }
+#fig-fourteen .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-fourteen .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-fourteen .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-fourteen .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-fourteen .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-fourteen .x-g { display: grid; gap: var(--space-6); }
+#fig-fourteen .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-fourteen .fig-body .x-t p, #fig-fourteen .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-fourteen .x-t > li > svg { margin-bottom: 8px; }
+#fig-fourteen .ft-r + .ft-r { margin-top: var(--space-6); }
+#fig-fourteen .ft-r > h4 { margin-bottom: var(--space-3); padding-bottom: 6px; border-bottom: 1px solid var(--ink-1); }
+#fig-fourteen .ft-r ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+#fig-fourteen .ft-r li p { margin-top: 6px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-fourteen .ft-n { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+@media (min-width: 640px) { #fig-fourteen .ft-r ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 768px) { #fig-fourteen .x-c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -84,7 +128,7 @@
 </figcaption>
 <div class="fig-body">
 <ol class="pt"><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M74 72H150V80H74ZM82 80V121M142 80V121"/><circle class="pt-h" cx="44" cy="20" r="9"/><path class="pt-b" d="M44 34V74M44 74L36 120M44 74L54 120M44 42L78 60"/><rect class="pt-k" x="74" y="60" width="17" height="12"/></svg><h4>Stand</h4><p class="pt-w">Printing at the mej</p><p>Standing at the long table, and walking round it.</p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M80 98H150V106H80ZM88 106V121M142 106V121"/><circle class="pt-h" cx="54" cy="48" r="9"/><path class="pt-b" d="M50 62L40 98M40 98L66 84L58 120M48 70L84 86"/><rect class="pt-k" x="80" y="86" width="17" height="12"/></svg><h4>Squat</h4><p class="pt-w">Printing at the low bench</p><p><span class="s" data-src="fac892a3">At a low padded bench, with the dye in a pan alongside.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M78 104H150V111H78ZM86 111V121M142 111V121"/><circle class="pt-h" cx="44" cy="58" r="9"/><path class="pt-b" d="M44 72V116M44 116H74L84 121M44 82L82 92"/><rect class="pt-k" x="78" y="92" width="17" height="12"/></svg><h4>Sit</h4><p class="pt-w">Printing mud</p><p><span class="s" data-src="fb4f67e8 03837b84">On the floor at the pathiya, or at a single table. Mud is printed at a running table as well, as the space and the printer’s comfort allow.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-m" d="M22 121C34 98 116 98 134 121Z"/><circle class="pt-h" cx="70" cy="16" r="9"/><path class="pt-b" d="M70 30V68M70 68L58 108M70 68L88 92L82 104M70 40L94 58M70 40L48 58"/></svg><h4>Tread</h4><p class="pt-w">Making the mud</p><p><span class="s" data-src="7c8e62a9">Mixed with the feet, while gum water is poured on.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><path class="pt-t" d="M94 98H150L142 120H100Z"/><circle class="pt-h" cx="60" cy="25" r="9"/><path class="pt-b" d="M56 40L48 80M48 80L38 120M48 80L64 120M56 46L80 26L98 20"/><path class="pt-c" d="M98 20C122 14 132 50 122 96"/></svg><h4>Beat</h4><p class="pt-w">The last wash</p><p><span class="s" data-src="88c0f2d5">The cloth is beaten on a flat stone until the mud is out.</span></p></li><li><svg viewBox="0 0 160 130" aria-hidden="true" focusable="false"><path class="pt-g" d="M6 122H154"/><circle class="pt-h" cx="126" cy="34" r="9"/><circle class="pt-h" cx="34" cy="34" r="9"/><path class="pt-b" d="M34 48V84M34 84L26 120M34 84L42 120M34 54L56 62M126 48V84M126 84L118 120M126 84L134 120M126 54L104 62"/><path class="pt-c" d="M56 62Q80 74 104 62"/></svg><h4>Hold</h4><p class="pt-w">The yellow</p><p><span class="s" data-src="92cccda1">Four people hold the cloth out while a fifth rubs.</span></p></li></ol>
-<p class="pt-n">What such work does to hands, shoulders and back is in <a class="kv-figref inline" href="#fig-short-handle" data-fig-ref></a>. For eyes and lungs, no fact on this page has measured it yet.</p>
+<p class="pt-n">What such work does to hands, shoulders and back is in <a class="kv-figref inline" href="#fig-short-handle" data-fig-ref></a>. The air they breathe is in <a class="kv-figref inline" href="#fig-fourteen" data-fig-ref></a>.</p>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
@@ -111,6 +155,44 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">The study was made by engineers in Jaipur and printed in 2015. It does not say in which towns the 80 worked, so this is the trade’s trouble, not a count for Bagru. One person can be in more than one row.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-safer-table" data-facts="68666299" aria-labelledby="fig-safer-table-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-safer-table-t">A table that spares the printer</h3>
+<p class="chart-dek"><span class="s" data-src="68666299">The same survey asks for four things: regular rests, better grips, guides for placing the block, and a table of the height that lets the push go straight down.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="x-g"><svg viewBox="0 0 420 260" class="x-pic" data-fit role="img" aria-labelledby="fig-safer-table-st fig-safer-table-sd"><title id="fig-safer-table-st">A printer at a table with four things marked</title><desc id="fig-safer-table-sd">A printer leans over a table with a straight arm on a block. A stool stands by, the block has a full handle, a string marks the place, and an arrow shows the push going straight down.</desc><rect class="x-bg" width="420" height="260"/><path class="x-ln" d="M10 238H410"/><path class="x-wood" d="M196 146H404V158H196ZM212 158V238H222V158M380 158V238H390V158"/><path class="x-wh" d="M196 138H404V146H196Z"/><circle fill="var(--dye-bgr-blue-5)" cx="196" cy="42" r="17"/><path class="sf-b" d="M188 68L172 144L164 232M172 144L190 232M188 72L246 88"/><path class="x-wood" d="M228 118H264V138H228Z"/><rect class="x-wood" x="238" y="94" width="16" height="24" rx="6"/><path class="sf-a" d="M246 164V204M236 194L246 206L256 194"/><path class="x-dash" d="M300 132V112H336V132M336 112H372V132"/><path class="x-red" d="M302 139H334V143H302Z"/><path class="x-wood" d="M50 188H102V197H50ZM56 197V238H62V197M90 197V238H96V197"/><circle class="sf-n" cx="76" cy="168" r="13"/><text class="sf-t" x="76" y="173" text-anchor="middle">1</text><circle class="sf-n" cx="282" cy="98" r="13"/><text class="sf-t" x="282" y="103" text-anchor="middle">2</text><circle class="sf-n" cx="354" cy="92" r="13"/><text class="sf-t" x="354" y="97" text-anchor="middle">3</text><circle class="sf-n" cx="280" cy="194" r="13"/><text class="sf-t" x="280" y="199" text-anchor="middle">4</text></svg>
+<ol class="sf-l x-t"><li><h4>1 · Rest</h4><p>At set times, so that the muscles do not tire.</p></li><li><h4>2 · A better grip</h4><p>The hand holds the whole handle. The common one is too short, as the figure above shows.</p></li><li><h4>3 · A guide</h4><p>The place for the next block is marked, and the eye need not search for it.</p></li><li><h4>4 · The right height</h4><p>The push goes down on to the block, not out from the shoulder.</p></li></ol></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The four things are the survey’s, for blocks and for screens; the table, the figures of the drawing and the short words beside them are ours. No height in centimetres is given.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-fourteen" data-facts="6cbf78a3 3d9577c1 f9ba4860 876fc549 17dc9b27" aria-labelledby="fig-fourteen-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-fourteen-t">What fourteen printing units had for those who work there</h3>
+<p class="chart-dek">The people who made a survey for AIACA, printed in 2010, looked round as well as asking.</p>
+</figcaption>
+<div class="fig-body">
+<div class="ft-r"><h4><span class="s" data-src="6cbf78a3">Seldom provided</span></h4><ul><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-wh" d="M46 14H74V36H46ZM42 40H78Q76 60 66 62V74H54V62Q44 60 42 40Z"/></svg><p>A toilet</p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-ln" d="M20 38L60 12L100 38M28 36V72H92V36"/><path class="x-wood" d="M42 52H78V57H42ZM46 57V71M74 57V71"/></svg><p>A room to rest and eat</p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-ln" d="M40 16H64V28"/><path class="x-wh" d="M30 46H92L84 66H38Z"/><path class="x-blue" d="M64 32C60 38 59 40 59 42A5 5 0 0 0 69 42C69 40 68 38 64 32Z"/></svg><p>A place to wash</p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><rect class="x-wh" x="32" y="24" width="56" height="44" rx="4"/><path class="x-red" d="M55 32H65V41H74V51H65V60H55V51H46V41H55Z"/></svg><p>First aid</p></li></ul></div><div class="ft-r"><h4><span class="s" data-src="3d9577c1">Seen here and there, few and far between</span></h4><ul><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-wh" d="M52 12H68V20Q84 28 84 46T60 72T36 46T52 20Z"/><path class="x-blue" d="M39 44H81Q82 68 60 70Q38 68 39 44Z"/></svg><p>Cold drinking water</p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><rect class="x-wh" x="12" y="16" width="96" height="52"/><path class="x-dash" d="M12 34H108M12 52H108M44 16V68M76 16V68"/><rect class="x-red" x="46" y="36" width="28" height="14"/></svg><p>Strings to place the blocks by</p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path class="x-wh" fill-rule="evenodd" d="M24 14H96V70H24ZM60 22C46 32 46 52 60 62C74 52 74 32 60 22Z"/></svg><p>Patterns cut out</p></li><li><svg class="x-pic" viewBox="0 0 120 84" aria-hidden="true" focusable="false"><rect class="x-wood" x="32" y="30" width="56" height="24"/><path class="x-ln" stroke-width="5" d="M38 54V66M82 54V66"/><path class="x-wood" d="M50 16H70V30H50Z"/></svg><p>Dowels on the block</p></li></ul></div>
+<div class="ft-n x-g x-c3 x-t"><div><h4>In the air</h4><p><span class="s" data-src="f9ba4860">Washers, thread cutters and tailors worked in closed rooms where one could clearly smell the chemicals. The printers were always exposed to the pigments.</span></p></div><div><h4>What would help the lungs</h4><p><span class="s" data-src="876fc549">Regular medical check-ups can find the early signs of trouble, and changing jobs round lets a person spend less time in bad air.</span></p></div><div><h4>One answer, from a buyer</h4><p><span class="s" data-src="17dc9b27">Block Shop put 5 per cent of its profits into health projects made with the community, and helped to pay for a clinic on wheels for the whole community of Bagru.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn as signs. The survey gives no count for Bagru alone.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

@@ -28,9 +28,6 @@
 #fig-dry-river .dr-t { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.4; }
 #fig-dry-river .dr-k { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; }
 #fig-dry-river .dr-n { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
-#fig-dry-river .dr-g { display: grid; gap: var(--space-6); margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
-#fig-dry-river .dr-g > div { display: grid; gap: var(--space-5); align-content: center; }
-#fig-dry-river .dr-g h4 + p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-after-the-wash .aw-v { display: none; }
 #fig-after-the-wash .aw-t { fill: none; stroke: var(--dye-bgr-line); stroke-width: 3; }
 #fig-after-the-wash .aw-w { fill: var(--dye-bgr-blue-2); }
@@ -43,7 +40,7 @@
 #fig-after-the-wash .aw-s { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
 #fig-after-the-wash h4 { margin-top: 4px; }
 @media (min-width: 640px) {
-#fig-dry-river .dr, #fig-dry-river .dr-g, #fig-after-the-wash ol { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+#fig-dry-river .dr, #fig-after-the-wash ol { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
 }
 @media (min-width: 1024px) {
 #fig-wet-steps .ws { grid-template-columns: repeat(11, minmax(0, 1fr)); column-gap: 8px; }
@@ -52,7 +49,76 @@
 #fig-wet-steps .ws-h { grid-column: 1; font-size: var(--text-caption); }
 #fig-after-the-wash ol { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
 #fig-after-the-wash .aw-v { display: block; margin-bottom: 8px; }
-}
+}#fig-wells .x-bg { fill: var(--dye-bgr-cream); }
+#fig-wells .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-wells .x-fem { fill: var(--dye-bgr-red); }
+#fig-wells .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-wells .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wells .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wells .x-red { fill: var(--dye-bgr-red); }
+#fig-wells .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-wells .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wells .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-wells .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-wells .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-wells .x-g { display: grid; gap: var(--space-6); }
+#fig-wells .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-wells .fig-body .x-t p, #fig-wells .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-wells .x-t > li > svg { margin-bottom: 8px; }
+#fig-wells .wl-e { fill: var(--dye-bgr-wood); }
+#fig-wells .wl-s { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wells .wl-t { fill: none; stroke: var(--dye-bgr-rim); stroke-width: 1.4; }
+#fig-wells .x-pic .wl-a { fill: var(--dye-bgr-rim); }
+@media (min-width: 768px) { #fig-wells .x-g { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: center; } }
+#fig-wells .x-t { display: grid; gap: var(--space-5); }
+#fig-wells .wl-p { margin-top: var(--space-6); }
+#fig-wells .wl-p .plate .cap { font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#fig-wells .wl-p .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 768px) { #fig-wells .wl-p { grid-template-columns: minmax(0, 1fr); } #fig-wells .wl-p .plate { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: center; } }
+#fig-measured .x-bg { fill: var(--dye-bgr-cream); }
+#fig-measured .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-measured .x-fem { fill: var(--dye-bgr-red); }
+#fig-measured .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-measured .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-measured .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-measured .x-red { fill: var(--dye-bgr-red); }
+#fig-measured .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-measured .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-measured .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-measured .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-measured .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-measured .x-g { display: grid; gap: var(--space-6); }
+#fig-measured .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-measured .fig-body .x-t p, #fig-measured .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-measured .x-t > li > svg { margin-bottom: 8px; }
+#fig-measured .ms { display: grid; gap: var(--space-5); }
+#fig-measured .ms-l { fill: none; stroke: var(--ink-3); stroke-width: 1.4; }
+#fig-measured .ms-b { fill: var(--madder); }
+#fig-measured .ms-n { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-measured .ms-s { fill: none; stroke: var(--ink-1); stroke-width: 1.6; }
+@media (min-width: 768px) { #fig-measured .ms li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); column-gap: var(--space-6); align-items: center; } #fig-measured .ms svg { grid-column: 2; grid-row: 1 / span 2; } #fig-measured .ms-n { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#fig-wheat .x-bg { fill: var(--dye-bgr-cream); }
+#fig-wheat .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-wheat .x-fem { fill: var(--dye-bgr-red); }
+#fig-wheat .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-wheat .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wheat .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wheat .x-red { fill: var(--dye-bgr-red); }
+#fig-wheat .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-wheat .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-wheat .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-wheat .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-wheat .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-wheat .x-g { display: grid; gap: var(--space-6); }
+#fig-wheat .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-wheat .fig-body .x-t p, #fig-wheat .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-wheat .x-t > li > svg { margin-bottom: 8px; }
+@media (min-width: 640px) { #fig-wheat .x-c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#fig-wheat .wt-s { fill: var(--dye-bgr-wood); }
+#fig-wheat .wt-g { fill: none; stroke: var(--dye-bgr-green); stroke-width: 2.4; stroke-linecap: round; }
+#fig-wheat .wt-r { fill: none; stroke: var(--dye-bgr-wood); stroke-width: 4; stroke-linecap: round; }
+#fig-wheat .wt-n { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+@media (min-width: 640px) { #fig-wheat .wt-n { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1fr); align-items: center; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -98,14 +164,33 @@
 <div><blockquote><p>“Today though the river runs dry”</p></blockquote><p><span class="s" data-src="728c9180">Raj and Choudhuri, in 2011, add that the printers thrive in Bagru all the same, by the ways of the past.</span></p>
 <svg viewBox="0 0 328 130" data-fit role="img" aria-labelledby="fig-dry-river-b-st fig-dry-river-b-sd"><title id="fig-dry-river-b-st">The river without water</title><desc id="fig-dry-river-b-sd">The same banks and the same stone. The bed between them is cracked and empty.</desc><path class="dr-s" d="M0 60H60L96 98H238L276 54H328V130H0Z"/><path class="dr-k" d="M112 98l6 14l-5 12M150 98l-4 12l8 14M190 98l5 10l-6 16M222 98l-3 13"/><path class="dr-t" d="M252 78l20 -4l8 8l-24 6z"/></svg></div></div>
 <p class="dr-n"><span class="s" data-src="88c0f2d5">The mud is beaten out of the cloth on a flat stone, generally, says the journal, where water flows.</span> Which year the Sanjaria failed, no source we found says.</p>
-<div class="dr-g"><figure class="plate" id="pic-drill-at-kaladera">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/drill-at-kaladera-500.jpg" srcset="/monographs/bagru-hand-block-print/img/drill-at-kaladera-500.jpg 500w, /monographs/bagru-hand-block-print/img/drill-at-kaladera-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="720" alt="A red and yellow drilling rig with a tall mast on bare ground among trees; one person stands by." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">A drilling rig at Kaladera, May 2013. The photographer’s page has the title “Borewells go deeper at Kaladera”.</p><p class="credit" data-credit="drill-at-kaladera"></p></figcaption>
-</figure><div><div><h4>Under the ground instead</h4><p>A river can be seen to stop. Water under the ground has to be measured, well by well and year by year.</p></div><div><h4>What is not known here</h4><p>No fact on this page says yet how deep the wells of Bagru are, or how fast they have sunk. The photograph is of Kaladera, one of the four places that share the registered name, and it is not a measurement.</p></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">The first account is from their book of 1983, quoted in the Registry’s journal. The drawings are ours.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-wells" data-facts="d7a1e51f 6ac1ee3a 9b469114" aria-labelledby="fig-wells-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-wells-t">How far down the water is</h3>
+<p class="chart-dek">A resident of Kaladera and a printer of Bagru each gave a depth. Drawn here to one scale.</p>
+</figcaption>
+<div class="fig-body">
+<div class="x-g"><div><svg viewBox="0 0 330 366" class="x-pic" data-fit role="img" aria-labelledby="fig-wells-st fig-wells-sd"><title id="fig-wells-st">Three wells to one scale</title><desc id="fig-wells-sd">A shaft at Kaladera with water at 20 feet in 1999. Beside it a shaft at Kaladera that is dry to 500 feet. A shaft at Bagru with water between 110 and 115 feet.</desc><rect class="x-bg" width="330" height="34"/><rect class="wl-e" y="34" width="330" height="332"/><path class="wl-t" d="M38 94H50"/><text class="ax wl-a" x="34" y="98" text-anchor="end">100</text><path class="wl-t" d="M38 154H50"/><text class="ax wl-a" x="34" y="158" text-anchor="end">200</text><path class="wl-t" d="M38 214H50"/><text class="ax wl-a" x="34" y="218" text-anchor="end">300</text><path class="wl-t" d="M38 274H50"/><text class="ax wl-a" x="34" y="278" text-anchor="end">400</text><path class="wl-t" d="M38 334H50"/><text class="ax wl-a" x="34" y="338" text-anchor="end">500</text><path class="wl-s" d="M74 34H108V70H74Z"/><path class="x-blue" d="M75 46H107V69H75Z"/><path class="wl-s" d="M154 34H188V334H154Z"/><path class="wl-s" d="M254 34H288V124H254Z"/><path class="x-blue" d="M255 101.5H287V123H255Z"/><text class="lab" x="91" y="22" text-anchor="middle">1</text><text class="lab" x="171" y="22" text-anchor="middle">2</text><text class="lab" x="271" y="22" text-anchor="middle">3</text></svg></div>
+<div class="x-t"><div><h4>1 and 2 · Kaladera</h4><p><span class="s" data-src="d7a1e51f">Water could be reached at 20 feet in 1999, said Bodhu Ram, who lives there. When he spoke there was none even at 500.</span></p></div><div><h4>3 · Bagru</h4><p><span class="s" data-src="6ac1ee3a">The artist Vijendra put it at 110 to 115 feet, and said that it sank by a metre every year.</span></p></div><div><h4>The rains</h4><p><span class="s" data-src="9b469114">Another account, of Bagru, says that the rains had not been as plentiful in recent years and that the region’s water table had dropped, a threat to its cloth in the long run.</span></p></div></div></div>
+<div class="x-g wl-p"><figure class="plate" id="pic-drill-at-kaladera">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/drill-at-kaladera-500.jpg" srcset="/monographs/bagru-hand-block-print/img/drill-at-kaladera-500.jpg 500w, /monographs/bagru-hand-block-print/img/drill-at-kaladera-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="720" alt="A red and yellow drilling rig with a tall mast on bare ground among trees; one person stands by." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">A drilling rig at Kaladera, May 2013. The photographer’s page has the title “Borewells go deeper at Kaladera”.</p><p class="credit" data-credit="drill-at-kaladera"></p></figcaption>
+</figure></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Feet below the ground, down the left side. These are two people’s words, not a survey, and the bottoms of wells 1 and 3 are our own. Kaladera shares the registered name with Bagru.</p>
 <p class="src-line" data-src-line></p>
 
 </div>
@@ -127,7 +212,46 @@
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">No fact on this page says whether the common plant was built, and none measures the water.</p>
+<p class="fig-cap">No fact on this page says whether the common plant was built. What was measured is in the next figure.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-measured" data-facts="2f7c25f4 3ea721ef d84ed896 1d446a09 75818335 5112df0b" aria-labelledby="fig-measured-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-measured-t">What was found in the used water</h3>
+<p class="chart-dek"><span class="s" data-src="75818335">One study took its samples in June, July and August: wash water, the waste of dyeing, water near a dye house, and water away from the area.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="ms x-t"><li><h4>Oxygen demand, chemical</h4><p><span class="s" data-src="2f7c25f4">From 30 to 2,217, and highest in the waste of the dye bath.</span></p><svg viewBox="0 0 320 44" data-fit role="img" aria-label="Oxygen demand, chemical: from 30 to 2217 milligrams a litre."><path class="ms-l" d="M6 14H314M6 8V20M314 8V20"/><rect class="ms-b" x="7.8" y="7" width="134.7" height="14"/><text class="ax" x="6" y="38">0</text><text class="ax" x="314" y="38" text-anchor="end">5,000 mg a litre</text></svg></li><li><h4>Oxygen demand, biological</h4><p><span class="s" data-src="3ea721ef">From 21 to 495. Only the sample taken away from the area did not run high.</span></p><svg viewBox="0 0 320 44" data-fit role="img" aria-label="Oxygen demand, biological: from 21 to 495 milligrams a litre."><path class="ms-l" d="M6 14H314M6 8V20M314 8V20"/><rect class="ms-b" x="7.3" y="7" width="29.2" height="14"/><text class="ax" x="6" y="38">0</text><text class="ax" x="314" y="38" text-anchor="end">5,000 mg a litre</text></svg></li><li><h4>Chloride</h4><p><span class="s" data-src="d84ed896">From 284 to 4,650.5, above what the World Health Organization and the Indian standard allow in drinking water.</span></p><svg viewBox="0 0 320 44" data-fit role="img" aria-label="Chloride: from 284 to 4650.5 milligrams a litre."><path class="ms-l" d="M6 14H314M6 8V20M314 8V20"/><rect class="ms-b" x="23.5" y="7" width="269.0" height="14"/><text class="ax" x="6" y="38">0</text><text class="ax" x="314" y="38" text-anchor="end">5,000 mg a litre</text></svg></li></ol>
+<div class="ms-n x-g x-t"><div><h4>How sour</h4><svg viewBox="0 0 280 44" data-fit role="img" aria-label="On a scale from 0 to 14, harda water stands at 4.46 and neutral at 7."><path class="ms-s" d="M8 14H272M8 8V20M140 8V20M272 8V20"/><circle class="ms-b" cx="92.1" cy="14" r="8"/><text class="ax" x="8" y="38">0</text><text class="ax" x="140" y="38" text-anchor="middle">7, neutral</text><text class="ax" x="272" y="38" text-anchor="end">14</text></svg><p><span class="s" data-src="1d446a09">A sample of used harda water had a pH of 4.46, which is acid.</span></p></div>
+<div><h4>Why it is let go</h4><p><span class="s" data-src="5112df0b">Most units are small and had hardly any plant to treat it: one costs much to put in.</span></p></div><div><h4>What the numbers are not</h4><p>They are the lowest and the highest that were found, not the water of an ordinary day. Three different things share one scale because they share one unit.</p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Oxygen demand tells how much oxygen the waste would take out of a stream. Both oxygen rows are from the study named above, the first of them from July and August 2013; chloride and the pH are from another.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-wheat" data-facts="f39f3efa 0259447e 79f38a4e f229d011" aria-labelledby="fig-wheat-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-wheat-t">Wheat, watered with dye-house waste</h3>
+<p class="chart-dek">One study set seed to sprout with the used water of two baths, and some without.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="x-g x-c3 x-t"><li><svg class="x-pic" viewBox="0 0 228 120" aria-hidden="true" focusable="false"><ellipse class="wt-s" cx="15" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M15 31V14M15 22q6 -2 7 -9M15 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M37 31V14M37 22q6 -2 7 -9M37 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="59" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M59 31V14M59 22q6 -2 7 -9M59 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="81" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M81 31V14M81 22q6 -2 7 -9M81 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="103" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M103 31V14M103 22q6 -2 7 -9M103 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="125" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M125 31V14M125 22q6 -2 7 -9M125 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="147" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M147 31V14M147 22q6 -2 7 -9M147 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="169" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M169 31V14M169 22q6 -2 7 -9M169 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="191" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M191 31V14M191 22q6 -2 7 -9M191 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="213" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M213 31V14M213 22q6 -2 7 -9M213 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="15" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M15 67V50M15 58q6 -2 7 -9M15 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M37 67V50M37 58q6 -2 7 -9M37 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="59" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M59 67V50M59 58q6 -2 7 -9M59 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="81" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M81 67V50M81 58q6 -2 7 -9M81 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="103" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M103 67V50M103 58q6 -2 7 -9M103 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="125" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M125 67V50M125 58q6 -2 7 -9M125 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="147" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M147 67V50M147 58q6 -2 7 -9M147 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="169" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M169 67V50M169 58q6 -2 7 -9M169 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="191" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M191 67V50M191 58q6 -2 7 -9M191 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="213" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M213 67V50M213 58q6 -2 7 -9M213 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="15" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M15 103V86M15 94q6 -2 7 -9M15 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M37 103V86M37 94q6 -2 7 -9M37 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="59" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M59 103V86M59 94q6 -2 7 -9M59 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="81" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M81 103V86M81 94q6 -2 7 -9M81 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="103" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M103 103V86M103 94q6 -2 7 -9M103 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="125" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M125 103V86M125 94q6 -2 7 -9M125 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="147" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M147 103V86M147 94q6 -2 7 -9M147 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="169" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M169 103V86M169 94q6 -2 7 -9M169 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="191" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M191 103V86M191 94q6 -2 7 -9M191 97q-6 -2 -7 -8"/><ellipse class="wt-s" cx="213" cy="106" rx="5" ry="3.4"/><path class="wt-g" d="M213 103V86M213 94q6 -2 7 -9M213 97q-6 -2 -7 -8"/></svg><h4>No waste water</h4><p><span class="s" data-src="f39f3efa">100 in 100 sprouted.</span></p></li><li><svg class="x-pic" viewBox="0 0 228 120" aria-hidden="true" focusable="false"><ellipse class="wt-s" cx="15" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M15 31V14M15 22q6 -2 7 -9M15 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M37 31V14M37 22q6 -2 7 -9M37 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="59" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M59 31V14M59 22q6 -2 7 -9M59 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="81" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M81 31V14M81 22q6 -2 7 -9M81 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="103" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M103 31V14M103 22q6 -2 7 -9M103 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="125" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M125 31V14M125 22q6 -2 7 -9M125 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="147" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M147 31V14M147 22q6 -2 7 -9M147 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="169" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M169 31V14M169 22q6 -2 7 -9M169 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="191" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M191 31V14M191 22q6 -2 7 -9M191 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="213" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M213 31V14M213 22q6 -2 7 -9M213 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="15" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M15 67V50M15 58q6 -2 7 -9M15 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M37 67V50M37 58q6 -2 7 -9M37 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="59" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M59 67V50M59 58q6 -2 7 -9M59 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="81" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M81 67V50M81 58q6 -2 7 -9M81 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="103" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="125" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="147" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="169" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="191" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="213" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="15" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="37" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="59" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="81" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="103" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="125" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="147" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="169" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="191" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="213" cy="106" rx="5" ry="3.4"/></svg><h4>Kashish water</h4><p><span class="s" data-src="0259447e">46.66 in 100 sprouted.</span></p></li><li><svg class="x-pic" viewBox="0 0 228 120" aria-hidden="true" focusable="false"><ellipse class="wt-s" cx="15" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M15 31V14M15 22q6 -2 7 -9M15 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M37 31V14M37 22q6 -2 7 -9M37 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="59" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M59 31V14M59 22q6 -2 7 -9M59 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="81" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M81 31V14M81 22q6 -2 7 -9M81 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="103" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M103 31V14M103 22q6 -2 7 -9M103 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="125" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M125 31V14M125 22q6 -2 7 -9M125 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="147" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M147 31V14M147 22q6 -2 7 -9M147 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="169" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M169 31V14M169 22q6 -2 7 -9M169 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="191" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M191 31V14M191 22q6 -2 7 -9M191 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="213" cy="34" rx="5" ry="3.4"/><path class="wt-g" d="M213 31V14M213 22q6 -2 7 -9M213 25q-6 -2 -7 -8"/><ellipse class="wt-s" cx="15" cy="70" rx="5" ry="3.4"/><path class="wt-g" d="M15 67V50M15 58q6 -2 7 -9M15 61q-6 -2 -7 -8"/><ellipse class="wt-s" cx="37" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="59" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="81" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="103" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="125" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="147" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="169" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="191" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="213" cy="70" rx="5" ry="3.4"/><ellipse class="wt-s" cx="15" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="37" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="59" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="81" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="103" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="125" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="147" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="169" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="191" cy="106" rx="5" ry="3.4"/><ellipse class="wt-s" cx="213" cy="106" rx="5" ry="3.4"/></svg><h4>Harda water, strong</h4><p><span class="s" data-src="f39f3efa">36.66 in 100 sprouted, the fewest of all.</span></p></li></ol>
+<div class="wt-n x-g x-t"><svg class="x-pic" viewBox="0 0 150 170" role="img" aria-label="Two roots to one scale: 6.48 centimetres and 1.03 centimetres."><path class="x-ln" d="M8 22H142"/><path class="wt-r" d="M48 22V158.08M104 22V43.6"/></svg><div><h4>The shortest root</h4><p><span class="s" data-src="79f38a4e">As little as 1.03 centimetres in waste water, against 6.48 without it.</span></p></div><div><h4>Weaker, it did no harm here</h4><p><span class="s" data-src="f229d011">Seedlings given weaker waste grew more than those given none.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Thirty seeds are drawn in each tray, and the shares are the study’s. One trial, with one crop.</p>
 <p class="src-line" data-src-line></p>
 
 </div>
