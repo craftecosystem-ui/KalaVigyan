@@ -294,6 +294,8 @@ main#kv-main:has(.fig-stage.bleed) {
 
   .kv-wide .kv-appbar .kv-crumb {
     min-width: 0;
+    max-height: 1.3em;
+    white-space: normal;
     overflow: hidden;
     text-overflow: ellipsis;
   }

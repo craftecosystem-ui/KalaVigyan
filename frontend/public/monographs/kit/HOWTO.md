@@ -80,3 +80,5 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    (`tools/page_width/cutWords.mjs`), because the page's own width says nothing where the kit clips a full
    figure. A label in a drawing that has `data-fit` grows with the reader's text only as far as the
    drawing has room; at ordinary size it has to fit by itself.
+6. No paragraph beside a drawing begins below its own end, from 360 to 2560 px:
+   `npx playwright test --project=unit monograph-paragraphs-unit` in `frontend/`.
