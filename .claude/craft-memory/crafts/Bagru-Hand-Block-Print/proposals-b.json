@@ -73,30 +73,6 @@
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "GEOGRAPHY",
-     "fields": [],
-     "statement": "A research plan of 2010 places Bagru about 30 km south-west of Jaipur, on the national highway towards Ajmer.",
-     "sources": [
-      {
-       "url": "https://archive.org/download/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
-       "title": "Study on decentralised printing cluster of Bagru, Jaipur, and its impact: research plan, Rena Mehta, IIS University, 2010",
-       "licence": "CC BY-NC-SA 4.0",
-       "quotes": [
-        {
-         "text": "Bagru is located in the south-west of Jaipur Region at a distance of about 30 Kms from Jaipur city on National Highway (NH-8) towards Ajmer.",
-         "locator": "Section on Bagru, before Demography"
-        },
-        {
-         "text": "Department of Home Science April 2010 RESEARCH PLAN PROPOSAL",
-         "locator": "Title page"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-b-g28-04"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "GEOGRAPHY",
      "fields": [
       "ECOLOGY",
       "HISTORY"
@@ -554,6 +530,10 @@
          "locator": "Page 92, Annexure of water levels, row Kaladera2, readings of May, August, November 2022 and January 2023"
         },
         {
+         "text": "MP DEPTH ELEVATION LAT LONG May‐22 Aug‐22 Nov‐22 Jan‐23 FORMATION",
+         "locator": "Page 92, column heads"
+        },
+        {
          "text": "Water Level (January 2023) 27 Figure 14: Fluctuation of Water Level (2022-23)",
          "locator": "List of figures"
         }
@@ -568,7 +548,7 @@
      "fields": [
       "GEOGRAPHY"
      ],
-     "statement": "In May 2022 the water in the government well at Kaladera, a printing centre like Bagru, lay 17.08 m below its own May average for the ten years before, 44.77 m.",
+     "statement": "In May 2022 the water in the government well at Kaladera, a printing centre like Bagru, stood 61.85 m below ground; its May mean for 2012 to 2021 was 44.77 m.",
      "sources": [
       {
        "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
@@ -586,11 +566,15 @@
        "quotes": [
         {
          "text": "Kaladera2 PZ 75.6378 27.1861 1 70 463 44.77 44.33 43.39 48.63 61.85 63.00 63.65 63.66 17.08 18.67 20.26 15.03",
-         "locator": "Page 113, table of decadal fluctuation, row Kaladera2, mean of 2012 to 2021 against 2022"
+         "locator": "Page 113, table of decadal fluctuation, row Kaladera2"
         },
         {
-         "text": "Water Level (January 2023) 27 Figure 14: Fluctuation of Water Level (2022-23)",
-         "locator": "List of figures"
+         "text": "Decadal average of May (2012 - 2021) to May 2022",
+         "locator": "Contents, section 7.4.1"
+        },
+        {
+         "text": "DEPTH ELEVATION Mean 2012‐21, 20213‐22 Water Level 2022‐23",
+         "locator": "Page 113, column heads"
         }
        ]
       }
@@ -635,12 +619,7 @@
       }
      ],
      "idempotency_key": "bgr-b-g33-05"
-    }
-   ]
-  },
-  {
-   "batch": 2,
-   "facts": [
+    },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECOLOGY",
@@ -671,7 +650,12 @@
       }
      ],
      "idempotency_key": "bgr-b-g33-06"
-    },
+    }
+   ]
+  },
+  {
+   "batch": 2,
+   "facts": [
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECOLOGY",
@@ -714,7 +698,7 @@
      "fields": [
       "SOCIETY"
      ],
-     "statement": "A resident of Kaladera, a printing centre like Bagru, remembers water at just 20 ft in 1999, where none is found today even at 500 ft.",
+     "statement": "A resident of Kaladera, a printing centre like Bagru, told India Water Portal that water reached at just 20 ft in 1999 could no longer be found even at 500 ft.",
      "sources": [
       {
        "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
@@ -731,7 +715,7 @@
        "title": "People of a semi-arid Rajasthan village battle Coca-Cola, India Water Portal",
        "quotes": [
         {
-         "text": "Bodhu Ram, a resident of Kaladera, says that where water could be reached at just 20 ft in 1999, there is no water even up to 500 ft today.",
+         "text": "where water could be reached at just 20 ft in 1999, there is no water even up to 500 ft today.",
          "locator": "Paragraph quoting residents"
         }
        ]
@@ -798,6 +782,41 @@
       }
      ],
      "idempotency_key": "bgr-b-g33-10"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "ECOLOGY",
+     "fields": [
+      "POLICY"
+     ],
+     "statement": "Since 13 August 2011 no new works to draw ground water may be built in Sanganer block, where Bagru lies, without leave from a district committee.",
+     "sources": [
+      {
+       "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+       "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+       "quotes": [
+        {
+         "text": "Govindgarh, Sanaganer, Shahpura, Bassi and Amer blocks w.e.f. 13.8.2011",
+         "locator": "Page 15, section 8.0"
+        },
+        {
+         "text": "construction of new ground water abstraction structures is banned without prior permission of the District Advisory Committee",
+         "locator": "Page 15, section 8.0"
+        }
+       ]
+      },
+      {
+       "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+       "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+       "quotes": [
+        {
+         "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+         "locator": "Page 20, Annexure II, row Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-b-g33-11"
     },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
@@ -894,7 +913,7 @@
      "fields": [
       "CHEMISTRY"
      ],
-     "statement": "Water from the government well at Kaladera, a printing centre like Bagru, held 3.6 mg/l of fluoride in 2018, above the permitted 1.5 mg/l.",
+     "statement": "The government's 2018 table gives 3.6 for fluoride in the well at Kaladera, a printing centre like Bagru; the same book puts the permissible limit at 1.5 mg/l.",
      "sources": [
       {
        "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
@@ -913,18 +932,8 @@
          "locator": "Page 136, Appendix III, heading"
         },
         {
-         "text": "MP Depth Elevation May-18 Aug-18 Nov-18 Jan-19",
-         "locator": "Page 91, column heads"
-        }
-       ]
-      },
-      {
-       "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
-       "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
-       "quotes": [
-        {
-         "text": "fluoride value beyond maximum permissible limit of 1.5 mg/litre",
-         "locator": "Page 9, section 4.3.2, Fluoride"
+         "text": "ground water samples contain fluoride value beyond Permissible limits i.e. 1.5 mg/l",
+         "locator": "Summary, on fluoride"
         }
        ]
       },
@@ -964,10 +973,6 @@
         {
          "text": "Chemical analysis results of samples collected during NHS monitoring 2018",
          "locator": "Page 136, Appendix III, heading"
-        },
-        {
-         "text": "MP Depth Elevation May-18 Aug-18 Nov-18 Jan-19",
-         "locator": "Page 91, column heads"
         }
        ]
       },
@@ -988,7 +993,7 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECOLOGY",
      "fields": [],
-     "statement": "A study of 2013 sampled water at four points in Bagru: dye wash water, dyeing effluent, water near a dyeing unit, and water away from the area.",
+     "statement": "A study of 2013 sampled water at these points in Bagru: dye wash water, dyeing effluent, water near a dyeing unit, and water away from the area.",
      "sources": [
       {
        "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
@@ -1535,7 +1540,7 @@
          "locator": "Page 5, box on common effluent treatment plants"
         },
         {
-         "text": "Total Capacity: 0.5 MLD No. of Industries: 19",
+         "text": "No. of CETPs : 1 Total Capacity: 0.5 MLD No. of Industries: 19",
          "locator": "Page 5, box on common effluent treatment plants, entry for the Bagru park"
         }
        ]
@@ -1717,31 +1722,6 @@
      "fields": [
       "ECOLOGY"
      ],
-     "statement": "In Jaipur district, known for its Sanganer and Bagru prints, over 90 per cent of the year's rain falls in the monsoon.",
-     "sources": [
-      {
-       "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
-       "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
-       "quotes": [
-        {
-         "text": "Over 90% of total annual rainfall is received during monsoon.",
-         "locator": "Section on rainfall and climate"
-        },
-        {
-         "text": "also popular for Sanganer and Bagru prints",
-         "locator": "Page 1, Introduction"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-b-g39-04"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "CLIMATE",
-     "fields": [
-      "ECOLOGY"
-     ],
      "statement": "Jaipur district, home of Bagru print, is prone to drought, as in the dry spells of 1984 to 1989 and 1999 to 2002.",
      "sources": [
       {
@@ -1765,9 +1745,107 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "CLIMATE",
      "fields": [
+      "GEOGRAPHY"
+     ],
+     "statement": "In Sanganer block, where Bagru lies, the yearly rain of 2001 to 2010 averaged 513.26 mm; it was 237 mm in 2002 and 805 mm in 2004.",
+     "sources": [
+      {
+       "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+       "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+       "quotes": [
+        {
+         "text": "SANGANER 585.00 237.00 552.30 805.00 397.00 407.00 557.30 572.00 275.00 745.00 513.26",
+         "locator": "Table 3, row Sanganer"
+        },
+        {
+         "text": "2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 Average",
+         "locator": "Table 3, column heads"
+        },
+        {
+         "text": "Table 3: Annual Rainfall Data (2001-2010) (mm)",
+         "locator": "Table 3, heading"
+        }
+       ]
+      },
+      {
+       "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+       "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+       "quotes": [
+        {
+         "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+         "locator": "Page 20, Annexure II, row Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-b-g39-06"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CLIMATE",
+     "fields": [
+      "GEOGRAPHY"
+     ],
+     "statement": "Govindgarh block, which holds the printing centre of Kaladera, was drier than Bagru's block: 385.98 mm of rain in an average year from 2001 to 2010, against 513.26 mm.",
+     "sources": [
+      {
+       "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+       "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+       "quotes": [
+        {
+         "text": "GOVINDGARH 503.80 214.00 581.00 296.00 306.00 209.00 323.00 424.00 268.00 735.00 385.98",
+         "locator": "Table 3, row Govindgarh"
+        },
+        {
+         "text": "SANGANER 585.00 237.00 552.30 805.00 397.00 407.00 557.30 572.00 275.00 745.00 513.26",
+         "locator": "Table 3, row Sanganer"
+        },
+        {
+         "text": "Table 3: Annual Rainfall Data (2001-2010) (mm)",
+         "locator": "Table 3, heading"
+        }
+       ]
+      },
+      {
+       "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17032379921433485252file.pdf",
+       "title": "Ground Water Year Book 2022-2023, Rajasthan, Central Ground Water Board",
+       "quotes": [
+        {
+         "text": "JAIPUR Govindgarh Kaladera2 PZ 1 70 463",
+         "locator": "Page 92, row Kaladera2"
+        }
+       ]
+      },
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+         "locator": "Page 2, list of printing centres"
+        }
+       ]
+      },
+      {
+       "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+       "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+       "quotes": [
+        {
+         "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+         "locator": "Page 20, Annexure II, row Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-b-g39-07"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CLIMATE",
+     "fields": [
       "ECOLOGY"
      ],
-     "statement": "In Jaipur district, known for Bagru print, potential evapotranspiration is 1744.7 mm a year, against 527 mm of rain in an average year from 2001 to 2010.",
+     "statement": "In Jaipur district, known for Bagru print, the air could draw up 1744.7 mm of water a year: the yearly total of potential evapotranspiration.",
      "sources": [
       {
        "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
@@ -1778,10 +1856,6 @@
          "locator": "Section on rainfall and climate"
         },
         {
-         "text": "Annual average rainfall during the period 2001 to 2010 has been 527mm (Table 3).",
-         "locator": "Section on rainfall and climate"
-        },
-        {
          "text": "also popular for Sanganer and Bagru prints",
          "locator": "Page 1, Introduction"
         }
@@ -1789,29 +1863,6 @@
       }
      ],
      "idempotency_key": "bgr-b-g40-01"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "CLIMATE",
-     "fields": [],
-     "statement": "In Jaipur district, where Bagru lies, afternoon humidity in summer can fall as low as 15 to 20 per cent.",
-     "sources": [
-      {
-       "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
-       "title": "Rajasthan District Gazetteers: Jaipur, Savitri Gupta, Directorate of District Gazetteers, Government of Rajasthan",
-       "quotes": [
-        {
-         "text": "In the summer season which is also the driest part of the year afternoon- humi“ dity may be as low as 15 to 20%.",
-         "locator": "Chapter I, General, Climate, page 18"
-        },
-        {
-         "text": "Another centre in the district is Bagru where this craft has developed considerably.",
-         "locator": "Chapter on industries, Hand Printed Textiles, page 221"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-b-g40-02"
     }
    ]
   },
@@ -2145,35 +2196,6 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "HISTORY",
      "fields": [
-      "ECONOMICS"
-     ],
-     "statement": "In 1908 the gazetteer of Rajputana recorded that Bagru's chintz trade had suffered from cheap foreign imitations.",
-     "sources": [
-      {
-       "url": "https://archive.org/download/dli.csl.2893/2893_djvu.txt",
-       "title": "Imperial Gazetteer of India, Provincial Series: Rajputana, K. D. Erskine, 1908",
-       "quotes": [
-        {
-         "text": "The place is famous for its dyed and stamped chintzes, but the industry has suffered owing to cheap foreign imitations.",
-         "locator": "Jaipur Residency, article Bagru, pages 255 to 256"
-        },
-        {
-         "text": "their sale has decreased owing to the presence in the bazars of cheap",
-         "locator": "Jaipur State, Arts and manufactures, page 244"
-        },
-        {
-         "text": "OF GOVERNMENT PRINTING CALCUTTA 1908",
-         "locator": "Title page"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-b-g43-08"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "HISTORY",
-     "fields": [
       "SOCIETY"
      ],
      "statement": "The Chhipas, the caste of the printers, numbered 11,553 in Jaipur State in 1901, down from 13,853 in 1891.",
@@ -2209,7 +2231,7 @@
      "fields": [
       "SOCIETY"
      ],
-     "statement": "In 1901 the Chhipas of Jaipur State, who printed chintz, told the census that they descended from Namdeva.",
+     "statement": "The Chhipas of Jaipur State, who printed chintz, said they descended from Namdeva, according to the state's census report of 1903.",
      "sources": [
       {
        "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
@@ -2224,8 +2246,8 @@
          "locator": "Page 297, answers on traditional occupation"
         },
         {
-         "text": "above ten thousand : — Castes. 1901 1891 Increase. Decrease.",
-         "locator": "Abstract from Table XIII, column heads"
+         "text": "NEWUL KISHORE STEAM PRINTING PRESS. 1903",
+         "locator": "Title page"
         }
        ]
       }
@@ -2291,7 +2313,7 @@
       "PROCESS",
       "ECOLOGY"
      ],
-     "statement": "In 1954 a museum journal wrote that printed pieces were soaked for nearly two weeks, washed in the river at Sanganer or Bagru, and gained a rosy tint.",
+     "statement": "A museum journal article of 1954 says that printed pieces were soaked for nearly two weeks, washed in the river at Sanganer or Bagru, and gained a rosy tint.",
      "sources": [
       {
        "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
@@ -2318,7 +2340,7 @@
       "CHEMISTRY",
       "ECONOMICS"
      ],
-     "statement": "In 1954 Satya Prakash found Bagru's chintz made much as Sanganer's was, but its colours did not last, so it did not fetch a good price.",
+     "statement": "Satya Prakash's article of 1954 says Bagru's chintz was made much as Sanganer's was, but its colours did not last, so it did not fetch a good price.",
      "sources": [
       {
        "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
@@ -2326,7 +2348,7 @@
        "licence": "Marked public domain (CC0) on archive.org",
        "quotes": [
         {
-         "text": "chintz pieces are prepared in a similar manner but the colours are not lasting and this is why these do not command good price.",
+         "text": "The Begru chintz pieces are prepared in a similar manner but the colours are not lasting and this is why these do not command good price.",
          "locator": "Page 34"
         },
         {
@@ -2349,7 +2371,7 @@
       "ECOLOGY",
       "ECONOMICS"
      ],
-     "statement": "By 1954 the printing of Sanganer and Bagru was in decline, and a museum journal blamed rivalry, imitation goods and scarce water.",
+     "statement": "A museum journal article of 1954 calls the printing of Sanganer and Bagru in decline, and blames rivalry, imitation goods and scarce water.",
      "sources": [
       {
        "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
@@ -2361,7 +2383,7 @@
          "locator": "Page 35"
         },
         {
-         "text": "owing to the growing competition with imitation goods",
+         "text": "owing to the Scarcity of water and owing to the growing competition with imitation goods",
          "locator": "Page 35"
         },
         {
@@ -2376,12 +2398,7 @@
       }
      ],
      "idempotency_key": "bgr-b-g43-15"
-    }
-   ]
-  },
-  {
-   "batch": 5,
-   "facts": [
+    },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECONOMICS",
@@ -2389,7 +2406,7 @@
       "HISTORY",
       "SOCIETY"
      ],
-     "statement": "The Jaipur district gazetteer counted about 80 families and 500 craftsmen printing cloth at Bagru, worth more than Rs. 30 lakhs a year.",
+     "statement": "The Jaipur district gazetteer, citing a survey of 1973, counts about 80 families and 500 craftsmen printing cloth at Bagru, worth more than Rs. 30 lakhs a year.",
      "sources": [
       {
        "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
@@ -2402,19 +2419,28 @@
         {
          "text": "Another centre in the district is Bagru where this craft has developed considerably.",
          "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+        },
+        {
+         "text": "Mineral Development Corporation, Jaipur, 1973, pp. 72-77.",
+         "locator": "Page 221, note 1, on the survey it cites"
         }
        ]
       }
      ],
      "idempotency_key": "bgr-b-g43-16"
-    },
+    }
+   ]
+  },
+  {
+   "batch": 5,
+   "facts": [
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECONOMICS",
      "fields": [
       "HISTORY"
      ],
-     "statement": "The Jaipur district gazetteer says that about 80 per cent of Bagru's printed cloth was sold in Delhi, with a considerable part then sent abroad, and 20 per cent locally.",
+     "statement": "The Jaipur district gazetteer, citing a survey of 1973, says about 80 per cent of Bagru's printed cloth sold in Delhi and 20 per cent in local markets.",
      "sources": [
       {
        "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
@@ -2427,6 +2453,10 @@
         {
          "text": "Another centre in the district is Bagru where this craft has developed considerably.",
          "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+        },
+        {
+         "text": "Mineral Development Corporation, Jaipur, 1973, pp. 72-77.",
+         "locator": "Page 221, note 1, on the survey it cites"
         }
        ]
       }
@@ -2460,7 +2490,7 @@
      "fields": [
       "HISTORY"
      ],
-     "statement": "D. N. Saraf counted Bagru among the four most important block-printing centres of Rajasthan, with about 6,000 printers and dyers between them.",
+     "statement": "D. N. Saraf's book on Indian crafts names Sanganer, Jaipur, Barmer and Bagru as the most important centres for block printing, with about 6,000 printers and dyers.",
      "sources": [
       {
        "url": "https://archive.org/download/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
@@ -2839,12 +2869,7 @@
       }
      ],
      "idempotency_key": "bgr-b-g47-06"
-    }
-   ]
-  },
-  {
-   "batch": 6,
-   "facts": [
+    },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "HISTORY",
@@ -2869,7 +2894,12 @@
       }
      ],
      "idempotency_key": "bgr-b-g49-01"
-    },
+    }
+   ]
+  },
+  {
+   "batch": 6,
+   "facts": [
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "HISTORY",
@@ -2932,7 +2962,7 @@
       "CHEMISTRY",
       "MATERIALS"
      ],
-     "statement": "By 1954 the dyebath at Sanganer, Bagru's neighbour in the Jaipur trade, had passed from al, used in old times, to aniline dyes.",
+     "statement": "An article of 1954 says the dyebath at Sanganer, Bagru's neighbour in the Jaipur trade, once held al and in its own day aniline dyes.",
      "sources": [
       {
        "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",

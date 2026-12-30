@@ -1,17 +1,25 @@
 # Lane B notes: place, water, past
 
-Read on 30 December 2026. The facts are in `proposals-b.json`: 113 facts from 36 works, in six batches.
+Read on 30 December 2026. The facts are in `proposals-b.json`: 112 facts from 36 works, in six batches.
 Nothing has been sent. The key of each fact holds its gap: `bgr-b-g33-01` is the first fact for G33, and it serves the figure that `research-gaps.md` gives for that gap.
 
-How the quotes were checked: each source was fetched, turned into plain text, and each quote was looked for in that text with the repository's own matcher (`backend/app/research/quotes.py`). Every figure in a statement also stands in one of its quotes. The check ran on this laptop; the server has not judged any of the facts.
+**Keys not in use:** `g28-04` (the distance is held already), `g39-04` and `g40-02` (figures for the district as a whole, which come from D1), `g43-08` (Erskine 1908 repeats the census report of 1903). Their numbers stay empty, so no other key moves.
 
-**Short of the target.** The lane was asked for 140 facts from 46 works. The open sources give 113 from 36. The rest would be general facts, or copies of facts already held.
+How the quotes were checked, on this laptop, against the files fetched on that day:
+
+- Each quote was found in the plain text by the repository's own matcher (`backend/app/research/quotes.py`).
+- The PDF sources were read a second time by the repository's own PDF reader (`backend/app/fetcher/pdf.py`), and every text was cut where the server cuts it, at 1,000,000 characters. All quotes were still found.
+- Every figure in a statement stands in one of its quotes, by a plain search. The server's own figure rule (`unsupported_figures`) was **not** run, because it needs a package this laptop does not have.
+- Web pages were **not** read with the server's own page reader, for the same reason.
+- The server has not judged any fact, and no GitHub run was started.
+
+**Short of the target.** The lane was asked for 140 facts from 46 works. The open sources give 112 from 36. The rest would be general facts, or copies of facts already held.
 
 ## Gaps
 
 | Gap | State | What there is |
 |---|---|---|
-| G28 | Closed | Census of 2011, wards, area, place on the road |
+| G28 | Closed | Census of 2011, wards, area. The distance from Jaipur is held already |
 | G29 | Part | When the river dried. No source gives its course or catchment |
 | G30 | Part | The Thakur, his clan, the fort and the battle of 1748. Nothing new on Bagora island |
 | G31 | Part | Two named wells at Bagru and Bagru Rawan, depth and kind of ground. No layer by layer log |
@@ -22,8 +30,8 @@ How the quotes were checked: each source was fetched, turned into plain text, an
 | G36 | Part | Where the used water goes, and a wheat trial. No measured soil |
 | G37 | Part | The textile park's plant. No plant is shown for the old town |
 | G38 | Not found | No litres for a metre at Bagru. One fact on the number of washes stands in its place |
-| G39 | Part | The monsoon stops the work. No source names the months |
-| G40 | Part | Evaporation, humidity, dust. No source gives drying hours |
+| G39 | Part | Rain by block, 2001 to 2010, for Sanganer and Govindgarh. The monsoon stops the work; no source names the months |
+| G40 | Part | Evaporation the air could take, dust. No source gives drying hours |
 | G41 | Part | Shisham only |
 | G42 | Not found | No kind or weight of wood. One fact on the boiling stands in its place |
 | G43 | Closed | Hendley 1886, Constable 1898, the census report of 1903, Erskine 1908, the Album of 1935, Satya Prakash 1954, Saraf 1982, the district gazetteer |
@@ -39,11 +47,20 @@ How the quotes were checked: each source was fetched, turned into plain text, an
 
 ## Doubts to weigh before sending
 
+- **Kaladera2 may be two wells.** Its number is W271110075402501 at 75.67 east up to the book of 2017-18, and W271110075381601 at 75.64 east from 2018-19. The depth (70 m), the height (463 m) and the name stay the same. Say so before drawing one line through 2015 to 2023.
+- **Kaladera2's mean.** On page 113 of the 2022-23 book the heads over the last four columns begin with January, but the figures begin with May (61.85 less 44.77 is 17.08). The fact gives only the two levels, not the difference.
+- **Copies, not second witnesses.** Erskine's lines of 1908 on cheap imitations follow the census report of 1903, and his praise follows Hendley. Satya Prakash (1954) spells the town Bagru, Bagroo and Begru, so parts may be taken from an older text; his facts say "an article of 1954 says", not "in 1954".
+- **The gazetteer's numbers for Bagru** rest on a survey of Jaipur's industries printed in 1973, which its note cites.
+- **Saraf's figures** carry no year. The library dates the book 1982; the scan's text does not print it.
+- **The treatment plant list** has no date of issue. The newest date in the newsletter is March 2022.
+- **g51-03** is close to held fact `37cbbf7a`, also on Kaladera's paste. It adds wheat and the wooden block, from another source. Drop it if the two are judged the same.
+- **g29-04** overlaps the held facts on why the printers came to the Sanjaria. New in it are the clay and the Raiger community.
+- **The fluoride row** gives no unit; the fact says so by leaving it out.
+
 - **Kaladera readings (G33).** The well is `Kaladera2`, Govindgarh block. Each row was read in the text and again by eye in a picture of the page. The four columns are May, August, November and January. The well is 70 m deep and the water stood at 63.66 m in January 2023. A second well, `Kaladera`, has one reading in the book of 2014-15. The 60 feet to 600 feet in the gap list was not found anywhere.
 - **Kaladera and Kala Dera** are the same place in two spellings. The campaign group's figures come from its own release on government data. They stop in August 2009 at 35.12 m; the government book starts at 48.04 m in November 2014. They may be different wells, so do not join them in one line.
 - **The printer's 110 to 115 feet (2015)** is a spoken figure. It is about 34 m, less deep than the "more than 40 m" given for most of the block in 2011.
 - **Sanganer block.** The water board's list of wells puts Bagru's well in that block. "Worst affected by fluoride" is said of the block, not of Bagru.
-- **G34, Kaladera's fluoride.** The row gives 3.6 under F. The heading gives no unit; the same book speaks of fluoride in mg/l.
 - **B3 disagrees with itself.** The summary says July, August and September; the tables say June, July and August. pH is 7.1 to 8.6 in one place, 6.9 to 8.6 in another, 6.7 in Table 1. Dissolved solids are 80 to 318 in the text and 223 to 2612 in the tables. Conductivity for the clean sample is as high as for the effluent. The facts use the tables only.
 - **The 2017 wheat paper disagrees with itself too.** pH is 2.0 to 8.12 in the summary, 7.5 to 7.8 in the text, with 4.46 for harda. Conductivity is 3.57 to 5.80 in the text and 3.51 to 15.07 in Table 1. The lowest hardness is 186 in the text and 230 in the table. Chloride is mg/L in the text and mg/ml in the table. It calls the ground water healthy, but shows no test of it on its own. The wheat trial ran in dishes, not in fields.
 - **2015 report and 2017 paper on watering fields.** The report says the dyes do no harm to soil. The paper says untreated water must not be used. Show both or neither.
@@ -53,9 +70,9 @@ How the quotes were checked: each source was fetched, turned into plain text, an
 - **Hendley's river.** He says both towns stand on branches of the Amanisha stream. Held facts name the Sanjaria for Bagru. His fact on the hue speaks of "this river". He gives an ivory hue in French, but the scan spoils the words, so the fact does not name the colour. **Lane A may want this for G01.** The scan's text carries no year of its own; 1886 stands in the title only.
 - **Hendley's "very like them"** is not clear about what is alike, and is not used.
 - **Satya Prakash 1954.** He writes of Sanganer first. The washing "at Sanganer or Bagroo" is about Jaipur's prints. The aniline fact is about Sanganer.
-- **District gazetteer.** The library dates it 1960, which is wrong: the book cites figures of 1976-77 and works of 1984. The count of 80 families has no year. It prints "lazarine", most likely alizarin; the statement keeps the book's word. "The industry" there may mean Sanganer more than Bagru.
+- **District gazetteer.** The library dates it 1960, which is wrong: the book cites figures of 1976-77 and works of 1984. It prints "lazarine", most likely alizarin; the statement keeps the book's word. "The industry" there may mean Sanganer more than Bagru.
 - **Battle of 1748.** Sarkar gives 1 to 7 August. Natwar Singh's book gives 21 August. It is not about the craft; drop G30-02 and G30-03 if the page has no room for them.
-- **Census of 1903.** The Chhipa figures come from machine text with broken columns. 13,853 less 11,553 is 2,300, as the row prints. In 1901 the state had just had a famine.
+- **Census of 1903.** The machine text of the Chhipa row has broken columns, so it was read again by eye in the picture of page 25: 11,553, 13,853, less 2,300. In 1901 the state had just had a famine.
 - **Saraf's 6,000** is for four towns together.
 - **Penn.** The fold of the weave is given as "1/2 warp-faced S twill"; the wording is odd, so it is kept as it stands.
 - **The skirt (G44)** is dated 2009 on the page, which is the date of the picture. "Early 20th century" is in the description.
@@ -88,6 +105,8 @@ How the quotes were checked: each source was fetched, turned into plain text, an
 - **Honolulu Museum of Art 3967.1:** the museum's own record.
 
 ## Lines for other lanes
+
+Hendley, the gazetteer and Saraf are proposed here only: neither `proposals-a.json` nor `proposals-c.json` used them when I looked on 30 December. The lines below are for reading, not for sending twice.
 
 - **Lane A, G01:** Hendley page 49 on the hue that comes from washing. Media India: the cloth goes into fuller's earth and turmeric. Commissioner's paper, page 7: motifs of Bagru; page 13: "Now almost 80% of the demand of printed goods in Sanganer and Bagru is met from the screen printing."
 - **Lane C:** Commissioner's paper, page 18: 150 traditional units and about 1,500 people in Bagru. Media India 2015: 5,000 people print and 10,000 supply and dye; a stole at Rs 800 in the village and nearly Rs 2,000 in Jaipur. Mehta 2010: 250 units. The gazetteer: 80 families and 500 craftsmen. Adventure 2018: a washer spends six hours a day in water. Asian Age, 3 April 2019: vats of 10 to 12 feet.
