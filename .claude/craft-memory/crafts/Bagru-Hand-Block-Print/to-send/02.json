@@ -2,479 +2,457 @@
  "facts": [
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
+   "field": "GEOGRAPHY",
    "fields": [],
-   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur saw few toilets, rooms to rest or eat, washing places, fresh air systems or first-aid kits at the workplaces.",
+   "statement": "Dhami Kalan was included in Bagru town, and the revenue area of the town with settlement was 41.65 square kilometres.",
    "sources": [
     {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "url": "https://archive.org/download/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
+     "title": "Study on decentralised printing cluster of Bagru, Jaipur, and its impact: research plan, Rena Mehta, IIS University, 2010",
+     "licence": "CC BY-NC-SA 4.0",
      "quotes": [
       {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "Few facilities were observed to be provided to the workers at the work-site, including toilets, rooms for resting and eating, washing places, natural or artificial exhaust systems for fresh air circulation, adequate lighting, and first-aid facilities.",
-       "locator": "section 4.2, p. 16"
+       "text": "Dhami Kalan is included in Bagru town. The revenue area of the town with settlement is 41.65 sq.km.",
+       "locator": "Section on Bagru, before Demography"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g55-05"
+   "idempotency_key": "bgr-b-g28-03"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "A few good practices were seen in the units of the 2010 survey of Bagru, Sanganer and Jaipur: strings to place the blocks by, dowels on the blocks for lining up, and separate mixing rooms with marked containers.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "A few good practices were observed, such as provision of cold drinking water, placer strings for positioning the blocks, cut-out patterns, registration dowels on the blocks",
-       "locator": "section 4.2, p. 16"
-      },
-      {
-       "text": "separate storage and mixing rooms with containers clearly marked",
-       "locator": "section 4.2, p. 16"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g55-06"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "DESIGN"
-   ],
-   "statement": "Against tired muscles, the 2010 survey of Bagru, Sanganer and Jaipur asks for regular rests, better grips on the blocks, guides for placing them, and tables of a height that lets the printer press straight down.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "The safety measures comprise (a) regular rest periods to avoid muscle fatigue; (b) better designs of grips for the blocks and screens; (c) design of suitable placers and registration guides; and (d) table heights that enable pressure to be applied directly on to the blocks.",
-       "locator": "section 4.3, p. 17"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g55-07"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur does not recommend personal protection, because it keeps the worker from moving easily; it asks instead for cushioned surfaces and proper tools for handling chemicals.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "Personal protection is, of course, a possible solution but we do not recommend this as it does not permit the worker to function easily; therefore, all hard surfaces need to be appropriately cushioned while chemicals need to be handled with proper equipment.",
-       "locator": "section 4.3, p. 17"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g55-08"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "Washers, thread cutters and tailors work in closed places where various chemicals can plainly be smelt, says the 2010 survey of units in Bagru, Sanganer and Jaipur.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "the washers, thread cutters, and tailors work in closed environments where the odours of various chemicals are clearly discernible, and the printers are always exposed to the pigments being used",
-       "locator": "section 4.3, p. 16"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g57-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "POLICY"
-   ],
-   "statement": "Against bad air, the 2010 survey of Bagru, Sanganer and Jaipur asks for pigments and cleaners without harmful vapours, exhaust fans, regular check-ups and taking turns at the jobs.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "(a) use pigments and cleaning agents that do not emit vapours known to be injurious; (b) install exhaust systems which ensure proper ventilation in the sheds and a regular supply of fresh air; (c) periodic medical check-ups of all workers",
-       "locator": "section 4.3, p. 16"
-      },
-      {
-       "text": "(d) rotation of jobs so that exposed workers are able to reduce the duration and intensity of their exposure",
-       "locator": "section 4.3, p. 16"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g57-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Between 13 and 23% of workers of different kinds in the 2010 survey of Bagru, Sanganer and Jaipur said they smoked, which its authors think probably weakens their lungs further.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "About 13-23% of different categories of workers claimed to be smoking, and this probably contributes to further weakening of the state of their lungs",
-       "locator": "section 4.2, p. 16"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g57-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "MATERIALS"
-   ],
-   "statement": "The 2010 baseline study describes indigo vats at Bagru as sunk 2 metres deep into the ground and filled with indigo, lime, molasses and water.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "For this purpose, 2m deep sunken vats (math) are used and filled with indigo, lime, molasses, and water.",
-       "locator": "section 4.1.1, p. 9"
-      },
-      {
-       "text": "The printing process is unique in Bagru",
-       "locator": "section 4.1.1, p. 7"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g57-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
+   "field": "GEOGRAPHY",
    "fields": [
     "SOCIETY"
    ],
-   "statement": "Friends of Friends wrote in 2015 that Block Shop, a client of Bagru's printers, put 5% of its profits into health projects and had helped pay for a mobile clinic for the whole community.",
+   "statement": "The 2011 census counted 31,229 people in the municipality of Bagru, 16,259 males and 14,970 females.",
    "sources": [
     {
-     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
-     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "url": "https://www.census2011.co.in/data/town/800521-bagru-rajasthan.html",
+     "title": "Bagru Town Population Census 2011, census2011.co.in",
      "quotes": [
       {
-       "text": "Block Shop invests 5% of their profits into long-term healthcare projects they develop with the community. Last year they co-sponsored a mobile healthcare clinic for the entire Bagru community",
-       "locator": "portrait of Vijendra Chhipa"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g56-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "A 60-year-old woman who had printed for 40 years, interviewed for a study in Sanganer and Bagru, named two changes: a sponge cushion, saanjh, that eased the strain on the hand, and standing tables in place of sitting platforms.",
-   "sources": [
-    {
-     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
-     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
-     "quotes": [
-      {
-       "text": "A 60-year-old woman noted two changes in her 40-year career. She mentioned introduction of saanjh (sponge cushion), which reduced strain on hand, and standing tables that replaced sitting platforms.",
-       "locator": "section 3.3, p. 8"
-      },
-      {
-       "text": "ethnographic research conducted between 2019 and 2022 in Sanganer and Bagru",
-       "locator": "method"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g76-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "Standing tables make for faster work, which the export trade asks for, says a 2026 study of Sanganer and Bagru; women who cannot or will not use them are left with the slowest and worst paid work.",
-   "sources": [
-    {
-     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
-     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
-     "quotes": [
-      {
-       "text": "Standing tables enable faster production needed to speed up the export demands and massscale production. Women unable or unwilling to adopt standing tables find themselves relegated to slowest, lowest-paid work.",
-       "locator": "section 3.3, p. 8"
-      },
-      {
-       "text": "ethnographic research conducted between 2019 and 2022 in Sanganer and Bagru",
-       "locator": "method"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g76-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "HISTORY"
-   ],
-   "statement": "Lalchand Derawala's workshop at Bagru changed its low tables, paatiyas two feet long, for tables twenty feet long, to take bigger cloth and bigger orders.",
-   "sources": [
-    {
-     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
-     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
-     "quotes": [
-      {
-       "text": "My workshop, which once had two-feet-long paatiyas (low tables) is now equipped with twenty-feet-long tables to accommodate large fabric sizes and larger production volumes.",
-       "locator": "words of Lalchand Derawala"
-      },
-      {
-       "text": "we visited Bagru, a small town about 35 km west of Jaipur",
-       "locator": "article"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g76-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "DESIGN"
-   ],
-   "statement": "Bagru's printing blocks have doubled in size and its tables run the length of a 10-metre room, Adventure.com wrote in 2018, ten times what they would have been 50 years before.",
-   "sources": [
-    {
-     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
-     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
-     "quotes": [
-      {
-       "text": "Printing blocks have doubled in size and we visit workshops with printing tables that stretch across a 10-meter room—10 times bigger than they would have been 50 years ago.",
-       "locator": "article"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g76-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "HISTORY"
-   ],
-   "statement": "Vijendra Chhipa of Bagru remembers sitting as a child under a four-by-four foot table at the feet of a father who printed; the studio Friends of Friends saw in 2015 was lined with long tables.",
-   "sources": [
-    {
-     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
-     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
-     "quotes": [
-      {
-       "text": "Vijendra Chhipa’s earliest memory is of sitting under a four-by-four foot wide wooden table, at his father’s feet, hand block printing on discarded scraps of cloth, a far cry from his own well-lit, airy and spacious studio, which is lined with vast, endless tables",
-       "locator": "portrait"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g76-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "CHEMISTRY",
-   "fields": [
-    "DESIGN"
-   ],
-   "statement": "Raj and Choudhuri write that washing scoured Bagru cloth in powdered harda gives it a yellow tint, and that this produces the light ground which sets Bagru apart from Sanganer, whose ground is always white.",
-   "sources": [
-    {
-     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
-     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
-     "quotes": [
-      {
-       "text": "Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
-       "locator": "Book page 25"
-      },
-      {
-       "text": "This produces the light ground colour which differentiates ‘Bagru’ from ‘Sanganer’, always on white ground.",
-       "locator": "Book page 25"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g01-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "CHEMISTRY",
-   "fields": [
-    "DESIGN"
-   ],
-   "statement": "Studio Bagru, which has worked between buyers and Bagru's printers since 2010, says the tannin in harda turns the cloth pale yellow, and that this ground colour is often sold as cream.",
-   "sources": [
-    {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "The buyer's guide, Studio Bagru",
-     "quotes": [
-      {
-       "text": "The tannin in it turns the cloth pale yellow, the ground colour often sold as “cream”, and lets iron black and alum red bind.",
-       "locator": "How a cloth is made, washing and harda"
-      },
-      {
-       "text": "We have worked between buyers and printers since 2010, and this is what we learned there.",
+       "text": "The Bagru Municipality has population of 31,229 of which 16,259 are males while 14,970 are females as per report released by Census India 2011.",
        "locator": "Opening paragraph"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-a-g01-02"
+   "idempotency_key": "bgr-b-g28-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "Raj and Choudhuri also give a second account of Bagru's beige ground: the cloth is smeared with fuller's earth from the riverside and then dipped in turmeric water.",
+   "field": "GEOGRAPHY",
+   "fields": [],
+   "statement": "The city of Bagru is divided into 20 wards, for which elections are held every 5 years.",
    "sources": [
     {
-     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
-     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "url": "https://www.census2011.co.in/data/town/800521-bagru-rajasthan.html",
+     "title": "Bagru Town Population Census 2011, census2011.co.in",
      "quotes": [
       {
-       "text": "smear the cloth with Fuller’s earth got from the riverside and then dip it in turmeric water to get the beige colored background.",
-       "locator": "Book page 25"
+       "text": "The Bagru city is divided into 20 wards for which elections are held every 5 years.",
+       "locator": "Opening paragraph"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-a-g01-03"
+   "idempotency_key": "bgr-b-g28-02"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
+   "field": "GEOGRAPHY",
    "fields": [
-    "GEOGRAPHY"
+    "HISTORY"
    ],
-   "statement": "Raj and Choudhuri write that the river bank gave Bagru's printers a clay that is an important ingredient in the base colour of their prints.",
+   "statement": "Even though the Sanjaria river had dried up, many printing families resided in the area.",
    "sources": [
     {
-     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
-     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
      "quotes": [
       {
-       "text": "The bank of the river provided them with clay which is an important ingredient in getting the base color of the famed ‘Bagru’ prints.",
-       "locator": "Book page 25"
+       "text": "due to presence of Sanjaria river, there is availability of water and chikkni mitti, required for dyeing process, even though the river dried up 20years ago, many printing families resides in the area.",
+       "locator": "page 61, Introduction"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-a-g01-04"
+   "idempotency_key": "bgr-b-g29-02"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "Unnati Silks, a shop, says that fuller's earth, once washed away, leaves Bagru cloth a creamish colour, and that harda then makes it a yellowish cream.",
+   "field": "GEOGRAPHY",
+   "statement": "Vast communal drying fields connect the Chhipa Mohalla, the quarters of the village's printers.",
    "sources": [
     {
-     "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
-     "title": "Bagru colouring, Unnati Silks",
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
      "quotes": [
       {
-       "text": "Fuller’s Earth washed away imparts a creamish colour to the fabric.",
-       "locator": "Process list"
+       "text": "walk through the vast communal drying fields that connect the Chhipa Mohalla —the village printers’ quarters.",
+       "locator": "paragraph 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "As water preservation in Rajasthan is crucial and the dyes are mostly derived from plants and minerals, villagers now reuse production water to irrigate crops.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "Water preservation in Rajasthan is crucial and, since the dyes here are mostly derived from plants and minerals, villagers now reuse production water to irrigate crops.",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "A sample of waste water of harda dye showed a pH of 4.46, indicating that it must be acidic.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Exception was sample W13 wastewater of harda dye which has shown the pH 4.46, indicating that it must be acidic in nature.",
+       "locator": "Page 59, Results, pH"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The total dissolved solids in textile waste waters from Bagru ranged from 2320 to 9840, indicating a high amount of inorganic salts.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Table 1: Chemical Analysis of Various textile wastewaters from Bagru (Rajasthan). TDS ppm 2320 9840 4046",
+       "locator": "Page 61, Table 1, title and row TDS: lowest, highest, mean"
       },
       {
-       "text": "The fabric is now a yellowish cream color (unique to the Bagru printing process) and is ready for printing.",
-       "locator": "Process list"
+       "text": "The value of TDS ranges from 2320 to 9840, indicating the presence of high amount of inorganic salts.",
+       "locator": "Page 59, Results, Total Dissolved Solids"
+      },
+      {
+       "text": "Total Dissolved Solids comprise mainly of inorganic salts",
+       "locator": "Page 59, Results, Total Dissolved Solids"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-a-g01-05"
+   "idempotency_key": "bgr-b-g35-08"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "DESIGN",
-   "fields": [],
-   "statement": "Not every account calls Bagru's ground light: Daughters of India, a clothing shop, describes its colours as printed on darker, more saturated grounds.",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The chloride content of the samples of textile waste water ranged from 284 to 4650.5 mg/L, above the permissible standard by WHO and the Indian Standard Specification for Drinking Water.",
    "sources": [
     {
-     "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
-     "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
      "quotes": [
       {
-       "text": "deep indigo, rust red, mustard ochre, and rich black printed onto darker, more saturated grounds.",
-       "locator": "Section comparing Bagru with Sanganer"
+       "text": "Chloride content exceeds’ the permissible standard by WHO and Indian Standard Specification for Drinking Water. The chloride content of the samples ranges from 284-4650.5 mg/L. Chloride in textile wastewater also increases due to water softening process",
+       "locator": "Page 60, Results, Chloride"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-a-g01-06"
+   "idempotency_key": "bgr-b-g35-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a test on wheat, the lowest germination, 36.66%, was recorded in seeds irrigated with highly concentrated waste water of harda dye, as compared to 100% in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%)",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a test on wheat, germination was 46.66% in seeds irrigated with waste water of kashish dye, as compared to 100% in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%) (Table 3) followed by W7 (46.66%) and W1 (50%). Samples W7 and W1 were wastewater of Kashish dye and Effluent of various textile dye respectively.",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a test on wheat, textile waste water had an inhibitory effect on seedling growth: the minimum root length was up to 1.03 cm, in contrast with 6.48 cm in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "the wastewater showed inhibitory effect on seedling growth with minimum length of root up to 1.03+0.1 cm and shoot up to 0.74+0.05 cm in contrast with control with 6.48+0.01 cm root length and 5.65+0.04 cm shoot length",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The region of Bagru, with its magnificent history of dyeing and printing work, did not possess many waste water treatment plants.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "The craftsmen of Bagru have preserved the traditional crafts for centuries. With magnificent history of dyeing and printing work, this region does not possess much wastewater treatment plants.",
+       "locator": "Page 58, Study Area"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "A study showed that units in the region, well known for using natural dyes, were using some synthetic dyes and mordants as colour fixers, and that these mordants employed heavy metals.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r_djvu.txt",
+     "title": "An innovative and cost effective phyto-remediation technique for removal of heavy metals from the textile polluted soil and water of Bagru region: research plan, Sudesh, IIS University, July 2012",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Various printing and textile units are located in this region. These units are called as clusters. They are well known for using natural dyes and thus considered as eco-friendly. But the study shows that these units are using some synthetic dyes and mordents as colour fixer.",
+       "locator": "Motivation/Justification"
+      },
+      {
+       "text": "the study shows that these units are using some synthetic dyes and mordents as colour fixer. These mordents employs heavy metals, thus polluting the land and water of this area.",
+       "locator": "Motivation/Justification"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "Most of the printing units, being small scale, hardly possessed any kind of effluent treatment plant, and its high installation cost made it difficult for small-scale industries to adopt.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
+     "title": "Study on decentralised printing cluster of Bagru, Jaipur, and its impact: research plan, Rena Mehta, IIS University, 2010",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Most of the printing units being small scale hardly posses any kind of effluent treatment plant.",
+       "locator": "Section after Table 1"
+      },
+      {
+       "text": "the treatment plant has high installation cost for controlling the toxicity due to the waste water produced by the printing units it becomes difficult for small-scale industries to adopt",
+       "locator": "Section after Table 1"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Bodhu Ram, a resident of Kaladera, a village known for its mud resist printing, said that where water could be reached at just 20 ft in 1999, there was no water even up to 500 ft when he spoke.",
+   "sources": [
+    {
+     "url": "https://www.indiawaterportal.org/drinking-water/people-semi-arid-rajasthan-village-battle-coca-cola",
+     "title": "People of a semi-arid Rajasthan village battle Coca-Cola, India Water Portal",
+     "quotes": [
+      {
+       "text": "Bodhu Ram, a resident of Kaladera, says that where water could be reached at just 20 ft in 1999, there is no water even up to 500 ft today.",
+       "locator": "Under 'Open Unhappiness'"
+      },
+      {
+       "text": "Kaladera, a small village about 40 km from Jaipur has always been known for its chaubandi (mud resist printing) and natural dyeing",
+       "locator": "Under 'Open Unhappiness'"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The water was 110 to 115 feet below the surface and went down by one metre every year, said the Bagru artist Vijendra.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "“The water here is 110-115 feet below the surface and every year it goes down by one metre,” concerns Vijendra.",
+       "locator": "section The blocks of Bagru, last paragraph"
+      },
+      {
+       "text": "“My father would print 35-40 metres of clothes every week to sell at the weekly fairs in Jaipur,” says Bagru artist Vijendra Chhippa",
+       "locator": "before the section The blocks of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "To prevent wastage of water in the dry conditions of Rajasthan, the water used in the printing process was recycled and reused until it was no longer usable, and then used for irrigation.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "Owing to the dry conditions of Rajasthan and to prevent the wastage of water, the water used in the printing process is recycled and reused until it is no longer usable when it is used for irrigation.",
+       "locator": "section The blocks of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The samples were dye wash water, dyeing effluent, water near a dyeing unit and water away from the area, and they were collected in the months of June, July and August.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "sample collection point (BG-1= dye wash water sample, BG-2= dyeing effluent, BG-3= water sample near dyeing unit, BG-4= water sample away from area)",
+       "locator": "page 62, Figure 1"
+      },
+      {
+       "text": "samples were collected in the month of June, July and August for comparative study of the leaching concentration",
+       "locator": "page 61, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "During July to August 2013 the chemical oxygen demand of the samples ranged between 30 and 2217 mg/l and was highest for dyeing effluent.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Chemical oxygen demand: COD ranged between 30-2217 mg/l during July to august 2013 and highest for dyeing effluent",
+       "locator": "page 64, Discussion"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-02"
   }
  ]
 }

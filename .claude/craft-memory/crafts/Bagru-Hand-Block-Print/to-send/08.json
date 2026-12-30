@@ -2,378 +2,89 @@
  "facts": [
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In the traditional printing, animals are not printed on fabric meant for costumes.",
+   "sources": [
+    {
+     "url": "https://www.globalinch.org/craft/hand-block-printing-of-bagru-rajasthan/",
+     "title": "Hand Block Printing of Bagru, Rajasthan (Global InCH)",
+     "quotes": [
+      {
+       "text": "A remarkable feature of the traditional printing is that animals are not printed on fabric meant for costumes.",
+       "locator": "opening"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
    "fields": [
     "GEOGRAPHY"
    ],
-   "statement": "In Kaladera, which shares Bagru's registered name, the printers of Chaubundi count about eighty Chhipa families, of whom only about forty people still do work linked to block printing.",
+   "statement": "The ground of a Bagru print is very often dyed in indigo blue, green and black, while traditional Sanganeri prints are always on a white or pastel background.",
    "sources": [
     {
-     "url": "https://globalinch.org/article/interview-with-kalawati-devi-damodar-nama-krishan-kumar-dosaya-and-praveen-dosaya-of-chaubundi-kaladera-rajasthan/",
-     "title": "Interview with Kalawati Devi, Damodar Nama, Krishan Kumar Dosaya and Praveen Dosaya of Chaubundi, Kaladera Rajasthan (Global InCH, 2021)",
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
      "quotes": [
       {
-       "text": "There are about eighty families from our Chhipa [textile printers] community in this village. Of these, only about forty individuals [not families] do an activity connected with block printing.",
-       "locator": "interview, preview"
+       "text": "BAGRU PRINT Bagru is famous for it’s alizarine red and iron black. Very often the ground is dyed in Indigo blue, green and black.",
+       "locator": "Section 5, Bagru Print"
       },
       {
-       "text": "We are from village Kaladera in Rajasthan",
-       "locator": "interview, preview"
-      }
-     ]
-    },
-    {
-     "url": "https://www.studiobagru.com/cultural-ip",
-     "title": "Who owns a pattern? (Studio Bagru)",
-     "quotes": [
-      {
-       "text": "The registration names the area where it is made: Bagru, Kaladera, Jahota and Jairampura.",
-       "locator": "What the law protects today"
+       "text": "Traditional Sanganeri prints are always on a white or pastel colour background",
+       "locator": "Section 5, Sanganeri Print"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g58-08"
+   "idempotency_key": "bgr-a-g01-07"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "A 60-year-old woman in Bagru told the researcher Chaitanya Khandelwal that she used to print 4 to 5 saris a day at Rs 100 each; after costs the family kept about Rs 15 a sari.",
-   "sources": [
-    {
-     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
-     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
-     "quotes": [
-      {
-       "text": "A 60-year-old woman in Bagru said while working on a traditional sitting table (patta) that she used to print 4-5 sarees daily at Rs 100 per saree. After material costs, the family clears approximately Rs 15 per saree",
-       "locator": "section 3.1, p. 6"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g59-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "Women in Sanganer and Bagru are gathered in dabu printing, the hardest and worst paid part, and shut out of screen printing, finds a 2026 paper based on 47 women artisans there.",
-   "sources": [
-    {
-     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
-     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
-     "quotes": [
-      {
-       "text": "women being concentrated in dabu printing (most labour-intensive, lowest-paid); excluded from screen printing entirely",
-       "locator": "section 3.3, p. 8"
-      },
-      {
-       "text": "ethnographic fieldwork (2019-2022) with 47 women artisans in Sanganer and Bagru",
-       "locator": "abstract"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g59-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "A 60-year-old woman who had printed dabu saris for 40 years, met during a study in Sanganer and Bagru, laughed when asked if she works: no, she said, I just help, madad karti hun.",
-   "sources": [
-    {
-     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
-     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
-     "quotes": [
-      {
-       "text": "When I asked a 60-year-old woman if she works, she laughed: \"Work? No, I just help (madad karti hun).\" She has printed dabu sarees for 40 years",
-       "locator": "section 3.3"
-      },
-      {
-       "text": "ethnographic research conducted between 2019 and 2022 in Sanganer and Bagru",
-       "locator": "method"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g59-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "In a dabu unit seen in a study of Sanganer and Bagru, a skilled woman earned Rs 150 to 180 a day at most, at Rs 1.5 a metre, while men got Rs 30 to 40 a sari for like work.",
-   "sources": [
-    {
-     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
-     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
-     "quotes": [
-      {
-       "text": "skilled \"first round\" workers (placing initial blocks requiring precision) earn Rs 1.5 per meter. A skilled woman printing 10-12 cloth lengths daily earns Rs 150-180 maximum. Comparing this to men's earning Rs 30-40 per saree for comparable work shows wage pay gap.",
-       "locator": "section 3.3"
-      },
-      {
-       "text": "ethnographic research conducted between 2019 and 2022 in Sanganer and Bagru",
-       "locator": "method"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g59-06"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "Women are a major part of the workforce in Bagru's crafts mainly because the work can be done at or near home, YourStory wrote in 2018, yet earning does not give them a say in the family.",
-   "sources": [
-    {
-     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
-     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
-     "quotes": [
-      {
-       "text": "And a major part of the workforce is made up of women. This is mainly due to the fact that they don’t have to leave their homes, or go too far from it, to create the art.",
-       "locator": "article"
-      },
-      {
-       "text": "their contribution to the household income does not automatically give them a say in important family decisions",
-       "locator": "article"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g59-07"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "Sawatri Chhipa of Bagru made Rs 20 for each piece printed in 2018, and each piece took an hour.",
-   "sources": [
-    {
-     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
-     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
-     "quotes": [
-      {
-       "text": "This season, Sawatri has been making Rs 20 per piece, each of which takes an hour to print",
-       "locator": "article"
-      },
-      {
-       "text": "In the town of Bagru, block-printing sets the tone for livelihood",
-       "locator": "headline"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g59-08"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "DESIGN",
    "fields": [],
-   "statement": "The printers of Chaubundi in Kaladera, one of the places that share Bagru's registered name, say that Chhipa women and men have always worked side by side at printing and finishing the cloth.",
+   "statement": "Bagru prints incorporate geometric shapes such as chaupad, or checks, and jaali, a gridded trellis pattern that may have been adapted from Islamic architecture.",
    "sources": [
     {
-     "url": "https://globalinch.org/article/interview-with-kalawati-devi-damodar-nama-krishan-kumar-dosaya-and-praveen-dosaya-of-chaubundi-kaladera-rajasthan/",
-     "title": "Interview with Kalawati Devi, Damodar Nama, Krishan Kumar Dosaya and Praveen Dosaya of Chaubundi, Kaladera Rajasthan (Global InCH, 2021)",
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
      "quotes": [
       {
-       "text": "Chippa women and men have always matched shoulders and have worked together on printing and processing the fabric",
-       "locator": "interview, preview"
-      },
-      {
-       "text": "We are from village Kaladera in Rajasthan",
-       "locator": "interview, preview"
-      }
-     ]
-    },
-    {
-     "url": "https://www.studiobagru.com/cultural-ip",
-     "title": "Who owns a pattern? (Studio Bagru)",
-     "quotes": [
-      {
-       "text": "The registration names the area where it is made: Bagru, Kaladera, Jahota and Jairampura.",
-       "locator": "What the law protects today"
+       "text": "Bagru prints use these natural designs, but also incorporate geometric shapes — such as leher (waves), chaupad (checks), and kangura (triangles), and jaali — a gridded trellis pattern which may have been adapted from Islamic architecture.",
+       "locator": "profile"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g59-09"
+   "idempotency_key": "bgr-c-g68-02"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "DESIGN",
    "fields": [
-    "HEALTH"
+    "PROCESS"
    ],
-   "statement": "One woman of a washing family in Bagru spent six hours a day shin-deep in a concrete tub, beating cloth, when Adventure.com visited in 2018.",
+   "statement": "The abundance of empty spaces in modern patterns tends to reveal unintentional dye drips, which often go unnoticed in busier, traditional designs.",
    "sources": [
     {
-     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
-     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
      "quotes": [
       {
-       "text": "his daughter-in-law, shin-deep in a concrete tub of water, is beating the life out of a piece of fabric",
-       "locator": "article"
-      },
-      {
-       "text": "She spends six hours a day immersed this way.",
-       "locator": "article"
-      },
-      {
-       "text": "Babu Lal Dhobi, a Bagru washer",
-       "locator": "caption"
+       "text": "Adapting these motifs to contemporary fashion requires added precision: The abundance of empty spaces in modern patterns tends to reveal the unintentional dye drips which often go unnoticed in busier, traditional designs.",
+       "locator": "profile"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g59-10"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "HISTORY"
-   ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, says in a recording that printing is the family's own work and that it began for the speaker at 17 or 18.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "ये वैसे तो खानदानी काम है और मैं पिछले जब मैं 17-18 साल का था ना, जब से मैं यह काम कर रहा हूँ।",
-       "locator": "0:15–0:25"
-      },
-      {
-       "text": "मैं बागरु से हूँ। बागरु, जयपुर। और मेरा Hand block bagru print का काम है।",
-       "locator": "0:07–0:12"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g65-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "HISTORY"
-   ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, repeats what the elders of the family say: that this work has gone on for about 150 to 200 years, since the time of the kings.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "हमारे पापा वगैरह यह बताते हैं यह करीब 150-200 सालों से चल रहा है। राजा महाराजाओं के time से चल रहा है यह।",
-       "locator": "0:27–0:33"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g65-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [],
-   "statement": "Sanjay Chhipa, a printer from Bagru, says nobody in the community goes anywhere to learn: the skill comes from watching the older printers, again and again.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "हम कहीं सीखने नहीं जाते हैं। हम तो उनको देखते, देखते, देखते ही सीख जाता है।",
-       "locator": "0:41–1:13"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g65-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, says factories that screen print sell cheaper, so that hand printers cannot match them and have to fight for the market.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "यह जो बड़ी-बड़ी फैक्ट्रियां लग गई ना कपड़े line में, screen में, इनसे हम टक्कर नहीं ले पा रहे हैं। इनका माल सस्ता पड़ता है, हमारा महंगा पड़ता है तो market fight करना पड़ता है",
-       "locator": "9:06–9:19"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g65-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, says block printers work for themselves and under nobody, but do not get a margin that fits the work.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "किसी के under काम नहीं कर रहे हैं।",
-       "locator": "8:54–9:05"
-      },
-      {
-       "text": "जो हम block printing करते हैं, उस हिसाब से हम लोगों को margin नहीं मिलता।",
-       "locator": "8:54–9:05"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g65-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, reckons that customers who know block printing and will pay for it are not even 5% in all India.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "मैं block, block में समझता हूँ तो वो तो हमको पैसा दे के जाता है। वो हमसे ही लेंगे। ऐसे customer 5% भी नहीं है पूरे India में।",
-       "locator": "9:33–9:50"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g65-06"
+   "idempotency_key": "bgr-c-g68-10"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
@@ -381,116 +92,108 @@
    "fields": [
     "SOCIETY"
    ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, watches Facebook and Insta to see which cloth and which design is in demand, and plans the workshop's production by it.",
+   "statement": "The patterns of Bagru traditionally denoted marital status and caste: gardeners wore cloth patterned with flowers, middle-aged women wore marigold patterns, and widows could not wear a dagger pattern.",
    "sources": [
     {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
      "quotes": [
       {
-       "text": "वो Facebook भी है, Insta भी है। उसमें हम लोग देख लेते हैं भाई क्या trend चल रहा है, कौन सा कपड़ा चल रहा है, कौन सी design चल रही है तो उसी के हिसाब से हम लोग भी हमारा production बनाते हैं।",
-       "locator": "7:42–7:59"
+       "text": "The patterns of Bagru also traditionally denoted marital status and caste; gardeners wore cloth patterned with flowers, widows could not wear a dagger pattern and middle-aged women wore marigold patterns.",
+       "locator": "section Tricks of the trade"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g65-07"
+   "idempotency_key": "bgr-c-g68-06"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "POLICY",
+   "field": "DESIGN",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The very traditional motifs, done with very small blocks, took long to produce, and hence had limited supply and tended to be very expensive, yet demand remained very high, said Rachel of Anokhee.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "“The very traditional motifs done with very small blocks take long to produce and hence have limited supply and tend to be very expensive. Yet demand remains very high,” says Rachel.",
+       "locator": "section Tricks of the trade"
+      },
+      {
+       "text": "“The work is spread across various printing villages/towns although our relationship with Bagru is the longest standing,” says Rachel Bracken- Singh, creative director, Anokhee.",
+       "locator": "section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "The colour palette of deep red, indigo-blue, green, iron-black and marigold yellow has remained the same, even though chemical dyes have largely replaced the natural dyes of the past.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "the color palette of deep red, indigo-blue, green, iron-black and marigold yellow remains the same even though chemical dyes have largely replaced the natural dyes of the past.",
+       "locator": "section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
    "fields": [
     "SOCIETY"
    ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, wants government projects to come straight to master artisans, saying that the NGOs in between keep most of the money.",
+   "statement": "The colours and motifs printed on the textile indicated marital status and distinguished the ethnic identity of the wearer.",
    "sources": [
     {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
      "quotes": [
       {
-       "text": "Master Artisan के पास direct आना चाहिए।",
-       "locator": "6:31–7:10"
-      },
-      {
-       "text": "अब ज्यादा से ज्यादा पैसा क्या है ये NGO वाले खा जाते हैं।",
-       "locator": "6:31–7:10"
+       "text": "The social significance of the printed textile, the colors and motifs printed indicated marital status and distinguished the ethnic identity of the wearer.",
+       "locator": "section on Bagru"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g65-08"
+   "idempotency_key": "bgr-a-g60-04"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "POLICY",
+   "field": "DESIGN",
    "fields": [
     "SOCIETY"
    ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, asks that India's crafts, block printing and dyeing among them, be a part of school education, so that children read of them from the start.",
+   "statement": "Traditional uses of the Bagru cottons were swirling long skirts for women, veil cloths, men's shoulder cloths, jajam and bichauni floor coverings and quilt fabrics.",
    "sources": [
     {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "url": "https://artsandculture.google.com/asset/bagru-motifs/2AHBzm2B5ua7Ww",
+     "title": "Bagru Motifs, Craft Revival Trust, Google Arts & Culture",
      "quotes": [
       {
-       "text": "जितनी भी जो कला है अपनी उनका एक education level पे एक part होना चाहिए। जो बच्चे क्या शुरू से वो चीज अगर पढ़ेंगे",
-       "locator": "10:44–11:58"
-      },
-      {
-       "text": "जो printing है, block printing है, dyeing का है।",
-       "locator": "10:44–11:58"
+       "text": "Traditional uses of the Bagru cottons was for ghagaras - the swirling long skirts for women, dupatta veil cloth, angocha - the male shoulder cloth, jajams and bichauni floor coverings and rezai quilt fabrics.",
+       "locator": "Description"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g65-09"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "Sanjay Chhipa, a printer from Bagru, says a willing learner picks up the work in about a month, and in two months at most.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "देखो अगर अच्छा mindset हो तो महीने भर में आदमी काम सीख जाता है।",
-       "locator": "3:38–3:43"
-      },
-      {
-       "text": "ज्यादा से ज्यादा दो महीने लग सकते हैं। फिर क्या है interest भी होना चाहिए सीखने वाले की।",
-       "locator": "3:52–4:00"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g71-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "What takes a beginner time, says Sanjay Chhipa of Bagru, is the pad for the block: which layers of cloth suit a fine block and which a bold one.",
-   "sources": [
-    {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
-     "quotes": [
-      {
-       "text": "बारीक block है, मोटा block है तो उसकी knowledge होना। बारीक block के लिए कौन सी परत लगेगी? मोटे block के लिए कौन सी लगेगी? तो वो knowledge के लिए time लगता है।",
-       "locator": "4:24–4:54"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g71-02"
+   "idempotency_key": "bgr-b-g47-04"
   }
  ]
 }

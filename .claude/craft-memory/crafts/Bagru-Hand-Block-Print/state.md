@@ -6,7 +6,7 @@
 
 New facts enter only through KalaVigyan's own server (`propose_facts`). The laptop's session has no signed-in connection to it: `get_page` answers without one, but `read_source`, `search_sources` and `propose_facts` answer 401. So the lanes' facts are written here as batches in the exact form `propose_facts` takes (`proposals-a.json`, `proposals-b.json`, `proposals-c.json`), each quote checked by script against the text fetched from its source. **A drafted fact is not a published one**: KalaVigyan's gates have not seen them. A gap closes only when its fact publishes.
 
-**Next, by a session with the kalavigyan tools signed in:** follow `sending-order.md`: 371 facts in 19 numbered files under `to-send/`. Then the settle pass, then `stitch.mjs --fetch`.
+**Next, by a session with the kalavigyan tools signed in:** follow `sending-order.md`: 356 mended facts in 19 files under `to-send/`. Then the settle pass, then `stitch.mjs --fetch`.
 
 ## Counts
 
@@ -113,7 +113,7 @@ Chapter by chapter, against the nearest chapter of each page (cited sentences / 
 
 The page newly cites 38 facts and 12 works. Some of the cited sentences are one word long (the colours of fig-dye-plants, the tiles of fig-wet-steps), so the sentence count flatters the page a little. Market has a new figure as well (fig-pressed-lifted). Year, place, what-if and differ were compared and left as they are: the published facts still unused were read through, and those that touch them repeat what is told or speak of other towns. They wait for the facts in `sending-order.md`.
 
-Pictures went from 10 to 18. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the 371 facts waiting to be sent are for (`sending-order.md`).
+Pictures went from 10 to 18. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the facts waiting to be sent are for (`sending-order.md`).
 
 **Facts told more than once** (54 before, 52 now by the runner's count). All were gone through. Repeats with nothing new were cut or turned into links (fig-read-back, fig-wet-steps, fig-reach, fig-hands-off, fig-three-orders, fig-dye-change, fig-same-science, fig-copper-pot). Of the 52, 22 are a fact in one home and otherwise only in the opening, the answer, what-if, the rules of the working cloth or fig-wrong-colours, which retell on purpose. The other 30 stand in two or more chapters, each for its own question (how long, how wet, how dry, by whom). New figures made some of these.
 

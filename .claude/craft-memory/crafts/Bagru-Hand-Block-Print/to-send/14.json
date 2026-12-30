@@ -2,546 +2,129 @@
  "facts": [
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [],
-   "statement": "The Titanwala Museum shows the block printing of the Namdev followers of Bagru's Chippa community, in the words of its page.",
+   "field": "MATERIALS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "In the mud paste of the artisans at SA Fab, beedhan, or wheat chaff, acts as a fibrous structural reinforcement and prevents the dried clay from fracturing or flaking off when the fabric is manipulated in the dye vats.",
    "sources": [
     {
-     "url": "https://shop.museumsofindia.org/node/670",
-     "title": "Titanwala Museum (Museums of India)",
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
      "quotes": [
       {
-       "text": "the Titanwala Museum showcases the wooden hand block printing tradition of the Namdev followers of the Chippa community of Bagru",
-       "locator": "history of the museum"
+       "text": "The artisans at SA Fab formulate the paste using the following core components",
+       "locator": "section 2"
+      },
+      {
+       "text": "Beedhan (Wheat Chaff): Acts as a fibrous structural reinforcement. The chaff prevents the dried clay from fracturing or flaking off when the fabric is subsequently manipulated in the dye vats.",
+       "locator": "section 2"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g69-03"
+   "idempotency_key": "bgr-a-g15-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "MATERIALS",
    "fields": [
-    "PROCESS"
+    "GEOLOGY"
    ],
-   "statement": "Rajasthan Patrika writes the craft's name in Hindi as बगरू हाथ ठप्पा छपाई, with दस्तकार for its makers.",
+   "statement": "The black clay in the paste of the artisans at SA Fab is sourced locally from the banks of the Sanjaria river and acts as the primary physical barrier against dye penetration.",
    "sources": [
     {
-     "url": "https://www.patrika.com/bagru-1/bagru-print-again-emerged-at-the-national-level-4597452",
-     "title": "ऐसे मिल सकता है बगरू के दस्तकारों को रोजगार (राजस्थान पत्रिका, 2019)",
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
      "quotes": [
       {
-       "text": "बगरू कस्बे में हुई बगरू हाथ ठप्पा छपाई दस्तकारों की बैठक",
-       "locator": "first paragraph"
+       "text": "The artisans at SA Fab formulate the paste using the following core components:  Kali Mitti (Black Clay): Sourced locally from the banks of the Sanjaria River, this clay acts as the primary physical barrier against dye penetration.",
+       "locator": "section 2"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g69-04"
+   "idempotency_key": "bgr-a-g12-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "MATERIALS",
    "fields": [
-    "PROCESS"
+    "CHEMISTRY"
    ],
-   "statement": "In the printer Sanjay Chhipa's own speech a workshop at Bagru is a कारखाना and the pad for the block is a तई.",
+   "statement": "In the mud paste of the artisans at SA Fab, chuna, or lime, serves as an alkaline binding agent, ensuring that the clay adheres strongly to the cotton fabric.",
    "sources": [
     {
-     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
-     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
      "quotes": [
       {
-       "text": "उसको क्या training देते हैं हम लोग कारखाने के अंदर",
-       "locator": "1:16–1:30"
+       "text": "The artisans at SA Fab formulate the paste using the following core components",
+       "locator": "section 2"
       },
       {
-       "text": "जैसे block के लिए तई बनाना, तई कैसी बनेगी? उसमें कपड़े की layer लगती है।",
-       "locator": "4:24–4:54"
+       "text": "Chuna (Calcium Hydroxide / Lime): Serves as an alkaline binding agent, ensuring the clay adheres strongly to the cellulose fibers of the cotton fabric.",
+       "locator": "section 2"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g69-05"
+   "idempotency_key": "bgr-a-g13-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "MATERIALS",
    "fields": [
-    "PROCESS"
+    "PHYSICS"
    ],
-   "statement": "Each trade behind a Bagru cloth has its word: chhipa for the printer, rangrez for the dyer and dhobi for the washer, writes Adventure.com, and each family keeps to one of them; the block carver is a kharadi.",
+   "statement": "In the mud paste of the artisans at SA Fab, gond, a natural resin from acacia trees, provides the necessary viscosity and adhesion, allowing the paste to be transferred crisply from wooden blocks.",
    "sources": [
     {
-     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
-     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
      "quotes": [
       {
-       "text": "The cogs of the community are still chhipas (printers), rangrez (dyers) and dhobi (washers), and each family performs just one function in the manufacturing process.",
-       "locator": "article"
-      }
-     ]
-    },
-    {
-     "url": "https://www.studiobagru.com/bagru",
-     "title": "Bagru and its printers (Studio Bagru)",
-     "quotes": [
+       "text": "The artisans at SA Fab formulate the paste using the following core components",
+       "locator": "section 2"
+      },
       {
-       "text": "Six or eight kharadi did the carving. Now one carver usually does it all.",
-       "locator": "The carvers came after the flood"
+       "text": "Gond (Arabic Gum): A natural resin extracted from Acacia trees, providing the necessary viscosity and adhesion to the paste, allowing it to be transferred crisply from wooden blocks.",
+       "locator": "section 2"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g69-06"
+   "idempotency_key": "bgr-a-g14-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
+   "field": "PROCESS",
    "fields": [
-    "PROCESS"
+    "CHEMISTRY"
    ],
-   "statement": "Studio Bagru gives the Bagru words for the steps: chhapai is the printing, dhulai the washing and silai the finishing, while the block is a thappa.",
+   "statement": "In the workflow at the SA Fab facilities, the fabric is repeatedly submerged in deep, cold vats of natural indigo, and the areas protected by the dabu paste resist the blue dye.",
    "sources": [
     {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
      "quotes": [
       {
-       "text": "Printing Known in Bagru as chhapai",
-       "locator": "How the cloth is printed"
+       "text": "The operational workflow observed at the SA Fab facilities adheres strictly to historical protocols",
+       "locator": "section 3, step 4"
       },
       {
-       "text": "Washing and the Fields of Colour Known in Bagru as dhulai",
-       "locator": "How the cloth is printed"
-      },
-      {
-       "text": "Finishing Known in Bagru as silai",
-       "locator": "How the cloth is printed"
-      },
-      {
-       "text": "The block Known in Bagru as thappa",
-       "locator": "How the cloth is printed"
+       "text": "The fabric is repeatedly submerged in deep, cold vats of natural Indigo (Indigofera tinctoria). The areas protected by the Dabu paste resist the blue dye.",
+       "locator": "section 3, step 4"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g69-07"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "Hendley's handbook of the Jeypore Courts ranked the dyed and stamped cotton cloths of Sanganir and Bagroo as the most interesting and most typical of Jaipur's textiles.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
-     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
-     "quotes": [
-      {
-       "text": "The most interesting, and most characteristic amongst",
-       "locator": "Chapter XII, Textiles, page 49"
-      },
-      {
-       "text": "textiles, are the Sanganir and Bagroo Chintzes or dyed and",
-       "locator": "Chapter XII, Textiles, page 49"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "Hendley's handbook of the Jeypore Courts says that Europeans were asking for more and more of the cloths of Sanganir and Bagroo, for decoration as well as for wear.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
-     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
-     "quotes": [
-      {
-       "text": "The Sanganir and Bagroo cloths, which are very like them, are admirably adapted for decorative purposes as well as for personal wear, and the demand for them amongst Europeans is increasing.",
-       "locator": "Chapter XII, Textiles, page 51"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "PROCESS",
-    "ECOLOGY"
-   ],
-   "statement": "Hendley says the peculiar, admired hue of the chintz of Sanganir and Bagroo came from washing it again and again in the river.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
-     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
-     "quotes": [
-      {
-       "text": "The peculiar hue of the cloth, the well known and admired",
-       "locator": "Chapter XII, Textiles, page 49"
-      },
-      {
-       "text": "is produced by repeated washings of the fabric in this",
-       "locator": "Chapter XII, Textiles, page 49"
-      },
-      {
-       "text": "textiles, are the Sanganir and Bagroo Chintzes or dyed and",
-       "locator": "Chapter XII, Textiles, page 49"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "Hendley's handbook of the Jeypore Courts says that Namdeo, the patron of the printers' craft, was worshipped at Sanganir and Bagroo.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
-     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
-     "quotes": [
-      {
-       "text": "where Namdeo, the patron of the craft, was first taught it by revelation. He is now worshipped at Sanganir and Bagroo.",
-       "locator": "Chapter XII, Textiles, page 49"
-      },
-      {
-       "text": "All the printers are Hindus ; they are very superstitious",
-       "locator": "Chapter XII, Textiles, page 49"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS",
-    "MATERIALS"
-   ],
-   "statement": "English calico, says Hendley's handbook of the Jeypore Courts, had for many years almost driven local cloth out of the market for the printers of Sanganir and Bagroo.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
-     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
-     "quotes": [
-      {
-       "text": "English Calicoes have for many years past almost driven the local material out of the market.",
-       "locator": "Chapter XII, Textiles, page 49"
-      },
-      {
-       "text": "textiles, are the Sanganir and Bagroo Chintzes or dyed and",
-       "locator": "Chapter XII, Textiles, page 49"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "The 1903 census report of Jaipur State put the cotton prints of Sanganer and Bagru first in its list of the state's chief art industries.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
-     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
-     "quotes": [
-      {
-       "text": "The chief art industries of Jaipur are — 1. Cotton prints of Sanganer and Bagru.",
-       "locator": "Page 27, on occupations"
-      },
-      {
-       "text": "NEWUL KISHORE STEAM PRINTING PRESS. 1903",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-06"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "The Jaipur State census report of 1903 says the prints of Sanganer and Bagru no longer sold well, because cheap imitations filled the bazaar.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
-     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
-     "quotes": [
-      {
-       "text": "presence of cheap imitations in the Bazar, a circumstance extremely prejudicial to the interests of Sanganer and Bagru prints.",
-       "locator": "Page 27, on occupations"
-      },
-      {
-       "text": "do not now, as is too well-known to require mention, sell well owing to the presence of cheap imitations in the Bazar",
-       "locator": "Page 27, on occupations"
-      },
-      {
-       "text": "NEWUL KISHORE STEAM PRINTING PRESS. 1903",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-07"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "The Chhipas, the caste of the printers, numbered 11,553 in Jaipur State in 1901, down from 13,853 in 1891.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
-     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
-     "quotes": [
-      {
-       "text": "Chhipa ... ... 11,553 13,853 ... 2,300",
-       "locator": "Abstract from Table XIII, castes above ten thousand, columns 1901, 1891, increase, decrease"
-      },
-      {
-       "text": "The Chhipas w'ere and are printers of Chintz which are used",
-       "locator": "Page 297, answers on traditional occupation"
-      },
-      {
-       "text": "above ten thousand : — Castes. 1901 1891 Increase. Decrease.",
-       "locator": "Abstract from Table XIII, column heads"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-09"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "The Chhipas of Jaipur State, who printed chintz, said they descended from Namdeva, according to the state's census report of 1903.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
-     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
-     "quotes": [
-      {
-       "text": "The Chhipas here say that they are descended from Namdeva",
-       "locator": "Page 291, answers on origin"
-      },
-      {
-       "text": "printers of Chintz which are used both for male and female attire",
-       "locator": "Page 297, answers on traditional occupation"
-      },
-      {
-       "text": "NEWUL KISHORE STEAM PRINTING PRESS. 1903",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-10"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS",
-    "GEOGRAPHY"
-   ],
-   "statement": "The Jaipur Album of 1935 names Bagru among the centres of block-stamped cloth, with Jaipur City, Jobner, Shahpura and Sawai Madhopur.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.66091/2015.66091.The-Jaipur-Album-Or-All-About-Jaipur_djvu.txt",
-     "title": "The Jaipur Album, or All About Jaipur, 1935",
-     "quotes": [
-      {
-       "text": "The other centres of this industry are Jaipur City, Bagru, Jobner, Shahpura and Sawai Madhopur.",
-       "locator": "Section on industries, dyeing and stamping of cloth"
-      },
-      {
-       "text": "JAIPUR MAY 1935 Proprietor Rajasthan Directories Publishing House",
-       "locator": "Publisher's note"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-11"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "An article of 1954 by Satya Prakash says that Bagru's block-printed cloth was sold only in Jaipur, generally on Saturday, the market day.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
-     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
-     "licence": "Marked public domain (CC0) on archive.org",
-     "quotes": [
-      {
-       "text": "for Bagru dye-stamp work is entirely Jaipur. It is generally sold on the market day i.e., on Saturday.",
-       "locator": "Page 35"
-      },
-      {
-       "text": "1954 Editor: Dr. MOTI CHANDRA, M.A., Ph.D.",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-12"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "PROCESS",
-    "ECOLOGY"
-   ],
-   "statement": "A museum journal article of 1954 says that printed pieces were soaked for nearly two weeks, washed in the river at Sanganer or Bagru, and gained a rosy tint.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
-     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
-     "licence": "Marked public domain (CC0) on archive.org",
-     "quotes": [
-      {
-       "text": "these are sent to Sanganer or Bagroo for being washed in the river after being soaked for nearly two weeks. In this period they receive a peculiar rosy tint which is very lovely to behold.",
-       "locator": "Page 34"
-      },
-      {
-       "text": "1954 Editor: Dr. MOTI CHANDRA, M.A., Ph.D.",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-13"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "CHEMISTRY",
-    "ECONOMICS"
-   ],
-   "statement": "Satya Prakash's article of 1954 says Bagru's chintz was made much as Sanganer's was, but its colours did not last, so it did not fetch a good price.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
-     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
-     "licence": "Marked public domain (CC0) on archive.org",
-     "quotes": [
-      {
-       "text": "The Begru chintz pieces are prepared in a similar manner but the colours are not lasting and this is why these do not command good price.",
-       "locator": "Page 34"
-      },
-      {
-       "text": "They are printed at Sanganer, Bagru, Jobner, Shahpura, Hindoun",
-       "locator": "Page 33"
-      },
-      {
-       "text": "1954 Editor: Dr. MOTI CHANDRA, M.A., Ph.D.",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-14"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "ECOLOGY",
-    "ECONOMICS"
-   ],
-   "statement": "A museum journal article of 1954 calls the printing of Sanganer and Bagru in decline, and blames rivalry, imitation goods and scarce water.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
-     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
-     "licence": "Marked public domain (CC0) on archive.org",
-     "quotes": [
-      {
-       "text": "But these industries are now on decline, for competition, rivalry and disputes etc., have affected the industry considerably",
-       "locator": "Page 35"
-      },
-      {
-       "text": "owing to the Scarcity of water and owing to the growing competition with imitation goods",
-       "locator": "Page 35"
-      },
-      {
-       "text": "for Bagru dye-stamp work is entirely Jaipur.",
-       "locator": "Page 35"
-      },
-      {
-       "text": "1954 Editor: Dr. MOTI CHANDRA, M.A., Ph.D.",
-       "locator": "Title page"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-15"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "ECONOMICS",
-   "fields": [
-    "HISTORY",
-    "SOCIETY"
-   ],
-   "statement": "The Jaipur district gazetteer, citing a survey of 1973, counts about 80 families and 500 craftsmen printing cloth at Bagru, worth more than Rs. 30 lakhs a year.",
-   "sources": [
-    {
-     "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
-     "title": "Rajasthan District Gazetteers: Jaipur, Savitri Gupta, Directorate of District Gazetteers, Government of Rajasthan",
-     "quotes": [
-      {
-       "text": "There are about 80 families with 500 craftsmen engaged in this work and doing printing work to the tune of more than Rs. 30 lakhs annually.",
-       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
-      },
-      {
-       "text": "Another centre in the district is Bagru where this craft has developed considerably.",
-       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
-      },
-      {
-       "text": "Mineral Development Corporation, Jaipur, 1973, pp. 72-77.",
-       "locator": "Page 221, note 1, on the survey it cites"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g43-16"
+   "idempotency_key": "bgr-a-g19-01"
   }
  ]
 }

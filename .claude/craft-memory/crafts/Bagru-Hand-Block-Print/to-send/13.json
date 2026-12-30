@@ -2,134 +2,19 @@
  "facts": [
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "Studio Bagru says many Bagru workshops now keep two indigo vats, a synthetic one for sameness and a natural one for character.",
-   "sources": [
-    {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "The buyer's guide, Studio Bagru",
-     "quotes": [
-      {
-       "text": "Many workshops now keep a synthetic vat for consistency and a natural one for character.",
-       "locator": "How a cloth is made, indigo"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g20-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "Singh gives a dabu cloth about 20 minutes in the indigo tub, and then a second drying in the sun.",
-   "sources": [
-    {
-     "url": "https://www.ijsr.net/archive/v14i2/SR25207204004.pdf",
-     "title": "Dabu: A Comprehensive Study of Mud Resist Print's Evolution in Traditional to Contemporary, Anjali Singh, International Journal of Science and Research 14(2), 2025",
-     "licence": "CC BY 4.0",
-     "doi": "10.21275/sr25207204004",
-     "quotes": [
-      {
-       "text": "dip in indigo dyes tubs for 20 minutes hold to absorbed dyes by cloths.",
-       "locator": "Page 657, Dabu process"
-      },
-      {
-       "text": "fabric will be kept in sun light to dry the indigo solution.",
-       "locator": "Page 657, Dabu process"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g20-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PHYSICS",
-   "fields": [
-    "DESIGN"
-   ],
-   "statement": "Studio Bagru says each dip in the indigo deepens the blue, so a buyer should name a blue by its number of dips.",
-   "sources": [
-    {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "The buyer's guide, Studio Bagru",
-     "quotes": [
-      {
-       "text": "Each dip deepens the shade, so specify a blue by the number of dips.",
-       "locator": "How a cloth is made, indigo"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g21-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "DESIGN",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "SA Fab describes double dabu at Bagru as mud, a pale dye, mud again, then a darker dye, which leaves white, sky blue and midnight navy on one cloth.",
-   "sources": [
-    {
-     "url": "https://handblockprintsbagru.com/dabu-printing/",
-     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
-     "quotes": [
-      {
-       "text": "applies a second pass of Dabu mud over sections of the pale-dyed background to lock in the intermediate color.",
-       "locator": "Double dabu"
-      },
-      {
-       "text": "three or four distinct tonal layers: pure white, soft sky blue, and deep midnight navy.",
-       "locator": "Double dabu"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g21-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "For one of Bagru's greens, Raj and Choudhuri describe indigo-dyed cloth rinsed in a pomegranate peel solution that was boiled, cooled and made a day before.",
-   "sources": [
-    {
-     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
-     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
-     "quotes": [
-      {
-       "text": "It is then rinsed in a pre-boiled and cooled solution of pomegranate peel and water that is prepared a day before.",
-       "locator": "Book page 27"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g23-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
    "field": "CHEMISTRY",
    "fields": [
     "PROCESS"
    ],
-   "statement": "In that green, Raj and Choudhuri say the alum rinse does two things on Bagru's cloth: it fixes the colour and it takes off the dabu.",
+   "statement": "After a rinse in a solution of pomegranate peel, the cloth is washed again and then rinsed in a solution of alum and water to fix the colour and also to remove the dabu paste.",
    "sources": [
     {
      "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
      "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
      "quotes": [
       {
-       "text": "It is washed again and then rinsed in a solution of alum and water to fix the colour and also for removing dabu paste.",
-       "locator": "Book page 27"
+       "text": "It is then rinsed in a pre-boiled and cooled solution of pomegranate peel and water that is prepared a day before. It is washed again and then rinsed in a solution of alum and water to fix the colour and also for removing dabu paste. As the cloth dries the Bagru print appears.",
+       "locator": "book page 27"
       }
      ]
     }
@@ -140,323 +25,136 @@
    "craft_slug": "Bagru-Hand-Block-Print",
    "field": "CHEMISTRY",
    "fields": [
-    "MATERIALS"
+    "PHYSICS"
    ],
-   "statement": "Shilpa Kala Nidhi says that for Bagru's yellows pomegranate rind is preferred to turmeric because it stands light better, while turmeric's bright yellow tends to fade in the sun.",
+   "statement": "Of the pre-mordants studied for dyeing bleached cotton with madder, 10% harda and 10% natural potash alum applied in sequence showed the maximum surface colour strength.",
    "sources": [
     {
-     "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
-     "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
      "quotes": [
       {
-       "text": "turmeric is added for richer shades but pomegranate is preferred for its better light-fastness than turmeric.",
-       "locator": "Section on mustard"
+       "text": "10% harda and 10% natural potash alum applied in sequence, satisfies the most desirable required stoichiometric ratio for effective complexing showing maximum surface color strength (K/S value) than that obtained by using either any of the said single pre-mordants or any other double pre-mordants",
+       "locator": "page 18, section 2.2.3"
       },
       {
-       "text": "Turmeric gives a vibrant yellow shade but has a tendency to fade out under the sun.",
-       "locator": "Section on mustard"
+       "text": "showing maximum surface color strength (K/S value) than that obtained by using either any of the said single pre-mordants or any other double pre-mordants studied for dyeing bleached cotton fabric with madder/Rubia.",
+       "locator": "page 18, section 2.2.3, end of the same sentence"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-a-g23-03"
+   "idempotency_key": "bgr-a-g11-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "Accounts of Bagru's green run in both directions: Raj and Choudhuri dye blue first and yellow after, while Shilpa Kala Nidhi prints a mustard yellow first and then dips the cloth in indigo.",
-   "sources": [
-    {
-     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
-     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
-     "quotes": [
-      {
-       "text": "In the first method, the cloth is sent to the indigo vats, dipped, taken out and dried in the sun.",
-       "locator": "Book page 27"
-      }
-     ]
-    },
-    {
-     "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
-     "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
-     "quotes": [
-      {
-       "text": "the fabric is first printed in a mustard-yellow shade. Then, it is dipped into an indigo vat",
-       "locator": "Section on green"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g23-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "Bagru's yellow is put on with a loose-woven woollen cloth because that weave holds enough dye, and is spread like mopping a floor but gently, so that the dabu does not come off, says the Registry's journal.",
-   "sources": [
-    {
-     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
-     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
-     "quotes": [
-      {
-       "text": "The application of the yellow dye is like mopping the floor but is done gently so that the ‘dhabu’ does not come off.",
-       "locator": "Page 22, Yellow dyeing"
-      },
-      {
-       "text": "The idea of using loose woven fabric in the process of dyeing is to retain enough dye while applying it.",
-       "locator": "Page 22, Yellow dyeing"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-a-g23-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
+   "field": "CHEMISTRY",
    "fields": [
     "MATERIALS"
    ],
-   "statement": "The Penn Museum's old Bagru cloth is woven as a warp-faced S twill, in the 1/2 weave.",
+   "statement": "Harda alone was not found to provide sufficient colour yield and colour fastness for the natural dyes, but together with potash alum it gave an encouraging result in dyeing with madder.",
    "sources": [
     {
-     "url": "https://collections.penn.museum/collections/object/304133",
-     "title": "Textile, object number 88-16, Penn Museum collections record",
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
      "quotes": [
       {
-       "text": "The weave structure is a 1/2 warp-faced S twill.",
-       "locator": "Description"
+       "text": "harda alone containing chebulinic acid is not found to provide sufficient color yield and color fastness for these natural dyes, which however when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result",
+       "locator": "page 19, section 2.2.3"
+      },
+      {
+       "text": "when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result on the subsequent dyeing with madder",
+       "locator": "page 19, section 2.2.3, end of the same sentence"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-b-g45-01"
+   "idempotency_key": "bgr-a-g11-02"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "DESIGN",
+   "field": "CHEMISTRY",
    "fields": [
-    "HISTORY"
+    "MATERIALS"
    ],
-   "statement": "The block that printed the Penn Museum's Bagru cloth looks to be about 8 cm long and 10 cm wide.",
+   "statement": "In a study of dyeing cotton with madder, 20% harda and 20% potash alum in combination impaired the colour fastness to washing and crocking, and 10% of each, applied in sequence, was the better option.",
    "sources": [
     {
-     "url": "https://collections.penn.museum/collections/object/304133",
-     "title": "Textile, object number 88-16, Penn Museum collections record",
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
      "quotes": [
       {
-       "text": "The size of the block looks to be approximately L: 8 cm W: 10 cm.",
-       "locator": "Description"
+       "text": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+       "locator": "page 20, section 2.2.3"
+      },
+      {
+       "text": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+       "locator": "page 18, heading"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-b-g45-02"
+   "idempotency_key": "bgr-a-g11-03"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "The museum is not sure why the resist areas of its Bagru cloth look pink: red may have bled in the wash, or the cloth was dyed pink first.",
-   "sources": [
-    {
-     "url": "https://collections.penn.museum/collections/object/304133",
-     "title": "Textile, object number 88-16, Penn Museum collections record",
-     "quotes": [
-      {
-       "text": "Note that the resist areas have a pinkish hue—may be from the red colorant bleeding in the wash, or the fabric may have been dyed pink prior to the resist block being applied.",
-       "locator": "Description"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g45-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "DESIGN",
-   "fields": [
-    "HISTORY"
-   ],
-   "statement": "The Penn Museum's Bagru cloth has a purple ground covered with small, separate red flowers.",
-   "sources": [
-    {
-     "url": "https://collections.penn.museum/collections/object/304133",
-     "title": "Textile, object number 88-16, Penn Museum collections record",
-     "quotes": [
-      {
-       "text": "Purple background covered with small individual red flowers.",
-       "locator": "Description"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g45-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HISTORY",
-   "fields": [
-    "DESIGN"
-   ],
-   "statement": "The Bagru cloth in the Penn Museum is 422 cm long and 72.39 cm wide.",
-   "sources": [
-    {
-     "url": "https://collections.penn.museum/collections/object/304133",
-     "title": "Textile, object number 88-16, Penn Museum collections record",
-     "quotes": [
-      {
-       "text": "Length 422 cm Width 72.39 cm",
-       "locator": "Measurements"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-b-g45-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "Bagru's block-printed cloth wants a cold wash with a mild soap, no bleach, and drying in the shade, Studio Bagru tells buyers.",
-   "sources": [
-    {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
-     "quotes": [
-      {
-       "text": "Care Cold wash, mild detergent, no bleach, dry in shade.",
-       "locator": "What to expect from cloth made by hand"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g73-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
-   "fields": [
-    "CHEMISTRY"
-   ],
-   "statement": "Indigo on a new Bagru cloth rubs off at first on hands and on pale cloth beside it, and settles after a few washes, says Studio Bagru.",
-   "sources": [
-    {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
-     "quotes": [
-      {
-       "text": "Crocking Indigo rubs off at first, on hands and on light-coloured cloth beside it. It settles after a few washes.",
-       "locator": "What to expect from cloth made by hand"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g73-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
+   "field": "CHEMISTRY",
    "fields": [
     "PHYSICS"
    ],
-   "statement": "Buyers of Bagru cotton should allow for it to shrink by five per cent, and wash it before cutting, says Studio Bagru.",
+   "statement": "In a study of dyeing cotton with madder, surface colour strength showed a slow, small increase from 40 to 65°C, almost remained the same up to 80°C and decreased beyond 80°C.",
    "sources": [
     {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
      "quotes": [
       {
-       "text": "Shrinkage Allow for cotton to shrink by five per cent. Pre-wash yardage before cutting garments, or ask the workshop to.",
-       "locator": "What to expect from cloth made by hand"
+       "text": "the dyeing temperature (40–95°C), keeping other variables constant, the surface color strength (K/S values) is found to show a slow increase to a small extent from 40 to 65°C whereafter it almost remains same or at par up to 80°C, after which there is a further decrease beyond 80°C up to 95°C.",
+       "locator": "page 21, section 2.2.4"
+      },
+      {
+       "text": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+       "locator": "page 18, heading"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g73-03"
+   "idempotency_key": "bgr-a-g10-03"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "MATERIALS",
+   "field": "CHEMISTRY",
    "fields": [
-    "CHEMISTRY"
+    "PHYSICS"
    ],
-   "statement": "Natural dyes on Bagru's cloth fade slowly in direct sun, over years, and Studio Bagru calls this normal.",
+   "statement": "In a study of dyeing cotton with madder, the K/S value initially increased up to a dyeing time of 60 minutes and was maximum for that time.",
    "sources": [
     {
-     "url": "https://www.studiobagru.com/guide",
-     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
      "quotes": [
       {
-       "text": "Natural dyes fade slowly in direct sun, over years. This is normal.",
-       "locator": "What to expect from cloth made by hand"
+       "text": "the K/S value initially increases up to 60-min dyeing time and then starts decreasing on further increase in dyeing time from 60 to 120 min, whereas there is hardly any change of the K/S value from that obtained in 60-min dyeing time. Thus, the K/S value is maximum for 60-min dyeing time.",
+       "locator": "page 20, section 2.2.4"
+      },
+      {
+       "text": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+       "locator": "page 18, heading"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g73-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [],
-   "statement": "The Kindcraft gives two origins for the name of Bagru's Chhipa: a Gujarati word meaning to print, or two Nepal Bhasa words, chhi, to dye, and pa, to leave something in the sun.",
-   "sources": [
-    {
-     "url": "https://thekindcraft.com/bagru/",
-     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
-     "quotes": [
-      {
-       "text": "a clan whose name comes either from a Gujarati word meaning “to print” or from combining two Nepal Bhasa words: ‘chhi’ (“to dye”) and ‘pa’ (“to leave something to bask in sun”)",
-       "locator": "profile"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g69-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "SOCIETY",
-   "fields": [
-    "HISTORY"
-   ],
-   "statement": "One story told of the Chhipas of Bagru has a pair of warrior brothers hide from Parashuram in a goddess's temple; one was given needle and thread, the other a red betel leaf for colour, and so came tailors and dyers.",
-   "sources": [
-    {
-     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
-     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
-     "quotes": [
-      {
-       "text": "one pair of Kshatriya brothers hid themselves in the temple of a goddess",
-       "locator": "portrait"
-      },
-      {
-       "text": "handing one a needle and thread, and the other, the leaf of a red betel plant to make pigment with",
-       "locator": "portrait"
-      },
-      {
-       "text": "facing genocide at the hands of a vengeful lord called Parashuram",
-       "locator": "portrait"
-      },
-      {
-       "text": "The Chhipas, a caste settled in Bagru",
-       "locator": "portrait"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g69-02"
+   "idempotency_key": "bgr-a-g10-04"
   }
  ]
 }

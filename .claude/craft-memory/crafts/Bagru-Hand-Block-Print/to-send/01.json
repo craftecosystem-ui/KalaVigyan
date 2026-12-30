@@ -2,11 +2,112 @@
  "facts": [
   {
    "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
+   "field": "ECOLOGY",
    "fields": [
-    "SOCIETY"
+    "BOTANY"
    ],
-   "statement": "A 2010 survey of 80 workers in 14 units in Bagru, Sanganer and Jaipur found 38 of them block printing, 8 screen printing, 6 mixing colours and 28 in side jobs, among them thread cutting, tailoring, washing and ironing.",
+   "statement": "In a test of textile waste water on wheat, effluent with lower concentration showed higher seedling growth than the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Effluent with lower concentration showed seedling growth higher than the control.",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "In fieldwork with 47 women artisans in Sanganer and Bagru, changes in the work resulted in women being concentrated in dabu printing, the most labour-intensive and lowest-paid, and excluded from screen printing, where they are only seen in associate jobs.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "Drawing from extended ethnographic fieldwork (2019-2022) in Sanganer and Bagru involving 47 women artisans",
+       "locator": "section 3.3, p. 8"
+      },
+      {
+       "text": "Cumulative effect of these changes resulted in women being concentrated in dabu printing (most labour-intensive, lowest-paid); excluded from screen printing entirely (only seen in associate jobs in such units)",
+       "locator": "section 3.3, p. 8"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g59-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "CHEMISTRY",
+    "ECONOMICS"
+   ],
+   "statement": "The chintz pieces of Begru did not command a good price, because their colours were not lasting.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "The Begru chintz pieces are prepared in a similar manner but the colours are not lasting and this is why these do not command good price.",
+       "locator": "Page 34"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-14"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "Samples dyed with Kasim, a fermented black dye, had good to excellent colour fastness to washing, and while fastness to rubbing was very good to excellent, the dyed samples' fastness to light was poor.",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+     "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+     "doi": "10.7216/teksmuh.1557325",
+     "quotes": [
+      {
+       "text": "The color fastness of Kasim dyed samples to wash was observed to be good to excellent.",
+       "locator": "Page 40, section 3.4"
+      },
+      {
+       "text": "The color fastness to wet and dry rubbing were also found to be very good to excellent. However, the color fastness to light of the dyed samples was poor.",
+       "locator": "Page 40, section 3.4"
+      },
+      {
+       "text": "These documentations record the widespread use of Kasim, which is the fermented black dye, for making black outlines of motifs in designs by means of hand painting and printing.",
+       "locator": "Page 35, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g05-13"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "In the 14 units visited, where 80 workers were interviewed, few facilities were seen to be provided for the workers at the work-site, among them toilets, rooms for resting and eating, washing places and first aid.",
    "sources": [
     {
      "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
@@ -14,259 +115,16 @@
      "quotes": [
       {
        "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
-       "locator": "section 4.2, p. 11"
+       "locator": "p. 16"
       },
       {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "Of these, a majority (38) were engaged in block printing, while 8 were involved in screen printing. There were 6 workers who mixed colours and pigments for printing.",
-       "locator": "section 4.2, p. 11"
-      },
-      {
-       "text": "Another 28 were engaged in subsidiary occupations such as",
-       "locator": "section 4.2, p. 11"
-      },
-      {
-       "text": "thread cutting (11), tailoring, stitching, and sewing (9), washing (4), ironing (3)",
-       "locator": "section 4.2, p. 11"
+       "text": "Few facilities were observed to be provided to the workers at the work-site, including toilets, rooms for resting and eating, washing places, natural or artificial exhaust systems for fresh air circulation, adequate lighting, and first-aid facilities.",
+       "locator": "p. 16"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g53-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "The 2010 survey of units in Bagru, Sanganer and Jaipur could go only where the craft association AIACA had a presence, and spoke with 80 workers there.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "overall, 80 workers were part of the exercise",
-       "locator": "chapter 4, p. 7"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "SOCIETY"
-   ],
-   "statement": "Of the workers in the 2010 survey of Bagru, Sanganer and Jaipur, 43 had been with their unit for up to 5 years and 31 for more than 5; 6 could not say.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "43 of them had been with the units for up to 5 years, while 31 had worked for more than 5 years-6 workers could not specify the number of years worked",
-       "locator": "section 4.2, p. 12"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-03"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Only 5 of the workers tested in the 2010 survey of Bagru, Sanganer and Jaipur units had a lung function that would count as normal for an adult.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "Only 5 of the workers tested have a lung function that would be considered to be normal for an adult.",
-       "locator": "section 4.2, p. 12"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Among block printers, screen printers and colour mixers with up to 5 years in their unit, the 2010 survey of Bagru, Sanganer and Jaipur found breathing problems in 16 of 25 (64%) and chronic symptoms in 8 of 25 (32%).",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "Block printers, screen printers, and colour mixers",
-       "locator": "Table 1, p. 12"
-      },
-      {
-       "text": "64% (16/ 25) showed breathing problems when working for 5 years or less, while chronic symptoms were displayed by 32% (8/25)",
-       "locator": "section 4.2, p. 13"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Among block printers, screen printers and colour mixers with over 5 years in their unit, the 2010 survey of Bagru, Sanganer and Jaipur found asthmatic tendencies in 12 of 21 (57%) and chronic bronchitis in 8 of 21 (38%).",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "Block printers, screen printers, and colour mixers",
-       "locator": "Table 1, p. 12"
-      },
-      {
-       "text": "As they worked for longer periods (over 5 years), printers with asthmatic tendencies decreased to 57% (12/21), whereas those with chronic bronchitis increased to 38% (8/21).",
-       "locator": "section 4.2, p. 13"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-06"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Workers who did not print were short of breath too in the 2010 survey of Bagru, Sanganer and Jaipur: 9 of 18 (50%) of those there for a short time and 7 of 10 (70%) of those there for longer.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "50% (9/18) of the other workers (other than printers) have shortness of breath in the short-term growing to 70% (7/10) in the long-term",
-       "locator": "section 4.2, p. 13"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-07"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "The authors of the 2010 survey of Bagru, Sanganer and Jaipur units say all the workers breathe in vapours, gases, fibres and particles, printers or not.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "all the workers are being exposed to vapours, gases, fibres, and particles in a work atmosphere that is not conducive for pulmonary health",
-       "locator": "section 4.2, p. 13"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-08"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "ECONOMICS"
-   ],
-   "statement": "In the 2010 survey of Bagru, Sanganer and Jaipur, normal body weight for height was found in 72% of the printing group with up to 5 years in the unit and in 81% of those with more, which the authors link to regular work.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "there is a dramatic increase in the number of workers with normal BMI",
-       "locator": "section 4.2, p. 12"
-      },
-      {
-       "text": "There is a similar improvement among the workers in printing processes, but the rate is lower as the respective percentage jumps from 72% to 81%. In other words, regular work benefits the workers",
-       "locator": "section 4.2, p. 12"
-      },
-      {
-       "text": "those who had been working for 5 years or less in the same unit",
-       "locator": "section 4.2, p. 12"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g53-09"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Aches in the back, joints and lower belly were told by 12% of the printing group with fewer years and 57% of those with more in the 2010 survey of Bagru, Sanganer and Jaipur; in the other workers the shares were 44% and 50%.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "many of the workers also reported muscular pains in the back, the joints and the lower abdomen",
-       "locator": "section 4.2, p. 14"
-      },
-      {
-       "text": "the proportions rose distinctly higher from 12% to 57% for those engaged in printing processes over the years, as compared to those in nonprinting work who remained about the same at 44% and 50% respectively",
-       "locator": "section 4.2, p. 14"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g54-01"
+   "idempotency_key": "bgr-c-g55-05"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
@@ -274,126 +132,49 @@
    "fields": [
     "PROCESS"
    ],
-   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur ties the pains to the work, most of all for block printers, who reach over the wide table to set the block at the far end, then back to the dye tray, in an unbroken rhythm.",
+   "statement": "In the 14 units visited a few good practices were seen, such as cold drinking water, strings for placing the blocks, cut-out patterns and registration dowels on the blocks, but they were few and far between.",
    "sources": [
     {
      "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
      "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
      "quotes": [
       {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 16"
       },
       {
-       "text": "Particularly so for block printers as they have to reach out across the wide table to place the block at the extreme end, and then again reach back to place the block in the pigment/ dye tray, in an unbroken rhythm",
-       "locator": "section 4.2, p. 14"
+       "text": "A few good practices were observed, such as provision of cold drinking water, placer strings for positioning the blocks, cut-out patterns, registration dowels on the blocks",
+       "locator": "p. 16"
       },
       {
-       "text": "These complaints are clearly related to the nature of work.",
-       "locator": "section 4.2, p. 14"
+       "text": "But these were few and far between with safety evidently not being a serious consideration for the industry.",
+       "locator": "p. 16"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g54-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Grip was below normal in the right hand of 44% and the left hand of 64% of printing workers in their first 5 years in a unit, and of 52% and 62% of those there for longer, in the 2010 survey of Bagru, Sanganer and Jaipur.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "for printers, the below-normal figures are 44% for the right hand and 64% for the left hand for the first 5 years, going up to 52% and 62% respectively after that",
-       "locator": "section 4.2, p. 13"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g54-03"
+   "idempotency_key": "bgr-c-g55-06"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
    "field": "HEALTH",
    "fields": [
-    "PROCESS"
+    "DESIGN"
    ],
-   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur suggests that weak grip among printers may come from the repeated, tiring work of placing the block or screen exactly and pressing it hard enough.",
+   "statement": "Safety measures for block and screen printing are regular rest periods, better grips for the blocks and screens, suitable placers and registration guides, and table heights that let pressure go directly on to the blocks.",
    "sources": [
     {
      "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
      "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
      "quotes": [
       {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "This may have much to do with the repetitive and strenuous work that the printers have to do, to accurately position the block or screen and place sufficient pressure on it",
-       "locator": "section 4.2, pp. 13-14"
+       "text": "The safety measures comprise (a) regular rest periods to avoid muscle fatigue; (b) better designs of grips for the blocks and screens; (c) design of suitable placers and registration guides; and (d) table heights that enable pressure to be applied directly on to the blocks.",
+       "locator": "p. 17"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g54-04"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Normal eyesight was found in 72% of printing workers with up to 5 years in the unit and 57% of those with more in the 2010 survey of Bagru, Sanganer and Jaipur; in the other workers the shares were 50% and 80%.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "The 50% demonstrating normal eyesight among the nonprinting workers improved to 80% in later years, but among the printing workers it dropped from 72% to 57% after 5 years of work.",
-       "locator": "section 4.2, p. 14"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g54-05"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [],
-   "statement": "Long or short sight was found in 37% of the printing workers and 21% of the others in the 2010 survey of Bagru, Sanganer and Jaipur, where eyes were tested with the Snellen chart.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "The numbers displaying hypermetropia and myopia in the printing workers was also much higher at 37% than the 21% for non-printing workers.",
-       "locator": "section 4.2, p. 14"
-      },
-      {
-       "text": "could be estimated through eye testing using the Snellen chart",
-       "locator": "section 4.2, p. 14"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g54-06"
+   "idempotency_key": "bgr-c-g55-07"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
@@ -401,103 +182,24 @@
    "fields": [
     "CHEMISTRY"
    ],
-   "statement": "Calluses on the palm or its edge, itching hands and stained hands were reported only by printers in the 2010 survey of Bagru, Sanganer and Jaipur.",
+   "statement": "In the 14 units visited, where 80 workers were interviewed, the washers, thread cutters and tailors work in closed environments where the odours of various chemicals are clearly discernible, and the printers are always exposed to the pigments being used.",
    "sources": [
     {
      "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
      "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
      "quotes": [
       {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 16"
       },
       {
-       "text": "calluses on the edge of the palm or on the palm itself, itching hands, stains and colours on the hands-all only for the printers and clearly related to the printing process and the dyes used",
-       "locator": "section 4.2, p. 15"
+       "text": "the washers, thread cutters, and tailors work in closed environments where the odours of various chemicals are clearly discernible, and the printers are always exposed to the pigments being used",
+       "locator": "p. 16"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g54-07"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "PROCESS"
-   ],
-   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur says printing tables were not made to the height of the workers, so printers often stepped up on the foot rail to print the far edge.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "the heights of the tables do not take into consideration the height of the workers, and frequently the printers have to take a step up on the footrail by the side of the tables to reach the opposite edge for printing",
-       "locator": "section 4.2, p. 15"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g55-01"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "PROCESS",
-   "fields": [
-    "HEALTH"
-   ],
-   "statement": "The 2010 baseline study measured Bagru's long printing tables at 2.75 to 3.25 feet high and about 5 feet wide, covered with about 18 layers of jute matting.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "The printing is done on long wooden tables, varying in height from 2.75' to 3.25', and about 5' wide.",
-       "locator": "section 4.1.1, p. 9"
-      },
-      {
-       "text": "The tables are covered with several layers of jute matting (about 18 layers) and a sheet of cloth",
-       "locator": "section 4.1.1, p. 9"
-      },
-      {
-       "text": "There are generally two type's of printing practiced in Bagru.",
-       "locator": "section 4.1.1, p. 9"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g55-02"
-  },
-  {
-   "craft_slug": "Bagru-Hand-Block-Print",
-   "field": "HEALTH",
-   "fields": [
-    "GEOGRAPHY"
-   ],
-   "statement": "Many of the units seen in the 2010 survey of Bagru, Sanganer and Jaipur worked in residential areas or in sheds, often without enough light or air.",
-   "sources": [
-    {
-     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
-     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
-     "quotes": [
-      {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
-      },
-      {
-       "text": "many of the units that were visited are functioning from residential areas or in sheds where lighting and ventilation is often inadequate",
-       "locator": "section 4.2, p. 15"
-      }
-     ]
-    }
-   ],
-   "idempotency_key": "bgr-c-g55-03"
+   "idempotency_key": "bgr-c-g57-01"
   },
   {
    "craft_slug": "Bagru-Hand-Block-Print",
@@ -505,24 +207,224 @@
    "fields": [
     "POLICY"
    ],
-   "statement": "Most workers in the 2010 survey of Bagru, Sanganer and Jaipur had no permanent job, and only 13% had such cover as Employees State Insurance and Provident Fund.",
+   "statement": "Periodic medical check-ups of all workers can identify the early signs of pulmonary distress, and rotation of jobs lets exposed workers reduce the duration and intensity of their exposure.",
    "sources": [
     {
      "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
      "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
      "quotes": [
       {
-       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
-       "locator": "chapter 4, p. 7"
+       "text": "The precautions to be taken in such situations are to (a) use pigments and cleaning agents that do not emit vapours known to be injurious; (b) install exhaust systems which ensure proper ventilation in the sheds and a regular supply of fresh air",
+       "locator": "p. 16"
       },
       {
-       "text": "the majority of the workers are not permanently employed, and only 13% have access to facilities such as Employees State Insurance and Provident Fund",
-       "locator": "section 4.2, p. 16"
+       "text": "(c) periodic medical check-ups of all workers to identify the early signs of pulmonary distress; and (d) rotation of jobs so that exposed workers are able to reduce the duration and intensity of their exposure",
+       "locator": "p. 16"
       }
      ]
     }
    ],
-   "idempotency_key": "bgr-c-g55-04"
+   "idempotency_key": "bgr-c-g57-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Of 80 workers interviewed in the 14 units visited, about 13 to 23% in different categories said that they smoked, and this probably weakens the state of their lungs further.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 16"
+      },
+      {
+       "text": "About 13-23% of different categories of workers claimed to be smoking, and this probably contributes to further weakening of the state of their lungs",
+       "locator": "p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Block Shop invested 5% of its profits into long-term healthcare projects developed with the community, and co-sponsored a mobile healthcare clinic for the entire Bagru community.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Block Shop invests 5% of their profits into long-term healthcare projects they develop with the community. Last year they co-sponsored a mobile healthcare clinic for the entire Bagru community",
+       "locator": "portrait of Vijendra Chhipa"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g56-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The warm climate of the Bagru area allows fabrics to dry easily.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing, Impart Encyclopedia of Art, 21 April 2022",
+     "quotes": [
+      {
+       "text": "Bagru’s clay-rich soil is also an essential element in the printing process, and the area’s warm climate allows fabrics to dry easily.",
+       "locator": "Second paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g40-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "In the three clusters, Sanganer, Bagru and Barmer, poor infrastructure led to seasonal business, with activities stopped during the monsoon as major activities were carried out in the open.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "all the three clusters are either on agricultural land or household in residential areas, which deprive them of better infrastructure facilities and Govt. incentives. Poor infrastructure leads to seasonal business with activities stopped during monsoon as major activities are carried out in open.",
+       "locator": "Page 18, section 15, threats"
+      },
+      {
+       "text": "THE ETHNIC PRINTING CLUSTERS – SANGANER, BAGRU AND BARMER",
+       "locator": "Title line"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "PROCESS",
+    "ECONOMICS"
+   ],
+   "statement": "Printing was a yearlong source of income, with the exception of the monsoon, which stopped the process.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "The printing is the yearlong source of income, with the exception of monsoon that stops the process.",
+       "locator": "section The conflicts of growth"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "The seasons drive production in Bagru block printing: during the hot and dry months workers fill the courtyards with fabrics, until the monsoon season brings work to a halt.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "The seasons which drive production here are natural, not industrial: During the hot and dry months, workers fill the courtyards with fabrics — until monsoon season brings work to a halt.",
+       "locator": "Place: The Final Process"
+      },
+      {
+       "text": "The natural environment is, in the end, what makes Bagru block printing so identifiable.",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "The rains had not been as plentiful in recent years and the region's water table had dropped, threatening the long-term production of textiles in the village.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "Those rains haven't been as plentiful in recent years and the region's water table has dropped, threatening the long-term production of textiles in the village.",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "With market demand at an all-time high, fifty years of dryness of the river Sanjaria was a huge hurdle in the lives of the printers.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/?p=5199",
+     "title": "Amidst Rays of Hope and Sunlight: Bagru Block Print, Gaatha, 17 July 2020",
+     "quotes": [
+      {
+       "text": "The demands of the market being at an all-time high, with fifty years of dryness of river Sanjaria, was a huge hurdle in the lives of the printers.",
+       "locator": "paragraph on the river Sanjaria"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Heat seals the mud onto the cloth, wind alters the drying speed and humidity changes absorption levels: Rajasthan's desert climate shapes the outcome as strongly as the artisan's hand.",
+   "sources": [
+    {
+     "url": "https://elle.in/fashion/elle-weaves-dabu-printing-by-jayati-goenka-11847828",
+     "title": "ELLE Weaves: Inside The Earth-Stained World Of Dabu Printing, Anamm Inamdar, 18 May 2026",
+     "quotes": [
+      {
+       "text": "Rajasthan’s desert climate shapes the outcome as strongly as the artisan’s hand. Heat seals the mud onto the cloth. Wind alters drying speed. Humidity changes absorption levels.",
+       "locator": "paragraph on drying"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-08"
   }
  ]
 }
