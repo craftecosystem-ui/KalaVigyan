@@ -72,8 +72,8 @@ test("a catalogue off its contract is refused, not patched", () => {
 test("a search for a material or a technique leads with the concept and the crafts it links", () => {
   const indigo = searchCatalogue(catalogue(), "indigo");
   expect(indigo.concepts[0].concept.label).toBe("Indigo");
-  expect(names(indigo.concepts[0].crafts)).toEqual(["Bagru Hand Block Print", "Kutch Ajrakh", "Sanganeri Hand Block Printing"]);
-  expect(names(indigo.crafts)).toEqual(["Bagru Hand Block Print", "Kutch Ajrakh", "Sanganeri Hand Block Printing"]);
+  expect(names(indigo.concepts[0].crafts)).toEqual(["Kutch Ajrakh", "Bagru Hand Block Print", "Sanganeri Hand Block Printing"]);
+  expect(names(indigo.crafts)).toEqual(["Kutch Ajrakh", "Bagru Hand Block Print", "Sanganeri Hand Block Printing"]);
   expect(searchCatalogue(catalogue(), "mordant").concepts.map((hit) => hit.concept.label)).toEqual(["Printing the mordants"]);
   expect(searchCatalogue(catalogue(), "alum").concepts.map((hit) => hit.concept.label)).toEqual(["Potassium alum"]);
   expect(searchCatalogue(catalogue(), "fitkari").concepts.map((hit) => hit.concept.label)).toEqual(["Potassium alum"]);

@@ -22,7 +22,7 @@ export function namesByState(names: readonly NamedCraft[]): NamesByState[] {
   const groups = new Map<string, NamedCraft[]>();
   for (const named of names) groups.set(named.state, [...(groups.get(named.state) ?? []), named]);
   return [...groups]
-    .map(([state, crafts]) => ({ state, crafts: [...crafts].sort((a, b) => a.englishName.localeCompare(b.englishName, "en")) }))
+    .map(([state, crafts]) => ({ state, crafts }))
     .sort((a, b) => b.crafts.length - a.crafts.length || a.state.localeCompare(b.state, "en"));
 }
 

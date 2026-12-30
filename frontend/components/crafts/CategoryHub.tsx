@@ -3,9 +3,10 @@ import type { ReactNode } from "react";
 import { CollectionShelf } from "@/components/crafts/CollectionShelf";
 import { HubHeader, shelfAnchor } from "@/components/crafts/HubHeader";
 import { ledSubFamilyShelves } from "@/components/crafts/shelfLead";
-import { atlasPlate, familyCrafts, familyMaterial, familyName, isMonograph, shelfLead, subFamilyShelves, type AtlasShelf } from "@/lib/atlasCollection";
+import { atlasPlate, familyCrafts, familyMaterial, familyName, shelfLead, subFamilyShelves, type AtlasShelf } from "@/lib/atlasCollection";
 import { numberWord } from "@/lib/atlasIndex";
 import type { CraftCatalogue, CraftCatalogueCategory } from "@/lib/craftCatalogueContract";
+import { isMonograph } from "@/lib/craftOrder";
 
 export function hubDek(catalogue: CraftCatalogue, category: CraftCatalogueCategory): string {
   const crafts = category.readerCount;

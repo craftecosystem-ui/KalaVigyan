@@ -3,7 +3,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { builtMonographNames } from "@/lib/builtMonographs";
+import { builtPageWithCard } from "@/lib/server/builtPageCard";
 import { builtPageWithWays } from "@/lib/server/builtPageWays";
+import { handmadePicture } from "@/lib/server/handmadePictures";
 
 type BuiltPageRoute = { params: Promise<{ name: string }> };
 
@@ -16,7 +18,9 @@ export function generateStaticParams(): { name: string }[] {
 
 export async function GET(_request: Request, { params }: BuiltPageRoute): Promise<Response> {
   const { name } = await params;
-  const page = builtPageWithWays(name, readFileSync(join(process.cwd(), "public", "monographs", name, "index.html"), "utf8"));
+  const folder = join(process.cwd(), "public", "monographs");
+  const file = readFileSync(join(folder, name, "index.html"), "utf8");
+  const page = builtPageWithCard(builtPageWithWays(name, file), handmadePicture(folder, name));
   return new Response(page, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",

@@ -5,23 +5,29 @@ import type { NextConfig } from "next";
 
 import { OFFLINE_WORKER, OFFLINE_WORKER_OFF } from "./lib/exhibitOffline";
 import { doorsInBuild } from "./lib/server/exploreRoutes";
+import { handmadePictures } from "./lib/server/handmadePictures";
 
 const isProduction = process.env.NODE_ENV === "production";
 
 export const MONOGRAPHS_FOLDER = join(__dirname, "public", "monographs");
 export const BUILT_PAGE_FILE = "index.html";
-export const NOT_BUILT_PAGES: readonly string[] = ["kit", "kutch-ajrakh"];
+export const KIT_FOLDER = "kit";
+export const NOT_BUILT_PAGES: readonly string[] = [KIT_FOLDER, "kutch-ajrakh"];
 export const BUILT_FOLDER_NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 export type BuiltMonographRewrite = { source: string; destination: string };
 
-export function builtMonographs(folder: string = MONOGRAPHS_FOLDER): string[] {
+export function handmadeMonographs(folder: string = MONOGRAPHS_FOLDER): string[] {
   if (!existsSync(folder)) return [];
   return readdirSync(folder, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory() && BUILT_FOLDER_NAME.test(entry.name) && !NOT_BUILT_PAGES.includes(entry.name))
+    .filter((entry) => entry.isDirectory() && BUILT_FOLDER_NAME.test(entry.name) && entry.name !== KIT_FOLDER)
     .filter((entry) => existsSync(join(folder, entry.name, BUILT_PAGE_FILE)))
     .map((entry) => entry.name)
     .sort();
+}
+
+export function builtMonographs(folder: string = MONOGRAPHS_FOLDER): string[] {
+  return handmadeMonographs(folder).filter((name) => !NOT_BUILT_PAGES.includes(name));
 }
 
 export function anyCase(name: string): string {
@@ -119,6 +125,8 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_BUILD_NUMBER: process.env.NEXT_PUBLIC_BUILD_NUMBER || process.env.GITHUB_RUN_NUMBER || "",
     NEXT_PUBLIC_BUILT_MONOGRAPHS: BUILT_MONOGRAPHS.join(","),
+    NEXT_PUBLIC_HANDMADE_MONOGRAPHS: handmadeMonographs().join(","),
+    NEXT_PUBLIC_HANDMADE_PICTURES: JSON.stringify(handmadePictures(MONOGRAPHS_FOLDER, handmadeMonographs())),
     NEXT_PUBLIC_EXPLORE_DOORS: doorsInBuild(join(__dirname, "app")).join(",")
   },
   experimental: {

@@ -1092,6 +1092,21 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
       "changes": "cut out from its background with a smoothed, feathered edge, its rough lower block left out; resized"
+    },
+    "card-buddha-head-on-dark-ground": {
+      "files": [
+        "card-buddha-head-on-dark-ground-960.jpg"
+      ],
+      "shows": "The carved stone head of a Buddha with closed eyes and rows of curls rising to a knot, made at the Centre's workshop, 18 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1-ketOa3CBSv0c_xv6ilfF8dMt7n8WACv/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cut out and set on a plain dark ground; cropped; resized",
+      "width": 960,
+      "height": 720
     }
   }
 }

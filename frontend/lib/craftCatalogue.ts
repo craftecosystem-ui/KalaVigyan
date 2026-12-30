@@ -12,6 +12,7 @@ import {
   type CraftCatalogueCategory,
   type CraftCatalogueSubCategory
 } from "@/lib/craftCatalogueContract";
+import { craftOrder } from "@/lib/craftOrder";
 
 export const CRAFT_CATALOGUE_STORAGE_KEY = "kalavigyan_craft_catalogue_v2";
 
@@ -126,11 +127,14 @@ export type ConceptHit = { concept: CatalogueConcept; crafts: CatalogueCraft[] }
 export type CatalogueSearch = { concepts: ConceptHit[]; crafts: CatalogueCraft[] };
 
 export function searchCatalogue(catalogue: CraftCatalogue, query: string): CatalogueSearch {
-  if (!foldCraftText(query)) return { concepts: [], crafts: catalogue.crafts.slice() };
+  if (!foldCraftText(query)) return { concepts: [], crafts: [...catalogue.crafts].sort(craftOrder) };
   const index = craftIndex(catalogue);
   const concepts = matchingConcepts(catalogue, query).map((concept) => ({
     concept,
-    crafts: concept.craftSlugs.map((slug) => index.bySlug.get(slug)).filter((craft): craft is CatalogueCraft => craft !== undefined)
+    crafts: concept.craftSlugs
+      .map((slug) => index.bySlug.get(slug))
+      .filter((craft): craft is CatalogueCraft => craft !== undefined)
+      .sort(craftOrder)
   }));
   const found = matchingCrafts(index, query);
   const seen = new Set(found.map((craft) => craft.id));
@@ -169,13 +173,13 @@ function everyWord(texts: readonly (string | null | undefined)[], query: string)
 }
 
 function matchingCrafts(index: CraftIndex, query: string): CatalogueCraft[] {
-  const scored: { craft: CatalogueCraft; score: number; at: number }[] = [];
+  const scored: { craft: CatalogueCraft; score: number }[] = [];
   for (const craft of index.catalogue.crafts) {
     const score = craftSearchScore(index, craft, query);
     if (score === null) continue;
-    scored.push({ craft, score, at: index.position.get(craft.id) ?? 0 });
+    scored.push({ craft, score });
   }
-  scored.sort((a, b) => a.score - b.score || a.at - b.at);
+  scored.sort((a, b) => a.score - b.score || craftOrder(a.craft, b.craft));
   return scored.map((row) => row.craft);
 }
 

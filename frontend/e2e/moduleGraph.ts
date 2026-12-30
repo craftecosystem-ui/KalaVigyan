@@ -7,6 +7,7 @@ const STATIC_IMPORT = /^import\s+(type\s+)?[^;]*?from\s+"([^"]+)";/gm;
 
 export function moduleFile(specifier: string): string {
   const base = join(FRONTEND, specifier.slice(2));
+  if (specifier.endsWith(".json") && existsSync(base)) return base;
   const found = [".ts", ".tsx", "/index.ts", "/index.tsx"].map((suffix) => `${base}${suffix}`).find((file) => existsSync(file));
   if (!found) throw new Error(`${specifier} resolves to no file`);
   return found;

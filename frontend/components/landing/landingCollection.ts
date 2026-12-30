@@ -4,7 +4,6 @@ import {
   familyCrafts,
   familyMaterial,
   familyName,
-  isMonograph,
   sortedFamilies,
   subFamilyCounts,
   type AtlasPlate,
@@ -13,6 +12,7 @@ import {
 import { monographCount } from "@/lib/atlasIndex";
 import type { PlateMaterial } from "@/components/editorial/TypographicPlate";
 import type { CatalogueCraft, CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { craftRank, isMonograph } from "@/lib/craftOrder";
 
 export const DOCUMENTS_SHOWN = 8;
 
@@ -38,7 +38,8 @@ export function interleaved<T>(groups: readonly (readonly T[])[]): T[] {
 export function documentPlates(catalogue: CraftCatalogue): AtlasPlate[] {
   const byFamily = sortedFamilies(catalogue).map((family) => familyCrafts(catalogue, family).filter(isMonograph).map((craft) => atlasPlate(family, craft)));
   const plates = interleaved(byFamily);
-  return [...plates.filter((plate) => plate.craft.hero), ...plates.filter((plate) => !plate.craft.hero)].map(slimPlate);
+  const photographed = [...plates.filter((plate) => plate.picture), ...plates.filter((plate) => !plate.picture)];
+  return photographed.sort((a, b) => craftRank(a.craft) - craftRank(b.craft)).map(slimPlate);
 }
 
 export function familyBlocks(catalogue: CraftCatalogue): FamilyBlock[] {

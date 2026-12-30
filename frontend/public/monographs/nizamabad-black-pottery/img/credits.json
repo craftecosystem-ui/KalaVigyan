@@ -201,7 +201,9 @@
       "source": "https://commons.wikimedia.org/wiki/File:Nizamabad_black_clay_pottery.png",
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-09",
-      "changes": "converted from PNG to JPEG; resized"
+      "changes": "converted from PNG to JPEG; resized",
+      "width": 960,
+      "height": 503
     },
     "san-ildefonso-black-on-black-bowl": {
       "files": [

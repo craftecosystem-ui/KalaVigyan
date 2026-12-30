@@ -98,7 +98,7 @@ async function collectionChoice(page: Page): Promise<string[]> {
   if (!other) return [`the ${COLLECTION_CHOICE} choice offers one view`];
   await group.getByRole("button", { name: other, exact: true }).click();
   const after = await changedFrom(pressed, before, QUICK_MS);
-  const drawn = await visibleWithin(page.getByTestId(other === "Names" ? "names-wall" : "collection-shelf").first(), QUICK_MS);
+  const drawn = await visibleWithin(page.getByTestId(other === "Names" ? "names-wall" : "craft-class").first(), QUICK_MS);
   await group.getByRole("button", { name: before, exact: true }).click();
   return [...unchangedProblems(`the ${COLLECTION_CHOICE} choice`, before, after), ...(drawn ? [] : [`choosing ${other} draws nothing`])];
 }
