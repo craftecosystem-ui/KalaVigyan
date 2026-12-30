@@ -97,13 +97,14 @@
 #fig-gr-length .gl-lab li { position: absolute; font: 500 var(--text-label)/1.25 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 #fig-gr-length .gl-lab b { font-weight: 600; }
 #fig-gr-length .gl-w { display: none; }
-#fig-gr-length .gl-n li { inset-inline-start: calc(184px + 10px); top: calc(var(--y) * 1%); transform: translateY(-50%); }
+#fig-gr-length .gl-n li { inset-inline-start: calc(176px + 10px); top: calc(var(--y) * 1%); transform: translateY(-50%); }
 #fig-gr-length .gl-n li:nth-last-child(2) { transform: translateY(-80%); }
 #fig-gr-length .gl-n li:last-child { transform: translateY(10%); }
 @media (max-width: 1023px) {
-  #fig-gr-length .gl-art { width: 184px; margin-inline-start: calc(50% - 160px); }
+  #fig-gr-length .gl-art { width: 176px; margin-inline-start: calc(50% - 160px); }
   #fig-gr-length .gl-n b { display: inline-block; min-width: 2.9em; }
   #fig-gr-length .gl-lab li { color: var(--ink-1); }
+  #fig-gr-length .gl-dots { display: none; }
 }
 @media (min-width: 1024px) {
   #fig-gr-length .gl-n { display: none; }
@@ -195,7 +196,7 @@
 <ul class="gl-lab gl-n" aria-label="Strength left, by the slope of the grain"><li style="--y: 3.54"><b>100%</b> along the grain</li><li style="--y: 25.88"><b>77%</b> 1 in 10</li><li style="--y: 47.30"><b>54%</b> 1 in 5</li><li style="--y: 67.00"><b>34%</b> 20°</li><li style="--y: 78.55"><b>23%</b> 30°</li><li style="--y: 87.11"><b>15%</b> 45°</li><li style="--y: 97.24"><b>10%</b> across</li></ul>
 </div>
 <div class="fig-foot">
-<p class="fig-cap"><span class="inferred">Inferred</span> The edge of the dark shape is computed from the curve of the bending tests. The two dots are the Wood Handbook’s table. Nothing here was measured on Udayagiri’s wood.</p>
+<p class="fig-cap"><span class="inferred">Inferred</span> The edge of the dark shape is computed from the curve of the bending tests. <span class="gl-dots">The two dots are the Wood Handbook’s table.</span> Nothing here was measured on Udayagiri’s wood.</p>
 <p class="src-line" data-src-line></p>
 <details class="fig-table"><summary>All 7 slopes</summary><div class="fig-scroll" role="region" aria-label="Strength by the slope of the grain, as a table" tabindex="0"><table><caption>Share of the straight-grained bending strength that is left</caption><thead><tr><th scope="col">Slope of the grain</th><th scope="col">On the curve</th><th scope="col">In the table</th></tr></thead><tbody><tr><th scope="row">along</th><td>100%</td><td></td></tr><tr><th scope="row">1 in 10</th><td>77%</td><td>81%</td></tr><tr><th scope="row">1 in 5</th><td>54%</td><td>55%</td></tr><tr><th scope="row">20°</th><td>34%</td><td></td></tr><tr><th scope="row">30°</th><td>23%</td><td></td></tr><tr><th scope="row">45°</th><td>15%</td><td></td></tr><tr><th scope="row">across</th><td>10%</td><td></td></tr></tbody></table></div></details>
 </div>
