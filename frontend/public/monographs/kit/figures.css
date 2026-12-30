@@ -338,6 +338,12 @@ main#kv-main:has(.fig-stage.bleed) {
   break-after: avoid;
 }
 
+@media (min-width: 1536px) {
+  .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) .fig-notes :is(p, li) {
+    break-inside: avoid;
+  }
+}
+
 .kv-wide .kv-src-li {
   border-bottom: 1px solid var(--rule);
 }
