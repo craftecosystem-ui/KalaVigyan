@@ -12,7 +12,7 @@
      "fields": [
       "SOCIETY"
      ],
-     "statement": "A 2010 survey of 80 workers in 14 units in Bagru, Sanganer and Jaipur found 38 of them block printing, 8 screen printing, 6 mixing colours and 28 in other tasks such as thread cutting, tailoring, washing and ironing.",
+     "statement": "A 2010 survey of 80 workers in 14 units in Bagru, Sanganer and Jaipur found 38 of them block printing, 8 screen printing, 6 mixing colours and 28 in side jobs, among them thread cutting, tailoring, washing and ironing.",
      "sources": [
       {
        "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
@@ -32,6 +32,10 @@
         },
         {
          "text": "Another 28 were engaged in subsidiary occupations such as",
+         "locator": "section 4.2, p. 11"
+        },
+        {
+         "text": "thread cutting (11), tailoring, stitching, and sewing (9), washing (4), ironing (3)",
          "locator": "section 4.2, p. 11"
         }
        ]
@@ -276,7 +280,7 @@
      "fields": [
       "PROCESS"
      ],
-     "statement": "The 2010 survey of Bagru, Sanganer and Jaipur ties block printers' pains to one movement: reaching over the wide table to set the block at the far end, then back to the dye tray, in an unbroken rhythm.",
+     "statement": "The 2010 survey of Bagru, Sanganer and Jaipur ties the pains to the work, most of all for block printers, who reach over the wide table to set the block at the far end, then back to the dye tray, in an unbroken rhythm.",
      "sources": [
       {
        "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
@@ -288,6 +292,10 @@
         },
         {
          "text": "Particularly so for block printers as they have to reach out across the wide table to place the block at the extreme end, and then again reach back to place the block in the pigment/ dye tray, in an unbroken rhythm",
+         "locator": "section 4.2, p. 14"
+        },
+        {
+         "text": "These complaints are clearly related to the nature of work.",
          "locator": "section 4.2, p. 14"
         }
        ]
@@ -556,7 +564,7 @@
      "fields": [
       "PROCESS"
      ],
-     "statement": "A few units in the 2010 survey of Bagru, Sanganer and Jaipur did have aids that spare the body: strings to place the blocks by, dowels on the blocks for lining up, and marked stores for colours.",
+     "statement": "A few good practices were seen in the units of the 2010 survey of Bagru, Sanganer and Jaipur: strings to place the blocks by, dowels on the blocks for lining up, and separate mixing rooms with marked containers.",
      "sources": [
       {
        "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
@@ -585,7 +593,7 @@
      "fields": [
       "DESIGN"
      ],
-     "statement": "For tired hands, the 2010 survey of Bagru, Sanganer and Jaipur asks for regular rests, better grips on the blocks, guides for placing them, and tables of a height that lets the printer press straight down.",
+     "statement": "Against tired muscles, the 2010 survey of Bagru, Sanganer and Jaipur asks for regular rests, better grips on the blocks, guides for placing them, and tables of a height that lets the printer press straight down.",
      "sources": [
       {
        "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
@@ -981,7 +989,7 @@
      "fields": [
       "HISTORY"
      ],
-     "statement": "Jeremy Fritzhand, who started Bagru Textiles with the printers in 2010, says a Bagru family was then paid seven rupees a metre, and the cloth passed through eight sets of hands before it reached a customer.",
+     "statement": "Jeremy Fritzhand of Studio Bagru says that before Bagru Textiles was started in 2010, cloth came to a Bagru family from a trader, went back out at seven rupees a metre, and passed through eight sets of hands to the customer.",
      "sources": [
       {
        "url": "https://www.studiobagru.com/letter",
@@ -1235,7 +1243,7 @@
      "fields": [
       "ECOLOGY"
      ],
-     "statement": "Pigments also save water at Bagru, says Jeremy Fritzhand of Studio Bagru: a naturally dyed cloth often has to be washed four to five times, a pigment print once.",
+     "statement": "In Bagru, where the biggest trouble is scarce water, a naturally dyed cloth often has to be washed four to five times and a pigment print once, says Jeremy Fritzhand of Studio Bagru.",
      "sources": [
       {
        "url": "https://adventure.com/rajasthani-block-printing-traditions/",
@@ -1310,7 +1318,7 @@
      "fields": [
       "ECONOMICS"
      ],
-     "statement": "Standing tables came with export orders, says a 2026 study of Sanganer and Bagru: they are faster, and women who cannot or will not use them are left with the slowest and worst paid work.",
+     "statement": "Standing tables make for faster work, which the export trade asks for, says a 2026 study of Sanganer and Bagru; women who cannot or will not use them are left with the slowest and worst paid work.",
      "sources": [
       {
        "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
@@ -2323,7 +2331,7 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "SOCIETY",
      "fields": [],
-     "statement": "Studio Bagru names Govind ji as the master printer who taught its week-long course at Bagru, from setting the indigo vat to the final wash.",
+     "statement": "Studio Bagru names Govind ji as the master printer beside whom guests worked through its week-long course at Bagru, from setting the indigo vat to the final wash.",
      "sources": [
       {
        "url": "https://www.studiobagru.com/workshops",
@@ -2331,6 +2339,10 @@
        "quotes": [
         {
          "text": "By the end each guest had worked through every stage, from setting the vat to the final wash. Govind ji taught throughout.",
+         "locator": "A week of block printing"
+        },
+        {
+         "text": "Seven days alongside master printer Govind ji: the indigo vat, dabu resist",
          "locator": "A week of block printing"
         }
        ]
@@ -2388,7 +2400,7 @@
      "fields": [
       "SOCIETY"
      ],
-     "statement": "Khilana, a design of the Bagru women's label Mahila Print, was created by Chandrakanta Chhipa in 2018, and every public use must carry the design's name, its maker's and its year.",
+     "statement": "Khilana, a design of the Bagru women's label Mahila Print, was created by Chandrakanta Chhipa in 2018; the label says every public use of a design carries its name, its maker's and its year.",
      "sources": [
       {
        "url": "https://www.studiobagru.com/mahila-print",
@@ -2493,7 +2505,7 @@
      "fields": [
       "ECONOMICS"
      ],
-     "statement": "Most of the Bagru artisans asked for a 2025 paper by Kathju and Kashyap, 70.6%, knew of the geographical indication, against half of those asked in Sanganer.",
+     "statement": "Of 17 Bagru artisans asked for a 2025 paper by Kathju and Kashyap, 12 (70.6%) knew of the geographical indication, against half of those asked in Sanganer.",
      "sources": [
       {
        "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
@@ -2502,6 +2514,10 @@
         {
          "text": "Most of the artisans of Bagru (70.6%) were aware of GIs, on the contrary, artisans of Sanganer (50%) had mixed opinions and only half of the respondents were aware of the presence of a GI.",
          "locator": "p. 158"
+        },
+        {
+         "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+         "locator": "table on publicity, p. 156"
         }
        ]
       }
@@ -2512,7 +2528,7 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "POLICY",
      "fields": [],
-     "statement": "Knowing the name is registered is not knowing its use: Kathju and Kashyap found in 2025 that most of the Bagru craftspeople asked had been in the group that sought it, yet were unaware of its benefits and of how to renew it.",
+     "statement": "Knowing the name is registered is not knowing its use: of the 17 Bagru craftspeople asked for a 2025 paper by Kathju and Kashyap, most had been in the group that sought it, yet were unaware of its benefits and of how to renew it.",
      "sources": [
       {
        "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
@@ -2525,6 +2541,10 @@
         {
          "text": "Bagru craftspeople were aware of the presence of GIs",
          "locator": "p. 158"
+        },
+        {
+         "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+         "locator": "table on publicity, p. 156"
         }
        ]
       }
@@ -2537,7 +2557,7 @@
      "fields": [
       "ECONOMICS"
      ],
-     "statement": "Bagru artisans asked by Kathju and Kashyap in 2025 want help from government for the registered name: 82.4% want more awareness among buyers, 58.8% more subsidy for true work and 47.1% help with branding.",
+     "statement": "Of 17 Bagru artisans asked by Kathju and Kashyap for a 2025 paper, 82.4% want more awareness among buyers, 58.8% more subsidy for true work and 47.1% help from government with branding.",
      "sources": [
       {
        "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
@@ -2554,6 +2574,10 @@
         {
          "text": "47.1% of respondents from Bagru and 21.9% of respondents from Sanganer reported that they would expect the government to help them with GI-based branding of their product",
          "locator": "p. 160"
+        },
+        {
+         "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+         "locator": "table on publicity, p. 156"
         }
        ]
       }
@@ -2660,7 +2684,7 @@
      "fields": [
       "ECOLOGY"
      ],
-     "statement": "The legal scholar Dev Gangjee uses Bagru to warn that a registered name can work against itself: more fame and new markets bring pressure to print more in less time.",
+     "statement": "Writing of Bagru and other registered textiles, the legal scholar Dev Gangjee warns that more fame and new markets often bring pressure to make more in less time.",
      "sources": [
       {
        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/85DEE59854F3F9A195ECA2AF6E8CA9F9/9781009519601c10_283-315.pdf/threads-that-last.pdf",
@@ -2711,7 +2735,7 @@
      "fields": [
       "HISTORY"
      ],
-     "statement": "City exhibitions changed what Lalchand Derawala's Bagru workshop prints: after meeting shop owners and designers there it began to make bedsheets, dupattas and saris.",
+     "statement": "Exhibitions in cities taught Lalchand Derawala of Bagru what people were looking for: having met shop owners and designers, the workshop began to print bedsheets, dupattas and saris.",
      "sources": [
       {
        "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
@@ -2719,6 +2743,10 @@
        "quotes": [
         {
          "text": "I also met store owners and designers, and began understanding what kind of products people were looking for. We began printing bedsheets, dupattas and saris.",
+         "locator": "words of Lalchand Derawala"
+        },
+        {
+         "text": "I began participating in exhibitions in cities and showcasing the textiles I had printed.",
          "locator": "words of Lalchand Derawala"
         }
        ]
@@ -2822,7 +2850,7 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECONOMICS",
      "fields": [],
-     "statement": "Bagru Textiles, a printers' company, gave its clients in The Kindcraft's profile as Block Shop, Beastly Threads, Molly Mahon, Penny Sage and Rekh & Datta.",
+     "statement": "Cloth from Bagru Textiles has been used by Block Shop, Beastly Threads, Molly Mahon, Penny Sage and Rekh & Datta, says The Kindcraft.",
      "sources": [
       {
        "url": "https://thekindcraft.com/bagru/",
@@ -2883,7 +2911,7 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECONOMICS",
      "fields": [],
-     "statement": "Among the Bagru artisans asked for a 2025 paper by Kathju and Kashyap, 53% were manufacturers and 41% manufacturers who also sell wholesale; they take job work for other brands.",
+     "statement": "Of 17 Bagru artisans asked for a 2025 paper by Kathju and Kashyap, 53% were manufacturers and 41% manufacturers who also sell wholesale; the paper says the manufacturers take job work for other brands.",
      "sources": [
       {
        "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
@@ -2896,6 +2924,10 @@
         {
          "text": "The manufacturers are involved in job-working for other brands.",
          "locator": "p. 156"
+        },
+        {
+         "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+         "locator": "table on publicity, p. 156"
         }
        ]
       }
@@ -2906,7 +2938,7 @@
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "ECONOMICS",
      "fields": [],
-     "statement": "Bagru's makers advertise little: in a 2025 paper 70.6% of those asked rely mainly on word of mouth and 23.5% sell to other businesses.",
+     "statement": "Of 17 Bagru makers asked for a 2025 paper by Kathju and Kashyap, 12 (70.6%) rely mainly on word of mouth and 4 (23.5%) market to other businesses.",
      "sources": [
       {
        "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
@@ -2919,6 +2951,10 @@
         {
          "text": "Bagru is known for its identifiable style of prints",
          "locator": "p. 156"
+        },
+        {
+         "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+         "locator": "table on publicity, p. 156"
         }
        ]
       }
@@ -3114,7 +3150,7 @@
      "fields": [
       "DESIGN"
      ],
-     "statement": "Kathju and Kashyap wrote in 2025 that Bagru and Sanganer prints are easily copied by screen or digital printing, and that buyers cannot tell such copies from true block prints.",
+     "statement": "Kathju and Kashyap wrote in 2025 that Bagru and Sanganer prints are easily copied by screen or digital printing, and that consumers cannot tell cloth screen printed with chemical dyes from true block prints.",
      "sources": [
       {
        "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
@@ -4239,7 +4275,7 @@
      "fields": [
       "ECONOMICS"
      ],
-     "statement": "GKToday reported in 2013 that the new park at Bagru, the Jaipur Integrated Texcraft Park, was India's first for hand block printing and was to give work to about 16000 people.",
+     "statement": "GKToday reported in 2013 that the new park at Bagru, the Jaipur Integrated Texcraft Park, was India's first for hand block printing and was to give work, directly and indirectly, to about 16000 people.",
      "sources": [
       {
        "url": "https://www.gktoday.in/textile-park-inaugurated-bagru-jaipur/",
@@ -4328,194 +4364,6 @@
       }
      ],
      "idempotency_key": "bgr-c-g75-06"
-    }
-   ]
-  },
-  {
-   "batch": 10,
-   "note": "Set apart: see Doubts 1 and 2 in notes-c.md. May be left out whole.",
-   "facts": [
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "HEALTH",
-     "fields": [
-      "CHEMISTRY"
-     ],
-     "statement": "In a 2023 study of 250 working children in Bagru's block printing, 23% said they had been exposed to bleaching agents and dyes without gloves.",
-     "sources": [
-      {
-       "url": "https://www.allsocialsciencejournal.com/article/1574/download",
-       "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
-       "doi": "10.54660/IJSSER.2023.2.3.18-25",
-       "quotes": [
-        {
-         "text": "responses obtained from 250 respondents selected through purposive sampling",
-         "locator": "methodology, p. 21"
-        },
-        {
-         "text": "23% stated that they have been exposed to bleaching agents and dyes chemicals without gloves",
-         "locator": "Fig 4, p. 23"
-        },
-        {
-         "text": "children engaged in labour in the hand block printing industry of Bagru, Jaipur",
-         "locator": "methodology, p. 21"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g57-05"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "HEALTH",
-     "fields": [
-      "SOCIETY"
-     ],
-     "statement": "In a 2023 study of 250 working children in Bagru's block printing, chosen on purpose and not by chance, 65% said the work harms their health and 27% said it does not.",
-     "sources": [
-      {
-       "url": "https://www.allsocialsciencejournal.com/article/1574/download",
-       "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
-       "doi": "10.54660/IJSSER.2023.2.3.18-25",
-       "quotes": [
-        {
-         "text": "responses obtained from 250 respondents selected through purposive sampling",
-         "locator": "methodology, p. 21"
-        },
-        {
-         "text": "Majority (65%) of children reported that their work does negatively affect their health. In contrast, 27% stated that they do not experience any such negative effects",
-         "locator": "Fig 1, p. 21"
-        },
-        {
-         "text": "children engaged in labour in the hand block printing industry of Bagru, Jaipur",
-         "locator": "methodology, p. 21"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g56-01"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "SOCIETY",
-     "fields": [
-      "ECONOMICS"
-     ],
-     "statement": "In a 2023 study of 250 working children in Bagru's block printing, 118 said they work at night, which the authors tie to orders, and 132 said they do not.",
-     "sources": [
-      {
-       "url": "https://www.allsocialsciencejournal.com/article/1574/download",
-       "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
-       "doi": "10.54660/IJSSER.2023.2.3.18-25",
-       "quotes": [
-        {
-         "text": "118 children said they work at night, while 132 reported that they do not. Working in night totally depends upon their order demand.",
-         "locator": "Fig 5, p. 23"
-        },
-        {
-         "text": "responses obtained from 250 respondents selected through purposive sampling",
-         "locator": "methodology, p. 21"
-        },
-        {
-         "text": "children engaged in labour in the hand block printing industry of Bagru, Jaipur",
-         "locator": "methodology, p. 21"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g71-14"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "SOCIETY",
-     "fields": [],
-     "statement": "The 2023 study of working children in Bagru says the line between learning the craft and being put to work is blurred there: children wash cloth, prepare dyes, carry and dry.",
-     "sources": [
-      {
-       "url": "https://www.allsocialsciencejournal.com/article/1574/download",
-       "title": "Purohit and Khanna, Hard Work with Soft Hands: A Case Study of Child Labour in Bagru Village of India (IJSSER 2(3), 2023)",
-       "doi": "10.54660/IJSSER.2023.2.3.18-25",
-       "quotes": [
-        {
-         "text": "The line between learning a craft and being engaged in labour is blurred in Bagru",
-         "locator": "section 4, p. 20-21"
-        },
-        {
-         "text": "Children assist in activities such as washing fabrics, preparing dyes, carrying materials, drying printed cloth and cleaning workspaces.",
-         "locator": "section 4, p. 20-21"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g71-15"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "SOCIETY",
-     "fields": [
-      "HEALTH"
-     ],
-     "statement": "Meherose Borthwick writes that women who marry into Bagru's Chhipa families wear bright saris both for the house and for printing, and often lament that veiling limits their movements and voices.",
-     "sources": [
-      {
-       "url": "https://api.openalex.org/works/W7134067371",
-       "title": "Borthwick, Wifehood Worn: Veiling and Gendered Dress Practices in a Textile Printing Caste (abstract)",
-       "doi": "10.1080/00141844.2026.2628853",
-       "quotes": [
-        {
-         "text": "Chhipa (printer caste) women who marry into Bagru families, and by extension, the town’s textile craft cottage industry, fashion themselves in adorned, colourful saris for everyday domestic and printing tasks.",
-         "locator": "abstract"
-        },
-        {
-         "text": "Wives often lament, however, that local dress norms, particularly around veiling, constrain their movements and voices at home and elsewhere.",
-         "locator": "abstract"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g59-01"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "SOCIETY",
-     "fields": [],
-     "statement": "In Bagru's printing community the veil drawn with the sari stands for tradition and respect, writes Meherose Borthwick, and it also marks craft, caste and place.",
-     "sources": [
-      {
-       "url": "https://api.openalex.org/works/W7134067371",
-       "title": "Borthwick, Wifehood Worn: Veiling and Gendered Dress Practices in a Textile Printing Caste (abstract)",
-       "doi": "10.1080/00141844.2026.2628853",
-       "quotes": [
-        {
-         "text": "Veiling with the sari symbolises tradition and respect among Hindus regionally and affirms heritage spheres of craft, caste, and place in Bagru’s printing community.",
-         "locator": "abstract"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g59-02"
-    },
-    {
-     "craft_slug": "Bagru-Hand-Block-Print",
-     "field": "DESIGN",
-     "fields": [
-      "SOCIETY"
-     ],
-     "statement": "Badshah Miyan and Giriraj Chippa worked with the artist Yunus Khimani to make contemporary art from Bagru's red-black syahi-begar printing and its indigo dabu, a 2025 paper reports.",
-     "sources": [
-      {
-       "url": "https://api.openalex.org/works/W4413024353",
-       "title": "Rustagi, Bagru Textiles: Recontextualizing Traditional Craft as Contemporary Art (abstract, 2025)",
-       "doi": "10.1080/14759756.2025.2525055",
-       "quotes": [
-        {
-         "text": "Badshah Miyan, Giriraj Chippa and artist Yunus Khimani who experimented with traditional Bagru Syahi-Begar (red-black print) and mud-resist indigo Dabu printing",
-         "locator": "abstract"
-        }
-       ]
-      }
-     ],
-     "idempotency_key": "bgr-c-g66-08"
     }
    ]
   }

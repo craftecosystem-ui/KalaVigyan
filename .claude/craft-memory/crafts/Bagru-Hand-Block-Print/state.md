@@ -1,6 +1,6 @@
 # Bagru Hand Block Print (Bagru, Rajasthan): state
 
-**Phase:** RESEARCH (lanes B and C), and BUILD of what stands on published facts. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
+**Phase:** RESEARCH (lane B still out), and BUILD of what stands on published facts. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
 
 ## Blocked on a signed-in connection
 
@@ -14,9 +14,16 @@ New facts enter only through KalaVigyan's own server (`propose_facts`). The lapt
 |---|---|---|---|
 | Lane A, closed as drafted | 93 from 23 works (`proposals-a.json`, log in `research-a.md`; the target was 140 from 42, and the log says what was searched and not found) | 0 | 0 |
 | Lane B | 0 | 0 | 0 |
-| Lane C | 0 | 0 | 0 |
+| Lane C, drafted and read a second time | 176 ready from 32 addresses (`proposals-c.json`, log in `notes-c.md`; 19 statements put right in the second reading); 7 more set apart in `held-back-c.json`, not to be sent | 0 | 0 |
 
-Lane A stays with the laptop's first helper, with the shell and this file. Lanes B and C went to two other helpers on 30 December, on the branches `craft-lane/bgr-research-b` and `craft-lane/bgr-research-c`; they are merged here when the lead says so.
+Lane A stays with the laptop's first helper, with the shell and this file. Lanes B and C went to two other helpers on 30 December, on the branches `craft-lane/bgr-research-b` and `craft-lane/bgr-research-c`; they are merged here when the lead says so. C was merged on 30 December.
+
+## Decisions of the lead (30 December)
+
+- The four facts on working children and the three known only from rebuilt abstracts stay out of what is sent and off the page (`held-back-c.json`).
+- `fig-how-many` sets the differing counts of printers side by side, each with what it counts (households, families, workshops, workers) and who counted. Never a falling line.
+- Several works come from one team or one house (seven addresses are Studio Bagru's own). The page names the speaker each time.
+- The Kathju and Kashyap shares for Bagru rest on 17 people: never without that number.
 
 ## What can be built now, and what waits
 
@@ -45,7 +52,10 @@ A chapter cites published facts only. Drafted facts do not count until KalaVigya
 
 ## Done
 
-- Storyboard: 18 chapters, 80 figures. Research gaps: 76. Pictures: slots with candidates, none downloaded.
+- Chapters on the page: answer, order, mud. Looked at in the runner's pictures: answer and order (run 52737894001, all hard gates passed; repairs made after it). Mud is in run 52738594914 and has not been looked at yet.
+- Stitch with `--with Dabu-Hand-Block-Printing --with Sanganeri-Hand-Block-Printing`: the page cites facts those two crafts hold.
+- `engine/cloth.js` draws the cloth by region in SVG, not on the storyboard's 96 by 96 canvas: sharper at every size, and complete without script. `fig-three-orders` is told as "the list is a straight line; the work goes round", since only one full order is a held fact.
+- Storyboard: 18 chapters, 80 figures. Research gaps: 76. Pictures: slots with candidates; those used so far are in `img/` with `credits.json`.
 - The empty frame, the stitch and the chapter contract are on this branch (merged from `craft-lane/bgr-shell`).
 
 ## Why this craft
