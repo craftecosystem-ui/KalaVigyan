@@ -8,7 +8,9 @@ BP.figure('fig-two-cloths-drawn', function (fig, kit) {
   function put() {
     var at = Number(range.value);
     box.style.setProperty('--at', at + '%');
-    kit.say(at < 5 ? 'All of it washed and dry.' : at > 95 ? 'All of it as it leaves the table.' : 'Left of the line, on the table. Right of it, washed and dry.');
+    var words = at < 5 ? 'All of it washed and dry.' : at > 95 ? 'All of it as it leaves the table.' : 'Left of the seam, on the table. Right of it, washed and dry.';
+    range.setAttribute('aria-valuetext', words);
+    kit.say(words);
   }
   range.addEventListener('input', put);
   var held = false;
