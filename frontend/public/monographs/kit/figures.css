@@ -458,9 +458,7 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 .kf-v,
-.kf-ph,
-.kf-gs,
-.kf-g {
+.kf-ph {
   display: grid;
   gap: var(--space-5) var(--space-6);
   min-width: 0;
@@ -513,7 +511,30 @@ main#kv-main:has(.fig-stage.bleed) {
   max-width: 34rem;
 }
 
-.kf-g h4 {
+.kf-ph li {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.kf-ph .plate {
+  grid-row: 2;
+}
+
+.kf-ph .ph {
+  display: grid;
+  justify-items: start;
+}
+
+.kf-ph img {
+  width: auto;
+  max-width: 100%;
+  max-height: 20rem;
+}
+
+.kf-ph h4 {
   font: 600 var(--text-ui)/1.4 var(--font-ui);
   color: var(--ink-1);
 }
@@ -534,16 +555,12 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 
   .kf-ph {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 1920px) {
   .kf-v {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .kf-ph {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
@@ -563,8 +580,11 @@ main#kv-main:has(.fig-stage.bleed) {
     display: none;
   }
 
+  .kv-fig,
   .kv-fig figcaption,
   .kv-fig svg,
+  .kv-fig .fig-body,
+  .fig-stage,
   .plate,
   .kf-v li,
   .src {
@@ -573,7 +593,8 @@ main#kv-main:has(.fig-stage.bleed) {
 
   h2,
   h3,
-  h4 {
+  h4,
+  .kv-fig > figcaption {
     break-after: avoid;
   }
 }

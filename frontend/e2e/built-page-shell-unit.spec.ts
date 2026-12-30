@@ -43,14 +43,14 @@ test("the first recorded words and pictures stand in the page, the rest open on 
     if (kind === "quotes") return { total: 30, nextCursor: cursor ? null : "25", quotes: Array.from({ length: cursor ? 5 : 25 }, (_, at) => voice(from + at)), images: [] };
     return { total: 2, nextCursor: null, quotes: [], images: [photo(1), photo(2)] };
   });
-  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(6);
+  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(4);
   await expect(browserPage.locator("[data-field-photo]")).toHaveCount(2);
   await expect(browserPage.locator("[data-field-voice]").first()).toContainText("Machine translation");
   await expect(browserPage.locator("[data-kv-field] audio")).toHaveCount(0);
   await browserPage.getByRole("button", { name: "Show all 30 quotes" }).click();
   await expect(browserPage.locator("[data-field-voice]")).toHaveCount(30);
   await browserPage.getByRole("button", { name: "Show fewer" }).click();
-  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(6);
+  await expect(browserPage.locator("[data-field-voice]")).toHaveCount(4);
   expect(await browserPage.locator("[data-kv-field]").textContent()).not.toContain("not shown");
 });
 

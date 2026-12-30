@@ -2,7 +2,7 @@
   'use strict';
   var box = document.querySelector('[data-kv-field]');
   if (!box) return;
-  var FIRST = { quotes: 6, images: 6 };
+  var FIRST = { quotes: 4, images: 4 };
   var NOUN = { quotes: 'quotes', images: 'photographs' };
   var HEAD = { quotes: 'In the artisan’s words', images: 'From the workshops' };
   var at = '/api/crafts/' + encodeURIComponent(box.getAttribute('data-kv-field')) + '/field-voices?kind=';
@@ -40,23 +40,22 @@
     return made('li', { 'data-field-voice': '' }, made('figure', {}, [made('blockquote', {}, [spoken, english]), audio, made('figcaption', {}, [made('span', {}, voice.citation), full])]));
   }
 
-  function photo(one) {
+  function photo(one, at, list) {
     if (!/^https:\/\//.test(one.imageUrl)) return null;
+    var group = one.groups[0];
+    var last = at ? list[at - 1].groups[0] : null;
+    var opens = !last || last.kind !== group.kind || last.key !== group.key;
     var img = made('img', { src: one.imageUrl, alt: one.alt, width: one.width, height: one.height, loading: 'lazy', decoding: 'async' });
-    return made('li', { 'data-field-photo': '' }, made('figure', { 'class': 'plate whole' }, [made('div', { 'class': 'ph' }, img), made('figcaption', {}, [made('p', { 'class': 'cap' }, one.caption || one.groups[0].label), made('p', { 'class': 'credit' }, [one.credit, made('span', {}, ' ' + one.statement + ' Rights holder: ' + one.rightsHolder + '.')])])]));
+    return made('li', { 'data-field-photo': '' }, [opens ? made('h4', {}, group.label) : null, made('figure', { 'class': 'plate whole' }, [made('div', { 'class': 'ph' }, img), made('figcaption', {}, [made('p', { 'class': 'cap' }, one.caption || group.label), made('p', { 'class': 'credit' }, [one.credit, made('span', {}, ' ' + one.statement + ' Rights holder: ' + one.rightsHolder + '.')])])])]);
   }
 
   function photos(list) {
-    var groups = new Map();
+    var order = new Map();
     list.forEach(function (one) {
-      var first = one.groups[0];
-      var key = first.kind + ':' + first.key;
-      if (!groups.has(key)) groups.set(key, { label: first.label, held: [] });
-      groups.get(key).held.push(one);
+      var key = one.groups[0].kind + ':' + one.groups[0].key;
+      order.set(key, (order.get(key) || []).concat(one));
     });
-    return Array.from(groups.values()).map(function (group) {
-      return made('div', { 'class': 'kf-g' }, [made('h4', {}, group.label), made('ul', { 'class': 'kf-ph' }, group.held.map(photo))]);
-    });
+    return [].concat.apply([], Array.from(order.values())).map(photo);
   }
 
   function part(kind, first) {
@@ -65,7 +64,7 @@
     var items = first[kind];
     var next = first.nextCursor;
     var open = false;
-    var list = made(kind === 'quotes' ? 'ul' : 'div', { id: id, 'class': kind === 'quotes' ? 'kf-v' : 'kf-gs' });
+    var list = made('ul', { id: id, 'class': kind === 'quotes' ? 'kf-v' : 'kf-ph' });
     var draw = function () {
       var shown = open ? items : items.slice(0, FIRST[kind]);
       list.replaceChildren.apply(list, kind === 'quotes' ? shown.map(quote) : photos(shown));
