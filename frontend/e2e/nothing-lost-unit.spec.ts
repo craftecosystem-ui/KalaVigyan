@@ -59,6 +59,27 @@ test("a mark or a quote that now belongs to another source is a loss", async ({ 
   expect(await losses(browserPage, wrongLine)).toContain("figure changed");
 });
 
+test("a figure that only gains words, facts and sources has lost nothing, one that loses any of them has", async ({ page: browserPage }) => {
+  const richer = MAIN.replace(`data-facts="${LOOK}"`, `data-facts="${LOOK} fact-more"`).replace(`>${LOOK}</h3>`, `>${LOOK}</h3><p>One more thing is known.</p>`).replace("</b> The Gazetteer</p>", "</b> The Gazetteer; <b>2</b> The GI Journal</p>");
+  expect(richer).toContain("fact-more");
+  expect(richer).toContain("; <b>2</b> The GI Journal</p>");
+  expect(await losses(browserPage, richer)).toEqual([]);
+  const poorer = await losses(browserPage, MAIN, richer);
+  expect(poorer).toContain("figure changed");
+  expect(poorer.join("\n")).toContain("fact | fact-more");
+  expect(poorer.join("\n")).toContain("One more thing is known.");
+});
+
+test("a new control shifts no other, and a control that says or does less is a loss", async () => {
+  const { compareUses } = (await import(join(TOOL, "compare.mjs"))) as { compareUses: (before: unknown[], after: unknown[]) => string[] };
+  const used = (name: string, words: string, marks: string[] = []) => ({ name, reached: true, words, marks, lit: [], overlays: 0 });
+  const was = [used("fig-a: button Next", "stone cut", ["Next true"]), used("fig-a: button Next", "stone ground"), used("fig-b: button Next", "bowl")];
+  expect(compareUses(was, [used("fig-a: button New", "more"), used("fig-a: button Next", "stone cut by hand", ["Next true", "New false"]), used("fig-a: button Next", "stone ground"), used("fig-b: button Next", "bowl")])).toEqual([]);
+  expect(compareUses(was, was.slice(1)).join("\n")).toContain("not said now: cut");
+  expect(compareUses(was, was.slice(0, 2)).join("\n")).toContain("fig-b: button Next\" is gone");
+  expect(compareUses(was, [{ ...was[0], marks: ["Next false"] }, was[1], was[2]]).join("\n")).toContain("not so now: Next true");
+});
+
 test("a mark inside a quotation and the sources beside a passage are read as the sources they name", async ({ page: browserPage }) => {
   const spoken = (html: string, twice = false) =>
     html.replace(/<p>Stone is cut (<button[^>]*>(\d+)<\/button>)/, (_, mark: string, number: string) => {
