@@ -7930,6 +7930,10 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
       svgs = svgs.filter(function (svg) { return svg.isConnected; });
       svgs.forEach(function (svg) { arr(svg.querySelectorAll('text')).forEach(function (t) { if (held.has(t)) free(t); }); });
       svgs.forEach(function (svg) { svg.classList.remove('kv-spare'); });
+      for (var pass = 0; pass < 4 && fitted(svgs, z); pass += 1);
+      svgs.filter(function (svg) { return (z > 1.01 || !svg.closest('.bx')) && spare(svg); }).forEach(function (svg) { svg.classList.add('kv-spare'); });
+    }
+    function fitted(svgs, z) {
       var todo = [];
       svgs.forEach(function (svg) {
         var box = svg.getBoundingClientRect();
@@ -7943,12 +7947,13 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
           var style = getComputedStyle(t), rtl = style.direction === 'rtl', at = style.textAnchor, mid = (b.left + b.right) / 2;
           var room = at === 'middle' ? 2 * Math.min(mid - from, to - mid) : (at === 'end') !== rtl ? b.right - from : to - b.left;
           var seen = parseFloat(style.fontSize) * (svg.getScreenCTM() || { a: 1 }).a;
-          var share = Math.max(Math.min(1 / z, 12 / seen), Math.min(1, (room - 1) / b.width));
-          todo.push([t, (parseFloat(style.getPropertyValue('--k')) || 1) * share]);
+          var k = parseFloat(style.getPropertyValue('--k')) || 1, least = held.has(t) ? held.get(t) : k * Math.min(1, 1 / z, 12 / seen);
+          var next = Math.max(least, k * Math.min(0.98, (room - 1) / b.width));
+          if (next < k - 0.0005) todo.push([t, next, least]);
         });
       });
-      todo.forEach(function (one) { one[0].style.setProperty('--k', one[1].toFixed(4)); held.set(one[0], true); });
-      svgs.filter(function (svg) { return (z > 1.01 || !svg.closest('.bx')) && spare(svg); }).forEach(function (svg) { svg.classList.add('kv-spare'); });
+      todo.forEach(function (one) { one[0].style.setProperty('--k', one[1].toFixed(4)); held.set(one[0], one[2]); });
+      return todo.length;
     }
     function outer(node) {
       var el = node.nodeType === 1 ? node : node.parentElement, svg = el && el.closest('svg');
