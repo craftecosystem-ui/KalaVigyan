@@ -2093,11 +2093,11 @@ KV.boot('mb', function (document) {
   function initCloth(fig) {
     var win = fig.querySelector('[data-cloth-window]'), img = win && win.querySelector('img'), go = fig.querySelector('[data-cloth-go]');
     if (!win || !img || !go) return;
-    var NEAR = 2.6, S = { z: 1, x: 0, y: 0 }, grab = null, into = go.textContent;
+    var OWN = 2724, sizes = img.getAttribute('sizes'), S = { z: 1, x: 0, y: 0 }, grab = null, into = go.textContent;
     function hold() { S.x = Math.min(0, Math.max(win.clientWidth * (1 - S.z), S.x)); S.y = Math.min(0, Math.max(win.clientHeight * (1 - S.z), S.y)); }
     function draw() { hold(); img.style.transform = S.z === 1 ? '' : 'translate(' + S.x.toFixed(1) + 'px,' + S.y.toFixed(1) + 'px) scale(' + S.z + ')'; }
     function set(near) {
-      S.z = near ? NEAR : 1; S.x = near ? win.clientWidth * -0.3 : 0; S.y = near ? win.clientHeight * -0.3 : 0;
+      S.z = near ? Math.max(1.25, Math.min(2.6, OWN / (win.clientWidth * (window.devicePixelRatio || 1)))) : 1; img.setAttribute('sizes', near ? Math.ceil(win.clientWidth * S.z) + 'px' : sizes); S.x = near ? win.clientWidth * -0.3 : 0; S.y = near ? win.clientHeight * -0.3 : 0;
       fig.toggleAttribute('data-in', near);
       go.textContent = near ? go.getAttribute('data-back') : into;
       if (near) win.setAttribute('tabindex', '0'); else win.removeAttribute('tabindex');

@@ -2,9 +2,11 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "@playwright/test";
 
+import { emptyArea, longLines } from "../tools/wide_pictures/empty.mjs";
+
 const { OUT, TRIAL, PAGE } = process.env;
 const MODE = JSON.parse(readFileSync("../tools/wide_pictures/mode.json", "utf8"));
-const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1920: 1080, 2560: 1440 };
+const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1536: 864, 1920: 1080, 2560: 1440 };
 const STATES = MODE.states ?? [{ name: "", scheme: "light", set: {} }];
 
 async function settle(page) {
@@ -127,6 +129,16 @@ async function visit(browser, name, width, state) {
     for (let top = 0, at = 0; top < total && at < (MODE.slices ?? 99); top += slice, at += 1) {
       const clip = { x: 0, y: top, width, height: Math.min(slice, total - top) };
       writeFileSync(join(folder, `${String(at).padStart(2, "0")}.jpg`), await page.screenshot({ fullPage: true, animations: "disabled", clip, type: "jpeg", quality: 70 }));
+    }
+  }
+  if (MODE.compare && !state.name) {
+    for (const [view, base] of [["live", MODE.compare], ["after", TRIAL]]) {
+      const plain = await context.newPage();
+      await plain.goto(`${base}${MODE.pages[name]}`, { waitUntil: "load", timeout: 90000 });
+      await settle(plain);
+      const found = { ...(await plain.evaluate(emptyArea)), long: (await plain.evaluate(longLines)).length };
+      console.log("EMPTY", name, width, view, found.empty.toFixed(1), "share", found.share.toFixed(2), "height", found.height, "long", found.long);
+      await plain.close();
     }
   }
   await context.close();

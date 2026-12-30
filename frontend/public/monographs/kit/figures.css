@@ -217,8 +217,7 @@ main#kv-main:has(.fig-stage.bleed) {
 
 @media (min-width: 1536px) {
   .kv-wide .spread.spread:not(:has(> :not(.wide, style))) > .wide,
-  .kv-monograph .bx.bx :is(.wrap, .sec, .op-r) > figure:is(.vat, .fig, .rp, .mols, .model-frame),
-  .kv-monograph .kv-why-here.kv-why-here {
+  .kv-monograph .bx.bx :is(.wrap, .sec, .op-r) > figure:is(.vat, .fig, .rp, .mols, .model-frame) {
     --fig-width: min(100vw - 2 * clamp(64px, 5vw, 160px), 2240px);
     margin-inline: calc(50% - var(--fig-width) / 2 / var(--fig-zoom, 1));
   }

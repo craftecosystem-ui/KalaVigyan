@@ -5,7 +5,9 @@
  "widths": [
   360,
   1440,
-  1920
+  1536,
+  1920,
+  2560
  ],
  "text": true,
  "shots": [
@@ -14,7 +16,7 @@
   "[data-drawing=\"river\"]",
   "[data-drawing=\"cloth\"]"
  ],
- "slices": 0,
+ "slices": 8,
  "presses": [
   {
    "click": "[data-cloth-go]",
@@ -95,5 +97,6 @@
    "media": "print",
    "set": {}
   }
- ]
+ ],
+ "compare": "https://kalavigyan.vercel.app"
 }
