@@ -416,7 +416,9 @@ The reviewer passed commit 39e2d7d0. What changed after it was not part of that 
 - In Fig. 13 the sign for the unfired cobalt paste has a white ground, so it can be seen in the dark.
 - In Fig. 21 "As painted" and "Fired" grow with the window.
 - The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: labels in Figs. of the dough, the making, the map of sources and the catalogue of specimens stand clear of what is beside them, and some lists and pictures stand side by side from 1024 px on. The drawings themselves are unchanged.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
 
 The page as released:
 
-Page: 152503be98ffa560
+Page: a474c074054c69e4

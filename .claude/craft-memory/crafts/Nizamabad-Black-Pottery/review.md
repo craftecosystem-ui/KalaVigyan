@@ -509,7 +509,9 @@ The reviewer passed commit e4847c65. What changed after it was not part of that 
 
 - The label in Fig. 45 lost the word "after", as the review asks (56a02cb7).
 - The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: the openings of chapters are evenly spaced, and labels stand clear of the lines beside them.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
 
 The page as released:
 
-Page: ef06bbfc5265ff5e
+Page: 708c9cee8ee9b164

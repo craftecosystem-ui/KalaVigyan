@@ -44,6 +44,7 @@ In the figures looked at nothing overlaps or is cut, and the dark scheme reads w
 The reviewer passed commit 9f79e5de. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
 
 - In windows from 1200 to 1279 px the large vat of Fig. 1 began up to 40 px outside the left edge: its cloth, its rod and the note "Drawn for this page". They now begin inside. From 1280 px on the cloth and the rod stand as reviewed; the note keeps at least 24 px from the edge.
+A last reading of the page in a browser at 1024 and 1440 px led to these: the map of the places travels with the reader from 1024 px on; the legend of the rain map stands under the map, where it covered a district; the small maps of the river are a little taller, so that Khavda is whole; the quotation has its inset again; the names of the film's scenes wrap; the hydros equation wraps inside its column; the list of sources flows in columns, and the line of each source stands below its link.
 
 The page as released:
 

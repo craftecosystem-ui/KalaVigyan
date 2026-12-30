@@ -238,7 +238,9 @@ The reviewer passed commit 94bf6762. What changed after it was not part of that 
 - Three of the small open points were mended (e3e839de): Fig. 11 without a script shows its flower with a line of its own, and its slider has the page's blue; the label of the quartz stones in Fig. 1 stands a little higher; the picture of the colonnade leaves its words a column wide enough for a whole word.
 - In `fig-agra-map` below 768 px "Itimad-ud-Daulah" stands 4 px further left and 2 px higher.
 - The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: labels stand clear of their lines, and photographs stand side by side.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
 
 The page as released:
 
-Page: 301ae86fc3eb38fc
+Page: 9160a9f11c1407ee
