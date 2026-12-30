@@ -20,6 +20,7 @@
 }
 
 .aj-stages {
+  container-type: size;
   position: absolute;
   inset: 0;
   margin: 0;
@@ -287,12 +288,18 @@
     max-width: 24%;
   }
 
-  .aj-stages small {
-    display: block;
+  .aj-river {
+    --stage-ground: transparent;
   }
 
-  .aj-depth b {
-    font-size: var(--text-h2);
+  .aj-river .fig-art {
+    width: min(100%, 600px);
+    aspect-ratio: var(--art-phone-w) / var(--art-phone-h);
+  }
+
+  .aj-river .fig-art > .art-lab {
+    left: calc(var(--phone-x) * 1%);
+    top: calc(var(--phone-y) * 1%);
   }
 
   .aj-vat {
@@ -312,6 +319,32 @@
   .kv-monograph .bx .btn.aj-go {
     inset-inline-end: 24px;
     bottom: 24px;
+  }
+}
+
+@container (min-width: 68rem) {
+  .aj-stages small {
+    display: block;
+  }
+}
+
+@media (min-width: 1024px) {
+  .aj-river {
+    --stage-ground: var(--dye-harda);
+  }
+
+  .aj-river .fig-art {
+    width: min(100%, 1600px * var(--art-w) / var(--art-h));
+    aspect-ratio: var(--art-w) / var(--art-h);
+  }
+
+  .aj-river .fig-art > .art-lab {
+    left: calc(var(--x) * 1%);
+    top: calc(var(--y) * 1%);
+  }
+
+  .aj-depth b {
+    font-size: var(--text-h2);
   }
 }
 
