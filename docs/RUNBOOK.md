@@ -115,7 +115,10 @@ that lies over a figure at one width is not counted as the figure; `overlays.jso
 capture cleared and what still lay over it. Each page is compared once it is as a reader has it, its
 rest drawn and its kit bound (`e2e/parity/parityReady.ts`, at most 60 s); a page whose rest could not
 be read, or did not arrive, is named in the failures with that cause beside the components it then
-does not draw (decision 0210). A page the web still serves at a version a removal has since dropped,
+does not draw (decision 0210). Two pages number their sources differently, so before
+a borrowed component is compared both pages write `00` for every number inside a source button
+(`button.kcite`, `e2e/parity/paritySources.ts`): the length of a source's number moves nothing, while
+the count of sources, every other text and every shift over 2 px are compared as before. A page the web still serves at a version a removal has since dropped,
 as after the post-deploy check retracts its test fact, reads the rest of the current version as a
 reader does, so the run compares it whole; a rest route that fails for the current version is still
 named (decision 0223). The run's global setup (`e2e/parity/paritySetup.ts`) lists the pages that
