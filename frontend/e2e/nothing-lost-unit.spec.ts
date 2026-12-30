@@ -134,3 +134,37 @@ test("a sentence, a figure or a tally that is smaller than on main is a loss", a
   expect(await losses(browserPage, page({ ...GROWN, figures: ["fig-new"] }))).toContain("figure missing");
   expect((await losses(browserPage, page(GROWN).replace("Stone is cut", "Stone is sawn"))).join("\n")).toContain("Stone is cut");
 });
+
+type Shape = { page: string; reason: string; redrawn?: string; moved?: string };
+
+async function shapeLosses(browserPage: Page, was: string, now: string, shapes: Shape[]): Promise<string[]> {
+  const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) };
+  await browserPage.evaluate(`void (window.kvNamesOf = ${tool.namesOf}, window.kvCorrectedIn = ${tool.correctedIn}, window.kvShapedIn = ${tool.shapedIn})`);
+  const read = (html: string, side: string) => browserPage.evaluate(tool.servedItems, { html, shapes: tool.shapesFor(shapes, "a"), side }) as Promise<{ shaped: boolean[] }>;
+  const [old, fresh] = [await read(was, "was"), await read(now, "now")];
+  const { items, figures, fallen } = tool.comparePages(old, fresh);
+  return [...items.missing, ...items.moved, ...figures.missing.map(() => "figure missing"), ...figures.changed.map(() => "figure changed"), ...fallen, ...tool.shapeFaults(shapes, old.shaped, fresh.shaped)];
+}
+
+const drawnPage = (drawing: string, after = "") => `<!DOCTYPE html><html><body><main><section id="a"><p>The first words of a long paragraph, with <a href="/x">a link</a>.</p><p>Another one.</p><figure id="${LOOK}"><h3>Look</h3><svg viewBox="0 0 9 9">${drawing}</svg><p>Below it.</p></figure></section>${after}</main></body></html>`;
+
+test("a figure named as redrawn may change its drawing, and loses none of its words, numbers or lines", async ({ page: browserPage }) => {
+  const was = drawnPage('<path d="M0 0"/><text>Deep pit, 13 m</text><text>Bank</text>');
+  const now = drawnPage('<circle r="4"/><text>Bank</text><text><tspan>Deep pit,</tspan><tspan>13 m</tspan></text><text>River</text>');
+  const named: Shape = { page: "a", redrawn: LOOK, reason: "drawn as a section" };
+  expect(await shapeLosses(browserPage, was, now, [])).toContain("figure changed");
+  expect(await shapeLosses(browserPage, was, now, [named])).toEqual([]);
+  expect(await shapeLosses(browserPage, was, now.replace("13 m", "12 m"), [named])).toEqual(["drawn word | 13"]);
+  expect(await shapeLosses(browserPage, was, now.replace("Below it.", ""), [named])).toEqual(["text | Below it."]);
+  expect((await shapeLosses(browserPage, was, now, [named, { ...named, redrawn: "fig-none" }])).join()).toContain("not on main");
+});
+
+test("a paragraph named as moved may stand elsewhere, whole", async ({ page: browserPage }) => {
+  const was = drawnPage("");
+  const block = '<p>The first words of a long paragraph, with <a href="/x">a link</a>.</p>';
+  const now = was.replace(block, "").replace("</main>", `<section id="b">${block}</section></main>`);
+  const named: Shape = { page: "a", moved: "The first words of a long", reason: "belongs to the next chapter" };
+  expect((await shapeLosses(browserPage, was, now, [])).length).toBeGreaterThan(0);
+  expect(await shapeLosses(browserPage, was, now, [named])).toEqual([]);
+  expect(await shapeLosses(browserPage, was, now.replace('href="/x"', 'href="/y"'), [named])).toEqual(["link | /x"]);
+});

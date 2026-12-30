@@ -71,6 +71,10 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    the page, the figure's id, the exact text on main, the exact text now and the reason, "Fig. 7" written
    as `Fig. #id-of-the-figure`; both texts must stand in that figure as often as they are named, or the
    check fails. One not made yet, or already on main, excuses nothing.
+   A figure drawn anew is named there as `{"page", "redrawn": "id-of-the-figure", "reason"}`: its drawing
+   may change, but every word and number in it, every line, link, picture, fact and control must still be
+   there. A block put elsewhere is `{"page", "moved": "its first 20 letters or more, or #its-id", "reason"}`:
+   its place may change, not what it holds. A sentence said differently is the exact text on main and now.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced: the
    workflow "Craft page", started by hand on your branch with the craft's slug, returns pictures at 1440
    and 360. No page scrolls sideways.
