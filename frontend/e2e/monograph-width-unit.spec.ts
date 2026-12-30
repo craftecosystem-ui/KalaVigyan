@@ -81,3 +81,8 @@ test("the measure finds a planted fault, also on a page with a full figure", asy
     else expect(found, what).toEqual([]);
   }
 });
+
+test("the measure refuses a page that stands in a substitute font", async ({ page }) => {
+  await page.setContent("<main>Indigo</main>");
+  await expect(cut(page)).rejects.toThrow("Newsreader, IBM Plex Sans did not load");
+});

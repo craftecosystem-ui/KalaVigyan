@@ -63,6 +63,14 @@ async function scrollThrough(page) {
   }, SCROLL_PAUSE_MS);
 }
 
+async function absentFonts(page) {
+  return page.evaluate(async () => {
+    if (!document.querySelector('link[href*="fonts.googleapis.com/css2"]')) return [];
+    await document.fonts.ready;
+    return ["Newsreader", "IBM Plex Sans"].filter((name) => ![...document.fonts].some((face) => face.family.replace(/["']/g, "") === name && face.status === "loaded"));
+  });
+}
+
 async function measured(page) {
   return {
     figures: await page.evaluate(pageFigures),
@@ -99,6 +107,7 @@ async function visit(session, target, variant, page) {
   const firstLoad = await watched.bytes();
   await scrollThrough(page);
   await settle(page);
+  for (const name of await absentFonts(page)) watched.errors.push(`${name} did not load: the page is measured in a substitute`);
   const found = await measured(page);
   const checks = session.checks ? await measureChecks(page, variant.key, found.chapters) : null;
   const shots = session.shots ? await shoot(page, found.chapters, join(session.out, target.role, variant.key)) : 0;

@@ -1,4 +1,6 @@
 export function cutWords() {
+  const absent = ["Newsreader", "IBM Plex Sans"].filter((name) => ![...document.fonts].some((face) => face.family.replace(/["']/g, "") === name && face.status === "loaded"));
+  if (absent.length > 0) throw new Error(`the page stands in a substitute: ${absent.join(", ")} did not load`);
   const main = document.querySelector("main");
   const kept = main?.style.overflowX ?? "";
   if (main) main.style.overflowX = "visible";

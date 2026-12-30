@@ -8,7 +8,7 @@ export function correctionsFor(list, name) {
 
 export function correctedIn(scope, list, side) {
   const placed = list.map((one) => {
-    const root = [...scope.querySelectorAll("figure[id]")].find((figure) => figure.id === one.figure);
+    const root = [...scope.querySelectorAll("figure[id], section[id]")].find((figure) => figure.id === one.figure);
     if (!root) return { was: 0, now: 0, named: 1 };
     root.normalize();
     const walker = root.ownerDocument.createTreeWalker(root, 4);
