@@ -6,6 +6,7 @@ import type { NextConfig } from "next";
 import { OFFLINE_WORKER, OFFLINE_WORKER_OFF } from "./lib/exhibitOffline";
 import { doorsInBuild } from "./lib/server/exploreRoutes";
 import { handmadePictures } from "./lib/server/handmadePictures";
+import { handmadeSourceCounts } from "./lib/server/handmadeSourceCounts";
 
 const isProduction = process.env.NODE_ENV === "production";
 
@@ -127,6 +128,7 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_BUILT_MONOGRAPHS: BUILT_MONOGRAPHS.join(","),
     NEXT_PUBLIC_HANDMADE_MONOGRAPHS: handmadeMonographs().join(","),
     NEXT_PUBLIC_HANDMADE_PICTURES: JSON.stringify(handmadePictures(MONOGRAPHS_FOLDER, handmadeMonographs())),
+    NEXT_PUBLIC_HANDMADE_SOURCES: JSON.stringify(handmadeSourceCounts(MONOGRAPHS_FOLDER, BUILT_MONOGRAPHS)),
     NEXT_PUBLIC_EXPLORE_DOORS: doorsInBuild(join(__dirname, "app")).join(",")
   },
   experimental: {

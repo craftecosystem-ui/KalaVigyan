@@ -3,7 +3,9 @@ import { join } from "node:path";
 
 import { expect, test, type Page } from "@playwright/test";
 
+import { sourcesOfCraft } from "@/lib/handmadeSources";
 import { builtPageInShell, FIELD_SCRIPT, makersChapter, PRINT_LABEL, PRINT_SCRIPT } from "@/lib/server/builtPageShell";
+import { handmadeSourceCounts } from "@/lib/server/handmadeSourceCounts";
 
 import { builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
 
@@ -28,8 +30,8 @@ async function opened(browserPage: Page, answers: (kind: string, cursor: string 
 test("every handmade page has its makers' chapter, and the recorded words, Print and both scripts are written once", () => {
   for (const name of builtMonographs()) {
     const served = builtPageInShell(name, page(name));
-    const { end } = makersChapter(name, page(name));
-    expect(served.slice(end).startsWith(`<div class="kv-field" data-kv-field="${name}" hidden></div>`), name).toBe(true);
+    const next = page(name).slice(makersChapter(name, page(name)).end).slice(0, 80);
+    expect(served.split(`<div class="kv-field" data-kv-field="${name}" hidden></div>\n${next}`).length - 1, name).toBe(1);
     expect(served.split("data-kv-print").length - 1, name).toBe(1);
     for (const script of [FIELD_SCRIPT, PRINT_SCRIPT]) expect(served.split(script).length - 1, `${name} ${script}`).toBe(1);
   }
@@ -75,4 +77,11 @@ test("Print opens what is folded and prints in light, then puts the page back", 
   await expect(browserPage.locator("body")).toHaveAttribute("data-printed", "light true");
   await expect(browserPage.locator("[data-kv-print]")).toHaveText(PRINT_LABEL);
   expect(await browserPage.evaluate(() => [document.documentElement.getAttribute("data-theme"), document.querySelector("details")?.open])).toEqual(["dark", false]);
+});
+
+test("a card that names a handmade page's sources takes the number from that page", () => {
+  const counts = handmadeSourceCounts(MONOGRAPHS_FOLDER, builtMonographs());
+  for (const name of builtMonographs()) expect(counts[name], name).toBeGreaterThan(0);
+  expect(sourcesOfCraft("Sanganeri Hand Block Printing", 18, counts)).toBe(counts["sanganeri-hand-block-printing"]);
+  expect(sourcesOfCraft("Another Craft", 7, counts)).toBe(7);
 });
