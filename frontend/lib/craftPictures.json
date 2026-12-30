@@ -42,6 +42,20 @@
     "changes": "compressed",
     "focus": "40% 20%"
   },
+  "Aligarh-Tala": {
+    "file": "aligarh-tala.jpg",
+    "width": 759,
+    "height": 612,
+    "alt": "An Indian padlock of the eighteenth century in the shape of a standing animal, with its bent key bar at the back",
+    "note": "An old Indian padlock in a museum. The source does not say that it was made at Aligarh.",
+    "author": "The Metropolitan Museum of Art",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:MET_67_55_114ab.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": null
+  },
   "Alleppey-Coir": {
     "file": "alleppey-coir.jpg",
     "width": 960,
@@ -3765,6 +3779,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Thaikkal-Rattan-Craft": {
+    "file": "thaikkal-rattan-craft.jpg",
+    "width": 812,
+    "height": 1084,
+    "alt": "Two round boxes with lids, woven in close coils from fine rattan",
+    "note": "Rattan boxes from Kerala. The source does not say that they were made at Thaikkal.",
+    "author": "Vaikoovery",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Handicrafted_Box_using_Calamus_rotang.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Thanjavur-Art-Plate": {
     "file": "thanjavur-art-plate.jpg",
     "width": 960,
@@ -4021,6 +4049,20 @@
     "changes": "resized",
     "focus": null,
     "objectNumber": "IM.212-1922"
+  },
+  "Udayagiri-Wooden-Cutlery-2": {
+    "file": "udayagiri-wooden-cutlery-2.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "Seven wooden spoons and turners with a clear dark grain stand in a wooden cup",
+    "note": "Wooden kitchen tools made in India. The source does not say that they were made at Udayagiri.",
+    "author": "Badhan.kv",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Set_of_seven_handcrafted_made_in_India_wooden_kitchen_utensils.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Uttarakhand-Aipan": {
     "file": "uttarakhand-aipan.jpg",

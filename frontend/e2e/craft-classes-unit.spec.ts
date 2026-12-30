@@ -43,6 +43,7 @@ const UNPROVEN = [
   "Cow-Dung-Craft",
   "Willow-Cricket-Bat",
   "Adilabad-Dokra",
+  "Aligarh-Tala",
   "Alleppey-Coir",
   "Amroha-Dholak",
   "Arumbavur-Wood-Carvings",
@@ -80,7 +81,9 @@ const UNPROVEN = [
   "Sea-Shell-Craft",
   "Split-Ply-Braiding",
   "Temple-Jewellery-Of-Nagercoil",
+  "Thaikkal-Rattan-Craft",
   "Tharu-Embroidery",
+  "Udayagiri-Wooden-Cutlery-2",
   "Villianur-Terracotta-Works",
   "Yakshagana-Puppetry"
 ];
