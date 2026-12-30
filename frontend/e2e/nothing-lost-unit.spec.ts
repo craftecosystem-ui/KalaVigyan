@@ -59,6 +59,17 @@ test("a mark or a quote that now belongs to another source is a loss", async ({ 
   expect(await losses(browserPage, wrongLine)).toContain("figure changed");
 });
 
+test("a mark inside a quotation and the sources beside a passage are read as the sources they name", async ({ page: browserPage }) => {
+  const spoken = (html: string, twice = false) =>
+    html.replace(/<p>Stone is cut (<button[^>]*>(\d+)<\/button>)/, (_, mark: string, number: string) => {
+      const note = `<aside><ul data-notes><li data-g="g${number}"><b>${number}</b><span>The GI Journal</span></li></ul></aside>`;
+      return `<blockquote><p>We cut it by hand. ${mark}</p></blockquote>${note}${twice ? note : ""}<p>Stone is cut`;
+    });
+  expect(spoken(MAIN)).not.toBe(MAIN);
+  expect(await losses(browserPage, spoken(page(GROWN), true), spoken(MAIN))).toEqual([]);
+  expect((await losses(browserPage, spoken(page(GROWN)).replace("<span>The GI Journal</span>", ""), spoken(MAIN))).join("\n")).toContain("source beside a passage");
+});
+
 test("a figure's number that now names another figure, or a link that leads to one, is a loss", async ({ page: browserPage }) => {
   expect((await losses(browserPage, page({ ...GROWN, link: 1 }))).join("\n")).toContain(`Fig. #${LOOK}`);
   expect((await losses(browserPage, page(GROWN).replace(`href="#${LOOK}"`, 'href="#fig-new"'))).join("\n")).toContain(`link | #${LOOK}`);

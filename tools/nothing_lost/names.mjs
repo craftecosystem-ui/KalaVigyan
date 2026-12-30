@@ -49,7 +49,7 @@ export function namesOf(page) {
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.replaceChildren();
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.removeAttribute("aria-label");
     const quoted = (el) => Boolean(el?.closest("blockquote, q"));
-    for (const el of root.querySelectorAll("[aria-label], [alt], [title]")) if (!quoted(el)) for (const name of ["aria-label", "alt", "title"]) if (el.hasAttribute(name)) el.setAttribute(name, text(el.getAttribute(name)));
+    for (const el of root.querySelectorAll("[aria-label], [alt], [title]")) if (el.matches(".kcite") || !quoted(el)) for (const name of ["aria-label", "alt", "title"]) if (el.hasAttribute(name)) el.setAttribute(name, text(el.getAttribute(name)));
     root.normalize();
     const walker = page.createTreeWalker(root, 4);
     while (walker.nextNode()) if (/\d/.test(walker.currentNode.data) && !quoted(walker.currentNode.parentElement)) walker.currentNode.data = text(walker.currentNode.data);
