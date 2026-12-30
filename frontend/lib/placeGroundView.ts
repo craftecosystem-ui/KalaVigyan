@@ -8,8 +8,8 @@ export const ELEVATION_BREAKS = [100, 300, 600, 1000, 2000, 4000] as const;
 
 export const READING_TITLE: Readonly<Record<NoteReading, string>> = {
   elevation: "Elevation",
-  river: "Nearest river",
-  lake: "Nearest lake",
+  river: "Nearest large river",
+  lake: "Nearest large lake",
   deposits: "Deposits",
   rainfall: "Rainfall",
   soil: "Soil",

@@ -108,9 +108,9 @@ function Marks({ frame, reach, placed, district, named }: Pick<GroundLegendProps
       {district ? <Row mark={<MiddleMark />}>{MIDDLE_LABEL}</Row> : null}
       {named.abroad ? <Row mark={<AbroadMark />}>{ABROAD_LABEL}</Row> : null}
       <Row mark={<span className="inline-block h-3.5 w-5 shrink-0 rounded-full border border-dashed border-[var(--chart-reference)]" aria-hidden />}>{reach}</Row>
-      <Row mark={<span className="inline-block h-0.5 w-5 shrink-0 bg-[var(--map-river)]" aria-hidden />}>River</Row>
+      <Row mark={<span className="inline-block h-0.5 w-5 shrink-0 bg-[var(--map-river)]" aria-hidden />}>Large river</Row>
       {named.rivers ? <Row mark={<NamedRiverMark />}>{NAMED_RIVER_LABEL}</Row> : null}
-      <Row mark={<span className={`${SWATCH} bg-[var(--map-water)]`} aria-hidden />}>Sea, lake or reservoir</Row>
+      <Row mark={<span className={`${SWATCH} bg-[var(--map-water)]`} aria-hidden />}>Sea, large lake or reservoir</Row>
       {salt ? <Row mark={<SaltMark />}>Salt flat</Row> : null}
     </ul>
   );

@@ -19,6 +19,8 @@ export type GroundFactsProps = {
 
 export const FROM_MIDDLE = "Measured from the middle of the district";
 export const OF_DISTRICT = "Worked out for the district";
+export const LARGE_RIVERS = "large rivers only";
+export const LARGE_LAKES = "large lakes and reservoirs only";
 
 const NUMBERS = "[font-variant-numeric:lining-nums_tabular-nums]";
 
@@ -71,8 +73,8 @@ function waterFacts({ at, layers, notes }: GroundFactsProps): Fact[] {
   const facts: Fact[] = [];
   const river = waterText(at.river);
   const lake = waterText(at.lake);
-  if (river) facts.push({ label: "Nearest river", value: withNotes(<Reading value={river} note={layerNote(layerOf(layers, "NE_RIVERS"))} />, notes?.("river")) });
-  if (lake) facts.push({ label: "Nearest lake or reservoir", value: withNotes(<Reading value={lake} note={layerNote(layerOf(layers, "NE_LAKES"))} />, notes?.("lake")) });
+  if (river) facts.push({ label: "Nearest large river", value: withNotes(<Reading value={river} note={`${layerNote(layerOf(layers, "NE_RIVERS"))} · ${LARGE_RIVERS}`} />, notes?.("river")) });
+  if (lake) facts.push({ label: "Nearest large lake or reservoir", value: withNotes(<Reading value={lake} note={`${layerNote(layerOf(layers, "NE_LAKES"))} · ${LARGE_LAKES}`} />, notes?.("lake")) });
   return facts;
 }
 

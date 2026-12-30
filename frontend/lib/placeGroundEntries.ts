@@ -157,7 +157,7 @@ export function groundTitle(places: readonly GroundPlace[], entries: readonly Gr
   return `${names}, in ${where}`;
 }
 
-const DRAWN = "Relief in elevation bands, rivers and lakes, and every mineral deposit on record within";
+const DRAWN = "Relief in elevation bands, large rivers and lakes, and every mineral deposit on record within";
 
 export function groundDek(radiusKm: number, entries: readonly GroundEntry[]): string {
   const districts = districtsOf(entries);

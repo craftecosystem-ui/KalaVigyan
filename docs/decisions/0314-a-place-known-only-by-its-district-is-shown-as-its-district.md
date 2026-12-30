@@ -44,6 +44,11 @@ villages shared one point and seven to nine equal values, so the figure looked m
    district's there too.
 6. **The map of India follows.** `/map/crafts` names such a point after the district and lists its places;
    `/map/ground` carries `precision`, so the panel says what it measured from.
+7. **A town is named once.** Two records of one district whose names differ only by another name in brackets
+   ("Machilipatnam", "Machilipatnam (Masulipatnam)") are shown as one town, with the roles and the source
+   of each.
+8. **The water is called large.** Natural Earth 1:10m holds the larger rivers and lakes only, so the label
+   is "Nearest large river" and the source line says what is left out. The values are unchanged.
 
 ## Consequences
 

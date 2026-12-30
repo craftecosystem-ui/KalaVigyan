@@ -8,7 +8,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { MarkPanelBody } from "@/components/map/MarkPanel";
 import { DISTRICT_KIND, placeMapMarks } from "@/components/map/PlaceMarkers";
 import { groundValueCount } from "@/components/map/place-context/GroundCredits";
-import { FROM_MIDDLE, OF_DISTRICT } from "@/components/map/place-context/GroundFacts";
+import { FROM_MIDDLE, LARGE_LAKES, LARGE_RIVERS, OF_DISTRICT } from "@/components/map/place-context/GroundFacts";
 import { DISTRICT_LABEL, GroundFigure, mapPins, PLACED_LABEL } from "@/components/map/place-context/GroundFigure";
 import { MIDDLE_LABEL } from "@/components/map/place-context/GroundLegend";
 import { PlaceGroundView } from "@/components/map/place-context/PlaceGroundPanel";
@@ -145,11 +145,17 @@ test("every name, role, source and value of the data stands in the figure", () =
   expect(words(drawn({ ...GROUND, places: [BARMER] }))).toContain("The values in a table");
 });
 
+test("the water is named as the large water it is, since the source leaves smaller rivers and lakes out", () => {
+  const text = words(drawn(GROUND));
+  for (const said of ["Nearest large river", "Nearest large lake or reservoir", LARGE_RIVERS, LARGE_LAKES, "Large river, km", "Large lake, km"]) expect(text).toContain(said);
+  expect(text).not.toMatch(/Nearest (river|lake)/);
+});
+
 test("the title and the dek count places and districts", () => {
   const entries = groundEntries(GROUND.places);
   expect(groundTitle(GROUND.places, entries)).toBe("Ajrakhpur, Barmer and 2 more places, in 2 districts");
   expect(groundDek(50, entries)).toBe(
-    "Relief in elevation bands, rivers and lakes, and every mineral deposit on record within 50 km of the middle of each of the 2 districts where the craft is practised. The 4 places are known here by the district only, not by points of their own."
+    "Relief in elevation bands, large rivers and lakes, and every mineral deposit on record within 50 km of the middle of each of the 2 districts where the craft is practised. The 4 places are known here by the district only, not by points of their own."
   );
   const one = [AJRAKHPUR, DHAMADKA, KHAVDA];
   expect(groundTitle(one, groundEntries(one))).toBe("Ajrakhpur, Dhamadka and Khavda, in Kachchh district");
@@ -160,7 +166,7 @@ test("the title and the dek count places and districts", () => {
   expect(groundDek(50, groundEntries(mixed))).toContain("1 place has a point of its own; 3 places in 2 districts are known here by the district only.");
   const points = [pointed(AJRAKHPUR), { ...pointed(DHAMADKA), longitude: 70 }];
   expect(groundTitle(points, groundEntries(points))).toBe("Ajrakhpur and Dhamadka");
-  expect(groundDek(50, groundEntries(points))).toBe("Relief in elevation bands, rivers and lakes, and every mineral deposit on record within 50 km of each of the 2 places where the craft is practised.");
+  expect(groundDek(50, groundEntries(points))).toBe("Relief in elevation bands, large rivers and lakes, and every mineral deposit on record within 50 km of each of the 2 places where the craft is practised.");
   expect([reachText(50, entries), reachText(50, groundEntries(one)), reachText(50, groundEntries(mixed)), reachText(50, groundEntries(points))]).toEqual([
     "50 km around the middle of each district",
     "50 km around the middle of the district",

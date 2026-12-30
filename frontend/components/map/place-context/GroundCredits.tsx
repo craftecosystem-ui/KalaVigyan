@@ -106,8 +106,8 @@ const TABLE_WORDS: Readonly<Record<EntryMix, TableWords>> = {
 
 const PLACE_COLUMNS: readonly DataColumn[] = [
   { key: "elevation", label: "Elevation" },
-  { key: "river", label: "River, km", numeric: true },
-  { key: "lake", label: "Lake, km", numeric: true },
+  { key: "river", label: "Large river, km", numeric: true },
+  { key: "lake", label: "Large lake, km", numeric: true },
   { key: "deposits", label: "Deposits", numeric: true }
 ];
 
