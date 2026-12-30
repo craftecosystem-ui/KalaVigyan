@@ -1,8 +1,8 @@
 # Putting one drawing into a craft's page
 
 The page stays as it is: its type, titles, colours, order and every sentence. A drawing goes into the
-chapter it explains. If it does what a present figure does, and does it better, it takes that figure's
-place; otherwise it is added.
+chapter it explains. It is always added: nothing that is on main is removed, replaced or moved, also
+where the new drawing shows the same thing as a present figure. A check holds this (below).
 
 ## Which slot
 
@@ -45,7 +45,7 @@ drawing (`.fig-stage`) goes to the edges; the words keep to the page's margins.
 - Colours: a material's `--dye-*` token, or one added to `kv-page-tokens` in `frame.html`. A drawing
   keeps its colours in the dark theme; its label ink must reach 4.5:1 on its ground.
 - A figure that works has `data-script` and `figures/fig-NAME.js`, a real button of 44 px, the keyboard,
-  a status line, and an end state when motion is reduced. If it replaces a figure, it does all that one did.
+  a status line, and an end state when motion is reduced. It leaves the figures beside it as they are.
 
 ## Which files
 
@@ -57,10 +57,15 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
 
 ## How to check
 
-1. The stitch passes, and its count of sentences, sources and figures is not lower than before, except
-   for a figure you replaced on purpose.
-2. No fact, citation, credit, picture or control is gone: compare `git show HEAD:.../index.html` with the
-   new file, for `class="kcite"`, `class="s`, `class="credit"`, `<img` and `<button`.
+1. The stitch passes, and its count of sentences, sources and figures is not lower than before.
+2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's stored page with yours. Every
+   sentence, citation, credit, link, picture, drawing and figure of main must be there, unchanged and in its
+   order; whatever is seen on main at 360, 1440 and 1920 must still be seen; every control of main is used on
+   both pages at 1440 and must be free to press and end the same. It prints what is missing and fails. Every
+   push of a monograph runs it on GitHub as "Nothing lost". Give a new figure an `id` of its own: the
+   check knows an added figure by it. A new cited figure may number figures and sources anew: "Fig. 7" is
+   read as the figure it names and a source's number as the source itself, so a number that names the wrong
+   one fails. "Supports n sentences and m figures" and "lights n sentences" may grow, never shrink.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced:
    edit `tools/wide_pictures/mode.json` on your branch (pages, widths, states, shots) and push; the
    workflow "Wide pictures" returns the pictures and `measured.json`. No page scrolls sideways.
