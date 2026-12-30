@@ -1,6 +1,6 @@
 BP.figure('fig-travel', function (fig, kit) {
   'use strict';
-  var FRAMES = [[286,-320,640],[-787,-1580,3000],[-495,-420,1400],[322,-270,800],[309,-275,560],[428,5,330],[449,161,74]], KM = 9.0171;
+  var FRAMES = [[286,-320,640],[-787,-1580,3000],[-495,-420,1400],[292,-300,860],[309,-275,560],[436,-5,350],[449,161,74]], KM = 9.0171;
   var one = function (name) { return fig.querySelector('[data-' + name + ']'); };
   var list = function (query) { return Array.prototype.slice.call(fig.querySelectorAll(query)); };
   var stage = one('stage'), map = one('map'), card = one('card'), play = one('play'), scale = one('scale');
