@@ -92,6 +92,11 @@ reader to sign in and back, any other failure is thrown), titled "Preview: <titl
   `NEXT_PUBLIC_BUILT_MONOGRAPHS`, and `isMonograph` counts such a craft for the Monograph badge, the
   shelves and the counts. `NEXT_PUBLIC_HANDMADE_MONOGRAPHS` is the same list with `kutch-ajrakh`,
   and `lib/craftOrder.ts` reads it to put these pages first in every list of crafts (decision 0309).
+  `NEXT_PUBLIC_HANDMADE_PICTURES` holds each such page's card picture, read from the page by
+  `lib/server/handmadePictures.ts`: its title picture, or the one its `<meta name="card-picture"
+  content="<key of img/credits.json>" data-focus="50% 30%">` names (empty `content` keeps the title
+  picture and sets the crop only). The served page carries the same picture as `og:image`
+  (`lib/server/builtPageCard.ts`), added when it is served, not in its file.
   `/monographs/:path*` stays `noindex`; the craft's address does not.
   The rewrite serves a document request only: the client router's `RSC: 1` fetch of the address
   answers 404. So every in-app link is a `components/ui/SiteLink`, the only importer of

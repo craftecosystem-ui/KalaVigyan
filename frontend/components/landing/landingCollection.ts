@@ -38,7 +38,7 @@ export function interleaved<T>(groups: readonly (readonly T[])[]): T[] {
 export function documentPlates(catalogue: CraftCatalogue): AtlasPlate[] {
   const byFamily = sortedFamilies(catalogue).map((family) => familyCrafts(catalogue, family).filter(isMonograph).map((craft) => atlasPlate(family, craft)));
   const plates = interleaved(byFamily);
-  const photographed = [...plates.filter((plate) => plate.craft.hero), ...plates.filter((plate) => !plate.craft.hero)];
+  const photographed = [...plates.filter((plate) => plate.picture), ...plates.filter((plate) => !plate.picture)];
   return photographed.sort((a, b) => craftRank(a.craft) - craftRank(b.craft)).map(slimPlate);
 }
 

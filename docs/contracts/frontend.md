@@ -183,6 +183,6 @@ build drops a review kind, or a structure item's kind, it does not know and pars
 | Reading without signing in | `frontend/e2e/public-reading-unit.spec.ts`, and `e2e/release/post-deploy.spec.ts` on the live site after every deploy |
 | The voice dock in a browser | `frontend/e2e/voice-rate.smoke.spec.ts` against the built site |
 | The stream and the explainer views | `frontend/e2e/answer-stream-golden-unit.spec.ts` and `explainer-view-unit.spec.ts` |
-| The atlas | `frontend/e2e/craft-catalogue-unit.spec.ts` |
+| The atlas | `frontend/e2e/craft-catalogue-unit.spec.ts`, `craft-classes-unit.spec.ts` and `atlas-collection-unit.spec.ts`, and `atlas.smoke.spec.ts` against the built site |
 
 Re-read it when a route is added on either side, a screen changes what it reads, or a header is added.

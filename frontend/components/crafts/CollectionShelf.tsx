@@ -30,14 +30,23 @@ function Lead({ shelf, names, priority }: { shelf: AtlasShelf; names?: ShelfName
   const lead = shelf.lead;
   if (!lead) return null;
   const place = cn("snap-start", leadPlacement(shelf.big, shelf.leadEnd));
-  if (lead.craft.hero) return <PhotoCard plate={lead} hero={lead.craft.hero} big={shelf.big} priority={priority} className={place} />;
+  if (lead.picture) return <PhotoCard plate={lead} picture={lead.picture} size={shelf.big ? "bigLead" : "lead"} priority={priority} className={place} />;
   return <CollectionPlate plate={lead} nativeName={names?.get(lead.craft.slug) ?? null} lead className={place} />;
 }
 
+function ShelfPlate({ plate, names }: { plate: AtlasPlate; names?: ShelfNames }) {
+  if (plate.picture) return <PhotoCard plate={plate} picture={plate.picture} size="plate" className="snap-start" />;
+  return <CollectionPlate plate={plate} nativeName={names?.get(plate.craft.slug) ?? null} className="snap-start" />;
+}
+
+type ShelfLevel = 2 | 3 | 4;
+
+const HEADINGS = { 2: "h2", 3: "h3", 4: "h4" } as const;
+
 type ShelfMore = { href: string | null; expandable: boolean; open: boolean; onToggle: () => void; gridId: string };
 
-function ShelfHead({ shelf, level, more }: { shelf: AtlasShelf; level: 2 | 3; more: ShelfMore }) {
-  const Heading = level === 2 ? "h2" : "h3";
+function ShelfHead({ shelf, level, more }: { shelf: AtlasShelf; level: ShelfLevel; more: ShelfMore }) {
+  const Heading = HEADINGS[level];
   return (
     <div className="mb-4 flex flex-wrap items-baseline gap-x-[18px] gap-y-1.5 border-b border-ink-1 pb-3.5">
       <Heading className="flex items-center gap-3 font-reading text-h3 text-ink-1">
@@ -59,7 +68,7 @@ function ShelfHead({ shelf, level, more }: { shelf: AtlasShelf; level: 2 | 3; mo
   );
 }
 
-export function CollectionShelf({ id, shelf, level = 3, all, names, priority = false }: { id?: string; shelf: AtlasShelf; level?: 2 | 3; all?: ShelfAll; names?: ShelfNames; priority?: boolean }) {
+export function CollectionShelf({ id, shelf, level = 3, all, names, priority = false }: { id?: string; shelf: AtlasShelf; level?: ShelfLevel; all?: ShelfAll; names?: ShelfNames; priority?: boolean }) {
   const [open, setOpen] = useState(false);
   const gridId = useId();
   const href = all && "href" in all ? all.href : null;
@@ -72,7 +81,7 @@ export function CollectionShelf({ id, shelf, level = 3, all, names, priority = f
       <div id={gridId} className={GRID}>
         <Lead shelf={shelf} names={names} priority={priority} />
         {[...shelf.plates, ...extra].map((plate) => (
-          <CollectionPlate key={plate.craft.id} plate={plate} nativeName={names?.get(plate.craft.slug) ?? null} className="snap-start" />
+          <ShelfPlate key={plate.craft.id} plate={plate} names={names} />
         ))}
       </div>
     </section>
