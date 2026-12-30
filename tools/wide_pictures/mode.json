@@ -13,9 +13,14 @@
   "udayagiri": "/crafts/Udayagiri-Wooden-Cutlery"
  },
  "widths": [
+  360,
   1440,
   1920,
   2560
  ],
- "text": true
+ "text": true,
+ "probe": "nizamabad",
+ "shots": [
+  "#fig-probe"
+ ]
 }

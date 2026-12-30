@@ -26,44 +26,6 @@
     zoom: 1;
   }
 
-  :where(.kv-wide .kv-fig) p {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig .chart-title {
-    max-width: 38em;
-  }
-
-  .kv-wide .kv-fig :is(.m-key, .br-key, .pm-list) > li,
-  .kv-wide .kv-fig :is(.differs-body, .fig-foot, .lg, .htr) > p {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig .chart-dek {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig .fig-foot > .fig-cap {
-    max-width: 27.5em;
-  }
-
-  .kv-wide .kv-fig .fig-foot > .src-line,
-  .kv-wide .plate .credit {
-    max-width: 30em;
-  }
-
-  .kv-wide .plate .cap,
-  .kv-wide .fig-body :is(p, li).an,
-  .kv-wide .fig-notes p,
-  .kv-wide .kv-fig .qa details > p,
-  .kv-wide .spread > .wide.op .op-t > p {
-    max-width: 28.5em;
-  }
-
-  .kv-wide .kv-fig[id$="differ"] :is(.dr-by, .dr-e, .dq > .st) {
-    max-width: 32em;
-  }
-
   .kv-wide .cr-list {
     display: block;
     max-width: none;

@@ -81,6 +81,9 @@ async function visit(browser, name, width, state) {
   page.on("pageerror", (error) => console.log("page error", name, width, String(error).slice(0, 200)));
   await page.addInitScript((entries) => { for (const [key, value] of Object.entries(entries)) localStorage.setItem(key, value); }, state.set);
   await page.goto(`${TRIAL}${MODE.pages[name]}`, { waitUntil: "load", timeout: 90000 });
+  if (MODE.probe === name) {
+    await page.evaluate((html) => document.querySelectorAll("section.kv-ch .spread")[4].insertAdjacentHTML("afterend", html), readFileSync("../tools/wide_pictures/probe.html", "utf8"));
+  }
   await settle(page);
   const folder = join(OUT, `${name}-${width}${state.name ? `-${state.name}` : ""}`);
   mkdirSync(folder, { recursive: true });
