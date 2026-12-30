@@ -132,9 +132,13 @@ function countedSubFamilies(category: CraftCatalogueCategory, crafts: readonly C
     .sort((a, b) => b.count - a.count);
 }
 
+export function mayLead(picture: CardPicture | null): boolean {
+  return !picture?.note;
+}
+
 export function shelfLead(crafts: readonly CatalogueCraft[]): CatalogueCraft | null {
   const first = crafts.length ? Math.min(...crafts.map(craftRank)) : null;
-  return crafts.find((craft) => craftRank(craft) === first && cardPicture(craft) !== null) ?? null;
+  return crafts.find((craft) => craftRank(craft) === first && cardPicture(craft) !== null && mayLead(cardPicture(craft))) ?? null;
 }
 
 export function sortedFamilies(catalogue: CraftCatalogue): CraftCatalogueCategory[] {
@@ -142,7 +146,7 @@ export function sortedFamilies(catalogue: CraftCatalogue): CraftCatalogueCategor
 }
 
 export function familyShelf(category: CraftCatalogueCategory, crafts: readonly CatalogueCraft[], at: number): AtlasShelf {
-  const lead = shelfLead(crafts) ?? crafts[0];
+  const lead = shelfLead(crafts) ?? crafts.find((craft) => mayLead(cardPicture(craft)));
   const big = crafts.length >= BIG_SHELF;
   const plates = crafts.filter((craft) => craft !== lead).map((craft) => atlasPlate(category, craft));
   const shown = big ? BIG_SHELF_PLATES : SMALL_SHELF_PLATES;

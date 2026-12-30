@@ -1,14 +1,16 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 
 import { expect, test } from "@playwright/test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import { AtlasLists } from "@/components/crafts/AtlasLists";
-import { craftHref, readerCrafts } from "@/lib/atlasCollection";
+import { ledSubFamilyShelves } from "@/components/crafts/shelfLead";
+import { classShelves, craftHref, familyShelf, readerCrafts, sortedFamilies, subFamilyShelves } from "@/lib/atlasCollection";
 import { cardPicture, listedPicture, USED_BY_PERMISSION, type CardPicture, type ListedPicture } from "@/lib/cardPicture";
-import { atlasAddress, classCounts, classLabel, craftClass, shownClasses, shownLine } from "@/lib/craftClasses";
+import { atlasAddress, CRAFT_CLASSES, classCounts, classLabel, craftClass, shownClasses, shownLine } from "@/lib/craftClasses";
 import { parseCraftCatalogue, type CatalogueCraft } from "@/lib/craftCatalogueContract";
 import listed from "@/lib/craftPictures.json";
 import { builtPageWithCard } from "@/lib/server/builtPageCard";
@@ -177,6 +179,28 @@ test("a picture under non-commercial terms does not leave the site in a share ca
 test("a picture used by permission does not leave the site in a share card", () => {
   const picture: CardPicture = { src: "/a.jpg", width: 960, height: 720, alt: "A bead", credit: "Photo: © Victoria and Albert Museum, London, used by permission, IS.1-1983", pageUrl: "https://example.org/", focus: null };
   expect(builtPageWithCard("<head><title>A</title></head>", picture)).not.toContain("og:image");
+});
+
+test("a shelf's large first card never holds a picture that carries a doubt: the next craft with a sure picture leads", () => {
+  const body = parseCraftCatalogue(JSON.parse(readFileSync(GOLDEN, "utf8")));
+  const [family] = sortedFamilies(body);
+  const open = crafts().find((craft) => craft.slug === "Phulkari")!;
+  const named = (slug: string): CatalogueCraft => ({ ...open, id: slug, slug, hero: null });
+  const doubtful = named("Ahmedabad-Sodagari-Block-Print");
+  const plain = named("Bareilly-Zari-Zardoji");
+  const shelf = familyShelf(family, [doubtful, plain, named("Banaras-Zardozi")], 0);
+  expect(shelf.lead?.craft.slug).toBe("Banaras-Zardozi");
+  expect(shelf.plates.map((plate) => plate.craft.slug)).toEqual([doubtful.slug, plain.slug]);
+  expect(shelf.plates[0].picture?.note).toContain("Sodagari");
+  expect(familyShelf(family, [doubtful, plain], 0).lead?.craft.slug).toBe(plain.slug);
+  expect(familyShelf(family, [doubtful], 0)).toMatchObject({ lead: null, plates: [{ craft: { slug: doubtful.slug } }] });
+});
+
+test("no shelf of the whole atlas or of a family's page is led by a picture that carries a doubt", () => {
+  const body = parseCraftCatalogue(JSON.parse(gunzipSync(readFileSync(join(__dirname, "atlasFixture.json.gz"))).toString("utf8")));
+  const shelves = [...CRAFT_CLASSES.flatMap((one) => classShelves(body, one)), ...sortedFamilies(body).flatMap((family) => ledSubFamilyShelves(subFamilyShelves(body, family)))];
+  expect(shelves.length).toBeGreaterThan(20);
+  for (const shelf of shelves) expect(shelf.lead?.picture?.note ?? null, shelf.name).toBeNull();
 });
 
 test("the page as the server writes it links every craft by its address, whatever is shown", () => {

@@ -39,7 +39,10 @@ Banaras Tabla, a carpet of Mirzapur for Bhadohi.
    says plainly what it shows and what is not known. This includes three pictures of a recognisable
    person at work or playing (Banaras Tabla, Bodo Sifung, Pokaran Pottery), named by the owner; the rule
    of 0309 holds for all others.
-6. One picture may stand for two crafts when it truly shows both: the Nirmal gaming box, for Nirmal
+6. A shelf's large first card never holds a picture with a `note`. The first craft of the shelf's best rank
+   with a sure picture leads (item 8 of 0309); without one, the first craft whose card carries no note.
+   The others keep their ordinary card and their line.
+7. One picture may stand for two crafts when it truly shows both: the Nirmal gaming box, for Nirmal
    Paintings and, with its note, for Nirmal Furniture; the black pots of Nizamabad, for Black Pottery and
    for the page of Nizamabad black pottery.
 
