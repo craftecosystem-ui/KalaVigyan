@@ -44,7 +44,7 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | history | ages-told, dabu-roads, dye-change, market-turns | what-survives (B: G43, G44, G46) |
 | people | men-women, round-the-chhipa, how-many, makers; the name is in the lede | one-month and the field's own makers (C: G65); counts by household and worker (C) |
 | body | reach, postures | the three figures of findings (C: G53, G54, G56) |
-| market | dye-shares, gi-unused, seventeen | metre (C: G60), five-in-hundred (C: G65, G74) |
+| market | dye-shares, gi-unused, seventeen, pressed-lifted | metre (C: G60), five-in-hundred (C: G65, G74) |
 | what-if | whole | G04 and G08 stay unknown |
 | kin | neighbour, mud-kin, same-science | keep-out (no published fact for knots and clamps); mud-kin deepens with B (G51) |
 | reading | read-back on three drawn cloths, read-real on one photographed cloth, purple as a card, ask, words | read-back on real cloths (leave from the makers), maker-speaks (C: G65), purple's two orders (A: G22; B: G45) |
@@ -73,7 +73,8 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52744517338 | 23d8ea97 | passed | cloth (foot), body and kin at 360 light, after their last changes. |
 | 52748515221 | 653f08d1 | passed | after the comparison: cloth, table, order, mud, colour, ground, water, history, people, body, kin, reading at 1440; cloth, colour, body in dark and water, people in light at 360; repairs made |
 | 52749389069 | 7f93a40a | passed | the repairs at 1440 (table, order, mud, colour, history, people); history in dark, and table, ground and mud in light at 360. Also cloth to ground, history, people, body and kin in dark at 360 |
-| the run on this commit | | see the branch | fig-sunlight recoloured, three source lists trimmed. **The page as it stands** |
+| 52750771258 | eb1419bd | passed | fig-sunlight recoloured, two source lists trimmed |
+| 52751420765 | 7ffcf049 | passed | fig-pressed-lifted and one note on royal houses added; market at 1440, and in dark at 360. **The page as it stands** |
 
 Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark. The runner now counts 24 strokes and 15 fills (20 and 13 before), since the new drawings lie on light sheets too and its check measures against the dark page. Each chapter with one was opened in dark at 360: nothing drawn was lost to sight.
 
@@ -85,7 +86,7 @@ Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. L
 | Mahabalipuram | 652 | 94 | 61 |
 | Bidriware | 594 | 107 | 75 |
 | Bagru, before | 346 | 29 | 60 |
-| Bagru, now | 367 | 41 | 67 |
+| Bagru, now | 374 | 41 | 68 |
 
 Chapter by chapter, against the nearest chapter of each page (cited sentences / works / figures):
 
@@ -101,16 +102,16 @@ Chapter by chapter, against the nearest chapter of each page (cited sentences / 
 | place 21/4/4 | gravel 28/10/3 | land 38/25/4 | bidar 17/9/3 |
 | water 16/3/3 | gravel 28/10/3 | salt 35/8/5 | soil 40/20/5 |
 | year 7/2/2 | year 28/18/3 | none | none |
-| history 22/5/4 | history 76/25/6 | history 49/24/5 | origins 39/22/4 |
+| history 23/5/4 | history 76/25/6 | history 49/24/5 | origins 39/22/4 |
 | people 12/8/4 | hands 40/9/4 | carvers 40/20/5 | makers 71/28/5 |
 | body 7/3/2 | dust 22/11/4 | none | body 18/7/3 |
-| market 14/6/3 | market 18/7/4 | market 48/21/4 | market 39/19/5 |
+| market 20/8/4 | market 18/7/4 | market 48/21/4 | market 39/19/5 |
 | what-if 8/3/1 | what-if 10/7/1 | what-if 0/3/1 | what-if 2/5/1 |
 | kin 18/12/3 | kin 7/9/1 | kin 13/14/2 | kin 20/24/3 |
 | reading 35/9/5 | reading 93/21/5 | reading 146/26/2 | reading 52/30/4 |
 | differ 25/8/1 | differ 63/26/1 | differ 49/21/1 | differ 21/34/1 |
 
-The figures newly cite 31 facts and 12 works. Some of the cited sentences are one word long (the colours of fig-dye-plants, the tiles of fig-wet-steps), so the sentence count flatters the page a little. Year, market, place, what-if and differ were compared and left as they are: no published fact was left over for them that would not repeat; they wait for the facts in `sending-order.md`.
+The page newly cites 38 facts and 12 works. Some of the cited sentences are one word long (the colours of fig-dye-plants, the tiles of fig-wet-steps), so the sentence count flatters the page a little. Market has a new figure as well (fig-pressed-lifted). Year, place, what-if and differ were compared and left as they are: the published facts still unused were read through, and those that touch them repeat what is told or speak of other towns. They wait for the facts in `sending-order.md`.
 
 Pictures went from 10 to 18. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the 371 facts waiting to be sent are for (`sending-order.md`).
 
