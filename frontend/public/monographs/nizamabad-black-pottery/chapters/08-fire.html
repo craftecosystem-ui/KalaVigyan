@@ -21,6 +21,7 @@
 #fire .ash { fill: var(--sunk); }
 #fire .mk-wall-box { fill: none; stroke: var(--dye-nbp-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-five-fires [data-part] { transition: opacity var(--dur-state) var(--ease-out); } }
+#fire .fr-open { margin-top: var(--space-5); }
 #fire .fr-open > * { min-width: 0; }
 #fire .fr-open .plate { margin: 0; }
 #fire .fr-open .plate .ph { aspect-ratio: 3 / 2; }
@@ -114,6 +115,7 @@
 #fig-clay-events .glow, #fig-clay-events .heatbar { fill: var(--dye-kesari); }
 #fig-clay-events .marker { fill: var(--dye-nbp-black); }
 #fig-clay-events .tick { stroke: var(--dye-nbp-black); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-clay-events svg[data-fit] text[x="168"] { transform: translateX(6px); }
 #fig-clay-events .tick.kin { stroke-dasharray: 2 2; }
 #fig-clay-events svg[data-fit] .lab.kin-l { font-style: italic; }
 #fig-clay-events svg[data-fit] .ev { fill: var(--ink-2); }
