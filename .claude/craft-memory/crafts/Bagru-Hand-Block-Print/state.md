@@ -69,7 +69,8 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52740969610 | 98620480 | passed | place, water, year, history, people, market, what-if; repairs made |
 | 52742137505 | 1d1c5d73 | passed | cloth, ground, body, kin, reading, differ, and water and people after repairs; repairs made |
 | 52742888414 | 82b05cab | passed | table, colour, ground, what-if, reading, market (first part) and differ after repairs |
-| 52743510132 | 99c3c65c | passed | at 360: kin, ground, reading and differ in light; answer, order, mud, place, market, table in dark. **This is the page as it stands** |
+| 52743510132 | 99c3c65c | passed | at 360: kin, ground, reading and differ in light; answer, order, mud, place, market, table in dark. |
+| 52744517338 | 23d8ea97 | passed | cloth (foot), body and kin at 360 light, after their last changes. **This is the page as it stands** |
 
 Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes still open, all looked at: blank columns beside `fig-vat` and `fig-working-cloth`; strokes and fills of the drawn cloth that are dark by nature, inside light rims.
 
