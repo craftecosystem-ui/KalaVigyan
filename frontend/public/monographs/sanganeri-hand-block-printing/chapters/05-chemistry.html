@@ -49,7 +49,7 @@
 #chemistry .m-cloth { fill: var(--dye-cloth); }
 #chemistry .m-harda { fill: var(--sg-harda); }
 #chemistry .m-tinge { fill: var(--sg-tinge); }
-#chemistry .m-red { fill: var(--dye-madder); }
+#chemistry .m-red { fill: var(--dye-begar-red); }
 #chemistry .m-ochre { fill: var(--dye-red-ochre); }
 #chemistry .m-sky { fill: var(--sg-sky); }
 #chemistry .m-indigo { fill: var(--dye-indigo); }
@@ -83,13 +83,13 @@
 #fig-invisible-alum .ga-clear { fill: var(--sg-harda); }
 #fig-invisible-alum .ga-cup { fill: var(--sg-harda); stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
 #fig-invisible-alum .ga-geru { fill: url(#fig-invisible-alum-geru); stroke: var(--ink-2); stroke-width: 0.6; vector-effect: non-scaling-stroke; }
-#fig-invisible-alum .ga-red { fill: var(--dye-madder); }
+#fig-invisible-alum .ga-red { fill: var(--dye-begar-red); }
 #fig-invisible-alum .ga-rk { fill: none; stroke: var(--sg-black); stroke-linecap: round; stroke-linejoin: round; }
 #fig-invisible-alum .ga-rkf { fill: var(--sg-black); }
 #fig-chem-one-bath .ob-main .ob-gd { fill: var(--dye-cloth); }
 #fig-chem-one-bath .ob-main[data-step="rekh"] .ob-gd, #fig-chem-one-bath .ob-main[data-step="datai"] .ob-gd, #fig-chem-one-bath .ob-main[data-step="wash"] .ob-gd { fill: var(--sg-harda); }
 #fig-chem-one-bath .ob-main[data-step="dye"] .ob-gd { fill: var(--sg-tinge); }
-#fig-chem-one-bath .ob-dt { fill: var(--dye-madder); }
+#fig-chem-one-bath .ob-dt { fill: var(--dye-begar-red); }
 #fig-chem-one-bath .ob-main[data-step="datai"] .ob-main-dt, #fig-chem-one-bath .ob-main[data-step="wash"] .ob-main-dt { fill: url(#fig-chem-one-bath-geru); }
 #fig-chem-one-bath .ob-main[data-step="rekh"] .ob-main-dt { visibility: hidden; }
 #fig-chem-one-bath .ob-rk { fill: none; stroke: var(--sg-black); stroke-linecap: round; stroke-linejoin: round; }
@@ -135,9 +135,9 @@
 #fig-dhawai .dh-ves { fill: none; stroke: var(--ink-1); stroke-width: 1.4; stroke-linejoin: round; }
 #fig-dhawai .dh-liq { fill: var(--raised); stroke: var(--ink-2); stroke-width: 1; }
 #fig-dhawai .dh-bag { fill: var(--raised); stroke: var(--ink-1); stroke-width: 1.1; }
-#fig-dhawai .dh-stain { fill: var(--dye-madder); fill-opacity: 0.22; }
+#fig-dhawai .dh-stain { fill: var(--dye-begar-red); fill-opacity: 0.22; }
 #fig-dhawai .dh-patch { fill: var(--dye-cloth); fill-opacity: 0.55; }
-#fig-dhawai .dh-dt { fill: var(--dye-madder); }
+#fig-dhawai .dh-dt { fill: var(--dye-begar-red); }
 #fig-dhawai .dh-rk { fill: none; stroke: var(--sg-black); stroke-linecap: round; stroke-linejoin: round; }
 #fig-dhawai .dh-rkf { fill: var(--sg-black); }
 #fig-dhawai .dh-pic { max-width: 360px; }
@@ -164,7 +164,7 @@
 #fig-sun-bleach .sb-bed { fill: var(--sunk); }
 #fig-sun-bleach .sb-strata { fill: none; stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 6 4; }
 #fig-sun-bleach .sb-fib { fill: var(--dye-cloth); stroke: var(--ink-2); stroke-width: 1; }
-#fig-sun-bleach .sb-lake { fill: none; stroke: var(--dye-madder); stroke-width: 6; }
+#fig-sun-bleach .sb-lake { fill: none; stroke: var(--dye-begar-red); stroke-width: 6; }
 #fig-sun-bleach .sb-gfib { fill: var(--sg-tinge); stroke: var(--ink-2); stroke-width: 1; transform-box: fill-box; transform-origin: center; }
 #fig-sun-bleach .sb-sec[data-wet="on"] .sb-gfib { transform: scale(1.08); }
 #fig-sun-bleach .sb-sec[data-sun="on"][data-wet="on"] .sb-gfib { fill: var(--dye-cloth); }
@@ -781,7 +781,7 @@
 #fig-vat-dips .vd-art { display: block; width: 100%; height: auto; background: var(--raised); border-radius: var(--radius-plate); }
 #fig-vat-dips .vd-earth { fill: var(--dye-mud); opacity: 0.55; }
 #fig-vat-dips .vd-wall { fill: none; stroke: var(--ink-1); stroke-width: 3; stroke-linejoin: round; }
-#fig-vat-dips .vd-liq { fill: var(--map-water); fill-opacity: 0.55; }
+#fig-vat-dips .vd-liq { fill: var(--rule-strong); fill-opacity: 0.35; }
 #fig-vat-dips .vd-top { fill: none; stroke: var(--ink-2); stroke-width: 1.4; }
 #fig-vat-dips .vd-c { fill: var(--dye-cloth); stroke: var(--ink-1); stroke-width: 1.2; stroke-linejoin: round; }
 #fig-vat-dips .vd-fold { fill: none; stroke: rgb(28 24 21 / 0.28); stroke-width: 1.4; }
@@ -986,6 +986,106 @@
 <div class="spread">
 <div class="main prose"><p><span class="s" data-src="ef5b0ebc">The GI application’s dye list includes palas for flame yellow, safflower for golden yellow, haldi for yellow, neel for blue, harsinghar for orange-brown and Terminalia chebula for deep yellow.</span> <span class="s" data-src="690a9cf7">Sanganer’s craftsmen use chemical dyes in abundance, and natural dyes only for specific orders.</span> <span class="s" data-src="049cada8">A 2013 study measured pH 6.8 to 7.3, near neutral, in the wastewater of Sanganer’s dyeing and printing units, because salt and caustic slurry offset the acids used in diazotization.</span></p></div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread" data-sf>
+<style>
+#sf-chemistry details { border-top: 1px solid var(--rule-strong); }
+#sf-chemistry details:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+#sf-chemistry details + details { border-top: 1px solid var(--rule); }
+#sf-chemistry details > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 48px; padding-block: 10px; list-style: none; cursor: pointer; font: 600 var(--text-body-sm)/1.35 var(--font-ui); color: var(--indigo); }
+#sf-chemistry details > summary::-webkit-details-marker { display: none; }
+#sf-chemistry details > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin-inline-end: 4px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+#sf-chemistry details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+#sf-chemistry details > summary:hover { color: var(--indigo-hover); text-decoration: underline; text-underline-offset: 3px; }
+#sf-chemistry .sf-body { padding-block: var(--space-2) var(--space-6); }
+#sf-chemistry .sf-body h3 { margin-top: var(--space-5); font: 400 var(--text-h3)/1.25 var(--font-headline); color: var(--ink-1); }
+#sf-chemistry .sf-body h3:first-child { margin-top: 0; }
+#sf-chemistry .sf-body p { margin-top: var(--space-2); }
+</style>
+<div class="main prose" id="sf-chemistry">
+<details>
+<summary>More the sources say about the red and the black</summary>
+<div class="sf-body">
+<h3>The red</h3>
+<p><span class="s" data-src="a334d52f">In the alizarin bath, alizarin, C<sub>14</sub>H<sub>8</sub>O<sub>4</sub>, reacts with the alum mordant, aluminium sulphate, Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, and gives red where alum was printed.</span>
+<span class="s" data-src="3e2a9137">Alum printed as a paste fixes the red only where it was applied.</span>
+<span class="s" data-src="450dddd1">Crookes ordered a madder lake’s colours by the oxide that holds it: red, rose or pink with alumina; black, violet or lilac with iron; chocolate with both.</span>
+<span class="s" data-src="f40493f9">A history of Indian cotton dyeing says the same of the madder dyers: alum made the cloth red, iron acetate black.</span>
+<span class="s" data-src="15a141cf">A study of onion and pomegranate dyes on cotton confirmed how much the fastness of a natural dye rests on its mordant.</span>
+<span class="s" data-src="59e94e90">Crookes knew alum as sulphate of alumina and sulphate of potassa combined with water, and iron as the only impurity in it likely to cause trouble.</span></p>
+<h3>Other roots, other towns</h3>
+<p><span class="s" data-src="f3b0b7c8 dbe748f0 f91e9d7b">On the Coromandel Coast the bath was chay root, which gives red with the alum mordant and black with the iron.</span>
+<span class="s" data-src="614a0289">Hadaway recorded that the cotton painters of the Madras Presidency boiled their prepared cloth in powdered Bengal madder until all the colouring matter was taken up and a clear liquid remained.</span>
+<span class="s" data-src="15461899">The Indian reds, al, munjeet and chay root, are chemically different from one another and from dyer’s madder, and most artisans now use synthetic alizarin.</span>
+<span class="s" data-src="b7c6f3ad">That alizarin was one of the first chemical red dyes, invented in 1868 by the German chemists Graebe and Liebermann, and it quickly superseded madder, the GI journal for Kutch Ajrakh tells.</span></p>
+<h3>The black</h3>
+<p><span class="s" data-src="dd91a048 b4425a40">Ferrous ions form a blue-black iron(III)-tannate with tannins such as harda’s: the ferrous tannate meets the oxygen of the air, Fe<sup>2+</sup> becomes Fe<sup>3+</sup>, and the ferric tannate is darker.</span>
+<span class="s" data-src="7c35675f">The colour comes from a charge transfer inside the dye complex, which strongly absorbs red light of 600 to 700 nm, most of all at 620 nm at pH 4.</span>
+<span class="s" data-src="5e1f44c7 bc1f64a4">Iron and tannins together have long given deep blacks, greys and browns.</span>
+<span class="s" data-src="c122891f">How dark depends on the strength of the liquor, Hummel wrote: at about 6° Tw. iron liquor gives a black on calico dyed with alizarin, from 4° Tw. down shades of purple or lilac.</span>
+<span class="s" data-src="1c89b357">He also saw a saving in it: when tannin fixes the iron, the dark of the iron tannate adds to the colour dyed afterwards, so dark colours need less dye.</span>
+<span class="s" data-src="40944f3d">Printers at Wallajah, Hadaway recorded, once made their iron black with jaggery, babul seeds in their skins and alum, and left it only eight days, against three weeks for the usual iron liquor.</span></p>
+<h3>What the black costs the cloth</h3>
+<p><span class="s" data-src="73559ae5">Iron-tannate-dyed cotton lost its tensile strength faster than undyed cotton when both were aged in the laboratory.</span>
+<span class="s" data-src="21e41a43">The acid of the dyeing splits the cellulose, and iron speeds the damage.</span>
+<span class="s" data-src="cf336d35 e27079e0 9c6eb171">A block-printed Indian fragment in the Met shows it: iron acetate from fermented scrap iron, printed as a paste over myrobalan, gave a darker purple, and there the fibre is lost.</span>
+<span class="s" data-src="f6dcc01b">In Masulipatnam iron acetate has replaced indigo for larger black areas despite its known corrosive qualities.</span>
+<span class="s" data-src="8f4e8051">With age the black itself can turn browner, as the complex breaks down into brown quinones, iron(III) oxides and yellow ellagic acid.</span></p>
+</div>
+</details>
+<details>
+<summary>More the sources say about the white: dung, sun and chlorine</summary>
+<div class="sf-body">
+<h3>What the dung does</h3>
+<p><span class="s" data-src="aaca5bc3">Cow dung, a mixture of faeces and urine at 3 to 1, is mainly lignin, cellulose and hemicelluloses, with minerals such as nitrogen, potassium and traces of iron.</span>
+<span class="s" data-src="0a4d3f23">It is alive with microbes, <i>Bacillus</i>, <i>Corynebacterium</i> and <i>Lactobacillus</i> among them, and isolates from it make enzymes such as protease and lipase.</span>
+<span class="s" data-src="3d37d656">Hummel gave the calico printers’ dunging three tasks: to fix the mordant that is still loose, to keep the unprinted cloth from being mordanted and soiled, and to take off the thickening; their hot baths held cow dung, arsenate or phosphate of soda, silicate of soda or chalk.</span>
+<span class="s" data-src="a48cfa0c">The use was apparently old, Crookes wrote: Swiss calico printers and dyers had it in the middle of the eighteenth century.</span>
+<span class="s" data-src="ba957888">By 1869, wrote O’Neill, the chief substitutes for dung were arsenite and arseniate of soda, silicate of soda and phosphate of lime.</span>
+<span class="s" data-src="e1560064">Arsenites and silicates did one thing dung does not, he thought: they neutralise the acid left in the mordant and throw down more oxide on the cloth.</span></p>
+<h3>What the sun does</h3>
+<p><span class="s" data-src="81ca3445">In Indian block printing the cleaning is repeated several times, and in between the cloth is laid in the sun to be bleached by oxidation.</span>
+<span class="s" data-src="572e5d94">In chintz the cloth is washed and bleached between each colour.</span>
+<span class="s" data-src="3d0ab9ce">Ample sunlight was one of the fixed things of the Indian process that early European printers could hardly overcome.</span>
+<span class="s" data-src="7fb52529">A reconstruction of a chintz put full-spectrum sun lamps in its place, through repeated rounds of dunging and bleaching.</span>
+<span class="s" data-src="2d979b12">How light bleaches has been studied on paper: chromophores take up the light and make reactive peroxides or free radicals, and these change the colour chemically, usually by oxidation.</span>
+<span class="s" data-src="4295c665">On cellulose and cotton, a review of 2023 states, light more probably breaks a dye down by oxidation, on protein fibres more likely by reduction.</span>
+<span class="s" data-src="7d3d64c4">Acidic dyes such as alizarin fade faster, the same review says, at a pH above their pKa, where most of the molecules carry a negative charge.</span></p>
+<h3>Why a held dye lasts longer</h3>
+<p><span class="s" data-src="2ff68de5">Light fastness is a dye’s resistance to fading by light, and deeper shades generally fade less, because the many dye molecules hold the fading back.</span>
+<span class="s" data-src="9b5a01c0">Even a held dye is not safe for ever: in a study of 2020 ultraviolet light degraded alizarin bound to an aluminium oxide film, turning its catechol groups into carbonyl groups.</span>
+<span class="s" data-src="e964720e">In another, of 2021, alizarin bound to zinc oxide nanoparticles and spun into nylon held its colour 2.6-fold better in a lightfastness test, measured as ΔE*, than nylon dyed with alizarin directly.</span></p>
+<h3>What bleaching costs, and the chlorine way</h3>
+<p><span class="s" data-src="a1500927">Light and chemicals can yellow cotton, and bleaching can lessen it, by oxidation or by reduction.</span>
+<span class="s" data-src="a5771897">But conservators generally accept that bleaching damages the cotton.</span>
+<span class="s" data-src="a7d2f9d8">Chlorine in place of bleaching on grass was first used for garancin-dyed goods in France in 1847, wrote Crookes, with Blech, Steinbach and Mantz.</span>
+<span class="s" data-src="d974e555">Moist heat frees hypochlorous acid, he explained, which oxidises the little colouring matter that clings to the white parts.</span></p>
+</div>
+</details>
+<details>
+<summary>More the sources say about the blue and the yellow</summary>
+<div class="sf-body">
+<h3>Into the vat without colour</h3>
+<p><span class="s" data-src="b45637e8">Indigo comes from the leaves of the shrub <i>Indigofera tinctoria</i>.</span>
+<span class="s" data-src="0d470d0d">Synthetic indigo and alizarin are now the more usual, though they go through the old, slow processes.</span>
+<span class="s" data-src="c41f6810">Indigo, C<sub>16</sub>H<sub>10</sub>N<sub>2</sub>O<sub>2</sub>, does not dissolve in water.</span>
+<span class="s" data-src="7a51f227 a5761723">So it has to become leucoindigo, which does, and in a fermentation vat bacteria do that work.</span>
+<span class="s" data-src="b0e2ad25 a026f5b6">The fermentation runs without air in a strongly alkaline bath: in the traditional Japanese procedure lime hydrate keeps the mixture above pH 10.3 to 10.5.</span></p>
+<h3>Out of the vat into the blue</h3>
+<p><span class="s" data-src="11b0e788">Because indigo has poor affinity for the fabric in water, the first dip gives a pale sky blue, and the cloth is dipped and oxidised again until the shade is dark enough.</span>
+<span class="s" data-src="82fdc873 00cedcde">A brief spell in the air turns the leucoindigo on the textile back into indigo.</span>
+<span class="s" data-src="84e0cfb0 e230b71d">The insoluble blue then holds to the fibre.</span>
+<span class="s" data-src="6b70f138">Kutch Ajrakh’s sources give the times and the look of it: there the cloth goes into the indigo for 10 to 15 minutes.</span>
+<span class="s" data-src="8b628467">It comes out bright green, and turns blue as oxygen meets the dye on the fibres.</span>
+<span class="s" data-src="9950e260">For the darkest blues it may be dipped three or four times.</span></p>
+<h3>The yellow and its helpers</h3>
+<p><span class="s" data-src="92cccda1">For the yellow, Bagru’s GI journal has four people hold the dabu-printed cloth while a fifth rubs on turmeric and pomegranate rind with a loose-woven woollen cloth.</span>
+<span class="s" data-src="cd9ee2cf">Turmeric’s curcumin can hold a metal: its diketones become enolates, which bind metal ions.</span>
+<span class="s" data-src="afcb6ddf">Pomegranate holds punicalagin, an ellagitannin.</span>
+<span class="s" data-src="04aa2b0f">Sodium nitrite, used with dilute acid at Sanganer to fix indigo and rapid dyes, is NaNO<sub>2</sub>, itself a precursor to dyes.</span></p>
+</div>
+</details>
+</div>
 </div>
 </div>
 </section>

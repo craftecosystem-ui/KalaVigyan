@@ -100,7 +100,6 @@
 #fig-body .hdl { fill: var(--ink-2); stroke: var(--ink-1); stroke-width: 0.8; }
 #fig-body .hdl-max { fill: none; stroke: var(--ink-1); stroke-width: 0.8; stroke-dasharray: 2 2; }
 #fig-body .hdl-new { fill: var(--raised); stroke: var(--ink-1); stroke-width: 1.2; }
-#fig-body .bo-a { --pr-skin: #A8714B; --pr-shirt: #E3E0D6; --pr-line: #2A211C; --pr-cloth: #7C8794; --pr-apron: #C9BFA6; --pr-hair: #211B18; --pr-shade: #B9BEB5; }
 #fig-body .pr-sh { fill: var(--pr-shade); opacity: .5; }
 #fig-body .pr-sk { fill: var(--pr-skin); stroke: var(--pr-line); stroke-width: 1.3; stroke-linejoin: round; }
 #fig-body .pr-st { fill: var(--pr-shirt); stroke: var(--pr-line); stroke-width: 1.4; stroke-linejoin: round; }
@@ -373,6 +372,38 @@
 </ul>
 </div>
 </div>
-
+<div class="spread" data-sf>
+<style>
+#sf-kin details { border-top: 1px solid var(--rule-strong); }
+#sf-kin details:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+#sf-kin details + details { border-top: 1px solid var(--rule); }
+#sf-kin details > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 48px; padding-block: 10px; list-style: none; cursor: pointer; font: 600 var(--text-body-sm)/1.35 var(--font-ui); color: var(--indigo); }
+#sf-kin details > summary::-webkit-details-marker { display: none; }
+#sf-kin details > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin-inline-end: 4px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+#sf-kin details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+#sf-kin details > summary:hover { color: var(--indigo-hover); text-decoration: underline; text-underline-offset: 3px; }
+#sf-kin .sf-body { padding-block: var(--space-2) var(--space-6); }
+#sf-kin .sf-body h3 { margin-top: var(--space-5); font: 400 var(--text-h3)/1.25 var(--font-headline); color: var(--ink-1); }
+#sf-kin .sf-body h3:first-child { margin-top: 0; }
+#sf-kin .sf-body p { margin-top: var(--space-2); }
+</style>
+<div class="main prose" id="sf-kin">
+<details>
+<summary>More the sources say about four sister crafts</summary>
+<div class="sf-body">
+<h3>Bagru</h3>
+<p><span class="s" data-src="7815e0a7 8e7f8fef aae23bec">Bagru Hand Block Print is a registered geographical indication, made in Bagru, Kaladera, Jahota and Jairampura in Jaipur district, with Bagru town as its main centre.</span>
+<span class="s" data-src="9f2bc879"><i>Chhipa</i> literally means people who stamp or print, Raj writes, and the community came to Bagru from Sawai Madhopur.</span></p>
+<h3>Kutch Ajrakh</h3>
+<p><span class="s" data-src="93e225b2 dc7ece8f">Kutch Ajrakh is an elaborate block-printing technique of direct and resist printing and dyeing, made by Khatri artisans as a double-sided textile.</span></p>
+<h3>Bagh</h3>
+<p><span class="s" data-src="efc97a55 f7406b43">Bagh prints are named after Bagh, a small tribal town in Dhar district of Madhya Pradesh, and known by geometric repeating patterns, mainly in red and black, on a white base.</span>
+<span class="s" data-src="a81ab9cc">Bagh printing is also called <i>thappa chappai</i>, and was previously known as alizarin printing.</span></p>
+<h3>Dabu</h3>
+<p><span class="s" data-src="0013afaa 0fb1a461 26b28010 d56aaeea f8e9ed8a">Dabu is a mud-resist hand block printing technique; its name comes from the Hindi <i>dabana</i>, to press, and a paste of clay, lime and gum keeps the dye from the parts it covers.</span></p>
+</div>
+</details>
+</div>
+</div>
 </div>
 </section>

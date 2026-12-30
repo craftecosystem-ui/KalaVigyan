@@ -33,7 +33,7 @@
 #history .place-k { fill: none; stroke: var(--terracotta); stroke-width: 2; }
 #history .lab.halo { paint-order: stroke; stroke: var(--map-label-halo); stroke-width: 3px; stroke-linejoin: round; }
 #history .m-cloth { fill: var(--dye-cloth); }
-#history .m-red { fill: var(--dye-madder); }
+#history .m-red { fill: var(--dye-begar-red); }
 #history .m-black { fill: var(--dye-kut); }
 #history .m-indigo { fill: var(--dye-indigo); }
 #history .m-turmeric { fill: var(--dye-turmeric); }
@@ -41,7 +41,7 @@
 #history .m-yellow { fill: var(--dye-sng-yellow, var(--rule-strong)); }
 #history .m-purple { fill: var(--dye-sng-purple, var(--rule-strong)); }
 #history .m-gold { fill: var(--dye-sng-gold, var(--rule-strong)); }
-#history .m-redline { stroke: var(--dye-madder); stroke-width: 1.4; }
+#history .m-redline { stroke: var(--dye-begar-red); stroke-width: 1.4; }
 #history .m-leaf { fill: none; stroke: var(--ink-2); stroke-width: 1; }
 #history .seal { fill: none; stroke: var(--chart-emph); stroke-width: 2.4; }
 #history .rec { fill: none; stroke: var(--ink-2); stroke-width: 1; }
@@ -50,7 +50,7 @@
 #history .m-none { fill: var(--raised); }
 #history .m-leafl { fill: none; stroke: var(--ink-2); stroke-width: 0.6; }
 #history .m-glyph { fill: none; stroke: var(--dye-kut); stroke-width: 0.8; }
-#history .m-bord { fill: none; stroke: var(--dye-madder); stroke-width: 1; }
+#history .m-bord { fill: none; stroke: var(--dye-begar-red); stroke-width: 1; }
 #history .m-scroll { fill: none; stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 2 1.5; }
 #history .m-pall { fill: none; stroke: var(--ink-2); stroke-width: 0.6; }
 #history .m-run { fill: none; stroke: var(--ink-2); stroke-width: 0.8; }
@@ -297,6 +297,35 @@
 <details class="fig-table"><summary>All 3 values</summary><div class="fig-scroll" role="region" aria-label="The values, as a table" tabindex="0"><table><caption>Screen printing at Sanganer and Jaipur</caption><thead><tr><th scope="col">When</th><th scope="col">What</th><th scope="col">Count</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">2016</th><td>Printing done on screens, Jaipur</td><td>almost four-fifths</td><td>Indian Textile Journal</td></tr><tr><th scope="row">about 1960</th><td>Screen printing arrives</td><td>with Khatri migrants</td><td>Jain and Hada; India Water Portal</td></tr><tr><th scope="row">mid 1970s</th><td>Screen printing gains recognition</td><td></td><td>Indian Textile Journal</td></tr></tbody></table></div></details>
 </div>
 </figure></div>
-
+<div class="spread" data-sf>
+<style>
+#sf-history details { border-top: 1px solid var(--rule-strong); }
+#sf-history details:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+#sf-history details + details { border-top: 1px solid var(--rule); }
+#sf-history details > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 48px; padding-block: 10px; list-style: none; cursor: pointer; font: 600 var(--text-body-sm)/1.35 var(--font-ui); color: var(--indigo); }
+#sf-history details > summary::-webkit-details-marker { display: none; }
+#sf-history details > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin-inline-end: 4px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+#sf-history details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+#sf-history details > summary:hover { color: var(--indigo-hover); text-decoration: underline; text-underline-offset: 3px; }
+#sf-history .sf-body { padding-block: var(--space-2) var(--space-6); }
+#sf-history .sf-body h3 { margin-top: var(--space-5); font: 400 var(--text-h3)/1.25 var(--font-headline); color: var(--ink-1); }
+#sf-history .sf-body h3:first-child { margin-top: 0; }
+#sf-history .sf-body p { margin-top: var(--space-2); }
+</style>
+<div class="main prose" id="sf-history">
+<details>
+<summary>More the sources say about beginnings and turns</summary>
+<div class="sf-body">
+<h3>Who began it</h3>
+<p><span class="s" data-src="b922a545">Jain and Hada credit Sawai Jai Singh with the foundation of this printing: he invited artists and craftsmen to Sanganer, especially from Gujarat and Malwa.</span>
+<span class="s" data-src="a9fe7b82">Wikipedia dates the prints to between the 16th and 17th centuries, and says that by 1800 Sanganer had a well-established production house of block printing.</span></p>
+<h3>Trade by rail, and the coming of the screen</h3>
+<p><span class="s" data-src="8df09925">The Rajputana Gazetteer named Sanganer chintz, with cotton, grain, oil-seeds and coarse cloth, among the main exports that the railway carried out of Jaipur State.</span>
+<span class="s" data-src="379beae9">From the 1960s screen printing, cheaper and faster, with synthetic dyes and chemical bleaching, displaced the laborious hand block at Sanganer.</span>
+<span class="s" data-src="4fd58283">Many printing families went over to mill-made cloth, synthetic dyes and screens, Jain and Hada write, and only a very few kept to the traditional methods.</span></p>
+</div>
+</details>
+</div>
+</div>
 </div>
 </section>

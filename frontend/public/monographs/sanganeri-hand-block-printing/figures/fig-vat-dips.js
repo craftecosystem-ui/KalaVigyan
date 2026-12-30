@@ -6,7 +6,7 @@ BP.figure('fig-vat-dips', function (fig, kit) {
   var again = fig.querySelector('[data-again]');
   var steps = Array.prototype.slice.call(fig.querySelectorAll('.vd-steps li'));
   var MOST = 4;
-  var state = { at: 'air', dips: 0 };
+  var state = { at: 'air', dips: MOST };
   var AFTER = ['', 'the cloth is a pale sky blue', 'the blue is darker', 'darker again', 'a deep blue'];
 
   function paint() {
@@ -53,5 +53,5 @@ BP.figure('fig-vat-dips', function (fig, kit) {
     go.focus();
   });
   controls.hidden = false;
-  fresh();
+  paint();
 });
