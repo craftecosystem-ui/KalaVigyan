@@ -1,65 +1,182 @@
 [
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "Fig. #fig-murti-stages, the pencil line",
-    "now": "Fig. #fig-pencil-line, the pencil line",
-    "reason": "Row 1, Pencil: the pencil line is drawn in the figure titled \"Pencil rubs off; the scored line stays\"."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-reach",
+    "reason": "Drawn anew: stick figure to a real person who leans over the table; every distance, label and the slider kept"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "Fig. #fig-murti-stages, the pencil line",
-    "now": "Fig. #fig-pencil-line, the pencil line",
-    "reason": "Row 2, Scored: the same figure says \"the same line scored over with a tool\"."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-postures",
+    "reason": "Drawn anew: stick figures to six drawn people; all six names and texts kept"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "the carver’s rough-shaping with a tagi, Fig. #fig-time-map",
-    "now": "the carver’s rough-shaping with a tagi, Fig. #fig-two-orders",
-    "reason": "Row 3, Roughed out: the two orders of work say \"rough-shaped with a tagi\"."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-tables-grew",
+    "reason": "Drawn anew: stick figures to people at each table; all heights and texts kept"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "the GI’s finished surfaces; Fig. #fig-blow-too-many",
-    "now": "the GI’s finished surfaces; Fig. #fig-finish",
-    "reason": "Row 7, Finished: the figure of the finishes goes from file marks to zinc powder."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-short-handle",
+    "reason": "Drawn anew: skeleton to a person seen from behind; all sore places kept"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-which-mountain",
-    "was": "The marks stand at the district centres, as on Fig. #fig-forest-quarry",
-    "now": "The marks stand at the district centres, as on Fig. #fig-stone-map",
-    "reason": "The stone map's key says its circles stand at their district's centre."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-safer-table",
+    "reason": "Drawn anew: stick figure to a real person; all measures kept"
   },
   {
-    "page": "nizamabad-black-pottery",
-    "figure": "fig-story",
-    "was": "The vase traced in the first figure, drawn at each step",
-    "now": "The vase traced in Fig. #fig-close-the-lid, drawn at each step",
-    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-vat",
+    "reason": "Drawn anew: stick figure to a dyer with rope and cloth; all depths and the slider kept"
   },
   {
-    "page": "nizamabad-black-pottery",
-    "figure": "what-if",
-    "was": "drawn on the vase traced in the first figure.",
-    "now": "drawn on the vase traced in Fig. #fig-close-the-lid.",
-    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-hands-off",
+    "reason": "Drawn anew: stick men to washers, a carver, printers and dyers; the yellow now seen from the side"
   },
   {
-    "page": "nizamabad-black-pottery",
-    "figure": "fig-two-blacks",
-    "was": "air at the outer face, after",
-    "now": "air at the outer face",
-    "reason": "The lecture notes on Black-and-Red Ware say which parts got air and which did not, and give no order in time."
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-men-women",
+    "reason": "Drawn anew: signs to three men and three women at their tables; all numbers kept"
   },
   {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-one-slice",
-    "was": "The GI journal makes a typical Mamallapuram piece in six stages",
-    "now": "The GI journal says a typical Mamallapuram piece is done in six stages",
-    "reason": "The journal describes the work, it does not make the piece; its words are \"A typical stone sculpture of Mammalapuram is done is six stages.\""
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-round-the-chhipa",
+    "reason": "Drawn anew: signs to people at work; all names kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-learned",
+    "reason": "Drawn anew: seven signs to seven printers; the count and colours kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-wrong-colours",
+    "reason": "Drawn anew: one leaf shape to the page's own flower; same colours, same order"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-three-muds",
+    "reason": "Drawn anew: one leaf shape to the page's own flower; same colours and question marks"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-three-dusts",
+    "reason": "Drawn anew: leaf shape to the page's flower under the same dust"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-second-mud",
+    "reason": "Drawn anew: leaf shape to the page's flower; same five shades"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-two-greens",
+    "reason": "Drawn anew: leaf shape to the page's flower; same colours"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-mud-year",
+    "reason": "Drawn anew: two small leaf prints to two small flowers"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-market-turns",
+    "reason": "Drawn anew: leaf prints to flowers in the same colours"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-one-mistake",
+    "reason": "Drawn anew: leaf shape to the page's flower; same faults and question marks"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-cream-or-white",
+    "reason": "Drawn anew: eight tiles with one leaf to two strips of printed cloth; same eight steps, colours and texts"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-crackle",
+    "reason": "Drawn anew: three small sections to one large section under one slider; the three steps, their titles and descriptions kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-two-cloths",
+    "reason": "Drawn anew: the pattern is as before; the five numbers can now be pressed"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-two-cloths-drawn",
+    "reason": "Drawn anew: the flower is as before; the seam has a grip and begins further right"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hands-off",
+    "was": "The yellow is seen from above.",
+    "now": "The yellow is seen from the side.",
+    "reason": "The drawing now shows it from the side"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "A dashed leaf is a mud past",
+    "now": "A dashed flower is a mud past",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "The three sections are drawn, enlarged and not to scale.",
+    "now": "The section is drawn, enlarged and not to scale, and it stands under the line in the photograph.",
+    "reason": "One section under a slider took the place of three"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
   }
 ]
