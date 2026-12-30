@@ -76,10 +76,23 @@
     var held = new Map(), waiting = new Set(), timer = 0, watch = null;
     function zoom() { return parseFloat(getComputedStyle(root).fontSize) / 16 || 1; }
     function free(text) { text.style.removeProperty('--k'); held.delete(text); }
+    function spare(svg) {
+      var by = 14, box = svg.getBoundingClientRect(), wide = root.clientWidth, view = svg.viewBox && svg.viewBox.baseVal, at = svg.getScreenCTM(), out = 0, all;
+      if (svg.matches('.geo') || !view || !view.width || !at || getComputedStyle(svg).overflowX === 'visible') return false;
+      arr(svg.querySelectorAll('text')).forEach(function (t) {
+        var b = t.getBoundingClientRect();
+        if (!b.width || b.right <= box.left || b.left >= box.right) return;
+        out = Math.max(out, box.left - b.left, b.right - box.right, b.left < 2 || b.right > wide - 2 ? by + 1 : 0);
+      });
+      if (out <= 0.5 || out > by) return false;
+      try { all = svg.getBBox(); } catch (error) { return false; }
+      return view.x - all.x <= by / at.a && all.x + all.width - view.x - view.width <= by / at.a && view.y - all.y <= by / at.d && all.y + all.height - view.y - view.height <= by / at.d;
+    }
     function keep(svgs) {
       var z = zoom();
       svgs = svgs.filter(function (svg) { return svg.isConnected; });
       svgs.forEach(function (svg) { arr(svg.querySelectorAll('text')).forEach(function (t) { if (held.has(t)) free(t); }); });
+      svgs.forEach(function (svg) { svg.classList.remove('kv-spare'); });
       var todo = [];
       svgs.forEach(function (svg) {
         var box = svg.getBoundingClientRect();
@@ -98,6 +111,7 @@
         });
       });
       todo.forEach(function (one) { one[0].style.setProperty('--k', one[1].toFixed(4)); held.set(one[0], true); });
+      svgs.filter(function (svg) { return (z > 1.01 || !svg.closest('.bx')) && spare(svg); }).forEach(function (svg) { svg.classList.add('kv-spare'); });
     }
     function outer(node) {
       var el = node.nodeType === 1 ? node : node.parentElement, svg = el && el.closest('svg');
