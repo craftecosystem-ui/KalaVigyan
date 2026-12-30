@@ -40,7 +40,8 @@ BP.figure('fig-bath', function (fig, kit) {
   function set(state) {
     strips().forEach(function (one) {
       if (one.getAttribute('data-m') === current && state) one.setAttribute('data-state', state);
-      else one.setAttribute('data-state', known[one.getAttribute('data-m')] ? 'done' : 'bare');
+      else if (known[one.getAttribute('data-m')]) one.removeAttribute('data-state');
+      else one.setAttribute('data-state', 'bare');
     });
   }
   pick(metals, function (key) {
@@ -57,7 +58,7 @@ BP.figure('fig-bath', function (fig, kit) {
     var lead = key === TRUTH[current] ? 'Yes: ' : 'No: ';
     function finish() {
       known[current] = true;
-      set('done');
+      set('');
       words[current].classList.remove('wait');
       var all = Object.keys(known).length === 4;
       fig.classList.toggle('solved', all);

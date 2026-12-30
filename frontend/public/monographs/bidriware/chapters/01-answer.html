@@ -127,7 +127,7 @@
 #fig-bath.live [data-bar="metal"] [data-c="brass"] { inset-inline-start: 49.2%; }
 #fig-bath.live [data-bar="metal"] [data-c="silver"] { inset-inline-start: 73%; }
 #fig-bath.live [data-bar="metal"] button:hover, #fig-bath.live [data-bar="metal"] button[aria-pressed="true"] { border-color: var(--indigo); }
-#fig-bath.live svg .wait { opacity: 0; }
+#fig-bath.live svg .wait, #fig-bath.live .steam { opacity: 0; }
 #fig-bath.live .win { transition: stroke 600ms var(--ease-inout); }
 #fig-bath.live:not(.solved) .win { stroke: var(--rule-strong); }
 #fig-bath.live .bt-real .plate { max-width: none; justify-self: stretch; }
@@ -144,10 +144,11 @@
 }
 @media (max-width: 599px) {
 #fig-your-tile .yt-line .kv-pick { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
-#fig-your-tile .yt-line .kv-pick button { min-width: 0; padding: 4px 2px; text-align: center; white-space: normal; overflow-wrap: normal; font-size: 12px; line-height: 1.15; }
+#fig-your-tile .yt-line .kv-pick button { min-width: 0; padding: 4px 2px; flex-direction: column; gap: 1px; text-align: center; white-space: normal; overflow-wrap: normal; font-size: 12px; line-height: 1.15; }
 #fig-your-tile .yt-line .kv-pick span { display: block; }
 #fig-your-tile .yt-take { inset-block-end: 3%; min-height: 48px; padding-block: 8px; }
 }
+.kv-mast:has(+ #answer) .mast-line[data-low] .mast-hold { translate: 0 -30%; }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -163,7 +164,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-bath-t">Dipped together, only the bidri alloy goes black</h3>
-<p class="chart-dek">Four strips, each half in the bath. Look for the one with a line across it.</p>
+<p class="chart-dek">Four strips, one bath. Look for the one that ends with a line across it.</p>
 </figcaption>
 <div class="fig-body"><div class="bt">
 <div class="bt-stage"><svg viewBox="0 0 328 392" data-fit role="img" aria-labelledby="fig-bath-st fig-bath-sd"><title id="fig-bath-st">Four strips of metal hang half dipped in one bath</title><desc id="fig-bath-sd">Four strips hang on threads, their lower halves in a brown bath of fort earth and ammonium chloride. Pure zinc is pale grey above the bath and a whitish grey below it. Zinc with 2 to 10 per cent copper is pale grey above and black below, and a silver flower set in it is hard to see above and bright below. Brass is yellow above and below. Silver is silver above and below. Under the strips a line of copper content runs from none, through 2 to 10 per cent, across a hatched stretch marked not tested here, to brass, which holds more copper than zinc.</desc><defs><pattern id="fig-bath-h" width="6" height="6" patternUnits="userSpaceOnUse"><path class="hat" d="M0 6L6 0M0 0L6 6"/></pattern><linearGradient id="fig-bath-s" x2="1" y2="0.25"><stop class="sh2" offset="0"/><stop class="sh1" offset="0.22"/><stop class="sh2" offset="0.42"/><stop class="sh3" offset="1"/></linearGradient></defs>

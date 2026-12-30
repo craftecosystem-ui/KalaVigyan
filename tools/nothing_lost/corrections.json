@@ -118,5 +118,17 @@
     "page": "bidriware",
     "moved": "Tilted, and pouredThe frame leans",
     "reason": "the pouring stands after the holding down, as the census tells it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-map",
+    "reason": "the same map can be drawn back to the map of India; lines, names and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath",
+    "was": "Four strips, each half in the bath. Look for the one with a line across it.",
+    "now": "Four strips, one bath. Look for the one that ends with a line across it.",
+    "reason": "the strips hang above the bath until the reader dips them"
   }
 ]
