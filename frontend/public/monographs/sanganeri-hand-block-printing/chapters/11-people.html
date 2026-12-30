@@ -291,6 +291,29 @@
 </figure>
 </aside>
 </div>
-
+<div class="spread" data-sf>
+<style>
+#sf-people details { border-top: 1px solid var(--rule-strong); }
+#sf-people details:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+#sf-people details + details { border-top: 1px solid var(--rule); }
+#sf-people details > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 48px; padding-block: 10px; list-style: none; cursor: pointer; font: 600 var(--text-body-sm)/1.35 var(--font-ui); color: var(--indigo); }
+#sf-people details > summary::-webkit-details-marker { display: none; }
+#sf-people details > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin-inline-end: 4px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+#sf-people details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+#sf-people details > summary:hover { color: var(--indigo-hover); text-decoration: underline; text-underline-offset: 3px; }
+#sf-people .sf-body { padding-block: var(--space-2) var(--space-6); }
+#sf-people .sf-body h3 { margin-top: var(--space-5); font: 400 var(--text-h3)/1.25 var(--font-headline); color: var(--ink-1); }
+#sf-people .sf-body h3:first-child { margin-top: 0; }
+#sf-people .sf-body p { margin-top: var(--space-2); }
+</style>
+<div class="main prose" id="sf-people">
+<details>
+<summary>More the sources say about life in the printers’ quarter</summary>
+<div class="sf-body">
+<p><span class="s" data-src="c8d3396e">Basant Panchami and the full moon day of every month are community holidays at Sanganer, Dhall and Vats write, and the striking of the blocks can be heard late at night and before dawn.</span></p>
+</div>
+</details>
+</div>
+</div>
 </div>
 </section>
