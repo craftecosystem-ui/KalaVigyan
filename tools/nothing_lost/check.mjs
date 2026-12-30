@@ -1,0 +1,149 @@
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createServer } from "node:http";
+import { createRequire } from "node:module";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { parseArgs } from "node:util";
+
+import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
+import { compareFigures, compareItems, compareSeen, compareUses } from "./compare.mjs";
+import { installEyes, servedItems } from "./page.mjs";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
+const FRONTEND = join(ROOT, "frontend");
+const { chromium } = createRequire(join(FRONTEND, "package.json"))("@playwright/test");
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { against: { type: "string", default: "origin/main" }, old: { type: "string" }, new: { type: "string" }, out: { type: "string", default: join(tmpdir(), "nothing-lost") }, all: { type: "boolean", default: false } } });
+const WIDTHS = [360, 1440, 1920];
+const PER_LIST = values.all ? Infinity : 25;
+const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
+
+function mainFolder() {
+  const folder = mkdtempSync(join(tmpdir(), "nothing-lost-main-"));
+  const packed = join(folder, "main.tar");
+  execFileSync("git", ["archive", "--format=tar", "-o", packed, values.against, "frontend/public/monographs"], { cwd: ROOT });
+  execFileSync("tar", ["-xf", "main.tar"], { cwd: folder });
+  return join(folder, "frontend", "public");
+}
+
+function serve(folder, page) {
+  const server = createServer((request, response) => {
+    const { pathname } = new URL(request.url, "http://x");
+    const asked = /^\/page\/([\w-]+)$/.exec(pathname);
+    if (asked) {
+      response.setHeader("content-type", "text/html; charset=utf-8");
+      response.end(page(asked[1], readFileSync(join(folder, "monographs", asked[1], "index.html"), "utf8")));
+      return;
+    }
+    const file = [folder, join(FRONTEND, "public")].map((base) => join(base, decodeURIComponent(pathname))).find((path) => /\.\w+$/.test(path) && existsSync(path));
+    response.statusCode = file ? 200 : 404;
+    if (file) response.setHeader("content-type", TYPES[file.split(".").pop()] ?? "application/octet-stream");
+    response.end(file && readFileSync(file));
+  });
+  return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
+}
+
+async function opened(browser, url, width, ids) {
+  const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
+  const page = await context.newPage();
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(String(error).slice(0, 200)));
+  await page.clock.install();
+  await page.addInitScript(() => { Math.random = () => 0.42; });
+  await page.goto(url, { waitUntil: "load", timeout: 90000 });
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  const height = await page.evaluate(() => document.documentElement.scrollHeight);
+  for (let y = 0; y < height; y += 700) {
+    await page.evaluate((to) => scrollTo(0, to), y);
+    await page.waitForTimeout(40);
+  }
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  await page.clock.fastForward(6000);
+  await page.evaluate(installEyes, ids);
+  return { context, page, errors };
+}
+
+async function used(page) {
+  const results = [];
+  const count = await page.evaluate(() => window.kvEyes.count());
+  for (let at = 0; at < count; at += 1) {
+    const one = await page.evaluate((index) => window.kvEyes.use(index), at);
+    if (!one.skipped) {
+      await page.clock.fastForward(5000);
+      await page.clock.runFor(60);
+      Object.assign(one, await page.evaluate((index) => window.kvEyes.after(index), at));
+      await page.keyboard.press("Escape");
+    }
+    results.push(one);
+  }
+  return results;
+}
+
+function told(title, list) {
+  if (!list.length) return;
+  console.log(`  ${title}: ${list.length}`);
+  for (const item of list.slice(0, PER_LIST)) console.log(`    - ${String(item).slice(0, 220)}`);
+  if (list.length > PER_LIST) console.log(`    … ${list.length - PER_LIST} more in the report`);
+}
+
+async function checked(browser, blank, name, before, now) {
+  const [oldHtml, newHtml] = await Promise.all([before, now].map(async (url) => {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`${url} answered ${response.status}`);
+    return response.text();
+  }));
+  const [was, is] = [await blank.evaluate(servedItems, oldHtml), await blank.evaluate(servedItems, newHtml)];
+  const items = compareItems(was.items, is.items);
+  const figures = compareFigures(was.figures, is.figures);
+  const report = { name, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, hidden: {}, uses: [], errors: [] };
+  for (const width of WIDTHS) {
+    const old = await opened(browser, before, width);
+    const ids = await old.page.evaluate(() => window.kvEyes.ids());
+    const fresh = await opened(browser, now, width, ids);
+    const seen = compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen()));
+    report.hidden[width] = seen;
+    if (width === 1440) {
+      const [usedOld, usedNew] = await Promise.all([used(old.page), used(fresh.page)]);
+      report.uses = compareUses(usedOld, usedNew);
+      report.controls = { before: usedOld.length, used: usedOld.filter((one) => !one.skipped).length, now: usedNew.length };
+    }
+    report.errors.push(...fresh.errors.filter((error) => !old.errors.includes(error)));
+    await old.context.close();
+    await fresh.context.close();
+  }
+  const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
+  console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
+  told("missing", items.missing);
+  told("out of their order", items.moved);
+  told("figures missing", figures.missing.map((figure) => `${figure.id} ${figure.name}`));
+  told("figures changed", figures.changed.map((figure) => `${figure.id} ${figure.name}`));
+  for (const [width, seen] of Object.entries(report.hidden)) told(`seen on main, not now, at ${width}`, seen.hidden);
+  told("controls", report.uses);
+  told("new page errors", report.errors);
+  return { report, lost };
+}
+
+const local = !values.new;
+const names = positionals.length ? positionals : readdirSync(join(FRONTEND, "public", "monographs")).filter((name) => name !== "kutch-ajrakh" && existsSync(join(FRONTEND, "public", "monographs", name, "index.html")));
+const servers = [];
+let bases;
+if (local) {
+  const folder = mainFolder();
+  servers.push(await serve(folder, (_, html) => html), await serve(join(FRONTEND, "public"), (name, html) => builtPageWide(name, html, wideStyles(name, FRONTEND))));
+  bases = names.filter((name) => existsSync(join(folder, "monographs", name, "index.html"))).map((name) => [name, ...servers.map(({ base }) => `${base}/page/${name}`)]);
+} else bases = names.map((path) => [path, new URL(path, values.old).href, new URL(path, values.new).href]);
+
+const browser = await chromium.launch();
+const blank = await browser.newPage();
+mkdirSync(values.out, { recursive: true });
+let failed = 0;
+for (const [name, before, now] of bases) {
+  const { report, lost } = await checked(browser, blank, name, before, now);
+  writeFileSync(join(values.out, `${name.replace(/\W+/g, "-").replace(/^-/, "")}.json`), JSON.stringify(report, null, 1));
+  failed += lost ? 1 : 0;
+}
+await browser.close();
+for (const { server } of servers) server.close();
+console.log(failed ? `${failed} of ${bases.length} pages lost something that is on ${local ? values.against : values.old}` : `Nothing lost on ${bases.length} pages`);
+process.exit(failed ? 1 : 0);
