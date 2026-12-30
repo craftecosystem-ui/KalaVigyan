@@ -45,14 +45,22 @@ const UNPROVEN = [
   "Adilabad-Dokra",
   "Alleppey-Coir",
   "Arumbavur-Wood-Carvings",
+  "Ayodhya-Khadau",
+  "Bakhira-Brassware",
+  "Bareilly-Cane-Bamboo-Craft",
   "Bhootakola-Craft",
   "Bodo-Gongona",
   "Bodo-Jotha",
   "Hyderabad-Lac-Bangles",
+  "Jalesar-Dhatu-Shilp-Metal-Craft",
   "Jodhpur-Bandhej-Craft",
   "Lahauli-Knitted-Socks-Gloves",
+  "Mudha-Making",
   "Nachiarkoil-Kuthuvilakku-Nachiarkoil-Lamp",
-  "Pilibhit-Bansuri"
+  "Narsapur-Crochet-Lace-Products",
+  "Nettle-Fibre",
+  "Pilibhit-Bansuri",
+  "Split-Ply-Braiding"
 ];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
 
