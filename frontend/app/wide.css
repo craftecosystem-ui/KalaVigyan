@@ -296,8 +296,13 @@
     }
   }
 
-  .kv-wide .spread > .main:has(> .kv-answer-block:is([data-block-kind="process_ladder"], [data-block-kind="compare"], [data-block-kind="lost_wax"], [data-block-kind="mordant_bath"], [data-block-kind="firing"], [data-block-kind="indigo_vat"])) {
+  .kv-wide .spread > .main:has(> .kv-answer-block:is([data-block-kind="process_ladder"], [data-block-kind="compare"], [data-block-kind="lost_wax"], [data-block-kind="mordant_bath"], [data-block-kind="firing"], [data-block-kind="indigo_vat"], [data-block-kind="quiz"])) {
     grid-column: 2 / -1;
+  }
+
+  .kv-wide .main > .kv-answer-block [data-testid="quiz"] > ol:has(> :nth-child(2)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 48px;
   }
 
   .kv-wide .main > .kv-answer-block [data-testid="process-ladder"] {
@@ -376,9 +381,27 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .kv-wide .kv-kin-list {
+  .kv-wide .kv-photo-groups > section:has(> ul > :nth-child(2)) > ul:has(> :last-child:nth-child(4n + 5)) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .kv-wide [data-testid="kin-crafts"] > ul {
+    display: grid;
     grid-template-columns: repeat(auto-fill, minmax(440px, 1fr));
-    column-gap: 40px;
+    gap: 24px 40px;
+    margin-top: 12px;
+  }
+
+  .kv-wide [data-testid="kin-craft"] {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    gap: 4px 16px;
+  }
+
+  .kv-wide [data-testid="kin-craft"] > :first-child {
+    grid-row: 1 / span 3;
+    width: 100%;
   }
 
   .kv-wide .spread > .main:has(> .kv-toc) {

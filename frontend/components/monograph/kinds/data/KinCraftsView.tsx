@@ -39,7 +39,7 @@ export function KinCraftsView({ component, spec, renderUnit }: ComponentViewProp
       <h3 id={titleId} className="font-reading text-h3 text-ink-1">
         {kin.head.title}
       </h3>
-      <ul className="kv-kin-list grid min-w-0 border-b border-rule">
+      <ul className="grid min-w-0 border-b border-rule">
         {kin.crafts.map((craft) => (
           <KinRow key={craft.path} craft={craft} material={material} renderUnit={renderUnit} />
         ))}
