@@ -118,3 +118,60 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    drawing has room; at ordinary size it has to fit by itself.
 6. No paragraph beside a drawing begins below its own end, from 360 to 2560 px:
    `npx playwright test --project=unit monograph-paragraphs-unit` in `frontend/`.
+
+# Blocks every page can have
+
+The kin table, the ground, the climate by year, the quiz, the cards at a glance and the open-able
+"More the sources tell about ..." are made by one tool from one JSON file per craft. The result is plain
+markup in the chapter: it reads without script and in print, and its look comes from `kit/figures.css`.
+
+1. Write `.claude/craft-memory/crafts/CRAFT/blocks.json`, a list of blocks.
+2. `node tools/page_blocks/build.mjs SLUG .claude/craft-memory/crafts/CRAFT/blocks.json`
+   A block goes to the end of its `chapter` (the file's name without `.html`), or before the exact text in
+   `before`. Run again, it is replaced where it stands, so it may be moved by hand.
+3. Join the page with the craft's `stitch.mjs`. A fact the craft does not hold yet: run it with `--fetch`,
+   with the `--with` pages of its kin. Stitch puts the source into the page's list and writes the number.
+
+A text is a string, or `{"t": "A sentence.", "src": "FACT-ID FACT-ID"}`, or a list of both. A cited sentence
+is always the second form. HTML entities and links are allowed inside.
+
+```json
+[
+  { "kind": "more", "id": "more-water", "chapter": "09-water", "title": "More the sources tell about the water",
+    "groups": [{ "title": "Under the ground", "p": [[{ "t": "One thought.", "src": "f2707589" }, { "t": "Its second sentence.", "src": "9c8474c0" }]] }] },
+  { "kind": "kin", "id": "fig-kin-steps", "chapter": "16-kin", "title": "A title that states the finding", "corner": "Step",
+    "dek": "One line.", "cap": "What the table leaves out.",
+    "crafts": [{ "name": "Bagru" }, { "name": "Sanganeri", "href": "/crafts/Sanganeri-Hand-Block-Printing" }],
+    "rows": [{ "name": "The red", "cells": [[{ "t": "Alum and alizarin.", "src": "27da583c" }], null]}] },
+  { "kind": "ground", "id": "fig-ground-under", "chapter": "08-place", "title": "...", "corner": "Measured",
+    "places": [{ "name": "Jaipur district", "note": "where Bagru lies" }],
+    "rows": [{ "name": "Clay in the topsoil", "unit": "per cent of weight", "places": 1, "values": [23.6] },
+             { "name": "Height", "values": ["300 to 600 m"] }],
+    "data": "SoilGrids 2.0, ISRIC, CC BY 4.0." },
+  { "kind": "climate", "id": "fig-rain-warmth", "chapter": "10-year", "title": "...", "first": 1981,
+    "places": [{ "key": "jaipur", "name": "Jaipur district",
+      "rain": { "values": [612.1], "mean": 665.4, "change": 57.41, "p": 0.011, "trend": true },
+      "warmth": { "values": [25.4], "mean": 25.6, "change": 0.10, "p": 0.043, "trend": true } }],
+    "data": "Rain: CHIRPS 3.0, CC BY 4.0. Warmth: GHCN CAMS, NOAA PSL." },
+  { "kind": "quiz", "id": "quiz-PAGE", "chapter": "17-reading", "title": "Eight questions",
+    "questions": [{ "ask": "...", "options": [{ "t": "dabu", "right": true, "why": { "t": "Why, in one sentence.", "src": "FACT-ID" } }, { "t": "...", "why": "..." }] }] },
+  { "kind": "card", "id": "cards-paste", "chapter": "05-mud", "title": "At a glance",
+    "cards": [{ "name": "Dabu", "note": "resist", "rows": [{ "name": "Made of", "is": { "t": "...", "src": "FACT-ID" } }] }] }
+]
+```
+
+- `kin`: one cell per craft in every row; `null` prints "Nothing in our sources". On a phone each row is a
+  small list with the craft's name over each cell.
+- `ground`: a number gets a bar, measured against the row's largest value or its `max`; `"bar": false`
+  leaves it out (use it for pH and other scales that do not start at nothing). Say in `dek` when a value is
+  the district's and not the town's.
+- `climate`: `trend` is true only when the record says the trend is significant; the sentence under each
+  chart, its lowest and highest year and the table by year are written by the tool. Without `mean` the tool
+  takes the average.
+- `quiz`: one question is open at a time. Exactly one option has `right`; every option has its `why`.
+- `open`: a heading and one to three paragraphs in the page's own column, for what a reader should not have
+  to open: `{ "kind": "open", "id": "...", "chapter": "...", "title": "...", "p": [[...]] }`; `plate` may
+  hold a picture's markup.
+- `ask`: `{ "kind": "ask", "id": "ask-next", "craft": "CRAFT", "questions": ["..."] }` links to the answers.
+- Ids of `kin`, `ground` and `climate` begin with `fig-`; they are figures and get a number. The data sets
+  they use are also named in `chapters/data-credits.html`.
