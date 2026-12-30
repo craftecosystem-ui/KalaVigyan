@@ -1,0 +1,204 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Printing is done on a wooden table whose size depends on the length to be printed, approx. 18 feet, with a layer of ply, 20 layers of tart and a sheet of cloth, on which comes the final fabric.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "Printing is done on wooden table, the size of which depends on the length of to be printed (18 foot approx.). These tables have a layer of ply on which there are 20 layers of tart and a sheet of cloth on which comes the final fabric.",
+       "locator": "book page 26"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g24-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "Dyeing with Kasim, a fermented black dye, does not require heating, and pre-mordanted fabric dipped in it for a few seconds developed its colour within 1-2 minutes.",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+     "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+     "doi": "10.7216/teksmuh.1557325",
+     "quotes": [
+      {
+       "text": "Dyeing with Kasim does not require any energy consumption or heating. The pre-mordanted fabric was simply dipped in the dye liquor for a few seconds and spread on a blotting paper to dry. The color developed on the fabric within 1-2 minutes.",
+       "locator": "Page 36, section 2.2.3"
+      },
+      {
+       "text": "These documentations record the widespread use of Kasim, which is the fermented black dye, for making black outlines of motifs in designs by means of hand painting and printing.",
+       "locator": "Page 35, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g05-12"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "A review of literature showed that Kasim, despite being essential to numerous traditional textile crafts in India, had not been evaluated scientifically.",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+     "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+     "doi": "10.7216/teksmuh.1557325",
+     "quotes": [
+      {
+       "text": "Despite being essential to numerous traditional textile crafts in India, the review of literature showed that Kasim has not been evaluated scientifically.",
+       "locator": "Page 35, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g05-14"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Bagru Black is derived by mixing an acidic solution of iron, often rusted nails or horseshoes, with jaggery, allowed to rot for about 10-15 days.",
+   "sources": [
+    {
+     "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+     "title": "Block Printing, Craftmark",
+     "quotes": [
+      {
+       "text": "Bagru Black This is derived by mixing acidic solution of iron - often rusted nails/horse shoes etc. with jaggery (country sugar) allowed to rot for about 10-15 days.",
+       "locator": "Page 11, Bagru Black"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g05-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Alizarine and dhawai flowers are mixed in water in specific ratios, and the mixture is kept for the required hours to get the required reddish hue.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "Alizarine and “dhawai ka phool” (Dhawai Flower Wood Fordia Floribunda) are mixed in specific ratios in water and mixture kept for required hours to get required reddish hue.",
+       "locator": "Page 24, Alizarine Bath"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "The blues are made from natural indigo in V-shaped wells called naand, where the indigo is left with casatoria seeds to ferment for months.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+     "title": "Bagru Block Print, Rajasthan, Gaatha",
+     "quotes": [
+      {
+       "text": "The vibrant blues, perhaps, take the longest. They are made from natural indigo in V-shaped wells called Naand, leaving the Indigo with casatoria seeds to ferment for months.",
+       "locator": "Paragraph on dyes"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g20-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "DESIGN",
+    "MATERIALS"
+   ],
+   "statement": "Bagru is famous for its alizarine red and iron black.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Bagru is famous for it’s alizarine red and iron black.",
+       "locator": "Page 7, Bagru print"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "The scarcity of water in Bagru village and the reddish tinge the water leaves on the fabric result in Bagru hand block cloth having bold designs in darker shades.",
+   "sources": [
+    {
+     "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+     "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+     "quotes": [
+      {
+       "text": "the scarcity of water in the Bagru village and the reddish tinge the water leaves on the fabric results in the Bagru hand block cloth having bold designs in darker shades of colour.",
+       "locator": "Section on Sanganer and Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g06-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "A thorough wash of scoured fabrics in powdered harda fruit and water gives the cloth a yellow tint, and this wash produces the light ground colour which differentiates Bagru from Sanganer, always on white ground.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "Harda is a fruit that is considered to be the most important element of printing and dyeing technique of Bagru. This fruit along with its seed is powdered and mixed with water. Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+       "locator": "book page 25"
+      },
+      {
+       "text": "Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth. This produces the light ground colour which differentiates ‘Bagru’ from ‘Sanganer’, always on white ground.",
+       "locator": "book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-01"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra Chhipa lobbied with local representatives to get Bagru's artisans a Geographical Index tag, so no middlemen or frauds could claim credit for their craft.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "He lobbied with local representatives to get Bagru’s artisans a Geographical Index tag, so no middlemen or frauds could claim credit for their craft. Vijendra dreamed of expanding his small workshop into a cooperative of many printers",
+       "locator": "portrait"
+      },
+      {
+       "text": "Humming to himself on the way home from a temple, Vijendra Chhipa beams as he spots visitors.",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g62-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The first textile park devoted to hand block printing and craft was inaugurated at Bagru near Jaipur.",
+   "sources": [
+    {
+     "url": "https://www.gktoday.in/textile-park-inaugurated-bagru-jaipur/",
+     "title": "First Textile Park inaugurated at Bagru near Jaipur (GKToday, 2013)",
+     "quotes": [
+      {
+       "text": "First Textile Park devoted to hand block printing and craft was inaugurated at Bagru near Jaipur.",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "Where registered GI status makes traditional textiles more visible and eases access to new markets, this often generates pressures to scale up production volumes while reducing production times.",
+   "sources": [
+    {
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/85DEE59854F3F9A195ECA2AF6E8CA9F9/9781009519601c10_283-315.pdf/threads-that-last.pdf",
+     "title": "Gangjee, Threads That Last: Geographical Indications for Textiles (Cambridge University Press, 2025)",
+     "quotes": [
+      {
+       "text": "To the extent that registered GI status increases the visibility of traditional textiles and facilitates access to new markets, this often generates associated pressures to scale up production volumes while reducing production times.",
+       "locator": "section 10.3, after the Bagru example"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g62-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "“In place of the textile park, we had proposed to build a shilpgram” with exhibition space for the artists, said Vijendra, secretary of the society formed by the community from 2008 to 2011.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "“In place of the textile park, we had proposed to build a shilpgram that would have offered exhibition space to the artists independently,” says Vijendra, who was the secretary of the society formed by the community, from 2008 to 2011.",
+       "locator": "section The conflicts of growth"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "In the opinion of Rachel from Anokhee, the park at Bagru was an example of water conservation, where over 90 per cent was recyclable.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "However, Rachel from Anokhee differs, “In my opinion, the park at Bagru is an example of how the craft can be more sustainable – for one, it is an example of water conservation where over 90 pc is recyclable.",
+       "locator": "section The conflicts of growth"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "It has been reported that hand block printed cloth with natural dyes costs as much as Rs 90 a metre, with synthetic pigments Rs 18 to 50, and screen printing only Rs 8.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "It has been reported that while hand block printed cloth using natural dyes costs as much as Rs. 90/m, the use of synthetic pigments brings down the cost to Rs 18-50/m, while screen printing costs only Rs 8/m.",
+       "locator": "p. 10"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In a survey of 80 workers in 14 units, only 19% of the surveyed printers used vegetable dyes, while the remaining 81% had switched over to synthetic chemicals in response to market demands.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 15"
+      },
+      {
+       "text": "only 19% of the surveyed printers use vegetable dyes, while the remaining 81% have switched over to synthetic chemicals in response to market demands",
+       "locator": "p. 15"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g61-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "If the customer demands other colours, synthetic pigments may be used, which are cheaper and easier to procure.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "If other colours are demanded by the customer, then synthetic pigments may be used which are cheaper and easier to procure.",
+       "locator": "p. 9"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g61-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Screen printing had spread to more urban neighbourhoods in Sanganer, with 300 units, and in Jaipur.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Thus, the hand block printing practice has declined in Bagru (only about 600-800 households remain now), while screen printing has spread to more urban neighbourhoods in Sanganer (300 units) and Jaipur.",
+       "locator": "p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The small scale or cottage units that were studied typically handled 200 to 400 metres of cloth a day in a hand printing unit and 1000 to 1500 in a screen printing unit.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "The study covered small scale or cottage industry units, typically handling 2000-4000 m/d cloth in a dyeing unit, 200-400 m/d cloth in a hand printing unit, and 1000-1500 m/d in a screen printing unit.",
+       "locator": "p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g58-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "Every sale of a Mahila Print design pays its designer 5% of its value, directly.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/mahila-print",
+     "title": "Mahila Print is looking for someone to carry it on (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "Every public use of a design carries the same line: Name of the design, created by Name of the Artisan, year of development, ©Mahila Print. Every sale pays the designer 5% of its value, directly.",
+       "locator": "opening"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g67-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Most of the workshops produced woodblock-printed cloth, but some had employed the screen-printing method, which is less laborious.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing (Impart Encyclopedia of Art, 2022)",
+     "quotes": [
+      {
+       "text": "While most of these workshops produce woodblock-printed cloth, some have now employed the screen-printing method, which is less laborious.",
+       "locator": "article, last section"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The traditional motifs and colour combinations are easily replicable by screen printing and digital printing, and consumers cannot distinguish products screen-printed with chemical dyes from authentic block-printed ones.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
+     "title": "Kathju and Kashyap 2025, Lack of Post-Registration Exploitation of Geographical Indications (IIS Univ. J.A. 14(2), 150-163)",
+     "quotes": [
+      {
+       "text": "incessant copying as the traditional motif language and colour combination are easily replicable through mediums like screen printing and digital printing",
+       "locator": "p. 151"
+      },
+      {
+       "text": "Consumers are unaware of these nuances and buy products based on aesthetic recognition. They cannot distinguish between products that are screen-printed with chemical dyes versus authentic block-printed",
+       "locator": "p. 151"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Sanganer, Jaipur, Barmer and Bagru were the most important centres for block printing, with about 6,000 printers and dyers engaged in the industry.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+     "title": "Indian Crafts: Development and Potential, D. N. Saraf, Vikas Publishing House, 1982",
+     "quotes": [
+      {
+       "text": "Sanganer, Jaipur, Barmer and Bagru are today the most important centres for block-printing, with about 6,000 printers and dyers engaged in this industry.",
+       "locator": "Chapter on Rajasthan, printed textiles"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-19"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "In Sanganer, Jaipur, Barmer and Bagru, the most important centres for block printing, the daily production of printed textiles ran to 250 bales of 1,000 meters each.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+     "title": "Indian Crafts: Development and Potential, D. N. Saraf, Vikas Publishing House, 1982",
+     "quotes": [
+      {
+       "text": "Sanganer, Jaipur, Barmer and Bagru are today the most important centres for block-printing, with about 6,000 printers and dyers engaged in this industry. The daily production of Printed textiles in these four places runs to 250 bales of 1,000 meters each.",
+       "locator": "Chapter on Rajasthan, printed textiles"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-20"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Lalchand Derawala's father would travel to Jaipur to sell the cloth they printed.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "This is Lalchand Derawala's story of block printing, in his own words: My father would travel to Jaipur to sell the cloth we printed.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra recalls that they printed fabric to barter, giving some cloth to a farmer for wheat, and that his father printed about 35 to 40 metres of cloth every week, which they sold at the local fair.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "When he was a young boy, Vijendra recalls , printing and dyeing wasn’t much of an industry anyway. “We printed fabric to barter for provisions, for instance we’d give some cloth to a farmer in exchange for wheat.",
+       "locator": "portrait"
+      },
+      {
+       "text": "My father printed about 35 to 40 metres of cloth every week, and we’d sell that at the local fair every week” he says. Studying hard to fulfill his dream of becoming an air force pilot, Vijendra continued to read",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "A 60-year-old woman in Bagru said that she used to print 4-5 sarees daily at Rs 100 per saree; after material costs, the family cleared approximately Rs 15 per saree.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "A 60-year-old woman in Bagru said while working on a traditional sitting table (patta) that she used to print 4-5 sarees daily at Rs 100 per saree. After material costs, the family clears approximately Rs 15 per saree",
+       "locator": "section 3.1, p. 6"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g59-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In a dabu unit, skilled \"first round\" workers earned Rs 1.5 per meter; a skilled woman printing 10-12 cloth lengths daily earned Rs 150-180 maximum, against men's Rs 30-40 per saree for comparable work.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "In a dabu unit 10 where 11 women work, skilled \"first round\" workers (placing initial blocks requiring precision) earn Rs 1.5 per meter. A skilled woman printing 10-12 cloth lengths daily earns Rs 150-180 maximum. Comparing this to men’s earning Rs 30-40 per saree for comparable work",
+       "locator": "section 3.3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g59-06"
+  }
+ ]
+}

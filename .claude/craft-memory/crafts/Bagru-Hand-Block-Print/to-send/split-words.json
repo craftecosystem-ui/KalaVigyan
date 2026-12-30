@@ -1,0 +1,248 @@
+{
+ "note": "The file holds the whole word, as the server read \"wooden\" and \"Wood\" in dry run 3. If a quote is not found, put in quote_as_my_copy_reads.",
+ "quotes": [
+  {
+   "key": "bgr-c-g57-04",
+   "file": "10.json",
+   "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+   "quote_in_the_file": "Sometimes, particularly for resist printing, the fabric may be imparted a blue background colour. For this purpose, 2m deep sunken vats (math) are used and filled with indigo, lime, molasses, and water.",
+   "quote_as_my_copy_reads": "Sometimes, particularly for resist printing, the fabric may be imparted a blue background colour. For this purpose, 2m deep sunken vats ( math) are used and filled with indigo, lime, molasses, and water.",
+   "differs": [
+    {
+     "file": "(math)",
+     "my_copy": "( math)"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g05-01",
+   "file": "12.json",
+   "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+   "quote_in_the_file": "Bagru Black This is derived by mixing acidic solution of iron - often rusted nails/horse shoes etc. with jaggery (country sugar) allowed to rot for about 10-15 days.",
+   "quote_as_my_copy_reads": "Bagru Black This is derived by mixing acidic solution of iron - often rusted nails/horse shoes etc. with jaggery (country sugar) allowed to rot for about 10- 15 days.",
+   "differs": [
+    {
+     "file": "10-15",
+     "my_copy": "10- 15"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g24-13",
+   "file": "09.json",
+   "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+   "quote_in_the_file": "The new blocks are soaked in oil for 10-15 days to soften the grains in the timber.",
+   "quote_as_my_copy_reads": "The new blocks are soaked in oil for 10- 15 days to soften the grains in the timber.",
+   "differs": [
+    {
+     "file": "10-15",
+     "my_copy": "10- 15"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g16-03",
+   "file": "11.json",
+   "url": "https://www.ijsr.net/archive/v14i2/SR25207204004.pdf",
+   "quote_in_the_file": "Sometimes, the mud paste may be cracked and leaked due to consistency of paste, but this process creating a unique vein like effect similar to Batik. Dabu process: Wooden blocks play important role in Dabu printing.",
+   "quote_as_my_copy_reads": "Sometimes, the mud paste may be crack ed and leak ed due to consistency of paste , but this process creating a unique vein like effect similar to Batik. Dabu process : Wooden blocks play important role in D abu printing.",
+   "differs": [
+    {
+     "file": "cracked",
+     "my_copy": "crack ed"
+    },
+    {
+     "file": "leaked",
+     "my_copy": "leak ed"
+    },
+    {
+     "file": "paste,",
+     "my_copy": "paste ,"
+    },
+    {
+     "file": "process:",
+     "my_copy": "process :"
+    },
+    {
+     "file": "Dabu",
+     "my_copy": "D abu"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g10-02",
+   "file": "12.json",
+   "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+   "quote_in_the_file": "Alizarine and “dhawai ka phool” (Dhawai Flower Wood Fordia Floribunda) are mixed in specific ratios in water and mixture kept for required hours to get required reddish hue.",
+   "quote_as_my_copy_reads": "Alizarine and “dhawai ka phool” (Dhawai Flower W ood Fordia Floribunda) are mixed in specific ratios in water and mixture kept for required hours to get required reddish hue.",
+   "differs": [
+    {
+     "file": "Wood",
+     "my_copy": "W ood"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g23-05",
+   "file": "09.json",
+   "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+   "quote_in_the_file": "The application of the yellow dye is like mopping the floor but is done gently so that the ‘dhabu’ does not come off. The idea of using loose woven fabric in the process of dyeing is to retain enough dye while applying it.",
+   "quote_as_my_copy_reads": "The application of the yellow dye is lik e mopping the floor but is done gently so that the ‘dhabu’ does not come off. The idea of using loose woven fabric in the process of dyeing is to retain enough dye while applying it.",
+   "differs": [
+    {
+     "file": "like",
+     "my_copy": "lik e"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g60-08",
+   "file": "11.json",
+   "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+   "quote_in_the_file": "Since indigo does not react in the presence of air, any air trapped in the folds or pleats will give “patchy” dyeing.",
+   "quote_as_my_copy_reads": "Since indigo does not react in th e presence of air, any air trapped in the folds or pleats will give “patc hy” dyeing.",
+   "differs": [
+    {
+     "file": "the",
+     "my_copy": "th e"
+    },
+    {
+     "file": "“patchy”",
+     "my_copy": "“patc hy”"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g01-01",
+   "file": "12.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "Harda is a fruit that is considered to be the most important element of printing and dyeing technique of Bagru. This fruit along with its seed is powdered and mixed with water. Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+   "quote_as_my_copy_reads": "Harda is a fruit that is considered to be the most important elem ent of printing and dyei ng technique of Bagru. This fruit along with its seed is powdered and mixed with water. Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+   "differs": [
+    {
+     "file": "element",
+     "my_copy": "elem ent"
+    },
+    {
+     "file": "dyeing",
+     "my_copy": "dyei ng"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g01-04",
+   "file": "09.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "The Chippas community settled along the riverside, like any other nomadic settlement. The bank of the river provided them with clay which is an important ingredient in getting the base color of the famed ‘Bagru’ prints.",
+   "quote_as_my_copy_reads": "The Chippas community settled along the riverside, like any other nomadic settlement. The bank of the ri ver provided them with clay which is an important ingredient in getting the base co lor of the famed ‘Bagru’ prints.",
+   "differs": [
+    {
+     "file": "river",
+     "my_copy": "ri ver"
+    },
+    {
+     "file": "color",
+     "my_copy": "co lor"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g22-02",
+   "file": "11.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "Rata datai: Here Dabu printing is done on some designs after colouring with syahi or beggar",
+   "quote_as_my_copy_reads": "Rata datai: Here Dabu printing is done on some de signs after co louring with syahi or beggar",
+   "differs": [
+    {
+     "file": "designs",
+     "my_copy": "de signs"
+    },
+    {
+     "file": "colouring",
+     "my_copy": "co louring"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g24-02",
+   "file": "12.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "Printing is done on wooden table, the size of which depends on the length of to be printed (18 foot approx.). These tables have a layer of ply on which there are 20 layers of tart and a sheet of cloth on which comes the final fabric.",
+   "quote_as_my_copy_reads": "Printing is done on w ooden table, the size of which depends on the length of to be printed (18 foot approx.). These tables have a layer of ply on which there are 20 layers of tart and a sheet of cloth on which comes the final fabric.",
+   "differs": [
+    {
+     "file": "wooden",
+     "my_copy": "w ooden"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g24-08",
+   "file": "09.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "Two main types of printing are used commonly in Bagru4: direct dye printing and resisting printing. In both procedures, first the blocks are soaked overnight in mustard oil or refined",
+   "quote_as_my_copy_reads": "Two main types of printing are used commonly in Bagru 4: direct dye printing and resisting printing. In both procedures, firs t the blocks are soaked overni ght in mustard oil or refined",
+   "differs": [
+    {
+     "file": "Bagru4:",
+     "my_copy": "Bagru 4:"
+    },
+    {
+     "file": "first",
+     "my_copy": "firs t"
+    },
+    {
+     "file": "overnight",
+     "my_copy": "overni ght"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g23-01",
+   "file": "11.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "Bagru is known for its green shade that is acquired through two traditional methods: In the first method, the cloth is sent to the indigo vats, dipped, taken out and dried in the sun. It is then rinsed in a pre-boiled and cooled solution of pomegranate peel and water that is prepared a day before.",
+   "quote_as_my_copy_reads": "Bagru is known for its green shade that is acquired through two traditional methods: In the first method, the cloth is sent to the indigo vats, dipped, taken out and dried in the sun. It is then rinsed in a pre-boiled and cooled solution of pomegranate pe el and water that is prepared a day before.",
+   "differs": [
+    {
+     "file": "peel",
+     "my_copy": "pe el"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g23-02",
+   "file": "13.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "It is then rinsed in a pre-boiled and cooled solution of pomegranate peel and water that is prepared a day before. It is washed again and then rinsed in a solution of alum and water to fix the colour and also for removing dabu paste. As the cloth dries the Bagru print appears.",
+   "quote_as_my_copy_reads": "It is then rinsed in a pre-boiled and cooled solution of pomegranate pe el and water that is prepared a day before. It is washed again and th en rinsed in a solution of alum and water to fix the colour and also for removing dabu paste. As the cloth dries the Bagru print appears.",
+   "differs": [
+    {
+     "file": "peel",
+     "my_copy": "pe el"
+    },
+    {
+     "file": "then",
+     "my_copy": "th en"
+    }
+   ]
+  },
+  {
+   "key": "bgr-a-g60-10",
+   "file": "09.json",
+   "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+   "quote_in_the_file": "Harda is a fruit that is considered to be the most important element of printing and dyeing technique of Bagru. This fruit along with its seed is powdered and mixed with water.",
+   "quote_as_my_copy_reads": "Harda is a fruit that is considered to be the most important elem ent of printing and dyei ng technique of Bagru. This fruit along with its seed is powdered and mixed with water.",
+   "differs": [
+    {
+     "file": "element",
+     "my_copy": "elem ent"
+    },
+    {
+     "file": "dyeing",
+     "my_copy": "dyei ng"
+    }
+   ]
+  }
+ ]
+}

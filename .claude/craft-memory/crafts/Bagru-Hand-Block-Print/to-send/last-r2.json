@@ -1,0 +1,427 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In the 14 units visited, the health of 80 workers was measured, a majority of them, 38, engaged in block printing and 8 in screen printing.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers. Of these, a majority (38) were engaged in block printing, while 8 were involved in screen printing.",
+       "locator": "p. 11"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-01-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "There are hundreds of printing units in Bagru, Sanganer and Jaipur, but visits could be made only to those where AIACA has a presence.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-02-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Of the workers met in printing units, 43 had been with their unit for up to 5 years and 31 for more than 5, while 6 could not say.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "43 of them had been with the units for up to 5 years, while 31 had worked for more than 5 years-6 workers could not specify the number of years worked.",
+       "locator": "p. 12"
+      },
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers. Of these, a majority (38) were engaged in block printing, while 8 were involved in screen printing.",
+       "locator": "p. 11"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-03-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Of 80 workers whose health was measured, only 5 of those tested have a lung function that would be considered normal for an adult.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 12"
+      },
+      {
+       "text": "The measurement of the PFT, gives rise to much concern (see Table 2). Only 5 of the workers tested have a lung function that would be considered to be normal for an adult.",
+       "locator": "p. 12"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-04-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Among workers in the printing process for 5 years or less, 64% (16 of 25) showed breathing problems and 32% (8 of 25) chronic symptoms.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "For workers in the printing process, 64% (16/ 25) showed breathing problems when working for 5 years or less, while chronic symptoms were displayed by 32% (8/25).",
+       "locator": "p. 13"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-05-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Among printers who had worked for over 5 years, 57% (12 of 21) had asthmatic tendencies and 38% (8 of 21) had chronic bronchitis.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "As they worked for longer periods (over 5 years), printers with asthmatic tendencies decreased to 57% (12/21), whereas those with chronic bronchitis increased to 38% (8/21).",
+       "locator": "p. 13"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-06-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Among the workers other than printers, 50% (9 of 18) have shortness of breath in the short term, growing to 70% (7 of 10) in the long term.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "50% (9/18) of the other workers (other than printers) have shortness of breath in the short-term growing to 70% (7/10) in the long-term",
+       "locator": "p. 13"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-07-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "All the workers are exposed to vapours, gases, fibres and particles, and the printers, as they work longer, show a marked tendency towards chronic bronchitis.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "all the workers are being exposed to vapours, gases, fibres, and particles in a work atmosphere that is not conducive for pulmonary health, and the printers, as they work longer, display a marked tendency towards chronic bronchitis.",
+       "locator": "p. 13"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-08-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Among workers engaged in work other than printing, 50% (9 of 18) of those with 5 years or less in the same unit had a normal BMI, and 90% (9 of 10) of those beyond 5 years.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Among workers engaged in work other than printing, 9/18 (50%) of those who had been working for 5 years or less in the same unit had normal BMI; there is a dramatic increase in the number of workers with normal BMI i.e., 9/10 (90%) among those who had worked beyond 5 years.",
+       "locator": "p. 12"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g53-09-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Among 80 workers interviewed in 14 units, the share of those in printing processes who reported muscular pains in the back, the joints and the lower abdomen rose from 12% to 57% over the years.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 14"
+      },
+      {
+       "text": "many of the workers also reported muscular pains in the back, the joints and the lower abdomen (see Table 5); the proportions rose distinctly higher from 12% to 57% for those engaged in printing processes over the years",
+       "locator": "p. 14"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g54-01-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Block printers have to reach across the wide table to place the block at the far end, then back to the dye tray, in an unbroken rhythm that keeps the pace of the work.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Particularly so for block printers as they have to reach out across the wide table to place the block at the extreme end, and then again reach back to place the block in the pigment/ dye tray, in an unbroken rhythm that maintains the pace of the work.",
+       "locator": "p. 14"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g54-02-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "In 14 units where the health of 80 workers was measured, the hand grip meter test shows that it is the printers who are suffering from a decline in muscle tone.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 17"
+      },
+      {
+       "text": "The results of the hand grip meter test show that it is the printers who are suffering from a decline in muscle tone.",
+       "locator": "p. 17"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g54-03-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "In 14 units where the health of 80 workers was measured, normal eyesight dropped from 72% to 57% among the printing workers after 5 years of work, while among the nonprinting workers it improved from 50% to 80% in later years.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 14"
+      },
+      {
+       "text": "The 50% demonstrating normal eyesight among the nonprinting workers improved to 80% in later years, but among the printing workers it dropped from 72% to 57% after 5 years of work.",
+       "locator": "p. 14"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g54-05-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "In 14 units where the health of 80 workers was measured, hypermetropia and myopia, long and short sight, were found in 37% of the printing workers, against 21% of the non-printing workers.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 14"
+      },
+      {
+       "text": "The numbers displaying hypermetropia and myopia in the printing workers was also much higher at 37% than the 21% for non-printing workers.",
+       "locator": "p. 14"
+      },
+      {
+       "text": "Normal eyesight, hypermetropia (longsightedness), and myopia (short-sightedness) could be estimated through eye testing using the Snellen chart.",
+       "locator": "p. 14"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g54-06-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In 14 units where 80 workers were interviewed, calluses on the palm, itching hands and stains on the hands were reported only for the printers, and are clearly related to the printing process and the dyes used.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 15"
+      },
+      {
+       "text": "Other reported symptoms (see Table 6) are calluses on the edge of the palm or on the palm itself, itching hands, stains and colours on the hands-all only for the printers and clearly related to the printing process and the dyes used.",
+       "locator": "p. 15"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g54-07-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The heights of the printing tables do not take the height of the workers into account, and printers frequently have to step up on the footrail at the side to reach the opposite edge.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "the heights of the tables do not take into consideration the height of the workers, and frequently the printers have to take a step up on the footrail by the side of the tables to reach the opposite edge for printing.",
+       "locator": "p. 15"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-01-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "Many of the 14 units that were visited work from residential areas or in sheds where the light and the ventilation are often inadequate.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 15"
+      },
+      {
+       "text": "many of the units that were visited are functioning from residential areas or in sheds where lighting and ventilation is often inadequate",
+       "locator": "p. 15"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-03-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "In 14 units where 80 workers were interviewed, the majority of the workers are not permanently employed, and only 13% have access to facilities such as Employees State Insurance and Provident Fund.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "In the 14 units visited, the team was able to interview and measure the selected health parameters of 80 workers.",
+       "locator": "p. 16"
+      },
+      {
+       "text": "the majority of the workers are not permanently employed, and only 13% have access to facilities such as Employees State Insurance and Provident Fund",
+       "locator": "p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-04-r2"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "HEALTH"
+   ],
+   "statement": "The printing is done on long wooden tables, from 2.75 to 3.25 feet high and about 5 feet wide, covered with about 18 layers of jute matting.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "The printing is done on long wooden tables, varying in height from 2.75' to 3.25', and about 5' wide. The tables are covered with several layers of jute matting (about 18 layers) and a sheet of cloth over which the fabric to be printed is placed or pinned.",
+       "locator": "p. 9"
+      },
+      {
+       "text": "There are generally two type's of printing practiced in Bagru. They are known as Direct Printing and Resist Printing.",
+       "locator": "p. 9"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-02-r2"
+  }
+ ]
+}

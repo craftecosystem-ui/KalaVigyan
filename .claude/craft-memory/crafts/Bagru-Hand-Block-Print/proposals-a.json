@@ -1,0 +1,2187 @@
+{
+ "lane": "A",
+ "craft": "Bagru-Hand-Block-Print",
+ "how": "Each entry of batches is one propose_facts call: pass its facts list as the facts argument, in order. Every quote was found by script in the text fetched from its source on 2026-12-30. Nothing here has been sent.",
+ "batches": [
+  {
+   "batch": 1,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "Raj and Choudhuri write that washing scoured Bagru cloth in powdered harda gives it a yellow tint, and that this produces the light ground which sets Bagru apart from Sanganer, whose ground is always white.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+         "locator": "Book page 25"
+        },
+        {
+         "text": "This produces the light ground colour which differentiates ‘Bagru’ from ‘Sanganer’, always on white ground.",
+         "locator": "Book page 25"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "Studio Bagru, which has worked between buyers and Bagru's printers since 2010, says the tannin in harda turns the cloth pale yellow, and that this ground colour is often sold as cream.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "The tannin in it turns the cloth pale yellow, the ground colour often sold as “cream”, and lets iron black and alum red bind.",
+         "locator": "How a cloth is made, washing and harda"
+        },
+        {
+         "text": "We have worked between buyers and printers since 2010, and this is what we learned there.",
+         "locator": "Opening paragraph"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Raj and Choudhuri also give a second account of Bagru's beige ground: the cloth is smeared with fuller's earth from the riverside and then dipped in turmeric water.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "smear the cloth with Fuller’s earth got from the riverside and then dip it in turmeric water to get the beige colored background.",
+         "locator": "Book page 25"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "GEOGRAPHY"
+     ],
+     "statement": "Raj and Choudhuri write that the river bank gave Bagru's printers a clay that is an important ingredient in the base colour of their prints.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "The bank of the river provided them with clay which is an important ingredient in getting the base color of the famed ‘Bagru’ prints.",
+         "locator": "Book page 25"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Unnati Silks, a shop, says that fuller's earth, once washed away, leaves Bagru cloth a creamish colour, and that harda then makes it a yellowish cream.",
+     "sources": [
+      {
+       "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+       "title": "Bagru colouring, Unnati Silks",
+       "quotes": [
+        {
+         "text": "Fuller’s Earth washed away imparts a creamish colour to the fabric.",
+         "locator": "Process list"
+        },
+        {
+         "text": "The fabric is now a yellowish cream color (unique to the Bagru printing process) and is ready for printing.",
+         "locator": "Process list"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-05"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [],
+     "statement": "Not every account calls Bagru's ground light: Daughters of India, a clothing shop, describes its colours as printed on darker, more saturated grounds.",
+     "sources": [
+      {
+       "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+       "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+       "quotes": [
+        {
+         "text": "deep indigo, rust red, mustard ochre, and rich black printed onto darker, more saturated grounds.",
+         "locator": "Section comparing Bagru with Sanganer"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-06"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Shilpa Kala Nidhi, a textile firm, says Bagru's red paste, begar, is a pale brown or beige when it is printed, and that the red shows only after the cloth is heated.",
+     "sources": [
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "When the dye is initially printed, it is a pale shade of brown, or beige. The red is visible only after the fabric goes through heat treatment.",
+         "locator": "Section on red, Begar"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g03-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Studio Bagru says that when begar-printed cloth is boiled with alizarin, red develops only where the alum was printed.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Begar is an alum mordant printed with gum. After washing, the cloth is boiled with alizarin, and red develops only where the alum was printed.",
+         "locator": "How a cloth is made, colours"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g03-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "In Gaatha's account of a Bagru workshop, the red does not look red when it is printed; boiling the cloth with alizarin in a copper vessel, the tambadi, brings it out.",
+     "sources": [
+      {
+       "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+       "title": "Bagru Block Print, Rajasthan, Gaatha",
+       "quotes": [
+        {
+         "text": "The colour red doesn’t show up as red when printed. So, the fabric gets boiled in water with alizarin in a tambadi (copper vessel), which brings out the red.",
+         "locator": "Paragraph on red"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g03-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Craftmark's note on block printing says Bagru black is made from rusted nails or horseshoes and jaggery left to rot for about 10 to 15 days.",
+     "sources": [
+      {
+       "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+       "title": "Block Printing, Craftmark",
+       "quotes": [
+        {
+         "text": "This is derived by mixing acidic solution of iron - often rusted nails/horse shoes etc. with jaggery (country sugar) allowed to rot for about 10-15 days.",
+         "locator": "Page 11, Bagru Black"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "In a 2025 test, the colour strength of iron black on harda-treated cotton, with organic cane jaggery in the ferment, rose from 6.02 on day 1 to 17.5 on day 11 and fell to 13.1 by day 30.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "Organic cane jaggery 6.02 10.21 14.32 17.5 16.33 15.92 14 13.63 13.1",
+         "locator": "Page 39, Table 2"
+        },
+        {
+         "text": "Days 1 4 7 11 14 18 21 26 30",
+         "locator": "Page 39, Table 2"
+        },
+        {
+         "text": "it was observed on the 11th day for organic cane jaggery liquors, 14th day for date palm jaggery liquors and 21st day for chemically washed cane jaggery liquors.",
+         "locator": "Page 39, section 3.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-10"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "The jaggery matters to a black like Bagru's syahi: in a 2025 test, iron with chemically washed cane jaggery needed 21 days for its deepest hue and gave the lowest peak strength of four sugars, 16.25.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "Kasim prepared from chemically washed cane jaggery produced the lowest K/S (16.25) in 21 days.",
+         "locator": "Page 39, section 3.3"
+        },
+        {
+         "text": "14th day for date palm jaggery liquors and 21st day for chemically washed cane jaggery liquors.",
+         "locator": "Page 39, section 3.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-11"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "In a 2025 test, harda-treated cotton dipped for a few seconds in fermented iron liquor developed its colour within one to two minutes, with no heat.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "The pre-mordanted fabric was simply dipped in the dye liquor for a few seconds and spread on a blotting paper to dry. The color developed on the fabric within 1-2 minutes.",
+         "locator": "Page 36, section 2.2.3"
+        },
+        {
+         "text": "Dyeing with Kasim does not require any energy consumption or heating.",
+         "locator": "Page 36, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-12"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "Black from fermented iron on harda-treated cotton stood washing and rubbing well in a 2025 test, but its fastness to light was poor.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "The color fastness to wet and dry rubbing were also found to be very good to excellent. However, the color fastness to light of the dyed samples was poor.",
+         "locator": "Page 40, section 3.4"
+        },
+        {
+         "text": "The color fastness of Kasim dyed samples to wash was observed to be good to excellent.",
+         "locator": "Page 40, section 3.4"
+        },
+        {
+         "text": "pre-mordanted using myrobalan nut powder",
+         "locator": "Page 39, section 3.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-13"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "The fermented iron black of Bagru and other Indian crafts had not been tested scientifically before, the authors of a 2025 paper found, though officials had written down the artisans' recipes.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "the review of literature showed that Kasim has not been evaluated scientifically.",
+         "locator": "Page 35, Introduction"
+        },
+        {
+         "text": "based on the information provided by the prominent artisans of those crafts.",
+         "locator": "Page 35, Introduction"
+        },
+        {
+         "text": "Many traditional crafts of India, like Kalamkari, Bagh, Ajrakh, Bagru, Mata-ni-pachedi, etc.",
+         "locator": "Page 35, Introduction"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-14"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "The time given for fermenting syahi differs: Shilpa Kala Nidhi says a few days, and Daughters of India says weeks.",
+     "sources": [
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "These are left to ferment for a few days, and the paste is applied on fabric that has been pre-treated with harda.",
+         "locator": "Section on black, Syahi"
+        }
+       ]
+      },
+      {
+       "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+       "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+       "quotes": [
+        {
+         "text": "created from rusted iron, jaggery, and water fermented for weeks.",
+         "locator": "Section on the palette"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Mehera Shaw, a clothing firm, says old horseshoes and jaggery are cured into an iron solution that turns harda-dyed Bagru cloth a warm black, which it puts down to the tannin in harda reacting with the iron.",
+     "sources": [
+      {
+       "url": "https://meherashaw.com/pages/block-printing-process",
+       "title": "Bagru Vegetable Dye Hand Block Printing, Mehera Shaw",
+       "quotes": [
+        {
+         "text": "This is due to the chemical reaction between the naturally high tannin content in harda with the iron solution.",
+         "locator": "Paragraph on the iron mixture"
+        },
+        {
+         "text": "(iron solution) that when printing onto a fabric dyed with the golden harda color, will turn a warm black.",
+         "locator": "Paragraph on the iron mixture"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "Shilpa Kala Nidhi says Bagru's grey has no dye of its own: it comes from syahi's ingredients when iron and tannin react less strongly than they do for black.",
+     "sources": [
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "the same ingredients that are used to create Syahi, or Bagru black, are used to create greys.",
+         "locator": "Section on grey"
+        },
+        {
+         "text": "When the reaction is less intense than what is used to create black, we get shades of grey",
+         "locator": "Section on grey"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Shilpa Kala Nidhi says Bagru's brown, kashish, has no single recipe, but is mostly made with harda, iron filings and plant extracts such as babool bark.",
+     "sources": [
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "there is no universal recipe for Bagru brown, but the most commonly used ingredients usually are harda, iron fillings, and plant dye extracts like babool bark.",
+         "locator": "Section on brown, Kashish"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-05"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "Kashish, Bagru's brown, can be put on by block or by dipping the cloth in a bath, according to Shilpa Kala Nidhi.",
+     "sources": [
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "The dye can be applied to fabric either by direct block printing or dipping the fabric in a kashish dye bath.",
+         "locator": "Section on brown, Kashish"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-06"
+    }
+   ]
+  },
+  {
+   "batch": 2,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "ECOLOGY"
+     ],
+     "statement": "A working paper from O. P. Jindal Global University credits Bagru's bold designs and darker shades to two things: scarce water, and a reddish tinge that the water leaves on the cloth.",
+     "sources": [
+      {
+       "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+       "title": "Tracing the Journey of a Craft from embeddedness to commercialisation: A Case of Hand Block Printing from the Jaipur Region, Sakshi Tokas, Shivani Agarwal, Deepanshu Mohan and Jignesh Mistry, O. P. Jindal Global University, working paper",
+       "quotes": [
+        {
+         "text": "the scarcity of water in the Bagru village and the reddish tinge the water leaves on the fabric results in the Bagru hand block cloth having bold designs in darker shades of colour.",
+         "locator": "Section on Sanganer and Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g06-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "In a 2020 laboratory study of cotton dyed with madder, harda and alum in equal parts gave the strongest red: 3.67 in colour strength, against 1.66 for alum alone and 2.05 for harda alone.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "0:100 [harda (H): KAl2(SO4)2] + 4% madder 1.66",
+         "locator": "Page 19, Table 9"
+        },
+        {
+         "text": "50:50 [harda (H): KAl2(SO4)2] + 4% madder 3.67",
+         "locator": "Page 19, Table 9"
+        },
+        {
+         "text": "100:0 [harda (H): KAl2(SO4)2] + 4% madder 2.05",
+         "locator": "Page 19, Table 9"
+        },
+        {
+         "text": "(50:50 ratio), i.e. 10% harda and 10% natural potash alum applied in sequence, satisfies the most desirable required stoichiometric ratio for effective complexing showing maximum surface color strength (K/S value)",
+         "locator": "Page 18, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g11-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Harda alone does not give cotton enough madder colour or fastness, a 2020 study found; it needs the metal in alum beside it.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "the application of harda alone containing chebulinic acid is not found to provide sufficient color yield and color fastness for these natural dyes",
+         "locator": "Page 19, section 2.2.3"
+        },
+        {
+         "text": "when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result on the subsequent dyeing with madder",
+         "locator": "Page 19, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g11-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "More harda and alum is not better: in a 2020 test, 20 per cent of each made madder-dyed cotton less fast to washing and rubbing than 10 per cent of each.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+         "locator": "Page 20, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g11-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "ECONOMICS"
+     ],
+     "statement": "Studio Bagru writes that printed cloth at Bagru used to rest five to seven days before its first wash, so that the colour could take; with orders waiting it now gets two or three.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Printed cloth used to rest five to seven days before its first wash, so that the colour could take. With orders waiting, it gets two or three.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g07-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "On cotton prepared with harda and alum, a 2020 study found the red of madder grew slowly from 40 to 65 degrees Celsius, held to 80 and weakened above that.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "a slow increase to a small extent from 40 to 65°C whereafter it almost remains same or at par up to 80°C, after which there is a further decrease beyond 80°C up to 95°C.",
+         "locator": "Page 21, section 2.2.4"
+        },
+        {
+         "text": "for a double pre-mordanted cotton with high coordinating capacity of mordantable natural dyes like madder",
+         "locator": "Page 20, section 2.2.4"
+        },
+        {
+         "text": "synergistic action of harda and potash alum both as pre-mordanting agents",
+         "locator": "Page 20, section 2.2.4"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g10-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "An hour in the pot was enough in a 2020 laboratory test: the colour of madder on cotton prepared with harda and alum was strongest at 60 minutes.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "Thus, the K/S value is maximum for 60-min dyeing time.",
+         "locator": "Page 20, section 2.2.4"
+        },
+        {
+         "text": "synergistic action of harda and potash alum both as pre-mordanting agents",
+         "locator": "Page 20, section 2.2.4"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g10-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [],
+     "statement": "Unnati Silks says Bagru cloth is left to dry for two to three days after printing before it is washed, a day less than the three to four days in the Registry's journal.",
+     "sources": [
+      {
+       "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+       "title": "Bagru colouring, Unnati Silks",
+       "quotes": [
+        {
+         "text": "After the printing is complete, the fabric is left to dry for 2-3 days before it is washed.",
+         "locator": "Process list"
+        }
+       ]
+      },
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "The printed fabric is left for at least three-four days so that the print (mordant",
+         "locator": "Page 21, Ageing"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g07-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Anaprinta, a Bagru workshop, says that if the cloth is not washed clean of starch before printing, the dye will not sit evenly and the colours will look patchy.",
+     "sources": [
+      {
+       "url": "https://anaprinta.com/natural-dye-printing-in-bagru-from-plant-based-colors-to-beautiful-hand-block-printed-fabrics/",
+       "title": "Natural Dye Printing in Bagru, Anaprinta",
+       "quotes": [
+        {
+         "text": "if the fabric isn’t cleaned properly, the dye won’t sit evenly, and the final colors will look patchy instead of rich.",
+         "locator": "Step 1"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g08-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "Unnati Silks says Bagru cloth is stirred all the while it boils in the large copper pot, so that it does not burn on the bottom.",
+     "sources": [
+      {
+       "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+       "title": "Bagru colouring, Unnati Silks",
+       "quotes": [
+        {
+         "text": "The fabric is constantly stirred as it is boiled to keep the fabric from burning on the bottom of the pot.",
+         "locator": "Process list"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g10-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "The Registry's journal says that in Bagru's red bath alizarin and dhawai flowers are mixed with water in set proportions and kept for the hours needed to reach the reddish hue wanted.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "in specific ratios in water and mixture kept for required hours to get",
+         "locator": "Page 24, Alizarine Bath"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g10-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "GEOLOGY"
+     ],
+     "statement": "SA Fab, a Bagru firm, says in its founder's paper that the black clay in its dabu comes from the banks of the Sanjaria and is the main barrier against the dye.",
+     "sources": [
+      {
+       "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+       "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+       "doi": "10.31235/osf.io/vak79_v1",
+       "quotes": [
+        {
+         "text": "Sourced locally from the banks of the Sanjaria River, this clay acts as the primary physical barrier against dye penetration.",
+         "locator": "Section 2, Kali Mitti"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g12-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "SA Fab's founder writes that the lime in dabu is an alkaline binder that makes the clay hold to the cotton.",
+     "sources": [
+      {
+       "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+       "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+       "doi": "10.31235/osf.io/vak79_v1",
+       "quotes": [
+        {
+         "text": "Serves as an alkaline binding agent, ensuring the clay adheres strongly to the cellulose fibers of the cotton fabric.",
+         "locator": "Section 2, Chuna"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g13-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "SA Fab's web page gives the lime in Bagru's dabu another task: it keeps the mud from cracking too early during printing.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "prevents the mud paste from cracking too early during printing",
+         "locator": "Recipe, lime"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g13-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "SA Fab's founder writes that acacia gum gives dabu the thickness and grip it needs to pass crisply from the wooden block to the cloth.",
+     "sources": [
+      {
+       "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+       "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+       "doi": "10.31235/osf.io/vak79_v1",
+       "quotes": [
+        {
+         "text": "providing the necessary viscosity and adhesion to the paste, allowing it to be transferred crisply from wooden blocks.",
+         "locator": "Section 2, Gond"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g14-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "SA Fab's founder writes that wheat chaff, beedhan, works like a fibre in dabu and keeps the dried clay from breaking or flaking when the cloth is handled in the vat.",
+     "sources": [
+      {
+       "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+       "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+       "doi": "10.31235/osf.io/vak79_v1",
+       "quotes": [
+        {
+         "text": "The chaff prevents the dried clay from fracturing or flaking off when the fabric is subsequently manipulated in the dye vats.",
+         "locator": "Section 2, Beedhan"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g15-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "The Craft Revival Trust recorded at Bagru that the clay, beden, lime and babool gum for dabu are trampled hard for several hours, then thinned with water, rested overnight and strained through a loose cloth.",
+     "sources": [
+      {
+       "url": "https://artsandculture.google.com/asset/preparing-the-dabu-clay-paste-for-the-printing-process/VQFFJHFdXbUdVQ",
+       "title": "Preparing the dabu clay paste for the printing process, Bagru, 2009, Craft Revival Trust",
+       "quotes": [
+        {
+         "text": "this combination is strenuously trampled on for several hours till it is completely amalgamated and reaches the consistency required.",
+         "locator": "Description"
+        },
+        {
+         "text": "Water is then added to create sludgy paste and left overnight to rest. The mixture is strained through a loose weave cloth the next day and is ready for use.",
+         "locator": "Description"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g15-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "SA Fab says Bagru's dabu makers mix the paste fresh each day, kneading it with bare feet in large wooden vats.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "master dabu makers prepare the paste fresh daily, kneading the concoction with their bare feet in large wooden vats.",
+         "locator": "Recipe"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g15-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Daughters of India says Bagru's dabu has to be mixed new for each printing, because the paste begins to lose its properties within hours.",
+     "sources": [
+      {
+       "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+       "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+       "quotes": [
+        {
+         "text": "The mixture must be freshly prepared for each printing session, as it begins to lose its properties within hours.",
+         "locator": "Section on dabu paste"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g15-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "SA Fab says the mud on Bagru's cloth dries in the sun over three to four hours, shrinking a little so that hairline cracks form, and that dye later seeps through them.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "the mud paste bakes and hardens firmly into the cotton weave over three to four hours.",
+         "locator": "Section on drying"
+        },
+        {
+         "text": "the mud crust shrinks slightly, forming microscopic fissures and hairline cracks across the surface.",
+         "locator": "Section on drying"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g16-01"
+    }
+   ]
+  },
+  {
+   "batch": 3,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "Studio Bagru tells buyers of dabu to say whether they want more or less veining, and to expect it to vary from length to length.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Tell the printer whether you want more or less veining, and expect it to vary from length to length.",
+         "locator": "How a cloth is made, dabu"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g16-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Singh writes that dabu's vein-like marks come when the mud paste cracks and leaks because of its consistency.",
+     "sources": [
+      {
+       "url": "https://www.ijsr.net/archive/v14i2/SR25207204004.pdf",
+       "title": "Dabu: A Comprehensive Study of Mud Resist Print's Evolution in Traditional to Contemporary, Anjali Singh, International Journal of Science and Research 14(2), 2025",
+       "licence": "CC BY 4.0",
+       "doi": "10.21275/sr25207204004",
+       "quotes": [
+        {
+         "text": "the mud paste may be cracked and leaked due to consistency of paste, but this process creating a unique vein like effect similar to Batik.",
+         "locator": "Page 657, Motifs"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g16-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "SA Fab says the sawdust on Bagru's dabu takes up water first in the vat, so the mud beneath it stays whole.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "the sawdust absorbs water first, allowing the underlying clay paste to remain intact",
+         "locator": "Section on sawdust, Vat Armor"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g18-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [],
+     "statement": "SA Fab gives the scattering of sawdust over fresh dabu at Bagru a local name, Retan.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "known locally as Retan: scattering fine wood sawdust over the freshly printed wet mud motifs.",
+         "locator": "Section on sawdust"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g18-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "Daughters of India says the sawdust or chaff thrown on wet dabu presses into it and leaves a speckled texture on the undyed parts of Bagru's cloth.",
+     "sources": [
+      {
+       "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+       "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+       "quotes": [
+        {
+         "text": "the tiny particles embed themselves in the resist and later leave a distinctive speckled or granular texture on the undyed areas.",
+         "locator": "Section on printing"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g18-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "A paper from the Textile Commissioner's office explains why dabu goes into a cold bath: dyed hot or handled roughly, the mud may come off or bleed and spoil the whole design.",
+     "sources": [
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "Process is to be carried out in cold, less vigorously",
+         "locator": "Section 7, Dabu Resist"
+        },
+        {
+         "text": "or else mud printed motifs may leach out or bleed, spoiling the whole design.",
+         "locator": "Section 7, Dabu Resist"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g19-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "The soft edge of a dabu print comes from colour creeping under the mud by capillary action, says a paper from the Textile Commissioner's office.",
+     "sources": [
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "motif get a beautiful light and soft tonal effect due to capillary action of colour in resist area.",
+         "locator": "Section 7, Dabu Resist"
+        },
+        {
+         "text": "spoiling the whole design. The edges of the mud",
+         "locator": "Section 7, Dabu Resist"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g19-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "SA Fab's founder describes its dabu-printed cloth at Bagru as dipped again and again in deep, cold vats of natural indigo.",
+     "sources": [
+      {
+       "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+       "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+       "doi": "10.31235/osf.io/vak79_v1",
+       "quotes": [
+        {
+         "text": "The fabric is repeatedly submerged in deep, cold vats of natural Indigo (Indigofera tinctoria).",
+         "locator": "Section 3, step 4"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g19-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Bagru's mud resist is not used with blue alone today: a workshop there teaches printing with mud and then dipping the cloth in indigo or kashish.",
+     "sources": [
+      {
+       "url": "https://jaitexart.com/block-printing-workshops/block-printing-with-natural-dyes-and-mud-resist-two-day-workshop",
+       "title": "Two Day Block Printing Workshop with Natural Dyes and Mud Resist, Bagru, Jai Texart",
+       "quotes": [
+        {
+         "text": "printing the fabric with mud, dipping it in natural dye (Indigo , Kashish), washing the mud off",
+         "locator": "Mud resist section"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g19-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "SA Fab says Bagru's dyers reduce indigo in an alkaline fermenting bath made with slaked lime and jaggery molasses.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "Master dyers reduce the dye in an alkaline fermentation bath using slaked lime and jaggery molasses.",
+         "locator": "Section on indigo"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g20-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Gaatha says indigo at Bagru is left to ferment with casatoria seeds for months in V-shaped wells called naand.",
+     "sources": [
+      {
+       "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+       "title": "Bagru Block Print, Rajasthan, Gaatha",
+       "quotes": [
+        {
+         "text": "They are made from natural indigo in V-shaped wells called Naand, leaving the Indigo with casatoria seeds to ferment for months.",
+         "locator": "Paragraph on dyes"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g20-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "Studio Bagru says many Bagru workshops now keep two indigo vats, a synthetic one for sameness and a natural one for character.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Many workshops now keep a synthetic vat for consistency and a natural one for character.",
+         "locator": "How a cloth is made, indigo"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g20-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "Singh gives a dabu cloth about 20 minutes in the indigo tub, and then a second drying in the sun.",
+     "sources": [
+      {
+       "url": "https://www.ijsr.net/archive/v14i2/SR25207204004.pdf",
+       "title": "Dabu: A Comprehensive Study of Mud Resist Print's Evolution in Traditional to Contemporary, Anjali Singh, International Journal of Science and Research 14(2), 2025",
+       "licence": "CC BY 4.0",
+       "doi": "10.21275/sr25207204004",
+       "quotes": [
+        {
+         "text": "dip in indigo dyes tubs for 20 minutes hold to absorbed dyes by cloths.",
+         "locator": "Page 657, Dabu process"
+        },
+        {
+         "text": "fabric will be kept in sun light to dry the indigo solution.",
+         "locator": "Page 657, Dabu process"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g20-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "Studio Bagru says each dip in the indigo deepens the blue, so a buyer should name a blue by its number of dips.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Each dip deepens the shade, so specify a blue by the number of dips.",
+         "locator": "How a cloth is made, indigo"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g21-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "SA Fab describes double dabu at Bagru as mud, a pale dye, mud again, then a darker dye, which leaves white, sky blue and midnight navy on one cloth.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "applies a second pass of Dabu mud over sections of the pale-dyed background to lock in the intermediate color.",
+         "locator": "Double dabu"
+        },
+        {
+         "text": "three or four distinct tonal layers: pure white, soft sky blue, and deep midnight navy.",
+         "locator": "Double dabu"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g21-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "Kaur puts alizarin before indigo: cloth printed with begar is dyed red, washed and dried, and may be printed with dabu again before it goes into the blue.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "DABU: A unique style of mud printing, Jasminder Kaur, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "The fabric is then washed & dried and if needed, printed again with dabu before immersing in neel or indigo dye to produce a deep blue colour.",
+         "locator": "Book page 160, Application of dabu"
+        },
+        {
+         "text": "Dying with alizarin develops a rich red colour in areas printed with begar paste.",
+         "locator": "Book page 160, Application of dabu"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g22-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "In rata datai, one of the ways Kaur lists of using dabu, the mud is printed on parts of the design already coloured with syahi or begar.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "DABU: A unique style of mud printing, Jasminder Kaur, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "Rata datai: Here Dabu printing is done on some designs after colouring with syahi or beggar",
+         "locator": "Book page 160, Use of Dabu in designs"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g22-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "For one of Bagru's greens, Raj and Choudhuri describe indigo-dyed cloth rinsed in a pomegranate peel solution that was boiled, cooled and made a day before.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "It is then rinsed in a pre-boiled and cooled solution of pomegranate peel and water that is prepared a day before.",
+         "locator": "Book page 27"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g23-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "In that green, Raj and Choudhuri say the alum rinse does two things on Bagru's cloth: it fixes the colour and it takes off the dabu.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "It is washed again and then rinsed in a solution of alum and water to fix the colour and also for removing dabu paste.",
+         "locator": "Book page 27"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g23-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Shilpa Kala Nidhi says that for Bagru's yellows pomegranate rind is preferred to turmeric because it stands light better, while turmeric's bright yellow tends to fade in the sun.",
+     "sources": [
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "turmeric is added for richer shades but pomegranate is preferred for its better light-fastness than turmeric.",
+         "locator": "Section on mustard"
+        },
+        {
+         "text": "Turmeric gives a vibrant yellow shade but has a tendency to fade out under the sun.",
+         "locator": "Section on mustard"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g23-03"
+    }
+   ]
+  },
+  {
+   "batch": 4,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "CHEMISTRY"
+     ],
+     "statement": "Accounts of Bagru's green run in both directions: Raj and Choudhuri dye blue first and yellow after, while Shilpa Kala Nidhi prints a mustard yellow first and then dips the cloth in indigo.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "In the first method, the cloth is sent to the indigo vats, dipped, taken out and dried in the sun.",
+         "locator": "Book page 27"
+        }
+       ]
+      },
+      {
+       "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+       "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+       "quotes": [
+        {
+         "text": "the fabric is first printed in a mustard-yellow shade. Then, it is dipped into an indigo vat",
+         "locator": "Section on green"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g23-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Bagru's yellow is put on with a loose-woven woollen cloth because that weave holds enough dye, and is spread like mopping a floor but gently, so that the dabu does not come off, says the Registry's journal.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "The application of the yellow dye is like mopping the floor but is done gently so that the ‘dhabu’ does not come off.",
+         "locator": "Page 22, Yellow dyeing"
+        },
+        {
+         "text": "The idea of using loose woven fabric in the process of dyeing is to retain enough dye while applying it.",
+         "locator": "Page 22, Yellow dyeing"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g23-05"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Raj and Choudhuri say Bagru's printers press the block into the colour tray again for every single impression, so that it carries fresh paste.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "For every imprint the block is pressed into the tray to get a fresh smear of paste.",
+         "locator": "Book page 26"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Raj and Choudhuri describe Bagru's printing table as about 18 feet long, with a layer of ply, 20 layers of tart and a sheet under the cloth.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "(18 foot approx.). These tables have a layer of ply on which there are 20 layers of tart and a sheet of cloth on which comes the final fabric.",
+         "locator": "Book page 26"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Studio Bagru says the printer lines the block up with the last impression by eye and presses it down with the heel of the hand.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "lines it up with the last impression by eye, and presses it down with the heel of the hand.",
+         "locator": "How a cloth is made, printing"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "Studio Bagru warns buyers that where two blocks meet on Bagru's cloth the join can drift by a millimetre or two, which small motifs hide and large geometric repeats show.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Where blocks meet, the join can drift by a millimetre or two. Small motifs hide this and large geometric repeats show it.",
+         "locator": "What to expect, Registration"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Bagru's blocks carry small carved points called nakku, which show the printer where the next impression goes, says Studio Bagru.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "The small registration points carved into a block, which show the printer where to set the next impression.",
+         "locator": "Terms, Nakku"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-05"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Holes called pavansar are drilled through Bagru's blocks so that air gets in and the block lifts cleanly off the wet cloth, says Studio Bagru.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Air holes drilled through a block so that it lifts cleanly off the wet cloth.",
+         "locator": "Terms, Pavansar"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-06"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "ECONOMICS"
+     ],
+     "statement": "With one block and a simple repeat, a Bagru printer finishes thirty to thirty-five metres a day, says Studio Bagru.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "With one block and a simple repeat, a printer finishes thirty to thirty-five metres a day.",
+         "locator": "How a cloth is made, printing"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-07"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Raj and Choudhuri say Bagru's blocks are soaked overnight in mustard or refined oil and then washed before printing.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "first the blocks are soaked overnight in mustard oil or refined",
+         "locator": "Book page 25"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-08"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "In Gaatha's account of Bagru the colour tray, the saaj, is built up of a wire mesh, a scrap of felt and a fine muslin on top, so that the block does not drip.",
+     "sources": [
+      {
+       "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+       "title": "Bagru Block Print, Rajasthan, Gaatha",
+       "quotes": [
+        {
+         "text": "This colour is poured over a saaj (the tray) and a wire mesh is laid on top. A scrap of felt is fixed over it, absorbing the colour nicely. Lastly, a cloth of mul mul (fine cotton) is kept on top.",
+         "locator": "Paragraph on the printing table"
+        },
+        {
+         "text": "This process is done so that the colour stays on the pattern on the wooden blocks and doesn’t drip on the fabric.",
+         "locator": "Paragraph on the printing table"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-09"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "The Registry's journal has the outline block go first at Bagru but adds that the background block is sometimes printed before it; Unnati Silks puts the background first, then the outline, then the fill.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "times the background block is applied before the outline block.",
+         "locator": "Page 21, Printing"
+        }
+       ]
+      },
+      {
+       "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+       "title": "Bagru colouring, Unnati Silks",
+       "quotes": [
+        {
+         "text": "first with the gadh block (background), and again with the rekh (fine outlines) and daata (inside filling) blocks in different colors.",
+         "locator": "Process list"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-10"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Daughters of India says Bagru's printers judge dabu by feel: too thin and it bleeds past the edge of the block, too thick and it cracks and flakes as it dries.",
+     "sources": [
+      {
+       "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+       "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+       "quotes": [
+        {
+         "text": "too thin and it will bleed beyond the block's edges, too thick and it will crack and flake during drying.",
+         "locator": "Section on dabu paste"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g25-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "SA Fab says Bagru's dabu has soft, smoky edges because the mud gives a little and softens at its edges in the vat.",
+     "sources": [
+      {
+       "url": "https://handblockprintsbagru.com/dabu-printing/",
+       "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+       "quotes": [
+        {
+         "text": "Because the mud paste has a slight physical give and softens at its edges during vat immersion, Dabu printing produces characteristic soft, smoky contours",
+         "locator": "Introduction"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g25-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "CLIMATE"
+     ],
+     "statement": "Studio Bagru says Bagru's natural dyes shift with the water, the season and the age of the vat, so that two lots of the same indigo will differ.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/guide",
+       "title": "The buyer's guide, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Natural dyes shift with the water, the season and the age of the vat. Two lots of the same indigo will differ.",
+         "locator": "What to expect, Colour between lots"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g27-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "CLIMATE"
+     ],
+     "statement": "Mehera Shaw says weather, water quality and changes in the crops all affect the vegetable dyes used in Bagru's printing.",
+     "sources": [
+      {
+       "url": "https://meherashaw.com/pages/block-printing-process",
+       "title": "Bagru Vegetable Dye Hand Block Printing, Mehera Shaw",
+       "quotes": [
+        {
+         "text": "Weather, water quality, and changes in the crops, all affect the vegetable dye.",
+         "locator": "Opening paragraph"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g27-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "GEOGRAPHY"
+     ],
+     "statement": "Not every Bagru ground is cream: a paper from the Textile Commissioner's office says the cloth is very often dyed indigo blue, green or black, and calls Sanganer's ground white or pastel.",
+     "sources": [
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "Very often the ground is dyed in Indigo blue, green and black.",
+         "locator": "Section 5, Bagru Print"
+        },
+        {
+         "text": "Traditional Sanganeri prints are always on a white or pastel colour background",
+         "locator": "Section 5, Sanganeri Print"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-07"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Craftmark's note says a block printer strikes the back of the handle hard with the fist so that the impression registers, and that a point on the block guides the next one; it names Bagru among the main centres.",
+     "sources": [
+      {
+       "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+       "title": "Block Printing, Craftmark",
+       "quotes": [
+        {
+         "text": "When the block is applied to the fabric, it is slammed hard with the fist on the back of the handle so that a good impression may register. A point on the block serves as a guide for the repeat impression",
+         "locator": "Page 6, Printing Process"
+        },
+        {
+         "text": "The main centers where block printing is practiced are:",
+         "locator": "Page 3, Regions"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-11"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "ECONOMICS"
+     ],
+     "statement": "Teak and sheesham grew scarce and dear, so many Bagru blocks are now cut in a softer, cheaper local timber the carvers call rordha, though printers still ask for sheesham for very fine outlines.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Teak and sheesham became scarce and expensive, so many blocks are now cut in a softer, cheaper local timber the carvers call rordha. Printers still ask for sheesham when an outline is very fine.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-12"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "New printing blocks are soaked in oil for 10 to 15 days to soften the grain of the timber, says Craftmark, which describes block printing at Bagru.",
+     "sources": [
+      {
+       "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+       "title": "Block Printing, Craftmark",
+       "quotes": [
+        {
+         "text": "The new blocks are soaked in oil for 10-15 days to soften the grains in the timber.",
+         "locator": "Page 4, Tools"
+        },
+        {
+         "text": "Bagru a small town situated 32 kms south-west of Jaipur is famous for its traditional hand block printed fabrics.",
+         "locator": "Page 3, Block printing at Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-13"
+    }
+   ]
+  },
+  {
+   "batch": 5,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "Studio Bagru writes that Bagru's red now usually comes from synthetic alizarin instead of madder root, and that many of its indigo vats are synthetic too.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Red now usually comes from synthetic alizarin instead of madder root, and many indigo vats are synthetic too.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-11"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "Bagru's cloth was once rinsed in the river; now it is washed in concrete tanks, though still dried on open ground, writes Studio Bagru.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Cloth that was once rinsed in it is now washed in concrete tanks. It is still dried on open ground.",
+         "locator": "Section on the river"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-12"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "The Bagru cluster study, as Studio Bagru reports it, found printers still making their own harda, indigo, pomegranate, iron black and alum red, while other natural dyes were giving way to synthetic ones.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "When the cluster study was written, printers were still preparing harda, indigo, pomegranate, iron black and alum red themselves. The other natural dyes were giving way to synthetic ones.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-13"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "The Craft Revival Trust says Bagru's Chippas once printed coarse, hard-wearing reja cotton for local tribal and peasant communities, and now print finer cloth for a mostly urban market.",
+     "sources": [
+      {
+       "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+       "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+       "quotes": [
+        {
+         "text": "In the past the Chippa community of printers had block-printed on coarse hardwearing Reja cotton for the local tribal and peasant communities.",
+         "locator": "Section on Bagru"
+        },
+        {
+         "text": "Now printing largely for a new urban market, the base textiles has been replaced by finer textured weaves.",
+         "locator": "Section on Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "The Craft Revival Trust says Bagru keeps its palette of deep red, indigo blue, green, iron black and marigold yellow, though chemical dyes have largely replaced the natural ones.",
+     "sources": [
+      {
+       "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+       "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+       "quotes": [
+        {
+         "text": "the color palette of deep red, indigo-blue, green, iron-black and marigold yellow remains the same even though chemical dyes have largely replaced the natural dyes of the past.",
+         "locator": "Section on Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "At Bagru clay is blocked onto the cloth at different stages, to keep a colour already there from further dips, writes the Craft Revival Trust.",
+     "sources": [
+      {
+       "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+       "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+       "quotes": [
+        {
+         "text": "The specially prepared impermeable clay is blocked onto the textile at different stages to safeguard and retain the base color from additional dye dips.",
+         "locator": "Section on Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "SOCIETY"
+     ],
+     "statement": "The colours and motifs of Bagru's printed cloth showed a wearer's marital status and ethnic identity, writes the Craft Revival Trust.",
+     "sources": [
+      {
+       "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+       "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+       "quotes": [
+        {
+         "text": "the colors and motifs printed indicated marital status and distinguished the ethnic identity of the wearer.",
+         "locator": "Section on Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-04"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "In a paper on natural dyeing Uzramma writes that alizarin from coal tar has replaced manjistha, and German chemical indigo the natural kind, with the same materials used by the Chippas of Bagru, Sanganer and Kaladera.",
+     "sources": [
+      {
+       "url": "https://kalpavriksh.org/wp-content/uploads/2019/05/Natural-Dyeing-paper-December-2001.pdf",
+       "title": "A future vision for natural dyeing in India, Uzramma, December 2001",
+       "quotes": [
+        {
+         "text": "though alizarin (derived from coal tar) has replaced manjistha and German chemical 'indigo' its natural form.",
+         "locator": "Printing in Sind and Rajasthan"
+        },
+        {
+         "text": "The same materials, resist and techniques are used by the Chippas, block printers, of Bagru, Sanganer and Kaladera in Rajasthan",
+         "locator": "Printing in Sind and Rajasthan"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-05"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "The Registry's journal gives Bagru's block shapes as rectangular, square, circular, oval and segmental.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "shapes are rectangular, square, circular, oval, segmental etc.",
+         "locator": "Page 24, Bunta"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-06"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "In the Registry's list of Bagru goods, the women's lugdi or odhani is 2.60 to 2.80 metres long and 1.20 to 1.60 metres wide.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "Lugdi (Chadar ki L : 2.60 to 2.80 M.",
+         "locator": "Page 14, table row 3"
+        },
+        {
+         "text": "lugdi, Chadar W : 1.20 to 1.60 M. Women garments",
+         "locator": "Page 14, table row 3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-07"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "The Registry's journal warns that air trapped in the folds of Bagru's cloth gives patchy blue, since indigo does not react in the presence of air.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "any air trapped in the folds or pleats will give “patchy” dyeing.",
+         "locator": "Page 22, Indigo dyeing"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-08"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "The Registry's journal says beating harda-treated cloth at Bagru with a wooden mallet opens up the fibre to accept the dye, besides knocking out loose powder.",
+     "sources": [
+      {
+       "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+       "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+       "quotes": [
+        {
+         "text": "beaten with a wooden mallet to remove excess ‘harda’ powder and open up the fiber to accept the dye.",
+         "locator": "Page 20, Tannin"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-09"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "BOTANY"
+     ],
+     "statement": "Raj and Choudhuri say the harda fruit used at Bagru is ground to powder together with its seed.",
+     "sources": [
+      {
+       "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+       "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+       "quotes": [
+        {
+         "text": "This fruit along with its seed is powdered and mixed with water.",
+         "locator": "Book page 25"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-10"
+    }
+   ]
+  }
+ ]
+}
