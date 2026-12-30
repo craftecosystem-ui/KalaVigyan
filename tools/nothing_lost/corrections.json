@@ -33,5 +33,12 @@
     "was": "The marks stand at the district centres, as on Fig. #fig-forest-quarry",
     "now": "The marks stand at the district centres, as on Fig. #fig-stone-map",
     "reason": "The stone map's key says its circles stand at their district's centre."
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-one-slice",
+    "was": "The GI journal makes a typical Mamallapuram piece in six stages",
+    "now": "The GI journal says a typical Mamallapuram piece is done in six stages",
+    "reason": "The journal describes the work, it does not make the piece; its words are \"A typical stone sculpture of Mammalapuram is done is six stages.\""
   }
 ]
