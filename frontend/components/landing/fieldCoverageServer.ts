@@ -1,5 +1,5 @@
 import { fieldHoldings, type FieldHoldings } from "@/components/landing/fieldHoldings";
-import { readerCrafts } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/craftLinks";
 import type { CraftCatalogue } from "@/lib/craftCatalogueContract";
 import { hasCuratedCoverage } from "@/lib/craftOrder";
 import { MONOGRAPH_COVERAGE_PATH, monographCoverageShape, type FieldCoverage } from "@/lib/fieldCoverage";

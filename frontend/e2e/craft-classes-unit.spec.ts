@@ -8,7 +8,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import { AtlasLists } from "@/components/crafts/AtlasLists";
 import { ledSubFamilyShelves } from "@/components/crafts/shelfLead";
-import { classShelves, craftHref, familyShelf, readerCrafts, sortedFamilies, subFamilyShelves } from "@/lib/atlasCollection";
+import { classShelves, familyShelf, sortedFamilies, subFamilyShelves } from "@/lib/atlasCollection";
+import { craftHref, readerCrafts } from "@/lib/craftLinks";
 import { cardPicture, LISTED_PICTURES, listedPicture, USED_BY_PERMISSION, type CardPicture } from "@/lib/cardPicture";
 import { atlasAddress, CRAFT_CLASSES, classCounts, classLabel, craftClass, shownClasses, shownLine } from "@/lib/craftClasses";
 import { parseCraftCatalogue, type CatalogueCraft } from "@/lib/craftCatalogueContract";

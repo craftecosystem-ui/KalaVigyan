@@ -7,7 +7,8 @@ import { CollectionShelf, shelfNames, type ShelfNames } from "@/components/craft
 import { CraftWall } from "@/components/crafts/CraftWall";
 import { NamesWall } from "@/components/crafts/NamesWall";
 import { SegmentedChoice } from "@/components/ui/SegmentedChoice";
-import { classPlates, classShelves, readerCrafts } from "@/lib/atlasCollection";
+import { classPlates, classShelves } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/craftLinks";
 import { offersNamesWall, type NamedCraft } from "@/lib/atlasNames";
 import { CLASS_DEKS, CLASS_NAMES, classCounts, craftClass, type CraftClass } from "@/lib/craftClasses";
 import type { CraftCatalogue } from "@/lib/craftCatalogueContract";

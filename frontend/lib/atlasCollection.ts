@@ -2,6 +2,7 @@ import type { PlateMaterial } from "@/components/editorial/TypographicPlate";
 import { cardPicture, type CardPicture } from "@/lib/cardPicture";
 import { craftClass, type CraftClass } from "@/lib/craftClasses";
 import type { CatalogueCraft, CraftCatalogue, CraftCatalogueCategory, CraftCatalogueSubCategory, FamilyPalette } from "@/lib/craftCatalogueContract";
+import { craftHref, isReaderCraft } from "@/lib/craftLinks";
 import { craftOrder, craftRank, isMonograph } from "@/lib/craftOrder";
 
 export const BIG_SHELF = 50;
@@ -55,10 +56,6 @@ export type AtlasShelf = {
   leadEnd: boolean;
 };
 
-export function craftHref(craft: Pick<CatalogueCraft, "slug">): string {
-  return `/crafts/${encodeURIComponent(craft.slug)}`;
-}
-
 export function categoryHref(category: Pick<CraftCatalogueCategory, "slug">): string {
   return `/categories/${encodeURIComponent(category.slug)}`;
 }
@@ -82,14 +79,6 @@ export function plateMaterial(family: PlateMaterial, subFamily: string | null): 
 
 export function isCatchAllKind(sub: Pick<CraftCatalogueSubCategory, "label" | "name">): boolean {
   return CATCH_ALL_KIND.test(sub.name) || CATCH_ALL_KIND.test(sub.label ?? "");
-}
-
-export function isReaderCraft(craft: CatalogueCraft): boolean {
-  return (craft.status ?? "ACTIVE") === "ACTIVE" && !craft.isCatchAll;
-}
-
-export function readerCrafts(catalogue: CraftCatalogue): CatalogueCraft[] {
-  return catalogue.crafts.filter(isReaderCraft);
 }
 
 function subCategoryOf(category: CraftCatalogueCategory, craft: CatalogueCraft): CraftCatalogueSubCategory | null {

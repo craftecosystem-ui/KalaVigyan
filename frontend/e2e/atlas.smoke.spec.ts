@@ -5,7 +5,7 @@ import { gunzipSync } from "node:zlib";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Browser, type Page } from "@playwright/test";
 
-import { readerCrafts } from "../lib/atlasCollection";
+import { readerCrafts } from "../lib/craftLinks";
 import { parseCraftCatalogue } from "../lib/craftCatalogueContract";
 import { handmadeMonographs } from "../next.config";
 

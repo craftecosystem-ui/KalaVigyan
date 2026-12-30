@@ -1,6 +1,6 @@
 import { ExplainerSentence } from "@/components/answer/ExplainerSentence";
 import { SiteLink } from "@/components/ui/SiteLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 import { COMPARED_MAX, ROW_PHRASES, ideaRows, phoneCrafts, type IdeaCraftView } from "@/lib/scienceView";
 import { cn } from "@/lib/utils";
 

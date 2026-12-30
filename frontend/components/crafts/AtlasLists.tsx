@@ -2,7 +2,7 @@ import { useMemo, type ReactNode } from "react";
 
 import { SiteLink } from "@/components/ui/SiteLink";
 import { TextLink } from "@/components/ui/TextLink";
-import { craftHref, readerCrafts } from "@/lib/atlasCollection";
+import { craftHref, readerCrafts } from "@/lib/craftLinks";
 import { cardPicture } from "@/lib/cardPicture";
 import type { CraftCatalogue } from "@/lib/craftCatalogueContract";
 

@@ -8,7 +8,7 @@ import { ExplainerSentence } from "@/components/answer/ExplainerSentence";
 import { ChangeCover } from "@/components/science/ChangeCover";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { TextLink } from "@/components/ui/TextLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 import { listedSourceNumbers } from "@/lib/citations";
 import { coverCitations, coverSummary, laneCaption } from "@/lib/scienceChange";
 import { groupedIdeas } from "@/lib/scienceGroups";
