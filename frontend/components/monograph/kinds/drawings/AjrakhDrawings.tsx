@@ -92,7 +92,7 @@ const PLACES: readonly (Place & { name: string; look?: string })[] = [
   { name: "Bhuj", x: 20.4, y: 60.6, phoneX: 2, phoneY: 51 },
   { name: "Ajrakhpur", x: 35.8, y: 61.4, phoneX: 28.5, phoneY: 55 },
   { name: "Dhamadka", x: 56, y: 52.4, phoneX: 73, phoneY: 49.5 },
-  { name: "Suran, dry", x: 45.2, y: 44.6, phoneX: 57, phoneY: 36.5 },
+  { name: "Suran, dry", x: 44.7, y: 44.6, phoneX: 57, phoneY: 36.5 },
   { name: "Dam at Tapar", x: 52.6, y: 56.8, phoneX: 64, phoneY: 52.5 },
   { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 43.9, look: "on-line" },
   { name: "20 km to the epicentre", x: 67, y: 52.4, phoneX: 42, phoneY: 28.6, look: "on-line" },
