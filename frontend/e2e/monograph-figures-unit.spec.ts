@@ -39,13 +39,16 @@ test("a full drawing reaches both edges, its words keep the page's margins, and 
     const found = await page.evaluate(() => {
       const box = (selector: string) => document.querySelector(`#fig-probe ${selector}`)!.getBoundingClientRect();
       const label = getComputedStyle(document.querySelector("#fig-probe .art-lab")!);
-      return { stage: box(".fig-stage"), title: box(".chart-title"), art: box(".fig-art"), family: label.fontFamily, size: parseFloat(label.fontSize), over: document.documentElement.scrollWidth - document.documentElement.clientWidth };
+      return { stage: box(".fig-stage"), title: box(".chart-title"), line: box(".chart-dek"), caption: box(".fig-cap"), art: box(".fig-art"), family: label.fontFamily, size: parseFloat(label.fontSize), over: document.documentElement.scrollWidth - document.documentElement.clientWidth };
     });
     expect(found.over, `${width}: sideways`).toBeLessThanOrEqual(0);
     expect(Math.round(found.stage.left), `${width}`).toBe(0);
     expect(Math.round(found.stage.width), `${width}`).toBe(width);
     expect(found.art.height, `${width}`).toBeLessThanOrEqual(1600);
     expect(found.title.left, `${width}`).toBeGreaterThanOrEqual(0);
+    expect(found.line.left, `${width}: one left edge`).toBeCloseTo(found.title.left, 0);
+    expect(found.caption.left, `${width}: one left edge`).toBeCloseTo(found.title.left, 0);
+    for (const words of [found.title, found.line, found.caption]) expect(words.width, `${width}: words have room`).toBeGreaterThanOrEqual(Math.min(300, width - 40));
     expect(found.family, `${width}`).toMatch(/Plex Sans/);
     expect(found.size, `${width}`).toBeGreaterThanOrEqual(14);
   }
