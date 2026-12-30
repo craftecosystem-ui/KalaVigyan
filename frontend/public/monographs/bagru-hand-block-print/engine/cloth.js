@@ -195,7 +195,7 @@
   }
   function cracks(cx, cy, r, next) {
     var d = '';
-    for (var i = 0; i < 4; i += 1) {
+    for (var i = 0; i < 3; i += 1) {
       var a = next() * Math.PI * 2;
       var b = a + Math.PI * (0.62 + next() * 0.5);
       var x0 = cx + r * 0.97 * Math.cos(a);
@@ -203,7 +203,12 @@
       var x1 = cx + r * 0.97 * Math.cos(b);
       var y1 = cy + r * 0.97 * Math.sin(b);
       d += 'M' + f(x0) + ' ' + f(y0);
-      for (var k = 1; k < 7; k += 1) d += 'L' + f(x0 + (x1 - x0) * k / 7 + (next() - 0.5) * 9) + ' ' + f(y0 + (y1 - y0) * k / 7 + (next() - 0.5) * 9);
+      var bow = (next() - 0.5) * 34;
+      for (var k = 1; k < 13; k += 1) {
+        var swell = Math.sin(k / 13 * Math.PI) * bow;
+        d += 'L' + f(x0 + (x1 - x0) * k / 13 + (next() - 0.5) * 6 - Math.sin(b) * swell) + ' ' + f(y0 + (y1 - y0) * k / 13 + (next() - 0.5) * 6 + Math.cos(b) * swell);
+        if (k === 5) { var fork = a + (next() - 0.5) * 2; d += 'l' + f(Math.cos(fork) * 7) + ' ' + f(Math.sin(fork) * 7) + 'l' + f(Math.cos(fork + 0.5) * 6) + ' ' + f(Math.sin(fork + 0.5) * 6) + 'M' + d.split('L').pop().split('l')[0]; }
+      }
       d += 'L' + f(x1) + ' ' + f(y1);
     }
     return d;
@@ -238,7 +243,7 @@
       if (tones.petal !== tones.round) out += '<path d="' + SHAPE.petal + '" style="fill:' + ink(tones.petal) + '"/>';
       if (tones.line !== tones.round) out += '<path d="' + SHAPE.petal + '" style="fill:none;stroke:' + ink(tones.line) + ';stroke-width:2.6;stroke-linejoin:round"/><path d="' + SHAPE.dots + '" style="fill:' + ink(tones.line) + '"/>';
     }
-    if (tones.cracks.round) out += '<path d="' + SHAPE.crack + '" style="fill:none;stroke:' + ink(tones.cracks.round) + ';stroke-width:' + (mudRound ? '1.6' : '1.2') + ';stroke-linejoin:round"/>';
+    if (tones.cracks.round) out += '<path d="' + SHAPE.crack + '" style="fill:none;stroke:' + ink(tones.cracks.round) + ';stroke-width:' + (mudRound ? '1.5' : '1') + ';stroke-linejoin:round"/>';
     return out;
   }
   function words(tones) {

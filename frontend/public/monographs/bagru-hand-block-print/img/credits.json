@@ -14,6 +14,34 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-30",
       "changes": "cropped"
+    },
+    "clay-lump": {
+      "files": [
+        "clay-lump-500.jpg",
+        "clay-lump-960.jpg"
+      ],
+      "shows": "A lump of dry grey clay among bags of powder and carved blocks, at the Centre's toolkit workshop, 22 June 2026",
+      "author": "Giriraj Prasad Chhipa",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/e2a10fdb-ab5d-5381-a4b7-dd0a9d2bf354",
+      "via": "Field Repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "gum-and-flour": {
+      "files": [
+        "gum-and-flour-500.jpg",
+        "gum-and-flour-960.jpg"
+      ],
+      "shows": "Two hands, one holding clear amber pieces that look like gum, the other a coarse pale flour, at the Centre's toolkit workshop, 22 June 2026",
+      "author": "Giriraj Prasad Chhipa",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/192178b2-9e22-59f2-9e10-68fa79409e53",
+      "via": "Field Repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
     }
   }
 }

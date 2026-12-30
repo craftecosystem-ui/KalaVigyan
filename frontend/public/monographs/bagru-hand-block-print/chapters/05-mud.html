@@ -1,0 +1,313 @@
+<section class="kv-ch" id="mud" data-label="The mud" data-rail="Mud" aria-labelledby="mud-h">
+<style>
+#mud h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-three-muds { --fig-drawing-max: 640px; }
+#fig-three-muds .tm { width: 100%; table-layout: fixed; }
+#fig-three-muds .tm th { padding: 4px 8px 4px 0; text-align: start; vertical-align: middle; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-three-muds .tm th:first-child { width: 86px; }
+#fig-three-muds .tm th b, #fig-three-muds .tm th span { display: block; }
+#fig-three-muds .tm th span { font-weight: 400; font-size: var(--text-caption); color: var(--ink-2); }
+#fig-three-muds .tm td { padding: 3px; }
+#fig-three-muds .tm td svg { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; }
+#fig-three-muds .q { font: 600 44px/1 var(--font-ui); fill: var(--dye-bgr-rim); }
+#fig-mud-pot .mp { display: grid; gap: var(--space-6); }
+#fig-mud-pot .mp-l { display: grid; gap: var(--space-3); }
+#fig-mud-pot .mp-l li { display: grid; grid-template-columns: 132px minmax(0, 1fr); column-gap: var(--space-4); align-items: center; }
+#fig-mud-pot .mp-h { grid-row: 1 / span 2; display: flex; flex-wrap: wrap; gap: 3px; justify-content: flex-end; }
+#fig-mud-pot .mp-u { width: 22px; height: 22px; border-radius: 3px; border: 2px solid var(--dye-bgr-rim); box-shadow: 0 0 0 1px var(--rule-strong); }
+#fig-mud-pot .mp-u.clay { background: var(--dye-bgr-mud); }
+#fig-mud-pot .mp-u.water { background: var(--series-rain); }
+#fig-mud-pot .mp-u.lime { background: var(--dye-lime); }
+#fig-mud-pot .mp-u.flour { background: var(--dye-harda-dry); }
+#fig-mud-pot .mp-u.none { background: none; border: 2px dashed var(--ink-3); box-shadow: none; }
+#fig-mud-pot .mp-l p { align-self: end; font: 400 var(--text-ui)/1.35 var(--font-ui); color: var(--ink-1); }
+#fig-mud-pot .mp-l .mp-t { align-self: start; font-size: var(--text-label); color: var(--ink-2); }
+#fig-mud-pot .mp-k { margin-top: var(--space-4); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-mud-pot .mp-n { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); display: grid; gap: var(--space-3); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-take-one-out { --fig-drawing-max: 760px; }
+#fig-take-one-out .to-bg { fill: var(--dye-bgr-rim); }
+#fig-take-one-out .to-clay { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 0.6; }
+#fig-take-one-out .to-lime { fill: var(--dye-lime); stroke: var(--dye-bgr-black); stroke-width: 1; }
+#fig-take-one-out .to-gum { fill: none; stroke: var(--dye-bgr-copper); stroke-width: 2.4; stroke-linecap: round; }
+#fig-take-one-out .to-th { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-line); stroke-width: 1.2; }
+#fig-take-one-out .is-out { opacity: 0.08; }
+#fig-take-one-out .to-key { margin-top: var(--space-4); justify-content: center; }
+#fig-take-one-out .to-key[hidden] { display: none; }
+#fig-take-one-out [data-lost] { font-weight: 600; color: var(--madder); }
+#fig-overnight .on, #fig-crackle .ck, #fig-three-dusts .td { display: grid; gap: var(--space-5); }
+#fig-overnight .on p, #fig-crackle .ck p, #fig-three-dusts .td li li { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-overnight .on svg { max-width: 220px; margin-inline: auto; }
+#fig-overnight .on-c { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-line); stroke-width: 1.6; }
+#fig-overnight .on-l { fill: none; stroke: var(--dye-bgr-line); stroke-width: 2.4; }
+#fig-overnight .on-n { fill: none; stroke: var(--dye-bgr-line); stroke-width: 2; stroke-dasharray: 3 3; }
+#fig-overnight .on-f { fill: none; stroke: var(--dye-bgr-line); stroke-width: 2.4; stroke-linejoin: round; }
+#fig-overnight .on-dr { fill: none; stroke: var(--dye-bgr-mud); stroke-width: 3; stroke-dasharray: 5 4; }
+#fig-overnight .on-m { fill: var(--dye-bgr-yellow); stroke: var(--dye-bgr-line); stroke-width: 1.2; }
+#fig-crackle .ck svg { background: var(--dye-bgr-rim); border-radius: 3px; }
+#fig-crackle .ck-m { fill: var(--dye-bgr-mud); }
+#fig-crackle .ck-t { fill: var(--dye-bgr-cream); stroke: var(--dye-bgr-black); stroke-width: 1.2; }
+#fig-crackle .ck h4, #fig-overnight .on h4, #fig-three-dusts .td h4 { margin-top: var(--space-2); }
+#fig-three-dusts .td > li > svg { border-radius: 3px; }
+#fig-three-dusts .td-g { fill: var(--dye-bgr-cream); }
+#fig-three-dusts .td-m { fill: var(--dye-bgr-mud); }
+#fig-three-dusts .td-s { fill: var(--dye-bgr-wood); }
+#fig-three-dusts .td-b { fill: var(--dye-bgr-black); }
+#fig-three-dusts .td-c { fill: var(--dye-bgr-yellow); stroke: var(--dye-bgr-black); stroke-width: 0.4; }
+#fig-three-dusts .td li li + li { margin-top: var(--space-2); }
+#fig-second-mud { --fig-drawing-max: 760px; }
+#fig-second-mud .sm-h { margin-block: var(--space-4) var(--space-2); font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+#fig-second-mud .sm-h:first-child { margin-top: 0; }
+#fig-second-mud .sm-s, #fig-second-mud .sm-k { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+#fig-second-mud .sm-k[hidden] { display: none; }
+#fig-second-mud .sm-s i { display: block; height: 56px; border: 2px solid var(--dye-bgr-rim); border-radius: 3px; }
+#fig-second-mud .sm-s span { display: block; padding-block: 4px; text-align: center; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-second-mud .sm-k button { min-width: 0; min-height: var(--target); padding: 0; border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); font: 500 var(--text-caption)/1 var(--font-ui); color: var(--ink-1); cursor: pointer; }
+#fig-second-mud .sm-k button[aria-pressed="true"] { background: var(--dye-bgr-mud); color: var(--dye-bgr-black); border-color: var(--ink-1); }
+#fig-second-mud [data-out] { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; }
+#fig-no-fine-line .nf { display: grid; gap: var(--space-4); }
+#fig-no-fine-line .nf svg { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; }
+#fig-no-fine-line .nf p { margin-top: 6px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-no-fine-line .nf-g { fill: var(--dye-bgr-cream); }
+#fig-no-fine-line .nf-i { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2.4; }
+#fig-no-fine-line .nf-m { fill: none; stroke: var(--dye-bgr-cream); stroke-linejoin: round; }
+@media (min-width: 640px) {
+#fig-overnight .on { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#fig-crackle .ck, #fig-three-dusts .td { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-no-fine-line .nf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#fig-three-muds .tm th:first-child { width: 150px; }
+}
+@media (min-width: 1024px) {
+#fig-mud-pot .mp { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); column-gap: var(--space-7); align-items: center; }
+#fig-overnight .on { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media print { #fig-take-one-out .to-key, #fig-second-mud .sm-k { display: none; } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="mud-h">How a layer of mud keeps a blue out, and how long it can</h2>
+<p class="t-lede"><span class="s" data-src="0013afaa">Dabu works as a plain barrier: the clay-rich mud stops dye, cold dyes too, from reaching the cloth under it.</span> <span class="s" data-src="9fe651b2">At Bagru it is used only for patterns in indigo blue.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<div class="main prose"><p><span class="s" data-src="48cd82f9">By custom it keeps either the printed part or the ground of the cloth white.</span> <span class="s" data-src="453955bc">At Kaladera Rosie Wanek saw a block of its own lay it over the printed outline, only on the parts meant to stay pale.</span> <span class="s" data-src="69209556">Where a whole ground has to be saved, the mud is spread with a brush.</span></p></div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-three-muds" data-facts="2e92fe19" aria-labelledby="fig-three-muds-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-three-muds-t">Each mud is made to last a number of dips</h3>
+<p class="chart-dek"><span class="s" data-src="2e92fe19">Raj and Choudhuri sort dabu by its working life: kaligar is processed once, dolidar has more gum and stands about two trips to the vats, and gawarbali, with oil and gawar seed powder, goes through repeated dyeing.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-dn">
+<div class="fig-drawing"><div class="fig-scroll" role="region" aria-label="Three muds by number of dips" tabindex="0"><table class="tm"><thead><tr><th scope="col">Mud</th><th scope="col">1 dip</th><th scope="col">2 dips</th><th scope="col">3 dips</th><th scope="col">4 dips</th></tr></thead><tbody><tr><th scope="row"><b>Kaligar</b><span>for one time</span></th><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-1)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-1);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-2)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:none;stroke:var(--dye-bgr-rim);stroke-width:3;stroke-dasharray:7 6"/><text x="60" y="78" text-anchor="middle" class="q">?</text></svg><span class="vh">past its use, not known</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-3)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:none;stroke:var(--dye-bgr-rim);stroke-width:3;stroke-dasharray:7 6"/><text x="60" y="78" text-anchor="middle" class="q">?</text></svg><span class="vh">past its use, not known</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-4)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:none;stroke:var(--dye-bgr-rim);stroke-width:3;stroke-dasharray:7 6"/><text x="60" y="78" text-anchor="middle" class="q">?</text></svg><span class="vh">past its use, not known</span></td></tr><tr><th scope="row"><b>Dolidar</b><span>for about two trips</span></th><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-1)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-1);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-2)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-2);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-3)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:none;stroke:var(--dye-bgr-rim);stroke-width:3;stroke-dasharray:7 6"/><text x="60" y="78" text-anchor="middle" class="q">?</text></svg><span class="vh">past its use, not known</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-4)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:none;stroke:var(--dye-bgr-rim);stroke-width:3;stroke-dasharray:7 6"/><text x="60" y="78" text-anchor="middle" class="q">?</text></svg><span class="vh">past its use, not known</span></td></tr><tr><th scope="row"><b>Gawarbali</b><span>for repeated dyeing</span></th><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-1)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-1);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-2)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-2);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-3)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-3);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td><td><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" style="fill:var(--dye-bgr-blue-4)"/><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M60 104V28M60 86L38 68M60 86L82 68M60 64L42 48M60 64L78 48" style="fill:none;stroke:var(--dye-bgr-blue-4);stroke-width:2.4"/></svg><span class="vh">leaf kept pale</span></td></tr></tbody></table></div></div>
+<div class="fig-notes">
+<div><h4>What makes one last</h4><p><span class="s" data-src="0ea8d40d">Dolidar is the gummier and stickier of the first two.</span> <span class="s" data-src="dac31959">The oil and seed powder in gawarbali are said to give the cloth strength for one dyeing after another.</span></p></div>
+<div><h4>Another way to sort them</h4><p><span class="s" data-src="0126541c">Asia InCH and Kaur sort by strength: lime for fine outlines is the weakest, clay is for a few dips in indigo, and sand is for pomegranate and iron dyes, which soak in most.</span></p></div>
+<div><h4>Made fresh</h4><p><span class="s" data-src="ebcfbe6d">Kaur notes that the mud is prepared new before every printing.</span></p></div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn. A dashed leaf is a mud past the life its source gives it. How much blue would then get in is not told by any source we found, so none is drawn.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-mud-pot" data-facts="e6e8c639 b417d622 e453e1fd 3be42b66" aria-labelledby="fig-mud-pot-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-mud-pot-t">Five kilos of clay to one of spoilt flour</h3>
+<p class="chart-dek"><span class="s" data-src="e6e8c639">Kaur’s recipe for kalidar dabu gives weights: five kilos of kali mitti, about half a litre of water, nearly half a kilo of lime and one kilo of beedan, which is flour that insects have eaten.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="mp"><div><ol class="mp-l">
+<li><div class="mp-h" aria-hidden="true"><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i><i class="mp-u clay"></i></div><p><b>5 kg</b> kali mitti</p><p class="mp-t">black clay</p></li>
+<li><div class="mp-h" aria-hidden="true"><i class="mp-u water"></i></div><p><b>½ litre</b> water</p><p class="mp-t">to wet it overnight</p></li>
+<li><div class="mp-h" aria-hidden="true"><i class="mp-u lime"></i></div><p><b>½ kg, nearly</b> chuna</p><p class="mp-t">slaked lime</p></li>
+<li><div class="mp-h" aria-hidden="true"><i class="mp-u flour"></i><i class="mp-u flour"></i></div><p><b>1 kg</b> beedan</p><p class="mp-t">insect-eaten wheat flour</p></li>
+<li><div class="mp-h" aria-hidden="true"><i class="mp-u none"></i></div><p><b>As needed</b> gum solution</p><p class="mp-t">no weight given</p></li>
+</ol><p class="mp-k">One square is half a kilo, or half a litre.</p>
+<div class="mp-n"><p><span class="s" data-src="3be42b66">No printer’s own recipe is here: how to make dabu is kept secret, and every family has its way.</span></p><p><span class="s" data-src="b417d622 e453e1fd">Raj and Choudhuri, and the Registry’s journal, name the same four things without weights.</span></p></div></div>
+<figure class="plate" id="pic-clay-lump">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/clay-lump-500.jpg" srcset="/monographs/bagru-hand-block-print/img/clay-lump-500.jpg 500w, /monographs/bagru-hand-block-print/img/clay-lump-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="991" alt="A rough, cracked lump of grey-brown clay on a printed cloth, with carved wooden blocks behind it and plastic bags of powder around it." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Clay, dry, as a printer brought it to the Centre’s toolkit workshop in June 2026. Two carved blocks lie behind it.</p><p class="credit" data-credit="clay-lump"></p></figcaption>
+</figure></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The clay in the photograph has not been tested, and its recipe is not known.</p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>The recipe</summary><div class="fig-scroll" role="region" aria-label="Kaur’s kalidar dabu" tabindex="0"><table><caption>Kaur’s kalidar dabu</caption><thead><tr><th scope="col">Material</th><th scope="col">Amount</th></tr></thead><tbody><tr><th scope="row">Kali mitti, black clay</th><td>5 kg</td></tr>
+<tr><th scope="row">Water</th><td>around ½ litre</td></tr>
+<tr><th scope="row">Chuna, slaked lime</th><td>nearly ½ kg</td></tr>
+<tr><th scope="row">Beedan, insect-eaten wheat flour</th><td>1 kg</td></tr>
+<tr><th scope="row">Gum solution</th><td>added from time to time</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-take-one-out" data-script="/monographs/bagru-hand-block-print/figures/fig-take-one-out.js" data-facts="cb2fdc78" aria-labelledby="fig-take-one-out-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-take-one-out-t">Take one thing out of the mud, and a job is lost</h3>
+<p class="chart-dek"><span class="s" data-src="cb2fdc78">Kaur gives each part its work: lime thickens the paste, clay holds the rest together, and gum helps the mud wash off when the dyeing is done.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-dn">
+<div class="fig-drawing"><div data-to><svg viewBox="0 0 328 140" data-fit role="img" aria-labelledby="fig-take-one-out-st fig-take-one-out-sd"><title id="fig-take-one-out-st">Mud paste on cloth, cut across</title><desc id="fig-take-one-out-sd">Flat flakes of clay, small pale grains of lime and short curling threads of gum lie together over a row of cotton threads.</desc><rect class="to-bg" x="0" y="8" width="328" height="98"/><g data-part="clay"><rect class="to-clay" x="8.2" y="79.2" width="17.4" height="3.4" rx="1" transform="rotate(-7 8.2 79.2)"/><rect class="to-clay" x="211.5" y="38.6" width="20.6" height="3.4" rx="1" transform="rotate(2 211.5 38.6)"/><rect class="to-clay" x="275.5" y="71.9" width="16.5" height="3.4" rx="1" transform="rotate(-10 275.5 71.9)"/><rect class="to-clay" x="189.1" y="47.6" width="16.4" height="3.4" rx="1" transform="rotate(-10 189.1 47.6)"/><rect class="to-clay" x="38.4" y="78.2" width="17.4" height="3.4" rx="1" transform="rotate(-10 38.4 78.2)"/><rect class="to-clay" x="156.8" y="68.1" width="15.3" height="3.4" rx="1" transform="rotate(-12 156.8 68.1)"/><rect class="to-clay" x="31.5" y="28.7" width="16.9" height="3.4" rx="1" transform="rotate(13 31.5 28.7)"/><rect class="to-clay" x="113.6" y="21.2" width="21.4" height="3.4" rx="1" transform="rotate(-6 113.6 21.2)"/><rect class="to-clay" x="145.4" y="67.1" width="20.5" height="3.4" rx="1" transform="rotate(-3 145.4 67.1)"/><rect class="to-clay" x="117.8" y="49.0" width="16.9" height="3.4" rx="1" transform="rotate(-12 117.8 49.0)"/><rect class="to-clay" x="296.8" y="44.0" width="13.7" height="3.4" rx="1" transform="rotate(-13 296.8 44.0)"/><rect class="to-clay" x="67.2" y="23.9" width="20.3" height="3.4" rx="1" transform="rotate(-7 67.2 23.9)"/><rect class="to-clay" x="143.9" y="45.9" width="16.1" height="3.4" rx="1" transform="rotate(-5 143.9 45.9)"/><rect class="to-clay" x="27.2" y="71.9" width="14.4" height="3.4" rx="1" transform="rotate(11 27.2 71.9)"/><rect class="to-clay" x="65.7" y="25.7" width="20.9" height="3.4" rx="1" transform="rotate(-10 65.7 25.7)"/><rect class="to-clay" x="233.4" y="93.2" width="21.5" height="3.4" rx="1" transform="rotate(-13 233.4 93.2)"/><rect class="to-clay" x="219.3" y="91.4" width="20.2" height="3.4" rx="1" transform="rotate(10 219.3 91.4)"/><rect class="to-clay" x="287.9" y="32.0" width="15.4" height="3.4" rx="1" transform="rotate(2 287.9 32.0)"/><rect class="to-clay" x="271.1" y="69.9" width="13.5" height="3.4" rx="1" transform="rotate(-4 271.1 69.9)"/><rect class="to-clay" x="90.5" y="86.9" width="19.4" height="3.4" rx="1" transform="rotate(12 90.5 86.9)"/><rect class="to-clay" x="97.5" y="32.5" width="20.0" height="3.4" rx="1" transform="rotate(1 97.5 32.5)"/><rect class="to-clay" x="74.0" y="25.1" width="16.3" height="3.4" rx="1" transform="rotate(-3 74.0 25.1)"/><rect class="to-clay" x="292.2" y="34.9" width="19.4" height="3.4" rx="1" transform="rotate(4 292.2 34.9)"/><rect class="to-clay" x="22.5" y="81.4" width="13.5" height="3.4" rx="1" transform="rotate(-5 22.5 81.4)"/><rect class="to-clay" x="299.6" y="68.9" width="15.6" height="3.4" rx="1" transform="rotate(-12 299.6 68.9)"/><rect class="to-clay" x="43.5" y="50.3" width="15.7" height="3.4" rx="1" transform="rotate(12 43.5 50.3)"/><rect class="to-clay" x="281.3" y="55.1" width="14.9" height="3.4" rx="1" transform="rotate(11 281.3 55.1)"/><rect class="to-clay" x="260.5" y="47.5" width="18.3" height="3.4" rx="1" transform="rotate(5 260.5 47.5)"/><rect class="to-clay" x="246.4" y="51.3" width="19.1" height="3.4" rx="1" transform="rotate(4 246.4 51.3)"/><rect class="to-clay" x="157.2" y="69.7" width="18.9" height="3.4" rx="1" transform="rotate(-6 157.2 69.7)"/><rect class="to-clay" x="255.8" y="69.5" width="14.7" height="3.4" rx="1" transform="rotate(-7 255.8 69.5)"/><rect class="to-clay" x="190.1" y="86.5" width="15.4" height="3.4" rx="1" transform="rotate(15 190.1 86.5)"/><rect class="to-clay" x="172.1" y="82.5" width="15.2" height="3.4" rx="1" transform="rotate(-15 172.1 82.5)"/><rect class="to-clay" x="182.8" y="27.1" width="18.5" height="3.4" rx="1" transform="rotate(-2 182.8 27.1)"/><rect class="to-clay" x="150.5" y="44.2" width="13.2" height="3.4" rx="1" transform="rotate(15 150.5 44.2)"/><rect class="to-clay" x="80.2" y="72.6" width="16.3" height="3.4" rx="1" transform="rotate(14 80.2 72.6)"/><rect class="to-clay" x="122.2" y="70.7" width="20.2" height="3.4" rx="1" transform="rotate(8 122.2 70.7)"/><rect class="to-clay" x="144.9" y="50.1" width="15.0" height="3.4" rx="1" transform="rotate(-16 144.9 50.1)"/><rect class="to-clay" x="75.5" y="49.4" width="13.4" height="3.4" rx="1" transform="rotate(15 75.5 49.4)"/><rect class="to-clay" x="95.3" y="33.4" width="21.1" height="3.4" rx="1" transform="rotate(-6 95.3 33.4)"/><rect class="to-clay" x="20.2" y="36.7" width="19.4" height="3.4" rx="1" transform="rotate(8 20.2 36.7)"/><rect class="to-clay" x="233.7" y="56.1" width="20.0" height="3.4" rx="1" transform="rotate(-4 233.7 56.1)"/><rect class="to-clay" x="279.9" y="82.4" width="21.2" height="3.4" rx="1" transform="rotate(7 279.9 82.4)"/><rect class="to-clay" x="290.3" y="77.2" width="16.9" height="3.4" rx="1" transform="rotate(13 290.3 77.2)"/><rect class="to-clay" x="172.0" y="28.2" width="14.5" height="3.4" rx="1" transform="rotate(15 172.0 28.2)"/><rect class="to-clay" x="279.2" y="88.1" width="16.4" height="3.4" rx="1" transform="rotate(-1 279.2 88.1)"/><rect class="to-clay" x="70.9" y="88.6" width="14.5" height="3.4" rx="1" transform="rotate(13 70.9 88.6)"/><rect class="to-clay" x="86.7" y="59.3" width="13.7" height="3.4" rx="1" transform="rotate(7 86.7 59.3)"/><rect class="to-clay" x="79.5" y="43.7" width="20.5" height="3.4" rx="1" transform="rotate(-6 79.5 43.7)"/><rect class="to-clay" x="92.8" y="49.3" width="22.0" height="3.4" rx="1" transform="rotate(4 92.8 49.3)"/><rect class="to-clay" x="257.3" y="28.9" width="18.2" height="3.4" rx="1" transform="rotate(8 257.3 28.9)"/><rect class="to-clay" x="179.9" y="25.0" width="21.1" height="3.4" rx="1" transform="rotate(-12 179.9 25.0)"/><rect class="to-clay" x="17.9" y="32.5" width="13.2" height="3.4" rx="1" transform="rotate(14 17.9 32.5)"/><rect class="to-clay" x="213.1" y="81.3" width="16.8" height="3.4" rx="1" transform="rotate(-6 213.1 81.3)"/><rect class="to-clay" x="209.0" y="61.6" width="20.7" height="3.4" rx="1" transform="rotate(14 209.0 61.6)"/><rect class="to-clay" x="291.5" y="92.1" width="15.9" height="3.4" rx="1" transform="rotate(14 291.5 92.1)"/><rect class="to-clay" x="68.6" y="53.3" width="14.4" height="3.4" rx="1" transform="rotate(8 68.6 53.3)"/><rect class="to-clay" x="115.0" y="91.3" width="16.0" height="3.4" rx="1" transform="rotate(16 115.0 91.3)"/></g><g data-part="lime"><circle class="to-lime" cx="243.5" cy="60.2" r="3.1"/><circle class="to-lime" cx="306.3" cy="92.5" r="2.4"/><circle class="to-lime" cx="201.6" cy="93.8" r="2.8"/><circle class="to-lime" cx="209.9" cy="48.0" r="2.4"/><circle class="to-lime" cx="138.6" cy="61.4" r="3.5"/><circle class="to-lime" cx="285.3" cy="32.6" r="3.3"/><circle class="to-lime" cx="27.7" cy="26.8" r="2.0"/><circle class="to-lime" cx="178.8" cy="96.8" r="2.8"/><circle class="to-lime" cx="71.8" cy="21.2" r="3.5"/><circle class="to-lime" cx="50.6" cy="81.2" r="2.6"/><circle class="to-lime" cx="62.4" cy="94.3" r="2.2"/><circle class="to-lime" cx="31.0" cy="79.5" r="3.1"/><circle class="to-lime" cx="274.0" cy="77.3" r="2.6"/><circle class="to-lime" cx="289.0" cy="85.3" r="2.2"/><circle class="to-lime" cx="53.0" cy="64.1" r="2.6"/><circle class="to-lime" cx="20.7" cy="98.3" r="2.6"/><circle class="to-lime" cx="259.3" cy="27.8" r="3.0"/><circle class="to-lime" cx="124.4" cy="73.9" r="2.8"/><circle class="to-lime" cx="82.3" cy="69.6" r="2.5"/><circle class="to-lime" cx="58.2" cy="48.0" r="2.5"/><circle class="to-lime" cx="263.9" cy="95.6" r="3.1"/><circle class="to-lime" cx="272.8" cy="42.6" r="2.9"/><circle class="to-lime" cx="166.9" cy="27.4" r="2.9"/><circle class="to-lime" cx="20.8" cy="95.5" r="2.7"/><circle class="to-lime" cx="155.3" cy="22.2" r="2.0"/><circle class="to-lime" cx="292.0" cy="90.7" r="2.6"/><circle class="to-lime" cx="306.6" cy="22.7" r="3.2"/><circle class="to-lime" cx="20.7" cy="98.2" r="2.3"/><circle class="to-lime" cx="277.9" cy="74.7" r="2.1"/><circle class="to-lime" cx="145.2" cy="90.9" r="2.0"/><circle class="to-lime" cx="218.9" cy="72.2" r="2.2"/><circle class="to-lime" cx="92.4" cy="31.3" r="2.1"/><circle class="to-lime" cx="87.8" cy="83.4" r="2.2"/><circle class="to-lime" cx="289.1" cy="29.8" r="2.6"/></g><g data-part="gum"><path class="to-gum" d="M6 38.4q9 -13 18 0t18 0"/><path class="to-gum" d="M35 62.2q9 -13 18 0t18 0"/><path class="to-gum" d="M64 34.8q9 -13 18 0t18 0"/><path class="to-gum" d="M93 60.8q9 -13 18 0t18 0"/><path class="to-gum" d="M122 75.0q9 -13 18 0t18 0"/><path class="to-gum" d="M151 62.8q9 -13 18 0t18 0"/><path class="to-gum" d="M180 38.5q9 -13 18 0t18 0"/><path class="to-gum" d="M209 60.9q9 -13 18 0t18 0"/><path class="to-gum" d="M238 74.3q9 -13 18 0t18 0"/><path class="to-gum" d="M267 65.1q9 -13 18 0t18 0"/><path class="to-gum" d="M296 77.6q9 -13 18 0t18 0"/></g><circle class="to-th" cx="15" cy="118" r="13.5"/><circle class="to-th" cx="45" cy="118" r="13.5"/><circle class="to-th" cx="75" cy="118" r="13.5"/><circle class="to-th" cx="105" cy="118" r="13.5"/><circle class="to-th" cx="135" cy="118" r="13.5"/><circle class="to-th" cx="165" cy="118" r="13.5"/><circle class="to-th" cx="195" cy="118" r="13.5"/><circle class="to-th" cx="225" cy="118" r="13.5"/><circle class="to-th" cx="255" cy="118" r="13.5"/><circle class="to-th" cx="285" cy="118" r="13.5"/><circle class="to-th" cx="315" cy="118" r="13.5"/></svg>
+<div class="fig-key to-key" role="group" aria-label="Take a part out" data-keys hidden><button type="button" aria-pressed="false" data-out="clay">Take out the clay</button><button type="button" aria-pressed="false" data-out="lime">Take out the lime</button><button type="button" aria-pressed="false" data-out="gum">Take out the gum</button></div></div></div>
+<div class="fig-notes">
+<div class="keep"><h4>Clay</h4><p>Holds the paste together. <span data-lost="clay"></span></p></div>
+<div class="keep"><h4>Lime</h4><p>Thickens it. <span data-lost="lime"></span></p></div>
+<div class="keep"><h4>Gum</h4><p>Lets it be washed away at the end. <span data-lost="gum"></span></p></div>
+<div class="keep"><h4>Beedan</h4><p><span class="s" data-src="5651e2ea">Raj and Choudhuri count the insect-eaten flour as a natural gum.</span> No source we found says what it does in the paste.</p></div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn, much enlarged and not to scale. The shapes tell the parts from one another; nobody has published a look at Bagru’s mud under a microscope that we could find.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-overnight" data-facts="725edad7 836be213 7c8e62a9 7b517c38 647b6412" aria-labelledby="fig-overnight-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-overnight-t">Trodden, left for a night, strained</h3>
+<p class="chart-dek"><span class="s" data-src="725edad7">The mud is mashed to a thick paste, left overnight, and strained into the liquid that is printed.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="on">
+<li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path class="on-c" d="M22 92C30 60 58 46 82 50C112 44 134 64 140 92Z"/><path class="on-l" d="M14 92H148"/></svg><h4>Clay in water</h4><p><span class="s" data-src="647b6412">The clay stands a night in a little water, then is laid out on stone or on the floor.</span></p></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path class="on-c" d="M20 96C36 78 120 78 142 96Z"/><path class="on-f" d="M58 16V62C58 72 52 76 44 80C40 84 46 88 56 88H72C78 88 80 82 78 74V16"/><path class="on-f" d="M100 10V54C100 64 94 68 86 72C82 76 88 80 98 80H114C120 80 122 74 120 66V10"/><path class="on-l" d="M12 96H150"/></svg><h4>Mixed with the feet</h4><p><span class="s" data-src="7c8e62a9">Lime and spoilt flour go in, and the heap is trodden while gum water is poured on.</span></p></li>
+<li class="dark"><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path class="on-c" d="M40 62H120L112 102H48Z"/><path class="on-l" d="M36 58H124M44 104H116"/><path class="on-m" d="M112 14A18 18 0 1 0 130 38A15 15 0 0 1 112 14Z"/></svg><h4>A second night</h4><p>The paste rests before it is strained.</p></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path class="on-n" d="M30 30Q80 74 130 30"/><path class="on-c" d="M44 40Q80 66 116 40Z"/><path class="on-dr" d="M66 66V84M80 70V90M94 66V84"/><path class="on-c" d="M50 92H110L104 112H56Z"/><path class="on-l" d="M46 90H114"/></svg><h4>Strained into its pot</h4><p><span class="s" data-src="836be213 7b517c38">It goes through fine muslin, and the finished mud is kept in a clay pot called mardia.</span></p></li>
+</ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The steps are Kaur’s, for kalidar dabu as it is made in Rajasthan. The second night and the straining are in Raj and Choudhuri’s account too. The drawings are ours.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-crackle" data-facts="070d126d 4ba8fd46 3144eee5 e96d4cf2 d8b8abc8 e17302e9" aria-labelledby="fig-crackle-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-crackle-t">Where the mud cracked, the blue got in</h3>
+<p class="chart-dek"><span class="s" data-src="070d126d">Fine blue lines across a pale dabu shape are cracks in the mud that the dye found, and in mud they fall where they like.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-dn">
+<div class="fig-drawing"><ol class="ck">
+<li><svg viewBox="0 0 320 150" data-fit role="img" aria-labelledby="fig-crackle-dry-st fig-crackle-dry-sd"><title id="fig-crackle-dry-st">Mud dry on cloth, cut across</title><desc id="fig-crackle-dry-sd">A layer of grey mud over ten cotton threads, with one narrow crack through it.</desc><path class="ck-m" d="M0 34H156L152 58L158 78L153 98H0Z"/><path class="ck-m" d="M320 34H164L159 58L166 78L161 98H320Z"/><circle cx="17" cy="113" r="14" class="ck-t"/><circle cx="49" cy="113" r="14" class="ck-t"/><circle cx="81" cy="113" r="14" class="ck-t"/><circle cx="113" cy="113" r="14" class="ck-t"/><circle cx="145" cy="113" r="14" class="ck-t"/><circle cx="177" cy="113" r="14" class="ck-t"/><circle cx="209" cy="113" r="14" class="ck-t"/><circle cx="241" cy="113" r="14" class="ck-t"/><circle cx="273" cy="113" r="14" class="ck-t"/><circle cx="305" cy="113" r="14" class="ck-t"/></svg><h4>Dry</h4><p>The mud has set and one crack runs through it.</p></li>
+<li><svg viewBox="0 0 320 150" data-fit role="img" aria-labelledby="fig-crackle-vat-st fig-crackle-vat-sd"><title id="fig-crackle-vat-st">The same mud in the vat</title><desc id="fig-crackle-vat-sd">Blue liquid lies over the mud and fills the crack down to two threads.</desc><rect x="0" y="4" width="320" height="100" style="fill:var(--dye-bgr-blue-4)"/><path class="ck-m" d="M0 34H154L150 58L156 78L151 98H0Z"/><path class="ck-m" d="M320 34H166L161 58L168 78L163 98H320Z"/><circle cx="17" cy="113" r="14" class="ck-t"/><circle cx="49" cy="113" r="14" class="ck-t"/><circle cx="81" cy="113" r="14" class="ck-t"/><circle cx="113" cy="113" r="14" class="ck-t"/><circle cx="145" cy="113" r="14" class="ck-t" style="fill:var(--dye-bgr-blue-3)"/><circle cx="177" cy="113" r="14" class="ck-t" style="fill:var(--dye-bgr-blue-2)"/><circle cx="209" cy="113" r="14" class="ck-t"/><circle cx="241" cy="113" r="14" class="ck-t"/><circle cx="273" cy="113" r="14" class="ck-t"/><circle cx="305" cy="113" r="14" class="ck-t"/></svg><h4>In the vat</h4><p>The vat’s liquid stands over the mud and in the crack.</p></li>
+<li><svg viewBox="0 0 320 150" data-fit role="img" aria-labelledby="fig-crackle-washed-st fig-crackle-washed-sd"><title id="fig-crackle-washed-st">The cloth after washing</title><desc id="fig-crackle-washed-sd">The mud is gone. Eight threads are cream and the two under the crack are blue.</desc><circle cx="17" cy="113" r="14" class="ck-t"/><circle cx="49" cy="113" r="14" class="ck-t"/><circle cx="81" cy="113" r="14" class="ck-t"/><circle cx="113" cy="113" r="14" class="ck-t"/><circle cx="145" cy="113" r="14" class="ck-t" style="fill:var(--dye-bgr-blue-3)"/><circle cx="177" cy="113" r="14" class="ck-t" style="fill:var(--dye-bgr-blue-2)"/><circle cx="209" cy="113" r="14" class="ck-t"/><circle cx="241" cy="113" r="14" class="ck-t"/><circle cx="273" cy="113" r="14" class="ck-t"/><circle cx="305" cy="113" r="14" class="ck-t"/></svg><h4>Washed</h4><p>Only the threads under the crack are blue. On the cloth that is one fine line.</p></li>
+</ol></div>
+<div class="fig-notes">
+<div><h4>Fewer and wider, or finer</h4><p><span class="s" data-src="4ba8fd46">In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is thick.</span> <span class="s" data-src="3144eee5">A thicker layer has fewer cracks, and wider ones.</span> Nobody has measured this on dabu that we could find.</p></div>
+<div><h4>A fault, says the journal</h4><p><span class="s" data-src="e96d4cf2">The Registry’s journal wants none: the dyer opens the pleats neatly and gently so that the mud does not crack, for it must not break in the vat or while drying.</span></p></div>
+<div><h4>A look, say others</h4><p><span class="s" data-src="e17302e9">At Kaladera, Global InCH writes of the broken look, like batik, that comes when colour leaks in.</span> <span class="s" data-src="d8b8abc8">Wax cracks evenly and clearly, Kaur writes, and mud does not.</span></p></div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn, enlarged and not to scale.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-three-dusts" data-facts="771d90d6 05c80c00 292566cb" aria-labelledby="fig-three-dusts-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-three-dusts-t">Three dusts thrown on wet mud, and more than three reasons</h3>
+<p class="chart-dek">The gesture is the same everywhere: a dry dust is thrown over the mud while it is wet. The accounts agree on that, and differ on what it is for.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="td">
+<li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><rect class="td-g" width="160" height="120"/><g transform="translate(20 0)"><path class="td-m" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z"/></g><circle class="td-s" cx="8.7" cy="47.8" r="2.2"/><circle class="td-s" cx="85.7" cy="54.3" r="1.0"/><circle class="td-s" cx="5.5" cy="60.9" r="2.1"/><circle class="td-s" cx="35.7" cy="8.2" r="1.3"/><circle class="td-s" cx="73.8" cy="54.7" r="1.1"/><circle class="td-s" cx="3.6" cy="114.0" r="2.3"/><circle class="td-s" cx="125.3" cy="119.2" r="2.1"/><circle class="td-s" cx="111.9" cy="8.1" r="2.0"/><circle class="td-s" cx="75.8" cy="71.2" r="1.3"/><circle class="td-s" cx="6.8" cy="61.7" r="2.3"/><circle class="td-s" cx="70.1" cy="99.5" r="1.4"/><circle class="td-s" cx="23.2" cy="87.7" r="1.5"/><circle class="td-s" cx="111.7" cy="52.9" r="1.5"/><circle class="td-s" cx="16.9" cy="114.4" r="1.2"/><circle class="td-s" cx="60.3" cy="39.0" r="1.7"/><circle class="td-s" cx="145.8" cy="48.8" r="1.4"/><circle class="td-s" cx="38.9" cy="20.9" r="1.0"/><circle class="td-s" cx="44.0" cy="13.6" r="1.6"/><circle class="td-s" cx="9.0" cy="65.8" r="1.1"/><circle class="td-s" cx="26.4" cy="94.0" r="1.4"/><circle class="td-s" cx="58.1" cy="64.5" r="1.9"/><circle class="td-s" cx="17.3" cy="65.9" r="1.3"/><circle class="td-s" cx="37.7" cy="29.5" r="1.0"/><circle class="td-s" cx="72.0" cy="20.7" r="1.6"/><circle class="td-s" cx="78.2" cy="54.0" r="1.7"/><circle class="td-s" cx="6.2" cy="26.2" r="1.4"/><circle class="td-s" cx="69.0" cy="68.5" r="1.7"/><circle class="td-s" cx="35.2" cy="53.5" r="1.1"/><circle class="td-s" cx="4.8" cy="33.7" r="1.1"/><circle class="td-s" cx="68.1" cy="41.6" r="1.9"/><circle class="td-s" cx="133.9" cy="88.8" r="2.2"/><circle class="td-s" cx="100.6" cy="118.5" r="2.3"/><circle class="td-s" cx="22.6" cy="119.3" r="2.2"/><circle class="td-s" cx="148.3" cy="32.2" r="1.4"/><circle class="td-s" cx="32.3" cy="56.3" r="1.9"/><circle class="td-s" cx="114.3" cy="43.1" r="2.0"/><circle class="td-s" cx="11.3" cy="57.1" r="1.9"/><circle class="td-s" cx="122.5" cy="29.4" r="2.2"/><circle class="td-s" cx="25.3" cy="13.7" r="1.9"/><circle class="td-s" cx="142.3" cy="36.7" r="1.7"/><circle class="td-s" cx="2.1" cy="41.1" r="1.5"/><circle class="td-s" cx="6.0" cy="26.5" r="1.2"/><circle class="td-s" cx="55.7" cy="25.6" r="2.3"/><circle class="td-s" cx="8.6" cy="36.8" r="2.3"/><circle class="td-s" cx="36.9" cy="23.9" r="1.9"/><circle class="td-s" cx="15.3" cy="92.7" r="1.7"/><circle class="td-s" cx="4.8" cy="82.2" r="1.7"/><circle class="td-s" cx="139.5" cy="97.3" r="1.4"/><circle class="td-s" cx="21.5" cy="17.6" r="2.1"/><circle class="td-s" cx="47.3" cy="88.5" r="1.9"/><circle class="td-s" cx="45.4" cy="14.8" r="1.6"/><circle class="td-s" cx="34.7" cy="1.4" r="1.3"/><circle class="td-s" cx="39.2" cy="1.7" r="2.2"/><circle class="td-s" cx="100.6" cy="44.1" r="1.5"/><circle class="td-s" cx="32.3" cy="21.9" r="1.8"/><circle class="td-s" cx="96.0" cy="61.5" r="2.0"/><circle class="td-s" cx="0.7" cy="26.6" r="1.1"/><circle class="td-s" cx="113.3" cy="12.7" r="1.3"/><circle class="td-s" cx="28.3" cy="68.4" r="1.1"/><circle class="td-s" cx="104.7" cy="22.4" r="2.1"/><circle class="td-s" cx="26.3" cy="54.5" r="1.5"/><circle class="td-s" cx="105.2" cy="94.5" r="1.8"/><circle class="td-s" cx="17.7" cy="112.4" r="1.1"/><circle class="td-s" cx="25.0" cy="73.7" r="1.9"/><circle class="td-s" cx="38.4" cy="98.7" r="1.0"/><circle class="td-s" cx="119.2" cy="65.8" r="1.8"/><circle class="td-s" cx="40.0" cy="89.6" r="2.2"/><circle class="td-s" cx="141.8" cy="118.6" r="2.0"/><circle class="td-s" cx="22.9" cy="51.3" r="1.4"/><circle class="td-s" cx="89.0" cy="19.2" r="1.3"/><circle class="td-s" cx="145.6" cy="69.6" r="1.8"/><circle class="td-s" cx="114.0" cy="21.4" r="2.0"/><circle class="td-s" cx="66.3" cy="30.9" r="1.3"/><circle class="td-s" cx="37.5" cy="93.5" r="2.1"/><circle class="td-s" cx="94.0" cy="57.3" r="2.2"/><circle class="td-s" cx="113.6" cy="50.2" r="1.7"/><circle class="td-s" cx="147.8" cy="2.0" r="1.8"/><circle class="td-s" cx="104.1" cy="57.8" r="1.5"/><circle class="td-s" cx="57.7" cy="119.4" r="1.7"/><circle class="td-s" cx="49.0" cy="91.1" r="1.5"/><circle class="td-s" cx="50.7" cy="80.1" r="1.4"/><circle class="td-s" cx="119.5" cy="28.7" r="2.2"/><circle class="td-s" cx="91.6" cy="96.8" r="2.2"/><circle class="td-s" cx="18.3" cy="4.5" r="1.0"/><circle class="td-s" cx="65.7" cy="55.2" r="1.3"/><circle class="td-s" cx="139.1" cy="94.7" r="1.6"/><circle class="td-s" cx="1.9" cy="43.6" r="1.6"/><circle class="td-s" cx="146.1" cy="30.6" r="1.6"/><circle class="td-s" cx="52.4" cy="67.5" r="1.4"/><circle class="td-s" cx="26.1" cy="56.3" r="1.5"/></svg><h4>Sawdust</h4><ul><li><span class="s" data-src="771d90d6">It takes up water and adds to the resist, says the Registry’s journal; Kaur says it speeds the drying; Raj and Choudhuri say it stops the prints from sticking.</span></li></ul></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><rect class="td-g" width="160" height="120"/><g transform="translate(20 0)"><path class="td-m" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z"/></g><circle class="td-b" cx="6.2" cy="82.9" r="1.5"/><circle class="td-b" cx="94.6" cy="57.1" r="1.2"/><circle class="td-b" cx="107.0" cy="113.5" r="1.0"/><circle class="td-b" cx="40.0" cy="65.6" r="1.1"/><circle class="td-b" cx="38.9" cy="23.8" r="1.4"/><circle class="td-b" cx="90.5" cy="91.9" r="1.5"/><circle class="td-b" cx="108.8" cy="74.5" r="1.4"/><circle class="td-b" cx="30.2" cy="36.9" r="0.7"/><circle class="td-b" cx="46.7" cy="62.3" r="1.4"/><circle class="td-b" cx="24.4" cy="37.1" r="1.5"/><circle class="td-b" cx="129.1" cy="49.7" r="0.9"/><circle class="td-b" cx="133.6" cy="80.1" r="1.6"/><circle class="td-b" cx="29.9" cy="56.8" r="1.2"/><circle class="td-b" cx="133.9" cy="10.5" r="0.9"/><circle class="td-b" cx="15.9" cy="20.5" r="1.2"/><circle class="td-b" cx="142.2" cy="53.1" r="0.7"/><circle class="td-b" cx="114.9" cy="13.5" r="0.9"/><circle class="td-b" cx="129.0" cy="113.1" r="0.8"/><circle class="td-b" cx="140.8" cy="43.5" r="1.3"/><circle class="td-b" cx="22.8" cy="62.0" r="1.5"/><circle class="td-b" cx="100.7" cy="7.6" r="0.8"/><circle class="td-b" cx="38.8" cy="95.3" r="1.2"/><circle class="td-b" cx="49.6" cy="11.4" r="1.7"/><circle class="td-b" cx="118.0" cy="103.7" r="1.5"/><circle class="td-b" cx="119.2" cy="69.1" r="0.9"/><circle class="td-b" cx="16.4" cy="96.7" r="1.6"/><circle class="td-b" cx="121.4" cy="66.1" r="0.7"/><circle class="td-b" cx="150.4" cy="55.0" r="0.7"/><circle class="td-b" cx="135.2" cy="100.7" r="0.9"/><circle class="td-b" cx="122.6" cy="80.8" r="0.9"/><circle class="td-b" cx="79.0" cy="60.8" r="1.4"/><circle class="td-b" cx="57.6" cy="15.0" r="1.1"/><circle class="td-b" cx="96.9" cy="75.7" r="1.2"/><circle class="td-b" cx="154.0" cy="100.8" r="1.6"/><circle class="td-b" cx="114.4" cy="7.1" r="1.4"/><circle class="td-b" cx="19.0" cy="88.6" r="0.8"/><circle class="td-b" cx="25.6" cy="36.0" r="0.7"/><circle class="td-b" cx="8.2" cy="1.1" r="1.7"/><circle class="td-b" cx="58.4" cy="23.4" r="1.1"/><circle class="td-b" cx="119.3" cy="62.5" r="1.5"/><circle class="td-b" cx="126.5" cy="6.6" r="1.2"/><circle class="td-b" cx="127.6" cy="12.5" r="1.4"/><circle class="td-b" cx="68.7" cy="116.8" r="1.3"/><circle class="td-b" cx="58.5" cy="99.5" r="1.5"/><circle class="td-b" cx="107.3" cy="49.5" r="0.9"/><circle class="td-b" cx="54.2" cy="37.6" r="1.7"/><circle class="td-b" cx="74.8" cy="7.5" r="0.8"/><circle class="td-b" cx="19.7" cy="70.4" r="1.3"/><circle class="td-b" cx="24.6" cy="88.8" r="1.4"/><circle class="td-b" cx="109.6" cy="77.9" r="0.8"/><circle class="td-b" cx="115.7" cy="41.9" r="1.5"/><circle class="td-b" cx="0.0" cy="70.4" r="1.3"/><circle class="td-b" cx="38.3" cy="49.1" r="1.2"/><circle class="td-b" cx="75.5" cy="1.0" r="0.7"/><circle class="td-b" cx="27.9" cy="99.5" r="1.4"/><circle class="td-b" cx="77.8" cy="118.5" r="1.2"/><circle class="td-b" cx="0.2" cy="16.3" r="1.0"/><circle class="td-b" cx="30.5" cy="40.5" r="1.0"/><circle class="td-b" cx="11.4" cy="82.3" r="0.9"/><circle class="td-b" cx="75.2" cy="20.2" r="1.4"/><circle class="td-b" cx="3.8" cy="110.2" r="1.3"/><circle class="td-b" cx="146.3" cy="66.8" r="0.9"/><circle class="td-b" cx="77.2" cy="39.7" r="1.1"/><circle class="td-b" cx="59.6" cy="4.3" r="1.4"/><circle class="td-b" cx="85.8" cy="113.8" r="1.0"/><circle class="td-b" cx="106.3" cy="5.9" r="1.3"/><circle class="td-b" cx="158.7" cy="112.3" r="1.3"/><circle class="td-b" cx="35.8" cy="40.9" r="1.4"/><circle class="td-b" cx="72.6" cy="101.2" r="1.1"/><circle class="td-b" cx="129.3" cy="64.7" r="0.8"/><circle class="td-b" cx="74.7" cy="18.1" r="1.5"/><circle class="td-b" cx="159.5" cy="57.7" r="1.3"/><circle class="td-b" cx="33.9" cy="81.6" r="1.4"/><circle class="td-b" cx="22.9" cy="8.5" r="1.0"/><circle class="td-b" cx="114.5" cy="56.2" r="1.3"/><circle class="td-b" cx="121.1" cy="10.8" r="0.8"/><circle class="td-b" cx="9.4" cy="42.1" r="1.5"/><circle class="td-b" cx="92.6" cy="86.6" r="1.3"/><circle class="td-b" cx="81.3" cy="72.1" r="0.9"/><circle class="td-b" cx="126.5" cy="35.3" r="1.1"/><circle class="td-b" cx="67.9" cy="2.3" r="0.7"/><circle class="td-b" cx="83.0" cy="78.8" r="0.9"/><circle class="td-b" cx="116.9" cy="104.0" r="0.8"/><circle class="td-b" cx="24.5" cy="41.9" r="1.1"/><circle class="td-b" cx="136.3" cy="41.0" r="1.7"/><circle class="td-b" cx="62.9" cy="58.5" r="1.1"/><circle class="td-b" cx="72.0" cy="103.6" r="0.8"/><circle class="td-b" cx="93.0" cy="80.9" r="1.3"/><circle class="td-b" cx="143.2" cy="22.1" r="1.0"/><circle class="td-b" cx="4.5" cy="2.7" r="0.9"/></svg><h4>Beden, spoilt flour</h4><ul><li><span class="s" data-src="05c80c00">The Craft Revival Trust has it for quick drying and against smudging.</span></li><li><span class="s" data-src="292566cb">Balotra’s printers use it for the same two reasons.</span></li></ul></li>
+<li><svg viewBox="0 0 160 120" aria-hidden="true" focusable="false"><rect class="td-g" width="160" height="120"/><g transform="translate(20 0)"><path class="td-m" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z"/></g><ellipse class="td-c" cx="6.2" cy="82.9" rx="5.4" ry="1.5" transform="rotate(56 6.2 82.9)"/><ellipse class="td-c" cx="131.5" cy="70.9" rx="5.4" ry="1.5" transform="rotate(86 131.5 70.9)"/><ellipse class="td-c" cx="69.7" cy="63.2" rx="5.4" ry="1.5" transform="rotate(120 69.7 63.2)"/><ellipse class="td-c" cx="151.4" cy="112.5" rx="5.4" ry="1.5" transform="rotate(62 151.4 112.5)"/><ellipse class="td-c" cx="40.0" cy="65.6" rx="5.4" ry="1.5" transform="rotate(50 40.0 65.6)"/><ellipse class="td-c" cx="59.6" cy="29.2" rx="5.4" ry="1.5" transform="rotate(36 59.6 29.2)"/><ellipse class="td-c" cx="81.4" cy="80.5" rx="5.4" ry="1.5" transform="rotate(102 81.4 80.5)"/><ellipse class="td-c" cx="122.6" cy="60.3" rx="5.4" ry="1.5" transform="rotate(149 122.6 60.3)"/><ellipse class="td-c" cx="108.8" cy="74.5" rx="5.4" ry="1.5" transform="rotate(59 108.8 74.5)"/><ellipse class="td-c" cx="119.3" cy="22.7" rx="5.4" ry="1.5" transform="rotate(55 119.3 22.7)"/><ellipse class="td-c" cx="1.9" cy="3.2" rx="5.4" ry="1.5" transform="rotate(53 1.9 3.2)"/><ellipse class="td-c" cx="83.0" cy="52.6" rx="5.4" ry="1.5" transform="rotate(126 83.0 52.6)"/><ellipse class="td-c" cx="24.4" cy="37.1" rx="5.4" ry="1.5" transform="rotate(95 24.4 37.1)"/><ellipse class="td-c" cx="129.7" cy="96.8" rx="5.4" ry="1.5" transform="rotate(75 129.7 96.8)"/><ellipse class="td-c" cx="134.5" cy="18.2" rx="5.4" ry="1.5" transform="rotate(150 134.5 18.2)"/><ellipse class="td-c" cx="106.8" cy="20.6" rx="5.4" ry="1.5" transform="rotate(165 106.8 20.6)"/><ellipse class="td-c" cx="29.9" cy="56.8" rx="5.4" ry="1.5" transform="rotate(62 29.9 56.8)"/><ellipse class="td-c" cx="80.8" cy="100.4" rx="5.4" ry="1.5" transform="rotate(16 80.8 100.4)"/><ellipse class="td-c" cx="107.7" cy="25.0" rx="5.4" ry="1.5" transform="rotate(18 107.7 25.0)"/><ellipse class="td-c" cx="27.3" cy="58.9" rx="5.4" ry="1.5" transform="rotate(94 27.3 58.9)"/><ellipse class="td-c" cx="142.2" cy="53.1" rx="5.4" ry="1.5" transform="rotate(151 142.2 53.1)"/><ellipse class="td-c" cx="6.6" cy="86.2" rx="5.4" ry="1.5" transform="rotate(20 6.6 86.2)"/><ellipse class="td-c" cx="97.4" cy="26.0" rx="5.4" ry="1.5" transform="rotate(145 97.4 26.0)"/><ellipse class="td-c" cx="150.9" cy="61.0" rx="5.4" ry="1.5" transform="rotate(20 150.9 61.0)"/><ellipse class="td-c" cx="140.8" cy="43.5" rx="5.4" ry="1.5" transform="rotate(109 140.8 43.5)"/><ellipse class="td-c" cx="92.8" cy="17.1" rx="5.4" ry="1.5" transform="rotate(93 92.8 17.1)"/><ellipse class="td-c" cx="101.4" cy="90.6" rx="5.4" ry="1.5" transform="rotate(113 101.4 90.6)"/><ellipse class="td-c" cx="10.1" cy="88.3" rx="5.4" ry="1.5" transform="rotate(21 10.1 88.3)"/><ellipse class="td-c" cx="38.8" cy="95.3" rx="5.4" ry="1.5" transform="rotate(26 38.8 95.3)"/><ellipse class="td-c" cx="79.1" cy="37.2" rx="5.4" ry="1.5" transform="rotate(17 79.1 37.2)"/><ellipse class="td-c" cx="18.1" cy="116.3" rx="5.4" ry="1.5" transform="rotate(133 18.1 116.3)"/><ellipse class="td-c" cx="138.3" cy="12.7" rx="5.4" ry="1.5" transform="rotate(137 138.3 12.7)"/><ellipse class="td-c" cx="119.2" cy="69.1" rx="5.4" ry="1.5" transform="rotate(63 119.2 69.1)"/><ellipse class="td-c" cx="30.1" cy="12.3" rx="5.4" ry="1.5" transform="rotate(145 30.1 12.3)"/><ellipse class="td-c" cx="23.6" cy="103.4" rx="5.4" ry="1.5" transform="rotate(137 23.6 103.4)"/><ellipse class="td-c" cx="88.2" cy="64.5" rx="5.4" ry="1.5" transform="rotate(2 88.2 64.5)"/><ellipse class="td-c" cx="150.4" cy="55.0" rx="5.4" ry="1.5" transform="rotate(90 150.4 55.0)"/><ellipse class="td-c" cx="4.5" cy="101.4" rx="5.4" ry="1.5" transform="rotate(151 4.5 101.4)"/><ellipse class="td-c" cx="80.3" cy="24.1" rx="5.4" ry="1.5" transform="rotate(138 80.3 24.1)"/><ellipse class="td-c" cx="107.7" cy="46.9" rx="5.4" ry="1.5" transform="rotate(32 107.7 46.9)"/><ellipse class="td-c" cx="79.0" cy="60.8" rx="5.4" ry="1.5" transform="rotate(159 79.0 60.8)"/><ellipse class="td-c" cx="115.7" cy="43.2" rx="5.4" ry="1.5" transform="rotate(22 115.7 43.2)"/><ellipse class="td-c" cx="135.4" cy="52.5" rx="5.4" ry="1.5" transform="rotate(109 135.4 52.5)"/><ellipse class="td-c" cx="101.0" cy="29.7" rx="5.4" ry="1.5" transform="rotate(93 101.0 29.7)"/><ellipse class="td-c" cx="154.0" cy="100.8" rx="5.4" ry="1.5" transform="rotate(74 154.0 100.8)"/><ellipse class="td-c" cx="142.9" cy="85.8" rx="5.4" ry="1.5" transform="rotate(11 142.9 85.8)"/></svg><h4>Wheat chaff</h4><ul><li><span class="s" data-src="8b736043">In the workshops Rosie Wanek visited at Kaladera, it keeps the mud from sticking to itself when the cloth is folded.</span></li></ul></li>
+</ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The grains are drawn, not to scale.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-second-mud" data-script="/monographs/bagru-hand-block-print/figures/fig-second-mud.js" data-facts="47a437ea 07d5f632 c57da5a0" aria-labelledby="fig-second-mud-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-second-mud-t">Mud on blue: how one vat gives a cloth many blues</h3>
+<p class="chart-dek"><span class="s" data-src="47a437ea">Before each new dip the printer covers what should stay as it is, and the range of blues builds up.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-dn">
+<div class="fig-drawing"><div data-sm><p class="sm-h">The cloth after each dip</p>
+<ol class="sm-s"><li><i style="background:var(--dye-bgr-blue-1)"></i><span>1</span></li><li><i style="background:var(--dye-bgr-blue-2)"></i><span>2</span></li><li><i style="background:var(--dye-bgr-blue-3)"></i><span>3</span></li><li><i style="background:var(--dye-bgr-blue-4)"></i><span>4</span></li><li><i style="background:var(--dye-bgr-blue-5)"></i><span>5</span></li><li><i style="background:var(--dye-bgr-blue-6)"></i><span>6</span></li></ol>
+<div class="sm-k" role="group" aria-label="Print a mud leaf after a dip" data-keys hidden><button type="button" data-n="1" aria-pressed="true">Mud<span class="vh"> after dip 1</span></button><button type="button" data-n="2" aria-pressed="false">Mud<span class="vh"> after dip 2</span></button><button type="button" data-n="3" aria-pressed="true">Mud<span class="vh"> after dip 3</span></button><button type="button" data-n="4" aria-pressed="false">Mud<span class="vh"> after dip 4</span></button><button type="button" data-n="5" aria-pressed="false">Mud<span class="vh"> after dip 5</span></button><span></span></div>
+<p class="sm-h">The cloth, washed</p>
+<svg data-out viewBox="0 0 600 130" role="img" aria-label="On the deepest blue, one leaf in the blue of the first dip and one in the blue of the third."><rect width="600" height="130" style="fill:var(--dye-bgr-blue-6)"/><g transform="translate(40 5)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-blue-1)"/></g><g transform="translate(260 5)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-blue-3)"/></g></svg></div></div>
+<div class="fig-notes">
+<div><h4>Why more than one dip</h4><p><span class="s" data-src="07d5f632">Indigo takes to cotton only weakly from water, so one dip leaves a pale sky blue and the deeper blues need dip upon dip.</span></p></div>
+<div><h4>Up to six</h4><p><span class="s" data-src="c57da5a0">Raj and Choudhuri set the limit at six dips, and a bath of alum and water after them.</span> <span class="s" data-src="18da2714">Kaur counts half a dozen too, with an airing each time.</span></p></div>
+<div><h4>Double and triple</h4><p><span class="s" data-src="758ddb63">Kaur tells of cloth that is mudded, dyed and washed, and then mudded again: double or triple dabu.</span></p></div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The six blues are even steps chosen for the drawing. They are not measured.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-no-fine-line" data-facts="4ec7a4cd a549afe9 0126541c" aria-labelledby="fig-no-fine-line-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-no-fine-line-t">Mud has no fine line</h3>
+<p class="chart-dek"><span class="s" data-src="4ec7a4cd">Dabu is thick and sticky, and gives no sharp definition in the print.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-dn">
+<div class="fig-drawing"><div class="nf"><div><svg viewBox="0 0 328 90" data-fit role="img" aria-labelledby="fig-no-fine-line-a-st fig-no-fine-line-a-sd"><title id="fig-no-fine-line-a-st">One line printed in iron paste</title><desc id="fig-no-fine-line-a-sd">A thin dark waving line with a clean edge.</desc><rect class="nf-g" width="328" height="90"/><path d="M14 45.0L19 47.0L24 48.9L29 50.8L34 52.6L39 54.2L44 55.6L49 56.8L54 57.7L59 58.4L64 58.9L69 59.0L74 58.9L79 58.4L84 57.7L89 56.8L94 55.6L99 54.2L104 52.6L109 50.8L114 48.9L119 47.0L124 45.0L129 43.0L134 41.0L139 39.2L144 37.4L149 35.8L154 34.4L159 33.2L164 32.3L169 31.6L174 31.1L179 31.0L184 31.1L189 31.6L194 32.3L199 33.2L204 34.4L209 35.9L214 37.5L219 39.2L224 41.1L229 43.0L234 45.0L239 47.0L244 49.0L249 50.9L254 52.6L259 54.2L264 55.6L269 56.8L274 57.8L279 58.4L284 58.9L289 59.0L294 58.9L299 58.4L304 57.7L309 56.8L314 55.5" class="nf-i"/></svg><p>A line in iron paste, from an outline block</p></div><div><svg viewBox="0 0 328 90" data-fit role="img" aria-labelledby="fig-no-fine-line-b-st fig-no-fine-line-b-sd"><title id="fig-no-fine-line-b-st">The same line printed in mud and dyed</title><desc id="fig-no-fine-line-b-sd">The same waving line, broad and pale on blue, with a ragged edge.</desc><rect width="328" height="90" style="fill:var(--dye-bgr-blue-5)"/><path d="M14 45.7L19 44.5L24 50.9L29 51.2L34 51.6L39 52.9L44 57.1L49 56.2L54 56.7L59 58.5L64 60.9L69 59.4L74 58.0L79 58.0L84 57.2L89 55.1L94 55.8L99 54.7L104 54.4L109 51.6L114 50.9L119 46.9L124 44.2L129 45.1L134 41.1L139 40.8L144 37.4L149 38.2L154 34.6L159 31.9L164 32.2L169 33.5L174 33.2L179 30.1L184 29.8L189 32.9L194 30.2L199 32.5L204 36.3L209 36.6L214 37.5L219 41.2L224 41.2L229 44.4L234 46.1L239 48.9L244 46.6L249 51.2L254 52.4L259 54.8L264 54.1L269 55.3L274 58.3L279 57.8L284 56.9L289 61.3L294 59.3L299 56.7L304 55.4L309 58.4L314 55.6" class="nf-m" style="stroke-width:13"/><path d="M14 41.3L19 50.1L24 51.9L29 46.4L34 48.7L39 53.6L44 56.6L49 59.9L54 57.7L59 55.9L64 60.3L69 55.6L74 63.0L79 54.1L84 57.7L89 57.4L94 52.9L99 51.6L104 50.7L109 51.9L114 46.6L119 47.8L124 44.8L129 44.5L134 40.1L139 39.3L144 40.3L149 32.6L154 33.4L159 35.9L164 35.9L169 28.8L174 34.7L179 31.1L184 35.0L189 28.8L194 30.2L199 36.8L204 36.1L209 38.3L214 33.6L219 37.4L224 44.5L229 47.1L234 42.5L239 46.2L244 47.8L249 52.8L254 48.7L259 53.8L264 58.8L269 52.6L274 55.1L279 56.9L284 62.0L289 56.2L294 56.9L299 55.0L304 60.7L309 52.4L314 51.7" class="nf-m" style="stroke-width:9"/></svg><p>The same line in mud, after the vat</p></div></div></div>
+<div class="fig-notes">
+<div><h4>The block for it</h4><p><span class="s" data-src="a549afe9">Dabu is mostly put on with the data, the block that fills, and Kaur wants it cut as exactly as the main ones.</span></p></div>
+<div><h4>When an outline has to be fine</h4><p><span class="s" data-src="0126541c">The weakest of the resists, lime, is the one kept for fine outlines.</span></p></div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn: the same path twice. The width of the ragged edge is not measured.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>

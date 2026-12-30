@@ -13,7 +13,7 @@ BP.figure('fig-working-cloth', function (fig, kit) {
       { open: 'blue2', leaf: 'blue2', round: 'cream', petal: 'red', line: 'black', best: 9, says: 'red and black flowers on blue' },
       { open: 'green', leaf: 'sky', round: 'cream', petal: 'red', line: 'black', best: 10, says: 'red flowers on green, with blue leaves' }
     ];
-    var steps = cloth.REGISTRY.slice();
+    var steps = cloth.REGISTRY.slice(0, 8);
     var mode = '';
     var goal = 0;
     var ARROW = { up: 'M2 9L7 4L12 9', down: 'M2 5L7 10L12 5', off: 'M3 3L11 11M11 3L3 11' };
@@ -99,7 +99,7 @@ BP.figure('fig-working-cloth', function (fig, kit) {
       if (name === 'goal') say('Cloth ' + (goal + 1) + ' of ' + GOALS.length, 'Make ' + GOALS[goal].says + '. It can be done in ' + GOALS[goal].best + ' steps. Press the button above again for another.', []);
     }
     function press(tool) {
-      if (!mode) { start('own'); }
+      if (!mode) { mode = 'own'; list('[data-mode]').forEach(function (button) { button.setAttribute('aria-pressed', String(button.getAttribute('data-mode') === 'own')); }); }
       if (mode === 'follow' && cloth.REGISTRY[steps.length] !== tool) {
         if (steps.length >= cloth.REGISTRY.length) say('The cloth is finished', 'Move a step in the diary to see what the order was for.', []);
         else say('Not yet', 'The Registry’s order has another step here: ' + NAME[cloth.REGISTRY[steps.length]] + '.', []);
@@ -132,6 +132,6 @@ BP.figure('fig-working-cloth', function (fig, kit) {
     ['modes', 'said', 'tools', 'diary-box'].forEach(function (name) { one(name).hidden = false; });
     fig.querySelector('[data-wk]').classList.add('is-live');
     draw();
-    say('This cloth is finished', 'It has been through the ten steps on the right. Move one, take one out, or begin with a bare cloth.', []);
+    say('A cloth with two steps to go', 'Mud hides the flowers on the left; on the right is what lies under it. Give it its yellow and its last wash, move a step in the diary, or begin with a bare cloth.', []);
   });
 });
