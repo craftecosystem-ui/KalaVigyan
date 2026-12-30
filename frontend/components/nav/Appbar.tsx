@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 
 import { AppbarLockup } from "@/components/BrandMark";
+import { ApproachLink } from "@/components/ui/ApproachLink";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { cn } from "@/lib/utils";
 
@@ -26,12 +27,13 @@ function Lockup({ brand }: { brand: AppbarBrand }) {
 
 export function Appbar({ brandHref, tone = "page", brand = "full", overlay = false, brandAhead = true, children }: { brandHref: string; tone?: AppbarTone; brand?: AppbarBrand; overlay?: boolean; brandAhead?: boolean; children?: ReactNode }) {
   const photo = tone === "photo";
+  const BrandLink = brandAhead ? SiteLink : ApproachLink;
   return (
     <header className={cn("kv-bar", photo && "kv-on-photo")} data-tone={photo ? "photo" : undefined} data-overlay={overlay ? "" : undefined} data-testid="appbar">
       <div className="kv-shell-wrap kv-bar-in flex-wrap">
-        <SiteLink href={brandHref} ahead={brandAhead} className="kv-bar-brand">
+        <BrandLink href={brandHref} className="kv-bar-brand">
           <Lockup brand={brand} />
-        </SiteLink>
+        </BrandLink>
         {children}
       </div>
     </header>

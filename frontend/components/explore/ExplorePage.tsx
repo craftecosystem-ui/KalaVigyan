@@ -1,5 +1,6 @@
 import { CitedReading, ListedSources } from "@/components/answer/CitedReading";
 import { DoorPicture } from "@/components/explore/DoorPicture";
+import { ApproachLink } from "@/components/ui/ApproachLink";
 import { buttonLook } from "@/components/ui/button";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { listedSourceNumbers } from "@/lib/citations";
@@ -68,9 +69,9 @@ export function ExplorePage({ view }: { view: ExploreView }) {
         <h1 className="font-headline text-h2 text-ink-1">Explore</h1>
         {lead ? null : (
           <p className="font-ui text-ui">
-            <SiteLink href="/crafts" ahead={false} className="kv-link pointer-coarse:min-h-11">
+            <ApproachLink href="/crafts" className="kv-link pointer-coarse:min-h-11">
               Browse every craft
-            </SiteLink>
+            </ApproachLink>
           </p>
         )}
         <CitedReading sources={sources} numbers={listedSourceNumbers(sources)}>

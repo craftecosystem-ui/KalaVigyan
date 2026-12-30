@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 
 import type { BarLink } from "@/components/nav/Appbar";
+import { ApproachLink } from "@/components/ui/ApproachLink";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { EXPLORE_PATH, withinExplore } from "@/lib/exploreDoors";
 
@@ -32,11 +33,14 @@ export function publicLinks(pathname: string, categoriesHref: string = ATLAS_CAT
 export function PublicNavLinks({ links, atlasAhead = true }: { links: readonly BarLink[]; atlasAhead?: boolean }) {
   return (
     <nav className="kv-pnav" aria-label="Reading" data-testid="public-nav">
-      {links.map((link) => (
-        <SiteLink key={link.label} href={link.href} ahead={atlasAhead || !link.href.startsWith("/crafts")} className="kv-pnav-link" aria-current={link.current ? "page" : undefined}>
-          {link.label}
-        </SiteLink>
-      ))}
+      {links.map((link) => {
+        const NavLink = atlasAhead || !link.href.startsWith("/crafts") ? SiteLink : ApproachLink;
+        return (
+          <NavLink key={link.label} href={link.href} className="kv-pnav-link" aria-current={link.current ? "page" : undefined}>
+            {link.label}
+          </NavLink>
+        );
+      })}
     </nav>
   );
 }

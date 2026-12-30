@@ -1,10 +1,11 @@
 "use client";
 
-import Link from "next/link";
-import { useState, type ComponentPropsWithoutRef } from "react";
+import { useState } from "react";
 
-export function ApproachLink({ href, ...anchor }: Omit<ComponentPropsWithoutRef<"a">, "href"> & { href: string }) {
+import { SiteLink, type SiteLinkProps } from "@/components/ui/SiteLink";
+
+export function ApproachLink(link: Omit<SiteLinkProps, "ahead">) {
   const [near, setNear] = useState(false);
   const approach = () => setNear(true);
-  return <Link href={href} {...anchor} prefetch={near ? null : false} onPointerEnter={approach} onTouchStart={approach} onFocus={approach} />;
+  return <SiteLink {...link} ahead={near} onPointerEnter={approach} onTouchStart={approach} onFocus={approach} />;
 }
