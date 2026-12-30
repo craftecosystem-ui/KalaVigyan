@@ -25,6 +25,18 @@ BP.figure('fig-petal-lamp', function (fig, kit) {
     if (stone) petal.src = folder + stone + '-940.webp';
     if (stone && !still) { void petal.offsetWidth; petal.classList.add('set'); }
   }
+  function list(names) { return names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0]; }
+  function seen() {
+    var set = Object.keys(name).filter(function (stone) { return petals.some(function (petal) { return petal.getAttribute('data-s') === stone; }); });
+    if (!set.length) return 'Every bed is empty.';
+    var says = [], groups = [[['cornelian'], ' glows', ' glow'], [['lapis', 'black'], ' stays dark', ' stay dark'], [['honey', 'jasper', 'turquoise', 'malachite', 'pearl'], ' is left grey', ' are left grey']];
+    groups.forEach(function (group) {
+      var here = set.filter(function (stone) { return group[0].indexOf(stone) >= 0; });
+      if (here.length) says.push(list(here.map(function (stone) { return name[stone].toLowerCase(); })) + (here.length > 1 ? group[2] : group[1]));
+    });
+    var line = says.join('; ');
+    return line.charAt(0).toUpperCase() + line.slice(1) + '.';
+  }
   function light(x, y) {
     slab.style.setProperty('--lx', x.toFixed(1));
     slab.style.setProperty('--ly', y.toFixed(1));
@@ -44,7 +56,7 @@ BP.figure('fig-petal-lamp', function (fig, kit) {
       put(at, pick, false);
       words.setAttribute('data-k', pick);
       label();
-      kit.say(PLACE[at] + ': ' + name[pick].toLowerCase() + ' is set.');
+      kit.say(PLACE[at] + ': ' + name[pick].toLowerCase() + ' is set.' + (lit() ? ' ' + seen() : ''));
     });
     ['pointerenter', 'focus'].forEach(function (type) { bed.addEventListener(type, function () { rings[at].classList.add('on'); }); });
     ['pointerleave', 'blur'].forEach(function (type) { bed.addEventListener(type, function () { rings[at].classList.remove('on'); }); });
@@ -56,13 +68,13 @@ BP.figure('fig-petal-lamp', function (fig, kit) {
     lamp.textContent = on ? 'Take the lamp away' : 'Put a lamp behind the slab';
     move.hidden = !on;
     light(50, 50);
-    kit.say(on ? 'The lamp is behind the slab. Cornelian glows; lapis lazuli and black marble stay dark.' : 'The lamp is gone. The slab is seen by daylight.');
+    kit.say(on ? 'The lamp is behind the slab. ' + seen() : 'The lamp is gone. The slab is seen by daylight.');
   });
   fill.addEventListener('click', function () {
     var full = petals.some(function (petal) { return petal.getAttribute('data-s'); });
     petals.forEach(function (_, at) { put(at, full ? '' : START[at], true); });
     label();
-    kit.say(full ? 'Every bed is empty.' : 'Every bed is filled.');
+    kit.say(full ? 'Every bed is empty.' : 'Every bed is filled.' + (lit() ? ' ' + seen() : ''));
   });
   range.addEventListener('input', function () { light(Number(range.value), 50); });
   slab.addEventListener('pointermove', function (event) {

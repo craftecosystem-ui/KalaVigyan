@@ -9,7 +9,7 @@ BP.figure('fig-ladder', function (fig, kit) {
   var told = {
     s: 'The file, drawn as a hardened steel file at 6.5: harder than the marble, coral, malachite, lapis lazuli and turquoise, softer than cornelian and the other quartz stones. Mother of pearl and black marble have no rung.',
     e: 'The Saan and Kamaani’s emery, whose corundum is 9: harder than every inlay material on the scale. Mother of pearl and black marble have no rung.',
-    d: 'The chheeni with a diamond tip, 10: harder than every inlay material on the scale. Mother of pearl and black marble have no rung.'
+    d: 'The chheeni, 10 for the diamond tip in Outlook Traveller’s account: harder than every inlay material on the scale. Mother of pearl and black marble have no rung.'
   };
   var shown = '';
 
