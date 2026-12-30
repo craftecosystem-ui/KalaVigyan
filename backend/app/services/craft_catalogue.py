@@ -28,6 +28,7 @@ from app.research.craft_catalogue import (
 from .catalogue_records import load_catalogue_extras
 from .catalogue_rows import (
     EMPTY_DEPTH,
+    GI,
     NO_EXTRAS,
     CatalogueExtras,
     catalogue_concepts,
@@ -150,7 +151,7 @@ def _craft_row(craft: Row, context: _RowContext) -> CatalogueCraft:
         "source_serial": craft.get("sourceSerial"),
         "state_of_origin": list(craft.get("stateOfOrigin") or []),
         "state_of_practice": list(craft.get("stateOfPractice") or []),
-        "gi_status": _enum(craft.get("giStatus")),
+        "gi_status": GI if craft_id in context.extras.gi_years else _enum(craft.get("giStatus")),
         "gi_year": context.extras.gi_years.get(craft_id),
         "is_catch_all": bool(craft.get("isCatchAll")),
         "craft_code": craft.get("craftCode"),

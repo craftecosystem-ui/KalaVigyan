@@ -5,7 +5,7 @@ import type { MapBox } from "@/components/map/basemap";
 export type MarkCraft = { slug: string; name: string; monograph: boolean };
 export type MarkMore = { href: string; label: string };
 export type MarkPlace = { longitude: number; latitude: number };
-export type MapMark = { key: string; name: string; kind: string; x: number; y: number; r: number; count: number; crafts: readonly MarkCraft[]; more: MarkMore | null; place?: MarkPlace };
+export type MapMark = { key: string; name: string; kind: string; x: number; y: number; r: number; count: number; crafts: readonly MarkCraft[]; more: MarkMore | null; place?: MarkPlace; places?: readonly string[] };
 
 export const MARK_MIN_PX = 24;
 export const CARD_CRAFTS = 3;

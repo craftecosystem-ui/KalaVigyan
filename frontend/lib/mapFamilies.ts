@@ -19,7 +19,7 @@ const FAMILY_TOKEN: Record<FamilyPalette, string> = {
 
 export type MapFamily = { id: string; name: string; token: string; colour: string };
 export type PlaceCraft = { slug: string; name: string; monograph: boolean };
-export type PlaceMarker = { key: string; name: string; longitude: number; latitude: number; total: number; family: MapFamily | null; href: string; crafts: PlaceCraft[] };
+export type PlaceMarker = { key: string; name: string; longitude: number; latitude: number; total: number; family: MapFamily | null; href: string; crafts: PlaceCraft[]; places?: string[] };
 
 export function familyColour(token: string): string {
   return `var(--fam-${token})`;
@@ -77,7 +77,8 @@ export function placeMarkers(points: readonly CraftMapPoint[], catalogue: CraftC
       total: point.total,
       family: family && coloured.has(family.id) ? family : null,
       href: placeHref(point),
-      crafts: placeCrafts(point, held)
+      crafts: placeCrafts(point, held),
+      ...(point.places ? { places: point.places } : {})
     };
   });
 }

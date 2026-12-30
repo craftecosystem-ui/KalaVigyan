@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from typing import Any, Protocol
 
 from app.research.monograph_page import ComponentEntry
+from app.research.place_ground import DISTRICT_PRECISION
 from app.research.why_here import WHY_HERE_KIND, CraftGround, GroundNote, WhyHereSpec
 
 from .monograph_generated_units import DraftUnit
@@ -74,6 +75,15 @@ def why_here_label(slug: str) -> str:
     return f"{stem}/{LABEL_TAIL}"
 
 
+def _measured_at(ground: CraftGround) -> str:
+    middles = {place.precision == DISTRICT_PRECISION for place in ground.places}
+    if middles == {True}:
+        return "the ground measured from the middle of each place's district"
+    if middles == {False}:
+        return "each place's measured ground"
+    return "the ground measured at each place, or from the middle of its district,"
+
+
 def why_here_entry(ground: CraftGround, label: str) -> ComponentEntry:
     name = ground.craft.name
     return ComponentEntry(
@@ -84,7 +94,7 @@ def why_here_entry(ground: CraftGround, label: str) -> ComponentEntry:
         title=f"The ground under {name}",
         description=(
             f"A map of where {name} is practised over relief, rivers and recorded mineral deposits, "
-            f"with each place's measured ground beside it."
+            f"with {_measured_at(ground)} beside it."
         ),
         field=WHY_FIELD,
         fields=list(WHY_FIELDS),

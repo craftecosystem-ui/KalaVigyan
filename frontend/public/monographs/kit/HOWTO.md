@@ -89,7 +89,8 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
 ## How to check
 
 1. The stitch passes, and its count of sentences, sources and figures is not lower than before.
-2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's stored page with yours. Every
+2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's page, served by main's own
+   code, with yours. Every
    sentence, citation, credit, link, picture, drawing and figure of main must be there, unchanged and in its
    order; whatever is seen on main at 360, 1440 and 1920 must still be seen; every control of main is used on
    both pages at 1440 and must be free to press and end the same. It prints what is missing and fails. Every
@@ -101,6 +102,10 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    the page, the figure's id, the exact text on main, the exact text now and the reason, "Fig. 7" written
    as `Fig. #id-of-the-figure`; both texts must stand in that figure as often as they are named, or the
    check fails. One not made yet, or already on main, excuses nothing.
+   A figure drawn anew is named there as `{"page", "redrawn": "id-of-the-figure", "reason"}`: its drawing
+   may change, but every word and number in it, every line, link, picture, fact and control must still be
+   there. A block put elsewhere is `{"page", "moved": "its first 20 letters or more, or #its-id", "reason"}`:
+   its place may change, not what it holds. A sentence said differently is the exact text on main and now.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced: the
    workflow "Craft page", started by hand on your branch with the craft's slug, returns pictures at 1440
    and 360. No page scrolls sideways.
@@ -111,3 +116,5 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    (`tools/page_width/cutWords.mjs`), because the page's own width says nothing where the kit clips a full
    figure. A label in a drawing that has `data-fit` grows with the reader's text only as far as the
    drawing has room; at ordinary size it has to fit by itself.
+6. No paragraph beside a drawing begins below its own end, from 360 to 2560 px:
+   `npx playwright test --project=unit monograph-paragraphs-unit` in `frontend/`.

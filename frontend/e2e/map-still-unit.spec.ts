@@ -56,6 +56,7 @@ const STILL_BYTES_MOST = 40_000;
 const STILL_SOURCES = [
   "lib/server/mapStills.ts",
   "lib/server/mapLayerFiles.ts",
+  "lib/server/groundOutlines.ts",
   "components/map/mapStillCut.ts",
   "components/map/stillGeometry.ts",
   "public/layers/relief.json",

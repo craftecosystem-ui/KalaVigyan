@@ -91,6 +91,20 @@
     if (h > now) el.style.minHeight = h + 'px';
   };
 
+  arr(document.querySelectorAll('.kv-cite')).forEach(function (cite) {
+    KV.near(cite, function () {
+      var today = new Date();
+      var day = today.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+      var iso = today.getFullYear() + '-' + ('0' + (today.getMonth() + 1)).slice(-2) + '-' + ('0' + today.getDate()).slice(-2);
+      var dated = function (words) { return words.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, 'Accessed ' + day).replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, 'urldate = {' + iso + '}'); };
+      arr(cite.querySelectorAll('.cb-text')).forEach(function (box) {
+        arr(box.attributes).forEach(function (held) { if (/^data-/.test(held.name) && dated(held.value) !== held.value) held.value = dated(held.value); });
+        var walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+        while (walker.nextNode()) if (dated(walker.currentNode.data) !== walker.currentNode.data) walker.currentNode.data = dated(walker.currentNode.data);
+      });
+    });
+  });
+
   KV.labels = (function () {
     var held = new Map(), waiting = new Set(), timer = 0, watch = null;
     function zoom() { return parseFloat(getComputedStyle(root).fontSize) / 16 || 1; }

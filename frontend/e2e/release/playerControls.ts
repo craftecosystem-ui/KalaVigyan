@@ -176,13 +176,13 @@ async function drawnDip(page: Page): Promise<string[]> {
 
 const DIP_DRAWN: DipCheck = { step: "Dip player", problems: drawnDip };
 
-export async function playerSession(watch: ControlWatch, page: Page, dip: DipCheck = DIP_DRAWN): Promise<void> {
+export async function playerSession(watch: ControlWatch, page: Page, dip: DipCheck | null = DIP_DRAWN): Promise<void> {
   const reaction = await present(page, KIT_PLAYER, ANSWER_PLAYER);
   const molecule = await present(page, KIT_MOLECULE, ANSWER_MOLECULE);
   if (!reaction.kit && !reaction.answer) await watch.step("Reaction player", async () => ["the document draws no reaction player"]);
   if (reaction.kit) await watch.step("Reaction player steps and play", () => kitReactionPlayer(page));
   if (reaction.answer) await watch.step("Figure reaction player steps and play", () => answerReactionPlayer(page));
-  await watch.step(dip.step, () => dip.problems(page));
+  if (dip) await watch.step(dip.step, () => dip.problems(page));
   if (molecule.kit) await watch.step("3D molecule turns", () => kitMolecule(page));
   if (molecule.answer) await watch.step("Figure 3D molecule reports ready", () => answerMolecule(page));
   if (!molecule.kit && !molecule.answer) await watch.step("3D molecule", async () => ["the document draws no 3D molecule"]);
