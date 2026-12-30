@@ -144,11 +144,24 @@
   fill: var(--dye-vat-liquor);
 }
 
+.aj-note {
+  position: absolute;
+  inset-inline: 16px;
+  bottom: 12px;
+  margin: 0;
+  font: 500 var(--text-ui) / 1.35 var(--font-ui);
+  color: var(--dye-kut);
+}
+
+.aj-note > span {
+  display: none;
+}
+
 .aj-river {
   --art-w: 1440;
   --art-h: 900;
   --art-phone-w: 360;
-  --art-phone-h: 560;
+  --art-phone-h: 600;
   --stage-ground: var(--dye-harda);
 }
 
@@ -171,7 +184,8 @@
 }
 
 .aj-river .aj-depth span {
-  display: none;
+  display: block;
+  padding-inline-end: 12px;
 }
 
 .kv-monograph .aj-whole {
@@ -194,7 +208,7 @@
 
 .aj-window {
   position: relative;
-  aspect-ratio: 2560 / 1668;
+  aspect-ratio: 2560 / 1980;
   overflow: clip;
   touch-action: auto;
 }
@@ -274,10 +288,6 @@
   }
 
   .aj-stages small {
-    display: block;
-  }
-
-  .aj-river .aj-depth span {
     display: block;
   }
 
@@ -381,6 +391,11 @@
     margin-top: 28px;
   }
 
+  .aj-note {
+    inset-inline: calc((100% - var(--content-max)) / 2) 52%;
+    bottom: 24px;
+  }
+
   .aj-rod {
     inset-inline-start: calc((100% - var(--content-max)) / 2);
     width: calc(var(--content-max) / 2 - 24px);
@@ -406,5 +421,11 @@
 
   .aj-stages small {
     font-size: inherit;
+  }
+}
+
+@media (min-width: 1200px) and (pointer: fine) {
+  .aj-note > span {
+    display: inline;
   }
 }
