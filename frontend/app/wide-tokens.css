@@ -42,3 +42,9 @@
     max-width: 480px;
   }
 }
+
+@media (min-width: 1536px) {
+  :root:has(.kv-wide .kv-monograph) {
+    --content-max: min(100vw - 2 * clamp(64px, 5vw, 160px), 2240px);
+  }
+}

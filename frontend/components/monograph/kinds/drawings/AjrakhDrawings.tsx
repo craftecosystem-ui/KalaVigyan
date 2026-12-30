@@ -60,6 +60,7 @@ export function VatDrawing() {
       <div className="aj-hang">
         <div className="aj-rod" />
         <div className="aj-cloth" data-vat-cloth="">
+          {/* eslint-disable-next-line @next/next/no-img-element -- drawn in fixed widths for this place, nothing for next/image to optimise */}
           <img
             src={`${FILES}/vat-cloth-640.webp`}
             srcSet={`${FILES}/vat-cloth-640.webp 640w, ${FILES}/vat-cloth-1200.webp 1200w`}
@@ -128,35 +129,38 @@ export function RiverDrawing() {
 
 export function ClothDrawing() {
   return (
-    <figure className="kv-fig full aj-whole" data-drawing="cloth" data-cloth="">
-      <div className="fig-stage">
-        <div className="aj-window" data-cloth-window="" role="group" aria-label="The whole cloth. When you have gone in, drag it or use the arrow keys">
-          <img
-            src={`${FILES}/whole-cloth-1440.webp`}
-            srcSet={`${FILES}/whole-cloth-760.webp 760w, ${FILES}/whole-cloth-1440.webp 1440w, ${FILES}/whole-cloth-2560.webp 2560w`}
-            sizes="100vw"
-            width={2560}
-            height={1668}
-            alt="A whole ajrakh laid flat: a field of small stars on indigo, framed by border inside border in rose, black and blue."
-            loading="lazy"
-            decoding="async"
-            draggable={false}
-          />
+    <div className="wrap" data-drawing="cloth">
+      <figure className="kv-fig aj-whole" data-cloth="">
+        <div className="fig-stage">
+          <div className="aj-window" data-cloth-window="" role="group" aria-label="The whole cloth. When you have gone in, drag it or use the arrow keys">
+            {/* eslint-disable-next-line @next/next/no-img-element -- drawn in fixed widths for this place, nothing for next/image to optimise */}
+            <img
+              src={`${FILES}/whole-cloth-1440.webp`}
+              srcSet={`${FILES}/whole-cloth-760.webp 760w, ${FILES}/whole-cloth-1440.webp 1440w, ${FILES}/whole-cloth-2560.webp 2560w`}
+              sizes="(min-width: 1200px) 74vw, 100vw"
+              width={2560}
+              height={1668}
+              alt="A whole ajrakh laid flat: a field of small stars on indigo, framed by border inside border in rose, black and blue."
+              loading="lazy"
+              decoding="async"
+              draggable={false}
+            />
+          </div>
+          <button className="btn aj-go" type="button" data-cloth-go="" data-back="See the whole cloth" hidden>
+            Go into the cloth
+          </button>
         </div>
-        <button className="btn aj-go" type="button" data-cloth-go="" data-back="See the whole cloth" aria-pressed="false" hidden>
-          Go into the cloth
-        </button>
-      </div>
-      <figcaption className="fig-foot">
-        <p className="fig-cap">The cloth held up in the photograph at the head of this page, straightened and cropped to the cloth.</p>
-        <p className="credit">
-          Photo:{" "}
-          <a href="https://commons.wikimedia.org/wiki/File:Ajrak_Craft.jpeg" rel="noopener" target="_blank">
-            Visdaviva, CC BY-SA 3.0, via Wikimedia Commons
-          </a>
-          , perspective straightened, cropped
-        </p>
-      </figcaption>
-    </figure>
+        <figcaption className="fig-foot">
+          <p className="fig-cap">The cloth held up in the photograph at the head of this page, straightened and cropped to the cloth.</p>
+          <p className="credit">
+            Photo:{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:Ajrak_Craft.jpeg" rel="noopener" target="_blank">
+              Visdaviva, CC BY-SA 3.0, via Wikimedia Commons
+            </a>
+            , perspective straightened, cropped
+          </p>
+        </figcaption>
+      </figure>
+    </div>
   );
 }
