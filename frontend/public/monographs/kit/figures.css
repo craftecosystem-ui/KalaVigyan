@@ -312,6 +312,46 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 }
 
+@media screen and (min-width: 1200px) {
+  body.kv-wide .kv-fig > .fig-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px var(--space-6);
+    align-items: flex-start;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-status {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-cap ~ .fig-status {
+    order: -1;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-cap {
+    flex: 1 1 18em;
+    margin: 0;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .src-line {
+    flex: 1 1 24em;
+    max-width: 37em;
+    margin: 0;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .src-line:has(> b:nth-of-type(4)) {
+    flex-basis: 40em;
+    max-width: 64em;
+    columns: 2 20em;
+    column-gap: var(--space-6);
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-table[open] {
+    flex: 1 1 100%;
+  }
+}
+
 .kv-wide :is(#pic-mk-opener.mk-opener, #pic-kin-channapatna-turner) {
   margin-top: 32px;
 }
