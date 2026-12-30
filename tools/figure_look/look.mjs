@@ -59,7 +59,7 @@ for (const look of LOOKS) {
   const { context, page } = await open(look);
   if (!look.still) {
     const wide = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
-    if (wide[0] > wide[1]) note(`${look.name} OVERFLOW ${wide}`), await page.evaluate(() => [...document.querySelectorAll("body *")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.right > innerWidth + 2 && getComputedStyle(e).position !== "fixed"; }).slice(0, 6).map((e) => `${e.localName}.${e.className}#${e.id} in ${e.closest("section,header,figure,nav")?.id} ${Math.round(e.getBoundingClientRect().right)}`).join(" | ")));
+    if (wide[0] > wide[1]) note(`${look.name} OVERFLOW ${wide}`, await page.evaluate(() => [...document.querySelectorAll("body *")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.right > innerWidth + 2 && getComputedStyle(e).position !== "fixed"; }).slice(0, 6).map((e) => `${e.localName}.${e.className}#${e.id} in ${e.closest("section,header,figure,nav")?.id} ${Math.round(e.getBoundingClientRect().right)}`).join(" | ")));
   }
   for (const id of IDS) {
     const fig = await reach(page, id);
