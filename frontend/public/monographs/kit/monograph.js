@@ -2098,7 +2098,7 @@ KV.boot('mb', function (document) {
     function draw() { hold(); img.style.transform = S.z === 1 ? '' : 'translate(' + S.x.toFixed(1) + 'px,' + S.y.toFixed(1) + 'px) scale(' + S.z + ')'; }
     function set(near) {
       S.z = near ? NEAR : 1; S.x = near ? win.clientWidth * -0.3 : 0; S.y = near ? win.clientHeight * -0.3 : 0;
-      fig.toggleAttribute('data-in', near); go.setAttribute('aria-pressed', near ? 'true' : 'false');
+      fig.toggleAttribute('data-in', near);
       go.textContent = near ? go.getAttribute('data-back') : into;
       if (near) win.setAttribute('tabindex', '0'); else win.removeAttribute('tabindex');
       draw();
