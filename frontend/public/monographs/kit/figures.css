@@ -122,6 +122,25 @@ main#kv-main:has(.fig-stage.bleed) {
   display: none;
 }
 
+.kv-wide .plate .credit {
+  overflow-wrap: break-word;
+}
+
+.kv-wide :is(.gl-e, .wd) dd {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.kv-wide :is(.gl-e, .wd) .nw {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+}
+
+.kv-wide .kv-rail-go {
+  --rail-go-out: min(-4px, 40px - var(--target));
+}
+
 @media (min-width: 640px) {
   .kv-fig.full {
     --fig-side: max(24px, env(safe-area-inset-left, 0px));
@@ -153,6 +172,10 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media (min-width: 1200px) {
+  .kv-wide .kv-rail-go {
+    --rail-go-out: min(2px, 48px - var(--target));
+  }
+
   .kv-fig.full {
     --fig-side: max(48px, env(safe-area-inset-left, 0px));
     margin-block: 64px;
@@ -210,6 +233,10 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media (min-width: 1280px) {
+  .kv-wide .kv-rail-go {
+    --rail-go-out: min(10px, 64px - var(--target));
+  }
+
   .kv-fig.full {
     --fig-side: max(64px, env(safe-area-inset-left, 0px));
   }
