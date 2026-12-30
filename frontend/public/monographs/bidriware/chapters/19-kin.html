@@ -91,6 +91,14 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 #fig-kin-mirror thead > tr > * { border-bottom: 1px solid var(--ink-1); }
 #fig-kin-mirror tr > :first-child { width: 18%; }
 @media (max-width: 767px) { #fig-kin-mirror .km, #fig-kin-mirror tbody { display: block; } #fig-kin-mirror thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } #fig-kin-mirror tr { display: block; padding-block: var(--space-4); border-bottom: 1px solid var(--rule-strong); } #fig-kin-mirror tr > :first-child { width: auto; } #fig-kin-mirror tr > * { display: block; border: 0; padding: 0 0 var(--space-2); } #fig-kin-mirror td::before { content: attr(data-h); display: block; font: 500 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); } }
+#kin .bd-coda { position: relative; isolation: isolate; overflow: hidden; display: grid; align-items: center; min-height: clamp(460px, 42vw, 720px); margin-top: var(--space-8, 64px); background: var(--dye-bidri-black); }
+#kin .bd-coda-art { position: absolute; inset: 0; z-index: -1; display: block; width: 100%; height: 100%; }
+#kin .bd-coda .cb { fill: var(--dye-bidri-black); }
+#kin .bd-coda .cw { fill: none; stroke: color-mix(in srgb, var(--dye-bidri-silver) 60%, var(--photo-ink-1)); stroke-width: 2.4; }
+#kin .bd-coda .cs { fill: color-mix(in srgb, var(--dye-bidri-silver) 55%, var(--photo-ink-1)); }
+#kin .bd-coda-card { max-width: 560px; margin-block: var(--space-7, 48px); padding: var(--space-6); border-radius: var(--radius-plate); background: var(--surface, var(--dye-bdr-card)); background: var(--raised); box-shadow: 0 0 0 5px var(--raised), 0 0 0 6px var(--ink-1); }
+#kin .bd-coda blockquote { margin: 0; font: 400 clamp(26px, 3vw, 38px)/1.25 var(--font-headline); color: var(--ink-1); }
+#kin .bd-coda-by { margin: var(--space-4) 0 var(--space-3); font: 600 var(--text-label)/1.35 var(--font-ui); color: var(--ink-1); }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -187,5 +195,9 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 <p class="src-line" data-src-line></p>
 </div>
 </figure></div>
+</div>
+<div class="bd-coda" id="bidri-close">
+<svg class="bd-coda-art" viewBox="0 0 1340 560" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="bidri-close-t"><title id="bidri-close-t">The row of poppies, finished: bright silver flowers, stems and wire on deep black</title><rect class="cb" width="1340" height="560"/><use class="cw" href="#fig-poppy-bath-aw"/><use class="cs" href="#fig-poppy-bath-p" transform="translate(15.0 36.4) scale(0.2183)"/><use class="cs" href="#fig-poppy-bath-p" transform="translate(277.0 36.4) scale(0.2183)"/><use class="cs" href="#fig-poppy-bath-p" transform="translate(539.0 36.4) scale(0.2183)"/><use class="cs" href="#fig-poppy-bath-p" transform="translate(801.0 36.4) scale(0.2183)"/><use class="cs" href="#fig-poppy-bath-p" transform="translate(1063.0 36.4) scale(0.2183)"/></svg>
+<div class="kv-wrap"><div class="bd-coda-card"><blockquote><span class="s" data-src="b95c4c9e">“This is the last generation that will create Bidriware, I think”</span></blockquote><p class="bd-coda-by">Khwaja, a maker, 2021</p><p class="an">Behind these words, the piece as it leaves the last step of <a class="kv-figref inline" href="#fig-poppy-bath" data-fig-ref></a>.</p></div></div>
 </div>
 </section>
