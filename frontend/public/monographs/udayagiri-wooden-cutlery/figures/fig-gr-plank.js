@@ -10,6 +10,9 @@ BP.figure('fig-gr-plank', function (fig, kit) {
   var BOWL = 'M77.0 2.0C76.9 2.5 76.8 4.2 76.51 5.27C76.2 6.3 75.7 7.2 75.04 8.15C74.4 9.1 73.6 10.0 72.64 10.84C71.7 11.7 70.6 12.5 69.36 13.34C68.1 14.1 66.8 14.9 65.28 15.64C63.8 16.4 62.2 17.1 60.51 17.69C58.8 18.3 57.0 18.9 55.16 19.46C53.3 20.0 51.3 20.5 49.36 20.9C47.4 21.3 45.3 21.7 43.26 21.96C41.2 22.2 38.9 22.5 37.0 22.6C35.1 22.7 33.4 22.5 31.68 22.37C29.9 22.2 28.2 22.0 26.49 21.67C24.8 21.4 23.1 21.0 21.56 20.52C20.0 20.1 18.5 19.5 17.02 18.95C15.6 18.4 14.2 17.7 12.96 16.98C11.7 16.3 10.5 15.5 9.49 14.63C8.4 13.8 7.5 12.9 6.71 11.96C5.9 11.0 5.2 10.0 4.66 8.99C4.1 8.0 3.7 6.9 3.42 5.74C3.1 4.6 3.0 3.2 3.0 2.0C3.0 0.8 3.1 -0.6 3.42 -1.74C3.7 -2.9 4.1 -4.0 4.66 -4.99C5.2 -6.0 5.9 -7.0 6.71 -7.96C7.5 -8.9 8.4 -9.8 9.49 -10.63C10.5 -11.5 11.7 -12.3 12.96 -12.98C14.2 -13.7 15.6 -14.4 17.02 -14.95C18.5 -15.5 20.0 -16.1 21.56 -16.52C23.1 -17.0 24.8 -17.4 26.49 -17.67C28.2 -18.0 29.9 -18.2 31.68 -18.37C33.4 -18.5 35.1 -18.7 37.0 -18.6C38.9 -18.5 41.2 -18.2 43.26 -17.96C45.3 -17.7 47.4 -17.3 49.36 -16.9C51.3 -16.5 53.3 -16.0 55.16 -15.46C57.0 -14.9 58.8 -14.3 60.51 -13.69C62.2 -13.1 63.8 -12.4 65.28 -11.64C66.8 -10.9 68.1 -10.1 69.36 -9.34C70.6 -8.5 71.7 -7.7 72.64 -6.84C73.6 -6.0 74.4 -5.1 75.04 -4.15C75.7 -3.2 76.2 -2.3 76.51 -1.27C76.8 -0.2 76.9 1.5 77.0 2.0Z';
   var WIDE = { x: 440, y: 0, w: 1000, h: 760, whole: [860, 610, 0, 768], split: [640, 250, 78, 384], clear: [880, 610, 0, 620], turned: [790, 500, 470] };
   var SMALL = { x: 760, y: 60, w: 680, h: 680, whole: [1096, 610, 0, 600], split: [880, 280, 78, 340], clear: [1096, 600, 0, 600], turned: [1010, 530, 390] };
+  var KNOT = { x: 1130, y: 300, w: 48, h: 44 };
+  var TOP = [-11.9, -18.9, -21.5, -22.3, -22.5, -21.8, -20.5, -18.8, -15.7, -12.0, -9.2, -8.1, -7.5, -7.2, -7.2, -7.5, -8.1, -9.1, -10.0, -11.5, -12.1, -14.3, -11.3, -13.4, -17.2, -25.7, -26.5, -26.6, -26.0, -25.8, -23.3, -23.3, -19.0, -16.7];
+  var BOTTOM = [17.7, 23.5, 25.4, 26.4, 26.3, 25.5, 24.1, 22.0, 19.0, 15.7, 13.3, 10.8, 9.5, 9.1, 9.1, 10.2, 11.0, 11.8, 12.4, 13.0, 12.0, 13.8, 12.2, 12.5, 13.1, 21.9, 23.0, 22.6, 21.8, 19.9, 16.1, 15.5, 13.4, 11.0];
   var DARK = '#3E190C';
   var narrow = window.matchMedia('(max-width: 767px)');
   var view, wood = null, asked = null, pen = null, k = 1, spoon, rim, bowl, pieces = [], ghost = null, from = null, frame = 0;
@@ -22,19 +25,30 @@ BP.figure('fig-gr-plank', function (fig, kit) {
   }
   function grainAt(x, y) { var c = lineOf(x, y); return Math.atan2(lineY(c, x + 2) - lineY(c, x - 2), 4); }
   function strength(a) { return 0.1 / (Math.pow(Math.abs(Math.sin(a)), 1.5) + 0.1 * Math.pow(Math.abs(Math.cos(a)), 1.5)); }
+  function inKnot(x, y) { return Math.pow((x - KNOT.x) / KNOT.w, 2) + Math.pow((y - KNOT.y) / KNOT.h, 2) < 1; }
+  function knotIn(spoonAt) {
+    var near = null, part = '';
+    TOP.forEach(function (top, i) {
+      for (var j = 0; j <= 8; j += 1) {
+        var u = 4 + 8 * i, at = spoonAt(u, top + (BOTTOM[i] - top) * j / 8), far = Math.hypot(at[0] - KNOT.x, at[1] - KNOT.y);
+        if (inKnot(at[0], at[1]) && (near === null || far < near)) { near = far; part = u < 88 ? 'bowl' : u < 196 ? 'handle' : 'pierced end'; }
+      }
+    });
+    return part;
+  }
   function laid(cx, cy, degrees, long) {
     var a = -degrees * Math.PI / 180, s = long / 276, ux = Math.cos(a), uy = Math.sin(a), ox = cx - ux * long / 2, oy = cy - uy * long / 2, worst = null;
     for (var u = 92; u <= 190; u += 4) {
-      var x = ox + ux * u * s, y = oy + uy * u * s, knot = Math.hypot((x - 1130) / 1.12, y - 300) < 42 + 5 * s;
-      var d = Math.abs(grainAt(x, y) - a) % Math.PI;
+      var x = ox + ux * u * s, y = oy + uy * u * s, d = Math.abs(grainAt(x, y) - a) % Math.PI;
       if (d > Math.PI / 2) d = Math.PI - d;
-      var weight = 1 + Math.max(0, Math.abs(u - 118) - 14) / 60, left = knot ? 0.05 : strength(d);
-      if (!worst || left * weight < worst.v) worst = { v: left * weight, left: left, d: d, x: x, y: y, knot: knot };
+      var left = strength(d);
+      if (!worst || left < worst.left) worst = { left: left, d: d, x: x, y: y };
     }
-    return { a: a, s: s, long: long, ox: ox, oy: oy, worst: worst, holds: worst.left >= 1 / 3, t: 0 };
+    worst.knot = knotIn(function (u, v) { return [ox + (ux * u - uy * v) * s, oy + (uy * u + ux * v) * s]; });
+    return { a: a, s: s, long: long, ox: ox, oy: oy, worst: worst, holds: !worst.knot && worst.left >= 1 / 3, t: 0 };
   }
   function told(p) {
-    if (p.worst.knot) return 'The handle lies over the knot. Cut there, the wood leaves a hole, and the handle comes apart.';
+    if (p.worst.knot) return 'The ' + p.worst.knot + ' lies over the knot: cut there, the wood leaves a hole.';
     return 'At its weakest the grain lies ' + Math.round(p.worst.d * 180 / Math.PI) + '° off the handle: ' + Math.round(p.worst.left * 100) + ' per cent of the strength. The spoon ' + (p.holds ? 'holds.' : 'splits along the line of the grain.');
   }
   function axis(p) { var r = []; for (var i = 0; i <= 12; i += 1) r.push([p.ox + Math.cos(p.a) * p.long * i / 12, p.oy + Math.sin(p.a) * p.long * i / 12]); return r; }
@@ -91,7 +105,7 @@ BP.figure('fig-gr-plank', function (fig, kit) {
   function whole(p, up, out) {
     shade(p, up, '#E9CFA4');
     body(p);
-    if (out > 0) { pen.save(); clipTo(p); pen.beginPath(); pen.ellipse(1130, 300, 48, 44, 0, 0, 7); pen.fillStyle = DARK; pen.fill(); pen.restore(); }
+    if (out > 0) { pen.save(); clipTo(p); pen.beginPath(); pen.ellipse(KNOT.x, KNOT.y, KNOT.w, KNOT.h, 0, 0, 7); pen.fillStyle = DARK; pen.fill(); pen.restore(); }
   }
   function part(p, side, open) {
     var w = p.worst, gap = Math.max(6, 7 * p.s) * open, far = side < 0 ? -2000 : 2900, line = p.line;
@@ -111,6 +125,8 @@ BP.figure('fig-gr-plank', function (fig, kit) {
     pen.setTransform(k, 0, 0, k, -view.x * k, -view.y * k);
     plank();
     pieces.forEach(hole);
+    var gone = pieces.reduce(function (most, p) { return Math.max(most, fallen(p)); }, 0);
+    if (gone) { pen.save(); pen.globalAlpha = gone; pen.beginPath(); pen.ellipse(KNOT.x, KNOT.y, KNOT.w, KNOT.h, 0, 0, 7); pen.fillStyle = DARK; pen.fill(); pen.restore(); }
     pieces.forEach(function (p) {
       var up = ease(p.t / 0.45), open = p.holds || p.worst.knot ? 0 : ease((p.t - 0.55) / 0.45), dx = 5 * up, dy = -(5 + 3.4 * p.s) * up - 1;
       if (open > 0 && !p.line) p.line = crack(p);
