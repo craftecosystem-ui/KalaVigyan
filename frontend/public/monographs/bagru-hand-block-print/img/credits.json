@@ -552,6 +552,20 @@
       "via": null,
       "retrieved": "2026-12-30",
       "changes": "cropped"
+    },
+    "penn-near": {
+      "files": [
+        "penn-near-600.jpg"
+      ],
+      "shows": "A few of the flowers of the same cotton, near",
+      "author": "Penn Museum, object 88-16-37",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://collections.penn.museum/collections/object/304133",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "cut to a small part of the picture",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
     }
   }
 }

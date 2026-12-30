@@ -1,137 +1,321 @@
 BP.figure('fig-working-cloth', function (fig, kit) {
   'use strict';
-  return kit.need('cloth').then(function () {
-    var cloth = window.BP.cloth;
+  return kit.need('bench').then(function () {
+    var B = window.BP.bench;
     var one = function (name) { return fig.querySelector('[data-' + name + ']'); };
     var list = function (query) { return Array.prototype.slice.call(fig.querySelectorAll(query)); };
-    var NAME = {};
-    list('[data-tool]').forEach(function (button) { NAME[button.getAttribute('data-tool')] = button.textContent; });
-    var GOALS = [
-      { open: 'cream', leaf: 'cream', round: 'cream', petal: 'red', line: 'black', best: 5, says: 'red and black flowers on cream' },
-      { open: 'sky', leaf: 'cream', round: 'cream', petal: 'cream', line: 'cream', best: 5, says: 'plain cream shapes on pale blue' },
-      { open: 'blue2', leaf: 'sky', round: 'cream', petal: 'cream', line: 'cream', best: 6, says: 'two blues, with cream rounds' },
-      { open: 'blue2', leaf: 'blue2', round: 'cream', petal: 'red', line: 'black', best: 9, says: 'red and black flowers on blue' },
-      { open: 'green', leaf: 'sky', round: 'cream', petal: 'red', line: 'black', best: 10, says: 'red flowers on green, with blue leaves' }
-    ];
-    var steps = cloth.REGISTRY.slice(0, 8);
-    var mode = '';
-    var goal = 0;
-    var ARROW = { up: 'M2 9L7 4L12 9', down: 'M2 5L7 10L12 5', off: 'M3 3L11 11M11 3L3 11' };
+    var DID = { harda: 'Harda', wait: 'Days in the sun', wash: 'Wash', pot: 'Red dye pot', vat: 'Indigo vat', yellow: 'Yellow', alum: 'Alum bath' };
+    var PASTE = { iron: 'Iron', alum: 'Alum', mud: 'Mud' };
+    var BLOCK = { line: 'outline', fill: 'flowers', whole: 'flowers and edge', ground: 'ground' };
+    var SHOWN = { iron: B.INK.black, alum: B.INK.paste, mud: B.INK.wet };
+    var BATH = { harda: B.INK.yellow, wash: '#8FB4C4', pot: B.INK.red, vat: B.INK.leuco, alum: '#DAD7C8' };
+    var CAUSE = {};
+    list('[data-cause]').forEach(function (item) { CAUSE[item.getAttribute('data-cause')] = item.querySelector('p'); });
+    var stage = one('stage'), still = one('still'), air = one('air');
+    var WIDE = 3 * B.CELL, SIZE = stage.clientWidth * Math.min(window.devicePixelRatio || 1, 2) > 640 ? 960 : 640, K = SIZE / WIDE, PAD = 44;
+    var canvas = document.createElement('canvas');
+    canvas.width = canvas.height = SIZE;
+    canvas.setAttribute('role', 'img');
+    var pen = canvas.getContext('2d'), image = pen.createImageData(SIZE, SIZE), out = new Uint32Array(image.data.buffer);
+    var weave = new Uint8Array(SIZE * SIZE), flaws = new Uint8Array(SIZE * SIZE), masks = {};
+    var steps = [], view = 0, paste = 'alum', block = 'fill', shown = null, blown = 1, even = false, mark = 0, hand = { x: 1.5 * B.CELL, y: 1.5 * B.CELL }, run = 0;
 
-    function paint(svg, tones, start) {
-      svg.innerHTML = cloth.patch(tones);
-      svg.setAttribute('aria-label', start + cloth.words(tones) + '.');
+    function dice(seed) { return function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }; }
+    function cloth() {
+      var roll = dice(1851), warp = [], weft = [], i;
+      for (i = 0; i < SIZE; i += 1) { warp.push(roll() * 12); weft.push(roll() * 12); }
+      for (var y = 0; y < SIZE; y += 1) for (var x = 0; x < SIZE; x += 1) weave[y * SIZE + x] = 228 + ((x + y) % 4 < 2 ? 9 : 0) + warp[x] * 0.7 + weft[y] * 0.7 + roll() * 6;
     }
-    function light(rules) {
-      list('[data-rule]').forEach(function (item) { item.classList.toggle('is-on', rules.indexOf(Number(item.getAttribute('data-rule'))) > -1); });
+    function drawn(paint) {
+      var board = document.createElement('canvas');
+      board.width = board.height = SIZE;
+      var c = board.getContext('2d', { willReadFrequently: true });
+      c.scale(K, K);
+      c.lineJoin = c.lineCap = 'round';
+      paint(c);
+      return c.getImageData(0, 0, SIZE, SIZE).data;
     }
-    function say(head, text, rules, unknown) {
-      var box = one('said');
+    function cracks() {
+      var roll = dice(77);
+      [[2, 26, 1.5], [1, 60, 1.1]].forEach(function (kind) {
+        var data = drawn(function (c) {
+          c.lineWidth = kind[2];
+          for (var n = 0; n < kind[1]; n += 1) {
+            var x = roll() * WIDE, y = roll() * WIDE, turn = roll() * 6.28;
+            c.beginPath();
+            c.moveTo(x, y);
+            for (var s = 0; s < 9; s += 1) { turn += (roll() - 0.5) * 1.3; x += Math.cos(turn) * 9; y += Math.sin(turn) * 9; c.lineTo(x, y); }
+            c.stroke();
+          }
+        });
+        for (var i = 0; i < flaws.length; i += 1) if (data[i * 4 + 3] > 120) flaws[i] = Math.max(flaws[i], kind[0]);
+      });
+    }
+    function mask(name) {
+      if (masks[name]) return masks[name];
+      var side = Math.ceil((B.CELL + 2 * PAD) * K), board = document.createElement('canvas');
+      board.width = board.height = side;
+      var c = board.getContext('2d', { willReadFrequently: true });
+      c.scale(K, K);
+      c.translate(PAD, PAD);
+      c.lineJoin = 'round';
+      if (name === 'ground') {
+        c.fillRect(0, 0, B.CELL, B.CELL);
+        c.globalCompositeOperation = 'destination-out';
+        c.lineWidth = B.LINE;
+        var all = new Path2D(B.path(1));
+        c.fill(all);
+        c.stroke(all);
+      } else B.SPOTS.forEach(function (spot) {
+        c.save();
+        c.translate(spot[0], spot[1]);
+        var flower = new Path2D(B.FLOWER);
+        if (name !== 'fill') { c.lineWidth = name === 'line' ? B.LINE : B.RIM; c.stroke(flower); }
+        if (name === 'line') c.globalCompositeOperation = 'destination-out';
+        c.fill(flower);
+        c.restore();
+      });
+      var data = c.getImageData(0, 0, side, side).data, hits = [];
+      for (var i = 0; i < side * side; i += 1) if (data[i * 4 + 3] > 127) hits.push(i);
+      masks[name] = { side: side, hits: hits };
+      return masks[name];
+    }
+    function straight(at) { return even ? [Math.round(at[0] / B.CELL) * B.CELL, Math.round(at[1] / B.CELL) * B.CELL] : at; }
+    function press(move) {
+      var m = mask(move.block);
+      return function (touch) {
+        move.at.forEach(function (where) {
+          var at = straight(where), left = Math.round((at[0] - PAD) * K), top = Math.round((at[1] - PAD) * K);
+          m.hits.forEach(function (hit) {
+            var x = left + hit % m.side, y = top + Math.floor(hit / m.side);
+            if (x >= 0 && y >= 0 && x < SIZE && y < SIZE) touch(y * SIZE + x);
+          });
+        });
+      };
+    }
+    function worked(count) {
+      var state = B.bare(new Uint16Array(flaws), 2), lines = [];
+      steps.slice(0, count).forEach(function (move) { lines.push(B.step(state, move, move.do === 'print' ? press(move) : null)); });
+      return { cloth: state, lines: lines };
+    }
+    function paint(aired) {
+      blown = aired;
+      var c = shown.cloth, now = c.table.map(function (p) { return B.rgb(B.mix(B.tone(c, p, true), B.tone(c, p, false), aired)); });
+      var red = now.map(function (t) { return t[0]; }), green = now.map(function (t) { return t[1]; }), blue = now.map(function (t) { return t[2]; }), px = c.px;
+      for (var i = 0; i < px.length; i += 1) { var w = weave[i], n = px[i]; out[i] = 0xff000000 | (blue[n] * w >> 8) << 16 | (green[n] * w >> 8) << 8 | red[n] * w >> 8; }
+      pen.putImageData(image, 0, 0);
+      air.value = Math.round(aired * 100);
+      one('air-says').textContent = aired < 0.25 ? 'yellow-green' : aired < 0.85 ? 'turning' : 'blue';
+    }
+    function tell() {
+      var c = B.work(steps.slice(0, view)).cloth;
+      canvas.setAttribute('aria-label', 'Your cloth after ' + view + (view === 1 ? ' step' : ' steps') + ', if every block lands true: ' + B.words(c) + '.');
+    }
+    function name(move) { return move.do === 'print' ? PASTE[move.paste] + ', ' + BLOCK[move.block] : DID[move.do]; }
+    function say(head, keys, plain) {
+      var box = one('said'), bold = document.createElement('b');
       box.textContent = '';
-      var bold = document.createElement('b');
       bold.textContent = head;
       box.appendChild(bold);
-      box.appendChild(document.createTextNode(text + (rules.length ? ' Rule' + (rules.length > 1 ? 's ' : ' ') + rules.join(' and ') + '.' : '')));
-      box.classList.toggle('is-unknown', Boolean(unknown));
-      light(rules);
+      (keys || []).slice(0, 3).forEach(function (key) { box.appendChild(CAUSE[key].cloneNode(true)); });
+      if (plain) { var p = document.createElement('p'); p.textContent = plain; box.appendChild(p); }
+      box.classList.toggle('is-stop', (keys || []).some(function (key) { return B.STOPS[key]; }));
+      var words = Array.prototype.map.call(box.querySelectorAll('p'), function (p) { var copy = p.cloneNode(true); Array.prototype.forEach.call(copy.querySelectorAll('button'), function (b) { b.remove(); }); return copy.textContent; });
+      kit.say(head + '. ' + words.join(' '));
     }
-    function move(from, to) {
-      var held = steps.splice(from, 1)[0];
-      if (to >= 0) steps.splice(to, 0, held);
-      draw();
-      say('The cloth has been worked again', to < 0 ? NAME[held] + ' is taken out.' : NAME[held] + ' is now step ' + (to + 1) + '.', []);
-      var rows = list('[data-diary] li');
-      var row = rows[Math.min(Math.max(to < 0 ? from : to, 0), rows.length - 1)];
-      var button = row && (row.querySelector('button:not(:disabled)'));
-      if (button) button.focus();
-    }
-    function control(kind, name, at, off) {
-      var button = document.createElement('button');
-      button.type = 'button';
-      button.disabled = off;
-      button.innerHTML = '<svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="' + ARROW[kind] + '"/></svg><span class="vh"></span>';
-      button.lastChild.textContent = name;
-      button.addEventListener('click', function () { move(at, kind === 'up' ? at - 1 : kind === 'down' ? at + 1 : -1); });
-      return button;
-    }
-    function matches(tones) {
-      return ['open', 'leaf', 'round', 'petal', 'line'].every(function (part) { return tones[part] === GOALS[goal][part]; });
-    }
-    function draw() {
-      var worked = cloth.work(steps);
-      paint(one('now'), cloth.look(worked.cloth, 'now'), 'What the printer sees: ');
-      if (mode === 'goal') {
-        var want = GOALS[goal];
-        paint(one('later'), { open: want.open, leaf: want.leaf, round: want.round, petal: want.petal, line: want.line, cracks: { round: '', leaf: '' } }, 'The cloth to match: ');
-      } else paint(one('later'), cloth.look(worked.cloth, 'later'), 'What is in the cloth, once every colour has come: ');
-      one('later-h').textContent = mode === 'goal' ? 'The cloth to match' : 'What is in the cloth';
-      var diary = one('diary');
-      diary.textContent = '';
-      steps.forEach(function (tool, at) {
-        var item = document.createElement('li');
-        var number = document.createElement('b');
-        var name = document.createElement('span');
-        var moves = document.createElement('div');
+    function diary() {
+      var box = one('diary'), all = B.work(steps).lines;
+      box.textContent = '';
+      steps.forEach(function (move, at) {
+        var item = document.createElement('li'), button = document.createElement('button'), number = document.createElement('b'), text = document.createElement('span');
+        button.type = 'button';
         number.textContent = at + 1;
-        name.textContent = NAME[tool];
-        moves.className = 'mv';
-        moves.appendChild(control('up', 'Move step ' + (at + 1) + ' earlier', at, at === 0));
-        moves.appendChild(control('down', 'Move step ' + (at + 1) + ' later', at, at === steps.length - 1));
-        moves.appendChild(control('off', 'Take step ' + (at + 1) + ' out', at, false));
-        if (!worked.lines[at].ok) { item.className = 'is-off'; var why = document.createElement('span'); why.className = 'vh'; why.textContent = ', not worked: ' + worked.lines[at].says; name.appendChild(why); }
-        item.appendChild(number);
-        item.appendChild(name);
-        item.appendChild(moves);
-        diary.appendChild(item);
+        text.textContent = name(move);
+        button.appendChild(number);
+        button.appendChild(text);
+        if (at + 1 === (mark || view)) button.setAttribute('aria-current', 'step');
+        item.classList.toggle('is-later', at + 1 > view);
+        item.classList.toggle('is-off', B.STOPS[all[at][0]] === 1);
+        button.addEventListener('click', function () { look(at + 1); });
+        item.appendChild(button);
+        box.appendChild(item);
       });
       one('empty').hidden = steps.length > 0;
-      list('[data-tool]').forEach(function (button) { button.classList.toggle('is-next', mode === 'follow' && cloth.REGISTRY[steps.length] === button.getAttribute('data-tool')); });
-      return worked;
+      one('move').hidden = !steps.length;
+      if (steps.length) one('move-name').textContent = 'Step ' + (mark || view) + ', ' + name(steps[(mark || view) - 1]) + ':';
+      one('back').disabled = !steps.length;
+      fig.querySelector('[data-shift="-1"]').disabled = (mark || view) < 2;
+      fig.querySelector('[data-shift="1"]').disabled = (mark || view) >= steps.length;
+      one('even').hidden = !steps.some(function (move) { return move.at && move.at.some(function (at) { return Math.abs(at[0] - Math.round(at[0] / B.CELL) * B.CELL) + Math.abs(at[1] - Math.round(at[1] / B.CELL) * B.CELL) > 1; }); });
     }
-    function start(name) {
-      if (name === 'goal' && mode === 'goal') goal = (goal + 1) % GOALS.length;
-      mode = name;
-      steps = [];
-      list('[data-mode]').forEach(function (button) { button.setAttribute('aria-pressed', String(button.getAttribute('data-mode') === name)); });
-      draw();
-      if (name === 'follow') say('Follow Bagru', 'The next step in the Registry’s order is marked. Press it.', []);
-      if (name === 'own') say('Make your own', 'Any step, in any order. Move a step in the diary and the cloth is worked again.', []);
-      if (name === 'goal') say('Cloth ' + (goal + 1) + ' of ' + GOALS.length, 'Make ' + GOALS[goal].says + '. It can be done in ' + GOALS[goal].best + ' steps. Press the button above again for another.', []);
+    function show(aired) {
+      shown = worked(view);
+      var fresh = view > 0 && steps[view - 1].do === 'vat' && shown.lines[view - 1][0] !== 'six';
+      one('air-box').hidden = !fresh;
+      paint(fresh ? aired : 1);
+      tell();
+      diary();
+      return shown.lines[view - 1] || [];
     }
-    function press(tool) {
-      if (!mode) { mode = 'own'; list('[data-mode]').forEach(function (button) { button.setAttribute('aria-pressed', String(button.getAttribute('data-mode') === 'own')); }); }
-      if (mode === 'follow' && cloth.REGISTRY[steps.length] !== tool) {
-        if (steps.length >= cloth.REGISTRY.length) say('The cloth is finished', 'Move a step in the diary to see what the order was for.', []);
-        else say('Not yet', 'The Registry’s order has another step here: ' + NAME[cloth.REGISTRY[steps.length]] + '.', []);
-        return;
+    function look(count) {
+      run += 1;
+      settle();
+      view = count;
+      var keys = show(1), row = list('[data-diary] button')[view - 1];
+      if (view) say('Step ' + view + ': ' + name(steps[view - 1]), keys);
+      if (row) row.focus({ preventScroll: true });
+    }
+    function settle() {
+      mark = 0;
+      canvas.style.transform = '';
+      if (bath.getAnimations) bath.getAnimations().concat(canvas.getAnimations()).forEach(function (a) { a.cancel(); });
+    }
+    function breathe(mine) {
+      var from = 0;
+      function frame(time) {
+        if (mine !== run) return;
+        from = from || time;
+        var part = Math.min((time - from) / 1900, 1);
+        paint(part);
+        if (part < 1) window.requestAnimationFrame(frame);
       }
-      var before = cloth.work(steps).cloth;
-      var done = cloth.step(before, tool);
-      if (!done.ok) { say(NAME[tool], done.says, done.rules, true); return; }
-      steps.push(tool);
-      draw();
-      say('Step ' + steps.length + ': ' + NAME[tool], done.says, done.rules);
-      if (mode === 'goal' && matches(cloth.look(done.cloth, 'now'))) say('That is the cloth', 'Made in ' + steps.length + ' steps' + (steps.length <= GOALS[goal].best ? ', the fewest there are.' : '. It can be done in ' + GOALS[goal].best + '.'), []);
-      if (mode === 'follow' && steps.length === cloth.REGISTRY.length) say('Step ' + steps.length + ': ' + NAME[tool], done.says + ' The cloth is finished. Now move a step in the diary.', done.rules);
+      window.requestAnimationFrame(frame);
     }
-    list('[data-tool]').forEach(function (button) { button.addEventListener('click', function () { press(button.getAttribute('data-tool')); }); });
-    var modes = list('[data-mode]');
-    modes.forEach(function (button, at) {
-      button.tabIndex = at ? -1 : 0;
-      button.addEventListener('click', function () { start(button.getAttribute('data-mode')); });
-      button.addEventListener('keydown', function (event) {
-        var to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: modes.length - 1 }[event.key];
-        if (to === undefined) return;
-        event.preventDefault();
-        to = (to + modes.length) % modes.length;
-        modes.forEach(function (each, index) { each.tabIndex = index === to ? 0 : -1; });
-        modes[to].focus();
+    function add(move) {
+      run += 1;
+      settle();
+      var mine = run, held = steps.length && steps[steps.length - 1], joined = move.do === 'print' && held && held.do === 'print' && held.paste === move.paste && held.block === move.block;
+      if (joined) held.at = held.at.concat(move.at); else steps.push(move);
+      view = steps.length;
+      var moving = !kit.reduced() && BATH[move.do] && canvas.animate;
+      function done() {
+        var keys = show(move.do === 'vat' && moving ? 0 : 1);
+        say('Step ' + view + ': ' + name(steps[view - 1]), keys);
+        if (B.STOPS[keys[0]]) { steps.pop(); view = steps.length; show(1); }
+      }
+      if (!moving) { done(); return; }
+      fig.style.setProperty('--bn-bath', BATH[move.do]);
+      ghost.hidden = true;
+      bath.animate([{ transform: 'translateY(105%)' }, { transform: 'none', offset: 0.2 }, { transform: 'none', offset: 0.8 }, { transform: 'translateY(105%)' }], { duration: 1500, easing: 'ease-in-out' });
+      canvas.animate([{ transform: 'none' }, { transform: 'translateY(104%)', offset: 0.45 }, { transform: 'translateY(104%)', offset: 0.55 }, { transform: 'none' }], { duration: 1500, easing: 'ease-in-out' });
+      window.setTimeout(function () {
+        if (mine !== run) return;
+        done();
+        if (move.do === 'vat' && steps.length && steps[steps.length - 1] === move) window.setTimeout(function () { breathe(mine); }, 750);
+      }, 750);
+    }
+
+    var ghost = document.createElement('div'), bath = document.createElement('div');
+    ghost.className = 'bn-ghost';
+    ghost.hidden = true;
+    bath.className = 'bn-bath';
+    function load() {
+      list('[data-paste]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-paste') === paste)); });
+      list('[data-block]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-block') === block)); });
+      one('hint').textContent = PASTE[paste] + ' is on the block. Press the cloth where you want it.';
+      var tint = SHOWN[paste], use = '<use href="#bn-d1" ';
+      ghost.innerHTML = '<svg viewBox="0 0 160 160" aria-hidden="true">' + (block === 'ground' ? '<rect width="160" height="160" fill="' + tint + '" opacity="0.6"/>' : use + (block === 'line' ? 'fill="none" stroke="' + tint + '" stroke-width="5"' : 'fill="' + tint + '"' + (block === 'whole' ? ' stroke="' + tint + '" stroke-width="12"' : '')) + '/>') + '</svg>';
+    }
+    function hold(x, y) {
+      hand = { x: Math.max(0, Math.min(WIDE, x)), y: Math.max(0, Math.min(WIDE, y)) };
+      ghost.style.transform = 'translate(' + ((hand.x / B.CELL - 0.5) * 100) + '%,' + ((hand.y / B.CELL - 0.5) * 100) + '%)';
+      ghost.hidden = false;
+    }
+    function place(event) {
+      var box = canvas.getBoundingClientRect();
+      hold((event.clientX - box.left) / box.width * WIDE, (event.clientY - box.top) / box.height * WIDE);
+    }
+    function snap(n) { var near = (Math.round(n / B.CELL - 0.5) + 0.5) * B.CELL; return Math.abs(near - n) < 4 ? near : n; }
+    function strike() {
+      if (!kit.reduced() && ghost.animate) ghost.animate([{ scale: 1.06 }, { scale: 0.98 }, { scale: 1 }], { duration: 220 });
+      add({ do: 'print', paste: paste, block: block, at: [[snap(hand.x) - B.CELL / 2, snap(hand.y) - B.CELL / 2]] });
+    }
+    var down = null;
+    stage.addEventListener('pointerdown', function (event) { down = event.pointerId; place(event); });
+    stage.addEventListener('pointermove', function (event) { if (event.pointerType === 'mouse' || down === event.pointerId) place(event); });
+    stage.addEventListener('pointerup', function (event) { if (down !== event.pointerId) return; down = null; place(event); strike(); if (event.pointerType !== 'mouse') ghost.hidden = true; });
+    stage.addEventListener('pointercancel', function () { down = null; ghost.hidden = true; });
+    stage.addEventListener('pointerleave', function () { ghost.hidden = true; });
+    stage.addEventListener('blur', function () { ghost.hidden = true; });
+    stage.addEventListener('keydown', function (event) {
+      var far = event.shiftKey ? 3 : B.CELL, by = { ArrowLeft: [-far, 0], ArrowRight: [far, 0], ArrowUp: [0, -far], ArrowDown: [0, far] }[event.key];
+      if (by) { event.preventDefault(); hold(hand.x + by[0], hand.y + by[1]); return; }
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); hold(hand.x, hand.y); strike(); }
+    });
+    list('[data-paste]').forEach(function (b) { b.addEventListener('click', function () { paste = b.getAttribute('data-paste'); load(); }); });
+    list('[data-block]').forEach(function (b) { b.addEventListener('click', function () { block = b.getAttribute('data-block'); load(); }); });
+    list('[data-do]').forEach(function (b) { b.addEventListener('click', function () { add({ do: b.getAttribute('data-do') }); }); });
+    one('fill').addEventListener('click', function () {
+      var last = steps[steps.length - 1], done = last && last.do === 'print' && last.paste === paste && last.block === block ? last.at : [];
+      var rest = B.all().filter(function (at) { return !done.some(function (was) { return Math.abs(was[0] - at[0]) < 60 && Math.abs(was[1] - at[1]) < 60; }); });
+      if (rest.length) add({ do: 'print', paste: paste, block: block, at: rest }); else say('The whole cloth has this print', [], 'Choose another block or paste, or take the cloth to a bath.');
+    });
+    one('back').addEventListener('click', function () {
+      run += 1;
+      settle();
+      var last = steps[steps.length - 1];
+      if (!last) return;
+      if (last.at && last.at.length > 1 && last.at.length < 16) last.at = last.at.slice(0, -1); else steps.pop();
+      view = steps.length;
+      var keys = show(1);
+      if (view) say('Back to step ' + view + ': ' + name(steps[view - 1]), keys); else say('A bare cloth', [], 'Take a paste and a block, or choose a bath.');
+    });
+    one('even').addEventListener('click', function () {
+      even = !even;
+      one('even').setAttribute('aria-pressed', String(even));
+      one('even').textContent = even ? 'Show it with the slip' : 'Show it without the slip';
+      run += 1;
+      settle();
+      show(1);
+      say(even ? 'Every block landed true' : 'The blocks as they landed', [], even ? 'The same steps, with no slip of the hand.' : 'Look at the edges, where one print missed the other.');
+    });
+    list('[data-shift]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var by = Number(b.getAttribute('data-shift')), from = mark || view, held = steps.splice(from - 1, 1)[0];
+        run += 1;
+        settle();
+        if (by) steps.splice(from - 1 + by, 0, held);
+        mark = by ? from + by : 0;
+        view = steps.length;
+        show(1);
+        if (by) say(name(held) + ' is now step ' + mark, shown.lines[mark - 1], 'The cloth above is worked again to its end.');
+        else say(name(held) + ' is taken out', [], 'The cloth above is worked again without it.');
       });
     });
-    one('again').addEventListener('click', function () { var was = mode || 'own'; mode = ''; start(was); });
-    ['modes', 'said', 'tools', 'diary-box'].forEach(function (name) { one(name).hidden = false; });
-    fig.querySelector('[data-wk]').classList.add('is-live');
-    draw();
-    say('A cloth with two steps to go', 'Mud hides the flowers on the left; on the right is what lies under it. Give it its yellow and its last wash, move a step in the diary, or begin with a bare cloth.', []);
+    air.addEventListener('input', function () { run += 1; settle(); paint(Number(air.value) / 100); });
+    list('[data-route]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var key = b.getAttribute('data-route');
+        run += 1;
+        settle();
+        even = false;
+        one('even').setAttribute('aria-pressed', 'false');
+        one('even').textContent = 'Show it without the slip';
+        steps = key ? B.ROUTES[key]() : [];
+        view = steps.length;
+        show(1);
+        if (key) say(b.textContent, [], 'All ' + steps.length + ' steps are in the list. Press one to see the cloth at that moment, then move it or take it out.');
+        else say('A bare cloth', [], 'Harda usually comes first. But try it your own way.');
+      });
+    });
+
+    cloth();
+    cracks();
+    stage.appendChild(canvas);
+    stage.appendChild(bath);
+    stage.appendChild(ghost);
+    stage.tabIndex = 0;
+    stage.setAttribute('role', 'application');
+    stage.setAttribute('aria-label', 'The cloth. Arrow keys move the block, with Shift a little at a time, and Enter prints.');
+    stage.classList.add('is-live');
+    list('[data-tools]').forEach(function (box) { box.hidden = false; });
+    one('said').hidden = false;
+    one('bn').classList.add('is-live');
+    load();
+    steps = B.ROUTES.museum();
+    view = steps.length;
+    show(1);
+    still.remove();
+    say('Finished, and ready to be undone', [], 'Begin with a bare cloth, or press a step in the list to see the cloth at that moment.');
   });
 });
