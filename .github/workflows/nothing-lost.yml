@@ -11,7 +11,7 @@ on:
       - "tools/nothing_lost/**"
       - ".github/workflows/nothing-lost.yml"
   push:
-    branches: [monograph-looks, "look/**", "figures/**", "try-*"]
+    branches: [monograph-looks, "look/**", "figures/**", "pass2/**", "try-*"]
     paths:
       - "frontend/public/monographs/**"
       - "frontend/app/monographs/**"
@@ -60,7 +60,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -82,7 +82,7 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          pages=$(git ls-tree --name-only -d origin/main frontend/public/monographs/ | xargs -n1 basename | grep -vxE 'kit|kutch-ajrakh' | while read -r page; do git cat-file -e "origin/main:frontend/public/monographs/$page/index.html" 2>/dev/null && echo "$page"; done | awk -v part="$PART" 'NR % 5 == part')
+          pages=$(git ls-tree --name-only -d origin/main frontend/public/monographs/ | xargs -n1 basename | grep -vxE 'kit|kutch-ajrakh' | while read -r page; do git cat-file -e "origin/main:frontend/public/monographs/$page/index.html" 2>/dev/null && echo "$page"; done | awk -v part="$PART" 'NR % 11 == part')
           if [ -z "$pages" ]; then exit 0; fi
           node tools/nothing_lost/check.mjs $pages --out "$RUNNER_TEMP/nothing-lost"
 
