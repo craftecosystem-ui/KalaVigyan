@@ -22,7 +22,8 @@ svg.kv-spare.kv-spare {
   overflow: visible;
 }
 
-.bx.bx :is(.eq-line, .eq-line .side) {
+.bx.bx .eq :is(.eq-line, .side),
+body.kv-wide .bx.bx :is(.eq-line, .eq-line .side) {
   flex-wrap: wrap;
   min-width: 0;
 }
