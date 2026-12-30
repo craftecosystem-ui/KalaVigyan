@@ -42,7 +42,7 @@ const KINDS = {
   kin(block) {
     const rows = block.rows.map((row) => {
       if (row.cells.length !== block.crafts.length) fail(`${block.id}: the row "${row.name}" has ${row.cells.length} cells for ${block.crafts.length} crafts`);
-      return { ...row, cells: row.cells.map((cell) => (list(cell).length ? prose(cell) : `<span class="mk-none">Nothing in our sources</span>`)) };
+      return { ...row, cells: row.cells.map((cell) => (list(cell).length ? prose(cell) : `<span class="mk-none">Not told here</span>`)) };
     });
     return figure(block, comparison(block, block.crafts, rows));
   },
@@ -81,7 +81,7 @@ const KINDS = {
       const ticks = [];
       for (let value = bottom; value <= top; value += (top - bottom) / step > 4 ? step * 2 : step) ticks.push(value);
       const years = [];
-      for (let year = first; year <= last; year += 1) if (year === first || (year % 10 === 0 && year - first > 5 && last - year > 5) || year === last) years.push(year);
+      for (let year = first; year <= last; year += 1) if (year === first || (year % 10 === 0 && year - first > 5 && last - year > 7) || year === last) years.push(year);
       const mean = one.mean ?? values.reduce((sum, value) => sum + value, 0) / values.length;
       const marks = key === "rain" ? values.map((value, at) => `<rect x="${(x(at) - 2).toFixed(1)}" y="${y(value).toFixed(1)}" width="4" height="${(112 - y(value)).toFixed(1)}"/>`).join("") : `<path d="M${values.map((value, at) => `${x(at).toFixed(1)} ${y(value).toFixed(1)}`).join("L")}"/>`;
       const sign = one.change >= 0 ? "+" : "−";
@@ -104,13 +104,13 @@ const KINDS = {
       const options = question.options.map((option, which) => `<div class="mk-opt${option.right ? " mk-right" : ""}"><input type="radio" name="${name}" id="${name}-${which + 1}"><label for="${name}-${which + 1}">${option.t}</label><div class="mk-say" role="status"><p><b>${option.right ? "Yes." : "No."}</b> ${prose(option.why)}</p></div></div>`).join("");
       return `<li><details name="${block.id}"${at ? "" : " open"}><summary><span class="mk-q">${at + 1} of ${block.questions.length}</span><span>${question.ask}</span></summary><fieldset><legend class="vh">${attr(question.ask)}</legend>${options}</fieldset></details></li>`;
     });
-    return `<div class="wide kv-made mk-quiz" id="${block.id}" role="group" aria-labelledby="${block.id}-t">
+    return `<figure class="wide kv-made mk-quiz" id="${block.id}" role="group" aria-labelledby="${block.id}-t">
 <h3 class="chart-title" id="${block.id}-t">${block.title}</h3>
 <p class="chart-dek">${block.dek ?? "Choose an answer. The reason shows at once, with its source."}</p>
 <ol>
 ${questions.join("\n")}
 </ol>
-</div>`;
+</figure>`;
   },
 
   card(block) {
@@ -140,8 +140,8 @@ ${block.plate ?? ""}</div>`;
 
   more(block) {
     const groups = block.groups.map((group) => `<div class="mk-group">${group.title ? `<h4>${group.title}</h4>` : ""}${list(group.p).map((one) => `<p>${prose(one)}</p>`).join("\n")}</div>`);
-    return `<details class="wide kv-made mk-more" id="${block.id}"><summary>${block.title}</summary>
-<div class="mk-body">${groups.join("\n")}</div></details>`;
+    return `<figure class="wide kv-made mk-more" id="${block.id}"><details><summary>${block.title}</summary>
+<div class="mk-body">${groups.join("\n")}</div></details></figure>`;
   },
 };
 
