@@ -44,10 +44,16 @@ export function chapterBox(id) {
 }
 
 export function pageOverflow() {
+  const main = document.querySelector("main");
+  const clip = main ? main.style.overflowX : "";
+  if (main) main.style.overflowX = "visible";
   const root = document.documentElement;
   const width = root.clientWidth;
   const scrollWidth = Math.max(root.scrollWidth, document.body ? document.body.scrollWidth : 0);
-  if (scrollWidth <= width) return null;
+  if (scrollWidth <= width) {
+    if (main) main.style.overflowX = clip;
+    return null;
+  }
   const clipped = (element) => {
     for (let at = element.parentElement; at && at !== document.body; at = at.parentElement) if (getComputedStyle(at).overflowX !== "visible") return true;
     return false;
@@ -78,5 +84,6 @@ export function pageOverflow() {
     };
     if (!guilty(document.body, 0)) offenders.push(`no single element restores ${width} px`);
   }
+  if (main) main.style.overflowX = clip;
   return { width, scrollWidth, offenders };
 }

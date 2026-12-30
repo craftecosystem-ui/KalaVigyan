@@ -29,7 +29,7 @@ export function StarDrawing({ stages }: { stages: StagePlayerSpec["stages"] }) {
             sizes="100vw"
             width={2560}
             height={1600}
-            alt="One eight-pointed star on a cloth, read from the top downwards: each of eleven bands shows the cloth after one more stage, from bright white to deep blue, red and black."
+            alt="One eight-pointed star on a cloth, on a narrow screen its left half, read from the top downwards: each of eleven bands shows the cloth after one more stage, from bright white to deep blue, red and black."
             loading="lazy"
             decoding="async"
           />
@@ -78,20 +78,25 @@ export function VatDrawing() {
         <svg viewBox="0 0 1440 34" preserveAspectRatio="none">
           <path d="M0 18C90 6 170 27 280 17S470 8 590 19S800 27 930 15S1180 9 1290 20S1400 22 1440 16V34H0Z" />
         </svg>
+        <p className="aj-note">
+          Drawn for this page. <span>Pull the cloth down into the vat, or press the button.</span>
+        </p>
       </div>
     </div>
   );
 }
 
 const PLACES: readonly (Place & { name: string; look?: string })[] = [
-  { name: "Khavda", x: 30.6, y: 2.6, phoneX: 18.5, phoneY: 2.9 },
-  { name: "The Rann", x: 50, y: 14, phoneX: 62, phoneY: 14, look: "on-salt" },
-  { name: "Bhuj", x: 21.6, y: 60.6, phoneX: 2, phoneY: 54.6 },
-  { name: "Ajrakhpur", x: 35.8, y: 61.6, phoneX: 28.5, phoneY: 59.6 },
-  { name: "Dhamadka", x: 56, y: 52.4, phoneX: 77.5, phoneY: 49.6 },
-  { name: "The dam", x: 54.4, y: 62.2, phoneX: 75.5, phoneY: 59.4 },
-  { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 47, look: "on-line" },
-  { name: "20 km", x: 67, y: 52.4, phoneX: 38, phoneY: 38.6, look: "on-line" }
+  { name: "Khavda", x: 30.6, y: 2.6, phoneX: 18.5, phoneY: 2.7 },
+  { name: "The Rann", x: 50, y: 14, phoneX: 62, phoneY: 13, look: "on-salt" },
+  { name: "Bhuj", x: 21.6, y: 60.6, phoneX: 2, phoneY: 51 },
+  { name: "Ajrakhpur", x: 35.8, y: 61.4, phoneX: 28.5, phoneY: 55 },
+  { name: "Dhamadka", x: 56, y: 52.4, phoneX: 73, phoneY: 49.5 },
+  { name: "Suran, dry", x: 47, y: 44.6, phoneX: 51, phoneY: 39 },
+  { name: "Dam at Tapar", x: 54.4, y: 61.8, phoneX: 64, phoneY: 53.2 },
+  { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 43.9, look: "on-line" },
+  { name: "20 km to the epicentre", x: 67, y: 52.4, phoneX: 42, phoneY: 28.6, look: "on-line" },
+  { name: "Map and depth, each to its own scale", x: 67, y: 66.4, phoneX: 5, phoneY: 92 }
 ];
 
 export function RiverDrawing() {
@@ -104,7 +109,7 @@ export function RiverDrawing() {
             src={`${FILES}/river-and-well.svg`}
             width={1440}
             height={900}
-            alt="Map of Kachchh above a cut through the ground. The river at Dhamadka runs north into the white Rann; a dam stands upstream; a line leads 40 km west to Ajrakhpur, where a well goes down, water at 200 feet, the later borewell at 450."
+            alt="Map of Kachchh above a cut through the ground, each to its own scale. The Suran, which once ran past Dhamadka, lies dry below the dam at Tapar. A dotted circle marks 20 km from Dhamadka, the distance to the epicentre of the earthquake. A line leads 40 km to Ajrakhpur, where a shaft goes down from the ground: water once rose at 200 feet, and a later borewell had to go to 450."
             loading="lazy"
             decoding="async"
           />
@@ -114,11 +119,11 @@ export function RiverDrawing() {
             {place.name}
           </p>
         ))}
-        <p className="art-lab aj-depth aj-above" style={placed({ x: 5, y: 78.3, phoneX: 42, phoneY: 75.6 })} aria-hidden="true">
+        <p className="art-lab aj-depth aj-above" style={placed({ x: 10, y: 79.5, phoneX: 42, phoneY: 71.7 })} aria-hidden="true">
           <b>200 feet</b>
           <span>where water once rose</span>
         </p>
-        <p className="art-lab aj-depth" style={placed({ x: 42.4, y: 96.6, phoneX: 42, phoneY: 93.5 })} aria-hidden="true">
+        <p className="art-lab aj-depth" style={placed({ x: 42.4, y: 97.8, phoneX: 42, phoneY: 88.4 })} aria-hidden="true">
           <b>450 feet</b>
           <span>where a later borewell had to go</span>
         </p>
@@ -139,8 +144,8 @@ export function ClothDrawing() {
               srcSet={`${FILES}/whole-cloth-760.webp 760w, ${FILES}/whole-cloth-1440.webp 1440w, ${FILES}/whole-cloth-2560.webp 2560w`}
               sizes="(min-width: 1200px) 74vw, 100vw"
               width={2560}
-              height={1668}
-              alt="A whole ajrakh laid flat: a field of small stars on indigo, framed by border inside border in rose, black and blue."
+              height={1980}
+              alt="The whole ajrakh that two people hold up in the photograph: a field of small rounds on indigo, framed by border inside border in rose, black and blue."
               loading="lazy"
               decoding="async"
               draggable={false}
@@ -151,13 +156,13 @@ export function ClothDrawing() {
           </button>
         </div>
         <figcaption className="fig-foot">
-          <p className="fig-cap">The cloth held up in the photograph at the head of this page, straightened and cropped to the cloth.</p>
+          <p className="fig-cap">The cloth held up in the photograph at the head of this page, straightened along its own edges.</p>
           <p className="credit">
             Photo:{" "}
             <a href="https://commons.wikimedia.org/wiki/File:Ajrak_Craft.jpeg" rel="noopener" target="_blank">
               Visdaviva, CC BY-SA 3.0, via Wikimedia Commons
             </a>
-            , perspective straightened, cropped
+            , straightened along the edges of the cloth, cropped
           </p>
         </figcaption>
       </figure>
