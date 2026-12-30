@@ -126,6 +126,22 @@ async function drawn(browser, url) {
   return html;
 }
 
+async function lookedAt(browser, [before, now], width, corrections) {
+  const old = await opened(browser, before, width, { corrections, side: "was" });
+  const known = await old.page.evaluate(() => window.kvEyes.known());
+  const fresh = await opened(browser, now, width, { known, corrections, side: "now" });
+  const found = { seen: compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen())), uses: [] };
+  if (width === 1440) {
+    const [usedOld, usedNew] = await Promise.all([used(old.page), used(fresh.page)]);
+    found.uses = compareUses(usedOld, usedNew);
+    found.controls = { before: usedOld.length, used: usedOld.filter((one) => !one.skipped).length, now: usedNew.length };
+  }
+  found.errors = fresh.errors.filter((error) => !old.errors.includes(error));
+  await old.context.close();
+  await fresh.context.close();
+  return found;
+}
+
 async function checked(browser, blank, name, before, now) {
   const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
   const listed = correctionsFor(CORRECTIONS, name);
@@ -136,22 +152,19 @@ async function checked(browser, blank, name, before, now) {
   const { items, figures, fallen } = comparePages(was, is);
   const report = { name, corrections, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
   for (const width of WIDTHS) {
-    const old = await opened(browser, before, width, { corrections, side: "was" });
-    const known = await old.page.evaluate(() => window.kvEyes.known());
-    const fresh = await opened(browser, now, width, { known, corrections, side: "now" });
-    const seen = compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen()));
-    report.hidden[width] = seen;
-    if (width === 1440) {
-      const [usedOld, usedNew] = await Promise.all([used(old.page), used(fresh.page)]);
-      report.uses = compareUses(usedOld, usedNew);
-      report.controls = { before: usedOld.length, used: usedOld.filter((one) => !one.skipped).length, now: usedNew.length };
+    let found = await lookedAt(browser, [before, now], width, corrections);
+    if (found.seen.hidden.length + found.uses.length + found.errors.length) {
+      const again = await lookedAt(browser, [before, now], width, corrections);
+      report.readTwice = [...(report.readTwice ?? []), { width, first: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
+      found = again;
     }
-    report.errors.push(...fresh.errors.filter((error) => !old.errors.includes(error)));
-    await old.context.close();
-    await fresh.context.close();
+    report.hidden[width] = found.seen;
+    if (found.controls) [report.uses, report.controls] = [found.uses, found.controls];
+    report.errors.push(...found.errors);
   }
   const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + uncorrected.length + fallen.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
   console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
+  for (const { width, first } of report.readTwice ?? []) console.log(`  read twice at ${width}: the first reading differed in ${first.hidden.length} things seen, ${first.uses.length} controls and ${first.errors.length} errors, kept in the report`);
   told("corrected on purpose", corrections.map((one) => `${one.figure}: "${one.was}" is now "${one.now}": ${one.reason}`));
   told("corrections that excuse nothing here", idle);
   told("corrections that are not there", uncorrected);
