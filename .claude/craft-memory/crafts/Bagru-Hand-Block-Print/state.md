@@ -56,7 +56,7 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 - `engine/cloth.js` draws the cloth by region in SVG, not on the storyboard's 96 by 96 canvas: sharper at every size, and complete without script. `fig-three-orders` is told as "the list is a straight line; the work goes round", since only one full order is a held fact.
 - Rain and warmth in `fig-mud-year` are the site's own district data for Jaipur (`/api/map/districts/102`, CHIRPS 3.0 and CHELSA 2.1), credited in `chapters/data-credits.html`. The choice of June to September is ours and the caption says so.
 - The journal puts Isarda four miles from Jaipur; Wikidata's Isarda is some 85 km off. The page says we do not know which place is meant.
-- Pictures needing leave before use: the ten workshop cloths (P01 and others) and the Penn cloth (P16).
+- The ten workshop cloths (P01 and others), the Penn cloth (P16) and four Google Arts pictures are used by permission, confirmed by the site's owner in chat on 30 December 2026: see `pictures.md`.
 - The empty frame, the stitch and the chapter contract are on this branch (merged from `craft-lane/bgr-shell`). Storyboard: 18 chapters, 80 figures. Research gaps: 76.
 
 ### Looked at, in the runner's pictures
@@ -74,9 +74,13 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52748515221 | 653f08d1 | passed | after the comparison: cloth, table, order, mud, colour, ground, water, history, people, body, kin, reading at 1440; cloth, colour, body in dark and water, people in light at 360; repairs made |
 | 52749389069 | 7f93a40a | passed | the repairs at 1440 (table, order, mud, colour, history, people); history in dark, and table, ground and mud in light at 360. Also cloth to ground, history, people, body and kin in dark at 360 |
 | 52750771258 | eb1419bd | passed | fig-sunlight recoloured, two source lists trimmed |
-| 52751420765 | 7ffcf049 | passed | fig-pressed-lifted and one note on royal houses added; market at 1440, and in dark at 360. **The page as it stands** |
+| 52751420765 | 7ffcf049 | passed | fig-pressed-lifted and one note on royal houses added; market at 1440, and in dark at 360. The page before the pictures used by permission |
+| 52756896488 | aec78565 | passed | every chapter at 1440 light, and at 360 light and dark; the picture from above was too large and stands at half width since |
+| 52761285709 | ffcc7160 | passed | every chapter at **1920 light and 1440 dark**, by a temporary branch with other widths in the runner, deleted after the look. No fault seen. **The page as it stands** |
 
 Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark. The runner now counts 24 strokes and 15 fills (20 and 13 before), since the new drawings lie on light sheets too and its check measures against the dark page. Each chapter with one was opened in dark at 360: nothing drawn was lost to sight.
+
+**The facts read against their quotes (30 December, evening).** The reading that mended the waiting facts was then turned on the page: every cited sentence was set beside its published facts by script, and those with words the facts lack were read. Three said more or less than their source and were put right: the units' waste water ("primarily treated", not "each unit"), the same in the last chapter, and what two sources name in the mud. The figures in `waiting/` follow the mended facts.
 
 ### Against the bar (30 December)
 
@@ -86,7 +90,7 @@ Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. L
 | Mahabalipuram | 652 | 94 | 61 |
 | Bidriware | 594 | 107 | 75 |
 | Bagru, before | 346 | 29 | 60 |
-| Bagru, now | 374 | 41 | 68 |
+| Bagru, now | 383 | 43 | 72 |
 
 Chapter by chapter, against the nearest chapter of each page (cited sentences / works / figures):
 
@@ -113,7 +117,7 @@ Chapter by chapter, against the nearest chapter of each page (cited sentences / 
 
 The page newly cites 38 facts and 12 works. Some of the cited sentences are one word long (the colours of fig-dye-plants, the tiles of fig-wet-steps), so the sentence count flatters the page a little. Market has a new figure as well (fig-pressed-lifted). Year, place, what-if and differ were compared and left as they are: the published facts still unused were read through, and those that touch them repeat what is told or speak of other towns. They wait for the facts in `sending-order.md`.
 
-Pictures went from 10 to 18. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the facts waiting to be sent are for (`sending-order.md`).
+Pictures went from 10 to 18, and then to 38. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the facts waiting to be sent are for (`sending-order.md`).
 
 **Facts told more than once** (54 before, 52 now by the runner's count). All were gone through. Repeats with nothing new were cut or turned into links (fig-read-back, fig-wet-steps, fig-reach, fig-hands-off, fig-three-orders, fig-dye-change, fig-same-science, fig-copper-pot). Of the 52, 22 are a fact in one home and otherwise only in the opening, the answer, what-if, the rules of the working cloth or fig-wrong-colours, which retell on purpose. The other 30 stand in two or more chapters, each for its own question (how long, how wet, how dry, by whom). New figures made some of these.
 
