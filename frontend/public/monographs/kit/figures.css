@@ -403,6 +403,13 @@ main#kv-main:has(.fig-stage.bleed) {
   fill: var(--dye-lamp-black);
 }
 
+.kv-wide #fig-unseen-dust svg[data-fit] .lab[x="104"][y="304"] {
+  paint-order: stroke;
+  stroke: var(--dye-ksc-khondalite);
+  stroke-width: calc(6px * var(--k, 1));
+  stroke-linejoin: round;
+}
+
 :where(.kv-wide #differ.kv-ch-part:has(.df-h)) {
   margin-top: var(--space-8);
 }
