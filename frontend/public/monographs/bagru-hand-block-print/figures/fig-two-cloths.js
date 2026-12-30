@@ -16,4 +16,35 @@ BP.figure('fig-two-cloths', function (fig, kit) {
     range.value = Math.round((event.clientX - edge.left) / edge.width * 100);
     put();
   });
+  var cards = Array.prototype.slice.call(fig.querySelectorAll('[data-ans]')), at = [[52, 52], [105, 63], [84, 141], [211, 160], [181, 139]];
+  function shut(card, on) { card.classList.toggle('is-shut', on); card.querySelector('.tq-b').hidden = !on; }
+  function open(n) {
+    shut(cards[n], false);
+    range.value = 0; put();
+    kit.say(cards[n].querySelector('h4').textContent + '. ' + ['It stays black.', 'Red.', 'Cream.', 'Blue, of two dips.', 'Pale blue, of one dip.'][n]);
+  }
+  cards.forEach(function (card, n) {
+    var look = document.createElement('button');
+    look.type = 'button'; look.className = 'tq-b'; look.textContent = 'What colour will this be?';
+    look.addEventListener('click', function () { open(n); });
+    card.appendChild(look);
+    var spot = document.createElement('button');
+    spot.type = 'button'; spot.className = 'tq-n'; spot.style.left = at[n][0] / 3.2 + '%'; spot.style.top = at[n][1] / 3.2 + '%';
+    spot.setAttribute('aria-label', 'Place ' + (n + 1) + ': what colour will it be?');
+    spot.addEventListener('click', function (event) { event.stopPropagation(); open(n); });
+    box.appendChild(spot);
+    shut(card, false);
+  });
+  var keys = fig.querySelector('[data-keys]');
+  keys.hidden = false;
+  var all = keys.querySelector('[data-all]');
+  all.addEventListener('click', function () {
+    var hide = all.getAttribute('aria-pressed') !== 'true';
+    all.setAttribute('aria-pressed', String(hide));
+    all.textContent = hide ? 'Show all' : 'Hide the answers and guess';
+    cards.forEach(function (card) { shut(card, hide); });
+    range.value = hide ? 100 : 50;
+    put();
+    kit.say(hide ? 'The answers are hidden.' : 'All five are shown.');
+  });
 });

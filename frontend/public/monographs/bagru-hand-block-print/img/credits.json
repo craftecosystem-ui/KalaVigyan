@@ -566,6 +566,64 @@
       "author": "ETOPO1, NOAA National Centers for Environmental Information",
       "source": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
       "changes": "cut to the map"
+    },
+    "lotus-corner": {
+      "files": [
+        "lotus-corner-960.jpg",
+        "lotus-corner-1529.jpg"
+      ],
+      "shows": "The lower part of the lotus cloth, where thin blue lines run through the cream",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-lotus-rows.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "lotus-edge": {
+      "files": [
+        "lotus-edge-560.jpg"
+      ],
+      "shows": "The blunt edge of one mud-printed shape on the lotus cloth",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-lotus-rows.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped and enlarged",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "leaf-edge": {
+      "files": [
+        "leaf-edge-560.jpg"
+      ],
+      "shows": "The thin black outlines of the printed leaves, close",
+      "author": "cloth by Giriraj Prasad Chhipa, Jaipur; photographer not recorded",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/bagru-leaf-canopy.jpg",
+      "via": "the team's walkthrough repository",
+      "retrieved": "2026-12-30",
+      "changes": "cropped and enlarged",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "penn-last": {
+      "files": [
+        "penn-last-960.jpg",
+        "penn-last-1600.jpg"
+      ],
+      "shows": "The same cotton once more, its small red flowers across the whole width",
+      "author": "Penn Museum, object 88-16-37",
+      "licence": "used with permission",
+      "licenceUrl": null,
+      "source": "https://collections.penn.museum/collections/object/304133",
+      "via": null,
+      "retrieved": "2026-12-30",
+      "changes": "cropped",
+      "permission": "confirmed by the site's owner in chat, 30 December 2026"
     }
   }
 }
