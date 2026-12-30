@@ -19,7 +19,7 @@ BP.figure('fig-mud-year', function (fig, kit) {
     one('sun').style.opacity = 1 - wet * 0.92;
     cloths.forEach(function (cloth, i) { var on = Math.max(0, Math.min(1, out - (i * 5) % 12)); cloth.style.opacity = on; cloth.style.transform = 'translate(' + ((1 - on) * -90).toFixed(1) + 'px,' + ((1 - on) * -10).toFixed(1) + 'px)'; });
     folds.forEach(function (fold, i) { fold.style.opacity = Math.max(0, Math.min(1, 12 - out - i)); });
-    drops.forEach(function (drop, i) { drop.style.opacity = i < mm / 3.4 ? 0.8 : 0; });
+    drops.forEach(function (drop, i) { drop.style.opacity = i < (mm - 25) / 3 ? 0.8 : 0; });
     one('block').style.transform = 'translateY(' + (-idle * 74).toFixed(1) + 'px)';
     one('prints').style.opacity = 1 - idle;
     range.value = where;
