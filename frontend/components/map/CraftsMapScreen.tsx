@@ -87,7 +87,7 @@ export function CraftsMapScreen({ initial = null }: { initial?: CraftCatalogue |
       ) : (
         <MapStatesFigure ranking={ranking} caption={outline} />
       )}
-      {districtLgd !== null ? <DistrictPanel district={district} onClose={() => pick.onPick(null)} /> : null}
+      {districtLgd !== null ? <DistrictPanel district={district} catalogue={ranking.catalogue} onClose={() => pick.onPick(null)} /> : null}
       {!picked && ranking.lists ? <StateCraftsList lists={ranking.lists} /> : null}
     </article>
   );

@@ -9,18 +9,22 @@ import { CategoryHub } from "@/components/crafts/CategoryHub";
 import { CollectionShelf } from "@/components/crafts/CollectionShelf";
 import { wholeWordMarks } from "@/components/crafts/ConceptMatches";
 import { shelfAnchor } from "@/components/crafts/HubHeader";
-import { heroCredit } from "@/components/crafts/PhotoCard";
-import { ledFamilyShelves, ledSubFamilyShelves } from "@/components/crafts/shelfLead";
-import { familyShelves, findFamily, indexSubLine, isCatchAllKind, plateMaterial, shelfSubLine, subFamilyShelves } from "@/lib/atlasCollection";
+import { ledSubFamilyShelves } from "@/components/crafts/shelfLead";
+import { classPlates, classShelves, familyCrafts, familyShelf, findFamily, indexSubLine, isCatchAllKind, plateMaterial, shelfSubLine, sortedFamilies, subFamilyShelves, type AtlasShelf } from "@/lib/atlasCollection";
 import { allPlacesLabel, atlasDek, conceptNeighbours, monographCount, numberWord, searchHref, stateCounts, tryQueries } from "@/lib/atlasIndex";
 import { namesByState, offersNamesWall, shownName, type NamedCraft } from "@/lib/atlasNames";
 import { conceptDek, conceptRows, markTerms, searchStatus } from "@/lib/atlasSearch";
+import { heroCredit } from "@/lib/cardPicture";
 import { parseCraftCatalogue, type CraftCatalogue } from "@/lib/craftCatalogueContract";
 
 const SHARED = join(__dirname, "..", "..", "shared");
 
 function catalogue(): CraftCatalogue {
   return parseCraftCatalogue(JSON.parse(readFileSync(join(SHARED, "craft.catalogue.golden.json"), "utf8")));
+}
+
+function familyShelves(body: CraftCatalogue): AtlasShelf[] {
+  return sortedFamilies(body).map((family, at) => familyShelf(family, familyCrafts(body, family), at));
 }
 
 test("each family shelf leads with its photographed monograph, then monographs, GI crafts and the rest, and never a catch-all row", () => {
@@ -37,6 +41,49 @@ test("each family shelf leads with its photographed monograph, then monographs, 
   expect(metal.leadEnd).toBe(true);
   const all = [textiles, metal].flatMap((shelf) => [shelf.lead, ...shelf.plates]);
   expect(all.some((plate) => plate?.craft.slug === "Other-Hand-Block-Print")).toBe(false);
+});
+
+function withHandmade<T>(listed: string, read: () => T): T {
+  const before = process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS;
+  process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS = listed;
+  try {
+    return read();
+  } finally {
+    if (before === undefined) delete process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS;
+    else process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS = before;
+  }
+}
+
+test("each class holds its own crafts across the families, in one order, and no family without one", () => {
+  const body = catalogue();
+  const slugs = (listed: string, one: "handmade" | "compiled" | "open") => withHandmade(listed, () => classPlates(body, one).map((plate) => plate.craft.slug));
+  expect(slugs("", "handmade")).toEqual([]);
+  expect(slugs("kutch-ajrakh,sanganeri-hand-block-printing,metal-embosing", "handmade")).toEqual(["Kutch-Ajrakh", "Metal-Embosing", "Sanganeri-Hand-Block-Printing"]);
+  expect(slugs("kutch-ajrakh", "compiled")).toEqual(["Bastar-Dhokra"]);
+  const open = withHandmade("sanganeri-hand-block-printing", () => classShelves(body, "open"));
+  expect(open.map((shelf) => [shelf.name, shelf.count])).toEqual([
+    ["Textiles", 2],
+    ["Metal", 2]
+  ]);
+  expect(open[1].subFamilies.map((sub) => sub.count)).toEqual([1, 1]);
+  expect(withHandmade("kutch-ajrakh", () => classShelves(body, "compiled")).map((shelf) => shelf.name)).toEqual(["Metal"]);
+});
+
+test("a family's shelf of one class holds every craft of it, the rest behind Show all", () => {
+  const body = catalogue();
+  const [textiles] = sortedFamilies(body);
+  const [base] = familyCrafts(body, textiles);
+  const many = Array.from({ length: 9 }, (_, at) => ({ ...base, id: `c${at}`, slug: `c${at}`, displayName: `C${at}`, hero: null }));
+  const shelf = familyShelf(textiles, many, 0);
+  expect([shelf.lead ? 1 : 0, shelf.plates.length, shelf.more.length]).toEqual([1, 4, 4]);
+  expect(shelf.count).toBe(9);
+});
+
+test("a handmade page without a photograph keeps the lead of its shelf from a photographed craft below it", () => {
+  const body = catalogue();
+  const [textiles] = withHandmade("sanganeri-hand-block-printing", () => familyShelves(body));
+  expect(textiles.lead?.craft.slug).toBe("Sanganeri-Hand-Block-Printing");
+  expect(textiles.plates[0]?.craft.slug).toBe("Kutch-Ajrakh");
 });
 
 test("a plate's kicker names its sub-family, except a catch-all one, and its tags say monograph and GI", () => {
@@ -78,7 +125,7 @@ test("a category hub shelves each sub-family and keeps the rest behind Show all"
   expect(shelves[0].lead?.craft.slug).toBe("Kutch-Ajrakh");
   expect(shelves[0].plates.map((plate) => plate.craft.slug)).toEqual(["Bagru-Hand-Block-Print", "Sanganeri-Hand-Block-Printing"]);
   expect(shelves[0].more).toEqual([]);
-  expect(shelves[1].lead).toBeNull();
+  expect(shelves[1].lead?.craft.slug).toBe("Phulkari");
   expect(findFamily(body, "Nowhere")).toBeNull();
 });
 
@@ -99,7 +146,7 @@ test("a family hub indexes its sub-families beside its plate, each row a link to
 test("a shelf with no photographed craft leads with its first plate, so the lead and four plates fill a six-column row", () => {
   const body = catalogue();
   const [base] = familyShelves(body);
-  const plate = (slug: string) => ({ ...base.plates[0], craft: { ...base.plates[0].craft, slug, id: slug } });
+  const plate = (slug: string) => ({ ...base.plates[0], picture: null, craft: { ...base.plates[0].craft, slug, id: slug } });
   const shelf = { ...base, lead: null, plates: ["a", "b", "c", "d"].map(plate), more: ["e", "f"].map(plate) };
   const [filled] = ledSubFamilyShelves([shelf]);
   expect(filled.lead?.craft.slug).toBe("a");
@@ -111,7 +158,6 @@ test("a shelf with no photographed craft leads with its first plate, so the lead
   const [, embroidery] = ledSubFamilyShelves(subFamilyShelves(body, textiles));
   expect(embroidery.lead?.craft.slug).toBe("Phulkari");
   expect(embroidery.plates).toEqual([]);
-  expect(ledFamilyShelves(body).every((family) => family.lead !== null)).toBe(true);
   const html = renderToStaticMarkup(createElement(CollectionShelf, { shelf: filled, all: { expand: filled.more } }));
   expect(html.match(/data-lead="true"/g)).toHaveLength(1);
   expect(html.match(/data-testid="collection-plate"/g)).toHaveLength(5);
@@ -120,8 +166,8 @@ test("a shelf with no photographed craft leads with its first plate, so the lead
 test("a hub's shelf of seven monographs fills its rows from the start, as an atlas shelf does", () => {
   const body = catalogue();
   const [textiles] = familyShelves(body);
-  const plates = Array.from({ length: 6 }, (_, at) => ({ ...textiles.plates[0], href: `/crafts/m${at}`, craft: { ...textiles.plates[0].craft, id: `m${at}`, slug: `m${at}`, hero: null } }));
-  const lead = textiles.lead ? { ...textiles.lead, craft: { ...textiles.lead.craft, hero: null } } : null;
+  const plates = Array.from({ length: 6 }, (_, at) => ({ ...textiles.plates[0], picture: null, href: `/crafts/m${at}`, craft: { ...textiles.plates[0].craft, id: `m${at}`, slug: `m${at}`, hero: null } }));
+  const lead = textiles.lead ? { ...textiles.lead, picture: null, craft: { ...textiles.lead.craft, hero: null } } : null;
   const seven = { ...textiles, id: "hub-monographs", name: "Monographs", count: 7, lead, plates, more: [], big: true };
   const grid = (html: string) => /<div id="[^"]+" class="([^"]+)"/.exec(html)?.[1] ?? "";
   const hub = renderToStaticMarkup(createElement(CollectionShelf, { shelf: seven, level: 2 }));
@@ -205,7 +251,7 @@ test("only a reviewed, sourced name in a known script reaches the names wall, gr
   expect(shownName({ ...base, script: "Latn" })).toBeNull();
   expect(shownName({ ...base, sourceId: " " })).toBeNull();
   const named = (slug: string, state: string): NamedCraft => ({ slug, englishName: slug, state, nativeName: { text: "x", lang: "ta", script: "Taml", sourceId: "s", sourceKind: "dossier", reviewed: true } });
-  const groups = namesByState([named("B", "Kerala"), named("Z", "Tamil Nadu"), named("A", "Tamil Nadu")]);
+  const groups = namesByState([named("B", "Kerala"), named("A", "Tamil Nadu"), named("Z", "Tamil Nadu")]);
   expect(groups.map((group) => [group.state, group.crafts.map((craft) => craft.slug)])).toEqual([
     ["Tamil Nadu", ["A", "Z"]],
     ["Kerala", ["B"]]
@@ -219,8 +265,10 @@ test("a shelf links its family hub, shows its plates and credits a Commons photo
   const html = renderToStaticMarkup(createElement(CollectionShelf, { shelf: textiles, all: { href: "/categories/Textiles-Based-Craft-Category" } }));
   expect(html).toContain('href="/categories/Textiles-Based-Craft-Category"');
   expect(html).toContain("All 4");
-  expect(html.match(/data-testid="collection-plate"/g)).toHaveLength(3);
-  expect(html.match(/data-testid="photo-card"/g)).toHaveLength(1);
+  const pictured = [textiles.lead, ...textiles.plates].filter((plate) => plate?.picture).length;
+  expect(pictured).toBeGreaterThan(1);
+  expect(html.match(/data-testid="photo-card"/g)).toHaveLength(pictured);
+  expect(html.match(/data-testid="collection-plate"/g)).toHaveLength(4 - pictured);
   expect(html).not.toContain("Other hand block printing");
   const hero = textiles.lead?.craft.hero;
   if (!hero) throw new Error("Kutch Ajrakh has a photograph in the golden catalogue");

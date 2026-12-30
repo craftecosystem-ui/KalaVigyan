@@ -1,6 +1,7 @@
-import { isMonograph, readerCrafts } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/atlasCollection";
 import { shownName, type NamedCraft } from "@/lib/atlasNames";
 import type { CatalogueCraft, CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { craftOrder, isMonograph } from "@/lib/craftOrder";
 import { serverCraftPage } from "@/lib/server/readingPages";
 
 async function namedCraft(craft: CatalogueCraft): Promise<NamedCraft | null> {
@@ -13,7 +14,7 @@ async function namedCraft(craft: CatalogueCraft): Promise<NamedCraft | null> {
 
 export async function serverAtlasNames(catalogue: CraftCatalogue | null): Promise<NamedCraft[]> {
   if (!catalogue) return [];
-  const curated = readerCrafts(catalogue).filter(isMonograph);
+  const curated = readerCrafts(catalogue).filter(isMonograph).sort(craftOrder);
   const found = await Promise.all(curated.map((craft) => namedCraft(craft).catch(() => null)));
   return found.filter((named): named is NamedCraft => named !== null);
 }

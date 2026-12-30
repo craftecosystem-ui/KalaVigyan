@@ -2,18 +2,12 @@
 
 import { useId, useState } from "react";
 
-import { CollectionPlate } from "@/components/crafts/CollectionPlate";
-import { PhotoCard } from "@/components/crafts/PhotoCard";
+import { CraftWall } from "@/components/crafts/CraftWall";
 import { DOCUMENTS_SHOWN } from "@/components/landing/landingCollection";
 import { TextLink } from "@/components/ui/TextLink";
 import type { AtlasPlate } from "@/lib/atlasCollection";
 
 export const DOCUMENTS_HEADING = "Monographs, read in full";
-
-function DocumentCard({ plate }: { plate: AtlasPlate }) {
-  if (plate.craft.hero) return <PhotoCard plate={plate} hero={plate.craft.hero} big={false} className="h-full" />;
-  return <CollectionPlate plate={plate} className="h-full" />;
-}
 
 export function DocumentWall({ documents }: { documents: readonly AtlasPlate[] }) {
   const [open, setOpen] = useState(false);
@@ -33,13 +27,7 @@ export function DocumentWall({ documents }: { documents: readonly AtlasPlate[] }
           </TextLink>
         ) : null}
       </div>
-      <ul id={gridId} className="grid grid-cols-2 gap-3 md:gap-3.5 lg:grid-cols-4 lg:gap-4">
-        {shown.map((plate) => (
-          <li key={plate.craft.id} className="min-w-0">
-            <DocumentCard plate={plate} />
-          </li>
-        ))}
-      </ul>
+      <CraftWall id={gridId} plates={shown} />
     </div>
   );
 }

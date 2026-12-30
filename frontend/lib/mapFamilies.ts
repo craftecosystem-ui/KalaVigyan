@@ -1,5 +1,5 @@
-import { isMonograph } from "@/lib/atlasCollection";
-import type { CraftCatalogue, FamilyPalette } from "@/lib/craftCatalogueContract";
+import type { CatalogueCraft, CraftCatalogue, FamilyPalette } from "@/lib/craftCatalogueContract";
+import { inCraftOrder, isMonograph } from "@/lib/craftOrder";
 import type { CraftMapPoint } from "@/lib/types";
 
 export const COLOURED_FAMILIES = 3;
@@ -50,13 +50,16 @@ export function placeHref(point: CraftMapPoint): string {
   return point.crafts.length === 1 ? `/crafts/${encodeURIComponent(point.crafts[0].slug)}` : `/crafts?q=${encodeURIComponent(point.name)}`;
 }
 
-function monographSlugs(catalogue: CraftCatalogue | null): Set<string> {
-  return new Set((catalogue?.crafts ?? []).filter(isMonograph).map((craft) => craft.slug));
+function placeCrafts(point: CraftMapPoint, bySlug: ReadonlyMap<string, CatalogueCraft>): PlaceCraft[] {
+  return inCraftOrder(point.crafts, (craft) => craft.slug, bySlug).map(({ slug, name }) => {
+    const held = bySlug.get(slug);
+    return { slug, name, monograph: held !== undefined && isMonograph(held) };
+  });
 }
 
 export function placeMarkers(points: readonly CraftMapPoint[], catalogue: CraftCatalogue | null): PlaceMarker[] {
   const bySlug = catalogue ? familyOfSlug(catalogue) : new Map<string, MapFamily>();
-  const documented = monographSlugs(catalogue);
+  const held = new Map((catalogue?.crafts ?? []).map((craft) => [craft.slug, craft]));
   const located = points.filter((point) => !point.key.startsWith("state-"));
   const tally = new Map<string, number>();
   for (const point of located) {
@@ -74,7 +77,7 @@ export function placeMarkers(points: readonly CraftMapPoint[], catalogue: CraftC
       total: point.total,
       family: family && coloured.has(family.id) ? family : null,
       href: placeHref(point),
-      crafts: point.crafts.map((craft) => ({ slug: craft.slug, name: craft.name, monograph: documented.has(craft.slug) }))
+      crafts: placeCrafts(point, held)
     };
   });
 }

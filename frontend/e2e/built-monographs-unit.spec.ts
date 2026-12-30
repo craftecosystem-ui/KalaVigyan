@@ -11,14 +11,15 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { dynamicParams, generateStaticParams, GET } from "@/app/monographs/[name]/route";
 import { CraftWaysList } from "@/components/explore/CraftWays";
 import { SiteLink } from "@/components/ui/SiteLink";
-import { atlasPlate, hasCuratedCoverage, isMonograph } from "@/lib/atlasCollection";
+import { atlasPlate } from "@/lib/atlasCollection";
 import { hasBuiltMonograph, opensAsDocument } from "@/lib/builtMonographs";
 import { parseCraftCatalogue, type CatalogueCraft, type CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { craftOrder, craftRank, hasCuratedCoverage, isMonograph } from "@/lib/craftOrder";
 import { craftWays, type CraftWay } from "@/lib/craftWays";
 import { EXPLORE_DOORS } from "@/lib/exploreDoors";
 import { BUILT_FOOTER, builtPageWithWays, waysSection } from "@/lib/server/builtPageWays";
 
-import nextConfig, { APPROVED_MONOGRAPHS, BUILT_PAGE_FILE, builtMonographRewrite, builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
+import nextConfig, { APPROVED_MONOGRAPHS, BUILT_PAGE_FILE, builtMonographRewrite, builtMonographs, handmadeMonographs, MONOGRAPHS_FOLDER } from "../next.config";
 
 const SANGANERI = "Sanganeri-Hand-Block-Printing";
 const FOLDER = "sanganeri-hand-block-printing";
@@ -59,21 +60,26 @@ function linkType(href: string): unknown {
   return SiteLink({ href, children: "Read" }).type;
 }
 
-function withBuilt<T>(listed: string, read: () => T): T {
-  const before = process.env.NEXT_PUBLIC_BUILT_MONOGRAPHS;
-  process.env.NEXT_PUBLIC_BUILT_MONOGRAPHS = listed;
+function withEnv<T>(name: string, listed: string, read: () => T): T {
+  const before = process.env[name];
+  process.env[name] = listed;
   try {
     return read();
   } finally {
-    if (before === undefined) delete process.env.NEXT_PUBLIC_BUILT_MONOGRAPHS;
-    else process.env.NEXT_PUBLIC_BUILT_MONOGRAPHS = before;
+    if (before === undefined) delete process.env[name];
+    else process.env[name] = before;
   }
+}
+
+function withBuilt<T>(listed: string, read: () => T): T {
+  return withEnv("NEXT_PUBLIC_BUILT_MONOGRAPHS", listed, () => withEnv("NEXT_PUBLIC_HANDMADE_MONOGRAPHS", listed, read));
 }
 
 test("a craft whose page is built in its own folder is listed, and no other folder is", () => {
   const root = publicTree();
   try {
     expect(builtMonographs(root)).toEqual([FOLDER]);
+    expect(handmadeMonographs(root)).toEqual(["kutch-ajrakh", FOLDER]);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
@@ -98,6 +104,8 @@ test("the configuration serves exactly the built folders the repository holds an
   expect(rewrites.afterFiles).toEqual([]);
   expect(rewrites.fallback).toEqual([]);
   expect(nextConfig.env?.NEXT_PUBLIC_BUILT_MONOGRAPHS).toBe(builtMonographs().join(","));
+  expect(nextConfig.env?.NEXT_PUBLIC_HANDMADE_MONOGRAPHS).toBe(handmadeMonographs().join(","));
+  expect(handmadeMonographs()).toEqual([...builtMonographs(), "kutch-ajrakh"].sort());
 });
 
 test("a built page's craft address stays open to search while its file's own address is kept out of it", async () => {
@@ -120,6 +128,16 @@ test("a craft with a built page wears the Monograph badge, and a craft with neit
   expect(hasBuiltMonograph(plain.slug, folder)).toBe(true);
   expect(hasBuiltMonograph(plain.slug, `${folder}-revival`)).toBe(false);
   expect(hasBuiltMonograph("Kutch-Ajrakh", "")).toBe(false);
+});
+
+test("handmade pages come first, then populated crafts, then the rest with GI crafts ahead, each by name", () => {
+  const [base] = catalogue().crafts;
+  const craft = (slug: string, coverage: "FULL" | null, giStatus: "GI" | "NON_GI"): CatalogueCraft => ({ ...base, id: slug, slug, displayName: slug, giStatus, depth: { ...base.depth, coverage } });
+  const crafts = [craft("Akin", null, "NON_GI"), craft("Zari", null, "GI"), craft("Beads", "FULL", "NON_GI"), craft("Yarn", null, "NON_GI"), craft("Clay", "FULL", "GI"), craft("Drum", null, "GI")];
+  withBuilt("yarn,clay", () => {
+    expect([...crafts].sort(craftOrder).map((one) => one.slug)).toEqual(["Clay", "Yarn", "Beads", "Drum", "Zari", "Akin"]);
+    expect(crafts.map(craftRank)).toEqual([2, 2, 1, 0, 0, 2]);
+  });
 });
 
 test("the landing's field counts read only crafts with curated coverage, never a built page alone", () => {

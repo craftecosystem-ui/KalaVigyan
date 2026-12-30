@@ -30,9 +30,9 @@ function PlateStrip({ plate }: { plate: AtlasPlate }) {
   );
 }
 
-export function CollectionPlate({ plate, nativeName = null, lead = false, wideStep, className }: { plate: AtlasPlate; nativeName?: NativeName | null; lead?: boolean; wideStep?: 1 | 2; className?: string }) {
+export function CollectionPlate({ plate, nativeName = null, lead = false, className }: { plate: AtlasPlate; nativeName?: NativeName | null; lead?: boolean; className?: string }) {
   return (
-    <SiteLink href={plate.href} className={cn("group block min-w-0 rounded-plate", className)} data-testid="collection-plate" data-lead={lead || undefined} data-wide-step={wideStep}>
+    <SiteLink href={plate.href} className={cn("group block min-w-0 rounded-plate", className)} data-testid="collection-plate" data-lead={lead || undefined}>
       <TypographicPlate
         material={plate.material}
         englishName={plate.craft.displayName}
