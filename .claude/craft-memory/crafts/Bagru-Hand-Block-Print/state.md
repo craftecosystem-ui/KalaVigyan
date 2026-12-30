@@ -1,6 +1,6 @@
 # Bagru Hand Block Print (Bagru, Rajasthan): state
 
-**Phase:** RESEARCH (lane B still out; nothing sent or published), and BUILD: every chapter stands on published facts and deepens as more publish. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
+**Phase:** RESEARCH (lane B drafted on its branch, not merged; nothing sent or published), and BUILD: every chapter stands on published facts and deepens as more publish. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
 
 ## Blocked on a signed-in connection
 
@@ -13,7 +13,7 @@ New facts enter only through KalaVigyan's own server (`propose_facts`). The lapt
 | | Drafted | Sent | Published |
 |---|---|---|---|
 | Lane A, closed as drafted | 93 from 23 works (`proposals-a.json`, log in `research-a.md`; the target was 140 from 42, and the log says what was searched and not found) | 0 | 0 |
-| Lane B | 0 | 0 | 0 |
+| Lane B | pushed on `craft-lane/bgr-research-b` (seen at 9c009da2), not merged here: it waits for the lead's word | 0 | 0 |
 | Lane C, drafted and read a second time | 176 ready from 32 addresses (`proposals-c.json`, log in `notes-c.md`; 19 statements put right in the second reading); 7 more set apart in `held-back-c.json`, not to be sent | 0 | 0 |
 
 Lane A stays with the laptop's first helper, with the shell and this file. Lanes B and C went to two other helpers on 30 December, on the branches `craft-lane/bgr-research-b` and `craft-lane/bgr-research-c`; they are merged here when the lead says so. C was merged on 30 December.
@@ -68,10 +68,12 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52739995461 | f117ebb5 | passed | table, mud repaired, colour; repairs made |
 | 52740969610 | 98620480 | passed | place, water, year, history, people, market, what-if; repairs made |
 | 52742137505 | 1d1c5d73 | passed | cloth, ground, body, kin, reading, differ, and water and people after repairs; repairs made |
+| 52742888414 | 82b05cab | passed | table, colour, ground, what-if, reading, market (first part) and differ after repairs |
+| 52743510132 | 99c3c65c | passed | at 360: kin, ground, reading and differ in light; answer, order, mud, place, market, table in dark. **This is the page as it stands** |
 
-Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. The runner's pictures at 360 stop at 6,000 pixels, so the foot of the longest chapters has been seen at 1440 only. Advisory notes still open, all looked at: blank columns beside `fig-vat` and `fig-working-cloth`; strokes and fills of the drawn cloth that are dark by nature, inside light rims.
+Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes still open, all looked at: blank columns beside `fig-vat` and `fig-working-cloth`; strokes and fills of the drawn cloth that are dark by nature, inside light rims.
 
-**Statements against speakers.** A script compared every sentence that names a speaker with the source it cites; two sentences gave Raj and Choudhuri's words to the Registry's journal, and one Kaur's. All three were put right.
+**Statements against speakers.** A script compared every sentence that names a speaker with the source it cites; two places gave Raj and Choudhuri's words to the Registry's journal, and one Kaur's. All three were put right.
 
 ## Why this craft
 
