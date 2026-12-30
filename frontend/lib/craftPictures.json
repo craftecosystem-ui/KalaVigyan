@@ -508,6 +508,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Bareilly-Zari-Zardoji": {
+    "file": "bareilly-zari-zardoji.jpg",
+    "width": 960,
+    "height": 713,
+    "alt": "A hand works gold metal thread into pink cloth with a hooked needle in zardozi embroidery",
+    "note": "Zardozi from India. The source does not say that it was made at Bareilly.",
+    "author": "Notakeyboard567",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Zardozi.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Basohli-Painting": {
     "file": "basohli-painting.jpg",
     "width": 960,
@@ -535,6 +549,20 @@
     "site": "Wikimedia Commons",
     "changes": "cropped and resized",
     "focus": "50% 25%"
+  },
+  "Bell-Metal-Ware-Of-Datia-And-Tikamgarh": {
+    "file": "bell-metal-ware-of-datia-and-tikamgarh.jpg",
+    "width": 960,
+    "height": 1279,
+    "alt": "Bull and other animal figures modelled in dark wax threads for bharai kaam metal casting at Tigariya in Betul",
+    "note": "Bharai kaam, a casting craft of Betul in the same state, not of Datia or Tikamgarh.",
+    "author": "Shoot stufz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Wax_Structure_for_Bharai_Kaam_Metal_Casting_in_Tigariya,_Betul,_Madhya_Pradesh_03.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 60%"
   },
   "Bengal-Dokra": {
     "file": "bengal-dokra.jpg",
@@ -3054,6 +3082,20 @@
     "changes": "resized",
     "focus": "50% 0%"
   },
+  "Rajouri-Chikri-Wood-Craft": {
+    "file": "rajouri-chikri-wood-craft.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A wooden comb with a handle and rows of small carved rings",
+    "note": "A Punjabi wooden comb, not the chikri work of Rajouri.",
+    "author": "Khalid Mahmood",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Punjabi_Wooden_Comb.5.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Rath-Craft": {
     "file": "rath-craft.jpg",
     "width": 960,
@@ -3979,6 +4021,20 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Wrought_iron_craft_from_Barga-Dindori_by_Agariya_tribe_of_Madhya_Pradesh._IMG_8565_02.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Yakshagana-Puppetry": {
+    "file": "yakshagana-puppetry.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "String puppets in bright costumes with crowns hang in a row in the folk museum Janapada Loka in Karnataka",
+    "note": "String puppets in a folk museum of Karnataka. The source does not say that they are Yakshagana puppets.",
+    "author": "Gopal Venkatesan",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Puupets_used_in_puppet_shows.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null

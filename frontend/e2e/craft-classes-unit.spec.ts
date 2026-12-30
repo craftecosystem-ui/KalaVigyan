@@ -50,6 +50,8 @@ const UNPROVEN = [
   "Bakhira-Brassware",
   "Banaras-Mukhote",
   "Bareilly-Cane-Bamboo-Craft",
+  "Bareilly-Zari-Zardoji",
+  "Bell-Metal-Ware-Of-Datia-And-Tikamgarh",
   "Bhootakola-Craft",
   "Bodo-Gongona",
   "Bodo-Jotha",
@@ -65,11 +67,13 @@ const UNPROVEN = [
   "Narsapur-Crochet-Lace-Products",
   "Nettle-Fibre",
   "Pilibhit-Bansuri",
+  "Rajouri-Chikri-Wood-Craft",
   "Sambhal-Horn-Craft",
   "Sanjhi-Art",
   "Sea-Shell-Craft",
   "Split-Ply-Braiding",
-  "Temple-Jewellery-Of-Nagercoil"
+  "Temple-Jewellery-Of-Nagercoil",
+  "Yakshagana-Puppetry"
 ];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
 
@@ -215,7 +219,7 @@ test("a shelf's large first card never holds a picture that carries a doubt: the
   const open = crafts().find((craft) => craft.slug === "Phulkari")!;
   const named = (slug: string): CatalogueCraft => ({ ...open, id: slug, slug, hero: null });
   const doubtful = named("Ahmedabad-Sodagari-Block-Print");
-  const plain = named("Bareilly-Zari-Zardoji");
+  const plain = named("Malerkotla-Zari-Works");
   const shelf = familyShelf(family, [doubtful, plain, named("Banaras-Zardozi")], 0);
   expect(shelf.lead?.craft.slug).toBe("Banaras-Zardozi");
   expect(shelf.plates.map((plate) => plate.craft.slug)).toEqual([doubtful.slug, plain.slug]);
