@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
@@ -8,7 +8,7 @@ import { placedComponents } from "../lib/monographRenderLayout";
 import { shellSlots, shellTree } from "../lib/monographShellTree";
 
 import { AJRAKH_DIR, canonical, type Token } from "./monographMarkup";
-import { caselessTokens, drawnMain, firstDifference, goldenDocument, nativeComponents, servedMain } from "./monographNative";
+import { caselessTokens, drawnMain, drawnWhole, firstDifference, goldenDocument, nativeComponents, servedMain } from "./monographNative";
 
 const WINDOW = 12;
 
@@ -49,4 +49,13 @@ test("a native view's placed components are native too, and the shell keeps a sl
 test("the Ajrakh shell, with its native views drawn in place, is the approved page's main element", () => {
   const { approved, rendered } = bothMains();
   expectSameLines(canonical(rendered), canonical(approved));
+});
+
+test("the four drawings stand once each on Kutch Ajrakh, beside everything the approved page holds", () => {
+  const html = drawnWhole();
+  expect([...html.matchAll(/data-drawing="([^"]+)"/g)].map((found) => found[1]).sort()).toEqual(["cloth", "river", "star", "vat"]);
+  for (const file of html.matchAll(/\/monographs\/kutch-ajrakh\/drawings\/[\w.-]+/g)) expect(existsSync(join(process.cwd(), "public", file[0])), file[0]).toBe(true);
+  const stages = html.slice(html.indexOf('class="aj-stages"'));
+  expect(stages.slice(0, stages.indexOf("</ol>")).match(/<li/g)).toHaveLength(11);
+  expect(html).toContain("https://commons.wikimedia.org/wiki/File:Ajrak_Craft.jpeg");
 });

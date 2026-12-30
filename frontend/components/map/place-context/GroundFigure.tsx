@@ -81,7 +81,7 @@ function Places({ ground, notes }: { ground: CraftGround; notes?: NotesFor }) {
           <span className="font-reading text-body-sm text-ink-1">{listText(ground.soilMaterials)}</span>
         </p>
       ) : null}
-      <div id={listId} className="grid gap-8">
+      <div id={listId} className="kv-ground-places grid gap-8">
         {shown.map((place, at) => (
           <PlaceCard key={place.key} ground={ground} place={place} number={many ? at + 1 : null} notes={at === 0 ? notes : undefined} />
         ))}
@@ -105,13 +105,13 @@ export function GroundFigure({ ground, notes = [], renderUnit }: GroundFigurePro
   const beyond = ground.beyond ?? NO_PINS;
   const rivers = useGroundRivers(ground.rivers, ground.frame);
   return (
-    <figure className="kv-figure" data-testid="why-here" data-places={ground.places.length}>
+    <figure className="kv-figure kv-ground" data-testid="why-here" data-places={ground.places.length}>
       <figcaption className="grid gap-1.5">
         <p className="kv-fig-no">{MAP_KICKER}</p>
         <p className="max-w-measure font-reading text-h3 text-ink-1">{title}</p>
         <p className="max-w-measure font-ui text-ui font-normal text-ink-2">{dek}</p>
       </figcaption>
-      <div className="mt-5 grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
+      <div className="kv-ground-body mt-5 grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
         <div className="grid min-w-0 gap-4">
           <GroundMap frame={ground.frame} pins={mapPins(ground.places)} deposits={ground.deposits} radiusKm={ground.radiusKm} title={title} description={dek} marks={{ abroad, rivers }} />
           <GroundLegend frame={ground.frame} deposits={ground.deposits} classes={ground.classes} radiusKm={ground.radiusKm} placed={PLACED_LABEL} named={{ abroad: abroad.length > 0, rivers: rivers.length > 0 }} />

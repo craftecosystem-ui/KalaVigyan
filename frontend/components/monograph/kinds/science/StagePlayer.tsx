@@ -5,6 +5,8 @@ import type { ComponentViewProps } from "@/lib/componentViewContract";
 import { stagePlayerShape, type StagePlayerSpec } from "@/lib/componentSpecsSciencePlayers";
 import { parseShape } from "@/lib/shape";
 
+import { STAR_LABEL, StarDrawing } from "@/components/monograph/kinds/drawings/AjrakhDrawings";
+
 import { Drawing } from "./parts/Drawing";
 import { PlayStagesIcon } from "./parts/icons";
 import { FigureHeadLines, type RenderUnit } from "./parts/Text";
@@ -49,6 +51,7 @@ export function StagePlayer({ component, spec, renderUnit }: ComponentViewProps)
   return (
     <figure className="fig lc-fig" aria-labelledby={player.head.titleId ?? undefined}>
       <FigureHeadLines head={player.head} renderUnit={renderUnit} />
+      {component.label === STAR_LABEL ? <StarDrawing stages={player.stages} /> : null}
       <div className="lc" data-comp="cloth" id={`${player.key}-lc`} data-rest={player.stages.length} data-stages={stagesForScript(player)}>
         <div className="lc-stagebox">
           <div className="lc-big" data-big="">

@@ -1,0 +1,48 @@
+name: Wide empty area
+
+on:
+  push:
+    branches: [monograph-looks, "looks/**"]
+    paths: ["tools/wide_pictures/**", "frontend/public/monographs/**", "frontend/app/**.css", ".github/workflows/wide-empty.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    name: Empty area of the handmade pages
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: frontend/package.json
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install
+        working-directory: frontend
+        run: npm ci --ignore-scripts && npx playwright install --with-deps chromium
+
+      - name: Measure
+        working-directory: frontend
+        env:
+          OUT: ${{ github.workspace }}/empty-run
+          BEFORE: ${{ runner.temp }}/before.css
+        run: |
+          for sheet in app/wide-tokens.css app/monographs/wide/built.css; do git show "9c0d16871848455eb3f5227770693a22bb180d70:frontend/$sheet"; done > "$BEFORE"
+          cp ../tools/wide_pictures/measure.mjs ./wide-measure.mjs && node wide-measure.mjs
+
+      - name: Keep the table and pictures
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: wide-empty
+          path: empty-run
+          retention-days: 14

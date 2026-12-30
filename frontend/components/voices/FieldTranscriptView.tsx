@@ -57,7 +57,7 @@ function Part({ id, title, children }: { id: string; title: string; children: Re
 
 function TranscriptRow({ line, speaker }: { line: TranscriptLine; speaker: string }) {
   return (
-    <li className="grid min-w-0 gap-1.5 border-b border-rule py-4">
+    <li className="kv-two-tongues grid min-w-0 gap-1.5 border-b border-rule py-4">
       <p className="font-ui text-label text-ink-3">
         <span className="font-semibold text-ink-2">{speaker}</span> · <span className="lining-nums tabular-nums">{line.locator}</span>
       </p>

@@ -23,6 +23,25 @@ const WRAPPED = "grid-cols-2";
 const GRID =
   "relative grid gap-3 sm:grid-cols-2 md:grid-flow-row-dense md:grid-cols-4 md:gap-3.5 lg:grid-cols-6 lg:gap-4";
 
+type WideStep = 1 | 2;
+
+const WIDE_PLATE: Record<WideStep, string> = { 1: "kv-shelf-wide kv-shelf-wide-7", 2: "kv-shelf-wide kv-shelf-wide-8" };
+
+function platesPerColumn(shelf: AtlasShelf): number {
+  return shelf.big ? 2 : 1;
+}
+
+export function widePlates(shelf: AtlasShelf): { plate: AtlasPlate; step: WideStep }[] {
+  const perColumn = platesPerColumn(shelf);
+  return shelf.more.slice(0, perColumn * 2).map((plate, at) => ({ plate, step: at < perColumn ? 1 : 2 }));
+}
+
+function columnShowingAll(shelf: AtlasShelf): 7 | 8 | undefined {
+  const perColumn = platesPerColumn(shelf);
+  if (shelf.more.length <= perColumn) return 7;
+  return shelf.more.length <= perColumn * 2 ? 8 : undefined;
+}
+
 export function leadPlacement(big: boolean, end: boolean): string {
   if (big) return end ? "sm:col-span-full md:col-[3/span_2] md:row-[1/span_2] lg:col-[5/span_2]" : "sm:col-span-full md:col-span-2 md:row-span-2";
   return end ? "sm:col-span-full md:col-[3/span_2] md:row-start-1 lg:col-[5/span_2]" : "sm:col-span-full md:col-span-2";
@@ -31,14 +50,15 @@ export function leadPlacement(big: boolean, end: boolean): string {
 function Lead({ shelf, names, priority }: { shelf: AtlasShelf; names?: ShelfNames; priority: boolean }) {
   const lead = shelf.lead;
   if (!lead) return null;
-  const place = cn("snap-start", leadPlacement(shelf.big, shelf.leadEnd));
+  const place = cn("kv-shelf-lead snap-start", leadPlacement(shelf.big, shelf.leadEnd), shelf.leadEnd ? "kv-shelf-lead-end" : undefined);
   if (lead.picture) return <PhotoCard plate={lead} picture={lead.picture} size={shelf.big ? "bigLead" : "lead"} priority={priority} className={place} />;
   return <CollectionPlate plate={lead} nativeName={names?.get(lead.craft.slug) ?? null} lead className={place} />;
 }
 
-function ShelfPlate({ plate, names }: { plate: AtlasPlate; names?: ShelfNames }) {
-  if (plate.picture) return <PhotoCard plate={plate} picture={plate.picture} size="plate" className="snap-start" />;
-  return <CollectionPlate plate={plate} nativeName={names?.get(plate.craft.slug) ?? null} className="snap-start" />;
+function ShelfPlate({ plate, names, className }: { plate: AtlasPlate; names?: ShelfNames; className?: string }) {
+  const place = cn("snap-start", className);
+  if (plate.picture) return <PhotoCard plate={plate} picture={plate.picture} size="plate" className={place} />;
+  return <CollectionPlate plate={plate} nativeName={names?.get(plate.craft.slug) ?? null} className={place} />;
 }
 
 type ShelfLevel = 2 | 3 | 4;
@@ -62,7 +82,7 @@ function ShelfHead({ shelf, level, more }: { shelf: AtlasShelf; level: ShelfLeve
           {`All ${shelf.count}`}
         </TextLink>
       ) : more.expandable ? (
-        <TextLink onClick={more.onToggle} expanded={more.open} controls={more.gridId} standalone className="ms-auto">
+        <TextLink onClick={more.onToggle} expanded={more.open} controls={more.gridId} standalone className="kv-shelf-toggle ms-auto">
           {more.open ? "Show fewer" : `Show all ${shelf.count}`}
         </TextLink>
       ) : null}
@@ -76,14 +96,18 @@ export function CollectionShelf({ id, shelf, level = 3, all, names, priority = f
   const href = all && "href" in all ? all.href : null;
   const expand = all && "expand" in all ? all.expand : [];
   const extra = open ? expand : [];
+  const wide = open ? [] : widePlates(shelf);
   const more = { href, expandable: expand.length > 0, open, onToggle: () => setOpen((value) => !value), gridId };
   return (
-    <section id={id} aria-label={shelf.name} className="min-w-0 scroll-mt-6" data-testid="collection-shelf" data-big={shelf.big || undefined}>
+    <section id={id} aria-label={shelf.name} className="kv-shelf min-w-0 scroll-mt-6" data-testid="collection-shelf" data-big={shelf.big || undefined} data-open={open || undefined} data-all-at={columnShowingAll(shelf)}>
       <ShelfHead shelf={shelf} level={level} more={more} />
-      <div id={gridId} className={cn(GRID, open ? WRAPPED : ROW)}>
+      <div id={gridId} className={cn("kv-shelf-grid", GRID, open ? WRAPPED : ROW)}>
         <Lead shelf={shelf} names={names} priority={priority} />
         {[...shelf.plates, ...extra].map((plate) => (
           <ShelfPlate key={plate.craft.id} plate={plate} names={names} />
+        ))}
+        {wide.map(({ plate, step }) => (
+          <ShelfPlate key={plate.craft.id} plate={plate} names={names} className={WIDE_PLATE[step]} />
         ))}
       </div>
     </section>
