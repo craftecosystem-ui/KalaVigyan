@@ -1,33 +1,216 @@
 BP.figure('fig-gr-knot', function (fig, kit) {
   'use strict';
-  var svg = fig.querySelector('.fig-body svg');
+  var board = fig.querySelector('.kn-stage');
+  var canvas = board.querySelector('canvas');
+  var slide = fig.querySelector('.kn-turn input');
   var buttons = Array.prototype.slice.call(fig.querySelectorAll('.seg button'));
-  if (!svg || !buttons.length) return;
-  var words = {
-    knot: 'Laid over the knot: the pierced handle crosses the grain bent round the knot.',
-    clear: 'Laid clear of the knot: the whole spoon lies in straight grain.'
-  };
-  function show(at, focus) {
-    svg.setAttribute('data-at', at);
-    buttons.forEach(function (b) {
-      var on = b.getAttribute('data-at') === at;
-      b.setAttribute('aria-pressed', String(on));
-      b.tabIndex = on ? 0 : -1;
-      if (on && focus) b.focus();
-    });
-    kit.say(words[at]);
+  if (!canvas || !slide || !buttons.length) return;
+  var SPOON = 'M0 0C0.1 -1.3 0.1 -2.3 0.5 -3.7C0.9 -5.2 1.5 -7 2.3 -8.6C3.1 -10.2 3.8 -11.9 5.1 -13.4C6.5 -15 8.5 -16.9 10.5 -18.1C12.4 -19.3 14.8 -20 16.9 -20.7C19 -21.3 21.1 -21.8 23.2 -22C25.3 -22.3 27.4 -22.3 29.5 -22.4C31.6 -22.4 33.7 -22.5 35.8 -22.5C37.9 -22.4 40 -22.3 42 -22.1C44.1 -21.8 46.2 -21.5 48.2 -21.1C50.3 -20.8 52.4 -20.4 54.4 -20C56.5 -19.6 58.5 -19.2 60.6 -18.6C62.6 -18 64.7 -17 66.7 -16.2C68.7 -15.4 71 -14.6 72.8 -13.8C74.6 -12.9 76 -11.9 77.6 -11.2C79.3 -10.5 80.9 -10.1 82.6 -9.6C84.2 -9.2 85 -8.9 87.5 -8.6C90 -8.2 93.7 -7.9 97.5 -7.7C101.2 -7.4 106.8 -7.2 109.9 -7.1C113.1 -7 113 -7.1 116.2 -7.2C119.4 -7.3 125.7 -7.6 129.3 -7.8C132.9 -8.1 134.8 -8.5 137.6 -8.8C140.4 -9.1 143.4 -9.4 145.9 -9.7C148.5 -10.1 150.5 -10.4 152.8 -10.8C155.1 -11.2 158.1 -12 159.6 -12.1C161.2 -12.2 161.2 -11.1 162.1 -11.2C162.9 -11.3 163.7 -12.1 164.7 -12.5C165.7 -13 166.9 -13.5 168 -13.8C169.1 -14.1 170.3 -14.4 171.3 -14.4C172.3 -14.3 173.3 -14 174.3 -13.7C175.2 -13.3 176.3 -12.9 177.2 -12.5C178.1 -12.1 178.8 -11.4 179.6 -11.3C180.5 -11.2 181.4 -11.6 182.4 -11.9C183.4 -12.1 184.5 -12.7 185.5 -12.9C186.5 -13.2 187.5 -13.3 188.5 -13.5C189.6 -13.6 190.9 -13.6 191.8 -13.8C192.7 -13.9 193.5 -14 194.1 -14.4C194.7 -14.7 195.1 -15.4 195.5 -16C195.8 -16.7 196.1 -17.5 196.4 -18.2C196.7 -18.9 196.7 -19.3 197.2 -20.2C197.8 -21 198.6 -22.5 199.4 -23.3C200.3 -24.1 201 -24.6 202.1 -25.1C203.1 -25.6 204.4 -25.8 205.6 -26.1C206.9 -26.4 208.4 -26.9 209.7 -26.9C211 -26.9 212 -26.4 213.2 -26.1C214.3 -25.9 215.4 -25.4 216.4 -25.4C217.3 -25.5 218.1 -26 218.9 -26.3C219.8 -26.5 220.5 -26.7 221.5 -26.9C222.4 -27 223.6 -27.3 224.8 -27.1C225.9 -27 227.2 -26.3 228.2 -25.9C229.2 -25.6 229.8 -25.1 230.6 -25C231.5 -24.9 232.1 -25.5 233.2 -25.6C234.3 -25.7 235.9 -25.9 237.2 -25.8C238.4 -25.7 239.7 -25.5 240.7 -25.1C241.6 -24.7 242.2 -24.1 243.1 -23.7C243.9 -23.3 244.9 -22.9 245.8 -22.8C246.6 -22.6 247.2 -22.5 248 -22.6C248.8 -22.7 249.6 -23.1 250.5 -23.2C251.5 -23.3 252.7 -23.3 253.8 -23C254.9 -22.7 256 -21.9 256.9 -21.3C257.9 -20.7 258.5 -19.8 259.3 -19.4C260.1 -18.9 260.8 -18.7 261.8 -18.5C262.7 -18.2 264.2 -18 265.2 -17.7C266.2 -17.5 267.1 -17.3 267.9 -16.8C268.8 -16.3 269.6 -15.7 270.3 -14.9C271 -14.1 271.4 -12.9 271.8 -11.8C272.3 -10.7 272.4 -9.5 272.9 -8.5C273.4 -7.5 274.2 -6.7 274.7 -5.8C275.2 -5 275.7 -4.2 275.8 -3.3C275.9 -2.3 275.8 -1 275.6 0C275.4 1 275 2 274.6 2.9C274.2 3.9 273.7 4.8 273.2 5.8C272.7 6.9 272.4 8.2 271.7 9C271.1 9.8 270.3 10.5 269.1 10.8C268 11.2 266.1 10.8 264.8 11.1C263.6 11.3 262.6 12 261.5 12.6C260.4 13.1 259.3 13.9 258.1 14.4C257 14.8 256 15.2 254.5 15.4C253.1 15.6 251.1 15.5 249.5 15.6C247.9 15.6 246.3 15.5 245 15.8C243.7 16 242.9 16.6 241.9 17.1C241 17.6 240.3 18.2 239.3 18.7C238.3 19.1 237 19.8 236 19.9C234.9 20.1 233.7 19.6 232.7 19.7C231.7 19.8 230.9 20.2 230.1 20.6C229.4 20.9 229.2 21.3 228.3 21.7C227.5 22.1 226.3 22.6 225 22.7C223.7 22.9 222.1 22.9 220.7 22.7C219.3 22.5 217.7 21.7 216.5 21.7C215.4 21.7 215.1 22.5 214 22.8C212.9 23 211.4 23.1 209.9 23C208.4 22.9 206.5 22.6 205 22.2C203.5 21.8 201.8 21.1 200.8 20.6C199.9 20.2 199.7 19.9 199.2 19.3C198.7 18.6 198.2 17.6 197.8 16.7C197.4 15.8 197.2 14.8 196.7 14.1C196.3 13.4 195.9 12.9 195.3 12.5C194.8 12.2 193.8 12.2 193.4 12.1C192.9 12.1 193.3 12.1 192.6 12.1C192 12.1 190.4 12.3 189.3 12.4C188.3 12.4 187.3 12.6 186.3 12.4C185.3 12.3 184.3 11.6 183.4 11.5C182.5 11.4 181.7 11.6 180.9 11.8C180 12.1 179.3 12.6 178.3 12.9C177.3 13.2 176.2 13.6 175 13.7C173.8 13.8 172.3 13.8 171.2 13.7C170.1 13.6 169.3 13.3 168.3 13C167.2 12.7 166 12.2 165.1 12C164.1 11.9 163.4 12.2 162.5 12.4C161.7 12.5 161 12.9 160 13C158.9 13.1 158.5 13.1 156.2 13C153.9 12.9 149.6 12.6 146.3 12.3C142.9 12.1 139.3 11.7 136.3 11.4C133.3 11.1 130.6 10.9 128.1 10.6C125.6 10.4 123.5 10.2 121.4 9.9C119.2 9.7 117.2 9.2 115.2 9C113.1 8.9 111 9.1 108.9 9.1C106.8 9.2 104.7 9.1 102.6 9.2C100.5 9.4 98.2 9.8 96.3 10.1C94.4 10.3 92.9 10.5 91.2 11C89.5 11.4 87.8 12.1 86.1 12.6C84.4 13.2 82.7 13.6 81 14.1C79.3 14.6 77.6 15.1 75.9 15.7C74.2 16.4 72.7 17.1 70.7 17.9C68.8 18.7 66.4 19.7 64.3 20.5C62.2 21.3 60 22 57.9 22.6C55.8 23.2 53.6 23.7 51.5 24.2C49.4 24.6 47.3 24.9 45.2 25.3C43.1 25.6 41 25.9 38.9 26.1C36.8 26.3 34.7 26.4 32.6 26.4C30.5 26.5 28.4 26.5 26.3 26.3C24.3 26.1 22.2 25.7 20.1 25.4C18.1 25 16 24.9 13.9 24.2C11.9 23.5 9.7 22.6 7.9 21.3C6.1 20 4.3 18.4 3.2 16.5C2.1 14.6 1.6 12.1 1.1 10.1C0.6 8.1 0.2 5.9 0 4.3C-0.2 2.6 -0.1 1.3 0 0ZM164.8 7.8C164.8 7.3 164.8 6.4 165 5.8C165.2 5.2 165.6 4.5 166.1 4.1C166.6 3.7 167.3 3.4 167.9 3.2C168.5 3 169.3 2.9 169.9 2.8C170.6 2.8 171.3 2.8 171.9 2.7C172.6 2.7 173.3 2.6 174 2.6C174.6 2.6 175.3 2.5 176 2.5C176.6 2.4 177.3 2.4 178 2.4C178.6 2.4 179.8 2.3 180 2.5C180.2 2.7 179.6 3.1 179.2 3.4C178.7 3.8 177.8 4.2 177.1 4.6C176.4 5 175.7 5.4 175 5.9C174.3 6.4 173.6 7.1 172.9 7.5C172.2 8 171.5 8.5 170.8 8.9C170.1 9.3 169.4 9.7 168.7 9.8C168 9.9 167.3 9.8 166.7 9.7C166.2 9.5 165.8 9.1 165.5 8.8C165.2 8.5 164.9 8.3 164.8 7.8ZM165.4 -5.2C165.3 -5.8 165.4 -6.4 165.6 -7C165.8 -7.5 166.2 -8.1 166.7 -8.4C167.1 -8.7 167.8 -8.8 168.4 -8.8C169.1 -8.8 169.8 -8.6 170.4 -8.4C171 -8.2 171.5 -7.7 172.1 -7.5C172.7 -7.3 173.4 -7.4 173.8 -7.2C174.3 -7 174.9 -6.7 174.8 -6.4C174.7 -6 173.7 -5.6 173.2 -5.2C172.7 -4.8 172.2 -4.2 171.6 -3.8C171 -3.4 170.4 -3.1 169.8 -2.9C169.2 -2.8 168.6 -2.7 168 -2.8C167.5 -2.9 166.8 -3.2 166.3 -3.7C165.9 -4.1 165.6 -4.7 165.4 -5.2ZM173.7 -1.9C173.5 -2.1 173.9 -2.9 174.3 -3.4C174.7 -3.9 175.5 -4.4 176.2 -4.8C176.8 -5.1 177.6 -5.3 178.2 -5.4C178.9 -5.4 179.9 -5.2 180.2 -5C180.5 -4.8 180.3 -4.4 179.9 -4C179.5 -3.7 178.5 -3.2 177.8 -2.9C177.1 -2.6 176.4 -2.2 175.8 -2C175.1 -1.9 174 -1.7 173.7 -1.9ZM181.5 1.6C181.4 1.8 182.4 2 183 2.4C183.5 2.9 184.2 3.6 184.9 4.1C185.6 4.5 186.3 4.9 187.1 5.2C187.8 5.5 188.5 5.8 189.3 5.9C190 6 190.9 5.9 191.5 5.8C192.2 5.6 192.9 5.3 193.3 4.9C193.8 4.4 194.2 3.8 194.5 3.2C194.7 2.6 194.8 1.8 194.6 1.2C194.4 0.6 194 0.2 193.4 -0.1C192.9 -0.5 192 -0.7 191.2 -0.8C190.5 -0.9 189.6 -0.8 188.9 -0.7C188.3 -0.5 187.7 -0.3 187.2 0C186.6 0.2 186.2 0.6 185.8 0.9C185.5 1.1 185.4 1.5 185 1.6C184.7 1.6 184.1 1.2 183.6 1.2C183 1.2 181.6 1.4 181.5 1.6ZM182.1 -3.6C182 -3.9 182.5 -4.5 183 -4.8C183.4 -5.1 184.2 -5.4 185 -5.4C185.8 -5.5 186.8 -5.4 187.5 -5.3C188.2 -5.1 189 -4.9 189.5 -4.6C189.9 -4.4 190.5 -4 190.4 -3.8C190.3 -3.6 189.3 -3.6 188.6 -3.4C187.9 -3.3 186.9 -3.2 186.1 -3.1C185.3 -3 184.5 -2.9 183.8 -3C183.2 -3.1 182.3 -3.3 182.1 -3.6ZM186.6 -6.8C186.5 -7.2 187.2 -7.8 187.7 -8C188.1 -8.3 188.9 -8.2 189.2 -8.4C189.6 -8.6 189.5 -9.1 189.8 -9.4C190.1 -9.7 190.6 -10.1 191.1 -10.3C191.6 -10.5 192.3 -10.7 192.9 -10.7C193.4 -10.7 193.9 -10.4 194.3 -10.1C194.8 -9.8 195.3 -9.3 195.5 -8.8C195.7 -8.2 195.6 -7.5 195.4 -7C195.2 -6.5 194.8 -6.1 194.3 -5.8C193.8 -5.5 193.2 -5.3 192.5 -5.2C191.8 -5.1 190.7 -5.2 190 -5.4C189.3 -5.5 188.6 -5.7 188 -6C187.5 -6.2 186.7 -6.5 186.6 -6.8ZM199.4 8.5C199.7 8.3 201.1 8.9 202.1 9.2C203 9.5 204 9.8 205 10.2C206 10.5 207.1 10.7 208 11.1C208.9 11.5 209.8 11.9 210.4 12.5C211 13.1 211.7 14.1 211.7 14.8C211.8 15.6 211.4 16.5 210.8 17C210.3 17.6 209.3 18.1 208.5 18.1C207.8 18.2 206.9 17.8 206.3 17.5C205.7 17.2 205.1 16.6 204.6 16.1C204.1 15.7 203.7 15.4 203.2 14.8C202.7 14.2 202.1 13.4 201.6 12.7C201.1 12 200.6 11.3 200.2 10.6C199.9 9.9 199.1 8.8 199.4 8.5ZM202.2 -1.1C202.5 -1.7 204 -2.9 204.9 -3.6C205.9 -4.4 207.2 -5.2 208.1 -5.7C208.9 -6.1 209.2 -6.4 209.9 -6.3C210.5 -6.3 211.1 -5.7 211.8 -5.4C212.5 -5.2 214.1 -5.1 214.3 -4.8C214.5 -4.4 213.5 -3.9 212.9 -3.4C212.4 -2.9 211.2 -2.2 211.1 -1.7C210.9 -1.2 211.8 -0.8 212.2 -0.4C212.6 0 213.5 0.5 213.4 0.9C213.3 1.4 212.4 2.1 211.6 2.3C210.7 2.5 209.3 2.5 208.3 2.3C207.3 2.2 206.1 2 205.3 1.7C204.5 1.3 203.9 1 203.4 0.5C202.9 0.1 202 -0.4 202.2 -1.1ZM200.9 -11.4C200.7 -11.7 201.4 -13.1 201.8 -13.9C202.3 -14.7 202.9 -15.5 203.5 -16.3C204.1 -17 204.9 -17.5 205.4 -18.1C205.9 -18.8 206.2 -19.4 206.5 -20.1C206.8 -20.7 206.6 -21.5 206.9 -22C207.2 -22.6 207.8 -23.2 208.2 -23.5C208.7 -23.7 209.3 -23.6 209.7 -23.4C210.1 -23.1 210.5 -22.5 210.6 -21.8C210.7 -21.1 210.6 -19.9 210.4 -19.1C210.3 -18.2 210 -17.5 209.5 -16.9C209.1 -16.2 208.4 -15.6 207.7 -15C206.9 -14.4 205.8 -13.9 205.1 -13.4C204.3 -12.9 203.7 -12.4 203 -12C202.3 -11.7 201.1 -11.1 200.9 -11.4ZM223.2 15.3C222.7 14.9 222 12.8 221.5 11.5C220.9 10.1 220.3 8.8 220 7.4C219.7 6 218.9 3.7 219.5 3.1C220.1 2.5 222.4 3.8 223.7 3.9C225.1 3.9 226.4 3.7 227.5 3.6C228.6 3.5 229.8 2.7 230 3.3C230.2 3.8 229.3 5.5 228.8 6.9C228.2 8.4 227.4 10.6 226.7 11.8C226 13.1 225.4 13.9 224.8 14.4C224.2 15 223.8 15.8 223.2 15.3ZM218.7 -3.2C218.6 -4 220.5 -4.5 221.6 -5.1C222.6 -5.6 223.9 -6.4 225.2 -6.6C226.5 -6.7 228.1 -6.2 229.4 -5.8C230.7 -5.4 232.7 -4.7 233 -4.1C233.3 -3.4 231.8 -2.5 231.1 -1.9C230.5 -1.3 229.8 -0.8 229 -0.3C228.2 0.2 227.5 1 226.4 1C225.3 1 223.5 0.5 222.2 -0.2C221 -1 218.8 -2.4 218.7 -3.2ZM221.1 -9.6C220.7 -10.1 220.9 -12.4 221.1 -13.6C221.3 -14.8 221.7 -16 222.1 -16.8C222.5 -17.6 222.9 -18.5 223.4 -18.5C224 -18.4 224.7 -17.3 225.3 -16.6C226 -15.8 226.7 -14.8 227.4 -13.9C228 -13.1 228.9 -12 229.2 -11.3C229.6 -10.6 229.9 -9.9 229.4 -9.8C228.9 -9.7 227.2 -10.4 226.2 -10.5C225.2 -10.7 224.3 -10.8 223.4 -10.7C222.6 -10.5 221.5 -9.1 221.1 -9.6ZM235.3 14.6C235 14.1 235 13.1 235.2 12.4C235.4 11.7 235.7 11 236.3 10.4C236.9 9.9 238 9.3 238.9 8.9C239.8 8.4 240.7 8.1 241.8 7.8C242.8 7.5 243.9 7.3 245 7.3C246.2 7.2 248.4 7.1 248.8 7.5C249.2 7.9 248 9.1 247.4 9.9C246.7 10.7 245.9 11.6 245 12.3C244.1 12.9 242.8 13.3 241.9 13.8C241 14.3 240.3 15.1 239.5 15.4C238.7 15.7 237.7 15.9 237 15.7C236.3 15.6 235.6 15.2 235.3 14.6ZM235.9 1.1C235.5 0.7 236.4 -0.3 236.8 -1C237.2 -1.8 238.2 -2.5 238.2 -3.2C238.2 -3.9 237.3 -4.4 236.8 -5.1C236.4 -5.7 235.3 -6.6 235.7 -6.9C236.1 -7.2 238.2 -7.1 239.5 -6.9C240.7 -6.7 242.2 -6.3 243.4 -5.9C244.6 -5.5 246 -4.7 246.8 -4.4C247.6 -4.1 248.5 -4.2 248.3 -3.8C248.1 -3.4 246.6 -2.7 245.7 -2C244.7 -1.3 243.8 -0.3 242.7 0.3C241.7 0.9 240.5 1.5 239.4 1.6C238.3 1.8 236.4 1.6 235.9 1.1ZM235.2 -18.2C235.2 -19 235.7 -20.3 236.1 -20.9C236.6 -21.4 237.3 -21.6 237.9 -21.5C238.5 -21.4 238.9 -20.6 239.6 -20.2C240.3 -19.7 241.4 -19.3 242.2 -18.7C243.1 -18.2 244.1 -17.5 244.9 -16.8C245.7 -16.1 246.4 -15.3 247 -14.7C247.5 -14 248.4 -13.4 248.1 -13.1C247.8 -12.8 246.2 -12.7 245.1 -12.8C244 -12.9 242.7 -13.2 241.6 -13.5C240.6 -13.8 239.6 -14 238.7 -14.5C237.8 -14.9 236.9 -15.5 236.3 -16.1C235.7 -16.7 235.2 -17.4 235.2 -18.2ZM251.3 8.2C251.2 8.3 252.7 8.5 253.2 8.8C253.8 9.1 254.2 9.7 254.6 10.1C255.1 10.6 255.4 11.7 255.8 11.7C256.1 11.7 256.7 10.8 256.6 10.3C256.6 9.8 256 9.1 255.5 8.7C255 8.3 254.2 7.9 253.5 7.8C252.8 7.7 251.3 8 251.3 8.2ZM250.6 -13.2C250.2 -13.3 250.2 -14.8 250.3 -15.7C250.4 -16.6 250.9 -17.7 251.2 -18.4C251.6 -19.1 252.2 -19.9 252.6 -19.8C253 -19.7 253.4 -18.8 253.5 -18C253.5 -17.2 253.5 -15.8 253 -15C252.5 -14.2 251.1 -13.1 250.6 -13.2ZM253.1 -1.2C252.8 -1.6 252.7 -2.6 253 -3C253.3 -3.4 254.2 -3.8 254.8 -3.9C255.4 -3.9 256.4 -3.6 256.8 -3.3C257.2 -2.9 257.4 -2.1 257.2 -1.7C256.9 -1.3 255.8 -0.9 255.1 -0.9C254.4 -0.8 253.5 -0.9 253.1 -1.2ZM262.5 5.4C262.1 5.2 261.9 4.4 261.8 3.8C261.8 3.3 261.9 2.4 262.2 2.1C262.5 1.8 263.3 1.7 263.7 2C264.1 2.2 264.5 3 264.6 3.5C264.6 4 264.3 4.7 264 5C263.6 5.3 262.8 5.6 262.5 5.4ZM260.7 -1.7C260.2 -2 260.3 -3 260.5 -3.5C260.7 -4 261.4 -4.7 261.9 -4.7C262.3 -4.7 263.1 -4 263.3 -3.6C263.5 -3.1 263.6 -2.1 263.2 -1.8C262.7 -1.5 261.1 -1.5 260.7 -1.7ZM261.9 -5.9C261.5 -6.2 261.4 -7.5 261.6 -8.2C261.8 -8.9 262.4 -9.8 263 -9.9C263.5 -10 264.4 -9.3 264.6 -8.7C264.8 -8.2 264.7 -7 264.2 -6.5C263.8 -6 262.4 -5.6 261.9 -5.9ZM265.2 -2.2C264.9 -2.4 264.7 -2.9 265 -3.2C265.3 -3.5 266.3 -3.8 267.1 -3.8C267.8 -3.9 269 -3.9 269.6 -3.7C270.1 -3.5 270.4 -2.9 270.2 -2.6C270.1 -2.3 269.3 -1.8 268.7 -1.7C268.1 -1.6 267.3 -1.8 266.7 -1.9C266.1 -1.9 265.5 -2 265.2 -2.2ZM267.6 6.5C267.3 6.1 267 4.9 267 4.2C267.1 3.4 267.3 2.2 267.7 2C268.1 1.7 269 2.1 269.4 2.6C269.8 3.1 270 4.3 270 4.9C270 5.5 269.6 6.1 269.2 6.3C268.8 6.6 268 6.8 267.6 6.5Z';
+  var RIM = 'M0 0C0.1 -1.3 0.1 -2.3 0.5 -3.7C0.9 -5.2 1.5 -7 2.3 -8.6C3.1 -10.2 3.8 -11.9 5.1 -13.4C6.5 -15 8.5 -16.9 10.5 -18.1C12.4 -19.3 14.8 -20 16.9 -20.7C19 -21.3 21.1 -21.8 23.2 -22C25.3 -22.3 27.4 -22.3 29.5 -22.4C31.6 -22.4 33.7 -22.5 35.8 -22.5C37.9 -22.4 40 -22.3 42 -22.1C44.1 -21.8 46.2 -21.5 48.2 -21.1C50.3 -20.8 52.4 -20.4 54.4 -20C56.5 -19.6 58.5 -19.2 60.6 -18.6C62.6 -18 64.7 -17 66.7 -16.2C68.7 -15.4 71 -14.6 72.8 -13.8C74.6 -12.9 76 -11.9 77.6 -11.2C79.3 -10.5 80.9 -10.1 82.6 -9.6C84.2 -9.2 85 -8.9 87.5 -8.6C90 -8.2 93.7 -7.9 97.5 -7.7C101.2 -7.4 106.8 -7.2 109.9 -7.1C113.1 -7 113 -7.1 116.2 -7.2C119.4 -7.3 125.7 -7.6 129.3 -7.8C132.9 -8.1 134.8 -8.5 137.6 -8.8C140.4 -9.1 143.4 -9.4 145.9 -9.7C148.5 -10.1 150.5 -10.4 152.8 -10.8C155.1 -11.2 158.1 -12 159.6 -12.1C161.2 -12.2 161.2 -11.1 162.1 -11.2C162.9 -11.3 163.7 -12.1 164.7 -12.5C165.7 -13 166.9 -13.5 168 -13.8C169.1 -14.1 170.3 -14.4 171.3 -14.4C172.3 -14.3 173.3 -14 174.3 -13.7C175.2 -13.3 176.3 -12.9 177.2 -12.5C178.1 -12.1 178.8 -11.4 179.6 -11.3C180.5 -11.2 181.4 -11.6 182.4 -11.9C183.4 -12.1 184.5 -12.7 185.5 -12.9C186.5 -13.2 187.5 -13.3 188.5 -13.5C189.6 -13.6 190.9 -13.6 191.8 -13.8C192.7 -13.9 193.5 -14 194.1 -14.4C194.7 -14.7 195.1 -15.4 195.5 -16C195.8 -16.7 196.1 -17.5 196.4 -18.2C196.7 -18.9 196.7 -19.3 197.2 -20.2C197.8 -21 198.6 -22.5 199.4 -23.3C200.3 -24.1 201 -24.6 202.1 -25.1C203.1 -25.6 204.4 -25.8 205.6 -26.1C206.9 -26.4 208.4 -26.9 209.7 -26.9C211 -26.9 212 -26.4 213.2 -26.1C214.3 -25.9 215.4 -25.4 216.4 -25.4C217.3 -25.5 218.1 -26 218.9 -26.3C219.8 -26.5 220.5 -26.7 221.5 -26.9C222.4 -27 223.6 -27.3 224.8 -27.1C225.9 -27 227.2 -26.3 228.2 -25.9C229.2 -25.6 229.8 -25.1 230.6 -25C231.5 -24.9 232.1 -25.5 233.2 -25.6C234.3 -25.7 235.9 -25.9 237.2 -25.8C238.4 -25.7 239.7 -25.5 240.7 -25.1C241.6 -24.7 242.2 -24.1 243.1 -23.7C243.9 -23.3 244.9 -22.9 245.8 -22.8C246.6 -22.6 247.2 -22.5 248 -22.6C248.8 -22.7 249.6 -23.1 250.5 -23.2C251.5 -23.3 252.7 -23.3 253.8 -23C254.9 -22.7 256 -21.9 256.9 -21.3C257.9 -20.7 258.5 -19.8 259.3 -19.4C260.1 -18.9 260.8 -18.7 261.8 -18.5C262.7 -18.2 264.2 -18 265.2 -17.7C266.2 -17.5 267.1 -17.3 267.9 -16.8C268.8 -16.3 269.6 -15.7 270.3 -14.9C271 -14.1 271.4 -12.9 271.8 -11.8C272.3 -10.7 272.4 -9.5 272.9 -8.5C273.4 -7.5 274.2 -6.7 274.7 -5.8C275.2 -5 275.7 -4.2 275.8 -3.3C275.9 -2.3 275.8 -1 275.6 0C275.4 1 275 2 274.6 2.9C274.2 3.9 273.7 4.8 273.2 5.8C272.7 6.9 272.4 8.2 271.7 9C271.1 9.8 270.3 10.5 269.1 10.8C268 11.2 266.1 10.8 264.8 11.1C263.6 11.3 262.6 12 261.5 12.6C260.4 13.1 259.3 13.9 258.1 14.4C257 14.8 256 15.2 254.5 15.4C253.1 15.6 251.1 15.5 249.5 15.6C247.9 15.6 246.3 15.5 245 15.8C243.7 16 242.9 16.6 241.9 17.1C241 17.6 240.3 18.2 239.3 18.7C238.3 19.1 237 19.8 236 19.9C234.9 20.1 233.7 19.6 232.7 19.7C231.7 19.8 230.9 20.2 230.1 20.6C229.4 20.9 229.2 21.3 228.3 21.7C227.5 22.1 226.3 22.6 225 22.7C223.7 22.9 222.1 22.9 220.7 22.7C219.3 22.5 217.7 21.7 216.5 21.7C215.4 21.7 215.1 22.5 214 22.8C212.9 23 211.4 23.1 209.9 23C208.4 22.9 206.5 22.6 205 22.2C203.5 21.8 201.8 21.1 200.8 20.6C199.9 20.2 199.7 19.9 199.2 19.3C198.7 18.6 198.2 17.6 197.8 16.7C197.4 15.8 197.2 14.8 196.7 14.1C196.3 13.4 195.9 12.9 195.3 12.5C194.8 12.2 193.8 12.2 193.4 12.1C192.9 12.1 193.3 12.1 192.6 12.1C192 12.1 190.4 12.3 189.3 12.4C188.3 12.4 187.3 12.6 186.3 12.4C185.3 12.3 184.3 11.6 183.4 11.5C182.5 11.4 181.7 11.6 180.9 11.8C180 12.1 179.3 12.6 178.3 12.9C177.3 13.2 176.2 13.6 175 13.7C173.8 13.8 172.3 13.8 171.2 13.7C170.1 13.6 169.3 13.3 168.3 13C167.2 12.7 166 12.2 165.1 12C164.1 11.9 163.4 12.2 162.5 12.4C161.7 12.5 161 12.9 160 13C158.9 13.1 158.5 13.1 156.2 13C153.9 12.9 149.6 12.6 146.3 12.3C142.9 12.1 139.3 11.7 136.3 11.4C133.3 11.1 130.6 10.9 128.1 10.6C125.6 10.4 123.5 10.2 121.4 9.9C119.2 9.7 117.2 9.2 115.2 9C113.1 8.9 111 9.1 108.9 9.1C106.8 9.2 104.7 9.1 102.6 9.2C100.5 9.4 98.2 9.8 96.3 10.1C94.4 10.3 92.9 10.5 91.2 11C89.5 11.4 87.8 12.1 86.1 12.6C84.4 13.2 82.7 13.6 81 14.1C79.3 14.6 77.6 15.1 75.9 15.7C74.2 16.4 72.7 17.1 70.7 17.9C68.8 18.7 66.4 19.7 64.3 20.5C62.2 21.3 60 22 57.9 22.6C55.8 23.2 53.6 23.7 51.5 24.2C49.4 24.6 47.3 24.9 45.2 25.3C43.1 25.6 41 25.9 38.9 26.1C36.8 26.3 34.7 26.4 32.6 26.4C30.5 26.5 28.4 26.5 26.3 26.3C24.3 26.1 22.2 25.7 20.1 25.4C18.1 25 16 24.9 13.9 24.2C11.9 23.5 9.7 22.6 7.9 21.3C6.1 20 4.3 18.4 3.2 16.5C2.1 14.6 1.6 12.1 1.1 10.1C0.6 8.1 0.2 5.9 0 4.3C-0.2 2.6 -0.1 1.3 0 0Z';
+  var BOWL = 'M77.0 2.0C76.9 2.5 76.8 4.2 76.51 5.27C76.2 6.3 75.7 7.2 75.04 8.15C74.4 9.1 73.6 10.0 72.64 10.84C71.7 11.7 70.6 12.5 69.36 13.34C68.1 14.1 66.8 14.9 65.28 15.64C63.8 16.4 62.2 17.1 60.51 17.69C58.8 18.3 57.0 18.9 55.16 19.46C53.3 20.0 51.3 20.5 49.36 20.9C47.4 21.3 45.3 21.7 43.26 21.96C41.2 22.2 38.9 22.5 37.0 22.6C35.1 22.7 33.4 22.5 31.68 22.37C29.9 22.2 28.2 22.0 26.49 21.67C24.8 21.4 23.1 21.0 21.56 20.52C20.0 20.1 18.5 19.5 17.02 18.95C15.6 18.4 14.2 17.7 12.96 16.98C11.7 16.3 10.5 15.5 9.49 14.63C8.4 13.8 7.5 12.9 6.71 11.96C5.9 11.0 5.2 10.0 4.66 8.99C4.1 8.0 3.7 6.9 3.42 5.74C3.1 4.6 3.0 3.2 3.0 2.0C3.0 0.8 3.1 -0.6 3.42 -1.74C3.7 -2.9 4.1 -4.0 4.66 -4.99C5.2 -6.0 5.9 -7.0 6.71 -7.96C7.5 -8.9 8.4 -9.8 9.49 -10.63C10.5 -11.5 11.7 -12.3 12.96 -12.98C14.2 -13.7 15.6 -14.4 17.02 -14.95C18.5 -15.5 20.0 -16.1 21.56 -16.52C23.1 -17.0 24.8 -17.4 26.49 -17.67C28.2 -18.0 29.9 -18.2 31.68 -18.37C33.4 -18.5 35.1 -18.7 37.0 -18.6C38.9 -18.5 41.2 -18.2 43.26 -17.96C45.3 -17.7 47.4 -17.3 49.36 -16.9C51.3 -16.5 53.3 -16.0 55.16 -15.46C57.0 -14.9 58.8 -14.3 60.51 -13.69C62.2 -13.1 63.8 -12.4 65.28 -11.64C66.8 -10.9 68.1 -10.1 69.36 -9.34C70.6 -8.5 71.7 -7.7 72.64 -6.84C73.6 -6.0 74.4 -5.1 75.04 -4.15C75.7 -3.2 76.2 -2.3 76.51 -1.27C76.8 -0.2 76.9 1.5 77.0 2.0Z';
+  var WIDE = { x: 440, y: 0, w: 1000, h: 760, whole: [860, 610, 0, 768], split: [640, 250, 78, 384], clear: [880, 610, 0, 620], turned: [790, 500, 470] };
+  var SMALL = { x: 760, y: 60, w: 680, h: 680, whole: [1096, 610, 0, 600], split: [880, 280, 78, 340], clear: [1096, 600, 0, 600], turned: [1010, 530, 390] };
+  var DARK = '#3E190C';
+  var narrow = window.matchMedia('(max-width: 767px)');
+  var view, wood = null, asked = null, pen = null, k = 1, spoon, rim, bowl, pieces = [], ghost = null, from = null, frame = 0;
+  function ease(t) { var v = Math.max(0, Math.min(1, t)); return v * v * (3 - 2 * v); }
+  function lineY(c, x) { return 300 + c + (c > 0 ? 1 : -1) * 58 * Math.exp(-Math.abs(c) / 240) * Math.exp(-Math.pow((x - 1130) / 150, 2)); }
+  function lineOf(x, y) {
+    var d = y - 300, e = 58 * Math.exp(-Math.pow((x - 1130) / 150, 2)), s = d >= 0 ? 1 : -1, c = d;
+    for (var i = 0; i < 24; i += 1) c = s * Math.max(Math.abs(d) - e * Math.exp(-Math.abs(c) / 240), 0.01);
+    return c;
   }
-  buttons.forEach(function (b, i) {
-    b.addEventListener('click', function () { show(b.getAttribute('data-at'), false); });
-    b.addEventListener('keydown', function (e) {
-      var next = null;
-      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = buttons[(i + 1) % buttons.length];
-      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = buttons[(i + buttons.length - 1) % buttons.length];
-      else if (e.key === 'Home') next = buttons[0];
-      else if (e.key === 'End') next = buttons[buttons.length - 1];
-      if (!next) return;
-      e.preventDefault();
-      show(next.getAttribute('data-at'), true);
+  function grainAt(x, y) { var c = lineOf(x, y); return Math.atan2(lineY(c, x + 2) - lineY(c, x - 2), 4); }
+  function strength(a) { return 0.1 / (Math.pow(Math.abs(Math.sin(a)), 1.5) + 0.1 * Math.pow(Math.abs(Math.cos(a)), 1.5)); }
+  function laid(cx, cy, degrees, long) {
+    var a = -degrees * Math.PI / 180, s = long / 276, ux = Math.cos(a), uy = Math.sin(a), ox = cx - ux * long / 2, oy = cy - uy * long / 2, worst = null;
+    for (var u = 92; u <= 190; u += 4) {
+      var x = ox + ux * u * s, y = oy + uy * u * s, knot = Math.hypot((x - 1130) / 1.12, y - 300) < 42 + 5 * s;
+      var d = Math.abs(grainAt(x, y) - a) % Math.PI;
+      if (d > Math.PI / 2) d = Math.PI - d;
+      var weight = 1 + Math.max(0, Math.abs(u - 118) - 14) / 60, left = knot ? 0.05 : strength(d);
+      if (!worst || left * weight < worst.v) worst = { v: left * weight, left: left, d: d, x: x, y: y, knot: knot };
+    }
+    return { a: a, s: s, long: long, ox: ox, oy: oy, worst: worst, holds: worst.left >= 1 / 3, t: 0 };
+  }
+  function told(p) {
+    if (p.worst.knot) return 'The handle lies over the knot. Cut there, the wood leaves a hole, and the handle comes apart.';
+    return 'At its weakest the grain lies ' + Math.round(p.worst.d * 180 / Math.PI) + '° off the handle: ' + Math.round(p.worst.left * 100) + ' per cent of the strength. The spoon ' + (p.holds ? 'holds.' : 'splits along the line of the grain.');
+  }
+  function axis(p) { var r = []; for (var i = 0; i <= 12; i += 1) r.push([p.ox + Math.cos(p.a) * p.long * i / 12, p.oy + Math.sin(p.a) * p.long * i / 12]); return r; }
+  function press(at) {
+    buttons.forEach(function (button, index) {
+      var on = button.getAttribute('data-at') === at;
+      button.setAttribute('aria-pressed', String(on));
+      button.tabIndex = on || (!at && index === 0) ? 0 : -1;
+    });
+  }
+  function cut(p, still) {
+    var mine = axis(p);
+    pieces = pieces.filter(function (o) {
+      var near = (o.s + p.s) * 25;
+      return !axis(o).some(function (b) { return mine.some(function (q) { return Math.hypot(b[0] - q[0], b[1] - q[1]) < near; }); });
+    }).slice(-5).concat(p);
+    kit.say(told(p));
+    cancelAnimationFrame(frame);
+    if (still || kit.reduced()) { p.t = 1; pieces.forEach(function (one) { one.t = 1; }); return draw(); }
+    var start = performance.now();
+    pieces.forEach(function (one) { if (one !== p) one.t = 1; });
+    frame = requestAnimationFrame(function run(now) {
+      p.t = Math.min(1, Math.max(0, now - start) / 1100);
+      draw();
+      if (p.t < 1) frame = requestAnimationFrame(run);
+    });
+  }
+  function place(p) { pen.translate(p.ox, p.oy); pen.rotate(p.a); pen.scale(p.s, p.s); }
+  function clipTo(p) { var m = pen.getTransform(); place(p); pen.clip(spoon, 'evenodd'); pen.setTransform(m); }
+  function crack(p) {
+    var c = lineOf(p.worst.x, p.worst.y), r = [], g = Math.max(1.2, p.s * 1.1);
+    for (var x = 380, i = 0; x <= 1500; x += 7, i += 1) r.push([x, lineY(c, x) + g * Math.sin(i * 2.1) * Math.sin(i * 0.83 + 1)]);
+    return r;
+  }
+  function plank() { pen.drawImage(wood, 0, 0, 1440, 900); }
+  function body(p) {
+    pen.save(); clipTo(p); plank();
+    pen.globalCompositeOperation = 'soft-light'; pen.fillStyle = 'rgba(255,250,240,0.55)'; pen.fillRect(0, 0, 1440, 900); pen.globalCompositeOperation = 'source-over';
+    pen.save(); place(p); pen.fillStyle = 'rgba(150,88,40,0.20)'; pen.fill(bowl); pen.clip(bowl); pen.strokeStyle = 'rgba(70,30,12,0.20)';
+    for (var i = 0; i < 5; i += 1) { pen.lineWidth = 1.2 + i * 1.5; pen.save(); pen.translate(-0.5 - i * 0.25, -0.7 - i * 0.35); pen.stroke(bowl); pen.restore(); }
+    pen.restore();
+    pen.save(); place(p); pen.lineWidth = Math.max(0.55, 2.2 / p.s); pen.strokeStyle = 'rgba(94,46,20,0.55)'; pen.stroke(spoon); pen.restore();
+    pen.restore();
+  }
+  function hole(p) {
+    pen.save(); place(p); pen.fillStyle = '#4A2012'; pen.fill(rim); pen.clip(rim); pen.strokeStyle = 'rgba(20,6,2,0.28)';
+    for (var i = 1; i < 6; i += 1) { pen.lineWidth = i * 4 / p.s; pen.stroke(rim); }
+    pen.restore();
+  }
+  function shade(p, up, fill) {
+    pen.save(); pen.shadowColor = 'rgba(50,18,6,0.5)'; pen.shadowBlur = (6 + 5 * p.s) * up * k; pen.shadowOffsetX = (3 + 3 * p.s) * up * k; pen.shadowOffsetY = (5 + 5 * p.s) * up * k;
+    place(p); pen.fillStyle = fill; pen.fill(spoon, 'evenodd'); pen.restore();
+  }
+  function whole(p, up, out) {
+    shade(p, up, '#E9CFA4');
+    body(p);
+    if (out > 0) { pen.save(); clipTo(p); pen.beginPath(); pen.ellipse(1130, 300, 48, 44, 0, 0, 7); pen.fillStyle = DARK; pen.fill(); pen.restore(); }
+  }
+  function part(p, side, open) {
+    var w = p.worst, gap = Math.max(6, 7 * p.s) * open, far = side < 0 ? -2000 : 2900, line = p.line;
+    pen.translate(gap * 0.5 * side + w.x, gap * side + w.y); pen.rotate(side * 0.05 * open); pen.translate(-w.x, -w.y);
+    pen.beginPath(); pen.moveTo(-2000, far); pen.lineTo(-2000, line[0][1]);
+    line.forEach(function (q) { pen.lineTo(q[0], q[1]); });
+    pen.lineTo(3400, line[line.length - 1][1]); pen.lineTo(3400, far); pen.closePath(); pen.clip();
+    pen.save(); pen.translate(3 * p.s + 2, 5 * p.s + 3); place(p); pen.fillStyle = 'rgba(50,18,6,0.22)'; pen.fill(spoon, 'evenodd'); pen.restore();
+    body(p);
+    pen.save(); clipTo(p); pen.beginPath();
+    line.forEach(function (q, i) { if (i) pen.lineTo(q[0], q[1]); else pen.moveTo(q[0], q[1]); });
+    pen.lineWidth = 3; pen.strokeStyle = side < 0 ? 'rgba(70,26,10,0.75)' : 'rgba(255,244,222,0.9)'; pen.stroke(); pen.restore();
+  }
+  function fallen(p) { return p.worst.knot ? ease((p.t - 0.55) / 0.45) : 0; }
+  function draw() {
+    if (!pen) return;
+    pen.setTransform(k, 0, 0, k, -view.x * k, -view.y * k);
+    plank();
+    pieces.forEach(hole);
+    pieces.forEach(function (p) {
+      var up = ease(p.t / 0.45), open = p.holds || p.worst.knot ? 0 : ease((p.t - 0.55) / 0.45), dx = 5 * up, dy = -(5 + 3.4 * p.s) * up - 1;
+      if (open > 0 && !p.line) p.line = crack(p);
+      (open > 0 ? [-1, 1] : [0]).forEach(function (side) {
+        pen.save(); pen.translate(dx, dy);
+        if (side) part(p, side, open); else whole(p, up, fallen(p));
+        pen.restore();
+      });
+    });
+    pieces.forEach(function (p) {
+      var out = fallen(p);
+      if (!out) return;
+      pen.save(); pen.translate(26 * out + 1130, 96 * out + 300); pen.rotate(0.5 * out); pen.translate(-1130, -300); pen.beginPath(); pen.ellipse(1130, 300, 46, 42, 0, 0, 7);
+      pen.save(); pen.shadowColor = 'rgba(50,18,6,0.5)'; pen.shadowBlur = 12 * k; pen.shadowOffsetX = 5 * k; pen.shadowOffsetY = 8 * k; pen.fillStyle = '#6E3422'; pen.fill(); pen.restore();
+      pen.clip(); plank(); pen.restore();
+    });
+    if (ghost) { pen.save(); place(ghost); pen.fillStyle = 'rgba(110,44,24,0.20)'; pen.fill(spoon, 'evenodd'); pen.lineWidth = 1.8 / ghost.s; pen.strokeStyle = '#5A2415'; pen.stroke(spoon); pen.restore(); }
+  }
+  function look() {
+    view = narrow.matches ? SMALL : WIDE;
+    var across = board.getBoundingClientRect().width || view.w;
+    k = Math.min(2.2, Math.max(1, across * Math.min(2, window.devicePixelRatio || 1) / view.w));
+    canvas.width = Math.round(view.w * k);
+    canvas.height = Math.round(view.h * k);
+    pen = canvas.getContext('2d');
+  }
+  function atRest() { return [laid.apply(null, view.whole), laid.apply(null, view.split)].map(function (p) { p.t = 1; return p; }); }
+  function load() {
+    if (!asked) asked = new Promise(function (done, failed) {
+      var image = new Image();
+      image.onload = function () { wood = image; done(); };
+      image.onerror = failed;
+      image.src = board.getAttribute('data-plank');
+    });
+    return asked;
+  }
+  function ready(then) {
+    if (pen) return then();
+    load().then(function () {
+      if (!pen) {
+        spoon = new Path2D(SPOON); rim = new Path2D(RIM); bowl = new Path2D(BOWL);
+        look();
+        pieces = atRest();
+        draw();
+        canvas.hidden = false;
+      }
+      then();
+    }, function () { kit.say('The plank could not be loaded. Try again when the connection is back.'); asked = null; });
+  }
+  narrow.addEventListener('change', function () { if (!pen) return; cancelAnimationFrame(frame); look(); ghost = null; from = null; pieces = atRest(); draw(); press(''); });
+  function spot(event) { var seat = board.getBoundingClientRect(), n = view.w / seat.width; return [view.x + (event.clientX - seat.left) * n, view.y + (event.clientY - seat.top) * n]; }
+  function drawn(p, q) {
+    var dx = q[0] - p[0], dy = q[1] - p[1], long = Math.hypot(dx, dy);
+    if (long < 60) return null;
+    var n = Math.min(view.w * 0.86, view.h * 1.2, Math.max(130, long));
+    if (Math.abs(dy) / long * n > view.h - 40) n = (view.h - 40) * long / Math.abs(dy);
+    dx *= n / long; dy *= n / long;
+    var m = 25 * n / 276 + 6, bx = Math.abs(dx) / 2 + m * Math.abs(dy) / n + 6, by = Math.abs(dy) / 2 + m * Math.abs(dx) / n + 6;
+    var cx = Math.max(view.x + bx, Math.min(view.x + view.w - bx, p[0] + dx / 2)), cy = Math.max(view.y + by, Math.min(view.y + view.h - by, p[1] + dy / 2));
+    return laid(cx, cy, -Math.atan2(dy, dx) * 180 / Math.PI, n);
+  }
+  board.addEventListener('pointerdown', function (event) {
+    if (event.button) return;
+    var id = event.pointerId, x = event.clientX, y = event.clientY;
+    if (event.pointerType === 'mouse') event.preventDefault();
+    board.setPointerCapture(id);
+    ready(function () { from = spot({ clientX: x, clientY: y }); });
+  });
+  board.addEventListener('pointermove', function (event) { if (!from) return; ghost = drawn(from, spot(event)); draw(); });
+  board.addEventListener('pointerup', function (event) {
+    if (!from) return;
+    var p = drawn(from, spot(event));
+    from = null; ghost = null;
+    if (p) { press(''); cut(p); } else { draw(); kit.say('Draw a longer line: from the bowl to the end of the handle.'); }
+  });
+  board.addEventListener('pointercancel', function () { from = null; ghost = null; draw(); });
+  function show(at) { press(at); ready(function () { cut(at === 'knot' ? laid(1080, 300, 0, 560) : laid.apply(null, view.clear)); }); }
+  buttons.forEach(function (button, i) {
+    button.addEventListener('click', function () { show(button.getAttribute('data-at')); });
+    button.addEventListener('keydown', function (event) {
+      var next = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: buttons.length - 1 }[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      next = buttons[(next + buttons.length) % buttons.length];
+      next.focus();
+      show(next.getAttribute('data-at'));
     });
   });
+  slide.addEventListener('input', function () {
+    ready(function () {
+      var angle = Number(slide.value);
+      slide.setAttribute('aria-valuetext', angle + ' degrees between handle and grain');
+      press('');
+      pieces = [];
+      cut(laid(view.turned[0], view.turned[1], angle, view.turned[2]), true);
+    });
+  });
+  fig.querySelector('[data-whole]').addEventListener('click', function () {
+    ready(function () { cancelAnimationFrame(frame); pieces = []; press(''); slide.value = '0'; draw(); kit.say('The plank is whole. Draw a line on it, from the bowl to the end of the handle.'); });
+  });
+  kit.seen(function (on) { if (on) load().catch(function () { asked = null; }); });
+  fig.querySelectorAll('.kn-hand[hidden]').forEach(function (one) { one.hidden = false; });
 });
