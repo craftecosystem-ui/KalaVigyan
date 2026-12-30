@@ -189,6 +189,20 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 }
 
+@media (min-width: 1024px) {
+  .kv-wide .spread:not(:has(> :not(.wide, style))) {
+    max-width: none;
+  }
+
+  :where(.kv-wide .spread > .kv-fig.wide) p {
+    max-width: 34em;
+  }
+
+  .kv-wide .spread > .kv-fig.wide .fig-notes {
+    columns: 3 18rem;
+  }
+}
+
 @media (min-width: 1200px) {
   .kv-wide .kv-rail-go {
     --rail-go-out: min(2px, 48px - var(--target));
