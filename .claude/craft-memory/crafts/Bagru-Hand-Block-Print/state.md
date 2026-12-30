@@ -1,6 +1,6 @@
 # Bagru Hand Block Print (Bagru, Rajasthan): state
 
-**Phase:** RESEARCH. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
+**Phase:** RESEARCH (lanes B and C), and BUILD of what stands on published facts. **Branch:** `craft/Bagru-Hand-Block-Print`, claimed 2026-12-30 at 14:20 IST. Taken over by the laptop the same day, about 16:15 IST, after a power cut at the machine that began it (issue 20).
 
 ## Blocked on a signed-in connection
 
@@ -12,11 +12,36 @@ New facts enter only through KalaVigyan's own server (`propose_facts`). The lapt
 
 | | Drafted | Sent | Published |
 |---|---|---|---|
-| Lane A | 72 (`proposals-a.json`, log in `research-a.md`) | 0 | 0 |
+| Lane A, closed as drafted | 93 from 23 works (`proposals-a.json`, log in `research-a.md`; the target was 140 from 42, and the log says what was searched and not found) | 0 | 0 |
 | Lane B | 0 | 0 | 0 |
 | Lane C | 0 | 0 | 0 |
 
 Lane A stays with the laptop's first helper, with the shell and this file. Lanes B and C went to two other helpers on 30 December, on the branches `craft-lane/bgr-research-b` and `craft-lane/bgr-research-c`; they are merged here when the lead says so.
+
+## What can be built now, and what waits
+
+A chapter cites published facts only. Drafted facts do not count until KalaVigyan publishes them.
+
+| Chapter | On published facts now | Waits |
+|---|---|---|
+| answer | whole | nothing (G03 stays unknown) |
+| cloth | leaf-canopy, motifs, round-skirt, who-wears | old-sari (B: G46); who-wears deepens with G47, motifs with G68 |
+| table | wrong-colours, red-pot, horseshoes, rekh-guide, block | A's drafts on the strike, blocks and days in the pot |
+| order | all six | hands-off deepens with C (G59), three-orders with C (G55) |
+| mud | all eight | A's drafts deepen three-muds, three-dusts, second-mud, no-fine-line |
+| colour | iron-harda, copper-pot, vat, feed-the-vat, two-greens | metal-mix (A: G11) |
+| ground | ground-words, ground-measured | cream-or-white (A: G01) and harda-tint (A: G02): the chapter's own answer |
+| place | four-answers, island, two-families, clay-from | under-bagru (B: G31, G33) |
+| water | wet-steps, dry-river, after-the-wash | well-falls (B: G33), effluent (B: G35) |
+| year | mud-year, drying | sky-budget (B: G40) |
+| history | ages-told, dabu-roads, dye-change, market-turns | what-survives (B: G43, G44, G46) |
+| people | men-women, name-chhipa, makers, how-many | one-month (C: G65) |
+| body | reach only | the whole chapter (C: G53, G54, G56) |
+| market | dye-shares, gi-unused, seventeen | metre (C: G60), five-in-hundred (C: G65, G74) |
+| what-if | whole, by the rules of `fig-working-cloth` | G04 and G08 stay unknown |
+| kin | all four | mud-kin deepens with B (G51) |
+| reading | read-back, words, ask | maker-speaks (C: G65), purple (A: G22; B: G45) |
+| sources | last, when every other chapter stands | all |
 
 ## Done
 

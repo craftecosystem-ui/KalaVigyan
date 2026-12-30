@@ -211,25 +211,162 @@
      "fields": [
       "PROCESS"
      ],
-     "statement": "A 2023 review of Indian block printing says Bagru black is made from rusted nails or horseshoes and jaggery left to rot for about 10 to 15 days.",
+     "statement": "Craftmark's note on block printing says Bagru black is made from rusted nails or horseshoes and jaggery left to rot for about 10 to 15 days.",
      "sources": [
       {
-       "url": "https://doi.org/10.22214/ijraset.2023.55832",
-       "title": "A Brief Studies on Block Printing Process in India, International Journal for Research in Applied Science and Engineering Technology 11(9), 2023",
-       "doi": "10.22214/ijraset.2023.55832",
+       "url": "http://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+       "title": "Block Printing, Craftmark",
        "quotes": [
         {
-         "text": "with jaggery (country sugar) allowed to rot for about 10-15 days.",
-         "locator": "Page 1318, section F, Bagru Black"
-        },
-        {
-         "text": "This is derived by mixing acidic solution of iron - often rusted nails/horse shoes etc.",
-         "locator": "Page 1318, section F, Bagru Black"
+         "text": "This is derived by mixing acidic solution of iron - often rusted nails/horse shoes etc. with jaggery (country sugar) allowed to rot for about 10-15 days.",
+         "locator": "Page 11, Bagru Black"
         }
        ]
       }
      ],
      "idempotency_key": "bgr-a-g05-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "In a 2025 test, the colour strength of iron black on harda-treated cotton, with organic cane jaggery in the ferment, rose from 6.02 on day 1 to 17.5 on day 11 and fell to 13.1 by day 30.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "Organic cane jaggery 6.02 10.21 14.32 17.5 16.33 15.92 14 13.63 13.1",
+         "locator": "Page 39, Table 2"
+        },
+        {
+         "text": "Days 1 4 7 11 14 18 21 26 30",
+         "locator": "Page 39, Table 2"
+        },
+        {
+         "text": "it was observed on the 11th day for organic cane jaggery liquors, 14th day for date palm jaggery liquors and 21st day for chemically washed cane jaggery liquors.",
+         "locator": "Page 39, section 3.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-10"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "The jaggery matters to a black like Bagru's syahi: in a 2025 test, iron with chemically washed cane jaggery needed 21 days for its deepest hue and gave the lowest peak strength of four sugars, 16.25.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "Kasim prepared from chemically washed cane jaggery produced the lowest K/S (16.25) in 21 days.",
+         "locator": "Page 39, section 3.3"
+        },
+        {
+         "text": "14th day for date palm jaggery liquors and 21st day for chemically washed cane jaggery liquors.",
+         "locator": "Page 39, section 3.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-11"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "In a 2025 test, harda-treated cotton dipped for a few seconds in fermented iron liquor developed its colour within one to two minutes, with no heat.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "The pre-mordanted fabric was simply dipped in the dye liquor for a few seconds and spread on a blotting paper to dry. The color developed on the fabric within 1-2 minutes.",
+         "locator": "Page 36, section 2.2.3"
+        },
+        {
+         "text": "Dyeing with Kasim does not require any energy consumption or heating.",
+         "locator": "Page 36, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-12"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "Black from fermented iron on harda-treated cotton stood washing and rubbing well in a 2025 test, but its fastness to light was poor.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "The color fastness to wet and dry rubbing were also found to be very good to excellent. However, the color fastness to light of the dyed samples was poor.",
+         "locator": "Page 40, section 3.4"
+        },
+        {
+         "text": "The color fastness of Kasim dyed samples to wash was observed to be good to excellent.",
+         "locator": "Page 40, section 3.4"
+        },
+        {
+         "text": "pre-mordanted using myrobalan nut powder",
+         "locator": "Page 39, section 3.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-13"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "The fermented iron black of Bagru and other Indian crafts had not been tested scientifically before, the authors of a 2025 paper found, though officials had written down the artisans' recipes.",
+     "sources": [
+      {
+       "url": "https://dergipark.org.tr/en/download/article-file/4246551",
+       "title": "Fermenting Kasim with Diverse Sugars: A Novel Approach to an Ancient Natural Dye, Aakanksha Agrawal, Sunita Aggarwal and Charu Gupta, Tekstil ve Muhendis 32(137), 2025",
+       "doi": "10.7216/teksmuh.1557325",
+       "quotes": [
+        {
+         "text": "the review of literature showed that Kasim has not been evaluated scientifically.",
+         "locator": "Page 35, Introduction"
+        },
+        {
+         "text": "based on the information provided by the prominent artisans of those crafts.",
+         "locator": "Page 35, Introduction"
+        },
+        {
+         "text": "Many traditional crafts of India, like Kalamkari, Bagh, Ajrakh, Bagru, Mata-ni-pachedi, etc.",
+         "locator": "Page 35, Introduction"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g05-14"
     },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
@@ -353,6 +490,196 @@
       }
      ],
      "idempotency_key": "bgr-a-g05-06"
+    }
+   ]
+  },
+  {
+   "batch": 2,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "ECOLOGY"
+     ],
+     "statement": "A working paper from O. P. Jindal Global University credits Bagru's bold designs and darker shades to two things: scarce water, and a reddish tinge that the water leaves on the cloth.",
+     "sources": [
+      {
+       "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+       "title": "Tracing the Journey of a Craft from embeddedness to commercialisation: A Case of Hand Block Printing from the Jaipur Region, Sakshi Tokas, Shivani Agarwal, Deepanshu Mohan and Jignesh Mistry, O. P. Jindal Global University, working paper",
+       "quotes": [
+        {
+         "text": "the scarcity of water in the Bagru village and the reddish tinge the water leaves on the fabric results in the Bagru hand block cloth having bold designs in darker shades of colour.",
+         "locator": "Section on Sanganer and Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g06-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "In a 2020 laboratory study of cotton dyed with madder, harda and alum in equal parts gave the strongest red: 3.67 in colour strength, against 1.66 for alum alone and 2.05 for harda alone.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "0:100 [harda (H): KAl2(SO4)2] + 4% madder 1.66",
+         "locator": "Page 19, Table 9"
+        },
+        {
+         "text": "50:50 [harda (H): KAl2(SO4)2] + 4% madder 3.67",
+         "locator": "Page 19, Table 9"
+        },
+        {
+         "text": "100:0 [harda (H): KAl2(SO4)2] + 4% madder 2.05",
+         "locator": "Page 19, Table 9"
+        },
+        {
+         "text": "(50:50 ratio), i.e. 10% harda and 10% natural potash alum applied in sequence, satisfies the most desirable required stoichiometric ratio for effective complexing showing maximum surface color strength (K/S value)",
+         "locator": "Page 18, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g11-01"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "Harda alone does not give cotton enough madder colour or fastness, a 2020 study found; it needs the metal in alum beside it.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "the application of harda alone containing chebulinic acid is not found to provide sufficient color yield and color fastness for these natural dyes",
+         "locator": "Page 19, section 2.2.3"
+        },
+        {
+         "text": "when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result on the subsequent dyeing with madder",
+         "locator": "Page 19, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g11-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "MATERIALS"
+     ],
+     "statement": "More harda and alum is not better: in a 2020 test, 20 per cent of each made madder-dyed cotton less fast to washing and rubbing than 10 per cent of each.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+         "locator": "Page 20, section 2.2.3"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g11-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "ECONOMICS"
+     ],
+     "statement": "Studio Bagru writes that printed cloth at Bagru used to rest five to seven days before its first wash, so that the colour could take; with orders waiting it now gets two or three.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Printed cloth used to rest five to seven days before its first wash, so that the colour could take. With orders waiting, it gets two or three.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g07-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "On cotton prepared with harda and alum, a 2020 study found the red of madder grew slowly from 40 to 65 degrees Celsius, held to 80 and weakened above that.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "a slow increase to a small extent from 40 to 65°C whereafter it almost remains same or at par up to 80°C, after which there is a further decrease beyond 80°C up to 95°C.",
+         "locator": "Page 21, section 2.2.4"
+        },
+        {
+         "text": "for a double pre-mordanted cotton with high coordinating capacity of mordantable natural dyes like madder",
+         "locator": "Page 20, section 2.2.4"
+        },
+        {
+         "text": "synergistic action of harda and potash alum both as pre-mordanting agents",
+         "locator": "Page 20, section 2.2.4"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g10-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "CHEMISTRY",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "An hour in the pot was enough in a 2020 laboratory test: the colour of madder on cotton prepared with harda and alum was strongest at 60 minutes and gained nothing up to 120.",
+     "sources": [
+      {
+       "url": "https://www.intechopen.com/chapters/72769",
+       "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+       "licence": "CC BY 3.0",
+       "doi": "10.5772/intechopen.92601",
+       "quotes": [
+        {
+         "text": "Thus, the K/S value is maximum for 60-min dyeing time.",
+         "locator": "Page 20, section 2.2.4"
+        },
+        {
+         "text": "synergistic action of harda and potash alum both as pre-mordanting agents",
+         "locator": "Page 20, section 2.2.4"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g10-04"
     },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
@@ -467,12 +794,7 @@
       }
      ],
      "idempotency_key": "bgr-a-g12-01"
-    }
-   ]
-  },
-  {
-   "batch": 2,
-   "facts": [
+    },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "MATERIALS",
@@ -651,7 +973,12 @@
       }
      ],
      "idempotency_key": "bgr-a-g16-01"
-    },
+    }
+   ]
+  },
+  {
+   "batch": 3,
+   "facts": [
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "DESIGN",
@@ -756,6 +1083,56 @@
       }
      ],
      "idempotency_key": "bgr-a-g18-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "PHYSICS"
+     ],
+     "statement": "A paper from the Textile Commissioner's office explains why dabu goes into a cold bath: dyed hot or handled roughly, the mud may come off or bleed and spoil the whole design.",
+     "sources": [
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "Process is to be carried out in cold, less vigorously",
+         "locator": "Section 7, Dabu Resist"
+        },
+        {
+         "text": "or else mud printed motifs may leach out or bleed, spoiling the whole design.",
+         "locator": "Section 7, Dabu Resist"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g19-03"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "DESIGN"
+     ],
+     "statement": "The soft edge of a dabu print comes from colour creeping under the mud by capillary action, says a paper from the Textile Commissioner's office.",
+     "sources": [
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "motif get a beautiful light and soft tonal effect due to capillary action of colour in resist area.",
+         "locator": "Section 7, Dabu Resist"
+        },
+        {
+         "text": "spoiling the whole design. The edges of the mud",
+         "locator": "Section 7, Dabu Resist"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g19-04"
     },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
@@ -910,12 +1287,7 @@
       }
      ],
      "idempotency_key": "bgr-a-g21-01"
-    }
-   ]
-  },
-  {
-   "batch": 3,
-   "facts": [
+    },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "DESIGN",
@@ -1053,7 +1425,12 @@
       }
      ],
      "idempotency_key": "bgr-a-g23-03"
-    },
+    }
+   ]
+  },
+  {
+   "batch": 4,
+   "facts": [
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "PROCESS",
@@ -1375,12 +1752,7 @@
       }
      ],
      "idempotency_key": "bgr-a-g25-02"
-    }
-   ]
-  },
-  {
-   "batch": 4,
-   "facts": [
+    },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
      "field": "CHEMISTRY",
@@ -1422,6 +1794,170 @@
       }
      ],
      "idempotency_key": "bgr-a-g27-02"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "DESIGN",
+     "fields": [
+      "GEOGRAPHY"
+     ],
+     "statement": "Not every Bagru ground is cream: a paper from the Textile Commissioner's office says the cloth is very often dyed indigo blue, green or black, and calls Sanganer's ground white or pastel.",
+     "sources": [
+      {
+       "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+       "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+       "quotes": [
+        {
+         "text": "Very often the ground is dyed in Indigo blue, green and black.",
+         "locator": "Section 5, Bagru Print"
+        },
+        {
+         "text": "Traditional Sanganeri prints are always on a white or pastel colour background",
+         "locator": "Section 5, Sanganeri Print"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g01-07"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PHYSICS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "Craftmark's note says a block printer strikes the back of the handle hard with the fist so that the impression registers, and that a point on the block guides the next one; it names Bagru among the main centres.",
+     "sources": [
+      {
+       "url": "http://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+       "title": "Block Printing, Craftmark",
+       "quotes": [
+        {
+         "text": "When the block is applied to the fabric, it is slammed hard with the fist on the back of the handle so that a good impression may register. A point on the block serves as a guide for the repeat impression",
+         "locator": "Page 6, Printing Process"
+        },
+        {
+         "text": "The main centers where block printing is practiced are:",
+         "locator": "Page 3, Regions"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-11"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "ECONOMICS"
+     ],
+     "statement": "Teak and sheesham grew scarce and dear, so many Bagru blocks are now cut in a softer, cheaper local timber the carvers call rordha, though printers still ask for sheesham for very fine outlines.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Teak and sheesham became scarce and expensive, so many blocks are now cut in a softer, cheaper local timber the carvers call rordha. Printers still ask for sheesham when an outline is very fine.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-12"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "PROCESS"
+     ],
+     "statement": "New printing blocks are soaked in oil for 10 to 15 days to soften the grain of the timber, says Craftmark, which describes block printing at Bagru.",
+     "sources": [
+      {
+       "url": "http://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+       "title": "Block Printing, Craftmark",
+       "quotes": [
+        {
+         "text": "The new blocks are soaked in oil for 10-15 days to soften the grains in the timber.",
+         "locator": "Page 4, Tools"
+        },
+        {
+         "text": "Bagru a small town situated 32 kms south-west of Jaipur is famous for its traditional hand block printed fabrics.",
+         "locator": "Page 3, Block printing at Bagru"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g24-13"
+    }
+   ]
+  },
+  {
+   "batch": 5,
+   "facts": [
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "Studio Bagru writes that Bagru's red now usually comes from synthetic alizarin instead of madder root, and that many of its indigo vats are synthetic too.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Red now usually comes from synthetic alizarin instead of madder root, and many indigo vats are synthetic too.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-11"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "PROCESS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "Bagru's cloth was once rinsed in the river; now it is washed in concrete tanks, though still dried on open ground, writes Studio Bagru.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "Cloth that was once rinsed in it is now washed in concrete tanks. It is still dried on open ground.",
+         "locator": "Section on the river"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-12"
+    },
+    {
+     "craft_slug": "Bagru-Hand-Block-Print",
+     "field": "MATERIALS",
+     "fields": [
+      "HISTORY"
+     ],
+     "statement": "The Bagru cluster study, as Studio Bagru reports it, found printers still making their own harda, indigo, pomegranate, iron black and alum red, while other natural dyes were giving way to synthetic ones.",
+     "sources": [
+      {
+       "url": "https://www.studiobagru.com/bagru",
+       "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+       "quotes": [
+        {
+         "text": "When the cluster study was written, printers were still preparing harda, indigo, pomegranate, iron black and alum red themselves. The other natural dyes were giving way to synthetic ones.",
+         "locator": "Section on the work"
+        }
+       ]
+      }
+     ],
+     "idempotency_key": "bgr-a-g60-13"
     },
     {
      "craft_slug": "Bagru-Hand-Block-Print",
