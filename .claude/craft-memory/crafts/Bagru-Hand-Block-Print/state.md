@@ -72,9 +72,10 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52743510132 | 99c3c65c | passed | at 360: kin, ground, reading and differ in light; answer, order, mud, place, market, table in dark. |
 | 52744517338 | 23d8ea97 | passed | cloth (foot), body and kin at 360 light, after their last changes. |
 | 52748515221 | 653f08d1 | passed | after the comparison: cloth, table, order, mud, colour, ground, water, history, people, body, kin, reading at 1440; cloth, colour, body in dark and water, people in light at 360; repairs made |
-| 52749389069 | 7f93a40a | passed | the repairs at 1440 (table, order, mud, colour, history, people); history in dark, and table, ground and mud in light at 360. **This is the page as it stands** |
+| 52749389069 | 7f93a40a | passed | the repairs at 1440 (table, order, mud, colour, history, people); history in dark, and table, ground and mud in light at 360. Also cloth to ground, history, people, body and kin in dark at 360 |
+| the run on this commit | | see the branch | fig-sunlight recoloured, three source lists trimmed. **The page as it stands** |
 
-Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark; the ones that did sink into the dark page are mended (fig-round-skirt now lies on a light sheet).
+Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark. The runner now counts 24 strokes and 15 fills (20 and 13 before), since the new drawings lie on light sheets too and its check measures against the dark page. Each chapter with one was opened in dark at 360: nothing drawn was lost to sight.
 
 ### Against the bar (30 December)
 
@@ -85,6 +86,31 @@ Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. L
 | Bidriware | 594 | 107 | 75 |
 | Bagru, before | 346 | 29 | 60 |
 | Bagru, now | 367 | 41 | 67 |
+
+Chapter by chapter, against the nearest chapter of each page (cited sentences / works / figures):
+
+| Bagru | Agates | Mahabalipuram | Bidriware |
+|---|---|---|---|
+| answer 9/3/1 | answer 12/7/1 | answer 6/3/1 | answer 6/3/1 |
+| cloth 15/5/4 | work 19/10/5 | work 28/12/4 | work 43/31/5 |
+| table 24/5/5 | breaking 29/9/5 | steel 30/9/5 | bench 36/14/8 |
+| order 36/6/6 | drilling 30/8/6 | making 51/17/6 | inlay 32/15/5 |
+| mud 41/13/9 | inside 19/6/3 | grain 20/12/3 | keeping 14/11/3 |
+| colour 41/14/7 | fire 48/19/5 | rocks 24/10/4 | black 30/14/4 |
+| ground 12/7/3 | akik 31/14/3 | voice 12/8/2 | why 26/7/4 |
+| place 21/4/4 | gravel 28/10/3 | land 38/25/4 | bidar 17/9/3 |
+| water 16/3/3 | gravel 28/10/3 | salt 35/8/5 | soil 40/20/5 |
+| year 7/2/2 | year 28/18/3 | none | none |
+| history 22/5/4 | history 76/25/6 | history 49/24/5 | origins 39/22/4 |
+| people 12/8/4 | hands 40/9/4 | carvers 40/20/5 | makers 71/28/5 |
+| body 7/3/2 | dust 22/11/4 | none | body 18/7/3 |
+| market 14/6/3 | market 18/7/4 | market 48/21/4 | market 39/19/5 |
+| what-if 8/3/1 | what-if 10/7/1 | what-if 0/3/1 | what-if 2/5/1 |
+| kin 18/12/3 | kin 7/9/1 | kin 13/14/2 | kin 20/24/3 |
+| reading 35/9/5 | reading 93/21/5 | reading 146/26/2 | reading 52/30/4 |
+| differ 25/8/1 | differ 63/26/1 | differ 49/21/1 | differ 21/34/1 |
+
+The figures newly cite 31 facts and 12 works. Some of the cited sentences are one word long (the colours of fig-dye-plants, the tiles of fig-wet-steps), so the sentence count flatters the page a little. Year, market, place, what-if and differ were compared and left as they are: no published fact was left over for them that would not repeat; they wait for the facts in `sending-order.md`.
 
 Pictures went from 10 to 18. In cited sentences and works the page is still well short of the bar, thinnest in body, ground, people and year: that is what the 371 facts waiting to be sent are for (`sending-order.md`).
 

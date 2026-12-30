@@ -121,7 +121,7 @@ V&A pictures are 2 of 18, both at most 768 px.
 | V5 | `fig-ground-measured` | Five or more cloths from each town with bare ground: Sanganeri's credited pictures first |
 | V6 | opener of The printers | A maker's portrait, with consent |
 
-Openverse stopped answering part of the way (too many requests), and Commons' search was busy for most queries. The picture lane should run these again, slowly: Kaladera, dabu, hand block printing Rajasthan, printing blocks Jaipur, indigo vat, babul gum, alum, jaggery, dry pond.
+Openverse stopped answering part of the way (too many requests), and Commons' search was busy for most queries. A second, slow search of Commons on 30 December was throttled again, gave one picture (`dabu-three-blues`) and was stopped. The picture lane should run these again, slowly: Kaladera, dabu, hand block printing Rajasthan, printing blocks Jaipur, indigo vat, babul gum, alum, jaggery, dry pond.
 
 ## Looked at and left out
 
