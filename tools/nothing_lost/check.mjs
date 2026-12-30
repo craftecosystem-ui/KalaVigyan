@@ -4,7 +4,7 @@ import { createServer } from "node:http";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 
 import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
@@ -24,12 +24,14 @@ const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${cor
 const CORRECTIONS = JSON.parse(readFileSync(join(ROOT, "tools", "nothing_lost", "corrections.json"), "utf8"));
 const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
 
+const SERVING = ["frontend/public/monographs", "frontend/app/monographs/wide", "frontend/app/wide-tokens.css", "frontend/lib/server/builtPageWide.ts"];
+
 function mainFolder() {
   const folder = mkdtempSync(join(tmpdir(), "nothing-lost-main-"));
   const packed = join(folder, "main.tar");
-  execFileSync("git", ["archive", "--format=tar", "-o", packed, values.against, "frontend/public/monographs"], { cwd: ROOT });
+  execFileSync("git", ["archive", "--format=tar", "-o", packed, values.against, ...SERVING], { cwd: ROOT });
   execFileSync("tar", ["-xf", "main.tar"], { cwd: folder });
-  return join(folder, "frontend", "public");
+  return join(folder, "frontend");
 }
 
 function serve(folder, page) {
@@ -195,8 +197,9 @@ const servers = [];
 let bases;
 if (local) {
   const folder = mainFolder();
-  servers.push(await serve(folder, (_, html) => html), await serve(join(FRONTEND, "public"), (name, html) => builtPageWide(name, html, wideStyles(name, FRONTEND))));
-  bases = names.filter((name) => existsSync(join(folder, "monographs", name, "index.html"))).map((name) => [name, ...servers.map(({ base }) => `${base}/page/${name}`)]);
+  const main = await import(pathToFileURL(join(folder, "lib", "server", "builtPageWide.ts")).href);
+  servers.push(await serve(join(folder, "public"), (name, html) => main.builtPageWide(name, html, main.wideStyles(name, folder))), await serve(join(FRONTEND, "public"), (name, html) => builtPageWide(name, html, wideStyles(name, FRONTEND))));
+  bases = names.filter((name) => existsSync(join(folder, "public", "monographs", name, "index.html"))).map((name) => [name, ...servers.map(({ base }) => `${base}/page/${name}`)]);
 } else bases = names.map((path) => [path, new URL(path, values.old).href, new URL(path, values.new).href]);
 
 const browser = await chromium.launch();

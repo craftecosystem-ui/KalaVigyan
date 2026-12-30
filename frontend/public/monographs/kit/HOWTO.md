@@ -58,7 +58,8 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
 ## How to check
 
 1. The stitch passes, and its count of sentences, sources and figures is not lower than before.
-2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's stored page with yours. Every
+2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's page, served by main's own
+   code, with yours. Every
    sentence, citation, credit, link, picture, drawing and figure of main must be there, unchanged and in its
    order; whatever is seen on main at 360, 1440 and 1920 must still be seen; every control of main is used on
    both pages at 1440 and must be free to press and end the same. It prints what is missing and fails. Every
