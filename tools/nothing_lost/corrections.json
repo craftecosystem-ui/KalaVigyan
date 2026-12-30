@@ -1,65 +1,44 @@
 [
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "Fig. #fig-murti-stages, the pencil line",
-    "now": "Fig. #fig-pencil-line, the pencil line",
-    "reason": "Row 1, Pencil: the pencil line is drawn in the figure titled \"Pencil rubs off; the scored line stays\"."
+    "page": "bidriware",
+    "figure": "black",
+    "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc away.",
+    "now": "Blackening starts with a loss: the ammonium chloride in the bath helps the zinc out of the metal.",
+    "reason": "said more plainly"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "Fig. #fig-murti-stages, the pencil line",
-    "now": "Fig. #fig-pencil-line, the pencil line",
-    "reason": "Row 2, Scored: the same figure says \"the same line scored over with a tool\"."
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "Bidar and Hyderabad, and the line between",
+    "now": "1956: a border moves, and many makers move too",
+    "reason": "the heading says the finding"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "the carver’s rough-shaping with a tagi, Fig. #fig-time-map",
-    "now": "the carver’s rough-shaping with a tagi, Fig. #fig-two-orders",
-    "reason": "Row 3, Roughed out: the two orders of work say \"rough-shaped with a tagi\"."
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "Who has looked, and with what",
+    "now": "Four ways of looking, and none settles the black alone",
+    "reason": "the heading says the finding"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "the GI’s finished surfaces; Fig. #fig-blow-too-many",
-    "now": "the GI’s finished surfaces; Fig. #fig-finish",
-    "reason": "Row 7, Finished: the figure of the finishes goes from file marks to zinc powder."
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "The fort’s walls, read",
+    "now": "A wall of the same red rock it stands on",
+    "reason": "the heading says the finding"
   },
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-which-mountain",
-    "was": "The marks stand at the district centres, as on Fig. #fig-forest-quarry",
-    "now": "The marks stand at the district centres, as on Fig. #fig-stone-map",
-    "reason": "The stone map's key says its circles stand at their district's centre."
+    "page": "bidriware",
+    "figure": "fig-exposure",
+    "was": "What the bench gives off",
+    "now": "What the bench may give off",
+    "reason": "the source says only that workers may be exposed"
   },
   {
-    "page": "nizamabad-black-pottery",
-    "figure": "fig-story",
-    "was": "The vase traced in the first figure, drawn at each step",
-    "now": "The vase traced in Fig. #fig-close-the-lid, drawn at each step",
-    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
-  },
-  {
-    "page": "nizamabad-black-pottery",
-    "figure": "what-if",
-    "was": "drawn on the vase traced in the first figure.",
-    "now": "drawn on the vase traced in Fig. #fig-close-the-lid.",
-    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
-  },
-  {
-    "page": "nizamabad-black-pottery",
-    "figure": "fig-two-blacks",
-    "was": "air at the outer face, after",
-    "now": "air at the outer face",
-    "reason": "The lecture notes on Black-and-Red Ware say which parts got air and which did not, and give no order in time."
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-one-slice",
-    "was": "The GI journal makes a typical Mamallapuram piece in six stages",
-    "now": "The GI journal says a typical Mamallapuram piece is done in six stages",
-    "reason": "The journal describes the work, it does not make the piece; its words are \"A typical stone sculpture of Mammalapuram is done is six stages.\""
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "The buffing that follows the bath shakes the soft gold out.",
+    "now": "Buffing and polishing shake the soft gold out, so it waits until the last colouring is done.",
+    "reason": "source 25 puts the gold in after the final colouring, because buffing and polishing loosen it; the page said the opposite order in one place"
   }
 ]
