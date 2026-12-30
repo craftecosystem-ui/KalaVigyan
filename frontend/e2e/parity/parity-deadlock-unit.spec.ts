@@ -28,6 +28,14 @@ test("a page held by a frame whose tiles were done without the signal is the com
   expect(compositorDeadlock(LOCKED)).toEqual({ pid: 7, waitedMs: 16_000 });
 });
 
+test("the deadlock is known by how long it held, also when closing the page ended the wait and the frame before the log did", () => {
+  const closed = event("PendingTree:waiting", "e", 2000 + 16 * SECOND, COMPOSITOR, TREE);
+  const lastTiles = event("TileManager::DidFinishRunningTileTasksRequiredForActivation", "X", 2001 + 16 * SECOND, COMPOSITOR);
+  const whole = event("LayerTreeHost::WaitForCommitCompletion", "X", 2000, MAIN, { dur: 16 * SECOND });
+  expect(compositorDeadlock([...LOCKED, closed, lastTiles, event("LayerTreeHost::WaitForCommitCompletion", "E", 2000 + 16 * SECOND, MAIN)])).toEqual({ pid: 7, waitedMs: 16_000 });
+  expect(compositorDeadlock([...LOCKED.filter((one) => one.name !== whole.name), whole, closed, lastTiles])).toEqual({ pid: 7, waitedMs: 16_000 });
+});
+
 test("a wait that ended, a frame that was shown, a signal that came and a short wait are not the deadlock", () => {
   const last = LOCKED.at(-1) as TraceEvent;
   expect(compositorDeadlock([])).toBeNull();
