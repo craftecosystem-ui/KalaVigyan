@@ -104,6 +104,8 @@
 #fig-seventeen .tg-ctl { margin-top: var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 var(--space-4); align-items: center; } #fig-seventeen .tg-ctl label { grid-column: 1 / -1; font: var(--tg-name); color: var(--tg-quiet); } #fig-seventeen .tg-ctl b { color: var(--tg-text); } #fig-seventeen .tg-ctl input { width: 100%; height: var(--tg-press); accent-color: var(--tg-pick); } #fig-seventeen .tg-ctl .kv-btn { min-height: var(--tg-press); min-width: 6em; }
 #fig-seventeen .tg-said { min-height: 8.5em; margin-top: var(--space-4); } #fig-seventeen .tg h4 { font: var(--tg-head); color: var(--tg-text); } #fig-seventeen .tg-said p, #fig-seventeen .tg-all p { margin-top: 4px; font: var(--tg-read); color: var(--tg-text); }
 #fig-seventeen .tg-all { display: grid; gap: var(--space-6); } #fig-seventeen .tg-all svg { display: block; width: 100%; margin-bottom: var(--space-3); } @media (min-width: 640px) { #fig-seventeen .tg-all { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); } }
+#fig-seventeen .fig-body { container-type: inline-size; }
+@container (min-width: 1240px) { #fig-seventeen { --tg-width: none; } #fig-seventeen .tg-live { max-width: none; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; } #fig-seventeen .tg-ask, #fig-seventeen .tg-q { grid-column: 1 / -1; } #fig-seventeen .tg-pic { grid-row: 3 / span 2; } #fig-seventeen .tg-ctl { margin-top: 0; } }
 @media print { #fig-seventeen .tg-live { display: none !important; } #fig-seventeen .tg-all[hidden] { display: grid !important; } }
 </style>
 <div class="kv-wrap kv-chapter">

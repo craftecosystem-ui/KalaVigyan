@@ -109,6 +109,8 @@
 #fig-molecule .ml h4 { font: var(--ml-head); color: var(--ml-text); } #fig-molecule .ml p { margin-top: 4px; font: var(--ml-read); color: var(--ml-text); } #fig-molecule .ml-said { min-height: 9em; } #fig-molecule .ml-all { display: grid; gap: var(--space-5); } #fig-molecule .ml-all svg { display: block; width: 100%; max-width: 420px; margin-bottom: var(--space-2); }
 #fig-molecule .ml-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-block: var(--space-4); font: var(--ml-name); color: var(--ml-quiet); } #fig-molecule .ml-key li { display: flex; align-items: center; gap: 6px; } #fig-molecule .ml-key svg { width: 18px; height: 18px; }
 @media (min-width: 900px) { #fig-molecule .ml.is-live { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
+#fig-molecule .fig-body { container-type: inline-size; }
+@container (min-width: 1240px) { #fig-molecule .ml.is-live { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); column-gap: var(--space-7); } #fig-molecule .ml-stage svg { height: min(70vh, 680px); } }
 @media print { #fig-molecule .ml-live, #fig-molecule .ml-said { display: none !important; } #fig-molecule .ml-all[hidden] { display: grid !important; } #fig-molecule .ml.is-live { grid-template-columns: 1fr; } }
 </style>
 <div class="kv-wrap kv-chapter">

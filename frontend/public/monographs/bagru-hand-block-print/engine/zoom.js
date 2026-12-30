@@ -20,6 +20,14 @@
       view.y = H <= h * 2 ? H / 2 : Math.max(h, Math.min(H - h, view.y));
       return view;
     }
+    function fit() {
+      var b = base();
+      inner.style.width = (W * b).toFixed(1) + 'px';
+      inner.style.height = (H * b).toFixed(1) + 'px';
+      inner.style.left = '0';
+      inner.style.top = '0';
+      draw();
+    }
     function draw() {
       clamp(now);
       var b = base() * now.z, left = stage.clientWidth / 2 - now.x * b, top = stage.clientHeight / 2 - now.y * b;
@@ -115,7 +123,7 @@
     stage.setAttribute('aria-label', 'The picture. Plus and minus change the size, arrow keys move it.');
     stage.classList.add('is-live');
     one('keys').hidden = false;
-    if ('ResizeObserver' in window) new ResizeObserver(draw).observe(stage);
-    draw();
+    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(stage);
+    fit();
   }
 })();

@@ -92,6 +92,8 @@
 @media (min-width: 1024px) { #fig-travel .tv { grid-template-columns: minmax(0, 1fr) var(--tv-side); column-gap: var(--space-6); } #fig-travel .tv-steps { display: none; } }
 #fig-travel .tv-names { display: none; margin-top: var(--space-4); border-top: 1px solid var(--tv-frame); } #fig-travel .tv-names button { display: grid; grid-template-columns: 1.6em 1fr; width: 100%; min-height: var(--tv-press); align-items: center; padding: 4px 8px; border: 0; border-bottom: 1px solid var(--tv-hair); background: none; color: var(--tv-text); font: var(--tv-name); line-height: 1.35; font-weight: 500; text-align: start; cursor: pointer; } #fig-travel .tv-names b { color: var(--tv-route); } #fig-travel .tv-names [aria-current="step"] { background: var(--tv-pick-ground); box-shadow: inset 3px 0 0 var(--tv-pick); }
 @media (min-width: 1024px) { #fig-travel .tv-names { display: block; } }
+#fig-travel .fig-body { container-type: inline-size; }
+@container (min-width: 1240px) { #fig-travel .tv { grid-template-columns: min(62%, 88vh) minmax(0, 1fr); column-gap: var(--space-7); } #fig-travel .tv-side { max-width: 46rem; } }
 @media print { #fig-travel .tv-names, #fig-travel .tv-keys, #fig-travel .tv-card { display: none !important; } #fig-travel .tv-list[hidden] { display: grid !important; } }
 </style>
 <div class="kv-wrap kv-chapter">

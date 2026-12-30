@@ -149,6 +149,8 @@
 #fig-working-cloth .bn-diary { grid-column: 1; }
 #fig-working-cloth .bn { grid-template-rows: auto 1fr; }
 }
+#fig-working-cloth .fig-body { container-type: inline-size; }
+@container (min-width: 1240px) { #fig-working-cloth .bn { grid-template-columns: min(56%, 86vh) minmax(0, 1fr); column-gap: var(--space-7); } }
 @media print { #fig-working-cloth [data-tools], #fig-working-cloth .bn-air, #fig-working-cloth .bn-said, #fig-working-cloth .bn-ghost, #fig-working-cloth .bn-bath { display: none !important; } }
 </style>
 <div class="kv-wrap kv-chapter">

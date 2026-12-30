@@ -112,6 +112,8 @@
 #fig-lotus-near .zc h4 { font: var(--zc-head); color: var(--zc-text); } #fig-lotus-near .zc h4 button { min-height: var(--zc-press); padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; } #fig-lotus-near .zc h4 button:disabled { min-height: 0; cursor: default; opacity: 1; } #fig-lotus-near .zc h4 button:not(:disabled):hover { text-decoration: underline; } #fig-lotus-near .zc h4 button:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
 #fig-lotus-near .zc h4 b { color: var(--zc-mark); } #fig-lotus-near .zc-side p { margin-top: 4px; font: var(--zc-read); color: var(--zc-text); }
 @media (min-width: 900px) { #fig-lotus-near .zc { grid-template-columns: minmax(0, 1.35fr) minmax(0, var(--zc-side)); } }
+#fig-lotus-near .fig-body { container-type: inline-size; }
+@container (min-width: 1240px) { #fig-lotus-near .zc { grid-template-columns: minmax(0, 2.2fr) minmax(0, var(--zc-side)); } #fig-lotus-near .zc-stage.is-live { aspect-ratio: auto !important; height: min(84vh, 900px); } }
 @media print { #fig-lotus-near .zc-keys { display: none !important; } }
 </style>
 <div class="kv-wrap kv-chapter">
