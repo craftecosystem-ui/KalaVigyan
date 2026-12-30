@@ -1,9 +1,6 @@
 {
   "pages": ["ajrakh", "bidriware"],
-  "widths": [360, 834, 1200, 1440],
-  "states": [
-    { "name": "", "scheme": "light", "set": {} },
-    { "name": "large", "scheme": "light", "set": { "kv-text": "true", "kv-contrast": "true", "kv-motion": "true", "kalavigyan_preferences": "{\"theme\":\"light\",\"largerText\":true,\"highContrast\":\"high\",\"reducedMotion\":true}" } }
-  ],
+  "widths": [360, 1440, 1920],
+  "states": [{ "name": "", "scheme": "light", "set": {} }],
   "whole": true
 }
