@@ -1,0 +1,470 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "The Bagru cluster study, as Studio Bagru reports it, found printers still making their own harda, indigo, pomegranate, iron black and alum red, while other natural dyes were giving way to synthetic ones.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+     "quotes": [
+      {
+       "text": "When the cluster study was written, printers were still preparing harda, indigo, pomegranate, iron black and alum red themselves. The other natural dyes were giving way to synthetic ones.",
+       "locator": "Section on the work"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-13"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "The Craft Revival Trust says Bagru's Chippas once printed coarse, hard-wearing reja cotton for local tribal and peasant communities, and now print finer cloth for a mostly urban market.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "In the past the Chippa community of printers had block-printed on coarse hardwearing Reja cotton for the local tribal and peasant communities.",
+       "locator": "Section on Bagru"
+      },
+      {
+       "text": "Now printing largely for a new urban market, the base textiles has been replaced by finer textured weaves.",
+       "locator": "Section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "The Craft Revival Trust says Bagru keeps its palette of deep red, indigo blue, green, iron black and marigold yellow, though chemical dyes have largely replaced the natural ones.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "the color palette of deep red, indigo-blue, green, iron-black and marigold yellow remains the same even though chemical dyes have largely replaced the natural dyes of the past.",
+       "locator": "Section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "At Bagru clay is blocked onto the cloth at different stages, to keep a colour already there from further dips, writes the Craft Revival Trust.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "The specially prepared impermeable clay is blocked onto the textile at different stages to safeguard and retain the base color from additional dye dips.",
+       "locator": "Section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The colours and motifs of Bagru's printed cloth showed a wearer's marital status and ethnic identity, writes the Craft Revival Trust.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "the colors and motifs printed indicated marital status and distinguished the ethnic identity of the wearer.",
+       "locator": "Section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "In a paper on natural dyeing Uzramma writes that alizarin from coal tar has replaced manjistha, and German chemical indigo the natural kind, with the same materials used by the Chippas of Bagru, Sanganer and Kaladera.",
+   "sources": [
+    {
+     "url": "https://kalpavriksh.org/wp-content/uploads/2019/05/Natural-Dyeing-paper-December-2001.pdf",
+     "title": "A future vision for natural dyeing in India, Uzramma, December 2001",
+     "quotes": [
+      {
+       "text": "though alizarin (derived from coal tar) has replaced manjistha and German chemical 'indigo' its natural form.",
+       "locator": "Printing in Sind and Rajasthan"
+      },
+      {
+       "text": "The same materials, resist and techniques are used by the Chippas, block printers, of Bagru, Sanganer and Kaladera in Rajasthan",
+       "locator": "Printing in Sind and Rajasthan"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The Registry's journal gives Bagru's block shapes as rectangular, square, circular, oval and segmental.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "shapes are rectangular, square, circular, oval, segmental etc.",
+       "locator": "Page 24, Bunta"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "In the Registry's list of Bagru goods, the women's lugdi or odhani is 2.60 to 2.80 metres long and 1.20 to 1.60 metres wide.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "Lugdi (Chadar ki L : 2.60 to 2.80 M.",
+       "locator": "Page 14, table row 3"
+      },
+      {
+       "text": "lugdi, Chadar W : 1.20 to 1.60 M. Women garments",
+       "locator": "Page 14, table row 3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The Registry's journal warns that air trapped in the folds of Bagru's cloth gives patchy blue, since indigo does not react in the presence of air.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "any air trapped in the folds or pleats will give “patchy” dyeing.",
+       "locator": "Page 22, Indigo dyeing"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The Registry's journal says beating harda-treated cloth at Bagru with a wooden mallet opens up the fibre to accept the dye, besides knocking out loose powder.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "beaten with a wooden mallet to remove excess ‘harda’ powder and open up the fiber to accept the dye.",
+       "locator": "Page 20, Tannin"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "Raj and Choudhuri say the harda fruit used at Bagru is ground to powder together with its seed.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "This fruit along with its seed is powdered and mixed with water.",
+       "locator": "Book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Accounts differ on how long Bagru's blocks take: The Kindcraft gives one or two days for a single block, Impart about a week to carve and season a set.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "It can take one or two days to carve and prepare a single block",
+       "locator": "profile"
+      }
+     ]
+    },
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing (Impart Encyclopedia of Art, 2022)",
+     "quotes": [
+      {
+       "text": "the process of carving and seasoning each block set taking about a week",
+       "locator": "article"
+      },
+      {
+       "text": "The blocks are carved out of sheesham wood",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The three blocks of a Bagru design take three to six days to carve as a set, says Studio Bagru.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "A design is normally three blocks: the rekh, which prints the outline; the datta, which fills it; and the gadh, which prints the ground. A set takes three to six days to carve.",
+       "locator": "The block"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Bagru's block carvers are not Chhipa: Studio Bagru, drawing on a study of the cluster, traces them to Muslim families from Farrukhabad in Uttar Pradesh.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru and its printers (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "The printers are Chhipa, but the people who carve their blocks are not. The cluster study traces them to Muslim families from Farrukhabad in Uttar Pradesh.",
+       "locator": "The carvers came after the flood"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "After the flood of July 1981 in Jaipur left block carvers without work, a few moved to Bagru and set up in the potters' lane, says Studio Bagru.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru and its printers (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "In July 1981 Jaipur flooded.",
+       "locator": "The carvers came after the flood"
+      },
+      {
+       "text": "Many of the carvers were left without work. Some went home to Farrukhabad, and a few moved to Bagru and set up in the potters’ lane.",
+       "locator": "The carvers came after the flood"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "A carving workshop once shared out the work, writes Studio Bagru in its account of Bagru: the mistri cut and planed the wood, the tipaiya traced the drawing, and six or eight kharadi carved; now one carver usually does it all.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru and its printers (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "The mistri cut and planed the wood and fitted the handle. The tipaiya traced the drawing onto the block with a fine chisel and rarely carved. Six or eight kharadi did the carving. Now one carver usually does it all.",
+       "locator": "The carvers came after the flood"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "A Bagru block tells who carved it by the way the ends of its handle are cut, a mark called nishan, says Studio Bagru, so that it can go back to its maker for repair.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru and its printers (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "Every workshop had a mark, a nishan, so that a block could go back to its maker for repair or be made again. In Bagru the mark is the way the ends of the handle are cut.",
+       "locator": "The carvers came after the flood"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Ranu Khan, a block carver at Bagru and the sixth generation to do it, sat cross-legged for hours over a paisley design when Adventure.com visited in 2018.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "quotes": [
+      {
+       "text": "Ranu Khan, who is tapping away in front of me, is a sixth-generation block carver",
+       "locator": "article"
+      },
+      {
+       "text": "using astonishing muscle memory to sit cross-legged for hours while chiseling a complicated paisley design onto the block",
+       "locator": "article"
+      },
+      {
+       "text": "Sixth-generation block carver Ranu Khan in his workshop in Bagru.",
+       "locator": "caption"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The Kindcraft says Bagru's carvers choose sagwaan, teak, for a block that is soft and lasts, and sheesham, which is harder, for fine and detailed motifs.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "Sagwaan is favored when durability and softness is needed while, conversely, the relative hardness of Sheesham is suited to intricate or detailed motifs.",
+       "locator": "profile"
+      },
+      {
+       "text": "In Bagru, carvers often use woods like Sagwaan (Teak), Sheesham (Indian Rosewood), or Rohida",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "One design in Suraj Narain Titanwala's workshop at Bagru can need from three to 16 blocks, The Christian Science Monitor wrote in 2012.",
+   "sources": [
+    {
+     "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
+     "title": "Yee, India reinvents its vibrant colors (The Christian Science Monitor, 2012)",
+     "quotes": [
+      {
+       "text": "It can take three to 16 blocks to complete one design.",
+       "locator": "article"
+      },
+      {
+       "text": "Suraj Narain Titanwala, a master printer in the block-printing town of Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-09"
+  }
+ ]
+}

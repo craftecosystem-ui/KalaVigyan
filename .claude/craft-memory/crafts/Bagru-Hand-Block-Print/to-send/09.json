@@ -1,0 +1,506 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The hand has to learn too, says Sanjay Chhipa of Bagru: whether it moves straight or crooked when it sets the block takes time to master.",
+   "sources": [
+    {
+     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
+     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "quotes": [
+      {
+       "text": "हाथ कैसे चला रहे हैं हम? हाथ अपना सीधा चल रहा है या टेढ़ा चल रहा है तो उसमें time लगता है।",
+       "locator": "4:24–4:54"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Learners from Bagru get no money for learning, says the printer Sanjay Chhipa, but after eight days the workshop gives them ₹200 to ₹500 for expenses; those from outside pay to learn.",
+   "sources": [
+    {
+     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
+     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "quotes": [
+      {
+       "text": "देखो सीखने के लिए तो कोई पैसा मिलता है नहीं।",
+       "locator": "1:43–1:45"
+      },
+      {
+       "text": "तो आठ दिन बाद हम लोग को ₹200-₹500 खर्चे के लिए दे देते हैं।",
+       "locator": "1:51–2:14"
+      },
+      {
+       "text": "लेकिन जो बाहर से अगर कोई सीखने आता है ना तो उससे तो हम लोग पैसा लेते हैं।",
+       "locator": "1:51–2:14"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Sanjay Chhipa of Bagru teaches local people free of charge because the trade is short of hands, for wage work and for dyeing.",
+   "sources": [
+    {
+     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
+     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "quotes": [
+      {
+       "text": "हमारे को मजदूरी, मजदूर चाहिए, dyeing वाले चाहिए तो उनको सिखाने के लिए तो हमें local ही चाहिए ना तो उनको तो free में सिखाते हैं।",
+       "locator": "2:46–2:54"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "A group of 10 to 12 students from the South stayed six days with the Bagru printer Sanjay Chhipa and was shown both printing and dyeing.",
+   "sources": [
+    {
+     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
+     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "quotes": [
+      {
+       "text": "South में ही थी कोई जगह। 10-12 बच्चे थे। लड़कियां थी, लड़के थे, student थे वो। तो वो अभी छह दिन रखे गए हमारे पास।",
+       "locator": "3:01–3:32"
+      },
+      {
+       "text": "उनको printing करना भी बताया, dyeing करना भी बताया।",
+       "locator": "3:01–3:32"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Training courses of 15 days run two or three times a year for local people, says the Bagru printer Sanjay Chhipa; they teach printing, dyeing and marketing.",
+   "sources": [
+    {
+     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
+     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "quotes": [
+      {
+       "text": "local जो लोग होते हैं ना उन्हीं को printing, printing सिखाते हैं हम लोग।",
+       "locator": "5:18–5:25"
+      },
+      {
+       "text": "तो वो program हमारे चलते हैं 15 दिन के।",
+       "locator": "5:26–5:39"
+      },
+      {
+       "text": "तो उनको वहाँ पे printing सिखाते हैं, dyeing सिखाते हैं और marketing सिखाते हैं उनको।",
+       "locator": "5:26–5:39"
+      },
+      {
+       "text": "साल में दो-तीन बार तो चलते हैं ऐसे program.",
+       "locator": "5:42–5:45"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The 15-day courses are the government's but come through NGOs, says the Bagru printer Sanjay Chhipa; a master artisan is paid ₹1500, ₹2000 or even ₹3000.",
+   "sources": [
+    {
+     "url": "https://kalavigyan.vercel.app/voices/126dc516-23ff-5397-901d-31138da3f709",
+     "title": "Field interview, Shristi O Anusandhan 2nd Toolkit Workshop for Cane, Bamboo and Block Printing, 24 June 2026",
+     "quotes": [
+      {
+       "text": "तो वो program हमारे चलते हैं 15 दिन के।",
+       "locator": "5:26–5:39"
+      },
+      {
+       "text": "उसमें जैसे हम master artisan हो गए ना तो हमारे को पैसा देते हैं।",
+       "locator": "5:53–5:57"
+      },
+      {
+       "text": "NGO की तरफ से। होते वो government के ही हैं।",
+       "locator": "5:46–5:48"
+      },
+      {
+       "text": "जैसे ₹1500 दे दे, ₹2000 दे दे, ऐसे ₹3000 भी दे देते हैं।",
+       "locator": "6:02–6:06"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Will the children print too? Vijendra Chhipa, a Bagru printer, told Friends of Friends in 2015 that it depends on what their dreams are.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "That depends on what their dreams are",
+       "locator": "portrait, words of Vijendra Chhipa"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Lalchand Derawala of Bagru has sons in the studio and trains young apprentices, but is not sure the grandchildren will follow, because the work is so hard on the body.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "my sons now work with me in the studio. Also, I continue to train young apprentices",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "But I am not sure my grandchildren will follow in the family profession. The sheer physical labour involved in producing a quality handcrafted product, is not something today’s youth wants to be a part of.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Asked in 2012 about the future of block printing, the Bagru master printer Suraj Narain Titanwala said there were not enough skilled artisans, and that the young want easy work.",
+   "sources": [
+    {
+     "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
+     "title": "Yee, India reinvents its vibrant colors (The Christian Science Monitor, 2012)",
+     "quotes": [
+      {
+       "text": "he points out that there aren't enough skilled artisans. \"The young generation wants easy work,\" he says.",
+       "locator": "article"
+      },
+      {
+       "text": "Suraj Narain Titanwala, a master printer in the block-printing town of Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-11"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Not every printer at Bagru learned from parents: YourStory met Rekha in 2018, who had picked it up by watching 8 years before.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
+     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
+     "quotes": [
+      {
+       "text": "Unlike many of the block-printing artisans in Bagru, Rekha's skill wasn't passed down to her by her parents. It was something she picked up through observation 8 years ago.",
+       "locator": "caption"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-12"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "A photo essay on Bagru and other printing towns in The Wire says most traders called today's makers the last generation to make authentic hand block prints.",
+   "sources": [
+    {
+     "url": "https://m.thewire.in/article_pdf/labour/in-photos-the-fading-tradition-of-hand-block-printing-in-rajasthan",
+     "title": "In Photos: The Fading Tradition of Hand Block Printing in Rajasthan (The Wire, 2021)",
+     "quotes": [
+      {
+       "text": "Most traders suggested that this is “the last generation of artisans” engaged in the work of producing authentic handmade block printing.",
+       "locator": "photo essay"
+      },
+      {
+       "text": "especially in areas of Bagru, Ajmer, and Sanganer",
+       "locator": "photo essay"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-13"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "The government's list of Padma awards for 2009 names Shri Ram Kishore Chhipa, for art, from Rajasthan; a newspaper report from Bagru in 2019 calls a printer there पद्मश्री रामकिशोर डेरेवाला.",
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=46983",
+     "title": "Padma awards 2009 (Press Information Bureau, Government of India)",
+     "quotes": [
+      {
+       "text": "Padma Awards-2009 on the following persons",
+       "locator": "announcement"
+      },
+      {
+       "text": "27. Shri Ram Kishore Chhipa Art Rajasthan",
+       "locator": "list, no. 27"
+      }
+     ]
+    },
+    {
+     "url": "https://www.patrika.com/bagru-1/bagru-print-again-emerged-at-the-national-level-4597452",
+     "title": "ऐसे मिल सकता है बगरू के दस्तकारों को रोजगार (राजस्थान पत्रिका, 2019)",
+     "quotes": [
+      {
+       "text": "बैठक के दौरान पद्मश्री रामकिशोर डेरेवाला",
+       "locator": "last paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Lalchand Derawala of Bagru won the National Award for a print of Mughal-era patterns that took about eight months of trials.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "It took me about eight months from concept to execution, with multiple trials, strike offs and experiments to get the patterns and colours right.",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "The motifs were based on Mughal era patterns",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "For this fabric, the Government of India gave me the National Award",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Lalchand Derawala started a printing workshop at Bagru in 1993, which had 30 artisans at work when the buyers of India Kala came.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "Lalchand Derawala started his printing workshop in 1993",
+       "locator": "caption"
+      },
+      {
+       "text": "He runs a thriving hand block printing studio that employs 30 artisans who print with wooden blocks and colour fabric in natural dyes",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Lalchand Derawala of Bagru has gone to Argentina, Italy, South Korea and Germany to hold workshops, holding that anyone who wishes to learn the craft should be able to.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "I have had the opportunity to travel to many countries including Argentina, Italy, South Korea and Germany, to conduct workshops. I believe that the craft should be accessible to whoever wishes to learn it",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Suraj Narain Titanwala of Bagru learned to print at 11, from a father who printed, in a family that had been block printing for seven generations.",
+   "sources": [
+    {
+     "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
+     "title": "Yee, India reinvents its vibrant colors (The Christian Science Monitor, 2012)",
+     "quotes": [
+      {
+       "text": "learned the craft from his father when he was 11",
+       "locator": "article"
+      },
+      {
+       "text": "For seven generations, Mr. Titanwala and his forebears have been block printing in or near Jaipur",
+       "locator": "article"
+      },
+      {
+       "text": "a master printer in the block-printing town of Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "The Asian Age met National Award printers at Bagru in 2019: Suraj Narain, whose family it spells Tirtanwala, and Jugal Kishore.",
+   "sources": [
+    {
+     "url": "https://www.asianage.com/india/all-india/030419/the-sun-baked-legacy-of-bagrus-chippa-made-dyed-textile-prints.html",
+     "title": "Adhikari, The sun-baked legacy of Bagru's Chippa-made dyed textile prints (The Asian Age, 2019)",
+     "quotes": [
+      {
+       "text": "The patriarch of the family, Suraj Narain, a national awardee, has recently created a museum in the basement of his home.",
+       "locator": "article"
+      },
+      {
+       "text": "From the Tirtanwala family, I visited the tiny showroom of another national awardee, Jugal Kishore.",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra Chhipa of Bagru wanted to be an air force pilot, worked as a hotel receptionist and sold insurance before taking on the family's printing in 2007.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Studying hard to fulfill his dream of becoming an air force pilot",
+       "locator": "portrait"
+      },
+      {
+       "text": "Moonlighting as a hotel receptionist when he wasn’t at school",
+       "locator": "portrait"
+      },
+      {
+       "text": "he began to sell insurance to earn money, and was doing reasonably well for himself, when his father passed away in 2007, leaving the small dyeing and printing business to Vijendra and his five siblings",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Studio Bagru names Govind ji as the master printer beside whom guests worked through its week-long course at Bagru, from setting the indigo vat to the final wash.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/workshops",
+     "title": "Ten years of workshops (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "By the end each guest had worked through every stage, from setting the vat to the final wash. Govind ji taught throughout.",
+       "locator": "A week of block printing"
+      },
+      {
+       "text": "Seven days alongside master printer Govind ji: the indigo vat, dabu resist",
+       "locator": "A week of block printing"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Bagru's printers' society was headed in 2019 by कृष्णमुरारी छीपा as president, with अशोक नागर as secretary, Rajasthan Patrika reported.",
+   "sources": [
+    {
+     "url": "https://www.patrika.com/bagru-1/bagru-print-again-emerged-at-the-national-level-4597452",
+     "title": "ऐसे मिल सकता है बगरू के दस्तकारों को रोजगार (राजस्थान पत्रिका, 2019)",
+     "quotes": [
+      {
+       "text": "विकास समिति अध्यक्ष कृष्णमुरारी छीपा ने बैठक की अध्यक्षता की।",
+       "locator": "first paragraph"
+      },
+      {
+       "text": "समिति सचिव अशोक नागर ने बताया",
+       "locator": "second paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-10"
+  }
+ ]
+}

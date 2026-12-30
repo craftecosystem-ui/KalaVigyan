@@ -1,0 +1,447 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "GKToday reported that the new park at Bagru, the Jaipur Integrated Texcraft Park, was India's first for hand block printing and was to give work, directly and indirectly, to about 16000 people.",
+   "sources": [
+    {
+     "url": "https://www.gktoday.in/textile-park-inaugurated-bagru-jaipur/",
+     "title": "First Textile Park inaugurated at Bagru near Jaipur (GKToday, 2013)",
+     "quotes": [
+      {
+       "text": "This is the first park in India dedicated to the segment of hand block printing.",
+       "locator": "article"
+      },
+      {
+       "text": "The park will generate employment to about 16000 people, directly and indirectly.",
+       "locator": "article"
+      },
+      {
+       "text": "The park has been named Jaipur Integrated Texcraft Park Pvt. Ltd. (JITPPL)",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Bagru's printers' society had wanted a shilpgram, a craft village with room for artisans to show their work, in place of the textile park, its former secretary Vijendra Chhipa told Media India Group.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "In place of the textile park, we had proposed to build a shilpgram that would have offered exhibition space to the artists independently,” says Vijendra, who was the secretary of the society formed by the community, from 2008 to 2011",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "A factory in Bagru's textile park needed at least INR 30 to 40 million, out of reach for any artisan, said Vijendra Chhipa in 2015.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "One factory there requires an investment of at least INR 30-40 million, way out of reach for any artist",
+       "locator": "words of Vijendra Chhipa"
+      },
+      {
+       "text": "a textile park was inaugurated at Bagru in 2013",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "Rachel Bracken-Singh of the company Anokhi defended the park at Bagru in 2015 as a way to save water, saying that over 90 per cent of it can be used again.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "the park at Bagru is an example of how the craft can be more sustainable – for one, it is an example of water conservation where over 90 pc is recyclable",
+       "locator": "words of Rachel Bracken-Singh"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Motifs and colours were combined differently for each community that wore Bagru prints, so that traders, farmers and artisans could be told apart by their clothes.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing, Impart Encyclopedia of Art, 21 April 2022",
+     "quotes": [
+      {
+       "text": "Differing stylisations and combinations of the motifs and colours were developed for each community that wore the prints, allowing traders, farmers and artisans to be identified on the basis of the patterns on their clothes.",
+       "locator": "Paragraph on garments"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g47-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Bagru cottons were made into swirling skirts, veils, men's shoulder cloths, jajam and bichauni floor coverings and quilts.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/asset/bagru-motifs/2AHBzm2B5ua7Ww",
+     "title": "Bagru Motifs, Craft Revival Trust, Google Arts & Culture",
+     "quotes": [
+      {
+       "text": "Traditional uses of the Bagru cottons was for ghagaras - the swirling long skirts for women, dupatta veil cloth, angocha - the male shoulder cloth, jajams and bichauni floor coverings and rezai quilt fabrics.",
+       "locator": "Description"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g47-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "MATERIALS",
+    "SOCIETY"
+   ],
+   "statement": "In the past Bagru's printers worked on reja, a coarse and hardy cotton, for the clothes of local farming and herding communities.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing, Impart Encyclopedia of Art, 21 April 2022",
+     "quotes": [
+      {
+       "text": "were printed on coarse, hardy reja cotton for local peasant and pastoral communities for garments such as ghagras, odhnis, sarees and pagdis",
+       "locator": "Paragraph on garments"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g47-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Farmers used to give Bagru's printers food in exchange for printed cloth.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "Farmers, for instance, exchanged food for Bagru prints.",
+       "locator": "Section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g47-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [],
+   "statement": "Kangura is a triangle and leher a wave in Bagru's prints, says the Bagru printer Lalchand Derawala, who adds that Sanganer's use only flowers and leaves.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "our prints make extensive use of geometric shapes such as kangura (triangle) and leher (waves), whereas Sanganeris only use floral and leaf motifs",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [],
+   "statement": "In Bagru's prints chaupad means checks, and jaali is a grid like a trellis that may have come from Islamic buildings, writes The Kindcraft.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "such as leher (waves), chaupad (checks), and kangura (triangles), and jaali — a gridded trellis pattern which may have been adapted from Islamic architecture",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "Studio Bagru gives the meaning of some of Bagru's pattern names: hara dhania is green coriander, kamal a lotus and aath kaliyan eight buds.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru and its printers (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "The patterns have names. Hara dhania is green coriander, kamal is a lotus, and aath kaliyan is eight buds.",
+       "locator": "Who wore the cloth"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "The flower and leaf motifs often seen on Bagru prints are gainda, gulab, badaam, kamal and bel, says the Impart Encyclopedia of Art.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing (Impart Encyclopedia of Art, 2022)",
+     "quotes": [
+      {
+       "text": "Commonly seen butas in Bagru prints include gainda, gulab, badaam, kamal and bel.",
+       "locator": "opening"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [],
+   "statement": "In Studio Bagru's word list a bhuti is a small single motif printed in a scattered repeat, a jaal an all-over net, and a bel a border vine.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "Bhuti A small single motif, printed in scattered repeat.",
+       "locator": "Glossary"
+      },
+      {
+       "text": "Jaal An all-over trellis or net pattern. Bel A border vine.",
+       "locator": "Glossary"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "At Bagru gardeners wore cloth with flowers and middle-aged women marigold patterns, while widows could not wear the dagger pattern, Media India Group wrote in 2015.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "gardeners wore cloth patterned with flowers, widows could not wear a dagger pattern and middle-aged women wore marigold patterns",
+       "locator": "article"
+      },
+      {
+       "text": "The patterns of Bagru also traditionally denoted marital status and caste",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Animals are not printed on Bagru cloth meant for clothes, says the encyclopedia Global InCH.",
+   "sources": [
+    {
+     "url": "https://www.globalinch.org/craft/hand-block-printing-of-bagru-rajasthan/",
+     "title": "Hand Block Printing of Bagru, Rajasthan (Global InCH)",
+     "quotes": [
+      {
+       "text": "A remarkable feature of the traditional printing is that animals are not printed on fabric meant for costumes.",
+       "locator": "opening"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Very traditional Bagru motifs are printed with very small blocks, take long to make and are scarce and dear, yet stay in high demand, said Rachel Bracken-Singh of the company Anokhi in 2015.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "The very traditional motifs done with very small blocks take long to produce and hence have limited supply and tend to be very expensive. Yet demand remains very high,” says Rachel.",
+       "locator": "article"
+      },
+      {
+       "text": "the time and the labour that goes into traditional Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Babu Lal Dhobi, elder of a washing family in Bagru, told Adventure.com in 2018 that the traditional patterns are almost gone and the new ones come from the imagination.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "quotes": [
+      {
+       "text": "Traditional patterns are almost gone; these designs are from the imagination,” admits Babu Lal Dhobi",
+       "locator": "article"
+      },
+      {
+       "text": "Babu Lal Dhobi, a Bagru washer",
+       "locator": "caption"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Bagru's new patterns ask for a cleaner hand: their empty spaces show the drips of dye that a crowded traditional print hides, writes The Kindcraft.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "The abundance of empty spaces in modern patterns tends to reveal the unintentional dye drips which often go unnoticed in busier, traditional designs.",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Studio Bagru writes that Bagru's red now usually comes from synthetic alizarin instead of madder root, and that many of its indigo vats are synthetic too.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+     "quotes": [
+      {
+       "text": "Red now usually comes from synthetic alizarin instead of madder root, and many indigo vats are synthetic too.",
+       "locator": "Section on the work"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-11"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Bagru's cloth was once rinsed in the river; now it is washed in concrete tanks, though still dried on open ground, writes Studio Bagru.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+     "quotes": [
+      {
+       "text": "Cloth that was once rinsed in it is now washed in concrete tanks. It is still dried on open ground.",
+       "locator": "Section on the river"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-12"
+  }
+ ]
+}

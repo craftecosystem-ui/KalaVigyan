@@ -1,0 +1,621 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "Not every Bagru ground is cream: a paper from the Textile Commissioner's office says the cloth is very often dyed indigo blue, green or black, and calls Sanganer's ground white or pastel.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Very often the ground is dyed in Indigo blue, green and black.",
+       "locator": "Section 5, Bagru Print"
+      },
+      {
+       "text": "Traditional Sanganeri prints are always on a white or pastel colour background",
+       "locator": "Section 5, Sanganeri Print"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "In a 2020 laboratory study of cotton dyed with madder, harda and alum in equal parts gave the strongest red: 3.67 in colour strength, against 1.66 for alum alone and 2.05 for harda alone.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "0:100 [harda (H): KAl2(SO4)2] + 4% madder 1.66",
+       "locator": "Page 19, Table 9"
+      },
+      {
+       "text": "50:50 [harda (H): KAl2(SO4)2] + 4% madder 3.67",
+       "locator": "Page 19, Table 9"
+      },
+      {
+       "text": "100:0 [harda (H): KAl2(SO4)2] + 4% madder 2.05",
+       "locator": "Page 19, Table 9"
+      },
+      {
+       "text": "(50:50 ratio), i.e. 10% harda and 10% natural potash alum applied in sequence, satisfies the most desirable required stoichiometric ratio for effective complexing showing maximum surface color strength (K/S value)",
+       "locator": "Page 18, section 2.2.3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g11-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Harda alone does not give cotton enough madder colour or fastness, a 2020 study found; it needs the metal in alum beside it.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "the application of harda alone containing chebulinic acid is not found to provide sufficient color yield and color fastness for these natural dyes",
+       "locator": "Page 19, section 2.2.3"
+      },
+      {
+       "text": "when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result on the subsequent dyeing with madder",
+       "locator": "Page 19, section 2.2.3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g11-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "More harda and alum is not better: in a 2020 test, 20 per cent of each made madder-dyed cotton less fast to washing and rubbing than 10 per cent of each.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+       "locator": "Page 20, section 2.2.3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g11-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "On cotton prepared with harda and alum, a 2020 study found the red of madder grew slowly from 40 to 65 degrees Celsius, held to 80 and weakened above that.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "a slow increase to a small extent from 40 to 65°C whereafter it almost remains same or at par up to 80°C, after which there is a further decrease beyond 80°C up to 95°C.",
+       "locator": "Page 21, section 2.2.4"
+      },
+      {
+       "text": "for a double pre-mordanted cotton with high coordinating capacity of mordantable natural dyes like madder",
+       "locator": "Page 20, section 2.2.4"
+      },
+      {
+       "text": "synergistic action of harda and potash alum both as pre-mordanting agents",
+       "locator": "Page 20, section 2.2.4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "An hour in the pot was enough in a 2020 laboratory test: the colour of madder on cotton prepared with harda and alum was strongest at 60 minutes.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "Thus, the K/S value is maximum for 60-min dyeing time.",
+       "locator": "Page 20, section 2.2.4"
+      },
+      {
+       "text": "synergistic action of harda and potash alum both as pre-mordanting agents",
+       "locator": "Page 20, section 2.2.4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "Unnati Silks says Bagru cloth is stirred all the while it boils in the large copper pot, so that it does not burn on the bottom.",
+   "sources": [
+    {
+     "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+     "title": "Bagru colouring, Unnati Silks",
+     "quotes": [
+      {
+       "text": "The fabric is constantly stirred as it is boiled to keep the fabric from burning on the bottom of the pot.",
+       "locator": "Process list"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "The Registry's journal says that in Bagru's red bath alizarin and dhawai flowers are mixed with water in set proportions and kept for the hours needed to reach the reddish hue wanted.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "in specific ratios in water and mixture kept for required hours to get",
+       "locator": "Page 24, Alizarine Bath"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Kaur puts alizarin before indigo: cloth printed with begar is dyed red, washed and dried, and may be printed with dabu again before it goes into the blue.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "DABU: A unique style of mud printing, Jasminder Kaur, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "The fabric is then washed & dried and if needed, printed again with dabu before immersing in neel or indigo dye to produce a deep blue colour.",
+       "locator": "Book page 160, Application of dabu"
+      },
+      {
+       "text": "Dying with alizarin develops a rich red colour in areas printed with begar paste.",
+       "locator": "Book page 160, Application of dabu"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g22-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "In rata datai, one of the ways Kaur lists of using dabu, the mud is printed on parts of the design already coloured with syahi or begar.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "DABU: A unique style of mud printing, Jasminder Kaur, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "Rata datai: Here Dabu printing is done on some designs after colouring with syahi or beggar",
+       "locator": "Book page 160, Use of Dabu in designs"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g22-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Shilpa Kala Nidhi, a textile firm, says Bagru's red paste, begar, is a pale brown or beige when it is printed, and that the red shows only after the cloth is heated.",
+   "sources": [
+    {
+     "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+     "title": "Bagru Block Printing: A Complete Guide, Shilpa Kala Nidhi",
+     "quotes": [
+      {
+       "text": "When the dye is initially printed, it is a pale shade of brown, or beige. The red is visible only after the fabric goes through heat treatment.",
+       "locator": "Section on red, Begar"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g03-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Studio Bagru says that when begar-printed cloth is boiled with alizarin, red develops only where the alum was printed.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "The buyer's guide, Studio Bagru",
+     "quotes": [
+      {
+       "text": "Begar is an alum mordant printed with gum. After washing, the cloth is boiled with alizarin, and red develops only where the alum was printed.",
+       "locator": "How a cloth is made, colours"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g03-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In Gaatha's account of a Bagru workshop, the red does not look red when it is printed; boiling the cloth with alizarin in a copper vessel, the tambadi, brings it out.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+     "title": "Bagru Block Print, Rajasthan, Gaatha",
+     "quotes": [
+      {
+       "text": "The colour red doesn’t show up as red when printed. So, the fabric gets boiled in water with alizarin in a tambadi (copper vessel), which brings out the red.",
+       "locator": "Paragraph on red"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g03-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Studio Bagru writes that printed cloth at Bagru used to rest five to seven days before its first wash, so that the colour could take; with orders waiting it now gets two or three.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/bagru",
+     "title": "Bagru: where its printers came from, and who carves their blocks, Studio Bagru",
+     "quotes": [
+      {
+       "text": "Printed cloth used to rest five to seven days before its first wash, so that the colour could take. With orders waiting, it gets two or three.",
+       "locator": "Section on the work"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g07-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [],
+   "statement": "Unnati Silks says Bagru cloth is left to dry for two to three days after printing before it is washed, a day less than the three to four days in the Registry's journal.",
+   "sources": [
+    {
+     "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+     "title": "Bagru colouring, Unnati Silks",
+     "quotes": [
+      {
+       "text": "After the printing is complete, the fabric is left to dry for 2-3 days before it is washed.",
+       "locator": "Process list"
+      }
+     ]
+    },
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "The printed fabric is left for at least three-four days so that the print (mordant",
+       "locator": "Page 21, Ageing"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g07-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "CLIMATE"
+   ],
+   "statement": "Studio Bagru says Bagru's natural dyes shift with the water, the season and the age of the vat, so that two lots of the same indigo will differ.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "The buyer's guide, Studio Bagru",
+     "quotes": [
+      {
+       "text": "Natural dyes shift with the water, the season and the age of the vat. Two lots of the same indigo will differ.",
+       "locator": "What to expect, Colour between lots"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g27-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "CLIMATE"
+   ],
+   "statement": "Mehera Shaw says weather, water quality and changes in the crops all affect the vegetable dyes used in Bagru's printing.",
+   "sources": [
+    {
+     "url": "https://meherashaw.com/pages/block-printing-process",
+     "title": "Bagru Vegetable Dye Hand Block Printing, Mehera Shaw",
+     "quotes": [
+      {
+       "text": "Weather, water quality, and changes in the crops, all affect the vegetable dye.",
+       "locator": "Opening paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g27-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY",
+    "GEOLOGY"
+   ],
+   "statement": "At Kaladera, a printing centre like Bagru, the government well listed as Kaladera2 read 49.80 m below ground in May 2015 and 56.2 m in May 2019; its site number is not the same in the two books, so they may be two wells.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/GW-year-Books/GWYB-2015-16/GWYB%20WR%202015-16.pdf",
+     "title": "Ground Water Year Book 2015-2016, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075402501 Jaipur Govindgarh Kaladera2 49.80 51.25 50.00 50.65",
+       "locator": "Page 90, Annexure of water levels, row Kaladera2, readings of May, August, November 2015 and January 2016"
+      },
+      {
+       "text": "Depth to Water Level May-15 Aug-15 Nov-15 Jan-16",
+       "locator": "Page 90, column heads"
+      },
+      {
+       "text": "GROUND WATER YEAR BOOK 2015-2016 RAJASTHAN",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202019-20_English%20corrected%203-11-20%20sent.pdf",
+     "title": "Ground Water Year Book 2019-2020, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR GOVINDGARH Kaladera2 Piezometer 1.00 70.00 463 75.64 27.19 56.2 51.8 54.77 57",
+       "locator": "Page 88, Annexure of water levels, row Kaladera2, readings of May, August, November 2019 and January 2020"
+      },
+      {
+       "text": "WL_May_2019 WL_Aug_2019 WL_Nov_2019 WL_Jan_2020",
+       "locator": "Page 88, column heads"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY",
+    "GEOLOGY"
+   ],
+   "statement": "At Kaladera, a printing centre like Bagru, May readings listed as Kaladera2 were 51.34 m below ground in 2016, 53.08 m in 2017 and 54.38 m in 2018; the site number and longitude change in the book of 2018-19, so it may be two wells.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/YearBook16-17Report.pdf",
+     "title": "Ground Water Year Book 2016-2017, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075402501 JAIPUR Govindgarh Kaladera2 PZ 1.00 75.67 27.19 463 70 51.34 51.10 51.25 52.90",
+       "locator": "Page 87, Annexure of water levels, row Kaladera2, readings of May, August, November 2016 and January 2017"
+      },
+      {
+       "text": "Long Lat Elevation Depth May-16 Aug-16 Nov-16 Jan-17",
+       "locator": "Page 87, column heads"
+      },
+      {
+       "text": "GROUND WATER YEAR BOOK 2016-2017 RAJASTHAN",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202017-18%20English.pdf",
+     "title": "Ground Water Year Book 2017-2018, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075402501 JAIPUR Govindgarh Kaladera2 PZ 1.00 70.00 75.67 27.19 463 53.08 53.25 53.07 53.90",
+       "locator": "Page 89, Annexure of water levels, row Kaladera2, readings of May, August, November 2017 and January 2018"
+      },
+      {
+       "text": "Depth Long Lat Elevation May-17 Aug-17 Nov-17 Jan-18",
+       "locator": "Page 89, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2017 – 2018 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
+     "title": "Ground Water Year Book 2018-2019, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR Govindgarh Kaladera2 Piezometer 75.64 27.19 1.00 70.00 463.00 54.38 54.58 56.80 55.10",
+       "locator": "Page 91, Annexure of water levels, row Kaladera2, readings of May, August, November 2018 and January 2019"
+      },
+      {
+       "text": "MP Depth Elevation May-18 Aug-18 Nov-18 Jan-19",
+       "locator": "Page 91, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2018 – 2019 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY",
+    "GEOLOGY"
+   ],
+   "statement": "At Kaladera, a printing centre like Bagru, the government well now listed as Kaladera2 is 70 m deep; its water stood 61.85 m below ground in May 2022 and 63.66 m in January 2023. Until the book of 2018-19 that name had another site number and longitude, so it may be another well.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17032379921433485252file.pdf",
+     "title": "Ground Water Year Book 2022-2023, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR Govindgarh Kaladera2 PZ 1 70 463 27.19 75.64 61.85 63 63.65 63.66 Younger Alluvium",
+       "locator": "Page 92, Annexure of water levels, row Kaladera2, readings of May, August, November 2022 and January 2023"
+      },
+      {
+       "text": "MP DEPTH ELEVATION LAT LONG May‐22 Aug‐22 Nov‐22 Jan‐23 FORMATION",
+       "locator": "Page 92, column heads"
+      },
+      {
+       "text": "Water Level (January 2023) 27 Figure 14: Fluctuation of Water Level (2022-23)",
+       "locator": "List of figures"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202017-18%20English.pdf",
+     "title": "Ground Water Year Book 2017-2018, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075402501 JAIPUR Govindgarh Kaladera2 PZ 1.00 70.00 75.67 27.19 463 53.08 53.25 53.07 53.90",
+       "locator": "Page 89, Annexure of water levels, row Kaladera2, readings of May, August, November 2017 and January 2018"
+      },
+      {
+       "text": "Depth Long Lat Elevation May-17 Aug-17 Nov-17 Jan-18",
+       "locator": "Page 89, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2017 – 2018 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
+     "title": "Ground Water Year Book 2018-2019, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR Govindgarh Kaladera2 Piezometer 75.64 27.19 1.00 70.00 463.00 54.38 54.58 56.80 55.10",
+       "locator": "Page 91, Annexure of water levels, row Kaladera2, readings of May, August, November 2018 and January 2019"
+      },
+      {
+       "text": "MP Depth Elevation May-18 Aug-18 Nov-18 Jan-19",
+       "locator": "Page 91, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2018 – 2019 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-03"
+  }
+ ]
+}

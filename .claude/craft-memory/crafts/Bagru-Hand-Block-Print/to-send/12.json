@@ -1,0 +1,440 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Daughters of India says Bagru's dabu has to be mixed new for each printing, because the paste begins to lose its properties within hours.",
+   "sources": [
+    {
+     "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+     "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+     "quotes": [
+      {
+       "text": "The mixture must be freshly prepared for each printing session, as it begins to lose its properties within hours.",
+       "locator": "Section on dabu paste"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g15-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "SA Fab says the mud on Bagru's cloth dries in the sun over three to four hours, shrinking a little so that hairline cracks form, and that dye later seeps through them.",
+   "sources": [
+    {
+     "url": "https://handblockprintsbagru.com/dabu-printing/",
+     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+     "quotes": [
+      {
+       "text": "the mud paste bakes and hardens firmly into the cotton weave over three to four hours.",
+       "locator": "Section on drying"
+      },
+      {
+       "text": "the mud crust shrinks slightly, forming microscopic fissures and hairline cracks across the surface.",
+       "locator": "Section on drying"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g16-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "Studio Bagru tells buyers of dabu to say whether they want more or less veining, and to expect it to vary from length to length.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "The buyer's guide, Studio Bagru",
+     "quotes": [
+      {
+       "text": "Tell the printer whether you want more or less veining, and expect it to vary from length to length.",
+       "locator": "How a cloth is made, dabu"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g16-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Singh writes that dabu's vein-like marks come when the mud paste cracks and leaks because of its consistency.",
+   "sources": [
+    {
+     "url": "https://www.ijsr.net/archive/v14i2/SR25207204004.pdf",
+     "title": "Dabu: A Comprehensive Study of Mud Resist Print's Evolution in Traditional to Contemporary, Anjali Singh, International Journal of Science and Research 14(2), 2025",
+     "licence": "CC BY 4.0",
+     "doi": "10.21275/sr25207204004",
+     "quotes": [
+      {
+       "text": "the mud paste may be cracked and leaked due to consistency of paste, but this process creating a unique vein like effect similar to Batik.",
+       "locator": "Page 657, Motifs"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g16-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "SA Fab says the sawdust on Bagru's dabu takes up water first in the vat, so the mud beneath it stays whole.",
+   "sources": [
+    {
+     "url": "https://handblockprintsbagru.com/dabu-printing/",
+     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+     "quotes": [
+      {
+       "text": "the sawdust absorbs water first, allowing the underlying clay paste to remain intact",
+       "locator": "Section on sawdust, Vat Armor"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g18-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [],
+   "statement": "SA Fab gives the scattering of sawdust over fresh dabu at Bagru a local name, Retan.",
+   "sources": [
+    {
+     "url": "https://handblockprintsbagru.com/dabu-printing/",
+     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+     "quotes": [
+      {
+       "text": "known locally as Retan: scattering fine wood sawdust over the freshly printed wet mud motifs.",
+       "locator": "Section on sawdust"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g18-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "Daughters of India says the sawdust or chaff thrown on wet dabu presses into it and leaves a speckled texture on the undyed parts of Bagru's cloth.",
+   "sources": [
+    {
+     "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+     "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+     "quotes": [
+      {
+       "text": "the tiny particles embed themselves in the resist and later leave a distinctive speckled or granular texture on the undyed areas.",
+       "locator": "Section on printing"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g18-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Daughters of India says Bagru's printers judge dabu by feel: too thin and it bleeds past the edge of the block, too thick and it cracks and flakes as it dries.",
+   "sources": [
+    {
+     "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+     "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+     "quotes": [
+      {
+       "text": "too thin and it will bleed beyond the block's edges, too thick and it will crack and flake during drying.",
+       "locator": "Section on dabu paste"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g25-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "SA Fab says Bagru's dabu has soft, smoky edges because the mud gives a little and softens at its edges in the vat.",
+   "sources": [
+    {
+     "url": "https://handblockprintsbagru.com/dabu-printing/",
+     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+     "quotes": [
+      {
+       "text": "Because the mud paste has a slight physical give and softens at its edges during vat immersion, Dabu printing produces characteristic soft, smoky contours",
+       "locator": "Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g25-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "GEOLOGY"
+   ],
+   "statement": "SA Fab, a Bagru firm, says in its founder's paper that the black clay in its dabu comes from the banks of the Sanjaria and is the main barrier against the dye.",
+   "sources": [
+    {
+     "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "Sourced locally from the banks of the Sanjaria River, this clay acts as the primary physical barrier against dye penetration.",
+       "locator": "Section 2, Kali Mitti"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g12-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "SA Fab's founder writes that the lime in dabu is an alkaline binder that makes the clay hold to the cotton.",
+   "sources": [
+    {
+     "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "Serves as an alkaline binding agent, ensuring the clay adheres strongly to the cellulose fibers of the cotton fabric.",
+       "locator": "Section 2, Chuna"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g13-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "SA Fab's web page gives the lime in Bagru's dabu another task: it keeps the mud from cracking too early during printing.",
+   "sources": [
+    {
+     "url": "https://handblockprintsbagru.com/dabu-printing/",
+     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+     "quotes": [
+      {
+       "text": "prevents the mud paste from cracking too early during printing",
+       "locator": "Recipe, lime"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g13-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "SA Fab's founder writes that acacia gum gives dabu the thickness and grip it needs to pass crisply from the wooden block to the cloth.",
+   "sources": [
+    {
+     "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "providing the necessary viscosity and adhesion to the paste, allowing it to be transferred crisply from wooden blocks.",
+       "locator": "Section 2, Gond"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g14-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Anaprinta, a Bagru workshop, says that if the cloth is not washed clean of starch before printing, the dye will not sit evenly and the colours will look patchy.",
+   "sources": [
+    {
+     "url": "https://anaprinta.com/natural-dye-printing-in-bagru-from-plant-based-colors-to-beautiful-hand-block-printed-fabrics/",
+     "title": "Natural Dye Printing in Bagru, Anaprinta",
+     "quotes": [
+      {
+       "text": "if the fabric isn’t cleaned properly, the dye won’t sit evenly, and the final colors will look patchy instead of rich.",
+       "locator": "Step 1"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g08-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "A paper from the Textile Commissioner's office explains why dabu goes into a cold bath: dyed hot or handled roughly, the mud may come off or bleed and spoil the whole design.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Process is to be carried out in cold, less vigorously",
+       "locator": "Section 7, Dabu Resist"
+      },
+      {
+       "text": "or else mud printed motifs may leach out or bleed, spoiling the whole design.",
+       "locator": "Section 7, Dabu Resist"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g19-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PHYSICS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The soft edge of a dabu print comes from colour creeping under the mud by capillary action, says a paper from the Textile Commissioner's office.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "The Ethnic Printing Clusters: Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "motif get a beautiful light and soft tonal effect due to capillary action of colour in resist area.",
+       "locator": "Section 7, Dabu Resist"
+      },
+      {
+       "text": "spoiling the whole design. The edges of the mud",
+       "locator": "Section 7, Dabu Resist"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g19-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "SA Fab's founder describes its dabu-printed cloth at Bagru as dipped again and again in deep, cold vats of natural indigo.",
+   "sources": [
+    {
+     "url": "https://osf.io/preprints/socarxiv/vak79_v1",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "The fabric is repeatedly submerged in deep, cold vats of natural Indigo (Indigofera tinctoria).",
+       "locator": "Section 3, step 4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g19-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Bagru's mud resist is not used with blue alone today: a workshop there teaches printing with mud and then dipping the cloth in indigo or kashish.",
+   "sources": [
+    {
+     "url": "https://jaitexart.com/block-printing-workshops/block-printing-with-natural-dyes-and-mud-resist-two-day-workshop",
+     "title": "Two Day Block Printing Workshop with Natural Dyes and Mud Resist, Bagru, Jai Texart",
+     "quotes": [
+      {
+       "text": "printing the fabric with mud, dipping it in natural dye (Indigo , Kashish), washing the mud off",
+       "locator": "Mud resist section"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g19-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "SA Fab says Bagru's dyers reduce indigo in an alkaline fermenting bath made with slaked lime and jaggery molasses.",
+   "sources": [
+    {
+     "url": "https://handblockprintsbagru.com/dabu-printing/",
+     "title": "Dabu Printing: The Secrets of Mud-Resist Craftsmanship, SA Fab, Bagru",
+     "quotes": [
+      {
+       "text": "Master dyers reduce the dye in an alkaline fermentation bath using slaked lime and jaggery molasses.",
+       "locator": "Section on indigo"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g20-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Gaatha says indigo at Bagru is left to ferment with casatoria seeds for months in V-shaped wells called naand.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+     "title": "Bagru Block Print, Rajasthan, Gaatha",
+     "quotes": [
+      {
+       "text": "They are made from natural indigo in V-shaped wells called Naand, leaving the Indigo with casatoria seeds to ferment for months.",
+       "locator": "Paragraph on dyes"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g20-02"
+  }
+ ]
+}

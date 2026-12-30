@@ -1,0 +1,169 @@
+{
+ "lane": "B",
+ "craft": "Bagru-Hand-Block-Print",
+ "how": "Set apart in the second reading of 2026-12-30. NOT to be sent and not to be used on the page.",
+ "facts": [
+  {
+   "why_held": "Calls the ground water healthy and fit to drink, but the paper prints no test of it, and the water board calls the block among the worst for fluoride (g34-01). A claim on health that rests on one line.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "A 2017 study that took water samples in Bagru judged the groundwater there unaffected, and fit for drinking and farming.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Groundwater results showed that it is unaffected, healthy and is suitable for drinking and agriculture.",
+       "locator": "Page 65, Conclusion"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g34-03"
+  },
+  {
+   "why_held": "Speaks of India's printers in general; Bagru is not named.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "An undated book of the All India Handicrafts Board says vegetable dyes had practically died out among India's chippas, the hereditary printers, after alizarin and synthetic indigo came.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tkfm_indian-printed-textiles-by-all-india-handicrafts-board-textiles-bombay-marg_202511/Indian%20Printed%20Textiles%20by%20All%20India%20Handicrafts%20Board%20Textiles%20Bombay%20-%20Marg%20Publications_djvu.txt",
+     "title": "Indian Printed Textiles, All India Handicrafts Board, Marg Publications, Bombay, undated",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "the use of vegetable dyes have practically died out",
+       "locator": "Chapter on printing processes"
+      },
+      {
+       "text": "and of synthetic indigo as coal tar",
+       "locator": "Chapter on printing processes"
+      },
+      {
+       "text": "It is only in the last hundred years, with the discovery of alizirine",
+       "locator": "Chapter on printing processes"
+      },
+      {
+       "text": "chippas are hereditary craftsmen",
+       "locator": "Chapter on printing processes"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-06"
+  },
+  {
+   "why_held": "Speaks of Ahmedabad and Sind, not of Bagru.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Bagru resists dye with mud; in 1903 an exhibition catalogue gave the resist paste of Ahmedabad as lime and gum, and that of Sind as fuller's earth and gum.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/dli.ministry.03096/11564.R0007_Indian_Art_at_Delhi_1903_Official_Catalogue_of_The_Delhi_Exhibition_1902-1903_djvu.txt",
+     "title": "Indian Art at Delhi 1903: official catalogue of the Delhi Exhibition 1902-1903, George Watt, 1903",
+     "quotes": [
+      {
+       "text": "a resist paste made of lime and gum ; in Sind of fuller’s earth and gum",
+       "locator": "Division 30, dyeing and calico printing, page 250"
+      },
+      {
+       "text": "INDIAN ART AT DELHI 1903. Being the Official Catalogue of the Delhi Exhibition.",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Dabu textiles hand block printing (mud resist) is done mainly at Bagru.",
+       "locator": "Page 7, Bagru print"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g51-02"
+  },
+  {
+   "why_held": "Speaks of Gujarat and Kathiawar, not of Bagru.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The dabu paste of Gujarat and Kathiawar, in a book of the All India Handicrafts Board, is one maund of sticky clay with gum, jaggery and water.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tkfm_indian-printed-textiles-by-all-india-handicrafts-board-textiles-bombay-marg_202511/Indian%20Printed%20Textiles%20by%20All%20India%20Handicrafts%20Board%20Textiles%20Bombay%20-%20Marg%20Publications_djvu.txt",
+     "title": "Indian Printed Textiles, All India Handicrafts Board, Marg Publications, Bombay, undated",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "block-printed with a clay paste, prepared as follows: Take one maund of stickly clay",
+       "locator": "The Indigo Process"
+      },
+      {
+       "text": "liquid ‘‘gud \" (jaggery). Mix with proportionate quantity of water. This is known as the ‘‘Dabu” process.",
+       "locator": "The Indigo Process"
+      },
+      {
+       "text": "the printing processes conamonly ysed today in Gûjerat and Kathiawar",
+       "locator": "Before The Madder Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g51-04"
+  },
+  {
+   "why_held": "Speaks of dabu work in general; Bagru is not named.",
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "In dabu work the dye seeps through the clay resist, says a book of the All India Handicrafts Board, and gives the pattern a broken edge rather like Indonesian batik.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tkfm_indian-printed-textiles-by-all-india-handicrafts-board-textiles-bombay-marg_202511/Indian%20Printed%20Textiles%20by%20All%20India%20Handicrafts%20Board%20Textiles%20Bombay%20-%20Marg%20Publications_djvu.txt",
+     "title": "Indian Printed Textiles, All India Handicrafts Board, Marg Publications, Bombay, undated",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "the edges of the design a “broken effect rather like the “Batik” effects of Indonesia",
+       "locator": "The Indigo Process"
+      },
+      {
+       "text": "as the dye cannot penetrate through the clay resist. The dye however seeps through",
+       "locator": "The Indigo Process"
+      },
+      {
+       "text": "This is known as the ‘‘Dabu” process",
+       "locator": "The Indigo Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g51-05"
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "A 2012 research plan warns that Bagru's dyeing units use synthetic vat dyes and metal salts, such as those of iron, copper and chromium.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r_djvu.txt",
+     "title": "An innovative and cost effective phyto-remediation technique for removal of heavy metals from the textile polluted soil and water of Bagru region: research plan, Sudesh, IIS University, July 2012",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Practically Bagru is not an eco-friendly industrial area as they are using certain synthetic vat dyes as mordents which are toxic in nature and contain heavy metals.",
+       "locator": "Introduction"
+      },
+      {
+       "text": "For example FeSO, , CuSO, , chromium etc.",
+       "locator": "Introduction"
+      },
+      {
+       "text": "Principal of RCEW Department of Chemistry July 2012",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOLOGY"
+   ],
+   "statement": "The Sanganer block, where Bagru's observation well is listed, is among the blocks of Jaipur district worst affected by fluoride in the groundwater.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "Dudu, Sambhar, Phagi, Chaksu, Sanganer, Jothwara and Jamwa Ramgarh blocks are the worst affected blocks with Fluoride contamination.",
+       "locator": "Page 9, section 4.3.2, Fluoride"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g34-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOLOGY"
+   ],
+   "statement": "Higher iron was reported in the groundwater of several blocks, among them Sanganer, where Bagru's observation well is listed.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "Higher concentration of iron has been reported from Dudu, Phagi, Sanganer, Chaksu, Bassi, Amer and Jamwa Ramgarh blocks.",
+       "locator": "Section 4.3.4, Iron"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g34-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The government's 2018 table gives 3.6 for fluoride in the well at Kaladera, a printing centre like Bagru; the same book puts the permissible limit at 1.5 mg/l.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
+     "title": "Ground Water Year Book 2018-2019, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Kaladera2 75.638 27.186 8.25 895 0 214 71 197 16 0.01 110 16 17.04 177 3.59 3.6 0.005 581.75",
+       "locator": "Page 136, Appendix III, chemical analysis, row Kaladera2"
+      },
+      {
+       "text": "pH EC in μS CO3 HCO3 Cl SO4 NO3 PO4 TH Ca Mg Na K F Fe TDS",
+       "locator": "Page 136, Appendix III, column heads"
+      },
+      {
+       "text": "Chemical analysis results of samples collected during NHS monitoring 2018",
+       "locator": "Page 136, Appendix III, heading"
+      },
+      {
+       "text": "ground water samples contain fluoride value beyond Permissible limits i.e. 1.5 mg/l",
+       "locator": "Summary, on fluoride"
+      }
+     ]
+    },
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g34-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In 2018 the water of the government well at Kaladera, a printing centre like Bagru, had a pH of 8.25 and a total hardness of 110 in the table.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
+     "title": "Ground Water Year Book 2018-2019, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Kaladera2 75.638 27.186 8.25 895 0 214 71 197 16 0.01 110 16 17.04 177 3.59 3.6 0.005 581.75",
+       "locator": "Page 136, Appendix III, chemical analysis, row Kaladera2"
+      },
+      {
+       "text": "pH EC in μS CO3 HCO3 Cl SO4 NO3 PO4 TH Ca Mg Na K F Fe TDS",
+       "locator": "Page 136, Appendix III, column heads"
+      },
+      {
+       "text": "Chemical analysis results of samples collected during NHS monitoring 2018",
+       "locator": "Page 136, Appendix III, heading"
+      }
+     ]
+    },
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g34-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "A 2014 study reports that waste water from Bagru's dyeing and printing units was let out on open land and farm land.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "the effluent from these units and industries were discharged in open land, agriculture land",
+       "locator": "Page 61, Introduction"
+      },
+      {
+       "text": "The coloured effluents of various cluster units (dyeing and printing units) of Bagru",
+       "locator": "Page 61, Introduction"
+      },
+      {
+       "text": "7, Issue 4 Ver. I. (Apr. 2014), PP 61-64",
+       "locator": "Page 61, journal head"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "Wheat seed watered with harda-dye waste water from Bagru sprouted least in a 2017 trial: 36.66 per cent, against 100 per cent in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%)",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a 2017 wheat trial, the waste water of Bagru's kashish dyeing let 46.66 per cent of the seeds sprout.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "followed by W7 (46.66%) and W1 (50%). Samples W7 and W1 were wastewater of Kashish dye and Effluent of various textile dye respectively.",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a wheat trial with Bagru waste water, the shortest roots measured 1.03 cm, in the harda-dye sample, against 6.48 cm in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "minimum length of root up to 1.03+0.1 cm and shoot up to 0.74+0.05 cm in contrast with control with 6.48+0.01 cm root length and 5.65+0.04 cm shoot length",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "showed considerable decrease recorded minimum up to 15.8% (1.03cm) and 13.0%(0.74cm) respectively in W13as compared to control",
+       "locator": "Page 60, Seedling Development"
+      },
+      {
+       "text": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%)",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "Weaker Bagru effluent did not hold the wheat back in a 2017 trial: its seedlings grew better than the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Effluent with lower concentration showed seedling growth higher than the control.",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The 2017 study of Bagru's waste water says that it cannot be allowed for watering crops without treatment.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Therefore use of wastewater for irrigation purpose cannot be permitted without treatment.",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "A 2015 report says Bagru's printers use the same water again and again until it is no longer usable, and then water fields with it.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "the water used in the printing process is recycled and reused until it is no longer usable when it is used for irrigation",
+       "locator": "Section The blocks of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The authors of the 2014 Bagru water study called for the state to set up a common effluent treatment plant.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Establishment of Common effluent treatment plant (CETP) by State Goverment.",
+       "locator": "Page 64, Recommendation"
+      },
+      {
+       "text": "Water Sample Quality in bagru region has been analysed in the present work.",
+       "locator": "Page 64, Conclusion"
+      },
+      {
+       "text": "7, Issue 4 Ver. I. (Apr. 2014), PP 61-64",
+       "locator": "Page 61, journal head"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "An undated paper of the Textile Commissioner's office says that none of the three printing clusters of Sanganer, Bagru and Barmer has a common effluent treatment plant.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "No Common Effluent Treatment Plant exists in all the three clusters.",
+       "locator": "Page 19, point vi"
+      },
+      {
+       "text": "Bagru and Barmer – Where are they located?",
+       "locator": "Page 3, heading 4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The Jaipur Integrated Textile Park at Bagru is listed with one common treatment plant of 0.5 million litres a day, serving 19 industries.",
+   "sources": [
+    {
+     "url": "https://www.tourism.rajasthan.gov.in/content/dam/environment/RPCB/ENVISHUB/newsletter_Envis.pdf",
+     "title": "Textile Industries in Rajasthan, ENVIS Hub newsletter, volume 3, Rajasthan State Pollution Control Board",
+     "quotes": [
+      {
+       "text": "Jaipur Integrated Textile Park, Bagru",
+       "locator": "Page 5, box on common effluent treatment plants"
+      },
+      {
+       "text": "No. of CETPs : 1 Total Capacity: 0.5 MLD No. of Industries: 19",
+       "locator": "Page 5, box on common effluent treatment plants, entry for the Bagru park"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "A 2010 research plan says most of Bagru's small printing units have hardly any effluent treatment plant, because it costs too much to install.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
+     "title": "Study on decentralised printing cluster of Bagru, Jaipur, and its impact: research plan, Rena Mehta, IIS University, 2010",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Most of the printing units being small scale hardly posses any kind of effluent treatment plant.",
+       "locator": "Section after Table 1"
+      },
+      {
+       "text": "the treatment plant has high installation cost",
+       "locator": "Section after Table 1"
+      },
+      {
+       "text": "The town is famous for its Dabu printing, in all there are 250 printing units.",
+       "locator": "Section on Bagru, before Demography"
+      },
+      {
+       "text": "Department of Home Science April 2010 RESEARCH PLAN PROPOSAL",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "A 2017 paper says the Bagru region does not have many waste water treatment plants, for all its long history of dyeing and printing.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "With magnificent history of dyeing and printing work, this region does not possess much wastewater treatment plants.",
+       "locator": "Page 58, Study Area"
+      },
+      {
+       "text": "Bagru possess a wide history of practicing dyeing and printing dated back to 350 years.",
+       "locator": "Page 58, Study Area"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "ECOLOGY",
+    "HISTORY"
+   ],
+   "statement": "One report dates the drying of Bagru's river to 1981, and another says that it ran dry in the 1980s.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "with the drying of the river in 1981, scarcity of water has become one of the key challenges now",
+       "locator": "Section The blocks of Bagru, last paragraph"
+      }
+     ]
+    },
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Report on Bagru block printing by Lorna Parkes, Adventure.com, 1 June 2018",
+     "quotes": [
+      {
+       "text": "the village’s river ran dry in the 1980s",
+       "locator": "Paragraph on water scarcity"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g29-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "A water study of Bagru published in 2014 says that the Sanjaria had dried up 20 years ago, yet many printing families still live in the area.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "even though the river dried up 20years ago, many printing families resides in the area",
+       "locator": "Page 61, Introduction"
+      },
+      {
+       "text": "7, Issue 4 Ver. I. (Apr. 2014), PP 61-64",
+       "locator": "Page 61, journal head"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g29-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "A 2018 report says Bagru no longer has a natural water source, and that its water comes from a borehole or by tanker.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Report on Bagru block printing by Lorna Parkes, Adventure.com, 1 June 2018",
+     "quotes": [
+      {
+       "text": "Bagru no longer has a natural water source",
+       "locator": "Paragraph on water scarcity"
+      },
+      {
+       "text": "these days, the water comes from an underground bore hole or is brought into the village by water tankers",
+       "locator": "Paragraph on water scarcity"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g29-03"
+  }
+ ]
+}

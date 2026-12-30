@@ -1,0 +1,480 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur saw few toilets, rooms to rest or eat, washing places, fresh air systems or first-aid kits at the workplaces.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "Few facilities were observed to be provided to the workers at the work-site, including toilets, rooms for resting and eating, washing places, natural or artificial exhaust systems for fresh air circulation, adequate lighting, and first-aid facilities.",
+       "locator": "section 4.2, p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "A few good practices were seen in the units of the 2010 survey of Bagru, Sanganer and Jaipur: strings to place the blocks by, dowels on the blocks for lining up, and separate mixing rooms with marked containers.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "A few good practices were observed, such as provision of cold drinking water, placer strings for positioning the blocks, cut-out patterns, registration dowels on the blocks",
+       "locator": "section 4.2, p. 16"
+      },
+      {
+       "text": "separate storage and mixing rooms with containers clearly marked",
+       "locator": "section 4.2, p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Against tired muscles, the 2010 survey of Bagru, Sanganer and Jaipur asks for regular rests, better grips on the blocks, guides for placing them, and tables of a height that lets the printer press straight down.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "The safety measures comprise (a) regular rest periods to avoid muscle fatigue; (b) better designs of grips for the blocks and screens; (c) design of suitable placers and registration guides; and (d) table heights that enable pressure to be applied directly on to the blocks.",
+       "locator": "section 4.3, p. 17"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "The 2010 survey of Bagru, Sanganer and Jaipur does not recommend personal protection, because it keeps the worker from moving easily; it asks instead for cushioned surfaces and proper tools for handling chemicals.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "Personal protection is, of course, a possible solution but we do not recommend this as it does not permit the worker to function easily; therefore, all hard surfaces need to be appropriately cushioned while chemicals need to be handled with proper equipment.",
+       "locator": "section 4.3, p. 17"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Washers, thread cutters and tailors work in closed places where various chemicals can plainly be smelt, says the 2010 survey of units in Bagru, Sanganer and Jaipur.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "the washers, thread cutters, and tailors work in closed environments where the odours of various chemicals are clearly discernible, and the printers are always exposed to the pigments being used",
+       "locator": "section 4.3, p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "Against bad air, the 2010 survey of Bagru, Sanganer and Jaipur asks for pigments and cleaners without harmful vapours, exhaust fans, regular check-ups and taking turns at the jobs.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "(a) use pigments and cleaning agents that do not emit vapours known to be injurious; (b) install exhaust systems which ensure proper ventilation in the sheds and a regular supply of fresh air; (c) periodic medical check-ups of all workers",
+       "locator": "section 4.3, p. 16"
+      },
+      {
+       "text": "(d) rotation of jobs so that exposed workers are able to reduce the duration and intensity of their exposure",
+       "locator": "section 4.3, p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "Between 13 and 23% of workers of different kinds in the 2010 survey of Bagru, Sanganer and Jaipur said they smoked, which its authors think probably weakens their lungs further.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "About 13-23% of different categories of workers claimed to be smoking, and this probably contributes to further weakening of the state of their lungs",
+       "locator": "section 4.2, p. 16"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "The 2010 baseline study describes indigo vats at Bagru as sunk 2 metres deep into the ground and filled with indigo, lime, molasses and water.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "For this purpose, 2m deep sunken vats (math) are used and filled with indigo, lime, molasses, and water.",
+       "locator": "section 4.1.1, p. 9"
+      },
+      {
+       "text": "The printing process is unique in Bagru",
+       "locator": "section 4.1.1, p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g57-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Friends of Friends wrote in 2015 that Block Shop, a client of Bagru's printers, put 5% of its profits into health projects and had helped pay for a mobile clinic for the whole community.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Block Shop invests 5% of their profits into long-term healthcare projects they develop with the community. Last year they co-sponsored a mobile healthcare clinic for the entire Bagru community",
+       "locator": "portrait of Vijendra Chhipa"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g56-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "A 60-year-old woman who had printed for 40 years, interviewed for a study in Sanganer and Bagru, named two changes: a sponge cushion, saanjh, that eased the strain on the hand, and standing tables in place of sitting platforms.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "A 60-year-old woman noted two changes in her 40-year career. She mentioned introduction of saanjh (sponge cushion), which reduced strain on hand, and standing tables that replaced sitting platforms.",
+       "locator": "section 3.3, p. 8"
+      },
+      {
+       "text": "ethnographic research conducted between 2019 and 2022 in Sanganer and Bagru",
+       "locator": "method"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Standing tables make for faster work, which the export trade asks for, says a 2026 study of Sanganer and Bagru; women who cannot or will not use them are left with the slowest and worst paid work.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "Standing tables enable faster production needed to speed up the export demands and massscale production. Women unable or unwilling to adopt standing tables find themselves relegated to slowest, lowest-paid work.",
+       "locator": "section 3.3, p. 8"
+      },
+      {
+       "text": "ethnographic research conducted between 2019 and 2022 in Sanganer and Bagru",
+       "locator": "method"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Lalchand Derawala's workshop at Bagru changed its low tables, paatiyas two feet long, for tables twenty feet long, to take bigger cloth and bigger orders.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "My workshop, which once had two-feet-long paatiyas (low tables) is now equipped with twenty-feet-long tables to accommodate large fabric sizes and larger production volumes.",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "we visited Bagru, a small town about 35 km west of Jaipur",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Bagru's printing blocks have doubled in size and its tables run the length of a 10-metre room, Adventure.com wrote in 2018, ten times what they would have been 50 years before.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "quotes": [
+      {
+       "text": "Printing blocks have doubled in size and we visit workshops with printing tables that stretch across a 10-meter room—10 times bigger than they would have been 50 years ago.",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra Chhipa of Bagru remembers sitting as a child under a four-by-four foot table at the feet of a father who printed; the studio Friends of Friends saw in 2015 was lined with long tables.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Vijendra Chhipa’s earliest memory is of sitting under a four-by-four foot wide wooden table, at his father’s feet, hand block printing on discarded scraps of cloth, a far cry from his own well-lit, airy and spacious studio, which is lined with vast, endless tables",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g76-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Raj and Choudhuri write that washing scoured Bagru cloth in powdered harda gives it a yellow tint, and that this produces the light ground which sets Bagru apart from Sanganer, whose ground is always white.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+       "locator": "Book page 25"
+      },
+      {
+       "text": "This produces the light ground colour which differentiates ‘Bagru’ from ‘Sanganer’, always on white ground.",
+       "locator": "Book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Studio Bagru, which has worked between buyers and Bagru's printers since 2010, says the tannin in harda turns the cloth pale yellow, and that this ground colour is often sold as cream.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "The buyer's guide, Studio Bagru",
+     "quotes": [
+      {
+       "text": "The tannin in it turns the cloth pale yellow, the ground colour often sold as “cream”, and lets iron black and alum red bind.",
+       "locator": "How a cloth is made, washing and harda"
+      },
+      {
+       "text": "We have worked between buyers and printers since 2010, and this is what we learned there.",
+       "locator": "Opening paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Raj and Choudhuri also give a second account of Bagru's beige ground: the cloth is smeared with fuller's earth from the riverside and then dipped in turmeric water.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "smear the cloth with Fuller’s earth got from the riverside and then dip it in turmeric water to get the beige colored background.",
+       "locator": "Book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "Raj and Choudhuri write that the river bank gave Bagru's printers a clay that is an important ingredient in the base colour of their prints.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "The bank of the river provided them with clay which is an important ingredient in getting the base color of the famed ‘Bagru’ prints.",
+       "locator": "Book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Unnati Silks, a shop, says that fuller's earth, once washed away, leaves Bagru cloth a creamish colour, and that harda then makes it a yellowish cream.",
+   "sources": [
+    {
+     "url": "https://unnatisilks.com/pages/bagru-colouring-indian-crafts-html",
+     "title": "Bagru colouring, Unnati Silks",
+     "quotes": [
+      {
+       "text": "Fuller’s Earth washed away imparts a creamish colour to the fabric.",
+       "locator": "Process list"
+      },
+      {
+       "text": "The fabric is now a yellowish cream color (unique to the Bagru printing process) and is ready for printing.",
+       "locator": "Process list"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [],
+   "statement": "Not every account calls Bagru's ground light: Daughters of India, a clothing shop, describes its colours as printed on darker, more saturated grounds.",
+   "sources": [
+    {
+     "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+     "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition, Daughters of India",
+     "quotes": [
+      {
+       "text": "deep indigo, rust red, mustard ochre, and rich black printed onto darker, more saturated grounds.",
+       "locator": "Section comparing Bagru with Sanganer"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-06"
+  }
+ ]
+}

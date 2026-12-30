@@ -1,0 +1,676 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "At Kaladera, a printing centre like Bagru, the well listed as Kaladera2 stood at 61.85 m below ground in May 2022, against a May mean of 44.77 m for 2012 to 2021; the site number and longitude change in the book of 2018-19, so the mean may join two wells.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17032379921433485252file.pdf",
+     "title": "Ground Water Year Book 2022-2023, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR Govindgarh Kaladera2 PZ 75.6378 27.1861 1 70 463 44.77 44.33 43.39 48.63 61.85 63.00 63.65 63.66 17.08 18.67 20.26 15.03",
+       "locator": "Page 113, table of decadal fluctuation, row Kaladera2"
+      },
+      {
+       "text": "Decadal average of May (2012 - 2021) to May 2022",
+       "locator": "Contents, section 7.4.1"
+      },
+      {
+       "text": "DEPTH ELEVATION Mean 2012‐21, 20213‐22 Water Level 2022‐23",
+       "locator": "Page 113, column heads"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202017-18%20English.pdf",
+     "title": "Ground Water Year Book 2017-2018, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075402501 JAIPUR Govindgarh Kaladera2 PZ 1.00 70.00 75.67 27.19 463 53.08 53.25 53.07 53.90",
+       "locator": "Page 89, Annexure of water levels, row Kaladera2, readings of May, August, November 2017 and January 2018"
+      },
+      {
+       "text": "Depth Long Lat Elevation May-17 Aug-17 Nov-17 Jan-18",
+       "locator": "Page 89, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2017 – 2018 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
+     "title": "Ground Water Year Book 2018-2019, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR Govindgarh Kaladera2 Piezometer 75.64 27.19 1.00 70.00 463.00 54.38 54.58 56.80 55.10",
+       "locator": "Page 91, Annexure of water levels, row Kaladera2, readings of May, August, November 2018 and January 2019"
+      },
+      {
+       "text": "MP Depth Elevation May-18 Aug-18 Nov-18 Jan-19",
+       "locator": "Page 91, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2018 – 2019 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "At Kaladera, a printing centre like Bagru, the government well listed as Kaladera2 read 48.34 m below ground in January 2015; from the book of 2018-19 that name has another site number and longitude, so today it may be another well.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/GW-year-Books/GWYB-2014-15/GWYB%2014-15%20Rajasthan.pdf",
+     "title": "Ground Water Year Book 2014-2015, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Kaladera2 JAIPUR - - 48.04 48.34",
+       "locator": "Page 99, Annexure of water levels, row Kaladera2, readings of November 2014 and January 2015"
+      },
+      {
+       "text": "Depth to Water Level May-14 Aug-14 Nov-14 Jan-15",
+       "locator": "Page 99, column heads"
+      },
+      {
+       "text": "GROUND WATER YEAR BOOK 2014 – 2015 RAJASTHAN STATE",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202017-18%20English.pdf",
+     "title": "Ground Water Year Book 2017-2018, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075402501 JAIPUR Govindgarh Kaladera2 PZ 1.00 70.00 75.67 27.19 463 53.08 53.25 53.07 53.90",
+       "locator": "Page 89, Annexure of water levels, row Kaladera2, readings of May, August, November 2017 and January 2018"
+      },
+      {
+       "text": "Depth Long Lat Elevation May-17 Aug-17 Nov-17 Jan-18",
+       "locator": "Page 89, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2017 – 2018 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/old_website/Regions/WR/Reports/Year%20Book%202018-19_rajasthan.pdf",
+     "title": "Ground Water Year Book 2018-2019, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "W271110075381601 JAIPUR Govindgarh Kaladera2 Piezometer 75.64 27.19 1.00 70.00 463.00 54.38 54.58 56.80 55.10",
+       "locator": "Page 91, Annexure of water levels, row Kaladera2, readings of May, August, November 2018 and January 2019"
+      },
+      {
+       "text": "MP Depth Elevation May-18 Aug-18 Nov-18 Jan-19",
+       "locator": "Page 91, column heads"
+      },
+      {
+       "text": "Ground Water Year Book 2018 – 2019 Rajasthan",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "A campaign group reported that the water at Kala Dera, a printing centre like Bagru, fell by 4.29 m in one year, from 30.83 m in August 2008 to 35.12 m in August 2009.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://www.indiaresource.org/news/2010/1001.html",
+     "title": "Release on groundwater at Kala Dera, India Resource Center, 11 March 2010",
+     "quotes": [
+      {
+       "text": "a drop of 4.29 meters (14 feet) in just one year between August 2008 and August 2009, from 30.83 meters below ground level to 35.12 meters respectively",
+       "locator": "Paragraph on the government figures"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY",
+    "HISTORY"
+   ],
+   "statement": "A campaign group reported in 2010 that groundwater at Kala Dera, a printing centre like Bagru, had dropped 22.36 m in the nine years since a bottling plant opened there.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://www.indiaresource.org/news/2010/1001.html",
+     "title": "Release on groundwater at Kala Dera, India Resource Center, 11 March 2010",
+     "quotes": [
+      {
+       "text": "In the nine years since Coca-Cola has been operating in Kala Dera, the groundwater levels have dropped 22.36 meters.",
+       "locator": "Paragraph on the government figures"
+      },
+      {
+       "text": "For Immediate Release March 11, 2010",
+       "locator": "Date line"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "A resident of Kaladera, a printing centre like Bagru, told India Water Portal that water reached at just 20 ft in 1999 could no longer be found even at 500 ft.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://www.indiawaterportal.org/drinking-water/people-semi-arid-rajasthan-village-battle-coca-cola",
+     "title": "People of a semi-arid Rajasthan village battle Coca-Cola, India Water Portal",
+     "quotes": [
+      {
+       "text": "where water could be reached at just 20 ft in 1999, there is no water even up to 500 ft today.",
+       "locator": "Paragraph quoting residents"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In 2015 a Bagru printer put the water at 110 to 115 feet below the surface, going down by one metre every year.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "The water here is 110-115 feet below the surface and every year it goes down by one metre",
+       "locator": "Section The blocks of Bagru, last paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOLOGY"
+   ],
+   "statement": "In May 2011 the groundwater lay more than 40 m down in the central part of Jaipur district, in blocks that include Sanganer, where Bagru's observation well is listed.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "Deeper water levels of more than 40 mbgl were recorded in the central part of district covering most parts of Govindgarh, Shahpura Amer, Jothwara and Sanganer blocks.",
+       "locator": "Page 5, section 4.1.1, depth to water level, May 2011"
+      },
+      {
+       "text": "During premonsoon period (May, 2011), depth to water levels varied",
+       "locator": "Page 5, section 4.1.1"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "A Central Ground Water Board report on Jaipur district says that from 13.8.2011 no new works to draw ground water could be built in Sanganer block, where Bagru's well is listed, without leave from a district committee.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "Govindgarh, Sanaganer, Shahpura, Bassi and Amer blocks w.e.f. 13.8.2011",
+       "locator": "Page 15, section 8.0"
+      },
+      {
+       "text": "construction of new ground water abstraction structures is banned without prior permission of the District Advisory Committee",
+       "locator": "Page 15, section 8.0"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-11"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "The state's observation well at Bagru, in the Sanganer block, stands in older alluvium and is listed as 113.5 m deep.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, list of observation wells, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g31-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "At Bagru Rawan, in the Sanganer block, the state's observation well is 62 m deep and also stands in older alluvium.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Sanganer Bagru Rawan GWD 26.7667 75.50 00 Older Alluvium Ao 62",
+       "locator": "Page 20, Annexure II, list of observation wells, row Bagru Rawan"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g31-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOLOGY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "In most of Jaipur district, known for Bagru print, the hard rock lies under Quaternary deposits of rivers and wind: sand, silt, clay, gravel and kankar.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "Hard rocks in major parts of the district are covered by Quaternary fluvial and aeolian deposits mainly composed of sand, silt, clay, gravel and kankar.",
+       "locator": "Section on geology"
+      },
+      {
+       "text": "also popular for Sanganer and Bagru prints",
+       "locator": "Page 1, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g31-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "For a study published in 2014, water was sampled in Bagru in June 2013 as dye wash water, as dyeing effluent, near a dyeing unit and away from the area.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "BG-1= dye wash water sample, BG-2= dyeing effluent, BG-3= water sample near dyeing unit, BG-4= water sample away from area",
+       "locator": "Page 62, Figure 1"
+      },
+      {
+       "text": "Table-1- Analysis of water samples collected in the month of June 2013",
+       "locator": "Page 62, Table 1"
+      },
+      {
+       "text": "7, Issue 4 Ver. I. (Apr. 2014), PP 61-64",
+       "locator": "Page 61, journal head"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Dyeing effluent sampled in Bagru in August 2013 had a chemical oxygen demand of 2217 mg/l, against 30 mg/l in water sampled away from the area.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Table-3- Analysis of water samples collected in the month of Aug 2013",
+       "locator": "Page 63, Table 3, heading"
+      },
+      {
+       "text": "BG2 7.3 4.64 2540 2217 483",
+       "locator": "Page 63, Table 3, row BG2, August 2013, columns pH, EC, TDS, COD, BOD"
+      },
+      {
+       "text": "BG4 7.0 4.76 223 30 21 Here: EC= Electrical conductivity",
+       "locator": "Page 63, Table 3, row BG4, August 2013, columns pH, EC, TDS, COD, BOD"
+      },
+      {
+       "text": "COD ranged between 30-2217 mg/l during July to august 2013",
+       "locator": "Page 64, Discussion"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In July 2013 the biological oxygen demand of dye wash water in Bagru was 495 mg/l, and that of water sampled away from the area was 30 mg/l.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Table-2- Analysis of water samples collected in the month of July 2013",
+       "locator": "Page 63, Table 2, heading"
+      },
+      {
+       "text": "BG1 7.6 2.35 1260 916 495",
+       "locator": "Page 63, Table 2, row BG1, July 2013, columns pH, EC, TDS, COD, BOD"
+      },
+      {
+       "text": "BG4 7.0 4.76 240 40 30 Here: EC= Electrical conductivity",
+       "locator": "Page 63, Table 2, row BG4, July 2013, columns pH, EC, TDS, COD, BOD"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In June 2013 the dyeing effluent of Bagru held 2612 mg/l of dissolved solids, and water sampled away from the area held 279 mg/l.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Table-1- Analysis of water samples collected in the month of June 2013",
+       "locator": "Page 62, Table 1, heading"
+      },
+      {
+       "text": "BG2 6.7 3.36 2612 1997 430",
+       "locator": "Page 62, Table 1, row BG2, June 2013, columns pH, EC, TDS, COD, BOD"
+      },
+      {
+       "text": "BG4 6.9 4.16 279 35 50 Here: EC= Electrical conductivity",
+       "locator": "Page 62, Table 1, row BG4, June 2013, columns pH, EC, TDS, COD, BOD"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "Water sampled near a dyeing unit in Bagru in August 2013 had a chemical oxygen demand of 475 mg/l and a biological oxygen demand of 140 mg/l.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Table-3- Analysis of water samples collected in the month of Aug 2013",
+       "locator": "Page 63, Table 3, heading"
+      },
+      {
+       "text": "BG3 7.1 4.68 1350 475 140",
+       "locator": "Page 63, Table 3, row BG3, August 2013, columns pH, EC, TDS, COD, BOD"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The 2014 study concluded that Bagru's sampled water exceeded the permitted limits for dissolved solids, oxygen demand and conductivity.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "exceeds the prescribed permissible limit of TDS, COD, BOD and EC",
+       "locator": "Page 64, Conclusion"
+      },
+      {
+       "text": "Water Sample Quality in bagru region has been analysed in the present work.",
+       "locator": "Page 64, Conclusion"
+      },
+      {
+       "text": "7, Issue 4 Ver. I. (Apr. 2014), PP 61-64",
+       "locator": "Page 61, journal head"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "In a study of sixteen Bagru water samples, waste water from harda dyeing was the exception: its pH was 4.46, which is acidic.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Exception was sample W13 wastewater of harda dye which has shown the pH 4.46, indicating that it must be acidic in nature.",
+       "locator": "Page 59, Results, pH"
+      },
+      {
+       "text": "Sixteen samples were collected from Bagru (Hub of small scale textile industries) Rajasthan",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Dissolved solids in textile waste water sampled in Bagru, reported in 2017, ranged from 2320 to 9840 ppm, a sign of much mineral salt.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "The value of TDS ranges from 2320 to 9840, indicating the presence of high amount of inorganic salts.",
+       "locator": "Page 59, Results, Total Dissolved Solids"
+      },
+      {
+       "text": "Table 1: Chemical Analysis of Various textile wastewaters from Bagru (Rajasthan).",
+       "locator": "Page 61, Table 1"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      },
+      {
+       "text": "TDS ppm 2320 9840 4046 EC us 3.51 15.07 6.16",
+       "locator": "Page 61, Table 1, rows TDS and EC: lowest, highest, mean"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Chloride in the Bagru samples of the 2017 study ranged from 284 to 4650.5 mg/l, above the drinking water standard.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "The chloride content of the samples ranges from 284-4650.5 mg/L.",
+       "locator": "Page 60, Results, Chloride"
+      },
+      {
+       "text": "Chloride content exceeds’ the permissible standard by WHO and Indian Standard Specification for Drinking Water",
+       "locator": "Page 60, Results, Chloride"
+      },
+      {
+       "text": "Table 1: Chemical Analysis of Various textile wastewaters from Bagru (Rajasthan).",
+       "locator": "Page 61, Table 1"
+      },
+      {
+       "text": "International Journal of BioSciences and Technology (2017), Volume 10, Issue 8",
+       "locator": "Page 58, foot"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-09"
+  }
+ ]
+}

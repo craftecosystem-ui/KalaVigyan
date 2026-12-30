@@ -1,0 +1,498 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "In Jaipur district, known for Bagru print, the air could draw up 1744.7 mm of water a year: the yearly total of potential evapotranspiration.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "Total annual potential evapotranspiration is 1744.7mm.",
+       "locator": "Section on rainfall and climate"
+      },
+      {
+       "text": "also popular for Sanganer and Bagru prints",
+       "locator": "Page 1, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g40-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "Impart's encyclopedia notes that the warm climate around Bagru lets printed cloth dry easily.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing, Impart Encyclopedia of Art, 21 April 2022",
+     "quotes": [
+      {
+       "text": "Bagru’s clay-rich soil is also an essential element in the printing process, and the area’s warm climate allows fabrics to dry easily.",
+       "locator": "Second paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g40-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [],
+   "statement": "In the hot season dust storms blow in Jaipur district, where Bagru lies and where the main work of printing is done in the open.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
+     "title": "Rajasthan District Gazetteers: Jaipur, Savitri Gupta, Directorate of District Gazetteers, Government of Rajasthan",
+     "quotes": [
+      {
+       "text": "In the hot season dust storms also occur.",
+       "locator": "Chapter I, General, Climate, page 18"
+      },
+      {
+       "text": "Another centre in the district is Bagru where this craft has developed considerably.",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      }
+     ]
+    },
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "activities stopped during monsoon as major activities are carried out in open",
+       "locator": "Page 18, list of weaknesses"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g40-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Lalchand Derawala remembers a father in Bagru who printed mostly fadat, cotton with a dark indigo ground for women's ghagra skirts, and carried the cloth to Jaipur to sell.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "My father would travel to Jaipur to sell the cloth we printed.",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "We mostly printed fadat – cotton fabrics with dark indigo backgrounds for womens’ ghagra skirts.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Exhibitions in cities taught Lalchand Derawala of Bagru what people were looking for: having met shop owners and designers, the workshop began to print bedsheets, dupattas and saris.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "I also met store owners and designers, and began understanding what kind of products people were looking for. We began printing bedsheets, dupattas and saris.",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "I began participating in exhibitions in cities and showcasing the textiles I had printed.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Lalchand Derawala's Bagru workshop sells through designers and shops, through online sellers such as Jaypore, iTokri and India Kala, and at exhibitions each year.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "We collaborate with shops and designers and also work with online retailers such as Jaypore, iTokri and India Kala, to market our products. Aside from this, we participate in exhibitions annually",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra Chhipa's father printed about 35 to 40 metres of cloth a week at Bagru and sold it at the weekly fair, or gave cloth to farmers for wheat.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "We printed fabric to barter for provisions, for instance we’d give some cloth to a farmer in exchange for wheat. My father printed about 35 to 40 metres of cloth every week, and we’d sell that at the local fair every week",
+       "locator": "words of Vijendra Chhipa"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Before the 1970s, printing families of Sanganer and Bagru sold their own cloth at the weekly markets, hatwaras, of Jaipur; exporters then came in between and gave out job work, a 2026 paper says.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "selling finished products at weekly markets (hatwaras) in Jaipur city",
+       "locator": "section 3.1, p. 5"
+      },
+      {
+       "text": "The direct artisan-buyer connection was severed; production increasingly occurred through \"job work\" (subcontracting) where printers received cloth, designs, and specifications from export houses",
+       "locator": "section 3.1, p. 5"
+      },
+      {
+       "text": "Hand block printing in Sanganer and Bagru has undergone a profound transformation in production organisation over the past five decades",
+       "locator": "section 3.1, p. 5"
+      },
+      {
+       "text": "The transformation began in the 1970s-1980s with export market expansion",
+       "locator": "section 3.1, p. 5"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "A Bagru family had Rs 15,000 of printed suit pieces sent back for small faults said to be in them, and bore the whole loss, having had no advance, records a 2026 paper.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "A Bagru family had Rs 15,000 worth of printed suit pieces returned for alleged minor defects. Having received no advance payment and invested in materials and labour, the family bore the entire loss",
+       "locator": "section 3.2, p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Cloth from Bagru Textiles has been used by Block Shop, Beastly Threads, Molly Mahon, Penny Sage and Rekh & Datta, says The Kindcraft.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "Fabrics from Bagru Textiles have been used by international brands like Block Shop, Beastly Threads, Molly Mahon, Penny Sage, and Rekh & Datta",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "A printer became an owner of Bagru Textiles by putting in about fifty dollars' worth of printing or cloth, and nine families had joined by the autumn of 2012, says its co-founder.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/history",
+     "title": "Sixteen years in Bagru (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "A printer bought in with about fifty dollars’ worth of printing or cloth, and became an owner. By the autumn of 2012 nine families had joined",
+       "locator": "Bagru Textiles: know your source"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "The company Anokhi says that of all the printing towns it works with, its tie with Bagru is the longest, its creative director Rachel Bracken-Singh told Media India Group in 2015.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "The work is spread across various printing villages/towns although our relationship with Bagru is the longest standing,” says Rachel Bracken- Singh, creative director, Anokhee.",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Of 17 Bagru artisans asked for a 2025 paper by Kathju and Kashyap, 53% were manufacturers and 41% manufacturers who also sell wholesale; the paper says the manufacturers take job work for other brands.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
+     "title": "Kathju and Kashyap 2025, Lack of Post-Registration Exploitation of Geographical Indications (IIS Univ. J.A. 14(2), 150-163)",
+     "quotes": [
+      {
+       "text": "The majority of the population of Bagru (53%) are manufacturers followed by manufacturer cum wholesalers (41%).",
+       "locator": "p. 155"
+      },
+      {
+       "text": "The manufacturers are involved in job-working for other brands.",
+       "locator": "p. 156"
+      },
+      {
+       "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+       "locator": "table on publicity, p. 156"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Of 17 Bagru makers asked for a 2025 paper by Kathju and Kashyap, 70.6% rely mainly on word of mouth and 23.5% market to other businesses.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
+     "title": "Kathju and Kashyap 2025, Lack of Post-Registration Exploitation of Geographical Indications (IIS Univ. J.A. 14(2), 150-163)",
+     "quotes": [
+      {
+       "text": "about 70.6% of respondents rely mainly on word-of-mouth publicity, however, 23.5% of them do opt for business-to-business (B2B) marketing",
+       "locator": "p. 156"
+      },
+      {
+       "text": "Bagru is known for its identifiable style of prints",
+       "locator": "p. 156"
+      },
+      {
+       "text": "Medium Through Advertisements Word of mouth publicity Bagru n = 17",
+       "locator": "table on publicity, p. 156"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-11"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "When Studio Bagru shipped its last order, it wrote that the Bagru families it had worked with now take their own orders, host their own guests and answer their own customers.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/letter",
+     "title": "Studio Bagru has shipped its last order. The printers of Bagru are still printing (Studio Bagru, 2026)",
+     "quotes": [
+      {
+       "text": "Every order has shipped, and every workshop that was booked has run.",
+       "locator": "letter from the co-founder"
+      },
+      {
+       "text": "The families we worked with take their own orders, host their own guests, and answer their own customers.",
+       "locator": "letter from the co-founder"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-12"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "After India's new goods and services tax, demand for Bagru's textiles fell, YourStory wrote in 2018; Sawatri Chhipa, who had had three other women at work, was left to do it alone.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
+     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
+     "quotes": [
+      {
+       "text": "the demand for Bagru textiles and most Indian handicrafts has declined over the past one year, thanks to the new GST regime. “There were three other women working for me,” said Sawatri",
+       "locator": "article"
+      },
+      {
+       "text": "there isn’t enough work for all of us right now so I’m handling it alone",
+       "locator": "words of Sawatri Chhipa"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-13"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Young men from farming villages near Bagru came to print there after newspapers carried advertisements in the busy 1970s and 80s, and learned the basics in days, say researchers of Jindal Global University.",
+   "sources": [
+    {
+     "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+     "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+     "quotes": [
+      {
+       "text": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days.",
+       "locator": "section 5, Impact on Labour"
+      },
+      {
+       "text": "Both domestic and global demand for hand block printed textiles was at a peak during the 1970s and 80s",
+       "locator": "section 5, Impact on Labour"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-14"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Many of those who came to learn printing around Bagru in the busy years were from other parts of India, mostly Bihar and Uttar Pradesh, and practising Chhipas have said they are uneasy about it, write researchers of Jindal Global University.",
+   "sources": [
+    {
+     "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+     "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+     "quotes": [
+      {
+       "text": "Many even travelled from other parts of the country, predominantly Bihar and Uttar Pradesh and were trained to be printers.",
+       "locator": "section 5, Impact on Labour"
+      },
+      {
+       "text": "Young men from nearby farming villages came to Bagru",
+       "locator": "section 5, Impact on Labour"
+      },
+      {
+       "text": "Practising chippas have expressed discomfort towards this",
+       "locator": "section 5, Impact on Labour"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-15"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "A block printing park at Bagru was one of three craft parks approved in India's scheme for integrated textile parks, says a policy brief that expected it to open by October 2012.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1985/policy-brief-sitp.pdf",
+     "title": "Policy Brief 2: Scheme for Integrated Textile Parks (SusTex, SWITCH-Asia)",
+     "quotes": [
+      {
+       "text": "two handloom parks for the Ikat Handloom products in Andhra Pradesh and Kanchipuram Handloom Silk park in Tamil Nadu, and also a Block Printing park at Bagru-Rajasthan were sanctioned under the scheme",
+       "locator": "Progress, p. 5"
+      },
+      {
+       "text": "amongst these three activity based parks",
+       "locator": "Progress, p. 5"
+      },
+      {
+       "text": "Jaipur Integrated Texcraft Park at Bagru is expected to be commissioned by October 2012",
+       "locator": "Progress, p. 5"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The textile park at Bagru was planned for hand block and screen printing side by side, with garment making and made-up goods.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1985/policy-brief-sitp.pdf",
+     "title": "Policy Brief 2: Scheme for Integrated Textile Parks (SusTex, SWITCH-Asia)",
+     "quotes": [
+      {
+       "text": "Hand Block, Screen Printing, Garmenting, Made-ups",
+       "locator": "table of parks, p. 6"
+      },
+      {
+       "text": "Jaipur Integrated Texcraft Park at Bagru",
+       "locator": "Progress, p. 5"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-02"
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "GEOGRAPHY",
+    "GEOLOGY"
+   ],
+   "statement": "A 2014 study says the Chippa and Raiger communities moved from Jaipur to Bagru for the water of the Sanjaria and for its chikni mitti, a clay, both needed in dyeing.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "The main community of Bagru is Chippa and Raiger.",
+       "locator": "Page 61, Introduction"
+      },
+      {
+       "text": "due to presence of Sanjaria river, there is availability of water and chikkni mitti, required for dyeing process",
+       "locator": "Page 61, Introduction"
+      },
+      {
+       "text": "These communities are migrated from jaipur and settled in the Bagru",
+       "locator": "Page 61, Introduction"
+      },
+      {
+       "text": "7, Issue 4 Ver. I. (Apr. 2014), PP 61-64",
+       "locator": "Page 61, journal head"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g29-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The 2010 baseline study of textile printing in Bagru was told that a metre of hand block print with natural dyes costs as much as Rs 90, with synthetic pigments Rs 18 to 50, and by screen only Rs 8.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "while hand block printed cloth using natural dyes costs as much as Rs. 90/m, the use of synthetic pigments brings down the cost to Rs 18-50/m, while screen printing costs only Rs 8/m",
+       "locator": "section 4.1.2, p. 10"
+      },
+      {
+       "text": "Textile Printing in Bagru, Rajasthan",
+       "locator": "chapter 4, p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Jeremy Fritzhand of Studio Bagru says that before Bagru Textiles was started in 2010, cloth came to a Bagru family from a trader, went back out at seven rupees a metre, and passed through eight sets of hands to the customer.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/letter",
+     "title": "Studio Bagru has shipped its last order. The printers of Bagru are still printing (Studio Bagru, 2026)",
+     "quotes": [
+      {
+       "text": "Cloth came from a trader, went to a family to print, and went back out at seven rupees a metre, through eight sets of hands, to a customer who never learned who made it.",
+       "locator": "letter from the co-founder"
+      },
+      {
+       "text": "So in 2010 we started Bagru Textiles",
+       "locator": "letter from the co-founder"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Families whose workshops Adventure.com saw in Bagru in 2018 earned no more than 10 to 50 rupees a metre, by the skill the pattern asked for.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "quotes": [
+      {
+       "text": "earn no more than 10 to 50 rupees (15 cents to 75 cents US$) per meter, depending on the skill involved in creating the pattern",
+       "locator": "article"
+      },
+      {
+       "text": "The block printing families whose workshops I’m seeing with Jeremy",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "By the autumn of 2012 cloth that Bagru's printers had been selling for about $1.25 a metre sold for about $8 through their own Bagru Textiles, says Studio Bagru, citing Union College's magazine.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/history",
+     "title": "Sixteen years in Bagru (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "By the autumn of 2012 nine families had joined, and Union College’s magazine reported that cloth the printers had been selling for about $1.25 a metre was selling for about $8.",
+       "locator": "Bagru Textiles: know your source"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "An indigo Bagru stole that cost INR 800 in the village sold for nearly INR 2,000 in a Jaipur shop 30 kilometres away, Media India Group reported in 2015.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "An indigo Bagru print cotton stole, for instance, would cost INR 800 in the village itself and nearly INR 2,000 in a store in Jaipur, merely 30 kilometres away",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Bagru printers paid by the piece got between Rs 10 and Rs 50 a piece in 2018, while Bagru's printed textiles sold for Rs 600 to Rs 1,000 in the market, wrote YourStory.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
+     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
+     "quotes": [
+      {
+       "text": "they can earn between Rs 10 and Rs 50 for a piece",
+       "locator": "article"
+      },
+      {
+       "text": "Bagru’s block-printed textiles sell for anywhere between Rs 600 and Rs 1,000 (sometimes more) in the market",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Setting up a Bagru printing workshop cost Mamta Kumar close to Rs 2 lakh; YourStory wrote in 2018 that a table costs Rs 20,000 and a block Rs 800 to Rs 1,200.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
+     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
+     "quotes": [
+      {
+       "text": "I spent close to Rs 2 lakh on this workshop",
+       "locator": "words of Mamta Kumar"
+      },
+      {
+       "text": "The wooden tables used for printing alone cost Rs 20,000 each while the carved wooden blocks range between Rs 800 and Rs 1,200 per block.",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In Bagru's printing trade, Shiwani Devi told YourStory in 2018, a good season brings up to Rs 1 lakh and a poor one Rs 30,000 to Rs 35,000.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
+     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
+     "quotes": [
+      {
+       "text": "we can make up to Rs 1 lakh in a season, otherwise we end up earning Rs 30,000 to Rs 35,000",
+       "locator": "words of Shiwani Devi"
+      },
+      {
+       "text": "In the town of Bagru, block-printing sets the tone for livelihood",
+       "locator": "headline"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Studio Bagru's price guide puts pigment prints as the cheapest of Bagru's work, natural dyes higher because they need more days and more sun, and dabu and many-dip indigo highest.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/guide",
+     "title": "How to buy block-printed cloth from a printer in Bagru (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "Pigment is the least expensive. Natural dyes cost more because they take more days and more sun. Dabu and multi-dip indigo take the longest and cost the most.",
+       "locator": "Minimums, timelines and prices"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "A washing family in Bagru could earn 2000 rupees a day as demand rose, its elder, Babu Lal Dhobi, told Adventure.com in 2018.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "quotes": [
+      {
+       "text": "higher demand for Bagru’s textiles means his family can earn 2000 rupees ($30) a day and they are better-off",
+       "locator": "article"
+      },
+      {
+       "text": "Babu Lal Dhobi, a Bagru washer",
+       "locator": "caption"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g60-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Only 19% of the printers surveyed in Bagru, Sanganer and Jaipur for the 2010 study used vegetable dyes; the other 81% had gone over to synthetic ones because the market asked for it.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Although, there are hundreds of printing units located in Bagru, Sanganer, and Jaipur, visits could be made only to those units where AIACA has a presence.",
+       "locator": "chapter 4, p. 7"
+      },
+      {
+       "text": "only 19% of the surveyed printers use vegetable dyes, while the remaining 81% have switched over to synthetic chemicals in response to market demands",
+       "locator": "section 4.2, p. 15"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g61-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "Customers' colours pull Bagru's printers to synthetic pigments: the 2010 baseline study says they are used when other shades are asked for, being cheaper and easier to get.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "If other colours are demanded by the customer, then synthetic pigments may be used which are cheaper and easier to procure.",
+       "locator": "section 4.1.1, p. 9"
+      },
+      {
+       "text": "The printing process is unique in Bagru, where primarily vegetables dyes are used.",
+       "locator": "section 4.1.1, p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g61-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "In Bagru, where the biggest trouble is scarce water, a naturally dyed cloth often has to be washed four to five times and a pigment print once, says Jeremy Fritzhand of Studio Bagru.",
+   "sources": [
+    {
+     "url": "https://adventure.com/rajasthani-block-printing-traditions/",
+     "title": "Parkes, Meet the families keeping Rajasthani block printing traditions alive (Adventure.com, 2018)",
+     "quotes": [
+      {
+       "text": "In order to use natural inks a fabric often has to be washed four to five times [and boiled] before it’s finished, whereas with a pigment print, the fabric just has to be washed once.",
+       "locator": "words of Jeremy Fritzhand"
+      },
+      {
+       "text": "The biggest issue in Bagru is water scarcity",
+       "locator": "words of Jeremy Fritzhand"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g61-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HEALTH"
+   ],
+   "statement": "Not all Bagru printers find natural dyes dear: Suman Chhipa told YourStory in 2018 that they are cheaper and safer to use.",
+   "sources": [
+    {
+     "url": "https://yourstory.com/2018/04/town-bagru-block-printing-livelihood-rajasthan",
+     "title": "Sattiraju, In the town of Bagru, block-printing sets the tone for livelihood (YourStory, 2018)",
+     "quotes": [
+      {
+       "text": "Besides the fact that natural dyes have been traditionally used in Bagru printing, Suman explains that they are cheaper and safer for them to use.",
+       "locator": "article"
+      },
+      {
+       "text": "Suman Chhipa’s brick-walled workshop in the small town of Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g61-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Many well-known Bagru printers told researchers of Jindal Global University that they do not readily show their designs in the shop, for fear that others will copy them by screen and sell them cheaper.",
+   "sources": [
+    {
+     "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+     "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+     "quotes": [
+      {
+       "text": "Many famous printers in Bagru reported concerns regarding the easy replicability of the designs, \"We do not display our designs in the store very easily. The other printers might copy it and reproduce it using screen printing and sell it at cheaper rates",
+       "locator": "section 5, Impact on Designs"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "POLICY"
+   ],
+   "statement": "Bagru's slow way of printing leaves it open to cloth that is screen printed in bulk with chemical dyes and often sold as if made by hand, writes the legal scholar Dev Gangjee in 2025.",
+   "sources": [
+    {
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/85DEE59854F3F9A195ECA2AF6E8CA9F9/9781009519601c10_283-315.pdf/threads-that-last.pdf",
+     "title": "Gangjee, Threads That Last: Geographical Indications for Textiles (Cambridge University Press, 2025)",
+     "doi": "10.1017/9781009519618.015",
+     "quotes": [
+      {
+       "text": "The traditional method of production has made the cluster vulnerable to fabrics that are screen-printed mechanically in larger volumes (as opposed to block-printing by hand) and relying on chemical dyes (as opposed to natural ones).",
+       "locator": "section 10.3"
+      },
+      {
+       "text": "These are often sold as if genuinely handmade.",
+       "locator": "section 10.3"
+      },
+      {
+       "text": "The effects of the pandemic in Bagru",
+       "locator": "section 10.3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [],
+   "statement": "Some Bagru workshops have taken up screen printing themselves, because it is less laborious, the Impart Encyclopedia of Art wrote in 2022.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing (Impart Encyclopedia of Art, 2022)",
+     "quotes": [
+      {
+       "text": "While most of these workshops produce woodblock-printed cloth, some have now employed the screen-printing method, which is less laborious.",
+       "locator": "article, last section"
+      },
+      {
+       "text": "Today, there are about fifty to sixty blockprinting workshops in Bagru",
+       "locator": "article, last section"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Kathju and Kashyap wrote in 2025 that Bagru and Sanganer prints are easily copied by screen or digital printing, and that consumers cannot tell cloth screen printed with chemical dyes from true block prints.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20250813224018id_/https://iisjoa.org/sites/default/files/iisjoa/April%202025/Paper%2012.pdf",
+     "title": "Kathju and Kashyap 2025, Lack of Post-Registration Exploitation of Geographical Indications (IIS Univ. J.A. 14(2), 150-163)",
+     "quotes": [
+      {
+       "text": "The mass appeal and recognition of these textile styles make them vulnerable to incessant copying as the traditional motif language and colour combination are easily replicable through mediums like screen printing and digital printing.",
+       "locator": "p. 151"
+      },
+      {
+       "text": "They cannot distinguish between products that are screen-printed with chemical dyes versus authentic block-printed products",
+       "locator": "p. 151"
+      },
+      {
+       "text": "Bagru and Sanganer towns in the state of Rajasthan have been important centres for textile printing",
+       "locator": "p. 150"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "The 2010 baseline study of printing in Bagru says screen printing was done mainly in Sanganer and Jaipur, for export, since it turned out more cloth at a lower cost.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "is primarily done in Sanganer and Jaipur, and is aimed at the export market owing to significantly higher productivity than hand block printing and lower costs",
+       "locator": "section 4.1.2, p. 10"
+      },
+      {
+       "text": "while screen printing has spread to more urban neighbourhoods in Sanganer (300 units) and Jaipur",
+       "locator": "chapter 4, p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g64-05"
+  }
+ ]
+}

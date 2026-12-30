@@ -15,6 +15,19 @@ How the quotes were checked, on this laptop, against the files fetched on that d
 
 **Short of the target.** The lane was asked for 140 facts from 46 works. The open sources give 112 from 36. The rest would be general facts, or copies of facts already held.
 
+## Second reading, 30 December 2026
+
+Read by the craft's first helper against the 36 sources, fetched again. All quotes were found. 102 facts are ready, 5 are set apart in `held-back-b.json`, 5 are dropped (the list is at the end of `proposals-b.json`).
+
+- **Dropped as repeats:** g51-03 (held already in `37cbbf7a` and `d56aaeea`), and g38-01, g39-03, g47-01, g47-02 (in lane C, from the same pages).
+- **Kept:** g29-04. The clay as a reason to come, the Raiger community and the move from Jaipur are in no held fact.
+- **Held back:** g51-02, g51-04, g51-05 and g50-06 do not speak of Bagru. g34-03 calls the ground water healthy with no test shown.
+- **Hendley, page 49 (g43-03):** no fact of lane A or C repeats it.
+- **The well at Kaladera:** g33-01 to g33-05 now say that the name Kaladera2 has another site number and longitude from the book of 2018-19, so it may be two wells. The rows with both numbers are in the quotes. Never draw one line through 2015 to 2023.
+- **Treatment plant (g37-03):** seen in a picture of page 5; the figures stand under the park's name.
+- **Said less, or more exactly:** g29-02, g33-11, g35-01 to g35-04, g35-08, g40-04, g43-12, g50-05. **Quotes made fuller:** g35-08, g35-09, g36-03, g36-04, g43-07, g43-18, g49-02, g50-01.
+- **Lanes A and C too:** three figures that no quote states were taken out (a-g10-04, c-g62-01, c-g63-11), and the year where the server may not find it (a-g15-02, a-g60-05, c-g58-03, c-g63-12, c-g64-06, c-g65-01, c-g71-13, c-g75-03). The server's own figure rule was still not run: it needs the package `pint`, and nothing is installed on this laptop.
+
 ## Gaps
 
 | Gap | State | What there is |

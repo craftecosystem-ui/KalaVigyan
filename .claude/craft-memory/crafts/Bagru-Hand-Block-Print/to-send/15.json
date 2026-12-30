@@ -1,0 +1,551 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "The Jaipur district gazetteer, citing a survey of 1973, says about 80 per cent of Bagru's printed cloth sold in Delhi and 20 per cent in local markets.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
+     "title": "Rajasthan District Gazetteers: Jaipur, Savitri Gupta, Directorate of District Gazetteers, Government of Rajasthan",
+     "quotes": [
+      {
+       "text": "80 per cent is sold in Delhi and 20 per cent in the local markets. From Delhi, a considerable quantity is exported to U.S.A. and other countries",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      },
+      {
+       "text": "Another centre in the district is Bagru where this craft has developed considerably.",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      },
+      {
+       "text": "Mineral Development Corporation, Jaipur, 1973, pp. 72-77.",
+       "locator": "Page 221, note 1, on the survey it cites"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-17"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Constable's hand-gazetteer of India, edited by James Burgess, tells its readers one thing about the town of Bagru: a large trade in dyeing and printing.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/dli.ministry.11470/30032_djvu.txt",
+     "title": "Constable's Hand-Gazetteer of India, edited by James Burgess, 1898",
+     "quotes": [
+      {
+       "text": "Bagru, tn., Jaypur state, Rajputina, Large trade in dyeing ond printing cotton siufls",
+       "locator": "Entry Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-18"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "D. N. Saraf's book on Indian crafts names Sanganer, Jaipur, Barmer and Bagru as the most important centres for block printing, with about 6,000 printers and dyers.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+     "title": "Indian Crafts: Development and Potential, D. N. Saraf, Vikas Publishing House, 1982",
+     "quotes": [
+      {
+       "text": "Sanganer, Jaipur, Barmer and Bagru are today the most important centres for block-printing, with about 6,000 printers and dyers engaged in this industry.",
+       "locator": "Chapter on Rajasthan, printed textiles"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-19"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECONOMICS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "By D. N. Saraf's count, Sanganer, Jaipur, Barmer and Bagru together printed 250 bales of cloth a day, each of 1,000 meters.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+     "title": "Indian Crafts: Development and Potential, D. N. Saraf, Vikas Publishing House, 1982",
+     "quotes": [
+      {
+       "text": "The daily production of Printed textiles in these four places runs to 250 bales of 1,000 meters each.",
+       "locator": "Chapter on Rajasthan, printed textiles"
+      },
+      {
+       "text": "Sanganer, Jaipur, Barmer and Bagru are today the most important centres for block-printing",
+       "locator": "Chapter on Rajasthan, printed textiles"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-20"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "D. N. Saraf's book on Indian crafts notes the simple floral, linear and zigzag patterns of Bagru, and shows a bold herringbone.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/inne_indian-crafts-development-and-potential-by-d-n-saraf-handicrafts-new-delhi-/Indian%20Crafts%20Development%20And%20Potential%20by%20D%20N%20Saraf%20Handicrafts%20New%20Delhi%201982%20-%20Vikas%20Publishing%20House%20Pvt%20Ltd_djvu.txt",
+     "title": "Indian Crafts: Development and Potential, D. N. Saraf, Vikas Publishing House, 1982",
+     "quotes": [
+      {
+       "text": "Bagru has its simple floral, linear, and zigzag",
+       "locator": "Chapter on Rajasthan, printed textiles"
+      },
+      {
+       "text": "a bold herring bone pattern from Bagru",
+       "locator": "Chapter on Rajasthan, caption, page 171"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-21"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "Hendley's handbook of the Jeypore Courts says the red ground of cloth from Sanganir and Bagroo was boiled up from plants: al, madder and myrobalan.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
+     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
+     "quotes": [
+      {
+       "text": "if the ground is to be red, are boiled in a solution of A 1 or Morinda",
+       "locator": "Chapter XII, Textiles, page 50"
+      },
+      {
+       "text": "Madder, and Myrobalans, or Har, and dried.",
+       "locator": "Chapter XII, Textiles, page 50"
+      },
+      {
+       "text": "textiles, are the Sanganir and Bagroo Chintzes or dyed and",
+       "locator": "Chapter XII, Textiles, page 49"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "An article of 1954 says the dyebath at Sanganer, Bagru's neighbour in the Jaipur trade, once held al and in its own day aniline dyes.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "mixed with al (in old times) and aniline dyes (in the present times).",
+       "locator": "Page 35"
+      },
+      {
+       "text": "is also known to be in practice at Sanganer",
+       "locator": "Page 35"
+      },
+      {
+       "text": "for Bagru dye-stamp work is entirely Jaipur.",
+       "locator": "Page 35"
+      },
+      {
+       "text": "1954 Editor: Dr. MOTI CHANDRA, M.A., Ph.D.",
+       "locator": "Title page"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "The Jaipur district gazetteer lists the bought colours of its hand-printing trade, at Sanganer and Bagru: acramine, rapid fast and what it calls lazarine, from Bombay and Delhi.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
+     "title": "Rajasthan District Gazetteers: Jaipur, Savitri Gupta, Directorate of District Gazetteers, Government of Rajasthan",
+     "quotes": [
+      {
+       "text": "The industry gets chemicals like acramine, rapid fast, wet colours and lazarine colours from Bombay and Delhi",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      },
+      {
+       "text": "Another centre in the district is Bagru where this craft has developed considerably.",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "MATERIALS",
+    "ECONOMICS"
+   ],
+   "statement": "The gazetteer adds that the hand printers of Jaipur district, Bagru's among them, were prospering but struggled to get enough water.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.120396/2015.120396.Rajasthan-Distict-Gazetteers-Jaipur_djvu.txt",
+     "title": "Rajasthan District Gazetteers: Jaipur, Savitri Gupta, Directorate of District Gazetteers, Government of Rajasthan",
+     "quotes": [
+      {
+       "text": "The industry is prospering well except for the difficulty in getting sufficient quantity of water for processing printed textiles.",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      },
+      {
+       "text": "Another centre in the district is Bagru where this craft has developed considerably.",
+       "locator": "Chapter on industries, Hand Printed Textiles, page 221"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "DESIGN",
+    "MATERIALS"
+   ],
+   "statement": "The Textile Commissioner's office says Bagru is famous for its alizarin red and iron black.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Bagru is famous for it’s alizarine red and iron black.",
+       "locator": "Page 7, Bagru print"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g50-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "A gathered, full length ghagara skirt from Bagru, of the early 20th century, is block printed, mordant dyed and resist dyed cotton.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/asset/ghagara-skirt/XgFpOSvHsGUwTg",
+     "title": "Ghagara Skirt, Craft Revival Trust, Google Arts & Culture",
+     "quotes": [
+      {
+       "text": "Gathered, full length Ghagara skirt. Early 20th century. Block-printed, mordent-dyed and resist-dyed cotton.",
+       "locator": "Description"
+      },
+      {
+       "text": "Location: Bagru, Rajasthan",
+       "locator": "Details"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g44-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The old Bagru skirt has a waist of 26 1/2 inches and a length of 28 3/4 inches, and comes from the Kokyo Hatanaka collection.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/asset/ghagara-skirt/XgFpOSvHsGUwTg",
+     "title": "Ghagara Skirt, Craft Revival Trust, Google Arts & Culture",
+     "quotes": [
+      {
+       "text": "Waist 26 1/2 in, length 28 3/4 in",
+       "locator": "Description"
+      },
+      {
+       "text": "Location: Bagru, Rajasthan Provenance: Prof. Kokyo Hatanaka Collection",
+       "locator": "Details"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g44-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "A plain woven cotton sari printed at Bagru in the first half of the 20th century is credited to the Honolulu Museum of Art.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing, Impart Encyclopedia of Art, 21 April 2022",
+     "quotes": [
+      {
+       "text": "Sari from India; Bagru, Rajasthan; First half of 20th century; Cotton, plain weave, khari (block printing); Honolulu Museum of Art, Wikimedia Commons",
+       "locator": "Caption of the first picture"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g46-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "By a local legend told in 2015, two royal families at Bagru invited the Chhipas from Sawai Madhopur nearly 400 years ago to print only for them.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "Bagru printing began at the instance of two royal families at Bagru who invited the artist community called Chhipa from Sawai Madhopur to Bagru, nearly 400 years ago, to print fabrics exclusively for them",
+       "locator": "Section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g49-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Bagru printing revived in the 1960s, a 2015 report says, when Western designers of the hippie trail began making clothes from it.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "Bagru had a revival in the 1960s, with the arrival of western designers as part of the “hippie trail” who began using hand- block printed textiles to make modern, fashionable clothing",
+       "locator": "Section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g49-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "PROCESS",
+    "ECONOMICS"
+   ],
+   "statement": "Printing gives Bagru income through the year, except in the monsoon, which stops the work.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "The printing is the yearlong source of income, with the exception of monsoon that stops the process.",
+       "locator": "Section The conflicts of growth"
+      },
+      {
+       "text": "Of the 50,000 people in the village, nearly 5,000 are directly involved in printing",
+       "locator": "Section The conflicts of growth"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The Textile Commissioner's office explains why the monsoon halts printing at Sanganer, Bagru and Barmer: most of the work is done in the open.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Poor infrastructure leads to seasonal business with activities stopped during monsoon as major activities are carried out in open.",
+       "locator": "Page 18, list of weaknesses"
+      },
+      {
+       "text": "Bagru and Barmer – Where are they located?",
+       "locator": "Page 3, heading 4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "Jaipur district, home of Bagru print, is prone to drought, as in the dry spells of 1984 to 1989 and 1999 to 2002.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "district is prone to drought spells as witnessed during 1984 to 1989 and 1999 to 2002.",
+       "locator": "Section on rainfall and climate"
+      },
+      {
+       "text": "also popular for Sanganer and Bagru prints",
+       "locator": "Page 1, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "In Sanganer block, where Bagru lies, the yearly rain of 2001 to 2010 averaged 513.26 mm; it was 237 mm in 2002 and 805 mm in 2004.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "SANGANER 585.00 237.00 552.30 805.00 397.00 407.00 557.30 572.00 275.00 745.00 513.26",
+       "locator": "Table 3, row Sanganer"
+      },
+      {
+       "text": "2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 Average",
+       "locator": "Table 3, column heads"
+      },
+      {
+       "text": "Table 3: Annual Rainfall Data (2001-2010) (mm)",
+       "locator": "Table 3, heading"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CLIMATE",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "Govindgarh block, which holds the printing centre of Kaladera, was drier than Bagru's block: 385.98 mm of rain in an average year from 2001 to 2010, against 513.26 mm.",
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/sites/default/files/2022-10/jaipur.pdf",
+     "title": "Ground Water Information, Jaipur District, Rajasthan, Central Ground Water Board, 2013",
+     "quotes": [
+      {
+       "text": "GOVINDGARH 503.80 214.00 581.00 296.00 306.00 209.00 323.00 424.00 268.00 735.00 385.98",
+       "locator": "Table 3, row Govindgarh"
+      },
+      {
+       "text": "SANGANER 585.00 237.00 552.30 805.00 397.00 407.00 557.30 572.00 275.00 745.00 513.26",
+       "locator": "Table 3, row Sanganer"
+      },
+      {
+       "text": "Table 3: Annual Rainfall Data (2001-2010) (mm)",
+       "locator": "Table 3, heading"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17032379921433485252file.pdf",
+     "title": "Ground Water Year Book 2022-2023, Rajasthan, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "JAIPUR Govindgarh Kaladera2 PZ 1 70 463",
+       "locator": "Page 92, row Kaladera2"
+      }
+     ]
+    },
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Sanganer, Bagru, Kaladera, Bassi and Jairmapura",
+       "locator": "Page 2, list of printing centres"
+      }
+     ]
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/16856874981667278916file.pdf",
+     "title": "Inception Report, National Aquifer Mapping and Management Plan (NAQUIM 2.0), Jaipur Urban, Central Ground Water Board",
+     "quotes": [
+      {
+       "text": "Jaipur Sanganer Bagru GWD 26.8132 75.54 35 Older Alluvium Ao 113.5",
+       "locator": "Page 20, Annexure II, row Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g39-07"
+  }
+ ]
+}
