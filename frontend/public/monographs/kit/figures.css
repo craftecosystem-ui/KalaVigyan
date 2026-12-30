@@ -497,6 +497,19 @@ main#kv-main:has(.fig-stage.bleed) {
   min-width: 0;
 }
 
+:is(.mk-quiz, .mk-cards, .mk-open, .mk-ask) > .chart-title {
+  margin: 0;
+  font: 500 var(--text-h3) / 1.25 var(--font-reading);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+
+:is(.mk-quiz, .mk-ask) > .chart-dek {
+  margin: 6px 0 0;
+  font: 400 var(--text-body-sm) / var(--lh-body-sm) var(--font-reading);
+  color: var(--ink-2);
+}
+
 .mk-place h4,
 .mk-group h4,
 .mk-cards h4 {
@@ -653,6 +666,42 @@ main#kv-main:has(.fig-stage.bleed) {
   margin: 0;
   font: 400 var(--text-body-sm) / var(--lh-body-sm) var(--font-reading);
   color: var(--ink-1);
+}
+
+.mk-open > p {
+  margin: 10px 0 0;
+}
+
+.mk-ask ul {
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.mk-ask a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 44px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--rule);
+  font: 400 var(--text-body-sm) / var(--lh-body-sm) var(--font-reading);
+  color: var(--ink-1);
+  text-decoration: none;
+}
+
+.mk-ask a:hover {
+  color: var(--indigo-hover);
+}
+
+.mk-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 500 var(--text-label) / 1 var(--font-ui);
+  color: var(--indigo);
 }
 
 .mk-more > summary {
