@@ -1,5 +1,137 @@
 [
   {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-cut-bow",
+    "reason": "Fig. 33: the grey hands and the edge-on wheel are drawn anew as one artisan at the wheel, after the photographs; both states of the rod and every label stand."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-ppl-body",
+    "reason": "Fig. 61: the grey hand is drawn anew in living colour, holding a stone to the wheel; the red marks and every label stand."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-cut-grits",
+    "reason": "Fig. 36: the five flat sections are now five cut blocks of marble, cornelian and glue; every label, the reflected ray and the key stand."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-story-p4",
+    "reason": "Fig. 67, panel 4: the loose hands at the wheel are drawn anew as the artisan of Fig. 33; the shaped pieces still wait in a row."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "What the GI calls Agra stone inlay, what it is made into, and how fine work is judged",
+    "now": "Stones set flush in marble: what the GI calls Agra stone inlay, what it is made into, and how fine work is judged",
+    "reason": "The heading says the finding."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "now": "Its craftsmen also make tiny replicas of the Taj Mahal, but their real skill, the application says, shows in carving intricate floral and geometrical",
+    "reason": "The same facts (37398927) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "Lapis lazuli owes its colour to sulphur, held in the stone as the S",
+    "now": "The blue of lapis lazuli is sulphur: three sulphur atoms sharing one extra electron, held in the stone as the S",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "radical anion; blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "now": "radical anion. Blue turquoise has copper in its crystal, each copper atom in an octahedron; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Makrana’s and Sirohi’s are the only calcitic marbles in India; every other marble in the country is",
+    "now": "Only two marbles in India are calcitic, that is, made of calcite: Makrana’s and Sirohi’s; every other marble in the country, made of dolomite, is",
+    "reason": "The same facts (2a54db1a) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Makrana lies at the eastern margin of the Thar Desert and has an ancient history of marble",
+    "now": "At the eastern edge of the Thar Desert, Makrana has an ancient history of marble",
+    "reason": "The same facts (8b333576) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "making",
+    "was": "Agra’s artisans use country-made machines for cutting, grinding, buffing and polishing stone, yet curvilinear designs still need skilful handling of chisel and",
+    "now": "Machines made in the country now cut, grind, buff and polish the stone for Agra’s artisans, yet a curved line still needs a skilled hand on chisel and",
+    "reason": "The same facts (89af04fa) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "Gems & Gemology says that in advanced inlays a bow saw coated with abrasives was used to fashion the slivers of gem",
+    "now": "In advanced inlays, Gems & Gemology says, a bow saw coated with abrasives cut the slivers of gem",
+    "reason": "The same facts (d04e2883) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
+    "now": "The Taj Mahal is yellowing. Gems & Gemology names air pollution and the wear of eight million visitors a year as the causes; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
+    "reason": "The same facts (a929dc30) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "The GI application says the artisans perfected its sequence of processes in the 17th century, and that it has remained largely unchanged for over 400",
+    "now": "The artisans perfected its order of steps in the 17th century, the GI application says, and it has remained largely unchanged for over 400",
+    "reason": "The same facts (bae7a480) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "Business Standard reported in 2025 that cheap, low-quality, machine-made goods have flooded the market, and that pachchikari, exquisite and so dearer, finds very few",
+    "now": "Yet cheap, low-quality, machine-made goods have flooded the market, Business Standard reported in 2025, and pachchikari, exquisite and so dearer, finds very few",
+    "reason": "The same facts (98b44fd4) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "people",
+    "was": "Business Standard reported in September 2025 that there are over a thousand pachhikari artists in the Tajganj area alone, all highly skilled but earning a meagre",
+    "now": "In the Tajganj area alone there are over a thousand pachhikari artists, Business Standard reported in September 2025, all highly skilled but earning a meagre",
+    "reason": "The same facts (8a7f9bbe) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "what-if",
+    "was": "Marble decays faster in a humid climate, while in drier regions it can stay resistant to decay for much",
+    "now": "Damp is marble’s enemy: it decays faster in a humid climate, while in drier regions it can resist decay for much",
+    "reason": "The same facts (998364f7) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "kin",
+    "was": "Crosthwaite judged that the best soapstone carving came from Agra, the soft and tenacious stone lending itself readily to the",
+    "now": "Agra also carved a stone softer than marble: the best soapstone carving came from there, Crosthwaite judged, the soft and tenacious stone lending itself readily to the",
+    "reason": "The same facts (b0334789) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "differ",
+    "was": "The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at",
+    "now": "Is marble hard? The Makrana GI calls its own harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only",
+    "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
+  },
+  {
     "page": "bagru-hand-block-print",
     "figure": "fig-travel",
     "was": "Whole",

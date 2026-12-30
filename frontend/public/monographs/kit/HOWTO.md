@@ -161,6 +161,7 @@ is always the second form. HTML entities and links are allowed inside.
 ```
 
 - `kin`: one cell per craft in every row; `null` prints "Not told here". On a phone each row is a
+- `kin`: one cell per craft in every row; `null` prints "Nothing in our sources". On a phone each row is a
   small list with the craft's name over each cell.
 - `ground`: a number gets a bar, measured against the row's largest value or its `max`; `"bar": false`
   leaves it out (use it for pH and other scales that do not start at nothing). Say in `dek` when a value is
