@@ -35,10 +35,10 @@ BP.figure('fig-three-blocks-drawn', function (fig, kit) {
     ['rekh', 'datai'].forEach(function (name) {
       button(name).setAttribute('aria-pressed', String(hand === name));
       button(name).disabled = !untouched && (phase !== 'harda' || Boolean(laid[name]));
-      fig.querySelector('[data-what="' + name + '"]').textContent = untouched || !laid[name] ? (name === 'rekh' ? 'iron' : 'alum') : name === 'rekh' ? 'struck' : 'struck, ' + off();
+      fig.querySelector('[data-what="' + name + '"]').textContent = untouched || !laid[name] ? (name === 'rekh' ? 'iron' : 'alum') : name === 'rekh' || !laid.rekh ? 'struck' : 'struck, ' + off();
     });
     button('strike').disabled = !hand;
-    button('bath').disabled = phase !== 'harda' || !(laid.rekh || laid.datai);
+    button('bath').disabled = phase !== 'harda' || !(laid.rekh && laid.datai);
     button('sun').disabled = phase !== 'bath';
     var open = buttons.filter(function (b) { return !b.disabled; });
     if (!open.some(function (b) { return b.tabIndex === 0; })) open.forEach(function (b, n) { b.tabIndex = n ? -1 : 0; });
@@ -66,9 +66,9 @@ BP.figure('fig-three-blocks-drawn', function (fig, kit) {
     hand = '';
     if (!laid[next]) take(next);
     draw();
-    if (blind) say('With no outline down there was no black to aim by. The outline block usually goes first.');
+    if (blind) say('With no outline down there was no black to aim by. The outline block usually goes first; lay it now and see how far they miss.');
     else if (name === 'rekh' && !laid.datai) say('Black at once, so the filler can now be placed by it. Bring the second block over the outline and strike.');
-    else say('The filler lies ' + off() + '. Alum prints clear, and a pinch of geru shows where it went.');
+    else say('The filler lies ' + off() + '. Alum prints clear, and a pinch of geru shows where it went. Both blocks are down: the red bath is open.');
   }
   function move(x, y) {
     at = [Math.max(-420, Math.min(420, Math.round(x))), Math.max(-420, Math.min(420, Math.round(y)))];
