@@ -298,7 +298,7 @@
   }
 
   .aj-river .fig-art > .art-lab {
-    left: calc(var(--phone-x) * 1%);
+    inset-inline-start: calc(var(--phone-x) * 1%);
     top: calc(var(--phone-y) * 1%);
   }
 
@@ -339,7 +339,7 @@
   }
 
   .aj-river .fig-art > .art-lab {
-    left: calc(var(--x) * 1%);
+    inset-inline-start: calc(var(--x) * 1%);
     top: calc(var(--y) * 1%);
   }
 
