@@ -94,5 +94,10 @@
     "was": "A narrow metal tile with one silver flower hangs on a thread above a vessel of brown bath. The chosen change is made to the tile, and the tile is dipped.",
     "now": "A narrow metal tile with one silver flower hangs on a thread in a tall vessel. The chosen change is made to the tile, and the brown bath rises over it and sinks again.",
     "reason": "the drawing changed: the tile is larger, and the bath rises over it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-gold-last",
+    "reason": "the eight small tiles became two large flowers that go through the same steps together; the small ones stay as the still picture"
   }
 ]
