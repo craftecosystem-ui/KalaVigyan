@@ -2186,6 +2186,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-making-stages .co-s { fill: none; stroke: var(--dye-cobalt); stroke-width: 2.4; vector-effect: non-scaling-stroke; }
 #fig-making-stages .tq { fill: var(--dye-copper-turquoise); stroke: var(--dye-cobalt); stroke-width: 1.8; vector-effect: non-scaling-stroke; }
 #fig-making-stages .fig-legend .k-raw { stroke: var(--dye-cobalt-oxide-black, var(--ink-1)); stroke-width: 2.4; fill: none; }
+#fig-making-stages .fig-legend svg:has(.k-raw) { background: var(--dye-quartz-white); }
 #fig-making-stages .fig-legend .k-rawfill { fill: var(--dye-copper-oxide-black, var(--ink-2)); stroke: var(--ink-2); stroke-width: 1; }
 #fig-making-stages .fig-legend .k-co { fill: var(--dye-cobalt); }
 #fig-making-stages .fig-legend .k-tq { fill: var(--dye-copper-turquoise); }
@@ -2401,6 +2402,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-vine .vi .cap { color: var(--ink-1); font-family: var(--font-ui); font-style: normal; line-height: 1.45; }
 #colour .differs { margin-top: var(--space-4); }
 #fig-oxide-lab .ol-pair { display: block; width: 100%; max-width: 720px; margin-inline: auto; }
+#fig-oxide-lab .ol-pair .lab.strong { font-size: calc(max(var(--text-ui), 0.75vw) * var(--k, 1)); }
 #fig-oxide-lab .pt-body { fill: var(--dye-quartz-white); stroke: var(--ink-2); stroke-width: 1; }
 #fig-oxide-lab .pt-fill { fill: var(--px); }
 #fig-oxide-lab .pt-ol { stroke: var(--line); stroke-width: 1.1; stroke-linejoin: round; }
