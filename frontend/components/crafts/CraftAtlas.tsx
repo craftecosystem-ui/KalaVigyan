@@ -6,10 +6,12 @@ import { usePathname, useRouter } from "next/navigation";
 import { AtlasCollection } from "@/components/crafts/AtlasCollection";
 import { AtlasIndex } from "@/components/crafts/AtlasIndex";
 import { AtlasResults, AtlasSearchBox } from "@/components/crafts/AtlasSearch";
+import { HandmadeCollection } from "@/components/crafts/HandmadeCollection";
 import { ledFamilyShelves } from "@/components/crafts/shelfLead";
 import { useUrlSearch } from "@/components/hooks/useUrlSearch";
 import { MapRetry } from "@/components/map/MapRetry";
 import { Skeleton } from "@/components/ui/Skeleton";
+import { handmadeShelf } from "@/lib/atlasCollection";
 import { atlasDek, stateCounts } from "@/lib/atlasIndex";
 import type { NamedCraft } from "@/lib/atlasNames";
 import { useCraftCatalogue } from "@/lib/craftCatalogue";
@@ -60,12 +62,14 @@ function useQueryParam(): [string, (next: string) => void, ReactNode] {
 
 function AtlasBody({ catalogue, names, query, onQuery }: { catalogue: CraftCatalogue; names: readonly NamedCraft[]; query: string; onQuery: (next: string) => void }) {
   const shelves = useMemo(() => ledFamilyShelves(catalogue), [catalogue]);
+  const handmade = useMemo(() => handmadeShelf(catalogue), [catalogue]);
   const counts = useMemo(() => stateCounts(catalogue), [catalogue]);
   return (
     <>
       <AtlasResults catalogue={catalogue} query={query} onQuery={onQuery} />
+      {handmade ? <HandmadeCollection shelf={handmade} names={names} /> : null}
       <AtlasIndex catalogue={catalogue} counts={counts} />
-      <AtlasCollection shelves={shelves} names={names} />
+      <AtlasCollection shelves={shelves} names={names} firstOnPage={handmade === null} />
     </>
   );
 }

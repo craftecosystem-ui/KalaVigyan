@@ -1,10 +1,11 @@
 import type { PlateMaterial } from "@/components/editorial/TypographicPlate";
-import { hasBuiltMonograph } from "@/lib/builtMonographs";
 import type { CatalogueCraft, CraftCatalogue, CraftCatalogueCategory, CraftCatalogueSubCategory, FamilyPalette } from "@/lib/craftCatalogueContract";
+import { craftOrder, craftRank, isMonograph } from "@/lib/craftOrder";
 
 export const BIG_SHELF = 50;
 export const BIG_SHELF_PLATES = 8;
 export const SMALL_SHELF_PLATES = 4;
+export const HANDMADE_SHELF = "Handmade pages";
 
 const PALETTE_MATERIAL: Record<FamilyPalette, PlateMaterial> = {
   indigo: "textile",
@@ -89,19 +90,6 @@ export function readerCrafts(catalogue: CraftCatalogue): CatalogueCraft[] {
   return catalogue.crafts.filter(isReaderCraft);
 }
 
-export function hasCuratedCoverage(craft: CatalogueCraft): boolean {
-  return craft.depth.coverage !== null;
-}
-
-export function isMonograph(craft: CatalogueCraft): boolean {
-  return hasCuratedCoverage(craft) || hasBuiltMonograph(craft.slug);
-}
-
-export function plateOrder(a: CatalogueCraft, b: CatalogueCraft): number {
-  const rank = (craft: CatalogueCraft) => (isMonograph(craft) ? 0 : craft.giStatus === "GI" ? 1 : 2);
-  return rank(a) - rank(b) || a.displayName.localeCompare(b.displayName, "en");
-}
-
 function subCategoryOf(category: CraftCatalogueCategory, craft: CatalogueCraft): CraftCatalogueSubCategory | null {
   return category.subCategories.find((sub) => sub.id === craft.subCategoryId) ?? null;
 }
@@ -124,7 +112,7 @@ export function familyCrafts(catalogue: CraftCatalogue, category: CraftCatalogue
   const subs = new Set(category.subCategories.map((sub) => sub.id));
   return catalogue.crafts
     .filter((craft) => isReaderCraft(craft) && (craft.categoryId === category.id || (craft.subCategoryId !== null && subs.has(craft.subCategoryId))))
-    .sort(plateOrder);
+    .sort(craftOrder);
 }
 
 export function subFamilyCounts(category: CraftCatalogueCategory): SubFamilyCount[] {
@@ -135,7 +123,8 @@ export function subFamilyCounts(category: CraftCatalogueCategory): SubFamilyCoun
 }
 
 export function shelfLead(crafts: readonly CatalogueCraft[]): CatalogueCraft | null {
-  return crafts.find((craft) => craft.hero !== null) ?? null;
+  const first = crafts.length ? Math.min(...crafts.map(craftRank)) : null;
+  return crafts.find((craft) => craft.hero !== null && craftRank(craft) === first) ?? null;
 }
 
 export function sortedFamilies(catalogue: CraftCatalogue): CraftCatalogueCategory[] {
@@ -188,6 +177,28 @@ export function subFamilyShelves(catalogue: CraftCatalogue, category: CraftCatal
       leadEnd: at % 2 === 1
     };
   });
+}
+
+export function handmadeShelf(catalogue: CraftCatalogue): AtlasShelf | null {
+  const plates = sortedFamilies(catalogue)
+    .flatMap((category) => familyCrafts(catalogue, category).map((craft) => atlasPlate(category, craft)))
+    .filter((plate) => craftRank(plate.craft) === 0)
+    .sort((a, b) => craftOrder(a.craft, b.craft));
+  if (!plates.length) return null;
+  const lead = plates.find((plate) => plate.craft.hero !== null) ?? plates[0];
+  return {
+    id: "handmade",
+    slug: "handmade",
+    name: HANDMADE_SHELF,
+    material: lead.material,
+    count: plates.length,
+    subFamilies: [],
+    lead,
+    plates: plates.filter((plate) => plate !== lead),
+    more: [],
+    big: plates.length > SMALL_SHELF_PLATES + 1,
+    leadEnd: false
+  };
 }
 
 export function findFamily(catalogue: CraftCatalogue, slug: string): CraftCatalogueCategory | null {

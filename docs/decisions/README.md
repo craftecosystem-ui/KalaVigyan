@@ -347,6 +347,7 @@ flowchart LR
 | [0306](0306-a-stored-piece-keeps-its-block-and-its-sources-in-step-and-a-page-that-drops-one-fails-the-post-deploy-check.md) | A stored piece keeps its block and its sources in step, and a page that drops one fails the post-deploy check | · |
 | [0307](0307-one-quote-floor-for-the-gate-and-the-dossier-checks-verify-holds-what-the-nightly-re-check-holds-and-a-dossier-marks-the-claims-a-review-retracted.md) | One quote floor for the gate and the dossier checks, verify holds what the nightly re-check holds, and a dossier marks the claims a review retracted | [0308](0308-the-records-an-encyclopedia-page-was-misread-into-a-reviewed-section-citing-retracted-facts-and-short-quotes-are-corrected-once-as-the-system.md) |
 | [0308](0308-the-records-an-encyclopedia-page-was-misread-into-a-reviewed-section-citing-retracted-facts-and-short-quotes-are-corrected-once-as-the-system.md) | The records an encyclopedia page was misread into, a reviewed section citing retracted facts, and short quotes are corrected once, as the system | · |
+| [0309](0309-crafts-stand-in-one-order-everywhere-pages-built-by-hand-then-populated-then-the-rest.md) | Crafts stand in one order everywhere: pages built by hand, then populated, then the rest | · |
 
 ## How this document is kept true
 

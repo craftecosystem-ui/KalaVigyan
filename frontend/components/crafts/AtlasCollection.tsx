@@ -2,12 +2,11 @@
 
 import { useMemo, useState } from "react";
 
-import { CollectionShelf } from "@/components/crafts/CollectionShelf";
+import { CollectionShelf, shelfNames } from "@/components/crafts/CollectionShelf";
 import { NamesWall } from "@/components/crafts/NamesWall";
 import { SegmentedChoice } from "@/components/ui/SegmentedChoice";
 import { categoryHref, type AtlasShelf } from "@/lib/atlasCollection";
 import { offersNamesWall, type NamedCraft } from "@/lib/atlasNames";
-import type { NativeName } from "@/lib/editorialText";
 
 export const COLLECTION_DEK =
   "Every craft has a plate on the ground of its material. Its name is set in its own script where a source records one, and in English until then; the strip under each plate always carries the English name.";
@@ -17,9 +16,9 @@ const VIEWS = [
   { value: "names", label: "Names" }
 ];
 
-export function AtlasCollection({ shelves, names }: { shelves: readonly AtlasShelf[]; names: readonly NamedCraft[] }) {
+export function AtlasCollection({ shelves, names, firstOnPage = true }: { shelves: readonly AtlasShelf[]; names: readonly NamedCraft[]; firstOnPage?: boolean }) {
   const [view, setView] = useState("plates");
-  const named = useMemo(() => new Map<string, NativeName>(names.map((entry) => [entry.slug, entry.nativeName])), [names]);
+  const named = useMemo(() => shelfNames(names), [names]);
   const offered = offersNamesWall(names);
   const showNames = offered && view === "names";
   return (
@@ -43,7 +42,7 @@ export function AtlasCollection({ shelves, names }: { shelves: readonly AtlasShe
       ) : (
         <div className="grid gap-14">
           {shelves.map((shelf, at) => (
-            <CollectionShelf key={shelf.id} shelf={shelf} all={{ href: categoryHref(shelf) }} names={named} priority={at === 0} />
+            <CollectionShelf key={shelf.id} shelf={shelf} all={{ href: categoryHref(shelf) }} names={named} priority={firstOnPage && at === 0} />
           ))}
         </div>
       )}

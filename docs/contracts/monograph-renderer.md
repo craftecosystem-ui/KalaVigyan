@@ -90,7 +90,9 @@ reader to sign in and back, any other failure is thrown), titled "Preview: <titl
   folder list when it loads (`builtMonographs`, `builtMonographRewrite`); no list is edited. Its
   editions, languages and `/monograph` alias stay the stored document's. The folder list is
   `NEXT_PUBLIC_BUILT_MONOGRAPHS`, and `isMonograph` counts such a craft for the Monograph badge, the
-  shelves and the counts. `/monographs/:path*` stays `noindex`; the craft's address does not.
+  shelves and the counts. `NEXT_PUBLIC_HANDMADE_MONOGRAPHS` is the same list with `kutch-ajrakh`,
+  and `lib/craftOrder.ts` reads it to put these pages first in every list of crafts (decision 0309).
+  `/monographs/:path*` stays `noindex`; the craft's address does not.
   The rewrite serves a document request only: the client router's `RSC: 1` fetch of the address
   answers 404. So every in-app link is a `components/ui/SiteLink`, the only importer of
   `next/link` (lint), which draws a plain anchor, with no fetch or prefetch, when

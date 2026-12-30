@@ -7,10 +7,15 @@ import { FamilySwatch } from "@/components/crafts/FamilySwatch";
 import { PhotoCard } from "@/components/crafts/PhotoCard";
 import { TextLink } from "@/components/ui/TextLink";
 import { shelfSubLine, type AtlasPlate, type AtlasShelf } from "@/lib/atlasCollection";
+import type { NamedCraft } from "@/lib/atlasNames";
 import type { NativeName } from "@/lib/editorialText";
 import { cn } from "@/lib/utils";
 
 export type ShelfNames = ReadonlyMap<string, NativeName>;
+export function shelfNames(names: readonly NamedCraft[]): ShelfNames {
+  return new Map(names.map((entry) => [entry.slug, entry.nativeName]));
+}
+
 export type ShelfAll = { href: string } | { expand: AtlasPlate[] };
 
 const GRID =

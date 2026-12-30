@@ -1,5 +1,6 @@
-import { isMonograph, plateOrder, readerCrafts } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/atlasCollection";
 import type { CatalogueConcept, CatalogueCraft, CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { craftOrder, isMonograph } from "@/lib/craftOrder";
 
 export const ALL_INDIA = "All India";
 export const PLACES_SHOWN = 12;
@@ -31,9 +32,9 @@ export function stateCrafts(catalogue: CraftCatalogue): StateCrafts {
     for (const state of states) if (!isAllIndia(state)) lists.set(state, [...(lists.get(state) ?? []), craft]);
   }
   const states = [...lists]
-    .map(([name, crafts]) => ({ name, crafts: [...crafts].sort(plateOrder) }))
+    .map(([name, crafts]) => ({ name, crafts: [...crafts].sort(craftOrder) }))
     .sort((a, b) => b.crafts.length - a.crafts.length || a.name.localeCompare(b.name, "en"));
-  return { states, allIndia: allIndia.sort(plateOrder) };
+  return { states, allIndia: allIndia.sort(craftOrder) };
 }
 
 export function listCounts(lists: StateCrafts): StateCounts {

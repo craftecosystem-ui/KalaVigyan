@@ -11,7 +11,7 @@ import { wholeWordMarks } from "@/components/crafts/ConceptMatches";
 import { shelfAnchor } from "@/components/crafts/HubHeader";
 import { heroCredit } from "@/components/crafts/PhotoCard";
 import { ledFamilyShelves, ledSubFamilyShelves } from "@/components/crafts/shelfLead";
-import { familyShelves, findFamily, indexSubLine, isCatchAllKind, plateMaterial, shelfSubLine, subFamilyShelves } from "@/lib/atlasCollection";
+import { familyShelves, findFamily, handmadeShelf, HANDMADE_SHELF, indexSubLine, isCatchAllKind, plateMaterial, shelfSubLine, subFamilyShelves } from "@/lib/atlasCollection";
 import { allPlacesLabel, atlasDek, conceptNeighbours, monographCount, numberWord, searchHref, stateCounts, tryQueries } from "@/lib/atlasIndex";
 import { namesByState, offersNamesWall, shownName, type NamedCraft } from "@/lib/atlasNames";
 import { conceptDek, conceptRows, markTerms, searchStatus } from "@/lib/atlasSearch";
@@ -37,6 +37,35 @@ test("each family shelf leads with its photographed monograph, then monographs, 
   expect(metal.leadEnd).toBe(true);
   const all = [textiles, metal].flatMap((shelf) => [shelf.lead, ...shelf.plates]);
   expect(all.some((plate) => plate?.craft.slug === "Other-Hand-Block-Print")).toBe(false);
+});
+
+function withHandmade<T>(listed: string, read: () => T): T {
+  const before = process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS;
+  process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS = listed;
+  try {
+    return read();
+  } finally {
+    if (before === undefined) delete process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS;
+    else process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS = before;
+  }
+}
+
+test("handmade pages stand together on one shelf across the families, and there is no shelf without one", () => {
+  const body = catalogue();
+  expect(withHandmade("", () => handmadeShelf(body))).toBeNull();
+  const shelf = withHandmade("kutch-ajrakh,sanganeri-hand-block-printing,metal-embosing", () => handmadeShelf(body));
+  expect(shelf?.name).toBe(HANDMADE_SHELF);
+  expect(shelf?.count).toBe(3);
+  expect(shelf?.lead?.craft.slug).toBe("Kutch-Ajrakh");
+  expect(shelf?.plates.map((plate) => plate.craft.slug)).toEqual(["Metal-Embosing", "Sanganeri-Hand-Block-Printing"]);
+  expect(shelf?.plates.every((plate) => plate.monograph)).toBe(true);
+});
+
+test("a handmade page without a photograph keeps the lead of its shelf from a photographed craft below it", () => {
+  const body = catalogue();
+  const [textiles] = withHandmade("sanganeri-hand-block-printing", () => ledFamilyShelves(body));
+  expect(textiles.lead?.craft.slug).toBe("Sanganeri-Hand-Block-Printing");
+  expect(textiles.plates[0]?.craft.slug).toBe("Kutch-Ajrakh");
 });
 
 test("a plate's kicker names its sub-family, except a catch-all one, and its tags say monograph and GI", () => {
@@ -205,7 +234,7 @@ test("only a reviewed, sourced name in a known script reaches the names wall, gr
   expect(shownName({ ...base, script: "Latn" })).toBeNull();
   expect(shownName({ ...base, sourceId: " " })).toBeNull();
   const named = (slug: string, state: string): NamedCraft => ({ slug, englishName: slug, state, nativeName: { text: "x", lang: "ta", script: "Taml", sourceId: "s", sourceKind: "dossier", reviewed: true } });
-  const groups = namesByState([named("B", "Kerala"), named("Z", "Tamil Nadu"), named("A", "Tamil Nadu")]);
+  const groups = namesByState([named("B", "Kerala"), named("A", "Tamil Nadu"), named("Z", "Tamil Nadu")]);
   expect(groups.map((group) => [group.state, group.crafts.map((craft) => craft.slug)])).toEqual([
     ["Tamil Nadu", ["A", "Z"]],
     ["Kerala", ["B"]]
