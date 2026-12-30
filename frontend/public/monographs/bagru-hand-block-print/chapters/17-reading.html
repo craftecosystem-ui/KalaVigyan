@@ -2,7 +2,7 @@
 <style>
 #reading .kv-fig .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
 #reading .kv-fig .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
-#fig-purple .pp-v { display: grid; gap: var(--space-6); margin-bottom: var(--space-6); }
+#fig-purple .pp-v { display: grid; gap: var(--space-6); margin-top: var(--space-6); margin-bottom: var(--space-6); }
 @media (min-width: 640px) { #fig-purple .pp-v { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
 #reading h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
 #reading .fig-key[hidden], #reading [data-read][hidden], #reading [data-show][hidden], #reading .wd [hidden], #reading .wd-t[hidden], #reading .aq p[hidden] { display: none; }
@@ -56,6 +56,22 @@
 #fig-purple .pp { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); align-items: center; }
 }
 @media print { #reading .fig-key, #fig-words .wd-t { display: none; } }
+#fig-purple { --zc-text: var(--ink-1); --zc-panel: var(--raised); --zc-frame: var(--rule-strong); --zc-pick: var(--indigo); --zc-pick-ground: var(--indigo-wash); --zc-mark: var(--madder); --zc-on-mark: var(--on-madder); --zc-name: 600 var(--text-label)/1.2 var(--font-ui); --zc-head: 600 var(--text-ui)/1.4 var(--font-ui); --zc-read: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); --zc-press: var(--target); --zc-side: 1fr; }
+#fig-purple [hidden] { display: none !important; }
+#fig-purple .zc { display: grid; gap: var(--space-6); } #fig-purple .zc > * { min-width: 0; margin: 0; }
+#fig-purple .zc-stage { position: relative; overflow: hidden; background: var(--sunk); border: 1px solid var(--zc-frame); touch-action: pan-y; }
+#fig-purple .zc-stage.is-live { cursor: zoom-in; } #fig-purple .zc-stage.is-in { cursor: grab; touch-action: none; } #fig-purple .zc-stage:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
+#fig-purple .zc-in { position: absolute; transform-origin: 0 0; } #fig-purple .zc-in img { display: block; width: 100%; height: 100%; max-width: none; object-fit: fill; user-select: none; -webkit-user-drag: none; }
+#fig-purple .zc-pin { position: absolute; width: var(--zc-press); height: var(--zc-press); margin: calc(var(--zc-press) / -2) 0 0 calc(var(--zc-press) / -2); padding: 0; border: 0; background: none; cursor: pointer; }
+#fig-purple .zc-pin b { position: absolute; inset: 9px; display: grid; place-items: center; border-radius: 50%; background: var(--zc-mark); color: var(--zc-on-mark); border: 2px solid var(--dye-bgr-rim); font: var(--zc-name); }
+#fig-purple .zc-pin.is-here b { background: transparent; border-width: 3px; color: transparent; inset: 1px; box-shadow: 0 0 0 2px var(--zc-mark); } #fig-purple .zc-pin:focus-visible { outline: 3px solid var(--zc-pick); border-radius: 50%; }
+#fig-purple .zc-keys { display: flex; flex-wrap: wrap; margin-top: var(--space-3); } #fig-purple .zc-keys button { min-width: var(--zc-press); height: var(--zc-press); margin-inline-end: -1px; padding: 0 14px; border: 1px solid var(--zc-frame); background: var(--zc-panel); color: var(--zc-text); font: var(--zc-name); cursor: pointer; }
+#fig-purple .zc-side { display: grid; gap: var(--space-5); align-content: start; } #fig-purple .zc-list { display: grid; gap: var(--space-2); }
+#fig-purple .zc-list li { padding: var(--space-3); border-inline-start: 3px solid transparent; } #fig-purple .zc-list li.is-here { border-color: var(--zc-mark); background: var(--zc-panel); }
+#fig-purple .zc h4 { font: var(--zc-head); color: var(--zc-text); } #fig-purple .zc h4 button { min-height: var(--zc-press); padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; } #fig-purple .zc h4 button:disabled { min-height: 0; cursor: default; opacity: 1; } #fig-purple .zc h4 button:not(:disabled):hover { text-decoration: underline; } #fig-purple .zc h4 button:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
+#fig-purple .zc h4 b { color: var(--zc-mark); } #fig-purple .zc-side p { margin-top: 4px; font: var(--zc-read); color: var(--zc-text); }
+@media (min-width: 900px) { #fig-purple .zc { grid-template-columns: minmax(0, 1.35fr) minmax(0, var(--zc-side)); } }
+@media print { #fig-purple .zc-keys { display: none !important; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -113,17 +129,22 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-purple" data-facts="3af57cdf" aria-labelledby="fig-purple-t">
+<figure class="kv-fig wide" id="fig-purple" data-script="/monographs/bagru-hand-block-print/figures/fig-purple.js" data-facts="3af57cdf 9a35bc86 1a14f9ce" aria-labelledby="fig-purple-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-purple-t">One old skirt cloth, nearly every step</h3>
 <p class="chart-dek"><span class="s" data-src="3af57cdf">The Penn Museum keeps a cotton from Bagru, made for a woman’s kagra in the middle or later 1800s.</span></p>
 </figcaption>
 <div class="fig-body">
-<div class="pp-v"><figure class="plate" id="pic-penn-front">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/penn-front-960.jpg" srcset="/monographs/bagru-hand-block-print/img/penn-front-360.jpg 360w, /monographs/bagru-hand-block-print/img/penn-front-960.jpg 960w" sizes="(min-width: 768px) 480px, 100vw" width="960" height="731" alt="Small red flowers, each on a short stalk with two leaves, set close together on purple-blue twill." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">The face, close. Each flower has a darker shadow at one edge.</p><p class="credit" data-credit="penn-front"></p></figcaption>
-</figure><figure class="plate" id="pic-penn-back">
+<div class="zc" data-zc data-w="1600" data-h="1066" data-big="/monographs/bagru-hand-block-print/img/penn-front-1600.jpg">
+<figure class="plate zc-p"><div class="zc-stage" data-zc-stage style="aspect-ratio:4/3"><div class="zc-in" data-zc-in style="left:0.00%;top:5.58%;width:100.00%;height:88.83%"><img src="/monographs/bagru-hand-block-print/img/penn-front-960.jpg" srcset="/monographs/bagru-hand-block-print/img/penn-front-360.jpg 360w, /monographs/bagru-hand-block-print/img/penn-front-960.jpg 960w" sizes="(min-width: 900px) 540px, 100vw" width="960" height="640" alt="Small red flowers, each on a short stalk with two leaves, set close together on purple-blue twill." loading="lazy" decoding="async"></div>
+
+</div><div class="zc-keys" data-zc-keys role="group" aria-label="Move in the picture" hidden><button type="button" data-zc-by="1.7" aria-label="Nearer">+</button><button type="button" data-zc-by="0.6" aria-label="Farther">−</button><button type="button" data-zc-whole>Whole</button><button type="button" data-zc-next>Next mark</button></div><figcaption><p class="credit" data-credit="penn-front"></p></figcaption></figure>
+<div class="zc-side"><ol class="zc-list"><li data-zc-text="1" data-x="1289" data-y="571" data-size="330"><h4><button type="button" data-zc-go="1" disabled><b>1</b> A dark edge</button></h4><p>Each flower has a dark red shadow along one side. We read it as red that the mud missed, so that the blue went over it. You can make the same slip in <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a>.</p></li>
+<li data-zc-text="2" data-x="346" data-y="162" data-size="330"><h4><button type="button" data-zc-go="2" disabled><b>2</b> And a pale one</button></h4><p>On the other side the threads are pinkish and pale. There, we think, the mud reached past the red on to bare cloth.</p></li>
+<li data-zc-text="3" data-x="1178" data-y="239" data-size="440"><h4><button type="button" data-zc-go="3" disabled><b>3</b> Where the flowers crowd</button></h4><p>Here they tangle and lie on one another. We read it as the seam where one print of the block meets the next. <span class="s" data-src="9a35bc86">By the museum’s record the block looks to be about 8 centimetres by 10.</span></p></li>
+<li data-zc-text="4" data-x="900" data-y="740" data-size="260"><h4><button type="button" data-zc-go="4" disabled><b>4</b> The slant of the weave</button></h4><p><span class="s" data-src="1a14f9ce">The record calls the weave a twill.</span> Its ribs run aslant across the ground.</p></li></ol></div>
+</div><div class="pp-v"><figure class="plate" id="pic-penn-back">
 <div class="ph"><img src="/monographs/bagru-hand-block-print/img/penn-back-960.jpg" srcset="/monographs/bagru-hand-block-print/img/penn-back-360.jpg 360w, /monographs/bagru-hand-block-print/img/penn-back-960.jpg 960w" sizes="(min-width: 768px) 480px, 100vw" width="960" height="640" alt="The blue back of the cloth with pinkish flowers showing through, and one corner folded over beside a fringe of loose threads." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The back, with a corner turned. Here the ground is blue, and the flowers show through in pink.</p><p class="credit" data-credit="penn-back"></p></figcaption>
 </figure></div><div class="pp"><div class="pp-c"><p class="pp-h">Textile, object number 88-16-37</p><ul><li>block printed</li><li>mud resist</li><li>resist dyed</li><li>mordant dyed</li></ul><p>Purple ground, covered with small single red flowers.</p></div><div><div><h4>What the card tells a reader of cloth</h4><p>Mordant dyed: something was printed to hold the red. Mud resist: something was kept covered while the rest went into the dye. Both on one cloth, more than a century ago.</p></div><div><h4>What it leaves open</h4><p>Whether the purple is one dye or two laid over each other. The back is bluer than the face, but a photograph cannot tell one dye from another, and we do not guess it here.</p></div></div></div>

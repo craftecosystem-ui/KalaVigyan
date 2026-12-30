@@ -3,9 +3,6 @@
 #cloth #fig-motifs .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
 #cloth #fig-motifs .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
 #cloth h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
-#fig-old-sari .os { display: grid; gap: var(--space-6); }
-#fig-old-sari .os > .plate { max-width: 420px; width: 100%; margin-inline: auto; }
-#fig-old-sari .os-r, #fig-old-sari .os-t { display: grid; gap: var(--space-5); align-content: start; }
 #cloth .os-t p, #cloth .mf-n p, #cloth .rs > div > p, #cloth .ww-t p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-motifs .mf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
 #fig-motifs .mf li { display: grid; grid-template-rows: auto 1fr; gap: 8px; }
@@ -53,10 +50,25 @@
 }
 @media (min-width: 1024px) {
 #fig-motifs .mf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-#fig-old-sari .os { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
 #fig-who-wears .ww { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--space-5); }
 #fig-who-wears .ww > li { grid-template-rows: auto 1fr; }
 }
+#fig-old-sari { --zc-text: var(--ink-1); --zc-panel: var(--raised); --zc-frame: var(--rule-strong); --zc-pick: var(--indigo); --zc-pick-ground: var(--indigo-wash); --zc-mark: var(--madder); --zc-on-mark: var(--on-madder); --zc-name: 600 var(--text-label)/1.2 var(--font-ui); --zc-head: 600 var(--text-ui)/1.4 var(--font-ui); --zc-read: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); --zc-press: var(--target); --zc-side: 1fr; }
+#fig-old-sari [hidden] { display: none !important; }
+#fig-old-sari .zc { display: grid; gap: var(--space-6); } #fig-old-sari .zc > * { min-width: 0; margin: 0; }
+#fig-old-sari .zc-stage { position: relative; overflow: hidden; background: var(--sunk); border: 1px solid var(--zc-frame); touch-action: pan-y; }
+#fig-old-sari .zc-stage.is-live { cursor: zoom-in; } #fig-old-sari .zc-stage.is-in { cursor: grab; touch-action: none; } #fig-old-sari .zc-stage:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
+#fig-old-sari .zc-in { position: absolute; transform-origin: 0 0; } #fig-old-sari .zc-in img { display: block; width: 100%; height: 100%; max-width: none; object-fit: fill; user-select: none; -webkit-user-drag: none; }
+#fig-old-sari .zc-pin { position: absolute; width: var(--zc-press); height: var(--zc-press); margin: calc(var(--zc-press) / -2) 0 0 calc(var(--zc-press) / -2); padding: 0; border: 0; background: none; cursor: pointer; }
+#fig-old-sari .zc-pin b { position: absolute; inset: 9px; display: grid; place-items: center; border-radius: 50%; background: var(--zc-mark); color: var(--zc-on-mark); border: 2px solid var(--dye-bgr-rim); font: var(--zc-name); }
+#fig-old-sari .zc-pin.is-here b { background: transparent; border-width: 3px; color: transparent; inset: 1px; box-shadow: 0 0 0 2px var(--zc-mark); } #fig-old-sari .zc-pin:focus-visible { outline: 3px solid var(--zc-pick); border-radius: 50%; }
+#fig-old-sari .zc-keys { display: flex; flex-wrap: wrap; margin-top: var(--space-3); } #fig-old-sari .zc-keys button { min-width: var(--zc-press); height: var(--zc-press); margin-inline-end: -1px; padding: 0 14px; border: 1px solid var(--zc-frame); background: var(--zc-panel); color: var(--zc-text); font: var(--zc-name); cursor: pointer; }
+#fig-old-sari .zc-side { display: grid; gap: var(--space-5); align-content: start; } #fig-old-sari .zc-list { display: grid; gap: var(--space-2); }
+#fig-old-sari .zc-list li { padding: var(--space-3); border-inline-start: 3px solid transparent; } #fig-old-sari .zc-list li.is-here { border-color: var(--zc-mark); background: var(--zc-panel); }
+#fig-old-sari .zc h4 { font: var(--zc-head); color: var(--zc-text); } #fig-old-sari .zc h4 button { min-height: var(--zc-press); padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; } #fig-old-sari .zc h4 button:disabled { min-height: 0; cursor: default; opacity: 1; } #fig-old-sari .zc h4 button:not(:disabled):hover { text-decoration: underline; } #fig-old-sari .zc h4 button:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
+#fig-old-sari .zc h4 b { color: var(--zc-mark); } #fig-old-sari .zc-side p { margin-top: 4px; font: var(--zc-read); color: var(--zc-text); }
+@media (min-width: 900px) { #fig-old-sari .zc { grid-template-columns: minmax(0, 1.35fr) minmax(0, var(--zc-side)); } }
+@media print { #fig-old-sari .zc-keys { display: none !important; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -69,28 +81,26 @@
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-old-sari" data-facts="91ff74ac" aria-labelledby="fig-old-sari-t">
+<figure class="kv-fig wide" id="fig-old-sari" data-script="/monographs/bagru-hand-block-print/figures/fig-old-sari.js" data-facts="91ff74ac" aria-labelledby="fig-old-sari-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-old-sari-t">A sari from Bagru, neither cream nor red</h3>
-<p class="chart-dek">It hangs in the Honolulu Museum of Art, purple and pink, with a small green leaf set in every frame.</p>
+<h3 class="chart-title" id="fig-old-sari-t">Go into a sari from Bagru, neither cream nor red</h3>
+<p class="chart-dek">It hangs in the Honolulu Museum of Art, purple and pink, with a small green leaf set in every frame. Press a mark, or press the cloth and drag.</p>
 </figcaption>
 <div class="fig-body">
-<div class="os"><figure class="plate" id="pic-old-sari">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/old-sari-500.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="2200" alt="A sari hung at full length on a museum wall: purple and pink, covered from side to side in rows of small green leaves, with a striped border down both edges and across the foot." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">The whole length, as it hangs.</p><p class="credit" data-credit="old-sari"></p></figcaption>
-</figure><div class="os-r"><figure class="plate" id="pic-old-sari-leaf">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/old-sari-leaf-500.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-leaf-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-leaf-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="640" alt="Rows of pointed frames in pink on dark purple, each holding one small green leaf with its veins." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">The field: one leaf in one pointed frame, over and over.</p><p class="credit" data-credit="old-sari-leaf"></p></figcaption>
-</figure><figure class="plate" id="pic-old-sari-end">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/old-sari-end-500.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-end-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-end-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="640" alt="The lower corner of the sari: a striped border with a row of dots comes down the edge, meets another across the foot, and a plain pink band closes the cloth." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">The corner: two borders meet above a plain pink end.</p><p class="credit" data-credit="old-sari-end"></p></figcaption>
-</figure>
-<div class="os-t"><div><h4>What to look for</h4><p><span class="s" data-src="91ff74ac">Bagru’s designs are stamped with wooden blocks, and they usually repeat.</span> On the field, look for places where a frame sits a little off the one beside it.</p></div><div><h4>How old it is</h4><p>The photograph’s page dates the sari to the first half of the twentieth century and calls the work khari block printing. We have not seen the museum’s own record.</p></div></div></div></div>
+<div class="zc" data-zc data-w="1614" data-h="3660" data-big="/monographs/bagru-hand-block-print/img/old-sari-1614.jpg">
+<figure class="plate zc-p"><div class="zc-stage" data-zc-stage style="aspect-ratio:4/5"><div class="zc-in" data-zc-in style="left:22.44%;top:0.00%;width:55.12%;height:100.00%"><img src="/monographs/bagru-hand-block-print/img/old-sari-960.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-960.jpg 960w" sizes="(min-width: 900px) 260px, 45vw" width="960" height="2177" alt="A sari hung at full length on a museum wall: purple and pink, covered from side to side in rows of small green leaves, with a striped border down both edges and across the foot." loading="lazy" decoding="async"></div>
+<button type="button" class="zc-pin" data-zc-pin="1" data-x="760" data-y="1250" style="left:48.39%;top:34.15%" aria-label="Go to 1: One leaf, one frame"><b>1</b></button><button type="button" class="zc-pin" data-zc-pin="2" data-x="205" data-y="1560" style="left:29.44%;top:42.62%" aria-label="Go to 2: The border cuts the leaves"><b>2</b></button><button type="button" class="zc-pin" data-zc-pin="3" data-x="1450" data-y="3400" style="left:71.96%;top:92.90%" aria-label="Go to 3: Two borders meet"><b>3</b></button><button type="button" class="zc-pin" data-zc-pin="4" data-x="520" data-y="3500" style="left:40.20%;top:95.63%" aria-label="Go to 4: A plain end"><b>4</b></button>
+</div><div class="zc-keys" data-zc-keys role="group" aria-label="Move in the picture" hidden><button type="button" data-zc-by="1.7" aria-label="Nearer">+</button><button type="button" data-zc-by="0.6" aria-label="Farther">−</button><button type="button" data-zc-whole>Whole</button><button type="button" data-zc-next>Next mark</button></div><figcaption><p class="credit" data-credit="old-sari"></p></figcaption></figure>
+<div class="zc-side"><div><div><h4>How old it is</h4><p>The photograph’s page dates the sari to the first half of the twentieth century and calls the work khari block printing. We have not seen the museum’s own record.</p></div></div><ol class="zc-list"><li data-zc-text="1" data-x="760" data-y="1250" data-size="420"><h4><button type="button" data-zc-go="1" disabled><b>1</b> One leaf, one frame</button></h4><p><span class="s" data-src="91ff74ac">Bagru’s designs are stamped with wooden blocks, and they usually repeat.</span> Look for a frame that sits a little off the one beside it, and for leaves that turn from yellow-green to blue-green.</p></li>
+<li data-zc-text="2" data-x="205" data-y="1560" data-size="420"><h4><button type="button" data-zc-go="2" disabled><b>2</b> The border cuts the leaves</button></h4><p>At the edge of the field the frames do not end whole. The border runs over them, and half a leaf is left.</p></li>
+<li data-zc-text="3" data-x="1450" data-y="3400" data-size="520"><h4><button type="button" data-zc-go="3" disabled><b>3</b> Two borders meet</button></h4><p>One comes down the side, one across the foot. The lower one stops where it reaches the other; no motif turns the corner.</p></li>
+<li data-zc-text="4" data-x="520" data-y="3500" data-size="620"><h4><button type="button" data-zc-go="4" disabled><b>4</b> A plain end</button></h4><p>Below the last border the pink has no print at all.</p></li></ol></div>
+</div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">Three views of one photograph, taken in the museum’s light. Its page does not name the dyes, and neither do we.</p>
+<p class="fig-cap">One photograph, taken in the museum’s light. Its page does not name the dyes, and neither do we. What we say of the marks is only what the picture shows.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

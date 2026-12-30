@@ -2,7 +2,7 @@
 <style>
 #mud .kv-fig .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
 #mud .kv-fig .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
-#fig-mud-cloth .mc-l, #fig-overnight .on-c { margin-top: var(--space-6); }
+#fig-overnight .on-c { margin-top: var(--space-6); }
 #fig-crackle .ck-p, #fig-second-mud .sm-w { margin-bottom: var(--space-6); }
 #mud .fig-notes > div { break-inside: avoid; }
 #mud h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
@@ -97,6 +97,22 @@
 #fig-overnight .on { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media print { #fig-take-one-out .to-key, #fig-second-mud .sm-k { display: none; } }
+#fig-lotus-near { --zc-text: var(--ink-1); --zc-panel: var(--raised); --zc-frame: var(--rule-strong); --zc-pick: var(--indigo); --zc-pick-ground: var(--indigo-wash); --zc-mark: var(--madder); --zc-on-mark: var(--on-madder); --zc-name: 600 var(--text-label)/1.2 var(--font-ui); --zc-head: 600 var(--text-ui)/1.4 var(--font-ui); --zc-read: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); --zc-press: var(--target); --zc-side: 1fr; }
+#fig-lotus-near [hidden] { display: none !important; }
+#fig-lotus-near .zc { display: grid; gap: var(--space-6); } #fig-lotus-near .zc > * { min-width: 0; margin: 0; }
+#fig-lotus-near .zc-stage { position: relative; overflow: hidden; background: var(--sunk); border: 1px solid var(--zc-frame); touch-action: pan-y; }
+#fig-lotus-near .zc-stage.is-live { cursor: zoom-in; } #fig-lotus-near .zc-stage.is-in { cursor: grab; touch-action: none; } #fig-lotus-near .zc-stage:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
+#fig-lotus-near .zc-in { position: absolute; transform-origin: 0 0; } #fig-lotus-near .zc-in img { display: block; width: 100%; height: 100%; max-width: none; object-fit: fill; user-select: none; -webkit-user-drag: none; }
+#fig-lotus-near .zc-pin { position: absolute; width: var(--zc-press); height: var(--zc-press); margin: calc(var(--zc-press) / -2) 0 0 calc(var(--zc-press) / -2); padding: 0; border: 0; background: none; cursor: pointer; }
+#fig-lotus-near .zc-pin b { position: absolute; inset: 9px; display: grid; place-items: center; border-radius: 50%; background: var(--zc-mark); color: var(--zc-on-mark); border: 2px solid var(--dye-bgr-rim); font: var(--zc-name); }
+#fig-lotus-near .zc-pin.is-here b { background: transparent; border-width: 3px; color: transparent; inset: 1px; box-shadow: 0 0 0 2px var(--zc-mark); } #fig-lotus-near .zc-pin:focus-visible { outline: 3px solid var(--zc-pick); border-radius: 50%; }
+#fig-lotus-near .zc-keys { display: flex; flex-wrap: wrap; margin-top: var(--space-3); } #fig-lotus-near .zc-keys button { min-width: var(--zc-press); height: var(--zc-press); margin-inline-end: -1px; padding: 0 14px; border: 1px solid var(--zc-frame); background: var(--zc-panel); color: var(--zc-text); font: var(--zc-name); cursor: pointer; }
+#fig-lotus-near .zc-side { display: grid; gap: var(--space-5); align-content: start; } #fig-lotus-near .zc-list { display: grid; gap: var(--space-2); }
+#fig-lotus-near .zc-list li { padding: var(--space-3); border-inline-start: 3px solid transparent; } #fig-lotus-near .zc-list li.is-here { border-color: var(--zc-mark); background: var(--zc-panel); }
+#fig-lotus-near .zc h4 { font: var(--zc-head); color: var(--zc-text); } #fig-lotus-near .zc h4 button { min-height: var(--zc-press); padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; } #fig-lotus-near .zc h4 button:disabled { min-height: 0; cursor: default; opacity: 1; } #fig-lotus-near .zc h4 button:not(:disabled):hover { text-decoration: underline; } #fig-lotus-near .zc h4 button:focus-visible { outline: 3px solid var(--zc-pick); outline-offset: 2px; }
+#fig-lotus-near .zc h4 b { color: var(--zc-mark); } #fig-lotus-near .zc-side p { margin-top: 4px; font: var(--zc-read); color: var(--zc-text); }
+@media (min-width: 900px) { #fig-lotus-near .zc { grid-template-columns: minmax(0, 1.35fr) minmax(0, var(--zc-side)); } }
+@media print { #fig-lotus-near .zc-keys { display: none !important; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -125,14 +141,37 @@
 <figcaption><p class="cap">Mud resist printed with a wooden block at Kaladera, May 2013. By the look of it, the mud is still on.</p><p class="credit" data-credit="mud-cloth-kaladera"></p></figcaption>
 </figure>
 <div class="mc-n"><div><svg viewBox="0 0 240 120" data-fit role="img" aria-labelledby="fig-mud-cloth-tor-st fig-mud-cloth-tor-sd"><title id="fig-mud-cloth-tor-st">Mud on the outline</title><desc id="fig-mud-cloth-tor-sd">A leaf edged with a band of mud, and the same leaf blue on a pale ground.</desc><rect width="240" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(6 2) scale(0.95)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-mud);stroke-width:7;stroke-linejoin:round"/></g><path d="M108 60H126M120 53l7 7l-7 7" class="mc-a"/><g transform="translate(140 0)"><rect width="100" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(-4 8) scale(0.88)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-blue-3);stroke:var(--dye-bgr-black);stroke-width:4"/></g></g></svg><div><h4>Tor datai: guard the line</h4><p><span class="s" data-src="155bfcff">The mud covers the outline that the iron paste drew. The motif takes colour, and the cloth round it stays as it was.</span></p></div></div>
-<div><svg viewBox="0 0 240 120" data-fit role="img" aria-labelledby="fig-mud-cloth-podh-st fig-mud-cloth-podh-sd"><title id="fig-mud-cloth-podh-st">Mud on the leaf</title><desc id="fig-mud-cloth-podh-sd">A leaf filled with mud, and the same leaf pale on a blue ground.</desc><rect width="240" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(6 2) scale(0.95)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-mud);stroke:var(--dye-bgr-black);stroke-width:7;stroke-linejoin:round"/></g><path d="M108 60H126M120 53l7 7l-7 7" class="mc-a"/><g transform="translate(140 0)"><rect width="100" height="120" style="fill:var(--dye-bgr-blue-3)"/><g transform="translate(-4 8) scale(0.88)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-black);stroke-width:4"/></g></g></svg><div><h4>Podh datai: guard the plant</h4><p><span class="s" data-src="0227e893">The mud covers a leaf or a stem before the blue. The ground takes colour, and the motif keeps what it had.</span></p></div></div></div></div><div class="mc-l"><figure class="plate" id="pic-lotus-rows">
-<div class="ph"><img src="/monographs/bagru-hand-block-print/img/lotus-rows-1529.jpg" srcset="/monographs/bagru-hand-block-print/img/lotus-rows-360.jpg 360w, /monographs/bagru-hand-block-print/img/lotus-rows-960.jpg 960w, /monographs/bagru-hand-block-print/img/lotus-rows-1529.jpg 1529w" sizes="(min-width: 1200px) 990px, 100vw" width="1529" height="820" alt="Cream cotton with rows of lotus flowers, buds and curling stems in two blues. The edges of the shapes are blunt, and thin blue lines run through the cream." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">And after the vat: a dabu cloth by Giriraj Prasad Chhipa of Jaipur. All that is cream here has no blue but the fine lines that got in.</p><p class="credit" data-credit="lotus-rows"></p></figcaption>
-</figure></div>
+<div><svg viewBox="0 0 240 120" data-fit role="img" aria-labelledby="fig-mud-cloth-podh-st fig-mud-cloth-podh-sd"><title id="fig-mud-cloth-podh-st">Mud on the leaf</title><desc id="fig-mud-cloth-podh-sd">A leaf filled with mud, and the same leaf pale on a blue ground.</desc><rect width="240" height="120" style="fill:var(--dye-bgr-cream)"/><g transform="translate(6 2) scale(0.95)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-mud);stroke:var(--dye-bgr-black);stroke-width:7;stroke-linejoin:round"/></g><path d="M108 60H126M120 53l7 7l-7 7" class="mc-a"/><g transform="translate(140 0)"><rect width="100" height="120" style="fill:var(--dye-bgr-blue-3)"/><g transform="translate(-4 8) scale(0.88)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-black);stroke-width:4"/></g></g></svg><div><h4>Podh datai: guard the plant</h4><p><span class="s" data-src="0227e893">The mud covers a leaf or a stem before the blue. The ground takes colour, and the motif keeps what it had.</span></p></div></div></div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="fig-cap">The two leaves are drawn, in one blue, by the names Kaur gives. The photograph’s page says where and how the cloth was printed; it does not say which mud it is, or what was done to it next.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-lotus-near" data-script="/monographs/bagru-hand-block-print/figures/fig-lotus-near.js" data-facts="070d126d 47a437ea 91ff74ac" aria-labelledby="fig-lotus-near-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-lotus-near-t">Go into a mud-printed cloth</h3>
+<p class="chart-dek">Three tones, cream and two blues. Look close and the cloth tells what lay under the mud, and when.</p>
+</figcaption>
+<div class="fig-body">
+<div class="zc" data-zc data-w="1529" data-h="1873" data-big="/monographs/bagru-hand-block-print/img/lotus-rows-1529.jpg">
+<figure class="plate zc-p"><div class="zc-stage" data-zc-stage style="aspect-ratio:6/7"><div class="zc-in" data-zc-in style="left:2.38%;top:0.00%;width:95.24%;height:100.00%"><img src="/monographs/bagru-hand-block-print/img/lotus-rows-960.jpg" srcset="/monographs/bagru-hand-block-print/img/lotus-rows-360.jpg 360w, /monographs/bagru-hand-block-print/img/lotus-rows-960.jpg 960w" sizes="(min-width: 900px) 540px, 100vw" width="960" height="1176" alt="Cream cotton with rows of lotus flowers, buds and curling stems in two blues. The edges of the shapes are blunt, and thin blue lines run through the cream." loading="lazy" decoding="async"></div>
+
+</div><div class="zc-keys" data-zc-keys role="group" aria-label="Move in the picture" hidden><button type="button" data-zc-by="1.7" aria-label="Nearer">+</button><button type="button" data-zc-by="0.6" aria-label="Farther">−</button><button type="button" data-zc-whole>Whole</button><button type="button" data-zc-next>Next mark</button></div><figcaption><p class="credit" data-credit="lotus-rows"></p></figcaption></figure>
+<div class="zc-side"><ol class="zc-list"><li data-zc-text="1" data-x="1328" data-y="1440" data-size="330"><h4><button type="button" data-zc-go="1" disabled><b>1</b> Blue threads in the cream</button></h4><p><span class="s" data-src="070d126d">Mud often shows such lines, where the dye got in through its cracks.</span> By the look of it, that is what these are.</p></li>
+<li data-zc-text="2" data-x="794" data-y="1318" data-size="400"><h4><button type="button" data-zc-go="2" disabled><b>2</b> Two blues in one flower</button></h4><p><span class="s" data-src="47a437ea">More mud goes on between dips where a shade is to be kept.</span> So we read the paler petals as covered after the first blue, while the rest went on darkening.</p></li>
+<li data-zc-text="3" data-x="1440" data-y="1530" data-size="330"><h4><button type="button" data-zc-go="3" disabled><b>3</b> A slip of the hand</button></h4><p>Each pale leaf has a dark line down one side and hardly any on the other. We read it as the second mud set down a hair to one side of the first.</p></li>
+<li data-zc-text="4" data-x="640" data-y="900" data-size="1000"><h4><button type="button" data-zc-go="4" disabled><b>4</b> The block, again and again</button></h4><p><span class="s" data-src="91ff74ac">Bagru’s designs are stamped and usually repeat.</span> Find the same flower three times in a row, then see how the rows below have drifted sideways.</p></li></ol></div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">A dabu cloth by Giriraj Prasad Chhipa of Jaipur. The readings are ours, from the photograph alone; its printer would know.</p>
 <p class="src-line" data-src-line></p>
 
 </div>
@@ -360,7 +399,7 @@
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">Set it beside the lotus cloth at the head of this chapter, where the blunt pale edges look like the work of mud. How each cloth was printed we know only from its look and its workshop’s own names for it.</p>
+<p class="fig-cap">Set it beside the lotus cloth earlier in this chapter, where the blunt pale edges look like the work of mud. How each cloth was printed we know only from its look and its workshop’s own names for it.</p>
 <p class="src-line" data-src-line></p>
 
 </div>

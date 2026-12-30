@@ -74,37 +74,10 @@
     "old-sari": {
       "files": [
         "old-sari-500.jpg",
-        "old-sari-960.jpg"
+        "old-sari-960.jpg",
+        "old-sari-1614.jpg"
       ],
       "shows": "A purple and pink printed cotton sari from Bagru hung at full length, Honolulu Museum of Art 3967.1",
-      "author": "Hiart",
-      "licence": "CC0 1.0",
-      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Sari_from_India,_Rajasthan,_Bagru,_Honolulu_Museum_of_Art_3967.1.JPG",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-30",
-      "changes": "cropped"
-    },
-    "old-sari-leaf": {
-      "files": [
-        "old-sari-leaf-500.jpg",
-        "old-sari-leaf-960.jpg"
-      ],
-      "shows": "Rows of small green leaves in pink frames, from the field of the same sari",
-      "author": "Hiart",
-      "licence": "CC0 1.0",
-      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Sari_from_India,_Rajasthan,_Bagru,_Honolulu_Museum_of_Art_3967.1.JPG",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-30",
-      "changes": "cropped"
-    },
-    "old-sari-end": {
-      "files": [
-        "old-sari-end-500.jpg",
-        "old-sari-end-960.jpg"
-      ],
-      "shows": "The corner of the same sari, where border and end meet",
       "author": "Hiart",
       "licence": "CC0 1.0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -388,7 +361,7 @@
       "source": "https://github.com/craftecosystem-ui/virtual-walkthrough/blob/main/public/artworks/dabu-lotus-rows.jpg",
       "via": "the team's walkthrough repository",
       "retrieved": "2026-12-30",
-      "changes": "cropped",
+      "changes": "made smaller",
       "permission": "confirmed by the site's owner in chat, 30 December 2026"
     },
     "indigo-waves": {
@@ -440,7 +413,8 @@
     "penn-front": {
       "files": [
         "penn-front-360.jpg",
-        "penn-front-960.jpg"
+        "penn-front-960.jpg",
+        "penn-front-1600.jpg"
       ],
       "shows": "The same cotton, close: small red flowers set tight on a purple-blue ground",
       "author": "Penn Museum, object 88-16-37",
@@ -449,7 +423,7 @@
       "source": "https://collections.penn.museum/collections/object/304133",
       "via": null,
       "retrieved": "2026-12-30",
-      "changes": "cropped",
+      "changes": "made smaller",
       "permission": "confirmed by the site's owner in chat, 30 December 2026"
     },
     "penn-back": {

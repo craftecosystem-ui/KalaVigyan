@@ -1866,7 +1866,7 @@ a[data-fig-ref] { white-space: nowrap; }
   var motion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
   function reduced() { return motion.matches || root.getAttribute('data-reduced-motion') === 'true'; }
   function all(selector, scope) { return Array.prototype.slice.call((scope || document).querySelectorAll(selector)); }
-  var VENDOR = { d3: '/monographs/kit/vendor/d3-7.9.2.min.js', three: '/monographs/kit/vendor/three-0.187.0.min.js', rough: '/monographs/kit/vendor/rough-4.6.6.min.js', anime: '/monographs/kit/vendor/anime-3.2.2.min.js', cloth: '/monographs/bagru-hand-block-print/engine/cloth.js', bench: '/monographs/bagru-hand-block-print/engine/bench.js' };
+  var VENDOR = { d3: '/monographs/kit/vendor/d3-7.9.2.min.js', three: '/monographs/kit/vendor/three-0.187.0.min.js', rough: '/monographs/kit/vendor/rough-4.6.6.min.js', anime: '/monographs/kit/vendor/anime-3.2.2.min.js', cloth: '/monographs/bagru-hand-block-print/engine/cloth.js', bench: '/monographs/bagru-hand-block-print/engine/bench.js', zoom: '/monographs/bagru-hand-block-print/engine/zoom.js' };
   var requested = {};
   function load(src) {
     if (!requested[src]) requested[src] = new Promise(function (done, failed) {
