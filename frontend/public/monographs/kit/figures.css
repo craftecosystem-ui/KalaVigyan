@@ -10,6 +10,19 @@
   forced-color-adjust: none;
 }
 
+.seg.seg {
+  flex-wrap: wrap;
+}
+
+.seg.seg > button {
+  flex: 1 1 auto;
+}
+
+.bx.bx .eq :is(.eq-line, .side) {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
 main#kv-main:has(.kv-fig.full) {
   overflow-x: clip;
 }

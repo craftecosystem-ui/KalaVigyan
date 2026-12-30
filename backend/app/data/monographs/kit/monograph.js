@@ -72,6 +72,69 @@
     if (h > now) el.style.minHeight = h + 'px';
   };
 
+  KV.labels = (function () {
+    var held = new Map(), waiting = new Set(), timer = 0, watch = null;
+    function zoom() { return parseFloat(getComputedStyle(root).fontSize) / 16 || 1; }
+    function free(text) { text.style.removeProperty('--k'); held.delete(text); }
+    function keep(svgs) {
+      var z = zoom();
+      svgs = svgs.filter(function (svg) { return svg.isConnected; });
+      svgs.forEach(function (svg) { arr(svg.querySelectorAll('text')).forEach(function (t) { if (held.has(t)) free(t); }); });
+      if (z <= 1.01) return;
+      var todo = [];
+      svgs.forEach(function (svg) {
+        var box = svg.getBoundingClientRect();
+        if (!box.width || !box.height) return;
+        var clips = getComputedStyle(svg).overflowX !== 'visible', wide = root.clientWidth;
+        var from = clips ? Math.max(0, box.left) : 0, to = clips ? Math.min(wide, box.right) : wide;
+        arr(svg.querySelectorAll('text')).forEach(function (t) {
+          var b = t.getBoundingClientRect();
+          if (!b.width || b.right <= from || b.left >= to || (b.left >= from - 0.5 && b.right <= to + 0.5)) return;
+          var style = getComputedStyle(t), rtl = style.direction === 'rtl', at = style.textAnchor, mid = (b.left + b.right) / 2;
+          var room = at === 'middle' ? 2 * Math.min(mid - from, to - mid) : (at === 'end') !== rtl ? b.right - from : to - b.left;
+          var share = Math.max(1 / z, Math.min(1, (room - 1) / b.width));
+          todo.push([t, (parseFloat(style.getPropertyValue('--k')) || 1) * share]);
+        });
+      });
+      todo.forEach(function (one) { one[0].style.setProperty('--k', one[1].toFixed(4)); held.set(one[0], true); });
+    }
+    function outer(node) {
+      var el = node.nodeType === 1 ? node : node.parentElement, svg = el && el.closest('svg');
+      while (svg && svg.parentElement && svg.parentElement.closest('svg')) svg = svg.parentElement.closest('svg');
+      return svg;
+    }
+    function later(svgs) {
+      svgs.forEach(function (svg) { waiting.add(svg); });
+      if (!timer && waiting.size) timer = setTimeout(function () { var now = Array.from(waiting); timer = 0; waiting.clear(); keep(now); }, 160);
+    }
+    function whole() {
+      if (!document.body) return;
+      var on = zoom() > 1.01;
+      if (on && !watch) {
+        watch = new MutationObserver(function (list) {
+          var hit = new Set();
+          list.forEach(function (m) {
+            if (m.type === 'attributes') { if (m.target.localName === 'svg' && String(m.oldValue).indexOf('--k: ' + m.target.style.getPropertyValue('--k').trim()) < 0) hit.add(outer(m.target)); return; }
+            var svg = outer(m.target);
+            if (svg) { hit.add(svg); return; }
+            arr(m.addedNodes).forEach(function (n) { if (n.nodeType === 1) { if (n.localName === 'svg') hit.add(n); $$('svg', n).forEach(function (s) { hit.add(outer(s)); }); } });
+          });
+          later(Array.from(hit).filter(Boolean));
+        });
+        watch.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['style'], attributeOldValue: true });
+      }
+      if (!on && watch) { watch.disconnect(); watch = null; }
+      if (on || held.size) later($$('svg').filter(function (s) { return outer(s) === s && s.querySelector('text'); }));
+    }
+    if (!('MutationObserver' in window)) return whole;
+    new MutationObserver(whole).observe(root, { attributes: true, attributeFilter: ['data-larger-text', 'style'] });
+    window.addEventListener('resize', whole);
+    window.addEventListener('load', whole);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(whole);
+    whole();
+    return whole;
+  })();
+
   KV.ICON_PLAY = 'M3 1.8 L12 7 L3 12.2 Z';
   KV.ICON_PAUSE = 'M3 2 H6 V12 H3 Z M8 2 H11 V12 H8 Z';
 
