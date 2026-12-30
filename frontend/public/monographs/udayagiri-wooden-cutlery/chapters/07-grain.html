@@ -97,11 +97,12 @@
 #fig-gr-length .gl-lab li { position: absolute; font: 500 var(--text-label)/1.25 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 #fig-gr-length .gl-lab b { font-weight: 600; }
 #fig-gr-length .gl-w { display: none; }
-#fig-gr-length .gl-n li { inset-inline-start: calc(200px + 12px); top: calc(var(--y) * 1%); transform: translateY(-50%); }
+#fig-gr-length .gl-n li { inset-inline-start: calc(184px + 10px); top: calc(var(--y) * 1%); transform: translateY(-50%); }
 #fig-gr-length .gl-n li:nth-last-child(2) { transform: translateY(-80%); }
 #fig-gr-length .gl-n li:last-child { transform: translateY(10%); }
 @media (max-width: 1023px) {
-  #fig-gr-length .gl-art { width: 200px; margin-inline-start: calc(50% - 160px); }
+  #fig-gr-length .gl-art { width: 184px; margin-inline-start: calc(50% - 160px); }
+  #fig-gr-length .gl-n b { display: inline-block; min-width: 2.9em; }
   #fig-gr-length .gl-lab li { color: var(--ink-1); }
 }
 @media (min-width: 1024px) {
@@ -117,7 +118,7 @@
 #fig-gr-knot .kn-stage { position: relative; overflow: hidden; margin: -16px -16px 0; aspect-ratio: 1; cursor: crosshair; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 #fig-gr-knot .kn-stage img, #fig-gr-knot .kn-stage canvas { position: absolute; inset: 0; display: block; width: 100%; max-width: none; height: 100%; pointer-events: none; }
 #fig-gr-knot [hidden] { display: none; }
-#fig-gr-knot .gr-ctl { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-top: var(--space-4); }
+#fig-gr-knot .gr-ctl:not([hidden]) { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-top: var(--space-4); }
 #fig-gr-knot .gr-ctl button { min-height: 48px; }
 #fig-gr-knot .kn-turn { display: grid; max-width: 420px; margin-top: var(--space-3); font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-gr-knot .kn-turn[hidden] { display: none; }
@@ -350,7 +351,7 @@
 </figcaption>
 <div class="fig-body">
 <div class="kn-stage" data-plank="/monographs/udayagiri-wooden-cutlery/img/drawn-plank-with-knot-2304.webp"><picture><source media="(max-width: 767px)" srcset="/monographs/udayagiri-wooden-cutlery/img/drawn-plank-at-rest-near-1200.webp"><img src="/monographs/udayagiri-wooden-cutlery/img/drawn-plank-at-rest-1600.webp" width="1600" height="1216" alt="A pale plank, its grain running from left to right and bending round one dark knot. Two spoons are cut out of it. The one laid along the grain is whole; the one laid across it has split at the neck." loading="lazy" decoding="async"></picture><canvas hidden aria-hidden="true"></canvas></div>
-<div class="gr-ctl"><div class="seg" role="toolbar" aria-label="Where the spoon is laid"><button type="button" data-at="knot" aria-pressed="false" tabindex="0">Over the knot</button><button type="button" data-at="clear" aria-pressed="false" tabindex="-1">Clear of the knot</button></div><button type="button" class="kv-btn sm kn-hand" data-whole hidden>Make the plank whole</button></div>
+<div class="gr-ctl kn-hand" hidden><div class="seg" role="toolbar" aria-label="Where the spoon is laid"><button type="button" data-at="knot" aria-pressed="false" tabindex="0">Over the knot</button><button type="button" data-at="clear" aria-pressed="false" tabindex="-1">Clear of the knot</button></div><button type="button" class="kv-btn sm" data-whole>Make the plank whole</button></div>
 <label class="kn-turn kn-hand" hidden>Turn the spoon against the grain<input type="range" min="0" max="90" step="1" value="0" aria-valuetext="0 degrees between handle and grain"></label>
 </div>
 <div class="fig-foot">

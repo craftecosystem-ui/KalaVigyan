@@ -40,6 +40,7 @@ async function open(look) {
   page.on("pageerror", (error) => note(`${look.name} PAGE ERROR ${error.message}`));
   page.on("response", (answer) => { if (answer.status() >= 400 && !answer.url().includes("/api/")) note(`${look.name} ${answer.status()} ${answer.url()}`); });
   await page.goto(URL_, { waitUntil: "load" });
+  if (!look.still) await page.addStyleTag({ content: ".kv-menubar, .kv-rail, .kv-rail-go { visibility: hidden !important; }" });
   return { context, page };
 }
 async function reach(page, id) {
@@ -48,7 +49,7 @@ async function reach(page, id) {
   const box = await fig.boundingBox();
   for (let y = 0; y < box.height + 900; y += 600) await page.mouse.wheel(0, 0).catch(() => {});
   await page.waitForTimeout(500);
-  await fig.locator("img").evaluateAll((all) => Promise.all(all.map((one) => { one.loading = "eager"; return one.decode().catch(() => {}); }))).catch(() => {});
+  await fig.locator("img").evaluateAll((all) => Promise.all(all.map((one) => { one.loading = "eager"; return one.complete && one.naturalWidth ? 0 : new Promise((done) => { one.onload = one.onerror = done; setTimeout(done, 8000); }); }))).catch(() => {});
   await page.waitForTimeout(400);
   return fig;
 }
@@ -80,7 +81,8 @@ for (const look of LOOKS) {
   }
   if (!uday && look.w >= 1200) {
     await page.locator("#history").scrollIntoViewIfNeeded();
-    await shot(page.locator("#history .yr-wrap"), `history-${look.name}`);
+    const b = await page.locator("#history .yr-wrap").boundingBox(), y = await page.evaluate(() => scrollY);
+    await page.screenshot({ path: `${OUT}/history-${look.name}.jpg`, type: "jpeg", quality: 85, fullPage: true, clip: { x: 0, y: b.y + y - 260, width: look.w, height: b.height + 420 } });
   }
   if (look.still && look.w > 700) {
     await page.emulateMedia({ media: "print" });
@@ -101,6 +103,17 @@ for (const look of [{ name: "mouse", w: 1440, h: 1000 }, { name: "big", w: 2560,
   const { context, page } = await open(look);
   const drag = look.touch ? finger : mouse;
   const press = async (target) => { await target.scrollIntoViewIfNeeded(); await (look.touch ? target.tap() : target.click()); };
+  if (uday && look.touch) {
+    const near = await browser.newContext({ viewport: { width: 700, height: 1000 }, deviceScaleFactor: 2 }), leaf = await near.newPage();
+    await leaf.goto(URL_, { waitUntil: "load" });
+    const plank = (await reach(leaf, "fig-gr-knot")).locator(".kn-stage");
+    await plank.click({ position: { x: 200, y: 200 } });
+    await plank.locator("canvas").waitFor({ state: "visible" });
+    await leaf.waitForTimeout(500);
+    await leaf.addStyleTag({ content: ".kv-menubar, .kv-rail, header { visibility: hidden !important; }" });
+    await plank.screenshot({ path: `${OUT}/plank-near.png` });
+    await near.close();
+  }
   if (uday) {
     const id = "fig-gr-knot", fig = await reach(page, id), stage = fig.locator(".kn-stage");
     let n = 0;
