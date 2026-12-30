@@ -7,6 +7,7 @@ on:
       - "frontend/app/monographs/**"
       - "frontend/components/monograph/**"
       - "frontend/app/wide-tokens.css"
+      - "frontend/lib/server/builtPageWide.ts"
       - "tools/nothing_lost/**"
       - ".github/workflows/nothing-lost.yml"
   push:
@@ -15,6 +16,7 @@ on:
       - "frontend/public/monographs/**"
       - "frontend/app/monographs/**"
       - "frontend/app/wide-tokens.css"
+      - "frontend/lib/server/builtPageWide.ts"
       - "tools/nothing_lost/**"
       - ".github/workflows/nothing-lost.yml"
   workflow_dispatch:
