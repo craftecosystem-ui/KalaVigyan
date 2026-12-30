@@ -86,6 +86,7 @@ export function emptyArea() {
     if (sum > 400) others[`${label(el)}#${el.id}`] = mega(sum);
   }
   let columns = 0;
+  const standing = [];
   for (const grid of root.querySelectorAll("*")) {
     const style = getComputedStyle(grid);
     if (style.display !== "grid" && style.display !== "flex") continue;
@@ -102,9 +103,13 @@ export function emptyArea() {
       if (["P", "IMG", "LI"].includes(child.tagName)) bottom = own.bottom;
       const next = [...grid.children].filter((other) => other !== child).map((other) => other.getBoundingClientRect()).filter((other) => other.top >= bottom - 1 && other.left < own.right && other.right > own.left);
       const end = Math.min(box.bottom, ...next.map((other) => other.top));
-      if (end - bottom > 260) columns += (end - bottom) * own.width;
+      if (end - bottom > 260) {
+        columns += (end - bottom) * own.width;
+        standing.push(`${Math.round(((end - bottom) * own.width) / 1e4) / 100} ${label(child)} < ${label(grid)} ${child.closest("figure[id], section[id]")?.id}`);
+      }
     }
   }
+  [...seen].map((one, index) => ({ one, index })).filter(({ one }) => one.cells).sort((a, b) => b.one.cells - a.one.cells).slice(0, 14).forEach(({ index }, at) => rowsOf[index].el.setAttribute("data-worst", at));
   return {
     page: Math.round((frame.height * innerWidth) / 1e4) / 100,
     empty: mega(cells),
@@ -115,6 +120,7 @@ export function emptyArea() {
     height: Math.round(frame.height),
     sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
     kinds,
+    standing,
     others,
     worst: seen.filter((one) => one.cells).sort((a, b) => b.cells - a.cells).slice(0, 25).map((one) => `${mega(one.cells)} ${one.height}px ${one.name} ${one.id}`)
   };
@@ -136,7 +142,7 @@ export function longLines() {
         const rect = range.getClientRects()[0];
         if (!rect || !rect.width) continue;
         const middle = rect.top + rect.height / 2;
-        const row = rows.find((one) => Math.abs(one.middle - middle) < rect.height * 0.45 && Math.abs(rect.left - one.right) < 60);
+        const row = rows.find((one) => Math.abs(one.middle - middle) < rect.height * 0.45 && rect.left - one.right < 28 && rect.left >= one.right - 2);
         if (row) {
           row.chars += word[0].length + 1;
           row.right = rect.right;

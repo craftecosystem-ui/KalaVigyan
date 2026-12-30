@@ -1,1 +1,1 @@
-{ "widths": [1440, 1920, 2560], "views": ["main", "before", "after"], "pictures": ["nizamabad", "sanganeri"], "at": [1920, 2560] }
+{ "widths": [1440, 1920, 2560], "views": ["main", "after"], "pictures": ["sanganeri", "nizamabad", "agra", "blue"], "at": [2560], "slices": 8 }
