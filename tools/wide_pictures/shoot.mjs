@@ -81,6 +81,9 @@ async function visit(browser, name, width, state) {
   page.on("pageerror", (error) => console.log("page error", name, width, String(error).slice(0, 200)));
   await page.addInitScript((entries) => { for (const [key, value] of Object.entries(entries)) localStorage.setItem(key, value); }, state.set);
   await page.goto(`${TRIAL}${MODE.pages[name]}`, { waitUntil: "load", timeout: 90000 });
+  if (MODE.probe === name) {
+    await page.evaluate((html) => document.querySelectorAll("section.kv-ch .spread")[4].insertAdjacentHTML("afterend", html), readFileSync("../tools/wide_pictures/probe.html", "utf8"));
+  }
   await settle(page);
   const folder = join(OUT, `${name}-${width}${state.name ? `-${state.name}` : ""}`);
   mkdirSync(folder, { recursive: true });
@@ -92,6 +95,11 @@ async function visit(browser, name, width, state) {
   for (const id of MODE.shots ?? []) {
     const target = page.locator(id).first();
     if (await target.count()) await target.screenshot({ path: join(folder, `${id.replace(/[^a-z0-9]+/gi, "_")}.jpg`), type: "jpeg", quality: 88 }).catch((error) => console.log("no shot", id, String(error).slice(0, 120)));
+  }
+  for (const { click, shot, name: called } of MODE.presses ?? []) {
+    await page.locator(click).first().click({ timeout: 8000 }).catch((error) => console.log("no press", click, String(error).slice(0, 160)));
+    await page.waitForTimeout(400);
+    await page.locator(shot).first().screenshot({ path: join(folder, `_${called}.jpg`), type: "jpeg", quality: 88 }).catch((error) => console.log("no shot", shot, String(error).slice(0, 120)));
   }
   if (MODE.slices !== 0) {
     const slice = Math.round(width * (width < 640 ? 4 : 1.5));

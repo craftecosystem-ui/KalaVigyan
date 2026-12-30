@@ -44,6 +44,7 @@ const GROUP_BY_HOST = [
 ];
 const GRADES = ["A", "B", "C", "D"];
 const SHORT_TITLE_LIMIT = 72;
+const DRAWING_BYTES = 400_000;
 const NOT_A_TITLE = /^[A-Za-z]:[\\/]|[\\]|\.(?:pmd|docx?|pdf|indd|xlsx?)$|\[\d+\]/i;
 const BOILERPLATE = /authority control|last updated|^authors?$|^default$|^[A-Za-z]$|\bisni\b|\bviaf\b|worldcat/i;
 const ENTITIES = { "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&amp;": "&" };
@@ -672,6 +673,15 @@ function citeData(held, numbers, quotes) {
   return JSON.stringify({ s, c: quotes }).replace(/</g, "\\u003c");
 }
 
+function checkedDrawing(page, match, src) {
+  const file = join(PAGE, src.slice(SERVED.length + 1));
+  if (!existsSync(file)) fail(`the drawing ${src} does not exist`);
+  if (readFileSync(file).length > DRAWING_BYTES) fail(`the drawing ${src} is over ${DRAWING_BYTES} bytes`);
+  if (attribute(match[0], "alt") === null) fail(`the drawing ${src} has no alt text`);
+  const figure = opening(page, page.lastIndexOf("<figure", match.index));
+  if (!/\bkv-fig\b/.test(attribute(figure, "class") ?? "") || !attribute(figure, "data-facts")) fail(`the drawing ${src} stands outside a kv-fig figure with data-facts, so no source says what it shows`);
+}
+
 function credited(page) {
   const credits = existsSync(CREDITS) ? JSON.parse(read(CREDITS)).pictures ?? {} : {};
   const byFile = new Map(Object.entries(credits).flatMap(([key, entry]) => entry.files.map((file) => [file, key])));
@@ -687,6 +697,10 @@ function credited(page) {
   const shown = [];
   for (const match of page.matchAll(/<img\b[^>]*>/g)) {
     const src = attribute(match[0], "src") ?? "";
+    if (src.startsWith(`${SERVED}/drawings/`)) {
+      checkedDrawing(page, match, src);
+      continue;
+    }
     if (!src.startsWith(`${SERVED}/img/`)) fail(`a picture is served from ${src}; keep every picture in ${SERVED}/img/ with its credit`);
     const files = [src, ...(attribute(match[0], "srcset") ?? "").split(",").map((part) => part.trim().split(/\s+/)[0]).filter(Boolean)];
     const keys = new Set(files.map((file) => byFile.get(file.slice(`${SERVED}/img/`.length)) ?? fail(`${file} has no entry in img/credits.json`)));
