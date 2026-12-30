@@ -101,6 +101,26 @@ test("a place that bears its district's name is listed inside the district", () 
   expect(placedGroups(twin.places).flatMap((group) => group.names)).toEqual(["Kachchh", "Khavda"]);
 });
 
+test("a town listed under two names is shown once with both its roles and both its sources", () => {
+  const plain = { ...DHAMADKA, name: "Machilipatnam" };
+  const fuller = { ...KHAVDA, name: "Machilipatnam (Masulipatnam)" };
+  const places = [AJRAKHPUR, plain, fuller];
+  const [entry] = groundEntries(places);
+  expect(entry.places).toEqual(places);
+  const town = placedGroups(places).find((group) => group.names.includes(fuller.name));
+  expect(town?.names).toEqual([fuller.name]);
+  expect(town?.records).toEqual([plain, fuller].map((place) => ({ roles: rolesText(place), sourceId: place.sourceId })));
+  expect(groundTitle(places, [entry])).toBe("Ajrakhpur and Machilipatnam (Masulipatnam), in Kachchh district");
+  expect(groundDek(50, [entry])).toContain("The 2 places are known here");
+  const [card] = cards(drawn({ ...GROUND, places }));
+  for (const place of [plain, fuller]) expect(card).toContain(GROUND.sources.find((source) => source.id === place.sourceId)?.title);
+  const own = groundEntries([pointed(plain), { ...pointed(fuller), ground: pointed(plain).ground }]);
+  expect(own.map((found) => [found.name, found.places.length])).toEqual([[fuller.name, 2]]);
+  const apart = [{ ...plain, name: "Bhainskot (Malla)" }, { ...fuller, name: "Bhainskot (Talla)" }];
+  expect(placedGroups(apart).flatMap((group) => group.names)).toEqual(["Bhainskot (Malla)", "Bhainskot (Talla)"]);
+  expect(placedGroups([plain, { ...fuller, district: "Elsewhere" }]).flatMap((group) => group.names)).toEqual([plain.name, fuller.name]);
+});
+
 test("every name, role, source and value of the data stands in the figure", () => {
   const html = drawn(GROUND);
   const text = words(html);
@@ -118,7 +138,7 @@ test("every name, role, source and value of the data stands in the figure", () =
     }
     expect([found[at].split(FROM_MIDDLE).length, found[at].split(OF_DISTRICT).length]).toEqual([2, 2]);
   });
-  expect(placedGroups(entries[0].places).map((group) => [group.names, group.roles])).toEqual(entries[0].places.map((place) => [[place.name], rolesText(place)]));
+  expect(placedGroups(entries[0].places).map((group) => [group.names, group.records.map((record) => record.roles)])).toEqual(entries[0].places.map((place) => [[place.name], [rolesText(place)]]));
   expect(text).toContain(`All ${groundValueCount(GROUND, entries)} values`);
 });
 

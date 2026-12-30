@@ -10,7 +10,7 @@ import { GroundMap, type MapPin } from "@/components/map/place-context/GroundMap
 import { useGroundRivers } from "@/components/map/place-context/useGroundRivers";
 import { TextLink } from "@/components/ui/TextLink";
 import type { CraftGround, DistrictOutline, GroundNote, GroundPin } from "@/lib/placeGround";
-import { entriesText, entryMix, entrySpot, groundDek, groundEntries, groundTitle, listText, outlineRings, placedGroups, reachText, type GroundEntry } from "@/lib/placeGroundEntries";
+import { entriesText, entryMix, entrySpot, groundDek, groundEntries, groundTitle, listText, outlineRings, placedGroups, reachText, type GroundEntry, type PlaceRecord } from "@/lib/placeGroundEntries";
 import { materialSentence, notesFor, placeLine } from "@/lib/placeGroundView";
 
 export const ENTRIES_SHOWN = 4;
@@ -62,14 +62,22 @@ function SourceOf({ ground, id }: { ground: CraftGround; id: string }) {
   return source ? <PlaceSource source={source} /> : null;
 }
 
+function PlacedBy({ ground, records }: { ground: CraftGround; records: readonly PlaceRecord[] }) {
+  return records.map((record) => (
+    <span key={`${record.sourceId}|${record.roles}`} className="grid gap-0.5">
+      {record.roles ? <span className="font-ui text-label text-ink-2">{record.roles}</span> : null}
+      <SourceOf ground={ground} id={record.sourceId} />
+    </span>
+  ));
+}
+
 function DistrictPlaces({ ground, entry }: { ground: CraftGround; entry: GroundEntry }) {
   return (
     <ul className="mt-1 grid gap-2" aria-label={`Places in ${entry.name}`} data-testid="ground-district-places">
       {placedGroups(entry.places).map((group) => (
         <li key={group.key} className="grid gap-0.5">
           <span className="font-reading text-body-sm text-ink-1">{listText(group.names)}</span>
-          {group.roles ? <span className="font-ui text-label text-ink-2">{group.roles}</span> : null}
-          <SourceOf ground={ground} id={group.sourceId} />
+          <PlacedBy ground={ground} records={group.records} />
         </li>
       ))}
     </ul>
@@ -93,10 +101,12 @@ function EntryCard({ ground, entry, number, shown, notes }: CardProps) {
             <DistrictPlaces ground={ground} entry={entry} />
           </>
         ) : (
-          <>
-            <p className="font-ui text-label text-ink-2">{placeLine(place)}</p>
-            <SourceOf ground={ground} id={place.sourceId} />
-          </>
+          entry.places.map((held) => (
+            <span key={held.key} className="grid gap-1">
+              <span className="font-ui text-label text-ink-2">{placeLine(held)}</span>
+              <SourceOf ground={ground} id={held.sourceId} />
+            </span>
+          ))
         )}
       </header>
       <GroundFacts at={entry.ground} radiusKm={ground.radiusKm} layers={ground.layers} datasets={ground.datasets} classes={ground.classes} notes={notes} middle={entry.middle} />

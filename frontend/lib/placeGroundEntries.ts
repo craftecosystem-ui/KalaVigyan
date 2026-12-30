@@ -18,15 +18,55 @@ export type GroundEntry = {
   ground: GroundAt;
   materials: MaterialDeposits[];
 };
-export type PlacedGroup = { key: string; names: string[]; roles: string; sourceId: string };
+export type PlaceRecord = { roles: string; sourceId: string };
+export type PlacedGroup = { key: string; names: string[]; records: PlaceRecord[] };
+export type NamedOnce<T> = { name: string; held: T[] };
 
 export function listText(words: readonly string[], joiner = "and"): string {
   if (words.length <= 1) return words.join("");
   return `${words.slice(0, -1).join(", ")} ${joiner} ${words[words.length - 1]}`;
 }
 
-export function placeNames(places: readonly Pick<GroundPlace, "name">[]): string {
-  const names = places.map((place) => place.name);
+const OTHER_NAME = /\s*\([^()]*\)$/;
+
+function plainName(name: string): string {
+  return name.replace(OTHER_NAME, "").trim().toLowerCase();
+}
+
+function sameTown(a: string, b: string): boolean {
+  return plainName(a) === plainName(b) && (OTHER_NAME.test(a) !== OTHER_NAME.test(b) || a === b);
+}
+
+export function namedOnce<T>(items: readonly T[], nameOf: (item: T) => string): NamedOnce<T>[] {
+  const towns: NamedOnce<T>[] = [];
+  for (const item of items) {
+    const name = nameOf(item);
+    const town = towns.find((found) => sameTown(found.name, name));
+    if (!town) towns.push({ name, held: [item] });
+    else {
+      town.held.push(item);
+      if (name.length > town.name.length) town.name = name;
+    }
+  }
+  return towns;
+}
+
+function townsIn(places: readonly GroundPlace[]): NamedOnce<GroundPlace>[] {
+  const areas = new Map<string, GroundPlace[]>();
+  for (const place of places) {
+    const area = JSON.stringify([place.district, place.state]);
+    areas.set(area, [...(areas.get(area) ?? []), place]);
+  }
+  const towns = [...areas.values()].flatMap((held) => namedOnce(held, (place) => place.name));
+  return towns.sort((a, b) => places.indexOf(a.held[0]) - places.indexOf(b.held[0]));
+}
+
+export function townNames(places: readonly GroundPlace[]): string[] {
+  return townsIn(places).map((town) => town.name);
+}
+
+export function placeNames(places: readonly GroundPlace[]): string {
+  const names = townNames(places);
   if (names.length <= PLACES_NAMED) return listText(names);
   return `${names.slice(0, PLACES_NAMED - 1).join(", ")} and ${names.length - (PLACES_NAMED - 1)} more places`;
 }
@@ -35,9 +75,9 @@ export function counted(count: number, one: string, many = `${one}s`): string {
   return `${count} ${count === 1 ? one : many}`;
 }
 
-function pointEntry(place: GroundPlace): GroundEntry {
-  const { key, name, district, state, longitude, latitude, ground, materials } = place;
-  return { key, name, middle: false, district, state, longitude, latitude, places: [place], ground, materials };
+function pointEntry(places: GroundPlace[]): GroundEntry {
+  const { key, district, state, longitude, latitude, ground, materials } = places[0];
+  return { key, name: townNames(places).join(", "), middle: false, district, state, longitude, latitude, places, ground, materials };
 }
 
 function measured(place: GroundPlace): string {
@@ -46,18 +86,18 @@ function measured(place: GroundPlace): string {
 
 function districtEntry(places: GroundPlace[]): GroundEntry {
   const [first] = places;
-  return { ...pointEntry(first), name: first.district ? `${first.district} district` : placeNames(places), middle: true, places };
+  return { ...pointEntry(places), name: first.district ? `${first.district} district` : placeNames(places), middle: true };
 }
 
 export function groundEntries(places: readonly GroundPlace[]): GroundEntry[] {
   const held = new Map<string, GroundPlace[]>();
   for (const place of places) {
-    const key = place.precision === BY_DISTRICT ? measured(place) : place.key;
+    const key = place.precision === BY_DISTRICT ? measured(place) : `${plainName(place.name)}|${measured(place)}`;
     const found = held.get(key);
     if (found) found.push(place);
     else held.set(key, [place]);
   }
-  return [...held.values()].map((found) => (found[0].precision === BY_DISTRICT ? districtEntry(found) : pointEntry(found[0])));
+  return [...held.values()].map((found) => (found[0].precision === BY_DISTRICT ? districtEntry(found) : pointEntry(found)));
 }
 
 export function entrySpot(entry: Pick<GroundEntry, "name" | "middle">): string {
@@ -70,12 +110,12 @@ export function rolesText(place: Pick<GroundPlace, "roles">): string {
 
 export function placedGroups(places: readonly GroundPlace[]): PlacedGroup[] {
   const groups = new Map<string, PlacedGroup>();
-  for (const place of places) {
-    const roles = rolesText(place);
-    const key = `${place.sourceId}|${roles}`;
+  for (const { name, held } of townsIn(places)) {
+    const records = held.map((place) => ({ roles: rolesText(place), sourceId: place.sourceId }));
+    const key = JSON.stringify(records);
     const found = groups.get(key);
-    if (found) found.names.push(place.name);
-    else groups.set(key, { key, names: [place.name], roles, sourceId: place.sourceId });
+    if (found) found.names.push(name);
+    else groups.set(key, { key, names: [name], records });
   }
   return [...groups.values()];
 }
@@ -120,7 +160,7 @@ const DRAWN = "Relief in elevation bands, rivers and lakes, and every mineral de
 
 export function groundDek(radiusKm: number, entries: readonly GroundEntry[]): string {
   const districts = districtsOf(entries);
-  const known = placesOf(districts).length;
+  const known = townNames(placesOf(districts)).length;
   const mix = entryMix(entries);
   if (mix === "places") {
     const around = entries.length === 1 ? "the place" : `each of the ${entries.length} places`;

@@ -3,7 +3,7 @@ import { DatasetCredit } from "@/components/DatasetCredit";
 import { safeOutboundUrl } from "@/lib/citations";
 import { formatNumber } from "@/lib/measure";
 import type { CraftGround, GroundLayer, GroundPin, GroundRiver } from "@/lib/placeGround";
-import { entryMix, type EntryMix, type GroundEntry } from "@/lib/placeGroundEntries";
+import { entryMix, townNames, type EntryMix, type GroundEntry } from "@/lib/placeGroundEntries";
 import { commodityWord, elevationText, LAYER_SHORT } from "@/lib/placeGroundView";
 import type { RegionDataset } from "@/lib/regionContract";
 import { wikidataUrl } from "@/lib/supplyView";
@@ -133,7 +133,7 @@ function placeRows(entries: readonly GroundEntry[]): DataRow[] {
     key: place.key,
     cells: {
       place: place.name,
-      names: place.middle ? place.places.map((held) => held.name).join(", ") : "",
+      names: place.middle ? townNames(place.places).join(", ") : "",
       elevation: elevationText(place.ground.elevation),
       river: place.ground.river ? formatNumber(place.ground.river.distanceKm) : "",
       lake: place.ground.lake ? formatNumber(place.ground.lake.distanceKm) : "",

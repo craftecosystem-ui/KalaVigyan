@@ -20,7 +20,7 @@ export const TOWNS = {
   bagru: town("Bagru", 26.8088, 75.5423, "osm", "node/2409936302", 102, "Jaipur", "Rajasthan"),
   akola: town("Akola", 24.7547, 74.1981, "osm", "node/8271320287", 95, "Chittorgarh", "Rajasthan"),
   bagh: town("Bagh", 22.3581, 74.7909, "osm", "node/245704369", 403, "Dhar", "Madhya Pradesh"),
-  ghurni: town("Krishnanagar", 23.4058, 88.4959, "osm", "node/245713604", 320, "Nadia", "West Bengal"),
+  krishnanagar: town("Krishnanagar", 23.4058, 88.4959, "osm", "node/245713604", 320, "Nadia", "West Bengal"),
   raghurajpur: town("Raghurajpur", 19.8854, 85.8265, "osm", "node/4156997240", 369, "Puri", "Odisha"),
   kondagaon: town("Kondagaon", 19.5908, 81.664, "geonames", "1266216", 643, "Kondagaon", "Chhattisgarh"),
   agra: town("Agra", 27.1753, 78.0098, "osm", "node/567267943", 118, "Agra", "Uttar Pradesh"),
