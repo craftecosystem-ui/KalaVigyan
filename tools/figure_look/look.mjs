@@ -87,11 +87,6 @@ for (const look of LOOKS) {
       if (faults.length) note(`${look.name} ${id}: ${faults.join("; ")}`);
     }
   }
-  if (!uday && look.w >= 1200) {
-    await page.locator("#history").scrollIntoViewIfNeeded();
-    const b = await page.locator("#history .yr-wrap").boundingBox(), y = await page.evaluate(() => scrollY);
-    await page.screenshot({ path: `${OUT}/history-${look.name}.jpg`, type: "jpeg", quality: 85, fullPage: true, clip: { x: 0, y: b.y + y - 260, width: look.w, height: b.height + 420 } });
-  }
   if (look.still && look.w > 700) {
     await page.emulateMedia({ media: "print" });
     for (const id of IDS) await shot(page.locator(`#${id}`), `${id}-print`);
@@ -154,7 +149,7 @@ for (const look of [{ name: "mouse", w: 1440, h: 1000 }, { name: "big", w: 2560,
     for (const k of ["2", "turned", "6"]) { await press(slice.locator(`.os-keys [data-k="${k}"]`)); await page.waitForTimeout(200); await shot(slice.locator(".os-stage"), `work-${look.name}-slice-${k}`); note(`${look.name} slice ${k}: ${await said(page, "fig-six-stages")}`); }
     await page.keyboard.press("Enter"); note(`${look.name} slice again: ${await said(page, "fig-six-stages")}`);
     const rock = await reach(page, "fig-rock-of-years");
-    for (const v of ["dated", "said", "raw", "all"]) { await press(rock.locator(`button[data-v="${v}"]`)); await page.waitForTimeout(200); await shot(look.w >= 1200 ? page.locator("#history .yr-wrap") : rock.locator(".stage"), `work-${look.name}-rock-${v}`); note(`${look.name} rock ${v}: ${await said(page, "fig-rock-of-years")}`); }
+    for (const v of ["dated", "said", "raw", "all"]) { await press(rock.locator(`button[data-v="${v}"]`)); await page.waitForTimeout(200); await shot(rock.locator(".stage"), `work-${look.name}-rock-${v}`); note(`${look.name} rock ${v}: ${await said(page, "fig-rock-of-years")}`); }
   }
   await context.close();
 }
