@@ -566,6 +566,20 @@
       "author": "ETOPO1, NOAA National Centers for Environmental Information",
       "source": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
       "changes": "cut to the map"
+    },
+    "madder-roots": {
+      "files": [
+        "madder-roots-500.jpg",
+        "madder-roots-960.jpg"
+      ],
+      "shows": "A clay bowl of thin madder roots beside red and pink skeins of madder-dyed tasar silk, at a display signed in English and Odia",
+      "author": "Sailesh Patnaik",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Madder_as_a_natural_dye.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-31",
+      "changes": "made smaller"
     }
   }
 }
