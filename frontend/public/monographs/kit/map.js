@@ -74,15 +74,16 @@
     document.head.appendChild(style);
   }
 
-  function steadied(own, perPx) {
-    var into = own.getCTM().inverse(), marks = [], words = [];
+  var LEAVES = 'text, circle, ellipse, rect, path, polygon, line, polyline, use, image';
+  function steadied(layers, into, perPx) {
+    var marks = [], words = [];
     function placedIn(el) {
       var box = el.getBBox(), m = into.multiply(el.getCTM());
       var corners = [[box.x, box.y], [box.x + box.width, box.y], [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]].map(function (p) { return [m.a * p[0] + m.c * p[1] + m.e, m.b * p[0] + m.d * p[1] + m.f]; });
       var xs = corners.map(function (p) { return p[0]; }), ys = corners.map(function (p) { return p[1]; });
       return { el: el, left: Math.min.apply(0, xs), right: Math.max.apply(0, xs), top: Math.min.apply(0, ys), bottom: Math.max.apply(0, ys) };
     }
-    Array.prototype.forEach.call(own.querySelectorAll('text, circle, ellipse, rect, path, polygon, line, polyline, use, image'), function (el) {
+    layers.reduce(function (all, layer) { return all.concat(layer.matches(LEAVES) ? layer : [], Array.prototype.slice.call(layer.querySelectorAll(LEAVES))); }, []).forEach(function (el) {
       if (el.closest('defs, clipPath, mask, pattern, symbol, marker') || (el.parentNode.closest && el.parentNode.closest('text'))) return;
       var spot;
       try { spot = placedIn(el); } catch (error) { return; }
@@ -110,7 +111,7 @@
     });
     return marks.concat(words).map(function (spot) {
       var back = into.multiply(spot.el.parentNode.getCTM()).inverse();
-      return { el: spot.el, base: spot.el.getAttribute('transform') || '', x: back.a * spot.x + back.c * spot.y + back.e, y: back.b * spot.x + back.d * spot.y + back.f };
+      return { el: spot.el, base: spot.el.kvmBase === undefined ? (spot.el.kvmBase = spot.el.getAttribute('transform') || '') : spot.el.kvmBase, x: back.a * spot.x + back.c * spot.y + back.e, y: back.b * spot.x + back.d * spot.y + back.f };
     });
   }
 
@@ -127,8 +128,8 @@
     var first = camera ? camera.get() : svg.getAttribute('viewBox').split(/[\s,]+/).map(Number);
     var home = (o.home || first).slice(), aspect = home[3] / home[2], at = placing(o.geo, o.projection), spots = places.map(function (one) { return at(one.at[0], one.at[1]); });
     var now = first.slice(), run = 0, here = -1, held = null, fingers = {}, spread = 0, taken = false, settle = 0;
-    var ready = svg.querySelector(':scope > [data-kvm-own]'), own = o.own === false ? null : ready || make('g', { 'class': 'kvm-own' });
-    if (own && !ready) {
+    var own = o.own === false || o.loose ? null : make('g', { 'class': 'kvm-own' }), stale = false;
+    if (own) {
       Array.prototype.slice.call(svg.childNodes).forEach(function (node) { if (!/^(title|desc|defs|style)$/i.test(node.nodeName)) own.appendChild(node); });
       svg.appendChild(own);
     }
@@ -162,6 +163,11 @@
     var limits = [Math.min(views[0][0], home[0]), Math.min(views[0][1], home[1]), Math.max(views[0][0] + views[0][2], home[0] + home[2]), Math.max(views[0][1] + views[0][3], home[1] + home[3])];
     var items = [];
 
+    function layers() {
+      if (!o.loose) return own ? [own] : [];
+      return Array.prototype.filter.call(svg.children, function (el) { return !/^(title|desc|defs|style)$/i.test(el.tagName) && !el.hasAttribute('data-drawing'); });
+    }
+    function measured() { stale = false; items = steadied(layers(), under.getCTM().inverse(), home[2] / px()); }
     function px() { return (svg.getBoundingClientRect().width || 600); }
     function kept(view) {
       var w = clamp(nearest, view[2], widest), h = w * aspect, cx = clamp(limits[0], view[0] + view[2] / 2, limits[2]), cy = clamp(limits[1], view[1] + view[3] / 2, limits[3]);
@@ -171,16 +177,19 @@
       now = view;
       var ratio = view[2] / home[2], k = view[2] / px(), far = o.fade || [1.6, 3];
       if (camera) camera.set(view); else svg.setAttribute('viewBox', view.map(function (n) { return n.toFixed(3); }).join(' '));
-      if (own) {
-        own.style.setProperty('--kvm-z', ratio.toFixed(4));
-        own.style.setProperty('--k', (home[2] / px()).toFixed(4));
-        own.style.opacity = clamp(0, (far[1] - ratio) / (far[1] - far[0]), 1);
-        own.style.pointerEvents = ratio > 1.4 ? 'none' : '';
+      if (o.own !== false) {
+        layers().forEach(function (layer) {
+          layer.style.setProperty('--kvm-z', ratio.toFixed(4));
+          layer.style.setProperty('--k', (home[2] / px()).toFixed(4));
+          layer.style.opacity = clamp(0, (far[1] - ratio) / (far[1] - far[0]), 1);
+          layer.style.pointerEvents = ratio > 1.4 ? 'none' : '';
+        });
         var z = Math.min(ratio, 1.6).toFixed(4), faint = clamp(0, (1.7 - ratio) / 0.4, 1);
         items.forEach(function (item) {
           item.el.setAttribute('transform', 'translate(' + item.x.toFixed(2) + ' ' + item.y.toFixed(2) + ') scale(' + z + ') translate(' + (-item.x).toFixed(2) + ' ' + (-item.y).toFixed(2) + ') ' + item.base);
           if (item.el.tagName === 'text') item.el.style.opacity = faint < 1 ? faint : '';
         });
+        if (stale && Math.abs(ratio - 1) < 0.001) measured();
       } else (o.fades || []).forEach(function (el) { el.style.opacity = clamp(0, (far[1] - ratio) / (far[1] - far[0]), 1); });
       var out = o.quiet ? !o.quiet(view) : ratio > 1.35;
       frame.style.display = out && home[2] / k > 26 ? '' : 'none';
@@ -389,7 +398,11 @@
     }, { passive: false });
     window.addEventListener('beforeprint', function () { run += 1; draw(home); });
     if ('ResizeObserver' in window) new ResizeObserver(function () { draw(now); }).observe(svg);
-    if (own) { own.style.setProperty('--k', (home[2] / px()).toFixed(4)); items = steadied(own, home[2] / px()); }
+    if (o.own !== false) {
+      layers().forEach(function (layer) { layer.style.setProperty('--k', (home[2] / px()).toFixed(4)); });
+      measured();
+      if (o.loose && 'MutationObserver' in window) new MutationObserver(function () { stale = true; draw(now); }).observe(svg, { childList: true });
+    }
     draw(now);
     if (first.every(function (n, at) { return Math.abs(n - home[at]) < 0.5; })) keys.forEach(function (key, index) { key.setAttribute('aria-pressed', String(index === starts)); });
     return { go: go, fly: function (view, done) { mark(-1); fly(view.length === 4 ? view : [view[0], view[1], view[2], view[2] * aspect], done); }, stop: function () { run += 1; mark(-1); }, view: function () { return now.slice(); }, set: function (view) { run += 1; if (here !== -1) mark(-1); draw(kept(view)); }, start: back, steps: steps.length };
