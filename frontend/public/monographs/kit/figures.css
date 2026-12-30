@@ -122,6 +122,21 @@ main#kv-main:has(.fig-stage.bleed) {
   display: none;
 }
 
+.kv-wide .plate .credit {
+  overflow-wrap: break-word;
+}
+
+.kv-wide :is(.gl-e, .wd) dd {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.kv-wide :is(.gl-e, .wd) .nw {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+}
+
 .kv-wide .kv-rail-go {
   --rail-go-out: min(-4px, 40px - var(--target));
 }
