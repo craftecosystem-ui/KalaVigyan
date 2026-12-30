@@ -1,65 +1,7 @@
 [
   {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "Fig. #fig-murti-stages, the pencil line",
-    "now": "Fig. #fig-pencil-line, the pencil line",
-    "reason": "Row 1, Pencil: the pencil line is drawn in the figure titled \"Pencil rubs off; the scored line stays\"."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "Fig. #fig-murti-stages, the pencil line",
-    "now": "Fig. #fig-pencil-line, the pencil line",
-    "reason": "Row 2, Scored: the same figure says \"the same line scored over with a tool\"."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "the carver’s rough-shaping with a tagi, Fig. #fig-time-map",
-    "now": "the carver’s rough-shaping with a tagi, Fig. #fig-two-orders",
-    "reason": "Row 3, Roughed out: the two orders of work say \"rough-shaped with a tagi\"."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "the GI’s finished surfaces; Fig. #fig-blow-too-many",
-    "now": "the GI’s finished surfaces; Fig. #fig-finish",
-    "reason": "Row 7, Finished: the figure of the finishes goes from file marks to zinc powder."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-which-mountain",
-    "was": "The marks stand at the district centres, as on Fig. #fig-forest-quarry",
-    "now": "The marks stand at the district centres, as on Fig. #fig-stone-map",
-    "reason": "The stone map's key says its circles stand at their district's centre."
-  },
-  {
-    "page": "nizamabad-black-pottery",
-    "figure": "fig-story",
-    "was": "The vase traced in the first figure, drawn at each step",
-    "now": "The vase traced in Fig. #fig-close-the-lid, drawn at each step",
-    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
-  },
-  {
-    "page": "nizamabad-black-pottery",
-    "figure": "what-if",
-    "was": "drawn on the vase traced in the first figure.",
-    "now": "drawn on the vase traced in Fig. #fig-close-the-lid.",
-    "reason": "The vase traced from a real one is in the figure titled \"One clay, one variable\"; since a new drawing stands before it, it is no longer the first figure."
-  },
-  {
-    "page": "nizamabad-black-pottery",
-    "figure": "fig-two-blacks",
-    "was": "air at the outer face, after",
-    "now": "air at the outer face",
-    "reason": "The lecture notes on Black-and-Red Ware say which parts got air and which did not, and give no order in time."
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-one-slice",
-    "was": "The GI journal makes a typical Mamallapuram piece in six stages",
-    "now": "The GI journal says a typical Mamallapuram piece is done in six stages",
-    "reason": "The journal describes the work, it does not make the piece; its words are \"A typical stone sculpture of Mammalapuram is done is six stages.\""
+    "page": "blue-pottery-of-jaipur",
+    "moved": "A workable clay, Anna Shepard writes",
+    "reason": "The lede of chapter 1 opened with a definition of clay from 1956; it now stands whole, with its sources, directly before Fig. 9, the figure it explains."
   }
 ]
