@@ -24,7 +24,7 @@ BP.figure('fig-working-cloth', function (fig, kit) {
     function cloth() {
       var roll = dice(1851), warp = [], weft = [], i;
       for (i = 0; i < SIZE; i += 1) { warp.push(roll() * 12); weft.push(roll() * 12); }
-      for (var y = 0; y < SIZE; y += 1) for (var x = 0; x < SIZE; x += 1) weave[y * SIZE + x] = 228 + ((x + y) % 4 < 2 ? 9 : 0) + warp[x] * 0.7 + weft[y] * 0.7 + roll() * 6;
+      for (var y = 0; y < SIZE; y += 1) for (var x = 0; x < SIZE; x += 1) weave[y * SIZE + x] = 222 + ((x + y) % 4 < 2 ? 9 : 0) + warp[x] * 0.7 + weft[y] * 0.7 + roll() * 6;
     }
     function drawn(paint) {
       var board = document.createElement('canvas');
@@ -120,8 +120,6 @@ BP.figure('fig-working-cloth', function (fig, kit) {
       (keys || []).slice(0, 3).forEach(function (key) { box.appendChild(CAUSE[key].cloneNode(true)); });
       if (plain) { var p = document.createElement('p'); p.textContent = plain; box.appendChild(p); }
       box.classList.toggle('is-stop', (keys || []).some(function (key) { return B.STOPS[key]; }));
-      var words = Array.prototype.map.call(box.querySelectorAll('p'), function (p) { var copy = p.cloneNode(true); Array.prototype.forEach.call(copy.querySelectorAll('button'), function (b) { b.remove(); }); return copy.textContent; });
-      kit.say(head + '. ' + words.join(' '));
     }
     function diary() {
       var box = one('diary'), all = B.work(steps).lines;
@@ -255,7 +253,7 @@ BP.figure('fig-working-cloth', function (fig, kit) {
       settle();
       var last = steps[steps.length - 1];
       if (!last) return;
-      if (last.at && last.at.length > 1 && last.at.length < 16) last.at = last.at.slice(0, -1); else steps.pop();
+      if (last.at && last.at.length > 1 && last.at.length < 20) last.at = last.at.slice(0, -1); else steps.pop();
       view = steps.length;
       var keys = show(1);
       if (view) say('Back to step ' + view + ': ' + name(steps[view - 1]), keys); else say('A bare cloth', [], 'Take a paste and a block, or choose a bath.');

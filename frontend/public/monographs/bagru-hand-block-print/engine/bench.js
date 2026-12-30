@@ -5,9 +5,9 @@
   'use strict';
   var CELL = 160;
   var SPOTS = [[25, 20], [105, 20], [65, 60], [145, 60], [25, 100], [105, 100], [65, 140], [145, 140]];
-  var FLOWER = 'M-23 -1C-23 -5 -14 -4 -8 -4C-7 -12 -5 -20 0 -26C4 -30 10 -27 9 -23C7 -17 4 -12 5 -6L9 -5C11 -10 17 -14 22 -14C28 -12 35 -7 35 0C36 6 33 16 26 19C20 17 17 10 13 6C9 5 6 5 4 6C6 12 14 16 14 24C13 31 4 30 1 27C-4 21 -5 12 -6 5C-12 5 -22 6 -23 -1Z';
-  var RIM = 12;
-  var LINE = 6;
+  var FLOWER = 'M-19.8 -0.9C-19.8 -4.3 -12 -3.4 -6.9 -3.4C-6 -10.3 -4.3 -17.2 0 -22.4C3.4 -25.8 8.6 -23.2 7.7 -19.8C6 -14.6 3.4 -10.3 4.3 -5.2L7.7 -4.3C9.5 -8.6 14.6 -12 18.9 -12C24.1 -10.3 30.1 -6 30.1 0C31 5.2 28.4 13.8 22.4 16.3C17.2 14.6 14.6 8.6 11.2 5.2C7.7 4.3 5.2 4.3 3.4 5.2C5.2 10.3 12 13.8 12 20.6C11.2 26.7 3.4 25.8 0.9 23.2C-3.4 18.1 -4.3 10.3 -5.2 4.3C-10.3 4.3 -18.9 5.2 -19.8 -0.9Z';
+  var RIM = 9;
+  var LINE = 5;
   var PARTS = ['ground', 'rim', 'line', 'fill'];
   var BLOCKS = { line: ['line'], fill: ['fill'], whole: ['rim', 'line', 'fill'], ground: ['ground', 'rim'] };
   var MOST_DIPS = 6;
@@ -219,15 +219,15 @@
     for (var x = -1; x <= many; x += 1) for (var y = -1; y <= many; y += 1) SPOTS.forEach(function (spot) {
       var cx = x * CELL + spot[0], cy = y * CELL + spot[1], even = true;
       if (cx < -40 || cy < -36 || cx > many * CELL + 28 || cy > many * CELL + 34) return;
-      out.push(numbers.map(function (word) { if (/[A-Z]/.test(word)) return word; var n = Number(word) + (even ? cx : cy); even = !even; return n; }).join(' '));
+      out.push(numbers.map(function (word) { if (/[A-Z]/.test(word)) return word; var n = Math.round((Number(word) + (even ? cx : cy)) * 10) / 10; even = !even; return n; }).join(' '));
     });
     return out.join('');
   }
   function print(block, paste, at) { return { do: 'print', block: block, paste: paste, at: at }; }
-  var SLIP = [3, -2];
+  var SLIP = [2.4, -1.6];
   function all(slip) {
     var out = [];
-    for (var y = -1; y < 3; y += 1) for (var x = -1; x < 3; x += 1) out.push([x * CELL + (slip ? slip[0] : 0), y * CELL + (slip ? slip[1] : 0)]);
+    for (var y = -1; y < 4; y += 1) for (var x = -1; x < 3; x += 1) out.push([x * CELL + (slip ? slip[0] : 0), y * CELL + (slip ? slip[1] : 0)]);
     return out;
   }
   var ROUTES = {
