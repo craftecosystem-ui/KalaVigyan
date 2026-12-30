@@ -121,6 +121,23 @@ ${questions.join("\n")}
 </div>`;
   },
 
+  open(block) {
+    return `<div class="main kv-made mk-open" id="${block.id}">
+<h3 class="chart-title">${block.title}</h3>
+${list(block.p).map((one) => `<p>${prose(one)}</p>`).join("\n")}
+${block.plate ?? ""}</div>`;
+  },
+
+  ask(block) {
+    const arrow = `<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const asked = block.questions.map((question) => `<li><a href="/ask?q=${encodeURIComponent(question).replace(/%20/g, "+")}&amp;craft=${block.craft}"><span>${question}</span><span class="mk-go">Ask${arrow}</span></a></li>`);
+    return `<div class="main kv-made mk-ask" id="${block.id}">
+<h3 class="chart-title">${block.title ?? "Ask next"}</h3>
+<p class="chart-dek">${block.dek ?? "Each starts a new answer on KalaVigyan, drawn from cited sources as this page is."}</p>
+<ul>${asked.join("\n")}</ul>
+</div>`;
+  },
+
   more(block) {
     const groups = block.groups.map((group) => `<div class="mk-group">${group.title ? `<h4>${group.title}</h4>` : ""}${list(group.p).map((one) => `<p>${prose(one)}</p>`).join("\n")}</div>`);
     return `<details class="wide kv-made mk-more" id="${block.id}"><summary>${block.title}</summary>

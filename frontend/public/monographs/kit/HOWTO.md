@@ -131,5 +131,9 @@ is always the second form. HTML entities and links are allowed inside.
   chart, its lowest and highest year and the table by year are written by the tool. Without `mean` the tool
   takes the average.
 - `quiz`: one question is open at a time. Exactly one option has `right`; every option has its `why`.
+- `open`: a heading and one to three paragraphs in the page's own column, for what a reader should not have
+  to open: `{ "kind": "open", "id": "...", "chapter": "...", "title": "...", "p": [[...]] }`; `plate` may
+  hold a picture's markup.
+- `ask`: `{ "kind": "ask", "id": "ask-next", "craft": "CRAFT", "questions": ["..."] }` links to the answers.
 - Ids of `kin`, `ground` and `climate` begin with `fig-`; they are figures and get a number. The data sets
   they use are also named in `chapters/data-credits.html`.
