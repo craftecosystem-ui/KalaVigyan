@@ -47,8 +47,4 @@ BP.figure('fig-one-mistake', function (fig, kit) {
   });
   var TRY = button.textContent;
   button.addEventListener('click', function () { button.textContent = button.getAttribute('aria-pressed') === 'true' ? 'Show all' : TRY; });
-  var tell = kit.say;
-  kit.say = function () {};
-  button.click();
-  kit.say = tell;
 });

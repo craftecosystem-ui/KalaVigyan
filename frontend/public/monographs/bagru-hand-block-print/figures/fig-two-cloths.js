@@ -33,11 +33,18 @@ BP.figure('fig-two-cloths', function (fig, kit) {
     spot.setAttribute('aria-label', 'Place ' + (n + 1) + ': what colour will it be?');
     spot.addEventListener('click', function (event) { event.stopPropagation(); open(n); });
     box.appendChild(spot);
-    shut(card, true);
+    shut(card, false);
   });
   var keys = fig.querySelector('[data-keys]');
   keys.hidden = false;
-  keys.querySelector('[data-all]').addEventListener('click', function () { cards.forEach(function (card) { shut(card, false); }); kit.say('All five are shown.'); });
-  range.value = 100;
-  box.style.setProperty('--at', '100%');
+  var all = keys.querySelector('[data-all]');
+  all.addEventListener('click', function () {
+    var hide = all.getAttribute('aria-pressed') !== 'true';
+    all.setAttribute('aria-pressed', String(hide));
+    all.textContent = hide ? 'Show all' : 'Hide the answers and guess';
+    cards.forEach(function (card) { shut(card, hide); });
+    range.value = hide ? 100 : 50;
+    put();
+    kit.say(hide ? 'The answers are hidden.' : 'All five are shown.');
+  });
 });
