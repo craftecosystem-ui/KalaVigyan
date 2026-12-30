@@ -344,7 +344,9 @@ def _located_place(points: dict[str, dict[str, Any]], row: Any) -> dict[str, Any
         key = f"point-{row.latitude:.3f},{row.longitude:.3f}"
         return _map_place(key, row.label or row.district_name or row.name, row.latitude, row.longitude)
     key = f"district-{row.district_lgd}"
-    place = points.get(key) or _map_place(key, row.district_name, row.latitude, row.longitude) | {"places": []}
+    place = points.get(key) or _map_place(key, row.district_name, row.latitude, row.longitude) | {
+        "places": []
+    }
     if row.label and row.label not in place["places"]:
         place["places"] = sorted([*place["places"], row.label], key=str.casefold)
     return place

@@ -142,6 +142,7 @@ test("every name, role, source and value of the data stands in the figure", () =
   });
   expect(placedGroups(entries[0].places).map((group) => [group.names, group.records.map((record) => record.roles)])).toEqual(entries[0].places.map((place) => [[place.name], [rolesText(place)]]));
   expect(text).toContain(`All ${groundValueCount(GROUND, entries)} values`);
+  expect(words(drawn({ ...GROUND, places: [BARMER] }))).toContain("The values in a table");
 });
 
 test("the title and the dek count places and districts", () => {

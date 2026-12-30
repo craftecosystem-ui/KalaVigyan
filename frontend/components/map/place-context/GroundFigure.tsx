@@ -170,7 +170,7 @@ export function GroundFigure({ ground, notes = [], outlines = NO_OUTLINES, rende
       </div>
       <GroundCredits layers={ground.layers} datasets={ground.datasets} sources={ground.sources} marks={{ abroad: [...abroad, ...beyond], rivers: rivers.map((drawn) => drawn.river) }} />
       <details className="mt-2 min-w-0">
-        <summary className="kv-link inline-flex min-h-target cursor-pointer items-center font-ui text-ui">{`All ${values} values`}</summary>
+        <summary className="kv-link inline-flex min-h-target cursor-pointer items-center font-ui text-ui">{values === 1 ? "The values in a table" : `All ${values} values`}</summary>
         <div className="overflow-x-auto pt-2">
           <GroundTables ground={ground} entries={entries} />
         </div>
