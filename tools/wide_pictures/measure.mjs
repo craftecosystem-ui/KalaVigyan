@@ -62,7 +62,8 @@ await Promise.all(
           mkdirSync(folder, { recursive: true });
           const total = await page.evaluate(() => document.documentElement.scrollHeight);
           const slice = Math.round(width * 1.5);
-          for (let top = 0, at = 0; top < total; top += slice, at += 1) writeFileSync(join(folder, `${String(at).padStart(2, "0")}.jpg`), await page.screenshot({ fullPage: true, animations: "disabled", clip: { x: 0, y: top, width, height: Math.min(slice, total - top) }, type: "jpeg", quality: 60 }));
+          for (let top = 0, at = 0; top < total && at < (MODE.slices ?? 0); top += slice, at += 1) writeFileSync(join(folder, `${String(at).padStart(2, "0")}.jpg`), await page.screenshot({ fullPage: true, animations: "disabled", clip: { x: 0, y: top, width, height: Math.min(slice, total - top) }, type: "jpeg", quality: 60 }));
+          for (const box of await page.evaluate(() => [...document.querySelectorAll("[data-worst]")].map((el) => { const box = el.getBoundingClientRect(); return { at: Number(el.dataset.worst), y: box.top + scrollY, height: Math.min(box.height, innerWidth * 1.6) }; }))) writeFileSync(join(folder, `w${String(box.at).padStart(2, "0")}.jpg`), await page.screenshot({ fullPage: true, animations: "disabled", clip: { x: 0, y: box.y, width, height: box.height }, type: "jpeg", quality: 60 }));
         }
       } catch (error) {
         console.log("FAILED", ...job, String(error).slice(0, 200));

@@ -65,15 +65,10 @@
 
   body.kv-wide .spread > .main > .t-h2 {
     grid-column: 1;
-    grid-row: 2 / -1;
+    grid-row: 1 / -1;
   }
 
-  body.kv-wide .spread > .main:has(> .t-h2) > .chapter-no {
-    grid-column: 1;
-    grid-row: 1;
-  }
-
-  body.kv-wide .spread > .main:has(> .t-h2) > :not(.t-h2, .chapter-no, style, script) {
+  body.kv-wide .spread > .main:has(> .t-h2) > :not(.t-h2, style, script) {
     grid-column: 2;
   }
 
@@ -97,19 +92,64 @@
     break-inside: avoid;
   }
 
+  body.kv-wide .kv-fig > figcaption:has(> .chart-title + .chart-dek) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--space-6);
+    align-items: start;
+  }
+
+  body.kv-wide .kv-fig > figcaption:has(> .chart-title + .chart-dek) > :not(.chart-title, .chart-dek) {
+    grid-column: 1 / -1;
+  }
+
+  body.kv-wide .kv-fig > figcaption > .chart-title:has(+ .chart-dek) {
+    grid-column: 1;
+    grid-row: 2 / span 6;
+  }
+
+  body.kv-wide .kv-fig > figcaption > .chart-title ~ .chart-dek {
+    grid-column: 2;
+    margin-top: 0;
+  }
+
+  body.kv-wide .kv-fig > figcaption > .chart-dek + .chart-dek {
+    margin-top: 6px;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--space-6);
+    row-gap: 12px;
+    align-items: start;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-table[open] {
+    grid-column: 1 / -1;
+  }
+
   @container style(--fig-drawing-max) and (not style(--fig-drawing-max: 100%)) {
-    .kv-wide .fig-dn:has(> .fig-drawing + .fig-notes:last-child) {
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) {
       display: block;
       columns: 2;
       column-gap: var(--space-6);
     }
 
-    .kv-wide .fig-dn:has(> .fig-drawing + .fig-notes:last-child) > .fig-drawing {
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) > .fig-drawing {
       margin: 0 auto var(--space-5);
     }
 
-    .kv-wide .fig-dn:has(> .fig-drawing + .fig-notes:last-child) > .fig-notes.fig-notes {
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) > :not(.fig-notes) {
+      break-inside: avoid;
+    }
+
+    .kv-wide .fig-dn:has(> .fig-drawing:first-child + *) > .fig-notes.fig-notes {
       columns: auto;
     }
+  }
+
+  :where(.kv-wide main) :where(p, li, dd, blockquote, figcaption, td):where(:not(:has(p, li, dd, ul, ol, div, figure, svg, img))) {
+    max-width: 30em;
   }
 }
