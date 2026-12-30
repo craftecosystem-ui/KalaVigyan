@@ -352,6 +352,20 @@
     "changes": "resized",
     "focus": "50% 8%"
   },
+  "Banaras-Metal-Casting-Craft": {
+    "file": "banaras-metal-casting-craft.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Cast brass figures of gods and people stand close together on a blue cloth",
+    "note": "Brass cast by the bharai kaam method at Betul in Madhya Pradesh, not at Banaras.",
+    "author": "Shoot stufz",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Brass_Structures_Created_Using_Bharai_Kaam_in_Tigariya,_Betul,_Madhya_Pradesh_012.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Banaras-Metal-Repouse-Craft": {
     "file": "banaras-metal-repouse-craft.jpg",
     "width": 934,
@@ -761,6 +775,20 @@
     "changes": "resized",
     "focus": "35% 50%"
   },
+  "Budithi-Bell-Brass-Metal-Craft": {
+    "file": "budithi-bell-brass-metal-craft.jpg",
+    "width": 960,
+    "height": 960,
+    "alt": "A tall pot of polished bell metal with a round body and a wide lip",
+    "note": "A bell-metal pot from Assam, not from Budithi.",
+    "author": "Baby Devi 26",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Assamese_bell_metal_utensil(Ghoti).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Calligraphy": {
     "file": "calligraphy.jpg",
     "width": 842,
@@ -968,6 +996,20 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dung_patty_grid_(6627569327).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Cowrie-Shell-Craft": {
+    "file": "cowrie-shell-craft.jpg",
+    "width": 737,
+    "height": 1280,
+    "alt": "A band of dark cloth with a red fringe, sewn all over with rows of white cowrie shells",
+    "note": null,
+    "author": "পাপৰি বৰা",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:This_is_a_traditional_Naga_or_Banjara_accessory_made_with_cowrie_shells_and_red_textile.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
@@ -1386,6 +1428,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Chittara_art.png",
     "site": "Wikimedia Commons",
     "changes": "converted from PNG to JPEG, cropped and resized",
+    "focus": null
+  },
+  "Hupari-Silver-Craft": {
+    "file": "hupari-silver-craft.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A pair of silver anklets with small beads and bells on a dark cloth",
+    "note": "Silver anklets photographed at Yercaud in Tamil Nadu. The source does not say that they were made at Hupari.",
+    "author": "Yercaud-elango",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Silver_Anklet-3-xavier_cottage-yercaud-salem-India.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
     "focus": null
   },
   "Hyderabad-Lac-Bangles": {
@@ -2328,6 +2384,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 88%"
+  },
+  "Mirzapur-Pital-Bartan": {
+    "file": "mirzapur-pital-bartan.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A brass tray with a pot, a tumbler, two bowls and a spoon on a stone floor",
+    "note": "Brass vessels in a village of Ludhiana, Punjab, not from Mirzapur.",
+    "author": "Gurnoor ghuman",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Brass_utensils.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Mithila-Painting": {
     "file": "mithila-painting.jpg",
@@ -3295,6 +3365,20 @@
     "changes": "resized",
     "focus": "50% 60%"
   },
+  "Santoor-Making": {
+    "file": "santoor-making.jpg",
+    "width": 960,
+    "height": 449,
+    "alt": "A santoor, a flat wooden box with many strings over small bridges, on a stage at Pune",
+    "note": "A santoor in use. The source does not say where it was made.",
+    "author": "Madan Oak",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Madan_Oak_Santoor_1.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": null
+  },
   "Sarthebari-Bell-Metal-Craft": {
     "file": "sarthebari-bell-metal-craft.jpg",
     "width": 960,
@@ -3377,6 +3461,20 @@
     "licenceUrl": null,
     "pageUrl": "https://archive.org/details/indianartatdelhi00indiuoft/page/n344/mode/1up",
     "site": "Internet Archive",
+    "changes": "cropped and resized",
+    "focus": null
+  },
+  "Sheet-Metal-Craft": {
+    "file": "sheet-metal-craft.jpg",
+    "width": 960,
+    "height": 755,
+    "alt": "The hands of a maker beat a brass vessel into shape, with finished pots on the floor beside",
+    "note": null,
+    "author": "McKay Savage from London, UK",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:HiH_-_Enterprises_-_MSE_-_brass_vessel_making_5_(6321984000).jpg",
+    "site": "Wikimedia Commons",
     "changes": "cropped and resized",
     "focus": null
   },
@@ -3735,6 +3833,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Thankawheellife.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
+    "focus": null
+  },
+  "Tharu-Embroidery": {
+    "file": "tharu-embroidery.jpg",
+    "width": 960,
+    "height": 323,
+    "alt": "A short bodice of the Tharu with bright embroidery, mirrors and tassels, held up in two hands",
+    "note": "Tharu work from Nepal, not from India.",
+    "author": "Meghraj joshi",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%E0%A4%85%E0%A4%81%E0%A4%97%E0%A4%BF%E0%A4%AF%E0%A4%BE.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
     "focus": null
   },
   "Thewa-Art-Work": {
