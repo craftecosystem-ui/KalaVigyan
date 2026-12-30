@@ -122,9 +122,9 @@
   function drawn(stage, o, doc) {
     dressed();
     count += 1;
-    var svg = o.svg || (stage.tagName.toLowerCase() === 'svg' ? stage : stage.querySelector('svg')), camera = o.camera || null, place = o.place;
+    var svg = o.svg || (stage.tagName.toLowerCase() === 'svg' ? stage : stage.querySelector('svg')), camera = o.camera || null, places = [].concat(o.place), place = places[0], within = places.map(function (one) { return one.state; }).filter(function (name, index, all) { return all.indexOf(name) === index; });
     var first = camera ? camera.get() : svg.getAttribute('viewBox').split(/[\s,]+/).map(Number);
-    var home = (o.home || first).slice(), aspect = home[3] / home[2], at = placing(o.geo, o.projection), spot = at(place.at[0], place.at[1]);
+    var home = (o.home || first).slice(), aspect = home[3] / home[2], at = placing(o.geo, o.projection), spots = places.map(function (one) { return at(one.at[0], one.at[1]); });
     var now = first.slice(), run = 0, here = -1, held = null, fingers = {}, spread = 0, taken = false, settle = 0;
     var ready = svg.querySelector(':scope > [data-kvm-own]'), own = o.own === false ? null : ready || make('g', { 'class': 'kvm-own' });
     if (own && !ready) {
@@ -141,10 +141,10 @@
     function drawing(rings) { return rings.map(function (ring) { return 'M' + ring.map(function (p) { var q = at(p[0], p[1]); return q[0].toFixed(2) + ' ' + q[1].toFixed(2); }).join('L') + 'Z'; }).join(''); }
     make('path', { d: drawing(doc.near), 'fill-rule': 'evenodd', 'class': 'kvm-around' }, under);
     doc.states.forEach(function (state) {
-      make('path', { d: drawing(state.points), 'fill-rule': 'evenodd', 'class': state.name === place.state ? 'is-own' : '' }, under);
+      make('path', { d: drawing(state.points), 'fill-rule': 'evenodd', 'class': within.indexOf(state.name) > -1 ? 'is-own' : '' }, under);
     });
     var frame = make('rect', { 'class': 'kvm-frame', x: home[0], y: home[1], width: home[2], height: home[3] }, over);
-    var dot = make('circle', { 'class': 'kvm-dot' + (place.district ? ' is-district' : ''), cx: spot[0], cy: spot[1] }, over), names = make('g', { 'class': 'kvm-names' }, over);
+    var dots = places.map(function (one, index) { return make('circle', { 'class': 'kvm-dot' + (one.district ? ' is-district' : ''), cx: spots[index][0], cy: spots[index][1] }, over); }), names = make('g', { 'class': 'kvm-names' }, over);
 
     function boxed(west, south, east, north, room) {
       var a = at(west, north), b = at(east, south), w = b[0] - a[0], h = b[1] - a[1], wide = Math.max(w, h / aspect) * room;
@@ -156,7 +156,7 @@
       var state = step.state && doc.states.filter(function (one) { return one.name === step.state; })[0], box = step.box || (state && state.box) || doc.box;
       return boxed(box[0], box[1], box[2], box[3], 1.08);
     }
-    var steps = [{ name: o.button || 'On the map of India', said: 'India' }].concat(o.steps || [{ name: place.state, state: place.state }, { name: o.homeName || 'This map', start: true }]);
+    var steps = [{ name: o.button || 'On the map of India', said: 'India' }].concat(o.steps || within.slice(0, 3).map(function (name) { return { name: name, state: name }; }).concat([{ name: o.homeName || 'This map', start: true }]));
     var views = steps.map(whole), widest = views[0][2] * 1.15, nearest = Math.min(home[2] / (o.nearest || NEAREST), Math.min.apply(0, views.map(function (view) { return view[2]; })));
     var limits = [Math.min(views[0][0], home[0]), Math.min(views[0][1], home[1]), Math.max(views[0][0] + views[0][2], home[0] + home[2]), Math.max(views[0][1] + views[0][3], home[1] + home[3])];
     var items = [];
@@ -183,8 +183,10 @@
       } else (o.fades || []).forEach(function (el) { el.style.opacity = clamp(0, (far[1] - ratio) / (far[1] - far[0]), 1); });
       var out = o.quiet ? !o.quiet(view) : ratio > 1.35;
       frame.style.display = out && home[2] / k > 26 ? '' : 'none';
-      dot.style.display = out ? '' : 'none';
-      dot.setAttribute('r', (place.district ? 9 : 6) * k);
+      dots.forEach(function (dot, index) {
+        dot.style.display = out ? '' : 'none';
+        dot.setAttribute('r', (places[index].district ? 9 : 6) * k);
+      });
       names.style.display = 'none';
       window.clearTimeout(settle);
       settle = window.setTimeout(function () { name(out, k); }, 60);
@@ -196,7 +198,7 @@
       while (names.firstChild) names.removeChild(names.firstChild);
       if (!out) return;
       names.style.display = '';
-      var size = 13 * (parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1) * k, taken = [[spot[0] - 9 * k, spot[1] - 9 * k, spot[0] + 9 * k, spot[1] + 9 * k]];
+      var size = 13 * (parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1) * k, taken = spots.map(function (spot) { return [spot[0] - 9 * k, spot[1] - 9 * k, spot[0] + 9 * k, spot[1] + 9 * k]; });
       function free(box) { return box[0] > now[0] + 4 * k && box[2] < now[0] + now[2] - 4 * k && box[1] > now[1] + 4 * k && box[3] < now[1] + now[3] - 4 * k && taken.every(function (other) { return box[2] < other[0] || box[0] > other[2] || box[3] < other[1] || box[1] > other[3]; }); }
       function put(text, kind, spots, room) {
         var el = make('text', { 'class': kind, 'font-size': size, 'stroke-width': 3.4 * k }, names);
@@ -210,11 +212,14 @@
         names.removeChild(el);
       }
       var half = home[2] / 2, gap = Math.max(GAP * k + 4 * k, 0), framed = frame.style.display !== 'none';
-      var side = framed ? half + 6 * k : gap, mid = framed ? [home[0] + half, home[1] + home[3] / 2] : spot, tall = framed ? home[3] / 2 + 12 * k : 20 * k;
-      put(place.name + (place.district && !/district$/.test(place.name) ? ' district' : ''), 'is-place', [[mid[0] + side, spot[1], 1], [mid[0] - side, spot[1], -1], [mid[0], mid[1] + tall], [mid[0], mid[1] - tall], [spot[0] + gap, spot[1], 1], [spot[0], spot[1] + 20 * k]]);
-      doc.states.slice().sort(function (a, b) { return (b.name === place.state) - (a.name === place.state) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
+      places.forEach(function (one, index) {
+      var spot = spots[index], side = framed ? half + 6 * k : gap, mid = framed ? [home[0] + half, home[1] + home[3] / 2] : spot, tall = framed ? home[3] / 2 + 12 * k : 20 * k;
+      if (places.length > 1) { put(one.name, 'is-place', [[spot[0] + gap, spot[1], 1], [spot[0] - gap, spot[1], -1], [spot[0], spot[1] + 20 * k], [spot[0], spot[1] - 20 * k]]); return; }
+      put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', [[mid[0] + side, spot[1], 1], [mid[0] - side, spot[1], -1], [mid[0], mid[1] + tall], [mid[0], mid[1] - tall], [spot[0] + gap, spot[1], 1], [spot[0], spot[1] + 20 * k]]);
+      });
+      doc.states.slice().sort(function (a, b) { return (within.indexOf(b.name) > -1) - (within.indexOf(a.name) > -1) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
         var p = at(state.at[0], state.at[1]), a = at(state.box[0], state.box[3]), b = at(state.box[2], state.box[1]), h = (b[1] - a[1]) / 5, w = (b[0] - a[0]) / 6;
-        put(state.name, state.name === place.state ? 'is-own' : '', [[p[0], p[1]], [p[0], p[1] - h], [p[0], p[1] + h], [p[0] - w, p[1]], [p[0] + w, p[1]], [p[0], p[1] + 2 * h], [p[0], p[1] - 2 * h]], (b[0] - a[0]) * 0.92);
+        put(state.name, within.indexOf(state.name) > -1 ? 'is-own' : '', [[p[0], p[1]], [p[0], p[1] - h], [p[0], p[1] + h], [p[0] - w, p[1]], [p[0] + w, p[1]], [p[0], p[1] + 2 * h], [p[0], p[1] - 2 * h]], (b[0] - a[0]) * 0.92);
       });
     }
     function mark(step) {

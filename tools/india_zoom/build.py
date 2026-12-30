@@ -16,6 +16,7 @@ import urllib.request
 import zipfile
 from collections import defaultdict
 from collections.abc import Iterator
+from itertools import pairwise
 from pathlib import Path
 
 from shapely import box, coverage_simplify, make_valid
@@ -142,7 +143,7 @@ def far_land() -> BaseGeometry:
         offset = 44 + 4 * parts
         points = list(struct.iter_unpack("<dd", record[offset : offset + 16 * count]))
         land: BaseGeometry = Polygon()
-        for start, end in zip(starts, starts[1:], strict=False):
+        for start, end in pairwise(starts):
             land = land.symmetric_difference(make_valid(Polygon(points[start:end])))
         lands.append(land.intersection(WIDE))
     return unary_union(lands).difference(FRAME)
