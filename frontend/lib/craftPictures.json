@@ -901,6 +901,20 @@
     "changes": "resized",
     "focus": "50% 35%"
   },
+  "Coconut-Shell-Craft": {
+    "file": "coconut-shell-craft.jpg",
+    "width": 960,
+    "height": 848,
+    "alt": "Ladles and a small bowl made from polished coconut shell with wooden handles",
+    "note": null,
+    "author": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Coconut_shell_ladles.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Coir-Craft": {
     "file": "coir-craft.jpg",
     "width": 960,
@@ -2118,6 +2132,20 @@
     "changes": "cropped and resized",
     "focus": null
   },
+  "Manamadurai-Pottery": {
+    "file": "manamadurai-pottery.jpg",
+    "width": 956,
+    "height": 1012,
+    "alt": "A ghatam, the round clay pot played as a drum, standing on grass",
+    "note": "A ghatam, the clay drum. The source does not say that it was made at Manamadurai.",
+    "author": "Sven.petersen",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ghatam.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": null
+  },
   "Mandar": {
     "file": "mandar.jpg",
     "width": 960,
@@ -2998,6 +3026,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Porgai-Embroidery": {
+    "file": "porgai-embroidery.jpg",
+    "width": 853,
+    "height": 1280,
+    "alt": "A blouse and a long skirt with mirrors and bright embroidery, clothing of the Banjara",
+    "note": "Banjara clothing from Gujarat. The Lambadi women of Sittilingi who make porgai belong to the same wider community.",
+    "author": "Daderot",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Blouse_(kanchali)_and_skirt_(ghaghara),_Banjara_community,_Saurashtra,_Gujarat,_India,_view_1,_mid_20th_century,_cotton,_glass_mirrors_-_Textile_Museum_of_Canada_-_DSC00975.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Potloi-Making-Craft": {
     "file": "potloi-making-craft.jpg",
     "width": 960,
@@ -3782,6 +3824,20 @@
     "focus": null,
     "objectNumber": "7832(IS)"
   },
+  "Toda-Embroidery": {
+    "file": "toda-embroidery.jpg",
+    "width": 960,
+    "height": 509,
+    "alt": "Embroidered shawls in black and red bands on white cloth, worn by Toda men at Udhagamandalam in the Nilgiris",
+    "note": null,
+    "author": "Rangan Datta Wiki",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Toda_Men_near_Toda_Hut_in_Ooty_2.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "cropped and resized",
+    "focus": null
+  },
   "Tortoise-Shell-Carving": {
     "file": "tortoise-shell-carving.jpg",
     "width": 960,
@@ -3892,6 +3948,20 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:A_image_of_Veena.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Villianur-Terracotta-Works": {
+    "file": "villianur-terracotta-works.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Large terracotta horses stand in a row in the grass beside a pond in Tamil Nadu",
+    "note": "Terracotta horses of Tamil Nadu, not from Villianur.",
+    "author": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Horse_Terracotta_of_Tamilnadu.jpg",
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null

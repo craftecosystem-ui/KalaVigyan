@@ -60,6 +60,7 @@ const UNPROVEN = [
   "Jalesar-Dhatu-Shilp-Metal-Craft",
   "Jodhpur-Bandhej-Craft",
   "Lahauli-Knitted-Socks-Gloves",
+  "Manamadurai-Pottery",
   "Mandar",
   "Miraj-Sitar",
   "Mudha-Making",
@@ -67,12 +68,14 @@ const UNPROVEN = [
   "Narsapur-Crochet-Lace-Products",
   "Nettle-Fibre",
   "Pilibhit-Bansuri",
+  "Porgai-Embroidery",
   "Rajouri-Chikri-Wood-Craft",
   "Sambhal-Horn-Craft",
   "Sanjhi-Art",
   "Sea-Shell-Craft",
   "Split-Ply-Braiding",
   "Temple-Jewellery-Of-Nagercoil",
+  "Villianur-Terracotta-Works",
   "Yakshagana-Puppetry"
 ];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
