@@ -1,10 +1,13 @@
 export function servedItems(given) {
-  const { html, corrections = [], side = "was" } = typeof given === "string" ? { html: given } : given;
+  const { html, corrections = [], shapes = [], side = "was" } = typeof given === "string" ? { html: given } : given;
   const page = new DOMParser().parseFromString(html, "text/html");
   const root = page.querySelector("main");
   if (!root) throw new Error("no main");
   const names = window.kvNamesOf(page);
   const [quotes, tallies] = [names.quotes(), names.tallies()];
+  const shaped = window.kvShapedIn ? window.kvShapedIn(root, shapes) : [];
+  const redrawn = new Set(shaped.filter((el, at) => el && shapes[at].redrawn));
+  const moved = new Map(shaped.flatMap((el, at) => (el && shapes[at].moved ? [[el, []]] : [])));
   names.rewritten(root);
   const corrected = corrections.length ? window.kvCorrectedIn(root, corrections, side) : [];
   const flat = (text) => text.replace(/\s+/g, " ").trim();
@@ -24,9 +27,22 @@ export function servedItems(given) {
     copy.normalize();
     return flat(copy.outerHTML);
   };
-  const items = [];
+  let items = [];
   const figures = [];
+  const apart = (node, keep) => {
+    const before = items;
+    items = [];
+    visited(node);
+    const own = items;
+    items = before;
+    keep(own);
+  };
   const visit = (node) => {
+    if (moved.has(node)) apart(node, (own) => moved.get(node).push(...own));
+    else visited(node);
+  };
+  const isRedrawn = (node) => [...redrawn].some((figure) => figure.contains(node));
+  const visited = (node) => {
     if (node.nodeType === 3) {
       const text = flat(node.data);
       if (text) items.push(`text | ${text}`);
@@ -38,11 +54,16 @@ export function servedItems(given) {
       items.push(`script | ${node.getAttribute("src") ?? hash(node.textContent)}`);
       return;
     }
-    if (name === "figure" || node.hasAttribute("data-component")) figures.push({ id: node.id || node.getAttribute("data-component") || "", name: flat((node.querySelector(".chart-title, h2, h3, h4, figcaption") ?? node).textContent).slice(0, 70), mark: hash(markup(node)) });
+    if (name === "figure" || node.hasAttribute("data-component")) figures.push({ id: node.id || node.getAttribute("data-component") || "", name: flat((node.querySelector(".chart-title, h2, h3, h4, figcaption") ?? node).textContent).slice(0, 70), mark: isRedrawn(node) ? "redrawn" : hash(markup(node)) });
     if (name === "img" || name === "source" || name === "video" || name === "audio" || name === "iframe") items.push(`${name} | ${node.getAttribute("src") ?? ""} ${node.getAttribute("srcset") ?? ""} | ${node.getAttribute("alt") ?? node.getAttribute("title") ?? ""}`);
     if (name === "a") items.push(`link | ${node.getAttribute("href") ?? ""}`);
     if (node.matches("button, input, select, textarea, summary, [role=button], [role=tab], [role=slider]")) items.push(`control | ${name} ${node.getAttribute("type") ?? ""} ${node.id} | ${node.getAttribute("aria-label") ?? flat(node.textContent)}`);
     if (node.hasAttribute("data-src") || node.hasAttribute("data-facts")) items.push(`facts | ${node.getAttribute("data-src") ?? node.getAttribute("data-facts")}`);
+    if (name === "svg" && isRedrawn(node)) {
+      const words = [...node.querySelectorAll("text")].filter((text) => !text.parentElement.closest("text")).flatMap((text) => flat([...text.childNodes].map((part) => part.textContent).join(" ")).split(" "));
+      items.push(...words.filter(Boolean).sort().map((word) => `drawn word | ${word}`));
+      return;
+    }
     if (name === "svg") {
       items.push(`drawing | ${node.getAttribute("aria-label") ?? node.getAttribute("class") ?? ""} | ${hash(markup(node))}`);
       for (const text of node.querySelectorAll("text, title, desc")) if (flat(text.textContent)) items.push(`text | ${flat(text.textContent)}`);
@@ -52,11 +73,13 @@ export function servedItems(given) {
   };
   root.normalize();
   visit(root);
-  return { items, figures, quotes, tallies, corrected };
+  items.push(...[...moved.values()].flat());
+  return { items, figures, quotes, tallies, corrected, shaped: shaped.map(Boolean) };
 }
 
-export function installEyes({ known: before, corrections = [], side = "was" } = {}) {
+export function installEyes({ known: before, corrections = [], shapes = [], side = "was" } = {}) {
   const root = document.querySelector("main");
+  (window.kvShapedIn ? window.kvShapedIn(root, shapes) : []).forEach((el, at) => el?.setAttribute(shapes[at].redrawn ? "data-kv-redrawn" : "data-kv-moved", ""));
   const known = before && new Set(before.ids);
   const knownSources = before && new Set(before.sources);
   const knownCredits = before && new Set(before.credits);
@@ -66,7 +89,7 @@ export function installEyes({ known: before, corrections = [], side = "was" } = 
     return Boolean(knownSources && row && !knownSources.has(names.sourceOf(row.getAttribute("data-g"))));
   };
   const flat = (text) => text.replace(/\s+/g, " ").trim();
-  const added = (el) => Boolean(el.closest("[data-drawing], [data-kvm-part]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
+  const added = (el) => Boolean(el.closest("[data-drawing]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
   const newCredit = (el) => {
     const line = el.closest("#kv-credit-list > *");
     return Boolean(knownCredits && line && !knownCredits.has(flat(line.textContent)));
@@ -75,13 +98,18 @@ export function installEyes({ known: before, corrections = [], side = "was" } = 
     const box = el.getBoundingClientRect();
     return box.width > 0 && box.height > 0 && el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
   };
-  const all = (selector) => [...root.querySelectorAll(selector)].filter((el) => !added(el));
+  const all = (selector) => {
+    const found = [...root.querySelectorAll(selector)].filter((el) => !added(el) && !el.closest("[data-kv-redrawn] svg:not([role=button], [role=slider])"));
+    return [...found.filter((el) => !el.closest("[data-kv-moved]")), ...found.filter((el) => el.closest("[data-kv-moved]"))];
+  };
   const words = (el) => {
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
-    for (const part of copy.querySelectorAll("[data-drawing], [data-kvm-part], script, style")) part.remove();
+    for (const part of copy.querySelectorAll("[data-drawing], script, style")) part.remove();
     for (const row of copy.querySelectorAll(".kv-src-li")) if (newSource(row)) row.remove();
     for (const line of [...copy.querySelectorAll("#kv-credit-list > *")]) if (newCredit(line)) line.remove();
+    for (const svg of copy.querySelectorAll("[data-kv-redrawn] svg")) svg.remove();
+    if (!el.closest("[data-kv-moved]")) for (const block of copy.querySelectorAll("[data-kv-moved]")) block.remove();
     for (const svg of copy.querySelectorAll("svg")) svg.replaceWith([...svg.querySelectorAll("text")].map((part) => flat(part.textContent)).sort().join(" "));
     if (known) for (const figure of copy.querySelectorAll("figure[id]")) if (!known.has(figure.id)) figure.remove();
     names.rewritten(copy);

@@ -133,7 +133,7 @@
     }
     var under = make('g', { 'class': 'kvm-land', 'aria-hidden': 'true' }), over = make('g', { 'class': 'kvm-over', 'aria-hidden': 'true' });
     var holder = own || o.before || svg.querySelector(':scope > :not(title):not(desc):not(defs):not(style)');
-    [under, over].forEach(function (el) { el.setAttribute('data-kvm-part', ''); });
+    [under, over].forEach(function (el) { el.setAttribute('data-drawing', 'map'); });
     svg.insertBefore(under, holder && holder.parentNode === svg ? holder : null);
     svg.appendChild(over);
     over.style.pointerEvents = 'none';
@@ -262,7 +262,7 @@
 
     var starts = steps.reduce(function (found, step, index) { return step.start ? index : found; }, -1);
     var bar = document.createElement('div'), set = document.createElement('div'), sizes = document.createElement('div'), hear = document.createElement('p'), said = document.createElement('p');
-    [bar, hear, said].forEach(function (el) { el.setAttribute('data-kvm-part', ''); });
+    [bar, hear, said].forEach(function (el) { el.setAttribute('data-drawing', 'map'); });
     bar.className = 'kvm-bar'; set.className = sizes.className = 'kvm-set'; hear.className = 'kvm-hear'; said.className = 'kvm-said';
     set.setAttribute('role', 'group'); set.setAttribute('aria-label', 'From India to the place');
     sizes.setAttribute('role', 'group'); sizes.setAttribute('aria-label', 'Nearer or farther');
