@@ -21,8 +21,8 @@ BP.figure('fig-rock-of-years', function (fig, kit) {
   }
   var stage = fig.querySelector('.stage');
   var said = {
-    "all": "The whole face: two worked ends, raw rock between them, one painted line.",
-    "dated": "Only what is dated: the 7th and 8th centuries at one end, 1957 and 1984 at the other.",
+    "all": "The whole face: two centuries cut black, raw rock, two single lines, and one line painted over all of it.",
+    "dated": "Only what is dated: the 7th and 8th centuries, and the single years 1957 and 1984.",
     "said": "Only what is claimed: one unbroken line, painted from end to end.",
     "raw": "Only the raw rock: more than 1,100 years with no carving trade shown by any source on this page."
   };
@@ -30,4 +30,5 @@ BP.figure('fig-rock-of-years', function (fig, kit) {
     stage.setAttribute('data-v', value);
     kit.say(said[value]);
   });
+  fig.querySelector('.kv-pick').hidden = false;
 });

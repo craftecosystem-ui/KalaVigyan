@@ -26,6 +26,7 @@ BP.figure('fig-great-eye', function (fig, kit) {
       const yu = cy - 128 * arch + (u > 0 ? -14 * u : 26 * -u) + (u > 1 ? -tail : 0), yl = cy + 92 * (a < 1 ? 1 - a * a : 0) + (u > 0 ? -14 * u : 26 * -u) + (u > 1 ? -tail : 0);
       const inside = y > yu && y < yl, mid = (yu + yl) / 2, hh = Math.max(1, (yl - yu) / 2), v = (y - mid) / hh;
       let t = -34 * Math.exp(-(((x - cx) / 520) ** 2 + ((y - cy + 20) / 210) ** 2) * 1.4) - 16 * S(120, 560, x - cx);
+      const ground = t;
       const f = u < 0 ? S(1.0, 0.9, a) : S(1.6, 1.0, a), ts = u < 0 ? Math.max(0.08, Math.pow(arch, 0.7)) : 1;
       if (inside && a < 1) { t += 6 + 40 * Math.sqrt(Math.max(0, 1 - v * v)) * (0.35 + 0.65 * arch); const d = Math.hypot(x - cx + 8, y - cy + 34); t -= 5.5 * G(d - 92, 5) + 4 * G(d - 60, 4) + 24 * S(30, 20, d); }
       const du = (yu - y) / ts, dl = (y - yl) / ts;
@@ -37,7 +38,7 @@ BP.figure('fig-great-eye', function (fig, kit) {
       const ph = (y + x * 0.2 + 16 * n1[k] + 7 * n2[k]) / 1.75;
       s.L[k] = 1.5 * Math.sin(ph) * (0.55 + 0.75 * Math.abs(n7[k])) + 0.8 * n5[k] + 0.35 * n6[k] + 1.0 * n4[k];
       const pit = Math.min(0, n4[k] * 0.6 + n5[k] * 0.6 + 0.35) * 9;
-      s.G[k] = 66 + 34 * n1[k] + 20 * n2[k] + 7 * n3[k] + pit + 0.9 * n5[k] + 0.5 * n6[k];
+      s.G[k] = ground + 80 + 34 * n1[k] + 20 * n2[k] + 7 * n3[k] + pit + 0.9 * n5[k] + 0.5 * n6[k];
       s.D = s.D || F(); s.D[k] = 0.10 * n6[k] + 0.07 * n5[k] + 0.09 * n3[k];
       const e = 20 * n3[k] + 9 * n4[k] + 34 * n2[k];
       const pol = S(6, -6, x - 965 - 0.16 * (y - 450) + e * 0.55), cut = S(6, -6, x - 1215 + 0.18 * (y - 450) + e), ledge = Math.min(1, S(0, 26, y - 44 + e * 0.6) * S(0, 26, 868 - y + e * 0.6));
@@ -47,7 +48,7 @@ BP.figure('fig-great-eye', function (fig, kit) {
     for (let k = 0; k < N; k++) { if (k % 200000 === 0) yield; settle(s, k); }
     return s;
   }
-  function settle(s, k) { const form = s.T[k] + s.L[k] * (1 - s.P[k]) - 2.6 * s.V[k], raw = Math.max(form, s.T[k] + s.G[k]); s.h[k] = s.K[k] >= 1 ? form : raw + (form - raw) * s.K[k]; }
+  function settle(s, k) { const form = s.T[k] + s.L[k] * (1 - s.P[k]) - 2.6 * s.V[k], raw = Math.max(form, s.G[k]); s.h[k] = s.K[k] >= 1 ? form : raw + (form - raw) * s.K[k]; }
   function paint(s, img, x0, y0, x1, y1) {
     const { W, H, h, K, P, V, D } = s, d = img.data; x0 = Math.max(0, x0 | 0); y0 = Math.max(0, y0 | 0); x1 = Math.min(W, Math.ceil(x1)); y1 = Math.min(H, Math.ceil(y1));
     const lx = -0.56, ly = -0.60, lz = 0.572, sl = lz / 0.8207, ux = lx / 0.8207, uy = ly / 0.8207, st = [2, 4, 7, 11, 16, 23, 32, 44, 60, 80, 104];
