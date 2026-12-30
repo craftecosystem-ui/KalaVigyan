@@ -107,12 +107,18 @@ test("choosing a craft place on the map opens the ground measured there", () => 
   for (const text of ["The ground here", "Kachchh district", "300–600 m", "ETOPO1, sha256 abcdef012345", "Natural Earth 1:10m rivers, 5.0.0"]) expect(html).toContain(text);
 });
 
-test("the map of Ajrakh's stored page stays beside its text from 1024 px, and lies still below that", async ({ page }) => {
-  const stored = readFileSync(join(__dirname, "..", "..", "backend", "app", "data", "monographs", "Kutch-Ajrakh", "fragments", "kutch-ajrakh__geography__why-here.html"), "utf8");
-  const sheet = readFileSync(join(__dirname, "..", "components", "map", "place-context", "placeContext.css"), "utf8");
-  await page.setContent(`<style>${sheet}</style>${stored}`);
-  for (const [width, position] of [[1023, "static"], [1024, "sticky"], [1440, "sticky"]] as const) {
+test("the map of Ajrakh's stored page stays beside its text from 1024 px, and a very wide window sets the places in two columns", async ({ page }) => {
+  const root = join(__dirname, "..");
+  const stored = readFileSync(join(root, "..", "backend", "app", "data", "monographs", "Kutch-Ajrakh", "fragments", "kutch-ajrakh__geography__why-here.html"), "utf8");
+  const sheets = [join(root, "components", "map", "place-context", "placeContext.css"), join(root, "app", "wide.css")].map((sheet) => readFileSync(sheet, "utf8"));
+  await page.setContent(`<style>.grid{display:grid}${sheets.join("\n")}</style><div class="kv-wide">${stored}</div>`);
+  const entries = await page.locator(".kv-ground-places > *").count();
+  expect(entries).toBeGreaterThan(0);
+  const seen: [number, string, number][] = [[1023, "static", 1], [1024, "sticky", 1], [1440, "sticky", 1], [2560, "sticky", Math.min(entries, 2)]];
+  for (const [width, position, columns] of seen) {
     await page.setViewportSize({ width, height: 900 });
-    await expect(page.locator('[data-testid="why-here"] > div').first().locator(":scope > div").first()).toHaveCSS("position", position);
+    await expect(page.locator(".kv-ground-body > :first-child")).toHaveCSS("position", position);
+    const tracks = await page.locator(".kv-ground-places").evaluate((places) => getComputedStyle(places).gridTemplateColumns.split(" ").length);
+    expect(tracks, `${width}`).toBe(columns);
   }
 });
