@@ -683,7 +683,7 @@ function credited(page) {
   for (const file of existsSync(IMAGES) ? readdirSync(IMAGES) : []) {
     if (file !== "credits.json" && !byFile.has(file)) fail(`img/${file} has no entry in img/credits.json: record its author, licence and source`);
   }
-  const line = (entry) => `Photo: <a href="${escaped(entry.source)}" rel="noopener" target="_blank">${escaped(entry.author)}</a>, ${entry.licenceUrl ? `<a href="${escaped(entry.licenceUrl)}" rel="noopener" target="_blank">${escaped(entry.licence)}</a>` : escaped(entry.licence)}${entry.via ? `, via ${escaped(entry.via)}` : ""}${entry.changes ? `, ${escaped(entry.changes)}` : ""}`;
+  const line = (entry) => `${entry.drawn ? "Drawing" : "Photo"}: <a href="${escaped(entry.source)}" rel="noopener" target="_blank">${escaped(entry.author)}</a>, ${entry.licenceUrl ? `<a href="${escaped(entry.licenceUrl)}" rel="noopener" target="_blank">${escaped(entry.licence)}</a>` : escaped(entry.licence)}${entry.via ? `, via ${escaped(entry.via)}` : ""}${entry.changes ? `, ${escaped(entry.changes)}` : ""}`;
   const shown = [];
   for (const match of page.matchAll(/<img\b[^>]*>/g)) {
     const src = attribute(match[0], "src") ?? "";

@@ -64,6 +64,15 @@
 #hill .wh-rule { font: 500 var(--text-h3)/1.35 var(--font-headline); }
 #hill .wh-more h4 { margin-bottom: 4px; font: 600 var(--text-label)/1.3 var(--font-ui); }
 #hill .wh-more p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+#fig-stopped-stone { --stage-ground: var(--dye-mss-ink); }
+#fig-stopped-stone .fig-stage { position: relative; }
+#fig-stopped-stone .ss-say { margin: 0; padding: var(--space-5) var(--fig-side); font: 400 var(--text-body)/1.45 var(--font-reading); color: var(--dye-mss-card); }
+#fig-stopped-stone .ss-say .kcite { color: inherit; }
+@media (min-width: 1024px) {
+  #fig-stopped-stone .ss-say { position: absolute; top: 38.5%; left: calc(50% + min(100%, 2560px) * 0.158); display: flex; align-items: center; box-sizing: border-box; width: calc(min(100%, 2560px) * 0.325); height: 28%; padding: 0; }
+  #fig-stopped-stone .ss-say > .s { min-width: 0; }
+}
+@media (min-width: 1536px) { #fig-stopped-stone .ss-say { font-size: clamp(1.25rem, 1.7vw, 2.5rem); } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -79,6 +88,18 @@
 <div class="main prose"><p><span class="s" data-src="d5393009">The GI journal sorts what the Pallavas built here into three: caves, rathas cut from the rock, and temples raised from blocks.</span> <span class="s" data-src="3d92bce2">Impart finds the early reliefs rougher and stiffer than the caves of the west and the Deccan, partly because the granite is hard, and partly because the region had no craftsmen used to cutting rock.</span> This is the hill’s own rock, not the black stone the town buys today: <a class="inline" href="#rocks">the chapter on the rocks</a>.</p></div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
+<div class="spread"><figure class="kv-fig full" id="fig-stopped-stone" data-facts="1f4d2ea2" aria-labelledby="fig-stopped-stone-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-stopped-stone-t">Worked from the top down, and stopped</h3>
+</figcaption>
+<div class="fig-stage"><div class="fig-art" style="--art-w: 1440; --art-h: 900; --art-phone-w: 1170; --art-phone-h: 1220"><picture><source media="(max-width: 767px)" srcset="/monographs/mahabalipuram-stone-sculpture/img/drawn-stopped-stone-upright-1170.webp"><img src="/monographs/mahabalipuram-stone-sculpture/img/drawn-stopped-stone-1440.webp" srcset="/monographs/mahabalipuram-stone-sculpture/img/drawn-stopped-stone-1440.webp 1440w, /monographs/mahabalipuram-stone-sculpture/img/drawn-stopped-stone-2400.webp 2400w" sizes="100vw" width="1440" height="900" alt="The word Mahabalipuram cut into one block of stone in three rows. Maha, at the top, is finished and polished black. Bali, below it, is blocked out in squares. Puram, at the foot, is only a red outline on raw brown rock." loading="lazy" decoding="async"></picture></div>
+<p class="ss-say"><span class="s" data-src="1f4d2ea2">Not one of the antiquities here is quite finished, an old survey says: some only blocked out, others half carved, all dropped as suddenly as they were begun.</span></p></div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn, not photographed. The town’s name is worked in the order the carvers worked a ratha, the top first: see <a class="kv-figref inline" href="#fig-ratha-from-boulder" data-fig-ref></a>. The black polish at the top is the drawing’s own; no source here says the hill was polished.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-grid-on-rock" data-script="/monographs/mahabalipuram-stone-sculpture/figures/fig-grid-on-rock.js" data-facts="457095bb 66d8825c 09c40d12 96aef93b" aria-labelledby="fig-grid-on-rock-t">
 <figcaption>
@@ -117,7 +138,7 @@
 <div class="fig-notes"><div><h4>Top first, for a reason</h4><p><span class="s" data-src="b9ee2d98">The carvers finished the details at the top before they worked lower, mainly to keep finished work safe from accident.</span> <span class="s" data-src="8766d457">Small square holes at regular intervals along the terraces marked the upright lines and held the scaffolding.</span></p></div>
 <div><h4>Boulders, or one ridge?</h4><p><span class="s" data-src="ee4a4830">UNESCO has each of the five hewn out of a huge boulder.</span> <span class="s" data-src="e9e779b2">Impart has all five, with a lion, an elephant and a bull, cut from one outcrop.</span> <span class="s" data-src="da0b042a">An older book says it cannot now be known, though its writer thought of a single ridge about 40 feet high.</span></p></div>
 <div><h4>The names came later</h4><p><span class="s" data-src="582eb198">There are nine such monoliths; the Five Rathas are called after the five Pandava brothers, for which the Archaeological Survey finds no historical basis.</span> <span class="s" data-src="46ad9ef8">They were cut under Narasimhavarman I, the earliest of their kind in India.</span></p></div>
-<div><h4>Nothing quite finished</h4><p><span class="s" data-src="1f4d2ea2">Not one of the antiquities here is quite finished, an old survey says: some only blocked out, others half carved, all dropped as suddenly as they were begun.</span> <span class="s" data-src="96db1778">In one place chisel marks stand on both sides of a four-inch rent, so the rock split after the work began.</span></p></div></div>
+<div><h4>A rent in the rock</h4><p><span class="s" data-src="96db1778">In one place chisel marks stand on both sides of a four-inch rent, so the rock split after the work began.</span></p></div></div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
