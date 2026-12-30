@@ -22,6 +22,19 @@
     o.observe(el);
   };
 
+  var chart = null;
+  KV.chart = function () {
+    chart = chart || new Promise(function (done, failed) {
+      var script = document.createElement('script');
+      script.src = '/monographs/kit/map.js';
+      script.async = true;
+      script.onload = function () { done(window.KVMap); };
+      script.onerror = function () { chart = null; failed(new Error('the map script did not load')); };
+      document.head.appendChild(script);
+    });
+    return chart;
+  };
+
   KV.seen = function (el, fn) {
     if (!el) return;
     if (!('IntersectionObserver' in window)) { fn(true); return; }
@@ -3341,6 +3354,10 @@ KV.boot('rm', function (document) {
       b.textContent = show ? b.getAttribute('data-hide') : b.getAttribute('data-show');
       placeOpen();
     });
+  });
+
+  $$('[data-kv-map]').forEach(function (el) {
+    KV.near(el, function () { KV.chart().then(function (map) { map.all(); }).catch(function (error) { console.error('KalaVigyan map', error); }); }, 1200);
   });
 
   var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
