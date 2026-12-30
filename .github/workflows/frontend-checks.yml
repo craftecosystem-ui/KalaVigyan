@@ -46,9 +46,9 @@ env:
 
 jobs:
   static:
-    name: Typecheck, lint and unit specs
+    name: Typecheck and lint
     runs-on: ubuntu-26.04
-    timeout-minutes: 25
+    timeout-minutes: 15
     defaults:
       run:
         working-directory: frontend
@@ -85,20 +85,75 @@ jobs:
       - name: Lint
         run: npx eslint . --max-warnings=0
 
+  unit-parts:
+    name: Unit specs (${{ matrix.part }})
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: all but the slow files
+            choose: --grep-invert=monograph-(answers|width)-unit
+          - part: page answers, 1 of 2
+            choose: --grep=monograph-answers-unit --shard=1/2
+          - part: page answers, 2 of 2
+            choose: --grep=monograph-answers-unit --shard=2/2
+          - part: page widths, 1 of 3
+            choose: --grep=monograph-width-unit --shard=1/3
+          - part: page widths, 2 of 3
+            choose: --grep=monograph-width-unit --shard=2/3
+          - part: page widths, 3 of 3
+            choose: --grep=monograph-width-unit --shard=3/3
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: frontend/package.json
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install npm 12
+        run: npm install --global npm@12 && npm --version
+
+      - name: Install
+        run: npm ci
+
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
       - name: Unit specs
-        run: npm run test:unit
+        env:
+          CHOOSE: ${{ matrix.choose }}
+        run: npm run test:unit -- $CHOOSE
 
       - name: Keep the places map stills
-        if: always()
+        if: ${{ always() && matrix.part == 'all but the slow files' }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: places-map-stills
           path: frontend/test-results/**/places-map-*.png
           if-no-files-found: ignore
           retention-days: 7
+
+  static-and-units:
+    name: Typecheck, lint and unit specs
+    needs: [static, unit-parts]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - name: Every part passed
+        env:
+          STATIC: ${{ needs.static.result }}
+          UNITS: ${{ needs.unit-parts.result }}
+        run: test "$STATIC" = "success" && test "$UNITS" = "success"
 
   build:
     name: Production build
