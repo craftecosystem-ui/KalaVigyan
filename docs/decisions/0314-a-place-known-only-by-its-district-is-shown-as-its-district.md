@@ -50,6 +50,40 @@ villages shared one point and seven to nine equal values, so the figure looked m
 8. **The water is called large.** Natural Earth 1:10m holds the larger rivers and lakes only, so the label
    is "Nearest large river" and the source line says what is left out. The values are unchanged.
 
+## What stands once instead of several times
+
+Printed under each village, the values claimed a measurement at the village that nobody made: all were
+measured at the middle of the district. Each value is kept once, under its district, with every name, role
+and source beside it. The values are elevation, river, lake, deposits, soil, tree cover, cropland and, where
+the craft has it, rainfall. Counted from the live data on 31 December 2026:
+
+| Page | District | Before | Now | Places |
+| --- | --- | --- | --- | --- |
+| Aranmula-Kannadi | Pathanamthitta | 3 times | once | Aranmula, Malakkara, Mallapuzhacherry |
+| Bagh-Prints-Of-Madhya-Pradesh | Dhar | 4 times | once | Bagh, Dhar, Kukshi, Manawar |
+| Bagru-Hand-Block-Print | Jaipur | 4 times | once | Bagru, Jahota, Jairampura, Kaladera |
+| Bareilly-Cane-Bamboo-Craft | Bareilly | 2 times | once | Bareilly, Fatehganj (Purvi or Pashchimi not stated) |
+| Bastar-Dhokra | Kondagaon | 5 times | once | Barkai, Bhelwapadarpara, Dahikonga, Karanpur, Kondagaon |
+| Channapatna-Toys-Dolls | Ramanagara | 2 times | once | Channapatna, Neelasandra |
+| Dabu-Hand-Block-Printing | Jaipur | 2 times | once | Bagru, Kaladera |
+| Firozabad-Glass | Firozabad | 10 times | once | Agra Road, Ashafabagh, Coal siding, Dholpura, Firozabad, Jasrana, Makkanpur, Raja ka Taal, Station Road, Urmara |
+| Ghurni-Clay-Doll-Craft | Nadia | 8 times | once | Bhatjangla, Ghurni, Halder Para, Kalipur, Krishnanagar, Pal Para, Rathtala, Sandhya Para |
+| Krishnanagar-Terracotta | Nadia | 8 times | once | Bhatjangla, Ghurni, Halder Para, Kalipur, Krishnanagar, Pal Para, Rathtala, Sandhya Para |
+| Kutch-Ajrakh | Kachchh | 3 times | once | Ajrakhpur, Dhamadka, Khavda |
+| Machilipatnam-Kalamkari | Krishna | 6 times | once | Kappaladoddi, Machilipatnam, Machilipatnam (Masulipatnam), Mallavolu, Pedana, Polavaram |
+| Madhubani-Paintings | Madhubani | 6 times | once | Jitwarpur, Madhubani, Rahika, Ranti, Rasidpur, Simri |
+| Mud-Mirror-Work-Lippon-Painting | Kachchh | 5 times | once | Bhirandiara (Ramdevnagar), Bhujodi, Gandhi Nu Gam, Hodko, Kachchh |
+| Mysuru-Stone-Carving | Mysuru | 2 times | once | Mysuru, Somanathapura |
+| Orissa-Pattachitra | Puri | 3 times | once | Dhandasahi, Puri, Raghurajpur |
+| Tikuli-Painting | Patna | 4 times | once | Danapur, Digha, Gai Ghat, Patna |
+| Uttarakhand-Ringal-Craft | Rudraprayag | 5 times | once | Akhodi, Bhanaj, Machkandi, Mansoona, Rudraprayag |
+| Uttarakhand-Ringal-Craft | Bageshwar | 3 times | once | Bageshwar, Shama, Supi |
+| Uttarakhand-Ringal-Craft | Pithoragarh | 7 times | once | Balakuncha, Bhainskot, Guptari, Jaiti, Kothera, Namik, Pithoragarh |
+| Uttarakhand-Ringal-Craft | Chamoli | 5 times | once | Bedu Mathal, Chamoli, Khal, Kiruli, Pipalkoti |
+| Uttarakhand-Ringal-Craft | Uttarkashi | 3 times | once | Bharangaon, Gajoli, Uttarkashi |
+
+Meghalaya-Stone-Carving has three places in three districts, so nothing is joined there.
+
 ## Consequences
 
 - Kutch Ajrakh's approved page holds a captured copy of the figure. It has to be captured again whenever
