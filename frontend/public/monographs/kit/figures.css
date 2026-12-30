@@ -15,13 +15,12 @@
 }
 
 .kv-fig.full > :not(.fig-stage, style, script) {
-  box-sizing: border-box;
-  margin-inline: 0;
-  padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2);
+  margin-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2);
+  padding-inline: 0;
 }
 
 .kv-fig.full .fig-no {
-  margin: 0 0 6px;
+  margin-block: 0 6px;
   font: 600 var(--text-caption) / 1.2 var(--font-ui);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -30,7 +29,7 @@
 }
 
 .kv-fig.full .chart-title {
-  margin: 0;
+  margin-block: 0;
   max-width: none;
   font: 500 var(--text-h3) / 1.25 var(--font-reading);
   letter-spacing: -0.005em;
@@ -43,7 +42,7 @@
 }
 
 .kv-fig.full .chart-dek {
-  margin: 6px 0 0;
+  margin-block: 6px 0;
   font: 400 var(--text-body-sm) / var(--lh-body-sm) var(--font-reading);
   color: var(--ink-2);
 }
@@ -232,7 +231,7 @@
   }
 
   .kv-fig.full > :not(.fig-stage, style, script) {
-    padding-inline: 0;
+    margin-inline: 0;
   }
 
   .fig-stage.bleed {

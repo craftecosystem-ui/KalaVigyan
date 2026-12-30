@@ -54,7 +54,7 @@ jobs:
           API_ORIGIN: ${{ vars.API_BASE_URL }}
           NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
           NEXT_TELEMETRY_DISABLED: "1"
-        run: npm run build > build.log 2>&1 || { tail -60 build.log; exit 1; }
+        run: npm run build > build.log 2>&1 || { sleep 60; npm run build > build.log 2>&1; } || { tail -60 build.log; exit 1; }
 
       - name: Take the pictures
         working-directory: frontend
