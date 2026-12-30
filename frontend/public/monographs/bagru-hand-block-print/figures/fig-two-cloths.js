@@ -11,9 +11,19 @@ BP.figure('fig-two-cloths', function (fig, kit) {
     kit.say(at < 5 ? 'All of it washed and dry.' : at > 95 ? 'All of it as it leaves the table.' : 'Left of the line, on the table. Right of it, washed and dry.');
   }
   range.addEventListener('input', put);
-  box.addEventListener('click', function (event) {
+  var held = false;
+  function follow(event) {
     var edge = box.getBoundingClientRect();
     range.value = Math.round((event.clientX - edge.left) / edge.width * 100);
     put();
+  }
+  box.addEventListener('pointerdown', function (event) {
+    if (event.button) return;
+    held = true;
+    box.setPointerCapture(event.pointerId);
+    follow(event);
   });
+  box.addEventListener('pointermove', function (event) { if (held) follow(event); });
+  box.addEventListener('pointerup', function () { held = false; });
+  box.addEventListener('pointercancel', function () { held = false; });
 });

@@ -152,6 +152,29 @@
 #fig-working-cloth .fig-body { container-type: inline-size; }
 @container (min-width: 1240px) { #fig-working-cloth .plate { max-width: 600px; } #fig-working-cloth .bn { grid-template-columns: min(56%, 86vh) minmax(0, 1fr); column-gap: var(--space-7); } }
 @media print { #fig-working-cloth [data-tools], #fig-working-cloth .bn-air, #fig-working-cloth .bn-said, #fig-working-cloth .bn-ghost, #fig-working-cloth .bn-bath { display: none !important; } }
+#fig-seven-bands { --stage-ground: var(--dye-cloth); }
+#fig-seven-bands .fig-art { width: 100%; aspect-ratio: auto; }
+#fig-seven-bands .cb-all { display: none; }
+#fig-seven-bands .cb { margin: 0; padding: 0; list-style: none; color: var(--dye-bgr-black); }
+#fig-seven-bands .cb-cloth { background: var(--dye-cloth); }
+#fig-seven-bands .cb-harda { background: var(--dye-harda-dry); }
+#fig-seven-bands .cb-stain { background: var(--dye-pink); }
+#fig-seven-bands .cb-blue { background: var(--dye-bgr-blue-5); color: var(--dye-cloth); }
+#fig-seven-bands .cb-cut { display: block; width: 100%; height: auto; }
+#fig-seven-bands .cb li > div { padding: var(--space-4) var(--fig-side) var(--space-5); }
+#fig-seven-bands .cb h4 { margin: 0; font: 500 var(--text-h2)/1.1 var(--font-headline); color: inherit; }
+#fig-seven-bands .cb p { margin: var(--space-2) 0 0; max-width: 60ch; font: 400 var(--text-body-sm)/1.5 var(--font-reading); color: inherit; }
+#fig-seven-bands .cb a, #fig-seven-bands .cb .kcite { color: inherit; }
+#fig-seven-bands .cb-see { white-space: nowrap; }
+@media (min-width: 1200px) {
+#fig-seven-bands .fig-art { width: min(100%, 1600px); aspect-ratio: 1440 / 2030; }
+#fig-seven-bands .cb-all { display: block; }
+#fig-seven-bands .fig-stage { background: linear-gradient(to bottom, var(--dye-cloth) 0.000% 10.345%, var(--dye-harda-dry) 10.345% 45.813%, var(--dye-pink) 45.813% 70.936%, var(--dye-vat-liquor) 70.936% 73.153%, var(--dye-bgr-blue-1) 73.153% 77.094%, var(--dye-bgr-blue-5) 77.094% 100.000%); }
+#fig-seven-bands .cb-cut { display: none; }
+#fig-seven-bands .cb li { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); width: calc(var(--w) * 1%); background: none; }
+#fig-seven-bands .cb li > div { padding: 0; }
+#fig-seven-bands .cb p { font-size: var(--text-body); }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -162,6 +185,34 @@
 <p class="t-lede"><span class="s" data-src="7ca93d96 47a437ea">Blue is kept by printing mud over it before the next dye goes on, so what a Bagru cloth looks like depends on when each thing was done.</span> <span class="s" data-src="973d790a">Almost every step is followed by a wash and a drying in the sun.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig full" id="fig-seven-bands" data-facts="0ebf94a0 0451cf5c fb8edb4e b705626e a8df033b 7a03c1af eccaa4c2 9fe651b2 8461eb35 03e5459b 07d5f632 c57da5a0 890892bd 88c0f2d5" aria-labelledby="fig-seven-bands-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-seven-bands-t">One cloth on its way through the work</h3>
+<p class="chart-dek">Read it from the top. One plant grows down through seven bands, and in each it shows only the colours the cloth has by then.</p>
+</figcaption>
+<div class="fig-stage">
+<div class="fig-art" style="--art-w:1440;--art-h:2030">
+<img class="cb-all" src="/monographs/bagru-hand-block-print/drawings/cloth-seven-bands.svg" width="1440" height="2030" alt="One cloth seen whole, in seven bands from top to bottom, with one plant of four flowers growing down through it. White cloth. Yellow with harda. On the yellow, a flower with black outlines and brown-red petals. On a pinkish ground the next flower, its petals now red. A flower under a flat crust of dark mud. Bands of yellow-green, pale blue and deep blue, the mud still on. At the foot half a flower washed clear: red petals, black lines, a cream rim with fine blue cracks, on deep blue, with pale blue leaves." loading="lazy" decoding="async">
+<ol class="cb">
+<li class="cb-cloth" style="--x:5.56;--y:2.27;--w:59.72"><div><h4>Scour</h4><p><span class="s" data-src="0ebf94a0">In the old scouring the cloth lay on open ground and was wetted again five to six times a day until it was white and bright, generally for three to six days.</span> <span class="cb-see"><a class="kv-figref inline" href="#fig-hari-sarana" data-fig-ref></a></span></p></div></li>
+<li class="cb-harda" style="--x:5.56;--y:12.32;--w:59.72"><div><h4>Harda</h4><p><span class="s" data-src="0451cf5c">Harda tints the cloth a creamish yellow,</span> <span class="s" data-src="fb8edb4e">and its acid attracts the mordant that is printed next.</span> <span class="cb-see"><a class="kv-figref inline" href="#fig-harda-flat" data-fig-ref></a></span></p></div></li>
+<li class="cb-harda" style="--x:59.72;--y:23.65;--w:32.64"><img class="cb-cut" src="/monographs/bagru-hand-block-print/drawings/cloth-band-3.svg" width="720" height="540" alt="" loading="lazy" decoding="async"><div><h4>Print</h4><p><span class="s" data-src="b705626e">The iron outline is black the instant the block lifts.</span> <span class="s" data-src="a8df033b">The other paste is alum, red earth and gum:</span> its own red is still to come. <span class="cb-see"><a class="kv-figref inline" href="#fig-iron-harda" data-fig-ref></a></span></p></div></li>
+<li class="cb-stain" style="--x:59.72;--y:46.80;--w:32.64"><img class="cb-cut" src="/monographs/bagru-hand-block-print/drawings/cloth-band-4.svg" width="720" height="236" alt="" loading="lazy" decoding="async"><div><h4>Red pot</h4><p><span class="s" data-src="7a03c1af">The paste needs three to four days at least to work into the fibre.</span> <span class="s" data-src="eccaa4c2">Then the dye bath gives red wherever alum was printed.</span> <span class="cb-see"><a class="kv-figref inline" href="#fig-copper-pot" data-fig-ref></a></span></p></div></li>
+<li class="cb-stain" style="--x:5.56;--y:61.58;--w:31.94"><img class="cb-cut" src="/monographs/bagru-hand-block-print/drawings/cloth-band-5.svg" width="720" height="274" alt="" loading="lazy" decoding="async"><div><h4>Mud</h4><p>Now mud is printed over the flower and its edge. <span class="s" data-src="9fe651b2">It is a barrier over the cloth,</span> <span class="s" data-src="8461eb35">and it dries in the sun before the vat.</span> <span class="cb-see"><a class="kv-figref inline" href="#fig-mud-cloth" data-fig-ref></a></span></p></div></li>
+<li class="cb-blue" style="--x:52.78;--y:83.25;--w:41.67"><img class="cb-cut" src="/monographs/bagru-hand-block-print/drawings/cloth-band-6.svg" width="840" height="350" alt="" loading="lazy" decoding="async"><div><h4>Vat</h4><p><span class="s" data-src="03e5459b 07d5f632">Out of the vat the air turns the cloth blue, and one dip gives a pale sky blue.</span> <span class="s" data-src="c57da5a0">Each further dip gives a deeper blue.</span> <span class="cb-see"><a class="kv-figref inline" href="#fig-vat" data-fig-ref></a></span></p></div></li>
+<li class="cb-blue" style="--x:52.78;--y:91.72;--w:41.67"><img class="cb-cut" src="/monographs/bagru-hand-block-print/drawings/cloth-band-7.svg" width="720" height="240" alt="" loading="lazy" decoding="async"><div><h4>Wash</h4><p><span class="s" data-src="890892bd">The cloth lies in tanks for three to four hours or more, until the mud is soft,</span> <span class="s" data-src="88c0f2d5">and beating on a flat stone clears it off.</span> What was grey is red and cream. <span class="cb-see"><a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a></span></p></div></li>
+</ol>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn, not a photograph. The plant is ours, and the mud has cracked where we drew it. This cloth is to be red, blue and cream, so the yellow and its alum bath are left out. To do each step yourself, go on to <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a>.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
 </div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-working-cloth" data-script="/monographs/bagru-hand-block-print/figures/fig-working-cloth.js" data-facts="0451cf5c fb8edb4e b135b1a6 5ea651be a8df033b 9fe651b2 47a437ea 7a03c1af 8461eb35 dc74090a 88c0f2d5 5cd2db8f eccaa4c2 450dddd1 fdb49bc4 b7b98fef 03e5459b 07d5f632 c57da5a0 2e92fe19 070d126d 4f5ca2b5 cf7682a8 3af57cdf c8e1df9d b705626e 284cbae1 890892bd" aria-labelledby="fig-working-cloth-t">
