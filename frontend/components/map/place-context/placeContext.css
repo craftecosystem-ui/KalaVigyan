@@ -3,7 +3,7 @@
 }
 
 @media (min-width: 1024px) {
-  .kv-ground-body > :first-child {
+  :is(.kv-ground-body, [data-testid="why-here"] > .mt-5.grid) > :first-child {
     position: sticky;
     top: 72px;
   }
