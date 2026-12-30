@@ -25,7 +25,7 @@ await mkdir(OUT, { recursive: true });
 const URL_ = `http://localhost:4100/monographs/${SLUG}/`;
 const uday = SLUG.startsWith("uday");
 const IDS = uday ? ["fig-range", "fig-mk-stages", "fig-gr-length", "fig-gr-knot"] : ["fig-upright-blow", "fig-stopped-stone", "fig-one-slice", "fig-record-in-rock"];
-const LOOKS = [360, 834, 1024, 1200, 1536, 1920].flatMap((w) => [true, false].map((large) => ({ name: `${large ? "large-" : ""}${w}`, w, h: 1000, touch: w === 360, dpr: w === 360 ? 2 : 1, large })));
+const LOOKS = [360, 834, 1024, 1199, 1200, 1536, 1920].flatMap((w) => [true, false].map((large) => ({ name: `${large ? "large-" : ""}${w}`, w, h: 1000, touch: w === 360, dpr: w === 360 ? 2 : 1, large })));
 const browser = await chromium.launch({ args: ["--disable-lcd-text"] });
 const report = [];
 const note = (...parts) => { const line = parts.join(' '); report.push(line); console.log(line); };
