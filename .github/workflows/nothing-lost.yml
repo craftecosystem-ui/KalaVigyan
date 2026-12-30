@@ -5,11 +5,12 @@ on:
     paths:
       - "frontend/public/monographs/**"
       - "frontend/app/monographs/**"
+      - "frontend/components/monograph/**"
       - "frontend/app/wide-tokens.css"
       - "tools/nothing_lost/**"
       - ".github/workflows/nothing-lost.yml"
   push:
-    branches-ignore: [main]
+    branches: [monograph-looks, "look/**", "figures/**", "try-*"]
     paths:
       - "frontend/public/monographs/**"
       - "frontend/app/monographs/**"

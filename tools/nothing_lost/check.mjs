@@ -73,10 +73,21 @@ async function opened(browser, url, width, { known, corrections = [], side = "wa
     await page.waitForTimeout(40);
   }
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  if (!still) await drawnOut(page);
   await page.clock.fastForward(6000);
   await page.evaluate(NAMES);
   await page.evaluate(installEyes, { known, corrections, side });
   return { context, page, errors };
+}
+
+async function drawnOut(page) {
+  for (let quiet = 0, tries = 0, before = -1; quiet < 5 && tries < 300; tries += 1) {
+    await page.waitForTimeout(100);
+    await page.clock.runFor(60);
+    const { waits, parts } = await page.evaluate((native) => ({ waits: (native && window.KV === undefined) || Boolean(document.querySelector("main [aria-busy=true], main .kv-sk")), parts: document.querySelectorAll("main *").length }), !local);
+    quiet = !waits && parts === before ? quiet + 1 : 0;
+    before = parts;
+  }
 }
 
 async function settled(page) {
