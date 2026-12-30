@@ -66,7 +66,7 @@ On a map drawn as one north-up SVG, one attribute is enough. Nothing in the draw
 |---|---|
 | `geo` | Two points of the drawing: longitude, latitude, x, y, then the same for the second. Take two far apart in both directions, from the numbers the map was drawn with, never by eye |
 | `projection` | `"mercator"` if the drawing is; left out for equal steps of latitude |
-| `place` | `name`, `at` (longitude, latitude), `state` as in `india.json`. `"district": true` if the place is known only by its district: it gets a ring and the word district, not a dot |
+| `place` | `name`, `at` (longitude, latitude), `state` as in `india.json`. `"district": true` if the place is known only by its district: it gets a ring and the word district, not a dot. A list if the craft has several places |
 | `homeName` | The name of the step that is the drawing as it stands |
 | `steps` | Only if India, state, drawing is not enough: `{"name","state"}`, `{"name","box":[west,south,east,north]}`, `{"name","view":[x,y,width,height]}` in the drawing's units, and once `{"name","start":true}` |
 | `fade` | Between which sizes the drawing fades out, in widths of the start: `[1.6,3]` |
