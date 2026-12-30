@@ -9,6 +9,8 @@ import { DistrictView } from "@/components/map/DistrictView";
 import { RetryLine } from "@/components/RemotePanels";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { listedSourceNumbers } from "@/lib/citations";
+import type { CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { inCraftOrder } from "@/lib/craftOrder";
 import type { DistrictCrafts } from "@/lib/districtCraftsContract";
 import { fetchDistrictCrafts } from "@/lib/learningApi";
 
@@ -17,10 +19,15 @@ export function useDistrict(lgd: number | null): Remote<DistrictCrafts> {
   return useRemote(load);
 }
 
-export function DistrictPanel({ district, onClose }: { district: Remote<DistrictCrafts>; onClose: () => void }) {
+export function districtInOrder(district: DistrictCrafts, catalogue: CraftCatalogue | null): DistrictCrafts {
+  const held = new Map((catalogue?.crafts ?? []).map((craft) => [craft.slug, craft]));
+  return { ...district, crafts: inCraftOrder(district.crafts, (entry) => entry.craft.slug, held) };
+}
+
+export function DistrictPanel({ district, catalogue, onClose }: { district: Remote<DistrictCrafts>; catalogue: CraftCatalogue | null; onClose: () => void }) {
   const reduce = useAppReducedMotion();
   const panel = useRef<HTMLDivElement | null>(null);
-  const data = district.data;
+  const data = useMemo(() => (district.data ? districtInOrder(district.data, catalogue) : null), [district.data, catalogue]);
   const numbers = useMemo(() => listedSourceNumbers(data?.sources ?? []), [data]);
 
   const reduceRef = useRef(reduce);
@@ -28,8 +35,8 @@ export function DistrictPanel({ district, onClose }: { district: Remote<District
     reduceRef.current = reduce;
   }, [reduce]);
   useEffect(() => {
-    if (data) panel.current?.scrollIntoView({ block: "nearest", behavior: reduceRef.current ? "auto" : "smooth" });
-  }, [data]);
+    if (district.data) panel.current?.scrollIntoView({ block: "nearest", behavior: reduceRef.current ? "auto" : "smooth" });
+  }, [district.data]);
 
   return (
     <div ref={panel} className="mt-6 scroll-mt-28 border-t border-ink-1 pt-4" data-testid="district-panel">

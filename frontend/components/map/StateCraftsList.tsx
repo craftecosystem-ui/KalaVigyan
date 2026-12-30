@@ -1,6 +1,7 @@
 import { SiteLink } from "@/components/ui/SiteLink";
-import { craftHref, isMonograph } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/atlasCollection";
 import { ALL_INDIA, type StateCraftList, type StateCrafts } from "@/lib/atlasIndex";
+import { isMonograph } from "@/lib/craftOrder";
 import { stateAnchor, stateListDek } from "@/lib/mapStates";
 
 export const STATE_LIST_HEADING = "Every state and its crafts";

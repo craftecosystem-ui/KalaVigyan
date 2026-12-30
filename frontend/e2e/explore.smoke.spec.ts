@@ -5,8 +5,11 @@ import { expect, test, type Browser, type BrowserContextOptions, type Locator, t
 
 import { craftWays, type CraftWay } from "../lib/craftWays";
 import { EXPLORE_DOORS, EXPLORE_PATH } from "../lib/exploreDoors";
+import { builtPageWithCard } from "../lib/server/builtPageCard";
+import { builtPageWide } from "../lib/server/builtPageWide";
 import { builtPageWithWays } from "../lib/server/builtPageWays";
 import { doorsInBuild } from "../lib/server/exploreRoutes";
+import { handmadePicture } from "../lib/server/handmadePictures";
 import { BUILT_PAGE_FILE, builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
 
 import { contextOptions, DESKTOP, SMALL_PHONE, TABLET, type Width } from "./production/matrix";
@@ -310,7 +313,8 @@ for (const name of builtMonographs()) {
     const file = await request.get(`/monographs/${name}/${BUILT_PAGE_FILE}`);
     const served = await request.get(`/crafts/${name.toUpperCase()}`);
     expect(served.status()).toBe(200);
-    expect((await served.text()) === builtPageWithWays(name, readFileSync(join(MONOGRAPHS_FOLDER, name, BUILT_PAGE_FILE), "utf8"), ways), "the page is its file and its links").toBe(true);
+    const written = builtPageWithWays(name, readFileSync(join(MONOGRAPHS_FOLDER, name, BUILT_PAGE_FILE), "utf8"), ways);
+    expect((await served.text()) === builtPageWide(name, builtPageWithCard(written, handmadePicture(MONOGRAPHS_FOLDER, name))), "the page is its file, its links, its share card and its wide layout").toBe(true);
     expect(served.headers()["content-type"].toLowerCase()).toBe(file.headers()["content-type"].toLowerCase());
     expect(served.headers()["cache-control"]).toBe("public, max-age=0, must-revalidate");
     expect(served.headers()["x-robots-tag"]).toBeUndefined();

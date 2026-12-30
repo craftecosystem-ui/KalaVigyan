@@ -33,7 +33,7 @@ function withLocalSizes(sources: PictureSources): PictureSources {
   return { ...sources, srcSet: localSrcSet(sources.src), sizes: sources.sizes ?? LOCAL_PICTURE_SIZES };
 }
 
-export function PlatePicture({ alt, sources, size, focal, priority, ratio, className, onOpen }: { alt: string; sources: PictureSources; size?: { width: number; height: number }; focal?: FocalBox; priority?: boolean; ratio?: string; className?: string; onOpen?: () => void }) {
+export function PlatePicture({ alt, sources, size, focal, position, priority, ratio, className, onOpen }: { alt: string; sources: PictureSources; size?: { width: number; height: number }; focal?: FocalBox; position?: string; priority?: boolean; ratio?: string; className?: string; onOpen?: () => void }) {
   const shown = withLocalSizes(sources);
   const image = (
     <img
@@ -48,7 +48,7 @@ export function PlatePicture({ alt, sources, size, focal, priority, ratio, class
       decoding="async"
       referrerPolicy="no-referrer"
       crossOrigin={isCommonsFile(shown.src) ? "anonymous" : undefined}
-      style={focalStyle(focal)}
+      style={position ? { objectPosition: position } : focalStyle(focal)}
     />
   );
   return (

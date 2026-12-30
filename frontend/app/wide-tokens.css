@@ -1,0 +1,40 @@
+:root:has(.kv-wide) {
+  --wide: clamp(0px, calc((100vw - 1440px) / 1120), 1px);
+  --wide-share: tan(atan2(var(--wide), 1px));
+  --content-max: calc(1280px + min(746 * var(--wide), 140px + 420 * var(--wide)));
+  --reading-col: calc(680px - 20 * var(--wide));
+  --text-figcaption: calc(clamp(0.9375rem, calc(0.9167rem + 0.09259vw * var(--text-zoom)), 1rem) + 1 * var(--wide));
+  --text-quote: calc(clamp(1rem, calc(0.9792rem + 0.09259vw * var(--text-zoom)), 1.062rem) + 1.5 * var(--wide));
+  --text-body-sm: calc(clamp(1rem, calc(0.9792rem + 0.09259vw * var(--text-zoom)), 1.062rem) + 1.5 * var(--wide));
+  --text-body: calc(clamp(1.062rem, calc(1.021rem + 0.1852vw * var(--text-zoom)), 1.188rem) + 4 * var(--wide));
+  --text-lede: calc(clamp(1.25rem, calc(1.188rem + 0.2778vw * var(--text-zoom)), 1.438rem) + 4 * var(--wide));
+}
+
+@media (min-width: 1536px) {
+  .kv-wide .spread.spread,
+  .kv-wide .kv-spread.kv-spread {
+    grid-template-columns: calc(var(--rail) + 60px) minmax(0, var(--reading-col)) minmax(0, 1fr);
+    column-gap: 40px;
+    justify-content: normal;
+  }
+
+  .kv-wide .spread.spread > .margin,
+  .kv-wide .kv-spread.kv-spread > .kv-spread-margin {
+    margin-inline-start: 60px;
+  }
+
+  .kv-wide .spread > .margin > ul,
+  .kv-wide .kv-spread-margin > ul {
+    columns: 2 240px;
+    column-gap: 32px;
+  }
+
+  .kv-wide .spread > .margin > ul > li,
+  .kv-wide .kv-spread-margin > ul > li {
+    break-inside: avoid;
+  }
+
+  .kv-wide .spread > .margin .plate {
+    max-width: 480px;
+  }
+}

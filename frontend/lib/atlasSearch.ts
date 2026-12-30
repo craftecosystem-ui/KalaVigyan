@@ -1,5 +1,6 @@
 import { apiFetch } from "@/lib/api";
 import type { CatalogueConcept, CatalogueCraft, CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { CLASS_NAMES, craftClass } from "@/lib/craftClasses";
 import type { ConceptCraft } from "@/lib/explainerLearning";
 import { TERM_KEY } from "@/lib/explainerBlockBase";
 import { parseShape } from "@/lib/shape";
@@ -60,7 +61,7 @@ export function conceptDek(rows: readonly ConceptRow[], named = 0): string {
 export function craftMeta(catalogue: CraftCatalogue, craft: CatalogueCraft): string {
   const family = catalogue.categories.find((category) => category.id === craft.categoryId);
   const state = craft.stateOfPractice[0] ?? craft.stateOfOrigin[0] ?? null;
-  return [state, family ? (family.label ?? family.name) : craft.familyLabel].filter(Boolean).join(" · ");
+  return [state, family ? (family.label ?? family.name) : craft.familyLabel, CLASS_NAMES[craftClass(craft)].one].filter(Boolean).join(" · ");
 }
 
 export function conceptTerms(concept: CatalogueConcept): string[] {

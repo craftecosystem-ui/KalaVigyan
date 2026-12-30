@@ -1,6 +1,7 @@
 import { fieldHoldings, type FieldHoldings } from "@/components/landing/fieldHoldings";
-import { hasCuratedCoverage, readerCrafts } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/atlasCollection";
 import type { CraftCatalogue } from "@/lib/craftCatalogueContract";
+import { hasCuratedCoverage } from "@/lib/craftOrder";
 import { MONOGRAPH_COVERAGE_PATH, monographCoverageShape, type FieldCoverage } from "@/lib/fieldCoverage";
 import { craftPageTag, STATIC_FETCH_TIMEOUT_MS } from "@/lib/server/readingPages";
 import { publicFetch } from "@/lib/server/serverFetch";

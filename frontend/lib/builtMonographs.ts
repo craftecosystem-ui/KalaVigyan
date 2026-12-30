@@ -14,6 +14,10 @@ export function hasBuiltMonograph(slug: string, built: string = process.env.NEXT
   return built.split(",").includes(builtMonographFolder(slug));
 }
 
+export function hasHandmadeMonograph(slug: string, handmade: string = process.env.NEXT_PUBLIC_HANDMADE_MONOGRAPHS ?? ""): boolean {
+  return handmade.split(",").includes(builtMonographFolder(slug));
+}
+
 export function opensAsDocument(href: string, built: string = process.env.NEXT_PUBLIC_BUILT_MONOGRAPHS ?? ""): boolean {
   if (!href.startsWith("/") || href.startsWith("//")) return false;
   const path = new URL(href, SITE).pathname;

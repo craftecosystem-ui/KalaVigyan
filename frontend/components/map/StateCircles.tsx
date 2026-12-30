@@ -4,9 +4,9 @@ import type { MapBox } from "@/components/map/basemap";
 import { MapText, PHONE_HIDDEN, type MapScene } from "@/components/map/MapCanvas";
 import type { MapMark, MarkCraft } from "@/components/map/markPlacement";
 import { project } from "@/components/map/projection";
-import { isMonograph } from "@/lib/atlasCollection";
 import { searchHref, type StateCraftList } from "@/lib/atlasIndex";
 import type { CatalogueCraft } from "@/lib/craftCatalogueContract";
+import { isMonograph } from "@/lib/craftOrder";
 import { circleRadius, placeLabels, type LabelAsk, type StateMark } from "@/lib/mapStates";
 
 export const LARGEST_RADIUS = 42.7;

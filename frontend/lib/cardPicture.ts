@@ -1,0 +1,75 @@
+import type { CatalogueCraft, CatalogueHero } from "@/lib/craftCatalogueContract";
+import listed from "@/lib/craftPictures.json";
+import { photoCredit } from "@/lib/editorialText";
+
+export type CardPicture = {
+  src: string;
+  width: number | null;
+  height: number | null;
+  alt: string;
+  note?: string | null;
+  credit: string;
+  pageUrl: string;
+  licenceUrl?: string | null;
+  focus: string | null;
+};
+
+export type ListedPicture = {
+  file: string;
+  width: number;
+  height: number;
+  alt: string;
+  note: string | null;
+  author: string;
+  licence: string;
+  licenceUrl: string | null;
+  pageUrl: string;
+  site: string;
+  changes: string | null;
+  focus: string | null;
+};
+
+export const LISTED_PICTURES_PATH = "/craft-pictures";
+
+const LISTED = listed as Record<string, ListedPicture>;
+const NONE = "{}";
+const COMMONS_SITE = /commons\.wikimedia\.org|wikimedia commons/i;
+
+let read: { from: string; pictures: Record<string, CardPicture> } | null = null;
+
+export function ownPagePicture(slug: string): CardPicture | null {
+  const from = process.env.NEXT_PUBLIC_HANDMADE_PICTURES || NONE;
+  if (read?.from !== from) read = { from, pictures: JSON.parse(from) as Record<string, CardPicture> };
+  return read.pictures[slug.toLowerCase()] ?? null;
+}
+
+export function listedPicture(picture: ListedPicture): CardPicture {
+  return {
+    src: `${LISTED_PICTURES_PATH}/${picture.file}`,
+    width: picture.width,
+    height: picture.height,
+    alt: picture.alt,
+    note: picture.note,
+    credit: [`Photo: ${picture.author}`, picture.licence, `via ${picture.site}`, picture.changes].filter(Boolean).join(", "),
+    pageUrl: picture.pageUrl,
+    licenceUrl: picture.licenceUrl,
+    focus: picture.focus
+  };
+}
+
+export function heroCredit(hero: CatalogueHero): string {
+  if (hero.licence && COMMONS_SITE.test(hero.site)) return photoCredit(hero.author, hero.licence);
+  return [`Photo: ${hero.author}`, hero.licence, hero.site].filter(Boolean).join(", ");
+}
+
+function heroPicture(hero: CatalogueHero): CardPicture {
+  return { src: hero.url, width: hero.width, height: hero.height, alt: hero.alt, credit: heroCredit(hero), pageUrl: hero.pageUrl, licenceUrl: hero.licenceUrl, focus: null };
+}
+
+export function cardPicture(craft: Pick<CatalogueCraft, "slug" | "hero">): CardPicture | null {
+  const own = ownPagePicture(craft.slug);
+  if (own) return own;
+  const found = LISTED[craft.slug];
+  if (found) return listedPicture(found);
+  return craft.hero ? heroPicture(craft.hero) : null;
+}

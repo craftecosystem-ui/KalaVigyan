@@ -14,7 +14,7 @@ export type ReadingFrameState = { user: User | null; loading: boolean; onRetry: 
 export function readingFrame({ user, loading, onRetry }: ReadingFrameState, children: ReactNode): ReactElement {
   return (
     <AccountGate user={user}>
-      <ShellFrame nav={user ? <DynamicIslandNav /> : <ReadingBar signIn={!loading} />} onRetry={onRetry}>
+      <ShellFrame nav={user ? <DynamicIslandNav /> : <ReadingBar signIn={!loading} />} onRetry={onRetry} wide>
         {children}
       </ShellFrame>
     </AccountGate>
