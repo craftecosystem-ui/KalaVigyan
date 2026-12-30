@@ -67,7 +67,11 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52738594914 | 2f42396e | passed | answer, order, mud; repairs made |
 | 52739995461 | f117ebb5 | passed | table, mud repaired, colour; repairs made |
 | 52740969610 | 98620480 | passed | place, water, year, history, people, market, what-if; repairs made |
-| 52742137505 | 1d1c5d73 | see below | all, after repairs; cloth, ground, body, kin, reading, differ for the first time |
+| 52742137505 | 1d1c5d73 | passed | cloth, ground, body, kin, reading, differ, and water and people after repairs; repairs made |
+
+Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. The runner's pictures at 360 stop at 6,000 pixels, so the foot of the longest chapters has been seen at 1440 only. Advisory notes still open, all looked at: blank columns beside `fig-vat` and `fig-working-cloth`; strokes and fills of the drawn cloth that are dark by nature, inside light rims.
+
+**Statements against speakers.** A script compared every sentence that names a speaker with the source it cites; two sentences gave Raj and Choudhuri's words to the Registry's journal, and one Kaur's. All three were put right.
 
 ## Why this craft
 
