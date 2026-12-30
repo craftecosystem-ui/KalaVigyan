@@ -1,3 +1,10 @@
 .kv-why-here {
   margin-block: 3rem;
 }
+
+@media (min-width: 1024px) {
+  .kv-ground-body > :first-child {
+    position: sticky;
+    top: 72px;
+  }
+}

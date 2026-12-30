@@ -287,6 +287,112 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 }
 
+@media (min-width: 1024px) {
+  .kv-wide .kv-appbar .kv-brand {
+    flex: none;
+  }
+
+  .kv-wide .kv-appbar .kv-crumb {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .kv-wide .kv-appbar .kv-tools {
+    gap: 6px;
+  }
+
+  .kv-wide .kv-appbar .kv-tool {
+    gap: 6px;
+    padding-inline: 10px;
+  }
+}
+
+.kv-wide :is(#pic-mk-opener.mk-opener, #pic-kin-channapatna-turner) {
+  margin-top: 32px;
+}
+
+.kv-wide #fig-forest-cover .side p + h4 {
+  margin-top: 24px;
+}
+
+.kv-wide #fig-quarry-rules svg[data-fit] .lab[y="80"] {
+  text-anchor: start;
+  transform: translateX(4px);
+}
+
+.kv-wide #fig-carver-stock svg[data-fit] :is(.cs-no, .lab[y="38"]) {
+  paint-order: stroke;
+  stroke: var(--ground);
+  stroke-width: calc(8px * var(--k, 1));
+  stroke-linejoin: round;
+}
+
+.kv-wide .fig-dn.dn-side :is(p, li) {
+  break-inside: avoid;
+}
+
+.kv-wide .fig-dn.dn-side :is(h3, h4) {
+  break-after: avoid;
+}
+
+.kv-wide .kv-src-li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.kv-wide .kv-src-li > .src {
+  border-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .kv-wide .sources.sources {
+    display: block;
+    columns: 3 300px;
+    column-gap: 40px;
+  }
+
+  .kv-wide .sources .src-group h3 {
+    break-after: avoid;
+  }
+
+  .kv-wide .sources .kv-src-li {
+    break-inside: avoid;
+  }
+}
+
+.kv-monograph .bx-rm blockquote.kv-pull {
+  padding-inline-start: 22px;
+}
+
+.kv-monograph .bx-ask p.kv-eq-k {
+  margin-bottom: 8px;
+}
+
+.kv-monograph .bx.bx :is(.eq-line, .eq-line .side) {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.kv-monograph .bx-rm .film-strip .fs-t {
+  overflow: visible;
+  white-space: normal;
+}
+
+.kv-monograph .bx-pt .rs .rs-mapcol .rs-legend {
+  position: static;
+  max-width: none;
+  margin-top: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.kv-monograph .bx-pt .ws-vis:has(> svg.mini) {
+  aspect-ratio: 4 / 3;
+}
+
 @media print {
   .kv-fig.full {
     width: auto;

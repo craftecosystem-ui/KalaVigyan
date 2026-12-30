@@ -9,6 +9,7 @@ import { steadyVisit, type Step } from "./steadyVisit";
 type Cut = { by: number; in: string; part: string; words: string; where: string };
 
 const MEASURE = join(__dirname, "..", "..", "tools", "page_width", "cutWords.mjs");
+const SPLIT = join(__dirname, "..", "..", "tools", "page_width", "splitText.mjs");
 const WIDTHS = [360, 768, 1024, 1440];
 const TEXTS = ["ordinary text", "the site's larger text", "text at 130 %"] as const;
 
@@ -44,12 +45,19 @@ async function cut(page: Page): Promise<Cut[]> {
   return found.length > 0 || over <= 0 ? found : [{ by: over, in: "", part: "the page", words: "", where: "at the window's edge" }];
 }
 
+async function split(page: Page): Promise<{ in: string; words: string }[]> {
+  const { splitText } = (await import(SPLIT)) as { splitText: () => { in: string; words: string }[] };
+  return page.evaluate(splitText);
+}
+
 type Measured = { sizes: number[]; faults: string[] };
 
 async function measured(page: Page, step: Step, name: string, width: number): Promise<Measured> {
   const found: Measured = { sizes: [], faults: [] };
   await step("opening it", openedBuiltPage(page, name, width));
   await step("reading down it", drawnThrough(page));
+  const torn = await step("reading beside its drawings", split(page));
+  found.faults.push(...torn.map((one) => `${width}: "${one.words}" in #${one.in} begins below its own end`));
   for (const text of TEXTS) {
     await step(text, setText(page, text));
     found.sizes.push(await step("reading its size", page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize))));
