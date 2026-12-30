@@ -2,8 +2,8 @@
   {
     "page": "bidriware",
     "figure": "black",
-    "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc away.",
-    "now": "Blackening starts with a loss: the ammonium chloride in the bath helps the zinc out of the metal.",
+    "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc",
+    "now": "Blackening starts with a loss: the ammonium chloride in the bath helps the zinc",
     "reason": "said more plainly"
   },
   {
@@ -99,5 +99,24 @@
     "page": "bidriware",
     "redrawn": "fig-gold-last",
     "reason": "the eight small tiles became two large flowers that go through the same steps together; the small ones stay as the still picture"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "6. Tilted, and poured",
+    "now": "7. Tilted, and poured",
+    "reason": "in the census the worker already stands on the box while the metal is poured, so holding down comes first"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "7. Held down",
+    "now": "6. Held down",
+    "reason": "in the census the worker already stands on the box while the metal is poured, so holding down comes first"
+  },
+  {
+    "page": "bidriware",
+    "moved": "Tilted, and pouredThe frame leans",
+    "reason": "the pouring stands after the holding down, as the census tells it"
   }
 ]
