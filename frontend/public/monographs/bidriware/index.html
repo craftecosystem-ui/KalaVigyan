@@ -1773,7 +1773,7 @@ a[data-fig-ref] { white-space: nowrap; }
 .fig-notes a { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .fig-notes a:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
 @media (max-width: 639px) { .kv-btn.sm, .seg button, .fig-table > summary, .fig-key button { min-height: var(--target); } }
-.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: max(50% - 380px, 200px); --field-edge: max(var(--page) / 2 - 380px, 248px); --run-off: calc(100% - 380px - var(--page) / 2); overflow-x: clip; }
+.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: max(50% - 380px, 200px); --field-edge: max(var(--page) / 2 - 380px, 248px); --run-off: max(100% - 380px - var(--page) / 2, (100% + 200px - var(--page)) / 2); overflow-x: clip; }
 @media (min-width: 1536px) { .kv-ch { --field: 260px; --field-edge: calc((var(--page) - var(--content-max)) / 2 + 260px); --run-off: calc((100% + 260px - var(--page)) / 2); } }
 .lc-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 .lc-key span { display: inline-flex; align-items: center; gap: 8px; }
@@ -1783,6 +1783,7 @@ a[data-fig-ref] { white-space: nowrap; }
 .on-black { --ink-1: var(--photo-ink-1); --ink-2: var(--photo-ink-2); --ink-3: var(--dye-bidri-silver); --indigo: var(--photo-ink-1); --indigo-hover: var(--photo-ink-1); --rule: var(--ink-line); --rule-strong: var(--photo-quiet-edge); --raised: var(--dye-bidri-black); --ink-line: color-mix(in srgb, var(--dye-bidri-silver) 45%, var(--dye-bidri-black)); color: var(--ink-1); }
 .on-black :focus-visible { outline-color: var(--photo-ink-1); }
 .kv-fig > .fig-body { padding: 0; background: none; }
+@media (min-width: 768px) and (max-width: 1023.98px) { #opening { --gutter: 40px; --gutter-r: 40px; } }
 #opening.kv-mast { padding-block: 0 48px; }
 #opening .kv-mast-grid { max-width: none; padding-inline: 0; gap: 0; }
 #opening .mast-label { margin: 0; padding: 28px var(--gutter-r) 26px var(--gutter); border: 0; box-shadow: none; background: var(--dye-bidri-black); }

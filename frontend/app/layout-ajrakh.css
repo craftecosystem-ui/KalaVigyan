@@ -141,10 +141,20 @@
       aspect-ratio: 2560 / 1668;
     }
 
+    .kv-open .kv-open-a {
+      margin-inline: 40px;
+    }
+
+    .bx .kv-open-photo figcaption {
+      margin-inline: 40px;
+    }
+
     .bx .kv-open-photo .kv-open-stage .kv-open-label.kv-open-label {
+      position: absolute;
+      margin: 0;
       inset: min(54%, calc((100svh - 9rem) / 2)) auto auto 50%;
       transform: translate(-50%, -50%);
-      width: calc(6.4 * var(--part));
+      width: calc(8 * var(--part));
     }
 
     .bx .colours .pair .sq .swatch {
@@ -168,6 +178,10 @@
 
     .kv-open .kv-open-stage {
       grid-area: 1 / 1 / 2 / -1;
+    }
+
+    .bx .kv-open-photo .kv-open-stage .kv-open-label.kv-open-label {
+      width: calc(6.4 * var(--part));
     }
 
     .kv-open .kv-open-a {

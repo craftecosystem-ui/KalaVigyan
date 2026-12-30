@@ -1,9 +1,9 @@
 {
   "pages": ["ajrakh", "bidriware"],
-  "widths": [360, 834, 1200, 1920],
+  "widths": [360, 834, 1200, 1440],
   "states": [
-    { "name": "dark", "scheme": "dark", "set": { "kv-theme": "dark" } },
-    { "name": "large", "scheme": "light", "set": { "kv-text": "true", "kv-contrast": "true", "kv-motion": "true" } }
+    { "name": "", "scheme": "light", "set": {} },
+    { "name": "large", "scheme": "light", "set": { "kv-text": "true", "kv-contrast": "true", "kv-motion": "true", "kalavigyan_preferences": "{\"theme\":\"light\",\"largerText\":true,\"highContrast\":\"high\",\"reducedMotion\":true}" } }
   ],
   "whole": true
 }
