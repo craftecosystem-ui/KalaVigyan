@@ -1,5 +1,17 @@
 [
   {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-travel",
+    "was": "Whole",
+    "now": "Back to the start",
+    "reason": "Every map has the same button with the same words since it goes out to the map of India, where \"Whole\" would mean India. The button does what it did."
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-travel",
+    "reason": "The map goes out to the map of India, and the name Sawai Madhopur stands on the other side of its dot, where the scale bar does not run into it. Every place, road, stop and word is there."
+  },
+  {
     "page": "bidriware",
     "figure": "black",
     "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc",
