@@ -2766,7 +2766,7 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-two-clocks .sol { fill: var(--dye-bdr-line); stroke: var(--dye-bdr-line); stroke-width: 2; }
 #fig-two-clocks .gapb { fill: none; stroke: var(--dye-bdr-line); stroke-width: 2.2; stroke-dasharray: 5 4; }
 #fig-two-clocks .v-w { display: none; }
-@media (max-width: 1023px) { #fig-two-clocks .v-w circle[cx="774"] + text { text-anchor: end; transform: translateX(-28px); } }
+@media (max-width: 1023px) { #fig-two-clocks .v-w circle[cx="774"] + text { text-anchor: end; transform: translateX(-28px); } #fig-two-clocks .v-w { overflow: visible; margin-top: var(--space-6); } #fig-two-clocks .v-w .told > .strong { transform: translateY(-26px); } #fig-two-clocks .v-w circle[cx="49.8"], #fig-two-clocks .v-w circle[cx="49.8"] + text { transform: translateY(-102px); } }
 #fig-two-clocks.bare .told { visibility: hidden; }
 #fig-two-clocks.bare .tf .told { display: none; }
 #fig-two-clocks .tf { display: grid; gap: var(--space-5) var(--space-6); }
@@ -3264,6 +3264,7 @@ html[data-reduced-motion="true"] #fig-what-if .wi-m, html[data-reduced-motion="t
 }
 #kin #fig-mirror .dim, #kin #fig-mirror .dim * { color: var(--ink-2); }
 #fig-mirror tbody:has(.dim) tr:not(.dim) { background: var(--indigo-wash); }
+@media (max-width: 767px) { #fig-mirror .kcite::after { inset-inline-end: 0; } }
 #fig-copy .cy { display: grid; }
 #fig-copy .cy li { position: relative; padding: 0 0 var(--space-5) var(--space-6); border-inline-start: 3px solid var(--dye-bidri-black); }
 #fig-copy .cy li:last-child { padding-bottom: 0; }
