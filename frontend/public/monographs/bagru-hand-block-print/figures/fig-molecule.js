@@ -5,7 +5,7 @@ BP.figure('fig-molecule', function (fig, kit) {
   var LINKS = [[0,10,2,1],[0,30,0,1],[1,11,2,1],[1,31,0,1],[2,4,1,1],[2,8,1,1],[2,20,1,1],[3,5,1,1],[3,9,1,1],[3,21,1,1],[4,5,2,1],[4,10,1,2],[5,11,1,2],[6,8,1,1],[6,10,1,1],[6,12,2,2],[7,9,1,1],[7,11,1,1],[7,13,2,2],[8,14,2,2],[9,15,2,2],[12,16,1,1],[12,22,1,1],[13,17,1,1],[13,23,1,1],[14,18,1,1],[14,24,1,1],[15,19,1,1],[15,25,1,1],[16,18,2,2],[16,26,1,1],[17,19,2,2],[17,27,1,1],[18,28,1,1],[19,29,1,1]];
   var NS = 'http://www.w3.org/2000/svg', one = function (name) { return fig.querySelector('[data-' + name + ']'); };
   var stage = one('stage'), said = one('said'), atoms = one('atoms'), bonds = one('bonds');
-  var turn = 0.35, tip = 1.05, mix = 0, goal = 0, held = null, seen = false, rest = false, last = 0, moving = false;
+  var turn = 0.3, tip = 0.8, swing = 0, mix = 0, goal = 0, held = null, seen = false, rest = false, last = 0, moving = false;
   function make(name, cls, into) { var el = document.createElementNS(NS, name); el.setAttribute('class', cls); into.appendChild(el); return el; }
   var lines = LINKS.map(function () { return make('path', 'ml-b', bonds); });
   var balls = KIND.split('').map(function (k, i) { return { i: i, el: make('circle', 'ml-' + k.toLowerCase() + (i >= AIR.length ? ' new' : ''), atoms) }; });
@@ -38,7 +38,7 @@ BP.figure('fig-molecule', function (fig, kit) {
     var step = Math.min(time - (last || time), 50);
     last = time;
     if (mix !== goal) mix = goal > mix ? Math.min(goal, mix + step / 1100) : Math.max(goal, mix - step / 1100);
-    if (!held && !rest) turn += step / 5200;
+    if (!held && !rest) { swing += step / 1700; turn = 0.3 * Math.cos(swing); tip = 0.8 + 0.35 * Math.sin(swing * 0.7); }
     draw();
     moving = seen && !kit.reduced() && (!rest || mix !== goal);
     if (moving) window.requestAnimationFrame(frame); else last = 0;
