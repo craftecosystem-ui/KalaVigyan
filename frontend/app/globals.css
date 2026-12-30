@@ -11,6 +11,7 @@
 @import "../components/landing/landing.css";
 @import "../components/landing/sections.css";
 @import "./wide-tokens.css";
+@import "../public/monographs/kit/figures.css";
 @import "./wide.css";
 @config "../tailwind.config.ts";
 

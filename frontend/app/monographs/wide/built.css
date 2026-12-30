@@ -1,9 +1,10 @@
 @media (min-width: 1536px) {
   .kv-wide .kv-fig {
-    zoom: calc(1 + min(0.46 * var(--wide-share), 0.14 + 0.22 * var(--wide-share)));
+    --fig-zoom: calc(1 + min(0.46 * var(--wide-share), 0.14 + 0.22 * var(--wide-share)));
+    zoom: var(--fig-zoom);
   }
 
-  .kv-wide .kv-fig:not([id$="differ"]) {
+  .kv-wide .kv-fig:not([id$="differ"], .full) {
     --text-figcaption: clamp(0.9375rem, calc(0.9167rem + 0.09259 * 14.4px * var(--text-zoom)), 1rem);
     --text-quote: clamp(1rem, calc(0.9792rem + 0.09259 * 14.4px * var(--text-zoom)), 1.062rem);
     --text-body-sm: clamp(1rem, calc(0.9792rem + 0.09259 * 14.4px * var(--text-zoom)), 1.062rem);
@@ -19,7 +20,9 @@
   }
 
   .kv-wide .kv-fig .kv-fig,
+  .kv-wide .kv-fig.full,
   .kv-wide .kv-fig[id$="differ"] {
+    --fig-zoom: 1;
     zoom: 1;
   }
 

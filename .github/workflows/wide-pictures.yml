@@ -13,8 +13,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  pages:
+    name: Pages to visit
+    runs-on: ubuntu-26.04
+    outputs:
+      names: ${{ steps.names.outputs.names }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: names
+        run: echo "names=$(jq -c '.pages|keys' tools/wide_pictures/mode.json)" >> "$GITHUB_OUTPUT"
+
   pictures:
-    name: Pictures
+    name: Pictures of ${{ matrix.page }}
+    needs: pages
+    strategy:
+      fail-fast: false
+      matrix:
+        page: ${{ fromJSON(needs.pages.outputs.names) }}
     runs-on: ubuntu-26.04
     timeout-minutes: 45
     steps:
@@ -46,6 +62,7 @@ jobs:
           API_ORIGIN: ${{ vars.API_BASE_URL }}
           NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
           TRIAL: http://localhost:3000
+          PAGE: ${{ matrix.page }}
           OUT: ${{ github.workspace }}/wide-run
         run: |
           npm run start > start.log 2>&1 &
@@ -56,7 +73,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: wide-pictures
+          name: wide-pictures-${{ matrix.page }}
           path: wide-run
           if-no-files-found: warn
           retention-days: 14

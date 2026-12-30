@@ -1,0 +1,188 @@
+.kv-fig.full {
+  --fig-side: max(16px, env(safe-area-inset-left, 0px));
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none;
+  margin: 48px calc(50% - 50vw);
+  padding: 0;
+  border: 0;
+  forced-color-adjust: none;
+}
+
+:is(main, .kv-monograph):has(.kv-fig.full) {
+  overflow-x: clip;
+}
+
+.kv-fig.full > :not(.fig-stage, style, script) {
+  box-sizing: border-box;
+  margin-inline: 0;
+  padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2);
+}
+
+.kv-fig.full .fig-no {
+  margin: 0 0 6px;
+  font: 600 var(--text-caption) / 1.2 var(--font-ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-variant-numeric: lining-nums;
+}
+
+.kv-fig.full .chart-title {
+  margin: 0;
+  max-width: none;
+  font: 500 var(--text-h3) / 1.25 var(--font-reading);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+  font-variant-numeric: lining-nums;
+}
+
+.kv-fig.full :is(.chart-dek, .fig-cap, .src-line) > * {
+  max-width: var(--measure);
+}
+
+.kv-fig.full .chart-dek {
+  margin: 6px 0 0;
+  font: 400 var(--text-body-sm) / var(--lh-body-sm) var(--font-reading);
+  color: var(--ink-2);
+}
+
+.kv-fig.full .fig-foot {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.kv-fig.full .fig-foot > * {
+  margin: 0;
+  max-width: var(--measure);
+}
+
+.kv-fig.full .fig-cap {
+  font: italic 400 var(--text-figcaption) / var(--lh-figcaption) var(--font-reading);
+  color: var(--ink-2);
+}
+
+.kv-fig.full .src-line {
+  font: 400 var(--text-caption) / 1.5 var(--font-ui);
+  color: var(--ink-3);
+}
+
+.fig-stage {
+  margin-top: 18px;
+  overflow: clip;
+  background: var(--stage-ground, var(--sunk));
+}
+
+.fig-art {
+  position: relative;
+  box-sizing: border-box;
+  width: min(100%, 1600px * var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h)));
+  margin-inline: auto;
+  aspect-ratio: var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h));
+}
+
+.fig-art > :is(svg, img, canvas, picture) {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+.fig-art > picture > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fig-art > .art-lab {
+  position: absolute;
+  left: calc(var(--phone-x, var(--x)) * 1%);
+  top: calc(var(--phone-y, var(--y)) * 1%);
+  margin: 0;
+  font: 500 var(--text-ui) / 1.3 var(--font-ui);
+  font-variant-numeric: lining-nums;
+  color: var(--art-ink, var(--ink-1));
+}
+
+.fig-art > .art-desk {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .kv-fig.full {
+    --fig-side: max(24px, env(safe-area-inset-left, 0px));
+  }
+}
+
+@media (min-width: 768px) {
+  .kv-fig.full {
+    --fig-side: max(40px, env(safe-area-inset-left, 0px));
+  }
+
+  .fig-art {
+    width: min(100%, 1600px * var(--art-w) / var(--art-h));
+    aspect-ratio: var(--art-w) / var(--art-h);
+  }
+
+  .fig-art > .art-lab {
+    left: calc(var(--x) * 1%);
+    top: calc(var(--y) * 1%);
+  }
+
+  .fig-art > .art-desk {
+    display: block;
+  }
+
+  .fig-art > .art-phone {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .kv-fig.full {
+    --fig-side: max(48px, env(safe-area-inset-left, 0px));
+    margin-block: 64px;
+  }
+
+  .kv-wide .spread.spread > .wide:only-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1280px) {
+  .kv-fig.full {
+    --fig-side: max(64px, env(safe-area-inset-left, 0px));
+  }
+}
+
+@media (min-width: 1536px) {
+  .kv-wide .spread.spread > .wide:only-child {
+    --fig-width: min(100vw - 2 * clamp(64px, 5vw, 160px), 2240px);
+    margin-inline: calc(50% - var(--fig-width) / 2 / var(--fig-zoom, 1));
+  }
+}
+
+@media print {
+  .kv-fig.full {
+    width: auto;
+    margin-inline: 0;
+    break-inside: avoid;
+  }
+
+  .kv-fig.full > :not(.fig-stage, style, script) {
+    padding-inline: 0;
+  }
+
+  .fig-stage {
+    print-color-adjust: exact;
+  }
+
+  .fig-art {
+    width: min(100%, 230mm * var(--art-w) / var(--art-h));
+  }
+}

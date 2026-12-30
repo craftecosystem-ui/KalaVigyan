@@ -6,11 +6,12 @@ export const BUILT_BODY = "<body>";
 export const WIDE_CLASS = "kv-wide";
 
 const TOKENS = join("app", "wide-tokens.css");
+const FIGURES = join("public", "monographs", "kit", "figures.css");
 const RULES = join("app", "monographs", "wide");
 
 export function wideStyles(name: string, root: string = process.cwd()): string {
   const own = join(root, RULES, `${name}.css`);
-  const sheets = [join(root, TOKENS), join(root, RULES, "built.css"), ...(existsSync(own) ? [own] : [])];
+  const sheets = [join(root, TOKENS), join(root, FIGURES), join(root, RULES, "built.css"), ...(existsSync(own) ? [own] : [])];
   return sheets.map((sheet) => readFileSync(sheet, "utf8").trim()).join("\n");
 }
 

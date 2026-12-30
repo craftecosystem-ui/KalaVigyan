@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "@playwright/test";
 
-const { OUT, TRIAL } = process.env;
+const { OUT, TRIAL, PAGE } = process.env;
 const MODE = JSON.parse(readFileSync("../tools/wide_pictures/mode.json", "utf8"));
 const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1920: 1080, 2560: 1440 };
 const STATES = MODE.states ?? [{ name: "", scheme: "light", set: {} }];
@@ -104,7 +104,7 @@ async function visit(browser, name, width, state) {
 }
 
 const browser = await chromium.launch();
-const visits = Object.keys(MODE.pages).flatMap((name) => MODE.widths.flatMap((width) => STATES.map((state) => [name, width, state])));
+const visits = [PAGE].flatMap((name) => MODE.widths.flatMap((width) => STATES.map((state) => [name, width, state])));
 await Promise.all(
   Array.from({ length: 3 }, async () => {
     for (let next = visits.shift(); next; next = visits.shift()) await visit(browser, ...next).catch((error) => console.log("FAILED", next[0], next[1], String(error).slice(0, 300)));
