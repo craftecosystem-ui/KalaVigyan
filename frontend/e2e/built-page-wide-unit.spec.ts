@@ -42,3 +42,10 @@ test("a page's own wide sheet belongs to a handmade page, and no sheet touches a
     expect(rules.replace(/\.kv-shelf-wide \{\s*display: none;\s*\}/, "").trim(), sheet).toBe("");
   }
 });
+
+test("inside an enlarged figure each size that follows the window keeps the value it has at 1440", () => {
+  const sizes = [...readFileSync(join(process.cwd(), "app", "tokens.css"), "utf8").matchAll(/(--text-[a-z0-9-]+): (clamp\([^;]*vw[^;]*\));/g)];
+  expect(sizes.length).toBeGreaterThan(5);
+  const held = readFileSync(join(WIDE, "built.css"), "utf8");
+  for (const [, name, value] of sizes) expect(held, name).toContain(`${name}: ${value.replace(/([\d.]+)vw/g, "$1 * 14.4px")};`);
+});

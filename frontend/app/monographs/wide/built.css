@@ -3,22 +3,50 @@
     zoom: calc(1 + min(0.46 * var(--wide-share), 0.14 + 0.22 * var(--wide-share)));
   }
 
+  .kv-wide .kv-fig:not([id$="differ"]) {
+    --text-figcaption: clamp(0.9375rem, calc(0.9167rem + 0.09259 * 14.4px * var(--text-zoom)), 1rem);
+    --text-quote: clamp(1rem, calc(0.9792rem + 0.09259 * 14.4px * var(--text-zoom)), 1.062rem);
+    --text-body-sm: clamp(1rem, calc(0.9792rem + 0.09259 * 14.4px * var(--text-zoom)), 1.062rem);
+    --text-body: clamp(1.062rem, calc(1.021rem + 0.1852 * 14.4px * var(--text-zoom)), 1.188rem);
+    --text-lede: clamp(1.25rem, calc(1.188rem + 0.2778 * 14.4px * var(--text-zoom)), 1.438rem);
+    --text-h3: clamp(1.312rem, calc(1.208rem + 0.463 * 14.4px * var(--text-zoom)), 1.625rem);
+    --text-h2: clamp(1.75rem, calc(1.404rem + 1.538 * 14.4px * var(--text-zoom)), 3.25rem);
+    --text-h1: clamp(2.25rem, calc(1.615rem + 2.821 * 14.4px * var(--text-zoom)), 5rem);
+    --text-title: clamp(2.75rem, calc(1.827rem + 4.103 * 14.4px * var(--text-zoom)), 6.75rem);
+    --text-hero: clamp(3.375rem, calc(2.221rem + 5.128 * 14.4px * var(--text-zoom)), 8.375rem);
+    --text-numeral: clamp(4.75rem, calc(3.5rem + 1.667 * 14.4px * var(--text-zoom)), 5.5rem);
+    --text-stat: clamp(2.25rem, calc(1.846rem + 1.795 * 14.4px * var(--text-zoom)), 4rem);
+  }
+
   .kv-wide .kv-fig .kv-fig,
   .kv-wide .kv-fig[id$="differ"] {
     zoom: 1;
   }
 
+  :where(.kv-wide .kv-fig) p {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-fig .chart-title {
+    max-width: 38em;
+  }
+
+  .kv-wide .kv-fig :is(.m-key, .br-key, .pm-list) > li,
+  .kv-wide .kv-fig :is(.differs-body, .fig-foot, .lg, .htr) > p {
+    max-width: 28.5em;
+  }
+
   .kv-wide .kv-fig .chart-dek {
-    max-width: 34em;
+    max-width: 28.5em;
   }
 
   .kv-wide .kv-fig .fig-foot > .fig-cap {
-    max-width: 34em;
+    max-width: 27.5em;
   }
 
   .kv-wide .kv-fig .fig-foot > .src-line,
   .kv-wide .plate .credit {
-    max-width: 38em;
+    max-width: 30em;
   }
 
   .kv-wide .plate .cap,
@@ -29,11 +57,19 @@
     max-width: 28.5em;
   }
 
-  .kv-wide .kv-fig[id$="differ"] :is(.dr-by, .dr-e) {
+  .kv-wide .kv-fig[id$="differ"] :is(.dr-by, .dr-e, .dq > .st) {
     max-width: 32em;
   }
 
-  .kv-wide .kv-credits .cr-list {
-    columns: 5 330px;
+  .kv-wide .cr-list {
+    display: block;
+    max-width: none;
+    columns: 5 280px;
+    column-gap: 40px;
+  }
+
+  .kv-wide .cr-list > li {
+    break-inside: avoid;
+    margin-bottom: 6px;
   }
 }

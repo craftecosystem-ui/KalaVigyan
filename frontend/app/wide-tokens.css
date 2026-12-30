@@ -34,6 +34,10 @@
     break-inside: avoid;
   }
 
+  .kv-wide .spread > .margin > .pop.docked {
+    max-width: 440px;
+  }
+
   .kv-wide .spread > .margin .plate {
     max-width: 480px;
   }

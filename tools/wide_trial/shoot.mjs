@@ -239,14 +239,23 @@ for (const name of NAMES.split(" ")) {
   const say = (text) => { rows.push(text); console.log(text); };
   try {
     for (const width of MODE.proof) {
-      const shots = {};
-      for (const look of ["today", "trial"]) {
+      const take = async (look) => {
         const { context, page } = await open(browser, look, path, width, "light");
-        shots[look] = await slices(page, width);
+        const shots = await slices(page, width);
         await context.close();
+        return shots;
+      };
+      for (let round = 1; round <= 3; round += 1) {
+        const before = await take("today");
+        const after = await take("trial");
+        const { points, of, where } = await differing(before, after, width);
+        if (points === 0 && before.total === after.total) {
+          say(`${name} ${width}: PROOF 0 of ${of} points differ${round > 1 ? ` in round ${round}` : ""}`);
+          break;
+        }
+        const itself = await differing(before, await take("today"), width);
+        say(`${name} ${width}: PROOF ${points} of ${of} points differ in round ${round} ${where.slice(0, 6).join("; ")} | the page before against itself: ${itself.points} ${itself.where.slice(0, 6).join("; ")}`);
       }
-      const { points, of, where } = await differing(shots.today, shots.trial, width);
-      say(`${name} ${width}: PROOF ${points} of ${of} points differ ${where.slice(0, 8).join("; ")}`);
     }
     for (const width of MODE.widths) {
       const found = {};
@@ -259,6 +268,7 @@ for (const name of NAMES.split(" ")) {
         if (opened.status !== 200) say(`${name} ${width} ${look}: status ${opened.status}`);
         found[look] = await page.evaluate(measure);
         errors[look] = opened.errors;
+        if (width === 2560) writeFileSync(join(folder, `kin-${look}.txt`), await page.evaluate(() => { const head = [...document.querySelectorAll("h2, h3")].find((one) => /same family/.test(one.textContent)); if (!head) return ""; const home = head.parentElement; return `${home.outerHTML}\n${[...home.querySelectorAll("li, li > *")].slice(0, 8).map((one) => { const css = getComputedStyle(one); return `${one.tagName} ${css.display} ${css.gridTemplateColumns} ${css.position} ${css.gridColumnStart}`; }).join("\n")}`; }));
         if (MODE.sheets.includes(width)) {
           chosen ??= await page.evaluate(choose);
           shown[look] = await places(page, chosen);
