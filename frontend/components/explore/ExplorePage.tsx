@@ -68,7 +68,7 @@ export function ExplorePage({ view }: { view: ExploreView }) {
         <h1 className="font-headline text-h2 text-ink-1">Explore</h1>
         {lead ? null : (
           <p className="font-ui text-ui">
-            <SiteLink href="/crafts" className="kv-link pointer-coarse:min-h-11">
+            <SiteLink href="/crafts" ahead={false} className="kv-link pointer-coarse:min-h-11">
               Browse every craft
             </SiteLink>
           </p>

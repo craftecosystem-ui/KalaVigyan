@@ -29,11 +29,11 @@ export function publicLinks(pathname: string, categoriesHref: string = ATLAS_CAT
   }));
 }
 
-export function PublicNavLinks({ links }: { links: readonly BarLink[] }) {
+export function PublicNavLinks({ links, atlasAhead = true }: { links: readonly BarLink[]; atlasAhead?: boolean }) {
   return (
     <nav className="kv-pnav" aria-label="Reading" data-testid="public-nav">
       {links.map((link) => (
-        <SiteLink key={link.label} href={link.href} className="kv-pnav-link" aria-current={link.current ? "page" : undefined}>
+        <SiteLink key={link.label} href={link.href} ahead={atlasAhead || !link.href.startsWith("/crafts")} className="kv-pnav-link" aria-current={link.current ? "page" : undefined}>
           {link.label}
         </SiteLink>
       ))}
