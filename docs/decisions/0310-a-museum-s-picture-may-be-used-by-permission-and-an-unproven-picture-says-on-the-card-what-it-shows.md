@@ -40,7 +40,8 @@ Banaras Tabla, a carpet of Mirzapur for Bhadohi.
    person at work or playing (Banaras Tabla, Bodo Sifung, Pokaran Pottery), named by the owner; the rule
    of 0309 holds for all others.
 6. One picture may stand for two crafts when it truly shows both: the Nirmal gaming box, for Nirmal
-   Paintings and, with its note, for Nirmal Furniture.
+   Paintings and, with its note, for Nirmal Furniture; the black pots of Nizamabad, for Black Pottery and
+   for the page of Nizamabad black pottery.
 
 ## Pictures the museum's service offers at 768 px only
 

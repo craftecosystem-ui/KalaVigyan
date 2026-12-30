@@ -29,7 +29,17 @@ const UNPROVEN = [
   "Lavancha-Craft",
   "Ganjifa-Cards-Of-Mysore",
   "Kolhapuri-Saj",
-  "Tortoise-Shell-Carving"
+  "Tortoise-Shell-Carving",
+  "Kallakurichi-Wood-Carving",
+  "Screw-Pine-Craft-Of-Kerala",
+  "Banaras-Sehnai",
+  "Banaras-Tabla",
+  "Bodo-Serja",
+  "Bodo-Sifung",
+  "Narasinghapettai-Nagaswaram",
+  "Pokaran-Pottery",
+  "Cow-Dung-Craft",
+  "Willow-Cricket-Bat"
 ];
 const COUNTS = { handmade: 11, compiled: 21, open: 397 };
 
@@ -122,7 +132,7 @@ test("every listed picture is a small copy on this site under terms the site may
     if (picture.licence === USED_BY_PERMISSION) continue;
     expect(picture.licence, slug).toMatch(OPEN_TERMS);
     expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/|clevelandart\.org\/art\/)/);
-    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr|clevelandart\.org)(, (converted from PNG to JPEG, )?(cropped and )?resized)?$/);
+    expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr|clevelandart\.org)(, (converted from PNG to JPEG, )?(cropped and )?resized|, compressed)?$/);
   }
 });
 

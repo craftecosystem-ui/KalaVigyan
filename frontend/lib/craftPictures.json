@@ -142,6 +142,34 @@
     "changes": "resized",
     "focus": "50% 40%"
   },
+  "Banaras-Sehnai": {
+    "file": "banaras-sehnai.jpg",
+    "width": 597,
+    "height": 1224,
+    "alt": "A shehnai, a brown wooden pipe with finger holes and a decorated metal bell, standing on a table",
+    "note": "A shehnai. Where it was made is not recorded.",
+    "author": "Badagnani",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Shehnai.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": "50% 88%"
+  },
+  "Banaras-Tabla": {
+    "file": "banaras-tabla.jpg",
+    "width": 903,
+    "height": 1280,
+    "alt": "A man in a pink turban sits on the floor and works on the laced skin of a tabla drum",
+    "note": "Tabla maker in Amritsar, Punjab, not in Banaras.",
+    "author": "gurdeep singh",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Craftsman_making_tabla_in_Amritsar.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 86%"
+  },
   "Banaras-Zardozi": {
     "file": "banaras-zardozi.jpg",
     "width": 960,
@@ -157,6 +185,20 @@
     "focus": null,
     "objectNumber": "0338(IS)"
   },
+  "Banda-Shazar-Patthar-Craft": {
+    "file": "banda-shazar-patthar-craft.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "A thin, polished slice of dendritic agate from the Ken River, Bundelkhand, with black, fern-like patterns inside the clear grey stone",
+    "note": null,
+    "author": "峠 武宏",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dendritic_agate_with_three_dendrite_occurances.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Banjara-Embroidery": {
     "file": "banjara-embroidery.jpg",
     "width": 960,
@@ -171,6 +213,20 @@
     "changes": "cropped and resized",
     "focus": null,
     "objectNumber": "IS.168-1984"
+  },
+  "Bankura-Panchmura-Terracotta-Craft": {
+    "file": "bankura-panchmura-terracotta-craft.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A room in Panchmura full of black and red terracotta: Manasa chalis with rows of snakes, elephants and small pots",
+    "note": null,
+    "author": "বাক্যবাগীশ",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Panchmura_Manasa_chali,_%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%AE%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BE_%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Basohli-Painting": {
     "file": "basohli-painting.jpg",
@@ -215,6 +271,34 @@
     "focus": null,
     "objectNumber": "IS.107:6-1955"
   },
+  "Bishnupur-Terracotta-Craft": {
+    "file": "bishnupur-terracotta-craft.jpg",
+    "width": 678,
+    "height": 957,
+    "alt": "Tall red terracotta horses with long necks and curled ears stand in rows in the sun, from Bishnupur in Bankura",
+    "note": null,
+    "author": "Sumita Roy Dutta",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_horse_from_Bishnupur_Bankura.jpg",
+    "site": "Wikimedia Commons",
+    "changes": null,
+    "focus": "50% 4%"
+  },
+  "Black-Pottery": {
+    "file": "black-pottery.jpg",
+    "width": 960,
+    "height": 503,
+    "alt": "Shiny black clay pots and lidded bowls from Nizamabad with fine silver patterns, set on a ledge before green plants",
+    "note": null,
+    "author": "Aishik Rehman",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Nizamabad_black_clay_pottery.png",
+    "site": "Wikimedia Commons",
+    "changes": "converted from PNG to JPEG, resized",
+    "focus": null
+  },
   "Bobbili-Veena": {
     "file": "bobbili-veena.jpg",
     "width": 960,
@@ -228,6 +312,62 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 60%"
+  },
+  "Bodo-Kham": {
+    "file": "bodo-kham.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "A kham, the long drum of the Bodo people, laced with leather straps, hangs in front of a green wall in Baksa, Assam",
+    "note": null,
+    "author": "পৱন বৰ্মন",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kham_(%E0%A6%96%E0%A6%BE%E0%A6%AE)_instrument_of_Bodo_Community.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "75% 50%"
+  },
+  "Bodo-Serja": {
+    "file": "bodo-serja.jpg",
+    "width": 960,
+    "height": 723,
+    "alt": "A carved wooden bowed instrument, its lower half covered with skin, lying in a museum case",
+    "note": "A bowed instrument of Assam in a museum case, labelled Charinda or Cherja. The label does not name the Bodo.",
+    "author": "आर्या जोशी",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cherja(Musical_instrument)of_Assam.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Bodo-Sifung": {
+    "file": "bodo-sifung.jpg",
+    "width": 960,
+    "height": 1051,
+    "alt": "A man holds a long bamboo flute sideways to his lips and plays it",
+    "note": "A musician plays the sifung, the long bamboo flute of the Bodo people of Assam.",
+    "author": "পৱন বৰ্মন",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Playing_chifung_(flute).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 35%"
+  },
+  "Brass-And-Bell-Metal-Craft": {
+    "file": "brass-and-bell-metal-craft.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "A man at Sarthebari in Assam sits on the ground with a bell metal bowl in one hand and a long wooden rod in the other; finished bowls stand beside him",
+    "note": null,
+    "author": "Dhruba Jyoti Deka",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bell_metal_handicraft.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "35% 50%"
   },
   "Calligraphy": {
     "file": "calligraphy.jpg",
@@ -299,6 +439,34 @@
     "changes": null,
     "focus": "50% 25%"
   },
+  "Cheriyal-Paintings": {
+    "file": "cheriyal-paintings.jpg",
+    "width": 709,
+    "height": 1280,
+    "alt": "Part of a Cheriyal scroll painting on a red ground, telling the legends of the toddy tappers in rows of small figures, trees and a great rooster",
+    "note": null,
+    "author": "Subha murugan",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheriyal_painting_-_toddy_tappers.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 28%"
+  },
+  "Coconut-Husk-Craft": {
+    "file": "coconut-husk-craft.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A small seated monkey made from a coconut husk, with a tuft of fibre for hair and round eyes, from Fort Kochi",
+    "note": null,
+    "author": "Shihab Sha",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Coconut_craft(Monkey)_@_Fort_Kochi..JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 35%"
+  },
   "Coir-Craft": {
     "file": "coir-craft.jpg",
     "width": 960,
@@ -328,6 +496,20 @@
     "focus": "50% 50%",
     "objectNumber": "IS.458:1&2-2019"
   },
+  "Cow-Dung-Craft": {
+    "file": "cow-dung-craft.jpg",
+    "width": 960,
+    "height": 629,
+    "alt": "Hundreds of cow dung cakes drying in neat rows on a wall and the ground",
+    "note": "Dung cakes drying for fuel in Varanasi.",
+    "author": "Ryan from Toronto, Canada",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dung_patty_grid_(6627569327).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Cut-Glass-Work": {
     "file": "cut-glass-work.jpg",
     "width": 960,
@@ -342,6 +524,20 @@
     "changes": "resized",
     "focus": null
   },
+  "Cuttak-Silver-Filigree": {
+    "file": "cuttak-silver-filigree.jpg",
+    "width": 720,
+    "height": 682,
+    "alt": "A pair of silver filigree earrings from Cuttack: open flower petals of curled wire above a crescent hung with tiny silver balls",
+    "note": null,
+    "author": "SpeakingArch",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tarakasi_Earrings_(Silver_filigree)_from_Cuttack,_Orissa.jpg",
+    "site": "Wikimedia Commons",
+    "changes": null,
+    "focus": null
+  },
   "Dabu-Hand-Block-Printing": {
     "file": "dabu-hand-block-printing.jpg",
     "width": 868,
@@ -354,6 +550,20 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dabu_Printed_Fabric.jpg",
     "site": "Wikimedia Commons",
     "changes": null,
+    "focus": null
+  },
+  "Etikoppaka-Toys": {
+    "file": "etikoppaka-toys.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Etikoppaka toys: round lacquered wooden figures and rattles in yellow, orange, red and green stand on a table",
+    "note": null,
+    "author": "Adityamadhav83",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Etikoppaka_Toys_at_an_Exhibition_in_Visakhapatnam.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
     "focus": null
   },
   "Farrukhabad-Prints": {
@@ -592,6 +802,20 @@
     "changes": "resized",
     "focus": "50% 75%"
   },
+  "Kallakurichi-Wood-Carving": {
+    "file": "kallakurichi-wood-carving.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A carved figure of seated Ganesha with four arms, in pale unpainted wood",
+    "note": "A newly carved wooden Ganesha, not yet painted. Where it was carved is not recorded with the photograph.",
+    "author": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_wood_work_8.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 35%"
+  },
   "Kangra-Painting": {
     "file": "kangra-painting.jpg",
     "width": 960,
@@ -710,6 +934,20 @@
     "focus": "50% 8%",
     "objectNumber": "IS.109-1963"
   },
+  "Kathputtli": {
+    "file": "kathputtli.jpg",
+    "width": 853,
+    "height": 1280,
+    "alt": "A Rajasthani string puppet in a red dress covered with gold sequins, seen close up with its painted wooden face",
+    "note": null,
+    "author": "Manojmeena",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kathputli_(Puppet)_of_Rajasthan.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 15%"
+  },
   "Kavad-Craft": {
     "file": "kavad-craft.jpg",
     "width": 960,
@@ -737,6 +975,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 60%"
+  },
+  "Kinhal-Toys": {
+    "file": "kinhal-toys.jpg",
+    "width": 960,
+    "height": 563,
+    "alt": "A cane tray of Kinhal toys from Karnataka: painted fruits, a cut coconut and a custard apple that look almost real",
+    "note": null,
+    "author": "Psubhashish",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kinnal_toys,_Karnataka.jpeg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Kolhapuri-Chappal": {
     "file": "kolhapuri-chappal.jpg",
@@ -766,6 +1018,20 @@
     "changes": null,
     "focus": "50% 88%",
     "objectNumber": "IS.592-2019"
+  },
+  "Kondapalli-Bommallu": {
+    "file": "kondapalli-bommallu.jpg",
+    "width": 960,
+    "height": 443,
+    "alt": "Three painted wooden Kondapalli figures of seated musicians in turbans and bright jackets",
+    "note": null,
+    "author": "Greeshma856",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:KondapalliBommalu.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 50%"
   },
   "Krishnanagar-Terracotta": {
     "file": "krishnanagar-terracotta.jpg",
@@ -823,6 +1089,20 @@
     "changes": "resized",
     "focus": "50% 55%",
     "objectNumber": "IS.2304-1883"
+  },
+  "Kutch-Rogan-Craft": {
+    "file": "kutch-rogan-craft.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A man in Nirona bends over a red cloth and lays down a yellow rogan border with his fingers, his paint tin beside him",
+    "note": null,
+    "author": "Rick Bradley",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rogan_painting.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "40% 60%"
   },
   "Lac-Bangles": {
     "file": "lac-bangles.jpg",
@@ -897,6 +1177,20 @@
     "changes": "resized",
     "focus": "50% 48%"
   },
+  "Maddalam-Of-Palakkad": {
+    "file": "maddalam-of-palakkad.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "A maddalam, a barrel-shaped Kerala drum with leather straps along its body, hangs by ropes under a roof",
+    "note": null,
+    "author": "നിരക്ഷരൻ",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maddalam.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Madhubani-Paintings": {
     "file": "madhubani-paintings.jpg",
     "width": 844,
@@ -940,6 +1234,20 @@
     "changes": "resized",
     "focus": "50% 50%",
     "objectNumber": "IM.306-1927"
+  },
+  "Majuli-Mask-Of-Assam": {
+    "file": "majuli-mask-of-assam.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A huge painted mask at Samaguri Satra in Majuli: a man’s face with a black moustache, wide eyes and a tall orange crown",
+    "note": null,
+    "author": "Nayan j Nath",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_huge_mask_at_Samaguri_satra_Majuli.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 82%"
   },
   "Mandi-Kalam": {
     "file": "mandi-kalam.jpg",
@@ -1011,6 +1319,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 50%"
+  },
+  "Miraj-Tanpura": {
+    "file": "miraj-tanpura.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A tanpura made in Miraj in 1963 stands against a white wall: dark polished neck, round gourd body, white inlaid borders",
+    "note": null,
+    "author": "Martin spaink",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Male_vocal_Tanpura,_Miraj_1963.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 88%"
   },
   "Mizo-Hat-Topi-Craft": {
     "file": "mizo-hat-topi-craft.jpg",
@@ -1084,6 +1406,20 @@
     "changes": "resized",
     "focus": "50% 60%"
   },
+  "Mysore-Traditional-Painting": {
+    "file": "mysore-traditional-painting.jpg",
+    "width": 800,
+    "height": 502,
+    "alt": "A Mysore painting of 1859 in green and raised gold: Krishnaraja Wodeyar III and priests worship before a tall shrine of the goddess Chamundeshvari",
+    "note": null,
+    "author": "thesandiegomuseumofartcollection",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Krishnaraja_Wodeyar_III_Worships_the_Goddess_Chamundeshvari_(6124601555).jpg",
+    "site": "Wikimedia Commons",
+    "changes": "compressed",
+    "focus": null
+  },
   "Mysuru-Stone-Carving": {
     "file": "mysuru-stone-carving.jpg",
     "width": 784,
@@ -1128,6 +1464,34 @@
     "changes": "resized",
     "focus": "50% 70%",
     "objectNumber": "5922(IS)"
+  },
+  "Narasinghapettai-Nagaswaram": {
+    "file": "narasinghapettai-nagaswaram.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A long black wind instrument with a wooden bell and a yellow cord of reeds, lying on a purple cloth",
+    "note": "A nagaswaram with its reeds. Where it was made is not recorded.",
+    "author": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Nadaswaram_with_seevali.JPG",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Nathdwara-Pichhwai-Painting": {
+    "file": "nathdwara-pichhwai-painting.jpg",
+    "width": 929,
+    "height": 1280,
+    "alt": "A Nathdwara painting of Shrinathji: Krishna in a gold and yellow robe with one arm raised, inside a red border",
+    "note": null,
+    "author": "Nathdwara Painter",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Shrinathji_Vitthalanath_Birthday_Shringar.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 25%"
   },
   "Nirmal-Furniture": {
     "file": "nirmal-furniture.jpg",
@@ -1273,6 +1637,20 @@
     "focus": "50% 60%",
     "objectNumber": "IS.95-2019"
   },
+  "Pena-Making-Craft": {
+    "file": "pena-making-craft.jpg",
+    "width": 960,
+    "height": 1213,
+    "alt": "A pena, the one-stringed fiddle of Manipur, with its curved bow hung with small brass bells, on a pale blue ground",
+    "note": null,
+    "author": "Diamond Oina",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%22PENA%22_a_musical_instrument.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 40%"
+  },
   "Pethapur-Printing-Blocks": {
     "file": "pethapur-printing-blocks.jpg",
     "width": 960,
@@ -1315,6 +1693,34 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "60% 40%"
+  },
+  "Pithora-Painting": {
+    "file": "pithora-painting.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "A house front with a carved door; its lit walls are covered with small red, black and white Pithora horses, riders and animals",
+    "note": null,
+    "author": "Bhoomi lakher",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pithora.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
+  "Pokaran-Pottery": {
+    "file": "pokaran-pottery.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "A woman shapes the lid of a clay pot among many large lidded pots drying in a yard",
+    "note": "A potter at work in Pokaran, Rajasthan.",
+    "author": "Contact Base (WB)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pokaran_Pottery.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Pulla-Making-Footwear": {
     "file": "pulla-making-footwear.jpg",
@@ -1460,6 +1866,20 @@
     "changes": "resized",
     "focus": "50% 60%"
   },
+  "Screw-Pine-Craft-Of-Kerala": {
+    "file": "screw-pine-craft-of-kerala.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Winnowing trays and baskets woven from pale flat strips, on a stall",
+    "note": "Woven trays and baskets on a stall in Kerala. The photographer calls the material screw pine; it may be bamboo.",
+    "author": "Shagil Kannur",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Various_types_of_products_made_out_of_screw_palm.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
+  },
   "Sherpai-Suri-Bawl": {
     "file": "sherpai-suri-bawl.jpg",
     "width": 960,
@@ -1516,6 +1936,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 85%"
+  },
+  "Sohrai-Khovar-Painting": {
+    "file": "sohrai-khovar-painting.jpg",
+    "width": 787,
+    "height": 716,
+    "alt": "A woman bends over a sheet of paper and paints a black and white Sohrai peacock; finished sheets lie around her on the ground",
+    "note": null,
+    "author": "Shreyashprashu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sohrai_painting,_Jharkhand.jpg",
+    "site": "Wikimedia Commons",
+    "changes": null,
+    "focus": null
   },
   "Srikalahasthi-Kalamkari": {
     "file": "srikalahasthi-kalamkari.jpg",
@@ -1752,6 +2186,20 @@
     "changes": "cropped and resized",
     "focus": "60% 50%"
   },
+  "Willow-Cricket-Bat": {
+    "file": "willow-cricket-bat.jpg",
+    "width": 724,
+    "height": 1280,
+    "alt": "A cricket bat with a green and black maker’s label, standing against a stone wall",
+    "note": "Cricket bat of Kashmir willow, by the photographer's title.",
+    "author": "Arv94",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kashmir_willow_Cricket_Bat.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 60%"
+  },
   "Willow-Wicker": {
     "file": "willow-wicker.jpg",
     "width": 960,
@@ -1796,6 +2244,20 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": "50% 30%"
+  },
+  "Wrought-Iron-Crafts-Of-Dindori": {
+    "file": "wrought-iron-crafts-of-dindori.jpg",
+    "width": 960,
+    "height": 601,
+    "alt": "A running dog of black wrought iron with thin bent legs and a curled tail, made by Agariya smiths of Dindori",
+    "note": null,
+    "author": "Sumita Roy Dutta",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Wrought_iron_craft_from_Barga-Dindori_by_Agariya_tribe_of_Madhya_Pradesh._IMG_8565_02.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": null
   },
   "Zari-Zardozi": {
     "file": "zari-zardozi.jpg",
