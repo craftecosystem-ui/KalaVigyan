@@ -25,10 +25,10 @@ await mkdir(OUT, { recursive: true });
 const URL_ = `http://localhost:4100/monographs/${SLUG}/`;
 const uday = SLUG.startsWith("uday");
 const IDS = uday ? ["fig-range", "fig-mk-stages", "fig-gr-length", "fig-gr-knot"] : ["fig-upright-blow", "fig-stopped-stone", "fig-one-slice", "fig-record-in-rock"];
-const LOOKS = [360, 834, 1024, 1200, 1536, 1920].map((w) => ({ name: `large-${w}`, w, h: 1000, touch: w === 360, dpr: w === 360 ? 2 : 1, large: true }));
+const LOOKS = [360, 834, 1024, 1200, 1536, 1920].flatMap((w) => [true, false].map((large) => ({ name: `${large ? "large-" : ""}${w}`, w, h: 1000, touch: w === 360, dpr: w === 360 ? 2 : 1, large })));
 const browser = await chromium.launch({ args: ["--disable-lcd-text"] });
 const report = [];
-const note = (line) => { report.push(line); console.log(line); };
+const note = (...parts) => { const line = parts.join(' '); report.push(line); console.log(line); };
 async function open(look) {
   const context = await browser.newContext({ viewport: { width: look.w, height: look.h }, deviceScaleFactor: look.dpr ?? 1, hasTouch: !!look.touch, isMobile: !!look.touch && look.w < 700, colorScheme: look.dark ? "dark" : "light", javaScriptEnabled: !look.still, reducedMotion: look.reduced ? "reduce" : "no-preference" });
   const page = await context.newPage();
@@ -59,7 +59,7 @@ for (const look of LOOKS) {
   const { context, page } = await open(look);
   if (!look.still) {
     const wide = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
-    if (wide[0] > wide[1]) note(`${look.name} OVERFLOW ${wide}`);
+    if (wide[0] > wide[1]) note(`${look.name} OVERFLOW ${wide}`), await page.evaluate(() => [...document.querySelectorAll("body *")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.right > innerWidth + 2 && getComputedStyle(e).position !== "fixed"; }).slice(0, 6).map((e) => `${e.localName}.${e.className}#${e.id} in ${e.closest("section,header,figure,nav")?.id} ${Math.round(e.getBoundingClientRect().right)}`).join(" | ")));
   }
   for (const id of IDS) {
     const fig = await reach(page, id);
