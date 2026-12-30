@@ -6,8 +6,8 @@
 #fig-wrong-colours .wc-k[hidden] { display: none; }
 #fig-wrong-colours [data-score] { font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 #fig-wrong-colours .wc { display: grid; gap: var(--space-6) var(--space-5); }
-#fig-wrong-colours .wc-p { display: grid; grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr); align-items: center; margin-block: var(--space-2); }
-#fig-wrong-colours .wc-p i { height: 2px; background: var(--ink-1); }
+#fig-wrong-colours .wc-p { display: grid; grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr); align-items: start; margin-block: var(--space-2); }
+#fig-wrong-colours .wc-p i { margin-top: 28px; height: 2px; background: var(--ink-1); }
 #fig-wrong-colours .wc-p span { display: block; margin-top: 4px; font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
 #fig-wrong-colours .wc-e span { font-weight: 600; color: var(--ink-1); }
 #fig-wrong-colours li > p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
@@ -21,12 +21,12 @@
 #fig-wrong-colours .wc-c button[aria-disabled="true"] { opacity: 0.55; text-decoration: line-through; }
 #fig-red-pot .rp, #fig-horseshoes .hs, #fig-block .bn { display: grid; gap: var(--space-6); }
 #fig-red-pot .rp-o { fill: none; stroke: var(--dye-bgr-line); stroke-width: 3; stroke-linejoin: round; }
-#fig-red-pot .rp-t { fill: none; stroke: var(--dye-bgr-line); stroke-width: 1.4; }
+#fig-red-pot .rp-t { fill: none; stroke: var(--ink-1); stroke-width: 1.4; }
 #fig-red-pot [hidden] { display: none; }
 #fig-red-pot .rp-k { justify-content: center; margin-top: var(--space-3); }
 #fig-red-pot .rp-l { display: grid; gap: var(--space-4); align-content: center; }
 #fig-red-pot .rp-l dt { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
-#fig-red-pot .rp-l dd, #fig-horseshoes .hs-p, #fig-horseshoes .hs-f, #fig-block .bn p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-red-pot .rp-l dd, #fig-horseshoes .hs-p, #fig-horseshoes .hs-f, #fig-block .bn > div p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-horseshoes .hs-p { margin-top: var(--space-3); }
 #fig-horseshoes .hs-f { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
 #fig-horseshoes .hs-o { fill: none; stroke: var(--dye-bgr-line); stroke-width: 3; stroke-linecap: round; }
@@ -52,7 +52,7 @@
 #fig-rekh-guide .rg-m .go { padding: 0 var(--space-5); }
 #fig-block .bn h4 { margin-top: var(--space-5); }
 #fig-block .bn h4:first-child { margin-top: 0; }
-#fig-block .bn p { margin-top: 6px; }
+#fig-block .bn > div p { margin-top: 6px; }
 #fig-block .bn-w { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 #fig-block .bn-w li { padding: 5px 12px; border: 1px solid var(--rule-strong); border-radius: 999px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
 @media (min-width: 640px) {

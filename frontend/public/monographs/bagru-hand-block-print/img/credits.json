@@ -70,6 +70,76 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-30",
       "changes": "made smaller"
+    },
+    "old-sari": {
+      "files": [
+        "old-sari-500.jpg",
+        "old-sari-960.jpg"
+      ],
+      "shows": "A purple and pink printed cotton sari from Bagru hung at full length, Honolulu Museum of Art 3967.1",
+      "author": "Hiart",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sari_from_India,_Rajasthan,_Bagru,_Honolulu_Museum_of_Art_3967.1.JPG",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "old-sari-leaf": {
+      "files": [
+        "old-sari-leaf-500.jpg",
+        "old-sari-leaf-960.jpg"
+      ],
+      "shows": "Rows of small green leaves in pink frames, from the field of the same sari",
+      "author": "Hiart",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sari_from_India,_Rajasthan,_Bagru,_Honolulu_Museum_of_Art_3967.1.JPG",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "old-sari-end": {
+      "files": [
+        "old-sari-end-500.jpg",
+        "old-sari-end-960.jpg"
+      ],
+      "shows": "The corner of the same sari, where border and end meet",
+      "author": "Hiart",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sari_from_India,_Rajasthan,_Bagru,_Honolulu_Museum_of_Art_3967.1.JPG",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "ink-paper": {
+      "files": [
+        "ink-paper-500.jpg",
+        "ink-paper-960.jpg"
+      ],
+      "shows": "A manuscript of music at Evora whose black ink has eaten holes in the page",
+      "author": "Ceinturion",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:InkErosion.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "made smaller"
+    },
+    "harda": {
+      "files": [
+        "harda-500.jpg",
+        "harda-960.jpg"
+      ],
+      "shows": "Dried fruits of harda, Terminalia chebula",
+      "author": "Salil Kumar Mukherjee",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Haritaki_(Terminalia_chebula)_fruits_01.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "made smaller"
     }
   }
 }

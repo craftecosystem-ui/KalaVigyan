@@ -1,0 +1,150 @@
+<section class="kv-ch" id="cloth" data-label="The cloth" data-rail="Cloth" aria-labelledby="cloth-h">
+<style>
+#cloth h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-old-sari .os { display: grid; gap: var(--space-6); }
+#fig-old-sari .os > .plate { max-width: 420px; width: 100%; margin-inline: auto; }
+#fig-old-sari .os-r, #fig-old-sari .os-t { display: grid; gap: var(--space-5); align-content: start; }
+#cloth .os-t p, #cloth .mf-n p, #cloth .rs-n, #cloth .rs > div > p, #cloth .ww-t p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-motifs .mf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
+#fig-motifs .mf svg { max-width: 170px; }
+#fig-motifs .mt-r { fill: var(--madder); }
+#fig-motifs .mt-k { fill: none; stroke: var(--ink-1); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+#fig-motifs .mf h4 { margin-top: 6px; }
+#fig-motifs .mf-n { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-motifs .mf-n ul { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 10px; }
+#fig-motifs .mf-n li { padding: 6px 14px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raised); font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-round-skirt .rs { display: grid; gap: var(--space-6); }
+#fig-round-skirt .rs-f { fill: var(--dye-bgr-blue-5); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
+#fig-round-skirt .rs-d { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
+#fig-round-skirt .rs-x { fill-opacity: 0.5; }
+#fig-round-skirt .rs-l { fill: none; stroke: var(--ink-1); stroke-width: 2; }
+#fig-round-skirt .rs-h { fill: var(--dye-bgr-blue-5); stroke: var(--dye-bgr-red); stroke-width: 7; }
+#fig-round-skirt .rs-w { fill: var(--sunk); stroke: var(--dye-bgr-rim); stroke-width: 1.6; }
+#fig-round-skirt .rs-g { fill: none; stroke: var(--dye-bgr-blue-2); stroke-width: 1.4; }
+#fig-round-skirt .rs-k { display: flex; flex-wrap: wrap; gap: 8px var(--space-5); margin-top: 8px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-round-skirt .rs-k li { display: flex; align-items: center; gap: 8px; }
+#fig-round-skirt .rs-k i { width: 22px; height: 12px; border: 1.6px solid var(--dye-bgr-rim); }
+#fig-round-skirt .rs-k .f { background: var(--dye-bgr-blue-5); }
+#fig-round-skirt .rs-k .d { background: var(--dye-bgr-red); }
+#fig-round-skirt .rs-n { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-who-wears .ww { display: grid; gap: var(--space-5); }
+#fig-who-wears .ww > li { display: grid; gap: 10px; }
+#fig-who-wears svg { max-width: 260px; }
+#fig-who-wears .ww-c { fill: var(--dye-bgr-red); stroke: var(--dye-bgr-rim); stroke-width: 2; }
+#fig-who-wears li:nth-child(2) .ww-c { fill: var(--dye-bgr-black); }
+#fig-who-wears li:nth-child(3) .ww-c { fill: var(--dye-bgr-blue-4); }
+#fig-who-wears .off .ww-c { fill: var(--dye-bgr-cream); stroke: var(--ink-2); }
+#fig-who-wears .ww-f { fill: none; stroke: var(--dye-bgr-cream); stroke-width: 1.4; }
+#fig-who-wears .off .ww-f { stroke: var(--dye-bgr-black); }
+#fig-who-wears .ww-s { fill: none; stroke: var(--ink-1); stroke-width: 3; }
+#fig-who-wears .off .ww-s { display: none; }
+#fig-who-wears .ww-t { padding: 12px 14px; border: 1px solid var(--rule-strong); border-radius: 3px; background: var(--raised); }
+#cloth .ww-t .ww-w { margin-top: 0; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 640px) {
+#fig-motifs .mf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#fig-round-skirt .rs, #fig-who-wears .ww { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
+}
+@media (min-width: 1024px) {
+#fig-old-sari .os { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
+#fig-who-wears .ww { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--space-5); }
+#fig-who-wears .ww > li { grid-template-rows: auto 1fr; }
+}
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="cloth-h">What a Bagru print is, and who wore it</h2>
+<p class="t-lede"><span class="s" data-src="5e2ee059">Red and black rule the old cloths, and the black has a breath of red in it.</span> <span class="s" data-src="561f12d2">Most are printed on cotton, and now they are made into furnishings and all kinds of clothes.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-old-sari" data-facts="91ff74ac" aria-labelledby="fig-old-sari-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-old-sari-t">A sari from Bagru, neither cream nor red</h3>
+<p class="chart-dek">It hangs in the Honolulu Museum of Art, purple and pink, with a small green leaf set in every frame.</p>
+</figcaption>
+<div class="fig-body">
+<div class="os"><figure class="plate" id="pic-old-sari">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/old-sari-500.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="2200" alt="A sari hung at full length on a museum wall: purple and pink, covered from side to side in rows of small green leaves, with a striped border down both edges and across the foot." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The whole length, as it hangs.</p><p class="credit" data-credit="old-sari"></p></figcaption>
+</figure><div class="os-r"><figure class="plate" id="pic-old-sari-leaf">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/old-sari-leaf-500.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-leaf-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-leaf-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="640" alt="Rows of pointed frames in pink on dark purple, each holding one small green leaf with its veins." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The field: one leaf in one pointed frame, over and over.</p><p class="credit" data-credit="old-sari-leaf"></p></figcaption>
+</figure><figure class="plate" id="pic-old-sari-end">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/old-sari-end-500.jpg" srcset="/monographs/bagru-hand-block-print/img/old-sari-end-500.jpg 500w, /monographs/bagru-hand-block-print/img/old-sari-end-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="640" alt="The lower corner of the sari: a striped border with a row of dots comes down the edge, meets another across the foot, and a plain pink band closes the cloth." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The corner: two borders meet above a plain pink end.</p><p class="credit" data-credit="old-sari-end"></p></figcaption>
+</figure>
+<div class="os-t"><div><h4>What to look for</h4><p><span class="s" data-src="91ff74ac">Bagru’s designs are stamped with wooden blocks, and they usually repeat.</span> On the field, look for places where a frame sits a little off the one beside it.</p></div><div><h4>How old it is</h4><p>The photograph’s page dates the sari to the first half of the twentieth century and calls the work khari block printing. We have not seen the museum’s own record.</p></div></div></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Three views of one photograph, taken in the museum’s light. Its page does not name the dyes, and neither do we.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-motifs" data-facts="75441376 286c45c7" aria-labelledby="fig-motifs-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-motifs-t">Five families, eleven names</h3>
+<p class="chart-dek"><span class="s" data-src="75441376">Bagru’s motifs are small, says the Registry’s journal, and it sorts them into five groups.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="mf"><li><svg viewBox="0 0 142 100" role="img" aria-labelledby="fig-motifs-0-st fig-motifs-0-sd"><title id="fig-motifs-0-st">Flowers, leaves and buds</title><desc id="fig-motifs-0-sd">A simple sign for the group, not a motif from Bagru.</desc><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" transform="translate(28 4) scale(0.72)" class="mt-r"/><path class="mt-k" d="M71 82V96"/></svg><h4>Flowers, leaves and buds</h4></li><li><svg viewBox="0 0 142 100" role="img" aria-labelledby="fig-motifs-1-st fig-motifs-1-sd"><title id="fig-motifs-1-st">Intertwined tendrils</title><desc id="fig-motifs-1-sd">A simple sign for the group, not a motif from Bagru.</desc><path class="mt-k" d="M8 70C30 20 50 20 70 50S110 80 134 30M8 30C30 80 50 80 70 50S110 20 134 70"/></svg><h4>Intertwined tendrils</h4></li><li><svg viewBox="0 0 142 100" role="img" aria-labelledby="fig-motifs-2-st fig-motifs-2-sd"><title id="fig-motifs-2-st">Trellis</title><desc id="fig-motifs-2-sd">A simple sign for the group, not a motif from Bagru.</desc><path class="mt-k" d="M11 10L51 90M51 10L91 90M91 10L131 90M51 10L11 90M91 10L51 90M131 10L91 90"/></svg><h4>Trellis</h4></li><li><svg viewBox="0 0 142 100" role="img" aria-labelledby="fig-motifs-3-st fig-motifs-3-sd"><title id="fig-motifs-3-st">Figures</title><desc id="fig-motifs-3-sd">A simple sign for the group, not a motif from Bagru.</desc><path class="mt-r" d="M30 62C34 40 58 36 78 44L104 26L112 36L98 48C96 70 70 78 50 72L30 84Z"/><path class="mt-k" d="M66 74V92M78 72V92"/></svg><h4>Figures</h4></li><li><svg viewBox="0 0 142 100" role="img" aria-labelledby="fig-motifs-4-st fig-motifs-4-sd"><title id="fig-motifs-4-st">Geometry</title><desc id="fig-motifs-4-sd">A simple sign for the group, not a motif from Bagru.</desc><path class="mt-k" d="M71 10L111 50L71 90L31 50ZM71 30L91 50L71 70L51 50Z"/></svg><h4>Geometry</h4></li></ol>
+<div class="mf-n"><h4>The names the journal gives</h4><ul><li>Aath Kaliyan</li><li>Bankadi</li><li>Bada Bunta</li><li>Hajura</li><li>Bewada</li><li>Hara Dhania</li><li>Kamal</li><li>Chopad</li><li>Kel</li><li>Pyala</li><li>Chhota Bel</li></ul><p><span class="s" data-src="286c45c7">The journal calls these eleven the significant motifs.</span> It does not say which name belongs to which group, so they stand apart here.</p></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The five drawings are signs for the groups. None is copied from a block, and no name is tied to a picture until a source ties it.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-round-skirt" data-facts="80f03197 8ebc7cef" aria-labelledby="fig-round-skirt-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-round-skirt-t">Four metres round the hem</h3>
+<p class="chart-dek"><span class="s" data-src="80f03197">The fadat, 4.10 to 4.30 metres of cotton, is the length for a woman’s long skirt; the dhabli, 5.00 to 7.50 metres, is a man’s dhoti.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="rs"><div><svg viewBox="0 0 328 150" data-fit role="img" aria-labelledby="fig-round-skirt-a-st fig-round-skirt-a-sd"><title id="fig-round-skirt-a-st">The two lengths, to one scale</title><desc id="fig-round-skirt-a-sd">The fadat's strip is a little over half as long as the longest dhabli.</desc><rect x="4" y="6" width="183.2" height="42" class="rs-f rs-x"/><rect x="4" y="6" width="174.7" height="42" class="rs-f"/><rect x="4" y="74" width="319.5" height="42" class="rs-d rs-x"/><rect x="4" y="74" width="213.0" height="42" class="rs-d"/><path class="rs-l" d="M4 130H46.6M4 126V134M46.6 126V134"/><text class="ax" x="54" y="134">1 metre</text></svg><ul class="rs-k"><li><i class="f"></i>fadat, for the skirt</li><li><i class="d"></i>dhabli, for the dhoti</li></ul></div>
+<div><svg viewBox="0 90 328 140" data-fit role="img" aria-labelledby="fig-round-skirt-b-st fig-round-skirt-b-sd"><title id="fig-round-skirt-b-st">The fadat as a hem, seen from above</title><desc id="fig-round-skirt-b-sd">A ring with fine gathers running in to a small waist.</desc><circle cx="164" cy="160" r="49.5" class="rs-h"/><circle cx="164" cy="160" r="9.6" class="rs-w"/><path class="rs-g" d="M178.0 160.0L207.5 160.0"/><path class="rs-g" d="M177.6 163.1L206.4 169.7"/><path class="rs-g" d="M176.6 166.1L203.2 178.9"/><path class="rs-g" d="M174.9 168.7L198.0 187.1"/><path class="rs-g" d="M172.7 170.9L191.1 194.0"/><path class="rs-g" d="M170.1 172.6L182.9 199.2"/><path class="rs-g" d="M167.1 173.6L173.7 202.4"/><path class="rs-g" d="M164.0 174.0L164.0 203.5"/><path class="rs-g" d="M160.9 173.6L154.3 202.4"/><path class="rs-g" d="M157.9 172.6L145.1 199.2"/><path class="rs-g" d="M155.3 170.9L136.9 194.0"/><path class="rs-g" d="M153.1 168.7L130.0 187.1"/><path class="rs-g" d="M151.4 166.1L124.8 178.9"/><path class="rs-g" d="M150.4 163.1L121.6 169.7"/><path class="rs-g" d="M150.0 160.0L120.5 160.0"/><path class="rs-g" d="M150.4 156.9L121.6 150.3"/><path class="rs-g" d="M151.4 153.9L124.8 141.1"/><path class="rs-g" d="M153.1 151.3L130.0 132.9"/><path class="rs-g" d="M155.3 149.1L136.9 126.0"/><path class="rs-g" d="M157.9 147.4L145.1 120.8"/><path class="rs-g" d="M160.9 146.4L154.3 117.6"/><path class="rs-g" d="M164.0 146.0L164.0 116.5"/><path class="rs-g" d="M167.1 146.4L173.7 117.6"/><path class="rs-g" d="M170.1 147.4L182.9 120.8"/><path class="rs-g" d="M172.7 149.1L191.1 126.0"/><path class="rs-g" d="M174.9 151.3L198.0 132.9"/><path class="rs-g" d="M176.6 153.9L203.2 141.1"/><path class="rs-g" d="M177.6 156.9L206.4 150.3"/></svg><p>Join the two ends and lay the hem out flat: the ring is 1.34 metres across.</p></div></div>
+<p class="rs-n"><span class="s" data-src="8ebc7cef">Kamlesh Mathur, quoted by the journal, writes of blue skirts five yards round, with cuckoos and frogs printed along the hem.</span></p>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Both strips are to one scale; the paler end is the range the journal gives. The ring is computed from 4.2 metres of hem and drawn larger than the strips. The waist and gathers are our own.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-who-wears" data-facts="eb2e77f8 733e26c2 22dadbe0 85bb2eaf 8ebc7cef" aria-labelledby="fig-who-wears-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-who-wears-t">A cloth that said who you were</h3>
+<p class="chart-dek"><span class="s" data-src="eb2e77f8">By its colours and its design, says the journal, a Bagru print told which community its wearer came from.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="ww"><li class=""><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Banjaras</h4><p class="ww-w">dhotis and turbans</p><p><span class="s" data-src="733e26c2">A family of printers from Jahota settled at Bagru and printed camels, horses, doves and the chaupar board for the Banjaras of Nagore, writes Mathur.</span></p></div></li><li class=""><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Women of those families</h4><p class="ww-w">red odhanis</p><p><span class="s" data-src="8ebc7cef">Large bonsali flowers were printed for their head cloths.</span></p></div></li><li class=""><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Jats, Gujars, Meenas, Malis and Rajputs</h4><p class="ww-w">the same prints, later</p><p><span class="s" data-src="22dadbe0">What began with the Banjaras became liked far beyond them.</span></p></div></li><li class="off"><svg viewBox="0 0 200 64" aria-hidden="true" focusable="false"><path class="ww-c" d="M2 14H186Q198 14 198 26V50Q198 62 186 62H2Z"/><path class="ww-f" d="M2 26H190M2 38H192M2 50H190"/><path class="ww-s" d="M92 6V63"/></svg><div class="ww-t"><h4>Nobody’s mark any more</h4><p class="ww-w">early 1970s</p><p><span class="s" data-src="85bb2eaf">IANS puts the end of printing by caste in those years.</span></p></div></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The bundles are drawn, and their prints are not shown: no source ties a picture to a community.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>
