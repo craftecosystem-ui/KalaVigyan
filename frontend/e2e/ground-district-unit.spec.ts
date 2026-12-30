@@ -26,6 +26,7 @@ const GROUND = (parseWhyHereSpec(SPEC) as { ground: CraftGround }).ground;
 const OUTLINES = outlinesOf(GROUND.places, REGISTER);
 const [AJRAKHPUR, BARMER, DHAMADKA, KHAVDA] = GROUND.places;
 const HEAD = { label: "kutch-ajrakh/geography/why-here", kind: WHY_HERE_KIND };
+const DEPOSIT = { depId: 1, name: "Test site", longitude: 69.8, latitude: 23.4, classIndex: 0, status: "Occurrence", commodities: "Bentonite", nearestKm: 7, matched: false };
 const MOVED = { longitude: 69.7, latitude: 23.2 };
 
 function pointed(place: GroundPlace): GroundPlace {
@@ -80,7 +81,7 @@ test("a place leaves its district's entry by itself as soon as it has a point of
     ["Barmer district", true, ["Barmer"]],
     ["Kachchh district", true, ["Dhamadka", "Khavda"]]
   ]);
-  const html = drawn({ ...GROUND, places: [pointed(AJRAKHPUR), BARMER, DHAMADKA, KHAVDA] });
+  const html = drawn({ ...GROUND, deposits: [DEPOSIT], places: [pointed(AJRAKHPUR), BARMER, DHAMADKA, KHAVDA] });
   expect([count(html, "ground-pin"), count(html, "ground-middle")]).toEqual([1, 2]);
   const [own, , district] = cards(html);
   expect(own).toContain("3.3 km");
@@ -116,6 +117,7 @@ test("a town listed under two names is shown once with both its roles and both i
   for (const place of [plain, fuller]) expect(card).toContain(GROUND.sources.find((source) => source.id === place.sourceId)?.title);
   const own = groundEntries([pointed(plain), { ...pointed(fuller), ground: pointed(plain).ground }]);
   expect(own.map((found) => [found.name, found.places.length])).toEqual([[fuller.name, 2]]);
+  expect(placedGroups([plain, plain]).map((group) => group.records.length)).toEqual([1]);
   const apart = [{ ...plain, name: "Bhainskot (Malla)" }, { ...fuller, name: "Bhainskot (Talla)" }];
   expect(placedGroups(apart).flatMap((group) => group.names)).toEqual(["Bhainskot (Malla)", "Bhainskot (Talla)"]);
   expect(placedGroups([plain, { ...fuller, district: "Elsewhere" }]).flatMap((group) => group.names)).toEqual([plain.name, fuller.name]);
@@ -188,7 +190,7 @@ test("a district whose outline did not come has a hatched square, still no dot",
 });
 
 test("the tables name the districts, the places in them and what each figure is measured from", () => {
-  const html = drawn(GROUND);
+  const html = drawn({ ...GROUND, deposits: [DEPOSIT] });
   for (const text of ["The ground at the middle of each district, measured from", "Places in it", "Ajrakhpur, Dhamadka, Khavda", ">District<"]) expect(html).toContain(text);
   expect(html).toContain("Mineral deposits within 50 km of the middle of a district");
   expect(html).not.toContain("Nearest place, km");

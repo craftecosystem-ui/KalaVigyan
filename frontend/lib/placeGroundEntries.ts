@@ -111,7 +111,8 @@ export function rolesText(place: Pick<GroundPlace, "roles">): string {
 export function placedGroups(places: readonly GroundPlace[]): PlacedGroup[] {
   const groups = new Map<string, PlacedGroup>();
   for (const { name, held } of townsIn(places)) {
-    const records = held.map((place) => ({ roles: rolesText(place), sourceId: place.sourceId }));
+    const said = held.map((place) => ({ roles: rolesText(place), sourceId: place.sourceId }));
+    const records = said.filter((one, at) => said.findIndex((other) => other.roles === one.roles && other.sourceId === one.sourceId) === at);
     const key = JSON.stringify(records);
     const found = groups.get(key);
     if (found) found.names.push(name);
