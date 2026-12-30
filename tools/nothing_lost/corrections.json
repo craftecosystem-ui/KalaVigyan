@@ -142,5 +142,12 @@
     "was": "Four strips, each half in the bath. Look for the one with a line across it.",
     "now": "Four strips, one bath. Look for the one that ends with a line across it.",
     "reason": "the strips hang above the bath until the reader dips them"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "Two societies, seven years",
+    "now": "Two societies rose together, then fell together",
+    "reason": "the heading says the finding; the seven years stand in the table and the axis"
   }
 ]
