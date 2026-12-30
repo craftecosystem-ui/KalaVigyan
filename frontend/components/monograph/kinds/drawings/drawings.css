@@ -425,18 +425,18 @@
   }
 
   .aj-note {
-    inset-inline: calc((100% - var(--content-max)) / 2) 52%;
+    inset-inline: max(24px, (100% - var(--content-max)) / 2) 52%;
     bottom: 24px;
   }
 
   .aj-rod {
-    inset-inline-start: calc((100% - var(--content-max)) / 2);
-    width: calc(var(--content-max) / 2 - 24px);
+    inset-inline-start: max(0px, (100% - var(--content-max)) / 2);
+    width: calc(min(100%, var(--content-max)) / 2 - 24px);
   }
 
   .aj-cloth {
-    inset-inline-start: calc((100% - var(--content-max)) / 2 + 20px);
-    width: calc(var(--content-max) / 2 - 64px);
+    inset-inline-start: calc(max(0px, (100% - var(--content-max)) / 2) + 20px);
+    width: calc(min(100%, var(--content-max)) / 2 - 64px);
     cursor: grab;
   }
 }

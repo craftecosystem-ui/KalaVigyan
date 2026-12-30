@@ -43,7 +43,7 @@ In the figures looked at nothing overlaps or is cut, and the dark scheme reads w
 
 The reviewer passed commit 9f79e5de. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
 
-- Nothing on this page. The rule of width that the handmade pages gained afterwards does not reach it.
+- In windows from 1200 to 1279 px the large vat of Fig. 1 began up to 40 px outside the left edge: its cloth, its rod and the note "Drawn for this page". They now begin inside. From 1280 px on the cloth and the rod stand as reviewed; the note keeps at least 24 px from the edge.
 
 The page as released:
 
