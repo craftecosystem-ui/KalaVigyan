@@ -118,15 +118,25 @@
   }
 
   body.kv-wide .kv-fig > .fig-foot {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: var(--space-6);
-    row-gap: 12px;
-    align-items: start;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px var(--space-6);
+    align-items: flex-start;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .fig-cap {
+    flex: 1 1 18em;
+    margin: 0;
+  }
+
+  body.kv-wide .kv-fig > .fig-foot > .src-line {
+    flex: 1 1 24em;
+    max-width: 37em;
+    margin: 0;
   }
 
   body.kv-wide .kv-fig > .fig-foot > .fig-table[open] {
-    grid-column: 1 / -1;
+    flex: 1 1 100%;
   }
 
   @container style(--fig-drawing-max) and (not style(--fig-drawing-max: 100%)) {

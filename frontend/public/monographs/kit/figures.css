@@ -10,7 +10,7 @@
   forced-color-adjust: none;
 }
 
-:is(main, .kv-monograph):has(.kv-fig.full) {
+main#kv-main:has(.kv-fig.full) {
   overflow-x: clip;
 }
 
@@ -79,11 +79,12 @@
   margin-inline: calc(50% - 50vw / var(--fig-zoom, 1));
 }
 
-:is(main, .kv-monograph):has(.fig-stage.bleed) {
+main#kv-main:has(.fig-stage.bleed) {
   overflow-x: clip;
 }
 
 .fig-art {
+  direction: ltr;
   position: relative;
   box-sizing: border-box;
   width: min(100%, 1600px * var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h)));

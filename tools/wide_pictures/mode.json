@@ -15,5 +15,29 @@
   "[data-drawing=\"river\"]",
   "[data-drawing=\"cloth\"]"
  ],
- "slices": 99
+ "slices": 7,
+ "presses": [
+  {
+   "click": "[data-cloth-go]",
+   "shot": "[data-drawing=\"cloth\"]",
+   "name": "gone_in"
+  },
+  {
+   "click": "#fig1 .vat-dip",
+   "shot": "#fig1",
+   "name": "dip_one"
+  }
+ ],
+ "states": [
+  {
+   "name": "",
+   "scheme": "light",
+   "set": {}
+  },
+  {
+   "name": "dark",
+   "scheme": "dark",
+   "set": {}
+  }
+ ]
 }

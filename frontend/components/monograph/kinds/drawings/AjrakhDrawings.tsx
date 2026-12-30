@@ -83,14 +83,14 @@ export function VatDrawing() {
 }
 
 const PLACES: readonly (Place & { name: string; look?: string })[] = [
-  { name: "Khavda", x: 30.6, y: 2.6, phoneX: 29.5, phoneY: 2.9 },
-  { name: "The Rann", x: 50, y: 14, phoneX: 66, phoneY: 14, look: "on-salt" },
-  { name: "Bhuj", x: 21.6, y: 60.6, phoneX: 3, phoneY: 58.2 },
-  { name: "Ajrakhpur", x: 35.8, y: 61.6, phoneX: 41, phoneY: 59.6 },
-  { name: "Dhamadka", x: 56, y: 52.4, phoneX: 58, phoneY: 47 },
-  { name: "The dam", x: 45.6, y: 65.4, phoneX: 57, phoneY: 61.6 },
-  { name: "40 km", x: 44.6, y: 45.4, phoneX: 56, phoneY: 41, look: "on-line" },
-  { name: "20 km", x: 67, y: 52.4, phoneX: 58, phoneY: 35.6, look: "on-line" }
+  { name: "Khavda", x: 30.6, y: 2.6, phoneX: 18.5, phoneY: 2.9 },
+  { name: "The Rann", x: 50, y: 14, phoneX: 62, phoneY: 14, look: "on-salt" },
+  { name: "Bhuj", x: 21.6, y: 60.6, phoneX: 2, phoneY: 54.6 },
+  { name: "Ajrakhpur", x: 35.8, y: 61.6, phoneX: 28.5, phoneY: 59.6 },
+  { name: "Dhamadka", x: 56, y: 52.4, phoneX: 77.5, phoneY: 49.6 },
+  { name: "The dam", x: 54.4, y: 62.2, phoneX: 75.5, phoneY: 59.4 },
+  { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 47, look: "on-line" },
+  { name: "20 km", x: 67, y: 52.4, phoneX: 38, phoneY: 38.6, look: "on-line" }
 ];
 
 export function RiverDrawing() {
@@ -113,11 +113,11 @@ export function RiverDrawing() {
             {place.name}
           </p>
         ))}
-        <p className="art-lab aj-depth aj-above" style={placed({ x: 5, y: 78.3, phoneX: 3, phoneY: 75.6 })} aria-hidden="true">
+        <p className="art-lab aj-depth aj-above" style={placed({ x: 5, y: 78.3, phoneX: 42, phoneY: 75.6 })} aria-hidden="true">
           <b>200 feet</b>
           <span>where water once rose</span>
         </p>
-        <p className="art-lab aj-depth" style={placed({ x: 42.4, y: 96.6, phoneX: 55, phoneY: 93.5 })} aria-hidden="true">
+        <p className="art-lab aj-depth" style={placed({ x: 42.4, y: 96.6, phoneX: 42, phoneY: 93.5 })} aria-hidden="true">
           <b>450 feet</b>
           <span>where a later borewell had to go</span>
         </p>

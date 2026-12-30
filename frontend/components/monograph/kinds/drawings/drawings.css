@@ -29,7 +29,7 @@
 
 .aj-star .aj-stages > .art-lab {
   position: absolute;
-  left: 16px;
+  inset-inline-start: 16px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -56,6 +56,11 @@
   font: 400 var(--text-ui) / 1.35 var(--font-ui);
 }
 
+.kv-monograph .aj-vat,
+.kv-monograph .aj-whole .fig-stage {
+  direction: ltr;
+}
+
 .aj-vat {
   --vat-y: 0;
   --vat-green: 1;
@@ -75,7 +80,7 @@
   position: absolute;
   z-index: 1;
   top: 20px;
-  left: 6%;
+  inset-inline-start: 6%;
   width: 88%;
   height: 6px;
   border-radius: 3px;
@@ -85,17 +90,35 @@
 .aj-cloth {
   position: absolute;
   top: 23px;
-  left: 8%;
+  inset-inline-start: 8%;
   width: 84%;
   max-height: 72%;
   overflow: hidden;
   transform: translateY(calc(var(--vat-y) * 92%));
-  background:
-    linear-gradient(to bottom, var(--dip-c, var(--dip-4)) calc(var(--vat-air) * 100% - 9%), transparent calc(var(--vat-air) * 100%)),
-    color-mix(in srgb, var(--dye-leuco) calc(var(--vat-green) * 100%), var(--dip-c-prev, var(--dip-3)));
+  background: var(--dip-c-prev, var(--dip-3));
 }
 
+.aj-cloth::before,
+.aj-cloth::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.aj-cloth::before {
+  background: var(--dye-leuco);
+  opacity: var(--vat-green);
+}
+
+.aj-cloth::after {
+  background: var(--dip-c, var(--dip-4));
+  clip-path: inset(0 0 calc(100% - min(1, max(0, var(--vat-air))) * 100%) 0);
+}
+
+
 .aj-cloth > img {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 100%;
   max-width: none;
@@ -199,16 +222,16 @@
   margin-top: 0;
 }
 
-.kv-monograph .aj-go {
+.kv-monograph .bx .btn.aj-go {
   position: absolute;
-  right: 16px;
+  inset-inline-end: 16px;
   bottom: 16px;
   min-height: 44px;
   background: var(--raised);
   color: var(--ink-1);
 }
 
-.kv-monograph .aj-go[hidden] {
+.kv-monograph .bx .btn.aj-go[hidden] {
   display: none;
 }
 
@@ -235,7 +258,7 @@
 
 @media (min-width: 768px) {
   .aj-star .aj-stages > .art-lab {
-    left: max(40px, calc((100% - var(--content-max)) / 2));
+    inset-inline-start: max(40px, calc((100% - var(--content-max)) / 2));
     max-width: 24%;
   }
 
@@ -256,12 +279,12 @@
   }
 
   .aj-rod {
-    left: 24%;
+    inset-inline-start: 24%;
     width: 52%;
   }
 
   .aj-cloth {
-    left: 25%;
+    inset-inline-start: 25%;
     width: 50%;
   }
 
@@ -269,8 +292,8 @@
     height: min(calc(100vw * 1668 / 2560), 1600px);
   }
 
-  .kv-monograph .aj-go {
-    right: 40px;
+  .kv-monograph .bx .btn.aj-go {
+    inset-inline-end: 40px;
     bottom: 32px;
   }
 }
@@ -291,26 +314,26 @@
     column-gap: 32px;
   }
 
-  .kv-monograph .bx .vat.vat:has(> [data-drawing="vat"]) {
+  .kv-monograph .bx #fig1.vat:has(> [data-drawing="vat"]) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     grid-template-rows: auto auto auto auto auto;
     column-gap: 48px;
   }
 
-  .kv-monograph .bx .vat.vat:has(> [data-drawing="vat"]) > :is(.vat-head, .vat-strip, .eq) {
+  .kv-monograph .bx #fig1.vat:has(> [data-drawing="vat"]) > :is(.vat-head, .vat-strip, .eq) {
     grid-column: 1 / -1;
     grid-row: auto;
   }
 
-  .kv-monograph .bx .vat.vat > [data-drawing="vat"] {
+  .kv-monograph .bx #fig1.vat > [data-drawing="vat"] {
     grid-column: 1 / -1;
     grid-row: 2 / 4;
     height: auto;
     min-height: min(50vw, 1100px);
   }
 
-  .kv-monograph .bx .vat.vat:has(> [data-drawing="vat"]) > .vat-scene {
+  .kv-monograph .bx #fig1.vat:has(> [data-drawing="vat"]) > .vat-scene {
     z-index: 1;
     grid-column: 2;
     grid-row: 2;
@@ -318,7 +341,7 @@
     margin-top: 48px;
   }
 
-  .kv-monograph .bx .vat.vat:has(> [data-drawing="vat"]) > .vat-ctl {
+  .kv-monograph .bx #fig1.vat:has(> [data-drawing="vat"]) > .vat-ctl {
     z-index: 1;
     grid-column: 2;
     grid-row: 3;
@@ -330,7 +353,7 @@
     background: var(--raised);
   }
 
-  .kv-monograph .bx .vat.vat:has(> [data-drawing="vat"]) > .vat-strip {
+  .kv-monograph .bx #fig1.vat:has(> [data-drawing="vat"]) > .vat-strip {
     grid-row: 4;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 32px;
@@ -338,12 +361,12 @@
   }
 
   .aj-rod {
-    left: calc((100% - var(--content-max)) / 2);
+    inset-inline-start: calc((100% - var(--content-max)) / 2);
     width: calc(var(--content-max) / 2 - 24px);
   }
 
   .aj-cloth {
-    left: calc((100% - var(--content-max)) / 2 + 20px);
+    inset-inline-start: calc((100% - var(--content-max)) / 2 + 20px);
     width: calc(var(--content-max) / 2 - 64px);
     cursor: grab;
   }
