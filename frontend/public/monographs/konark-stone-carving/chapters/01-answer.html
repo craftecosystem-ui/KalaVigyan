@@ -1,7 +1,44 @@
 <section class="kv-ch" id="answer" data-label="The answer" data-rail="Answer" aria-labelledby="answer-h">
 <style>
+.kv-mast:has(+ #answer) { overflow-x: clip; }
+.kv-mast:has(+ #answer) .kv-fig.mast-wheel { box-sizing: border-box; width: 100vw; max-width: none; margin: 0 calc(50% - 50vw); padding: 0; border: 0; }
+.kv-mast:has(+ #answer) .mw-t { margin: 2px 0 8px; font: 600 var(--text-body)/1.3 var(--font-ui); }
+.kv-mast:has(+ #answer) .mw-stage { position: relative; overflow: hidden; height: min(150vw, 74vh); min-height: 400px; background: var(--dye-ksc-khadi); }
+.kv-mast:has(+ #answer) .mw-art { position: absolute; left: 0; top: 50%; width: 100%; aspect-ratio: 960 / 1575; transform: translateY(-50%); }
+.kv-mast:has(+ #answer) .mw-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.kv-mast:has(+ #answer) .mw-bare { position: absolute; inset: 0; background: url(/monographs/konark-stone-carving/drawings/wheel-uncut-780.webp) center / 100% 100%; --mw: 0deg; -webkit-mask-image: conic-gradient(from 180deg at 103.1% 50.3%, #000 0 calc(180deg - var(--mw)), transparent 0); mask-image: conic-gradient(from 180deg at 103.1% 50.3%, #000 0 calc(180deg - var(--mw)), transparent 0); }
+.kv-mast:has(+ #answer) .mw-bare[hidden] { display: none; }
+.kv-mast:has(+ #answer) .mw-light { position: absolute; inset: 0; pointer-events: none; opacity: 0; mix-blend-mode: soft-light; background: linear-gradient(100deg, transparent 0 30%, var(--dye-lime) 50%, transparent 70% 100%); background-size: 260% 100%; }
+@keyframes answer-sweep { 0% { opacity: 0; background-position: 120% 0; } 20% { opacity: .85; } 80% { opacity: .85; } 100% { opacity: 0; background-position: -20% 0; } }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) .kv-mast:has(+ #answer) .mw-light { animation: answer-sweep 5s 600ms var(--ease-out) 1 both; } }
+.kv-mast:has(+ #answer) .mw-cap { box-sizing: border-box; max-width: 100vw; padding: 16px 16px 0; }
+.kv-mast:has(+ #answer) .mw-say { margin: 0; font: 400 var(--text-h3)/1.35 var(--font-reading); text-wrap: balance; }
+.kv-mast:has(+ #answer) .mw-act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.kv-mast:has(+ #answer) .mw-note { min-height: 1.4em; margin: 8px 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+.kv-mast:has(+ #answer) .mw-cap .credit { margin: 6px 0 0; }
+.kv-mast:has(+ #answer) .mast-promise { flex: 1 1 100%; margin: 0 0 var(--space-3); max-width: 46ch; font: 600 var(--text-body)/1.5 var(--font-reading); }
+.kv-mast:has(+ #answer) .mast-more { flex: 1 1 100%; margin: var(--space-3) 0 0; max-width: 60ch; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); }
+@media (max-width: 1023px) { .kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { order: 1; } .kv-mast:has(+ #answer) .kv-mast-grid > .mast-wheel { order: 0; } .kv-mast:has(+ #answer) .kv-mast-grid > .plate { order: 3; } .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { order: 2; } .kv-mast:has(+ #answer) { padding-top: 0; } }
+@media (min-width: 768px) {
+.kv-mast:has(+ #answer) .mw-stage { box-sizing: border-box; width: 100%; max-width: none; height: min(44.45vw, 88vh); min-height: 0; margin-inline: 0; }
+.kv-mast:has(+ #answer) .mw-art { aspect-ratio: 1440 / 700; top: auto; bottom: -3%; transform: none; }
+.kv-mast:has(+ #answer) .mw-bare { background-image: url(/monographs/konark-stone-carving/drawings/wheel-uncut-1440.webp); -webkit-mask-image: conic-gradient(from 270deg at 50% 94%, transparent 0 var(--mw), #000 var(--mw) 180deg, transparent 0); mask-image: conic-gradient(from 270deg at 50% 94%, transparent 0 var(--mw), #000 var(--mw) 180deg, transparent 0); }
+.kv-mast:has(+ #answer) .mw-cap { padding-inline: calc(50vw - 50% + 32px); max-width: none; }
+}
+@media (min-width: 1024px) {
+.kv-mast:has(+ #answer) { padding-top: 0; }
+.kv-mast:has(+ #answer) .kv-mast-grid { grid-template-rows: auto auto 1fr; }
+.kv-mast:has(+ #answer) .kv-mast-grid > .mast-wheel { grid-column: 1 / -1; grid-row: 1; }
+.kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { grid-column: 1; grid-row: 1; align-self: end; position: relative; z-index: 1; margin-bottom: 24px; }
+.kv-mast:has(+ #answer) .mw-cap { min-height: 170px; padding: 18px 0 0; margin-inline: calc(50vw - min(50vw - 32px, var(--mw-half, 640px))); }
+.kv-mast:has(+ #answer) .mw-cap > *, .kv-mast:has(+ #answer) .mw-cap > .credit { margin-left: calc(41.67% + 60px); }
+.kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { grid-column: 1; grid-row: 2 / span 2; }
+.kv-mast:has(+ #answer) .kv-mast-grid > .plate { grid-column: 2; grid-row: 2; }
+}
+@media print { .kv-mast:has(+ #answer) .mast-wheel { margin-inline: 0; } .kv-mast:has(+ #answer) .mw-act, .kv-mast:has(+ #answer) .mw-light { display: none; } .kv-mast:has(+ #answer) .mw-stage { max-height: 90mm; } }
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: 4 / 5; }
 .kv-mast:has(+ #answer) .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+@media (min-width: 1024px) { .kv-mast:has(+ #answer) .plate .ph { width: 100%; aspect-ratio: auto; height: min(56vw, 860px); } .kv-mast:has(+ #answer) .plate .ph img { object-fit: contain; object-position: 50% 50%; } }
 @media (min-width: 1024px) {
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: auto; }
 .kv-mast:has(+ #answer) .plate .ph img { height: auto; }
@@ -21,6 +58,49 @@
 .kv-mast:has(+ #answer) .mast-act [aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo-wash); color: var(--indigo-hover); }
 #fig-one-blow .ob-svg { display: block; width: 100%; height: auto; }
 #fig-one-blow { --fig-drawing-max: 928px; }
+#fig-one-blow { --kc-skin: #A5714D; --kc-skin2: #87573A; --kc-shirt: #C7D3C6; --kc-shirt2: #A5B4A6; --kc-cloth: #5B6166; --kc-cloth2: #454A4F; --kc-hair: #2A2523; --kc-line: #2A211C; --kc-stone: #D9C2B6; --kc-stone2: #B99C8E; --kc-iron: #565B60; --kc-iron2: #8B9196; --kc-wood: #8A5A33; --kc-mat: #B9AE98; }
+#fig-one-blow .kc-sk { fill: var(--kc-skin); stroke: var(--kc-line); stroke-width: 2; stroke-linejoin: round; }
+#fig-one-blow .kc-sk2 { fill: var(--kc-skin2); }
+#fig-one-blow .kc-sh { fill: var(--kc-shirt); stroke: var(--kc-line); stroke-width: 2; stroke-linejoin: round; }
+#fig-one-blow .kc-sh2 { fill: var(--kc-shirt2); }
+#fig-one-blow .kc-tr { fill: var(--kc-cloth); stroke: var(--kc-line); stroke-width: 2; stroke-linejoin: round; }
+#fig-one-blow .kc-tr2 { fill: var(--kc-cloth2); }
+#fig-one-blow .kc-ha { fill: var(--kc-hair); }
+#fig-one-blow .kc-ln { fill: none; stroke: var(--kc-line); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+#fig-one-blow .kc-fo { fill: none; stroke: var(--kc-line); stroke-width: 1.2; stroke-linecap: round; opacity: .55; }
+#fig-one-blow .kc-st { fill: var(--kc-stone); stroke: var(--kc-line); stroke-width: 2; stroke-linejoin: round; }
+#fig-one-blow .kc-st2 { fill: var(--kc-stone2); }
+#fig-one-blow .kc-ir { fill: var(--kc-iron); stroke: var(--kc-line); stroke-width: 1.6; stroke-linejoin: round; }
+#fig-one-blow .kc-ir2 { fill: var(--kc-iron2); }
+#fig-one-blow .kc-wo { fill: var(--kc-wood); stroke: var(--kc-line); stroke-width: 1.6; stroke-linejoin: round; }
+#fig-one-blow .kc-ma { fill: var(--kc-mat); opacity: .45; }
+#fig-one-blow .obb { margin: 0 auto var(--space-6); max-width: 1040px; }
+#fig-one-blow .obb-h { margin: 0 0 var(--space-3); font: 400 var(--text-body)/1.5 var(--font-reading); }
+#fig-one-blow .obb-h2 { padding-top: var(--space-4); border-top: 1px solid var(--rule); }
+#fig-one-blow .obb-svg { display: block; width: 100%; height: auto; overflow: hidden; background: var(--raised); border: 1px solid var(--rule); cursor: pointer; touch-action: manipulation; }
+#fig-one-blow .obb-floor { fill: var(--sunk); }
+#fig-one-blow [data-face] { fill: var(--dye-ksc-khadi); }
+#fig-one-blow .obb-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2; stroke-linejoin: round; }
+#fig-one-blow .obb-top { filter: brightness(1.12); }
+#fig-one-blow [data-obb][data-s="kochila"] [data-face] { fill: var(--dye-ksc-kochila); }
+#fig-one-blow [data-obb][data-s="sahana"] [data-face] { fill: var(--dye-ksc-sahana); }
+#fig-one-blow [data-obb][data-s="muguni"] [data-face] { fill: var(--dye-ksc-muguni); }
+#fig-one-blow .obb-deep { fill: var(--dye-lamp-black); opacity: .55; }
+#fig-one-blow .obb-lit { fill: none; stroke: var(--dye-lime); stroke-width: 2.4; stroke-linecap: round; opacity: .75; }
+#fig-one-blow .obb-star { fill: none; stroke: var(--dye-lime); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .8; }
+#fig-one-blow .obb-bit { stroke: var(--dye-ksc-line); stroke-width: 1; }
+#fig-one-blow .obb-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: var(--space-3); }
+#fig-one-blow .obb-tabs[hidden] { display: none; }
+#fig-one-blow .obb-tabs button { display: grid; gap: 2px; padding: 6px; border: 1px solid var(--rule-strong); border-radius: var(--radius-control, 4px); background: var(--raised); color: var(--ink-1); text-align: left; cursor: pointer; }
+#fig-one-blow .obb-tabs button[aria-pressed="true"] { border-color: var(--indigo); box-shadow: inset 0 0 0 1px var(--indigo); }
+#fig-one-blow .obb-tabs svg { display: block; width: 100%; height: auto; }
+#fig-one-blow .obb-tabs span { font: 600 var(--text-label)/1.3 var(--font-ui); }
+#fig-one-blow .obb-tabs small { font: 400 var(--text-caption)/1.3 var(--font-ui); color: var(--ink-2); }
+#fig-one-blow .obb-act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--space-3); }
+#fig-one-blow .obb-act [hidden] { display: none; }
+#fig-one-blow .obb-say { min-height: 3em; margin: var(--space-2) 0 0; font: 400 var(--text-body-sm)/1.5 var(--font-ui); }
+#fig-one-blow [data-obb]:not([data-s="khadi"]):not([data-s="kochila"]) [data-head="wood"], #fig-one-blow [data-obb][data-s="khadi"] [data-head="iron"], #fig-one-blow [data-obb][data-s="kochila"] [data-head="iron"] { display: none; }
+#fig-one-blow [data-tool] { pointer-events: none; }
 #fig-one-blow .ob-svg { display: block; width: 100%; height: auto; }
 #fig-one-blow .ob-wide { display: none; }
 #fig-one-blow .ob-narrow { max-width: 480px; margin-inline: auto; }
@@ -82,6 +162,47 @@
 #fig-one-blow .ob-bar { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; justify-content: center; margin-top: var(--space-4); }
 #fig-one-blow .ob-bar .seg button, #fig-one-blow .ob-strike { min-height: var(--target); }
 #fig-one-blow .fig-tracing { margin-top: var(--space-2); font: italic 400 var(--text-caption)/1.5 var(--font-reading); color: var(--ink-2); }
+#fig-seven-states .ws-o { pointer-events: none; }
+#fig-seven-states .ws-veil { fill: var(--dye-ksc-khadi); opacity: 0; }
+#fig-seven-states .ws-veil.xx-dim { opacity: 0.66; }
+#fig-seven-states .ws-no circle { r: calc(13px * var(--k, 1)); fill: var(--dye-lamp-black); }
+#fig-seven-states .ws-no .lab { fill: var(--photo-ink-1); }
+#fig-seven-states .fig-key { display: flex; flex-wrap: nowrap; gap: 0; margin: var(--space-4) auto; max-width: var(--wrap, 1200px); padding-inline: 16px; overflow-x: auto; scrollbar-width: thin; }
+#fig-seven-states .fig-key[hidden], #fig-seven-states .wb-go[hidden] { display: none; }
+#fig-seven-states .fig-key button { flex: 1 0 auto; min-width: 96px; min-height: 52px; padding: 8px 10px; border: 0; border-top: 3px solid var(--rule-strong); border-radius: 0; background: none; color: var(--ink-2); text-align: left; }
+#fig-seven-states .fig-key button.wb-past { border-top-color: var(--dye-ksc-khondalite); color: var(--ink-1); }
+#fig-seven-states .fig-key button[aria-pressed="true"] { border-top-color: var(--madder); color: var(--ink-1); font-weight: 600; box-shadow: none; }
+#fig-seven-states .wb-layers, #fig-seven-states .wb-layers > div { position: absolute; inset: 0; }
+@media (max-width: 767px) { #fig-seven-states .wb-layers { transform: scale(1.12); transform-origin: 103.1% 50.3%; } }
+#fig-seven-states .wb-layers img { display: block; width: 100%; height: 100%; object-fit: fill; }
+#fig-seven-states .wb-layers > div { --mw: 180deg; -webkit-mask-image: conic-gradient(from 180deg at 103.1% 50.3%, transparent 0 calc(180deg - var(--mw)), #000 0); mask-image: conic-gradient(from 180deg at 103.1% 50.3%, transparent 0 calc(180deg - var(--mw)), #000 0); }
+#fig-seven-states .wb-layers > div.wb-whole { -webkit-mask-image: none; mask-image: none; }
+@media (min-width: 768px) { #fig-seven-states .wb-layers > div { -webkit-mask-image: conic-gradient(from 270deg at 50% 94%, #000 0 var(--mw), transparent var(--mw) 180deg, #000 0); mask-image: conic-gradient(from 270deg at 50% 94%, #000 0 var(--mw), transparent var(--mw) 180deg, #000 0); } #fig-seven-states .wb-layers > div.wb-whole { -webkit-mask-image: none; mask-image: none; } }
+#fig-seven-states[data-on] .ws-o { opacity: 0; }
+#fig-seven-states .wb-go { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 var(--space-4); }
+#fig-seven-states .wb-go p { flex: 1 1 260px; min-height: 0; margin: 0; }
+#fig-seven-states .wb-h { margin: 0 0 var(--space-3); font: 600 var(--text-label)/1.3 var(--font-ui); }
+#fig-seven-states .wb-steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+#fig-seven-states .wb-steps > li { padding-top: var(--space-3); border-top: 1px solid var(--rule); }
+#fig-seven-states[data-on] .wb-steps > li:not(.wb-now), #fig-seven-states[data-on] .wb-h, #fig-seven-states[data-on] .ws-row { display: none; }
+#fig-seven-states .wb-n { margin: 0 0 var(--space-2); font: 400 var(--text-h3)/1.2 var(--font-display, var(--font-reading)); }
+#fig-seven-states .wb-n b { margin-right: 10px; font-weight: 400; color: var(--madder); }
+#fig-seven-states .wb-steps dl { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3) var(--space-6); margin: 0; }
+#fig-seven-states .wb-steps dt { font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#fig-seven-states .wb-steps dd { margin: 4px 0 0; font: 400 var(--text-body)/1.5 var(--font-reading); }
+@media (min-width: 768px) { #fig-seven-states .wb-steps dl { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#fig-seven-states .xx-n { display: flex; align-items: baseline; gap: 8px; margin-top: 8px; font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-seven-states .xx-n b { font-variant-numeric: lining-nums tabular-nums; color: var(--ink-3); }
+#fig-seven-states .xx-t { margin-top: 4px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+@media print { #fig-seven-states .wb-go, #fig-seven-states .wb-layers { display: none; } #fig-seven-states[data-on] .wb-steps > li, #fig-seven-states[data-on] .wb-h { display: block; } #fig-seven-states[data-on] .ws-row { display: grid; } #fig-seven-states[data-on] .ws-o { opacity: 1; } }
+#fig-seven-states .ws-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: 0 0 var(--space-6); padding: 0; list-style: none; }
+#fig-seven-states .ws-row li { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
+@media (min-width: 640px) { #fig-seven-states .ws-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-seven-states .ws-row { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+#fig-seven-states .fig-status { min-height: 1.4em; margin: 0 0 var(--space-3); }
+#fig-seven-states .fig-body { background: none; }
+#fig-seven-states .ws-row .xx-dim { opacity: 1; }
+#fig-seven-states[data-on] .ws-row li:not(.xx-dim) { border-top-color: var(--ink-1); box-shadow: 0 -2px 0 var(--ink-1); }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -90,8 +211,31 @@
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="answer-h">A chisel scrapes the soft stones and breaks the hard ones</h2>
 <p class="t-lede"><span class="s" data-src="4202c465">Odisha’s stone policy sorts the carvers’ stones into three kinds: granite (muguni) hard, khondolite (sahana pathar) and khadiakanda semi-hard, and kochila, khadi and nalikhadi soft.</span></p>
+<p class="credit">Where this page writes “a carver said” and names no other, an Odisha stone carver is meant, at the Centre’s workshop or field meeting of November 2026. The number leads to the record.</p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig full" id="fig-seven-states" data-script="/monographs/konark-stone-carving/figures/fig-seven-states.js" data-facts="334a8ef6 7cc31d2e 63305081 9984b9e5 298aa044 a6e43f1e a8ef89fb 0c70f61d a7606e41 2d32c27e 0476ba63 eec18b15 967aae98 bf8b2a9b f8a10545 061239a4 b22cb620 662d1930 440342ef e1fdbbdd 743671ab" aria-labelledby="fig-seven-states-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-seven-states-t">One wheel, seven states, each carved a little further than the last</h3>
+<p class="chart-dek">Press a step and the whole wheel is taken to it; go on, and the stone falls. Every state is cut in one wheel, under one low light from the left. The seven are those of <a class="kv-figref inline" href="#fig-murti-stages" data-fig-ref></a>.</p>
+</figcaption>
+<div class="fig-key" role="toolbar" aria-label="Carve the wheel, step by step" hidden><button type="button" aria-pressed="false" data-c="s1">1 Pencil</button><button type="button" aria-pressed="false" data-c="s2">2 Scored</button><button type="button" aria-pressed="false" data-c="s3">3 Roughed out</button><button type="button" aria-pressed="false" data-c="s4">4 Planes</button><button type="button" aria-pressed="false" data-c="s5">5 Drilled</button><button type="button" aria-pressed="false" data-c="s6">6 Detailed</button><button type="button" aria-pressed="false" data-c="s7">7 Finished</button><button type="button" class="wb-all" aria-pressed="true" data-c="all">All seven</button></div>
+<div class="fig-stage"><div class="fig-art" style="--art-w: 1440; --art-h: 700; --art-phone-w: 390; --art-phone-h: 640"><picture><source media="(max-width: 767px)" srcset="/monographs/konark-stone-carving/drawings/wheel-seven-states-phone-960.webp" width="960" height="1575"><img src="/monographs/konark-stone-carving/drawings/wheel-seven-states-1920.webp" srcset="/monographs/konark-stone-carving/drawings/wheel-seven-states-1920.webp 1920w, /monographs/konark-stone-carving/drawings/wheel-seven-states-2560.webp 2560w" sizes="100vw" width="1920" height="933" alt="Half a stone wheel lying on a ledge, carved a little further from left to right. At the left only a drawn outline on the bare block, then the line scored in, then a roughed-out mass with chisel furrows, spokes and rim blocked out as planes, recesses full of drilled holes, a rim and spokes carved with toothed tool marks still on them, and at the right the finished wheel with scrolls, rosettes and beaded spokes. The light comes low from the left." loading="lazy" decoding="async"></picture>
+<svg class="ws-o art-desk" data-fit viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="ws-veil" data-k="s1" d="M720 658L40.0 658.0A680 680 0 0 1 107.3 363.0Z"/><g class="ws-no" transform="translate(101.9 516.9)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">1</text></g><path class="ws-veil" data-k="s2" d="M720 658L107.3 363.0A680 680 0 0 1 296.0 126.4Z"/><g class="ws-no" transform="translate(224.3 262.7)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">2</text></g><path class="ws-veil" data-k="s3" d="M720 658L296.0 126.4A680 680 0 0 1 568.7 -5.0Z"/><g class="ws-no" transform="translate(444.9 86.8)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">3</text></g><path class="ws-veil" data-k="s4" d="M720 658L568.7 -5.0A680 680 0 0 1 871.3 -5.0Z"/><g class="ws-no" transform="translate(720.0 24.0)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">4</text></g><path class="ws-veil" data-k="s5" d="M720 658L871.3 -5.0A680 680 0 0 1 1144.0 126.4Z"/><g class="ws-no" transform="translate(995.1 86.8)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">5</text></g><path class="ws-veil" data-k="s6" d="M720 658L1144.0 126.4A680 680 0 0 1 1332.7 363.0Z"/><g class="ws-no" transform="translate(1215.7 262.7)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">6</text></g><path class="ws-veil" data-k="s7" d="M720 658L1332.7 363.0A680 680 0 0 1 1400.0 658.0Z"/><g class="ws-no" transform="translate(1338.1 516.9)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">7</text></g></svg>
+<svg class="ws-o art-phone" data-fit viewBox="0 0 390 640" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="ws-veil" data-k="s1" d="M402 322L402.0 -38.0A360 360 0 0 0 245.8 -2.3Z"/><g class="ws-no" transform="translate(332.6 17.8)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">1</text></g><path class="ws-veil" data-k="s2" d="M402 322L245.8 -2.3A360 360 0 0 0 120.5 97.5Z"/><g class="ws-no" transform="translate(207.5 78.1)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">2</text></g><path class="ws-veil" data-k="s3" d="M402 322L120.5 97.5A360 360 0 0 0 51.0 241.9Z"/><g class="ws-no" transform="translate(120.9 186.6)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">3</text></g><path class="ws-veil" data-k="s4" d="M402 322L51.0 241.9A360 360 0 0 0 51.0 402.1Z"/><g class="ws-no" transform="translate(90.0 322.0)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">4</text></g><path class="ws-veil" data-k="s5" d="M402 322L51.0 402.1A360 360 0 0 0 120.5 546.5Z"/><g class="ws-no" transform="translate(120.9 457.4)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">5</text></g><path class="ws-veil" data-k="s6" d="M402 322L120.5 546.5A360 360 0 0 0 245.8 646.3Z"/><g class="ws-no" transform="translate(207.5 565.9)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">6</text></g><path class="ws-veil" data-k="s7" d="M402 322L245.8 646.3A360 360 0 0 0 402.0 682.0Z"/><g class="ws-no" transform="translate(332.6 626.2)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">7</text></g></svg><div class="wb-layers" aria-hidden="true"></div></div></div>
+<div class="fig-body"><div class="wb-go" hidden><button class="kv-btn" type="button" data-wb="-1">One step back</button><button class="kv-btn" type="button" data-wb="1">Next step</button><p class="fig-status" data-fig-status role="status"></p></div>
+<ol class="ws-row"><li data-k="s1"><p class="xx-n"><b>1</b>Pencil</p><p class="xx-t">the outline drawn on the sized block</p></li><li data-k="s2"><p class="xx-n"><b>2</b>Scored</p><p class="xx-t">the pencil line cut in with a tool</p></li><li data-k="s3"><p class="xx-n"><b>3</b>Roughed out</p><p class="xx-t">the outer stone knocked away</p></li><li data-k="s4"><p class="xx-n"><b>4</b>Planes</p><p class="xx-t">the block broken into its main planes</p></li><li data-k="s5"><p class="xx-n"><b>5</b>Drilled</p><p class="xx-t">recesses drilled to depth</p></li><li data-k="s6"><p class="xx-n"><b>6</b>Detailed</p><p class="xx-t">features carved, tool marks left</p></li><li data-k="s7"><p class="xx-n"><b>7</b>Finished</p><p class="xx-t">tool marks gone, surfaces finished</p></li></ol>
+<h4 class="wb-h">Each step: what comes off, with what, and how long</h4>
+<ol class="wb-steps"><li data-step="s1"><p class="wb-n"><b>1</b>Pencil</p><dl><div><dt>What comes off</dt><dd>Nothing yet. <span class="s" data-src="a7606e41">Before that the block has been gauged from all four sides to find where its grain aligns, since one mistake destroys the piece.</span></dd></div><div><dt>With what</dt><dd><span class="s" data-src="9984b9e5">For stencils drawn on the stone, D’source lists a red oxide solution.</span> Here the first line is the pencil’s.</dd></div><div><dt>How long</dt><dd>No source gives a time for the line.</dd></div></dl></li><li data-step="s2"><p class="wb-n"><b>2</b>Scored</p><dl><div><dt>What comes off</dt><dd>A hair’s breadth, along the line. <span class="s" data-src="298aa044">The pencil sketch is scored over with a tool, a carver said, because pencil rubs off as the work goes on.</span></dd></div><div><dt>With what</dt><dd>The point of a tool, drawn along the pencil.</dd></div><div><dt>How long</dt><dd>No source gives a time for the scoring.</dd></div></dl></li><li data-step="s3"><p class="wb-n"><b>3</b>Roughed out</p><dl><div><dt>What comes off</dt><dd><span class="s" data-src="2d32c27e">Large portions of stone are knocked off first, the EPCH report says.</span></dd></div><div><dt>With what</dt><dd><span class="s" data-src="2d32c27e">A point chisel, a hefty steel bar pointed at one end, and a pitching tool, a wedge with a broad flat edge that splits the stone, both under a mason’s driving hammer.</span> <span class="s" data-src="a6e43f1e">A carver at the workshop names the tagi for this step.</span></dd></div><div><dt>How long</dt><dd><span class="s" data-src="0476ba63">Not counted, but felt: forceful roughing out brings body ache for two to four days, a carver said.</span></dd></div></dl></li><li data-step="s4"><p class="wb-n"><b>4</b>Planes</p><dl><div><dt>What comes off</dt><dd><span class="s" data-src="eec18b15">The peaks and troughs the earlier tools leave.</span></dd></div><div><dt>With what</dt><dd><span class="s" data-src="eec18b15">Claw tools, after the stone point.</span></dd></div><div><dt>How long</dt><dd>No source gives a time for the planes.</dd></div></dl></li><li data-step="s5"><p class="wb-n"><b>5</b>Drilled</p><dl><div><dt>What comes off</dt><dd><span class="s" data-src="7cc31d2e">Stone out of the deep places, the surface being drilled to various depths.</span></dd></div><div><dt>With what</dt><dd><span class="s" data-src="967aae98">A drilling machine is on D’source’s list, a spinning tool that carves out the fine folding of the stone.</span> <span class="s" data-src="bf8b2a9b">The GI application lists a hand drill.</span></dd></div><div><dt>How long</dt><dd><span class="s" data-src="f8a10545">The slowest stone of all: the crevices take four days where the rest of the piece takes one, a carver said, because the tools cannot get into them.</span></dd></div></dl></li><li data-step="s6"><p class="wb-n"><b>6</b>Detailed</p><dl><div><dt>What comes off</dt><dd><span class="s" data-src="061239a4">Little by weight, and most of what one sees: once the rough work is over, the details are carved.</span></dd></div><div><dt>With what</dt><dd><span class="s" data-src="061239a4">Finer tools than before, D’source writes.</span> Their marks still stand on this rim.</dd></div><div><dt>How long</dt><dd><span class="s" data-src="b22cb620">On hard stone, with diamond tools: four to five days of slow work, and about seven to eight for the hair, face and ears, a carver said.</span></dd></div></dl></li><li data-step="s7"><p class="wb-n"><b>7</b>Finished</p><dl><div><dt>What comes off</dt><dd><span class="s" data-src="63305081">The tool marks, taken off with flat chisels.</span> <span class="s" data-src="662d1930">Of each kilo that was worked, 300 to 350 grams are left, by one carver’s reckoning.</span></dd></div><div><dt>With what</dt><dd><span class="s" data-src="440342ef">A polishing stone, a sandy stone ordered from outside,</span> <span class="s" data-src="e1fdbbdd">and sandpaper, which must be thin, for thick paper pits the surface.</span></dd></div><div><dt>How long</dt><dd><span class="s" data-src="743671ab">For a whole piece a carver counts 8 to 15 days of labour.</span></dd></div></dl></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn after a wheel of the Sun Temple in a <a href="https://commons.wikimedia.org/wiki/File:Wheel_engraved_in_the_13th_century_built_Konark_Sun_Temple_in_Orissa,_India.jpg" rel="noopener" target="_blank">photograph by Joydeep Chakraborty</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via Wikimedia Commons, and this drawing is under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">same licence</a>. The states are drawn, not photographed. The first line is in pencil, as the carver of <a class="kv-figref inline" href="#fig-pencil-line" data-fig-ref></a> draws it. The spokes and their medallions stand as in the photograph; the carving inside them and on the rim is simplified: rosettes stand where the wheel has figures, plain spirals where its rim is carved. The states are those of today’s carvers and the GI journal; no source here records how the temple’s own wheels were cut. The days and tools under the steps were told of murtis and small pieces, not of a wheel.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
 </div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-one-blow" data-script="/monographs/konark-stone-carving/figures/fig-one-blow.js" data-facts="17301c64 4202c465 a3d4627c 6de2355b 7687427a 7e4e9aa0 4800f2a2 4c8dcb82 748abd48" aria-labelledby="fig-one-blow-t">
@@ -100,7 +244,18 @@
 <h3 class="chart-title" id="fig-one-blow-t">One blow, four stones: two are scraped, two are chiselled out</h3>
 <p class="chart-dek"><span class="s" data-src="17301c64">Odisha Tourism writes that the harder stones are worked by chiselling out the extra material, the softer ones by scraping it out with a sharp, flat-edged iron tool.</span></p>
 </figcaption>
-<div class="fig-body"><div class="fig-dn">
+<div class="fig-body"><div class="obb" data-obb>
+<p class="obb-h"><b>Your turn.</b> Choose a stone, then work it. Every mark stays: stone does not close again.</p>
+<div class="obb-tabs" role="group" aria-label="Stone on the bench" hidden><button type="button" data-s="khadi" aria-pressed="true"><svg viewBox="180 190 380 150" aria-hidden="true" focusable="false"><path class="ob-khadi" d="M180 190H560V340H180Z"/><g data-mini="khadi"></g></svg><span>Khadi</span><small>soft</small></button><button type="button" data-s="kochila" aria-pressed="false"><svg viewBox="180 190 380 150" aria-hidden="true" focusable="false"><path class="ob-kochila" d="M180 190H560V340H180Z"/><g data-mini="kochila"></g></svg><span>Kochila</span><small>soft</small></button><button type="button" data-s="sahana" aria-pressed="false"><svg viewBox="180 190 380 150" aria-hidden="true" focusable="false"><path class="ob-sahana" d="M180 190H560V340H180Z"/><g data-mini="sahana"></g></svg><span>Sahana</span><small>semi-hard</small></button><button type="button" data-s="muguni" aria-pressed="false"><svg viewBox="180 190 380 150" aria-hidden="true" focusable="false"><path class="ob-muguni" d="M180 190H560V340H180Z"/><g data-mini="muguni"></g></svg><span>Muguni</span><small>hard</small></button></div>
+<svg class="obb-svg" viewBox="0 0 720 420" role="img" aria-labelledby="obb-t obb-d"><title id="obb-t">One stone on the bench, a chisel held to it</title><desc id="obb-d">A block of stone fills the lower half. One hand holds the chisel on its face; the other swings the striker: a wooden mallet for khadi and kochila, an iron hammer for sahana and muguni. Struck or scraped, each stone keeps its own scar: a groove and powder, a small clean cut, a chip broken off, a star of cracks. The shapes of the scars are drawn, not measured.</desc>
+<path class="obb-floor" d="M0 400H720V420H0Z"/><path class="obb-top" data-face d="M96 226L190 186L566 180L640 220L352 236Z"/><path class="obb-face" data-face d="M96 226L352 236L640 220L632 396L352 404L104 396Z"/><path class="obb-edge" d="M96 226L190 186L566 180L640 220L632 396L352 404L104 396ZM96 226L352 236L640 220M352 236V404"/>
+<g data-marks></g><g data-fly></g>
+<g data-tool transform="translate(20 -178)"><g data-lean><g class="obb-hold"><path class="kc-ir" d="M339 286L351 288L330 404L320 424L314 422L317 402Z"/><path class="kc-ir2" d="M341 292L345 293L323 404L319 408Z"/><path class="kc-sh" d="M390 322L640 250L700 330L392 372Z"/><path class="kc-sh2" d="M392 372L700 330L690 300L391 356Z"/><path class="kc-sh" d="M394 322L382 326L380 370L394 370Z"/><path class="kc-sk" d="M384 330C368 326 356 324 346 326C334 322 320 326 316 334C310 338 309 348 313 353C309 359 310 368 316 372C314 380 320 388 330 387C340 390 352 386 360 378C370 372 378 368 384 366Z"/><path class="kc-ln" d="M313 353C322 350 334 351 342 355M316 372C324 368 334 368 342 372M317 335C324 333 336 334 344 339M344 339C352 344 352 352 342 355C350 360 350 368 342 372C346 378 342 384 334 387"/><path class="kc-sk" d="M372 330C358 318 344 312 334 316C328 319 330 326 337 328C346 331 354 338 362 344"/></g></g><g data-swing><path class="kc-sk" d="M238 322L222 288L150 330L164 368Z"/><path class="kc-sh" d="M160 324L-60 418L-20 500L184 362Z"/><path class="kc-sh2" d="M-20 500L184 362L178 352L-34 470Z"/><g data-head="iron"><path class="kc-wo" d="M222 291L324 240L330 252L226 305Z"/><path class="kc-ir" d="M318 222L338 212L364 264L358 276L344 280L336 272Z"/><path class="kc-ir2" d="M324 225L334 220L356 264L351 268Z"/></g><g data-head="wood"><path class="kc-wo" d="M222 291L316 244L322 256L226 305Z"/><path class="kc-wo" d="M300 214L352 188L380 252L328 278Z"/><path class="kc-fo" d="M312 218L336 266M330 209L354 257"/></g><path class="kc-sk" d="M214 292C220 280 232 270 244 266C254 260 262 264 263 272C270 272 274 280 271 287C276 291 276 300 270 304C270 312 262 318 254 317C246 324 234 328 226 322C214 318 208 304 214 292Z"/><path class="kc-ln" d="M263 272C258 278 250 282 242 284M271 287C264 293 254 297 246 298M270 304C262 309 252 311 246 310"/><path class="kc-sk" d="M218 288C226 276 238 268 248 272C253 276 248 282 240 284C234 287 230 292 228 298"/></g></g></svg>
+<div class="obb-act"><button class="kv-btn" type="button" data-do="strike" hidden>Strike</button><button class="kv-btn" type="button" data-do="scrape" hidden>Scrape</button><button class="kv-btn sm" type="button" data-do="fresh" hidden>Four fresh stones</button></div>
+<p class="obb-say" data-obb-say role="status">Khadi, soft. Two accounts, two ways: struck with a wooden mallet, or scraped with a flat-edged iron tool.</p>
+</div>
+<p class="obb-h obb-h2"><b>The four side by side</b>, with a lens on each stroke.</p>
+<div class="fig-dn">
 <div class="fig-drawing">
 <svg class="ob-svg ob-narrow" viewBox="0 0 328 484" data-fit role="img" aria-labelledby="fig-one-blow-narrow-t fig-one-blow-sd"><title id="fig-one-blow-narrow-t">One blow on four stones, each with a lens on its strike</title><desc id="fig-one-blow-sd">Four stones in the carvers' order, each a block traced from a photograph and filled in its own sampled colour, each struck once through a chisel. Khadi, ultra soft and white, soft by the stone policy: struck with the wooden mallet it is scraped, a clean groove and a curl of powder, powder fallen at its foot; in the lens the chisel edge slides between sheets of talc and lifts them. Kochila, harder and greenish, soft: struck with the wooden mallet it is scraped, a thin flake shaved along its sheets; the lens shows sheets of chlorite parting. Sahana, harder and pinkish, semi-hard: struck with the iron hammer through the chisel it is chiselled out, a chip lifted from its edge; in the lens the edge stops against hard grains of garnet and quartz and a crack runs round them. Muguni, hardest and black, hard: struck with the iron hammer it is chiselled out, a crushed crater, cracks and a chunk flying; the lens shows hard grains. The wooden mallet, the iron hammer and the chisel are traced from the carvers' photographs on one-inch grids and drawn at one scale with each other; the blocks are traced from other photographs and are not to that scale.</desc><defs><filter id="fig-one-blow-grit-n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.25"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs><g class="ob-cell" data-stone="khadi">
 <rect class="ob-pick" x="2" y="2" width="160" height="236" rx="6"/>
