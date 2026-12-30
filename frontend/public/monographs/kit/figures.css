@@ -320,6 +320,7 @@ main#kv-main:has(.fig-stage.bleed) {
 
   body.kv-wide .kv-fig > .fig-foot > .fig-status {
     flex: 1 1 100%;
+    max-width: none;
   }
 
   body.kv-wide .kv-fig > .fig-foot > .fig-cap ~ .fig-status {
