@@ -35,7 +35,7 @@ BP.figure('fig-flask', function (fig, kit) {
   function world(s) { view.translate(PIVOT.x, PIVOT.y); view.rotate(LEAN * s.lean); view.translate(-PIVOT.x, -PIVOT.y); }
   function half(side, open) {
     view.save(); view.translate(side * open * 190, open * 26); view.translate(side < 0 ? 190 : 1010, FLOOR); view.rotate(side * open * 0.34); view.translate(side < 0 ? -190 : -1010, -FLOOR);
-    view.beginPath(); if (side < 0) view.rect(0, 0, 560, HIGH); else view.rect(560, 0, 640, HIGH); view.clip(); view.globalAlpha = 1 - open * 0.35; put('coat'); put('clay'); view.restore();
+    view.beginPath(); if (side < 0) view.rect(0, 0, 560, HIGH); else view.rect(560, 0, 640, HIGH); view.clip(); view.globalAlpha = 1 - open * 0.35; put('clay'); view.restore();
   }
   function paint() {
     var narrow = stage.clientWidth < 600, wide = narrow ? 960 : WIDE, s = state(at, part);

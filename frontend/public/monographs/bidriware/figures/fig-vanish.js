@@ -31,7 +31,7 @@ BP.figure('fig-vanish', function (fig, kit) {
     }
     pen.beginPath(); left.concat(right).forEach(function (p, n) { if (n) pen.lineTo(p[0], p[1]); else pen.moveTo(p[0], p[1]); }); pen.closePath();
   }
-  function groove(depth) { var d = DEEP * depth; pen.moveTo(MID - 45, FACE); pen.lineTo(MID - wall(d), FACE + d); pen.lineTo(MID + wall(d), FACE + d); pen.lineTo(MID + 45, FACE); }
+  function groove(depth) { var d = DEEP * depth; pen.lineTo(MID - 45, FACE); pen.lineTo(MID - wall(d), FACE + d); pen.lineTo(MID + wall(d), FACE + d); pen.lineTo(MID + 45, FACE); }
   function section() {
     if (!ready) return;
     var narrow = cutaway.clientWidth < 520 && window.innerWidth < 600, wide = narrow ? 640 : 900;

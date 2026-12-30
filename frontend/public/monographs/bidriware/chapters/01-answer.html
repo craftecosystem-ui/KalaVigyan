@@ -83,6 +83,30 @@
 @media print {
 #fig-bath .bt-play { display: none; }
 }
+#fig-your-tile .yt-line { margin-bottom: var(--space-4); }
+#fig-your-tile .yt-line .kv-pick, #fig-your-tile .yt-do .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+#fig-your-tile .kv-pick button { min-height: var(--target); }
+#fig-your-tile .yt-line [aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo-wash); color: var(--indigo-hover); }
+#fig-your-tile [hidden] { display: none; }
+#fig-your-tile .yt-stage { position: relative; aspect-ratio: 1720 / 800; background: var(--dye-bidri-black); border-radius: var(--radius-plate); overflow: hidden; }
+#fig-your-tile .yt-stage > img, #fig-your-tile .yt-stage > canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+#fig-your-tile .yt-stage > canvas { visibility: hidden; }
+#fig-your-tile .yt-stage.awake > canvas { visibility: visible; }
+#fig-your-tile .yt-stage.at-work > canvas { touch-action: none; cursor: crosshair; }
+#fig-your-tile .yt-take { position: absolute; inset: auto 0 10%; margin-inline: auto; width: max-content; max-width: 88%; min-height: 52px; padding: 12px 22px; border: 2px solid var(--photo-ink-1); border-radius: 6px; background: var(--dye-bidri-black); color: var(--photo-ink-1); font: 600 var(--text-body-sm)/1.3 var(--font-ui); cursor: pointer; }
+#fig-your-tile .yt-take:hover { background: var(--photo-ink-1); color: var(--dye-bidri-black); }
+#fig-your-tile .yt-do { display: grid; gap: var(--space-3); margin-top: var(--space-4); }
+#fig-your-tile .fig-status { min-height: 2.8em; margin: 0; }
+#fig-your-tile .yt-rows { display: grid; gap: var(--space-5) var(--space-5); margin: var(--space-6) 0 0; padding: 0; list-style: none; }
+#fig-your-tile .yt-rows li { padding-top: var(--space-3); border-top: 4px solid var(--rule-strong); }
+#fig-your-tile .yt-rows li.on { border-color: var(--indigo); }
+#fig-your-tile .yt-hand { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--space-4); align-items: center; max-width: 560px; margin-top: var(--space-6); }
+#fig-your-tile .yt-hand .ph { background: none; }
+#fig-your-tile .yt-hand img { width: 84px; height: auto; }
+@media (max-width: 767px) { #fig-your-tile .yt-stage { aspect-ratio: 1; } }
+@media (min-width: 600px) { #fig-your-tile .yt-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-your-tile .yt-rows { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media print { #fig-your-tile .yt-stage > canvas, #fig-your-tile .yt-take { display: none; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -90,7 +114,7 @@
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="answer-h">One bath, and one metal in four turns black</h2>
-<p class="t-lede"><span class="s" data-src="50559522">The black forms on zinc that holds 2 to 10 per cent copper, but not on pure zinc, and not on brass.</span> That narrow window is the craft: <a class="kv-figref inline" href="#fig-ruler" data-fig-ref></a> sets every recipe beside it, and <a class="kv-figref inline" href="#fig-three-answers" data-fig-ref></a> the three accounts of what the black is.</p>
+<p class="t-lede"><span class="s" data-src="50559522">The black forms on zinc that holds 2 to 10 per cent copper, but not on pure zinc, and not on brass.</span> That narrow window is the craft: <a class="kv-figref inline" href="#fig-ruler" data-fig-ref></a> sets every recipe beside it, and <a class="kv-figref inline" href="#fig-three-answers" data-fig-ref></a> the three accounts of what the black is. Or make a tile yourself first: <a class="kv-figref inline" href="#fig-your-tile" data-fig-ref></a>.</p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
@@ -124,6 +148,34 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status" aria-live="polite"></p>
 <p class="fig-cap">The strips are drawn, half in and half out of the bath, so that before and after stand in one picture. The sources give no result for the hatched stretch. The photographs are Rolla and colleagues’.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-your-tile" data-script="/monographs/bidriware/figures/fig-your-tile.js" data-facts="69981fc3 db219978 2931b0bd 58f97019 1ea648de 2b90646f 31b59f80 301fd438 a5f7b6dd 1bbc056a 654d3cf4 5daf44e5 014f6589 7368f3d0 f20f2ee0" aria-labelledby="fig-your-tile-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-your-tile-t">Make a tile yourself, from the melt to the oil</h3>
+<p class="chart-dek"><span class="s" data-src="69981fc3">Ten operations make a bidri piece, in the order the makers’ application gives.</span> From the fifth to the eighth the tools are yours: draw what you like, hammer silver into it, file it until you can hardly see it, and lower it into the bath.</p>
+</figcaption>
+<div class="fig-body"><div class="yt-line" data-acts hidden><div class="kv-pick" role="group" aria-label="The ten steps"><button class="kv-btn sm" type="button" data-step="0" aria-pressed="false">1. Melt</button><button class="kv-btn sm" type="button" data-step="1" aria-pressed="false">2. Cast</button><button class="kv-btn sm" type="button" data-step="2" aria-pressed="false">3. Smooth</button><button class="kv-btn sm" type="button" data-step="3" aria-pressed="false">4. Black for now</button><button class="kv-btn sm" type="button" data-step="4" aria-pressed="false">5. Cut</button><button class="kv-btn sm" type="button" data-step="5" aria-pressed="false">6. Set the wire</button><button class="kv-btn sm" type="button" data-step="6" aria-pressed="false">7. File</button><button class="kv-btn sm" type="button" data-step="7" aria-pressed="false">8. Dip</button><button class="kv-btn sm" type="button" data-step="8" aria-pressed="false">9. Dry</button><button class="kv-btn sm" type="button" data-step="9" aria-pressed="true">10. Oil</button></div></div>
+<div class="yt-stage"><img src="/monographs/bidriware/drawings/tile-ten-states-1720.webp" width="1720" height="800" alt="One broad tile in ten upright strips, from left to right. Bright metal fills a brown mould set in red clay; a rough grey casting; the same metal smoothed pale; a passing black; a flower and a zigzag border cut into it; silver wire hammered into the lines; everything filed pale, the drawing almost gone; brown mud rising over black metal and silver; the piece dry and dull; and the piece oiled, deep black with bright silver." loading="lazy" decoding="async"><canvas width="1720" height="800" role="img" aria-label="Your tile"></canvas><button class="yt-take" type="button" data-take hidden>Make it from the beginning</button></div>
+<div class="yt-do" data-acts hidden><p class="fig-status" data-fig-status role="status" aria-live="polite">A finished tile. Make it from the beginning, or press any step above.</p>
+<div class="kv-pick"><button class="kv-btn sm" type="button" data-a="next">Next step</button><button class="kv-btn sm" type="button" data-a="whole">Oil it again</button><button class="kv-btn sm" type="button" data-a="all">Run all ten</button><button class="kv-btn sm" type="button" data-a="save">Save my tile</button><button class="kv-btn sm" type="button" data-a="new">A new tile</button></div></div>
+<ol class="yt-rows">
+<li data-row="0"><p class="ah">1. Melt</p><p class="an"><span class="s" data-src="db219978">Zinc goes into the crucible first and copper after it, over a coal fire.</span> <span class="s" data-src="2931b0bd">One recipe: 95 parts zinc, 5 parts copper, 800 °F.</span></p></li>
+<li data-row="1"><p class="ah">2. Cast</p><p class="an"><span class="s" data-src="58f97019">The metal sets within a few minutes, and the box is opened after five.</span> How the mould is made: <a class="kv-figref inline" href="#fig-flask" data-fig-ref></a>.</p></li>
+<li data-row="2"><p class="ah">3. Smooth</p><p class="an"><span class="s" data-src="1ea648de">The rough casting goes on the lathe and under the file, or to a buffing machine.</span></p></li>
+<li data-row="3"><p class="ah">4. Black for now</p><p class="an"><span class="s" data-src="2b90646f">A wash of copper sulphate blackens the pale metal for a while, so that the maker can see the line while cutting it.</span></p></li>
+<li data-row="4"><p class="ah">5. Cut</p><p class="an"><span class="s" data-src="31b59f80 301fd438">The chisel sits in the left hand, the hammer in the right, and the cut runs from right to left.</span> <span class="s" data-src="a5f7b6dd">A bed of wax with ash or sawdust holds the piece still.</span></p></li>
+<li data-row="5"><p class="ah">6. Set the wire</p><p class="an"><span class="s" data-src="1bbc056a">A flat chisel holds the wire on the line, and the hammer drives it in.</span> See it from the side in <a class="kv-figref inline" href="#fig-vanish" data-fig-ref></a>.</p></li>
+<li data-row="6"><p class="ah">7. File</p><p class="an"><span class="s" data-src="654d3cf4">Silver and metal come to one level, the passing black goes with the dust, and the face is left smooth and white as zinc.</span> Can you still find your drawing?</p></li>
+<li data-row="7"><p class="ah">8. Dip</p><p class="an"><span class="s" data-src="5daf44e5">The boiling bath of fort earth and ammonium chloride turns the alloy black. The silver keeps its colour.</span></p></li>
+<li data-row="8"><p class="ah">9. Dry</p><p class="an"><span class="s" data-src="014f6589">Out of the solution, the piece dries for five to ten minutes.</span></p></li>
+<li data-row="9"><p class="ah">10. Oil</p><p class="an"><span class="s" data-src="7368f3d0">Last, the piece is washed in water and rubbed with groundnut or coconut oil.</span> <span class="s" data-src="f20f2ee0">The oil deepens the black.</span></p></li>
+</ol>
+<figure class="plate yt-hand" id="pic-hand-and-chisel"><div class="ph"><img data-hand src="/monographs/bidriware/img/hand-and-chisel-600.webp" width="600" height="640" alt="A brown hand holds a short, dark iron chisel upright between thumb and fingers." loading="lazy" decoding="async"></div><figcaption><p class="cap">The hand that works here belongs to a maker in Hyderabad. The whole photograph is in <a class="kv-figref inline" href="#fig-bench" data-fig-ref></a>.</p><p class="credit" data-credit="hand-and-chisel"></p></figcaption></figure></div>
+<div class="fig-foot">
+<p class="fig-cap">The metal, the clay, the wax, the hammer, the file and the mud are drawn, and the work goes far faster than on a bench. The tile is ours: a flat piece shows the steps best. One chisel stands in here for two: cutting and setting each have their own, in <a class="kv-figref inline" href="#fig-kalams" data-fig-ref></a>.</p>
 <p class="src-line" data-src-line></p>
 </div>
 </figure></div>
