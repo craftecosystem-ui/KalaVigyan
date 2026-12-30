@@ -76,11 +76,11 @@ All 18 chapters are on the page, on published facts only. Drafted facts do not c
 | 52750771258 | eb1419bd | passed | fig-sunlight recoloured, two source lists trimmed |
 | 52751420765 | 7ffcf049 | passed | fig-pressed-lifted and one note on royal houses added; market at 1440, and in dark at 360. The page before the pictures used by permission |
 | 52756896488 | aec78565 | passed | every chapter at 1440 light, and at 360 light and dark; the picture from above was too large and stands at half width since |
-| 52761285709 | ffcc7160 | passed | every chapter at **1920 light and 1440 dark**, by a temporary branch with other widths in the runner, deleted after the look. No fault seen. **The page as it stands** |
+| 52761285709 | ffcc7160 | not a gate run (its widths were changed) | chapters 1 to 17 at **1920 light and 1440 dark**, on small sheets, by a temporary branch with other widths in the runner, deleted after the look. No broken layout seen. **1920 dark was not rendered**, nor the last chapter looked at in these two |
 
 Every chapter was seen at 1440 wide in light and at 360 wide in light or dark. Long chapters come from the runner in two sheets (`-2`): open both. Advisory notes: no blank column is left. Dark strokes and fills still listed are the drawn cloth's own colours, on a light ground or inside a light rim, and most are alike in light and dark. The runner now counts 24 strokes and 15 fills (20 and 13 before), since the new drawings lie on light sheets too and its check measures against the dark page. Each chapter with one was opened in dark at 360: nothing drawn was lost to sight.
 
-**The facts read against their quotes (30 December, evening).** The reading that mended the waiting facts was then turned on the page: every cited sentence was set beside its published facts by script, and those with words the facts lack were read. Three said more or less than their source and were put right: the units' waste water ("primarily treated", not "each unit"), the same in the last chapter, and what two sources name in the mud. The figures in `waiting/` follow the mended facts.
+**The facts read against their quotes (30 December, evening).** The reading that mended the waiting facts was then turned on the page: every cited sentence was set beside its published facts by script, and those with words the facts lack were read. Fifteen places were put right. Three said more than their source: the units' waste water ("primarily treated", not "each unit"), the same in the last chapter, and what two sources name in the mud. The others had lost their source's "usually", "generally", "mostly" or "about", or used a stronger word ("above all"). The figures in `waiting/` follow the mended facts.
 
 ### Against the bar (30 December)
 

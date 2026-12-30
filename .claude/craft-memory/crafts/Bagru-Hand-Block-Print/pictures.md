@@ -1,12 +1,12 @@
 # Bagru Hand Block Print: pictures
 
-Picture slots for the figures in `storyboard.md`, with real candidates. Checked 2026-12-30. **Nothing was downloaded for the page.** Licence, author and pixel size were read from each file's own record (Commons' file record, Flickr's own page, the museum's page) unless a row says otherwise. Except for the seven field photographs, seen as small previews, **no picture was looked at**: what it shows is its page's own description, and the builder opens every file before writing a label.
+Picture slots for the figures in `storyboard.md`, with real candidates. Checked 2026-12-30. This was the plan before the page was built; the 38 pictures now on the page are listed with their credits in the page's own `pictures.md`. Licence, author and pixel size were read from each file's own record (Commons' file record, Flickr's own page, the museum's page) unless a row says otherwise. Except for the seven field photographs, seen as small previews, **no picture was looked at**: what it shows is its page's own description, and the builder opens every file before writing a label.
 
 ## Rules
 
 - Search every good open source; the site's field photographs stand beside the others, never instead. No generated picture.
 - Usable: public domain, CC0, CC BY, CC BY-SA, and non-commercial licences, each with its credit. A no-derivatives picture is shown whole.
-- A V&A picture: 768 px at most on the longest side, five years, at most a quarter of the page's pictures.
+- A V&A picture under the museum's standard terms: 768 px at most on the longest side, five years, at most a quarter of the page's pictures. One shown by the owner's permission may be larger (below).
 - A shop's or a museum's caption is not a fact. A picture's place is Bagru only where its own page says so. Kaladera is captioned as Kaladera.
 - People: `people-rule.md`. Someone of unrecorded age who may be young is shown as hands and work only, cut into the file with a 40 px margin. Lanyards, identity cards and phone numbers are cut out.
 - Each file goes in `img/` at build time with licence, author and source.

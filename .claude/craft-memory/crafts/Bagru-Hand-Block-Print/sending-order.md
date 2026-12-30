@@ -35,7 +35,8 @@
 ## What to do
 
 1. Work in a session where the KalaVigyan tools are signed in, with the owner's word to send.
-2. Pass each file as the arguments of `propose_facts`. Note each `proposal_id` and ask `get_proposal` until it is done. Write what was published and refused beside the file's row. Commit.
+2. Send `01.json` to `14.json` first, then `may-fail.json`, then `named-source-1.json`; if that trial passes, `named-source-2.json`. **Leave `last-r2.json`** until the twenty facts sent on 30 December are settled, and **leave `unreadable-source.json`** until the server can read those pages.
+3. Pass each file as the arguments of `propose_facts`. Note each `proposal_id` and ask `get_proposal` until it is done. Write what was published and refused beside the file's row. Commit.
 
 ## If something stops
 
