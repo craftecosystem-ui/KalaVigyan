@@ -4,6 +4,7 @@
  },
  "widths": [
   360,
+  1200,
   1440,
   1536,
   1920,
@@ -16,85 +17,12 @@
   "[data-drawing=\"river\"]",
   "[data-drawing=\"cloth\"]"
  ],
- "slices": 8,
- "presses": [
-  {
-   "click": "[data-cloth-go]",
-   "wait": 1400,
-   "shot": "[data-drawing=\"cloth\"]",
-   "name": "gone_in"
-  },
-  {
-   "drag": {
-    "on": "[data-cloth-window]",
-    "by": [
-     -300,
-     -200
-    ]
-   },
-   "shot": "[data-drawing=\"cloth\"]",
-   "name": "dragged"
-  },
-  {
-   "drag": {
-    "on": "[data-vat-cloth]",
-    "by": [
-     0,
-     160
-    ],
-    "hold": true
-   },
-   "wait": 60,
-   "shot": "[data-drawing=\"vat\"]",
-   "name": "vat_pushed"
-  },
-  {
-   "click": "#fig1 .vat-dip",
-   "wait": 300,
-   "shot": "#fig1",
-   "name": "vat_t1"
-  },
-  {
-   "wait": 500,
-   "shot": "#fig1",
-   "name": "vat_t2"
-  },
-  {
-   "wait": 500,
-   "shot": "#fig1",
-   "name": "vat_t3"
-  }
- ],
+ "slices": 60,
+ "presses": [],
  "states": [
   {
    "name": "",
    "scheme": "light",
-   "set": {}
-  },
-  {
-   "name": "moving",
-   "scheme": "light",
-   "moving": true,
-   "set": {}
-  },
-  {
-   "name": "larger",
-   "scheme": "light",
-   "set": {
-    "kalavigyan_preferences": "{\"largerText\": true}"
-   }
-  },
-  {
-   "name": "contrast",
-   "scheme": "dark",
-   "set": {
-    "kalavigyan_preferences": "{\"highContrast\": \"high\"}"
-   }
-  },
-  {
-   "name": "print",
-   "scheme": "light",
-   "media": "print",
    "set": {}
   }
  ],
