@@ -57,8 +57,13 @@
 #fig-great-eye .ub-across input { width: 100%; height: 48px; margin: 0; accent-color: var(--indigo); touch-action: pan-y; }
 @media (max-width: 639px) { #fig-great-eye .ub-tools .seg { flex-wrap: wrap; } #fig-great-eye .ub-tools .seg button { padding-inline: 0.75rem; } }
 @media (min-width: 1200px) {
-  #fig-great-eye .ub-work { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); column-gap: var(--space-6); align-items: start; }
-  #fig-great-eye .ub-tools { display: grid; justify-items: start; margin-top: 0; }
+  #fig-great-eye { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: var(--space-6); align-items: start; }
+  #fig-great-eye > figcaption { display: block; grid-column: 2; grid-row: 1; }
+  #fig-great-eye > figcaption > .chart-dek { margin-top: 6px; }
+  #fig-great-eye .ub-work { display: contents; }
+  #fig-great-eye .ub-stage { grid-column: 1; grid-row: 1 / span 3; }
+  #fig-great-eye .ub-side { grid-column: 2; grid-row: 2; }
+  #fig-great-eye > .fig-foot { display: grid; grid-column: 2; grid-row: 3; }
   #fig-great-eye .ub-tools .seg { flex-wrap: wrap; }
 }
 @media print { #fig-great-eye .ub-hand { display: none; } }

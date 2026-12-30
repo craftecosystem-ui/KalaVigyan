@@ -77,14 +77,15 @@
   #fig-rock-of-years .rk-veil.low { left: 90.6%; width: 9.4%; }
   #fig-rock-of-years .rk-years { position: relative; height: 1.75rem; }
   #fig-rock-of-years .rk-years li { top: 0; left: calc(var(--y) * 1%); border-inline-start: 1px solid var(--rule-strong); padding: 6px 0 0 6px; }
-  #fig-rock-of-years .rk-says { position: relative; height: 9.5rem; }
-  #fig-rock-of-years .rk-says li { top: 0; left: calc(var(--y) * 1%); max-width: 23%; border-inline-start: 2px solid var(--ink-1); padding: 10px 0 0 10px; }
+  #fig-rock-of-years .rk-says { --rk-low: 5.5rem; position: relative; height: 9.5rem; margin-bottom: var(--space-4); }
+  #fig-rock-of-years .rk-says li { top: 0; left: calc(var(--y) * 1%); max-width: 20%; border-inline-start: 2px solid var(--ink-1); padding: 10px 0 0 10px; }
   #fig-rock-of-years .rk-says .said { border-inline-start: 4px solid var(--dye-mss-kaavi); }
-  #fig-rock-of-years .rk-says .b { padding-top: 4rem; }
+  #fig-rock-of-years .rk-says .a, #fig-rock-of-years .rk-says .dn { padding-top: var(--rk-low); }
+  #fig-rock-of-years .rk-says .a { max-width: 30%; }
   #fig-rock-of-years .rk-says .up, #fig-rock-of-years .rk-says .dn { left: auto; right: calc(100% - var(--y) * 1%); border-inline-start: 0; border-inline-end: 2px solid var(--ink-1); padding: 10px 10px 0 0; text-align: end; }
-  #fig-rock-of-years .rk-says .dn { padding-top: 4rem; }
+  #fig-rock-of-years .rk-says .dn { max-width: 30%; padding-top: var(--rk-low); }
 }
-@media (min-width: 1200px) { #fig-rock-of-years .rk-says li { font-size: var(--text-ui); } #fig-rock-of-years .rk-says { height: 8.5rem; } }
+@media (min-width: 1200px) { #fig-rock-of-years .rk-says li { font-size: var(--text-ui); } #fig-rock-of-years .rk-says { --rk-low: 4.25rem; height: 8.25rem; } }
 @media print { #fig-rock-of-years .stage { print-color-adjust: exact; } }
 </style>
 <div class="kv-wrap kv-chapter">
@@ -100,7 +101,7 @@
 <figcaption><p class="fig-no">Fig. <b data-fig-no></b></p><h3 class="chart-title" id="fig-rock-of-years-t">The years as one rock, cut at both ends and raw between</h3><p class="chart-dek">Each hundred years takes the same length of rock. What a source dates is cut in. What people say of the whole stretch is the painted red line.</p></figcaption>
 <div class="fig-stage"><div class="stage"><div class="rk-art"><picture><source media="(min-width: 768px)" srcset="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-rock-lying-1440.webp 1440w, /monographs/mahabalipuram-stone-sculpture/drawings/drawn-rock-lying-2640.webp 2640w" sizes="100vw" width="1440" height="327"><img src="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-rock-of-years-narrow-360.webp" width="270" height="2640" alt="A rock face drawn to the scale of years. At its beginning it is cut and polished for the years 604 to 728, near its end for 1957 and 1984. Everything between is raw rock." loading="lazy" decoding="sync"></picture><picture><source media="(min-width: 768px)" srcset="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-red-line-lying-1980.webp" width="1980" height="450"><img class="rk-line" src="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-red-line-140.webp" width="70" height="2640" alt="A painted red line runs over the whole face." loading="lazy" decoding="sync"></picture><i class="rk-veil" aria-hidden="true"></i><i class="rk-veil low" aria-hidden="true"></i></div>
 <ul class="rk-years" aria-hidden="true"><li style="--y: 4.55">600</li><li style="--y: 17.27">800</li><li style="--y: 30.00">1000</li><li style="--y: 42.73">1200</li><li style="--y: 55.45">1400</li><li style="--y: 68.18">1600</li><li style="--y: 80.91">1800</li><li style="--y: 93.64">2000</li></ul>
-<ul class="rk-says"><li class="rec a" style="--y: 4.80"><b>7th and 8th centuries</b><span>Cut from the rock</span></li><li class="rec b" style="--y: 10.97"><b>About 700 to 728</b><span>Rajasimha builds with blocks</span></li><li class="raw c" style="--y: 41.45"><b>Raw rock, more than 1,100 years long</b><span>No source on this page shows a carving trade here then</span></li><li class="said c" style="--y: 65.64"><b>Painted, not cut</b><span>“still practised”, “still alive”</span></li><li class="rec up" style="--y: 90.96"><b>1957</b><span>A school of sculpture</span></li><li class="rec dn" style="--y: 92.68"><b>1984</b><span>World Heritage Site</span></li></ul></div></div>
+<ul class="rk-says"><li class="rec a" style="--y: 4.80"><b>7th and 8th centuries</b><span>Cut from the rock</span></li><li class="rec b" style="--y: 10.97"><b>About 700 to 728</b><span>Rajasimha builds with blocks</span></li><li class="raw c" style="--y: 33.82"><b>Raw rock, more than 1,100 years long</b><span>No source on this page shows a carving trade here then</span></li><li class="said c" style="--y: 55.45"><b>Painted, not cut</b><span>“still practised”, “still alive”</span></li><li class="rec up" style="--y: 90.96"><b>1957</b><span>A school of sculpture</span></li><li class="rec dn" style="--y: 92.68"><b>1984</b><span>World Heritage Site</span></li></ul></div></div>
 <div class="rk-side"><div class="kv-pick" role="toolbar" aria-label="Parts of the drawn rock"><button type="button" class="kv-btn sm" data-v="all" aria-pressed="true">The whole face</button><button type="button" class="kv-btn sm" data-v="dated" aria-pressed="false" tabindex="-1">Only what is dated</button><button type="button" class="kv-btn sm" data-v="said" aria-pressed="false" tabindex="-1">Only what is claimed</button><button type="button" class="kv-btn sm" data-v="raw" aria-pressed="false" tabindex="-1">Only the raw rock</button></div></div>
 <div class="fig-foot"><p class="fig-status" data-fig-status role="status"></p><p class="fig-cap">The rock is drawn. Who says what, and the dates as a table, are in <a class="kv-figref inline" href="#fig-record-in-rock" data-fig-ref></a>.</p><p class="src-line" data-src-line></p></div>
 </figure></div>

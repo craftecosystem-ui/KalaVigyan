@@ -63,6 +63,7 @@ async function reach(page, id) {
 }
 const shot = (target, name) => target.screenshot({ path: `${OUT}/${name}.jpg`, type: "jpeg", quality: 82 }).catch((error) => note(`${name} no picture: ${error.message.split("\n")[0]}`));
 const said = (page, id) => page.locator(`#${id} [data-fig-status]`).textContent();
+for (const w of [834, 1024, 1200]) { const { context, page } = await open({ name: "main-large", w, h: 900, large: true, was: true }); note(`main itself, larger text, ${w}: page ${await page.evaluate(() => document.documentElement.scrollWidth)} wide`); await context.close(); }
 for (const look of LOOKS) {
   const { context, page } = await open(look);
   if (!look.still) {
@@ -171,6 +172,7 @@ for (const look of [{ w: 390, h: 844 }, { w: 1440, h: 900 }, { w: 2560, h: 1300 
   const name = `${look.w}${look.dark ? "-dark" : ""}`;
   const now = await open({ ...look, name: `same-${name}`, reduced: true }), was = await open({ ...look, name: `was-${name}`, reduced: true, was: true });
   await quiet(now.page); await quiet(was.page);
+  const mine = uday ? ["fig-spoon-twice", "fig-mk-boards", "fig-gr-length", "fig-gr-plank"] : ["fig-great-eye", "fig-stopped-stone", "fig-six-stages", "fig-rock-of-years"];
   const ids = await was.page.locator("main figure[id]").evaluateAll((all) => all.map((one) => one.id));
   let alike = 0, pixels = 0, pressed = 0; const markup = [], size = [], seen = [], work = [];
   for (const id of ids) {
@@ -180,6 +182,12 @@ for (const look of [{ w: 390, h: 844 }, { w: 1440, h: 900 }, { w: 2560, h: 1300 
     const p = await a.boundingBox(), q = await b.boundingBox();
     if (!p || !q) continue;
     if (Math.abs(p.width - q.width) > 0.6 || Math.abs(p.height - q.height) > 0.6) { size.push(`${id} ${Math.round(p.width)}x${Math.round(p.height)} now ${Math.round(q.width)}x${Math.round(q.height)}`); continue; }
+  }
+  await now.page.evaluate((list) => list.forEach((id) => document.getElementById(id).parentElement.remove()), mine);
+  await now.page.waitForTimeout(800);
+  for (const id of ids) {
+    const a = was.page.locator(`[id="${id}"]`), b = now.page.locator(`[id="${id}"]`);
+    if (!(await b.count()) || !(await a.boundingBox())) continue;
     try { if ((await print(a)) === (await print(b))) pixels += 1; else seen.push(id); } catch (error) { seen.push(`${id} ${error.message.slice(0, 60)}`); }
   }
   note(`MAIN ${name}: ${ids.length} figures, same markup ${alike}, same size and picture ${pixels}`);
