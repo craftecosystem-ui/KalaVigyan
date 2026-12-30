@@ -1,6 +1,34 @@
 const FIELDS = ["page", "figure", "was", "now", "reason"];
+const SHAPE_FIELDS = { redrawn: ["page", "redrawn", "reason"], moved: ["page", "moved", "reason"] };
+const MOVED_WORDS = 20;
 
-export function correctionsFor(list, name) {
+export function shapesFor(list, name) {
+  const shapes = list.filter((one) => "redrawn" in one || "moved" in one);
+  for (const one of shapes) {
+    const fields = SHAPE_FIELDS["redrawn" in one ? "redrawn" : "moved"];
+    for (const field of fields) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a changed shape names no ${field}: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== fields.length) throw new Error(`a changed shape names only ${fields.join(", ")}: ${JSON.stringify(one)}`);
+    if (one.moved && !one.moved.startsWith("#") && one.moved.length < MOVED_WORDS) throw new Error(`a moved block is named by its #id or by its first ${MOVED_WORDS} letters or more: ${JSON.stringify(one)}`);
+  }
+  return shapes.filter((one) => one.page === name);
+}
+
+export function shapedIn(root, shapes) {
+  const flat = (text) => text.replace(/\s+/g, " ").trim();
+  const byId = (id) => [...root.querySelectorAll("[id]")].find((el) => el.id === id);
+  return shapes.map((one) => {
+    if (one.redrawn) return byId(one.redrawn) ?? null;
+    if (one.moved.startsWith("#")) return byId(one.moved.slice(1)) ?? null;
+    return [...root.querySelectorAll("p, li, blockquote, h2, h3, h4, dl, table, aside, figure")].filter((el) => flat(el.textContent).startsWith(one.moved)).at(-1) ?? null;
+  });
+}
+
+export function shapeFaults(shapes, onMain, onPage) {
+  return shapes.flatMap((one, at) => (onMain[at] && onPage[at] ? [] : [`${one.redrawn ? "redrawn" : "moved"} ${one.redrawn ?? one.moved}: stands ${onMain[at] ? "on main" : "not on main"} and ${onPage[at] ? "on this page" : "not on this page"}`]));
+}
+
+export function correctionsFor(every, name) {
+  const list = every.filter((one) => !("redrawn" in one || "moved" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);
   return list.filter((one) => one.page === name);
