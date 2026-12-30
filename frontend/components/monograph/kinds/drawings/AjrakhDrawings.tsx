@@ -89,10 +89,10 @@ export function VatDrawing() {
 const PLACES: readonly (Place & { name: string; look?: string })[] = [
   { name: "Khavda", x: 30.6, y: 2.6, phoneX: 18.5, phoneY: 2.7 },
   { name: "The Rann", x: 50, y: 14, phoneX: 62, phoneY: 13, look: "on-salt" },
-  { name: "Bhuj", x: 21.6, y: 60.6, phoneX: 2, phoneY: 51 },
+  { name: "Bhuj", x: 20.4, y: 60.6, phoneX: 2, phoneY: 51 },
   { name: "Ajrakhpur", x: 35.8, y: 61.4, phoneX: 28.5, phoneY: 55 },
   { name: "Dhamadka", x: 56, y: 52.4, phoneX: 73, phoneY: 49.5 },
-  { name: "Suran, dry", x: 47, y: 44.6, phoneX: 57, phoneY: 36.5 },
+  { name: "Suran, dry", x: 45.2, y: 44.6, phoneX: 57, phoneY: 36.5 },
   { name: "Dam at Tapar", x: 54.4, y: 61.8, phoneX: 64, phoneY: 52.5 },
   { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 43.9, look: "on-line" },
   { name: "20 km to the epicentre", x: 67, y: 52.4, phoneX: 42, phoneY: 28.6, look: "on-line" },
@@ -104,7 +104,7 @@ export function RiverDrawing() {
     <div className="fig-stage bleed aj-river" data-drawing="river">
       <div className="fig-art">
         <picture>
-          <source media="(max-width: 767px)" srcSet={`${FILES}/river-and-well-phone.svg`} />
+          <source media="(max-width: 1023px)" srcSet={`${FILES}/river-and-well-phone.svg`} />
           <img
             src={`${FILES}/river-and-well.svg`}
             width={1440}
