@@ -178,7 +178,7 @@ async function checked(browser, blank, name, before, now) {
     report.errors.push(...found.errors);
   }
   const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + uncorrected.length + fallen.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
-  console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
+  console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${figures.grown} with more in them, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
   for (const { width, first } of report.readTwice ?? []) console.log(`  read twice at ${width}: the first reading differed in ${first.hidden.length} things seen, ${first.uses.length} controls and ${first.errors.length} errors, kept in the report`);
   told("corrected on purpose", corrections.map((one) => `${one.figure}: "${one.was}" is now "${one.now}": ${one.reason}`));
   told("redrawn or moved on purpose", shapes.map((one) => `${one.redrawn ? "redrawn" : "moved"} ${one.redrawn ?? one.moved}: ${one.reason}`));

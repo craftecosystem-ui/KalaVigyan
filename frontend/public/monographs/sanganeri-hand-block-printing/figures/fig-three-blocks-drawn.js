@@ -43,6 +43,12 @@ BP.figure('fig-three-blocks-drawn', function (fig, kit) {
     var open = buttons.filter(function (b) { return !b.disabled; });
     if (!open.some(function (b) { return b.tabIndex === 0; })) open.forEach(function (b, n) { b.tabIndex = n ? -1 : 0; });
   }
+  function carry() {
+    if (!(laid.rekh && laid.datai)) return;
+    var d = [laid.datai[0] - laid.rekh[0], laid.datai[1] - laid.rekh[1]];
+    Array.prototype.forEach.call(document.querySelectorAll('[data-own-fill]'), function (part) { part.setAttribute('transform', shift(d)); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-own-said]'), function (part) { part.textContent = 'your own, its filler ' + off(); });
+  }
   function say(words) { rest.hidden = true; kit.say(words); }
   function take(name) {
     var o = laid.rekh || [0, 0];
@@ -66,6 +72,7 @@ BP.figure('fig-three-blocks-drawn', function (fig, kit) {
     hand = '';
     if (!laid[next]) take(next);
     draw();
+    carry();
     if (blind) say('With no outline down there was no black to aim by. The outline block usually goes first; lay it now and see how far they miss.');
     else if (name === 'rekh' && !laid.datai) say('Black at once, so the filler can now be placed by it. Bring the second block over the outline and strike.');
     else say('The filler lies ' + off() + '. Alum prints clear, and a pinch of geru shows where it went. Both blocks are down: the red bath is open.');
