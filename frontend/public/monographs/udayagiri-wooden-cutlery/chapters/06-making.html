@@ -217,6 +217,7 @@
 #fig-mk-one .on-step { display: grid; gap: var(--space-4); align-content: start; }
 #fig-mk-boards.on .on-steps { gap: 0; }
 #fig-mk-boards.on .on-step { grid-area: 1 / 1; visibility: hidden; }
+@media (max-width: 767px) { #fig-mk-boards.on .on-step:not(.now) { display: none; } }
 #fig-mk-boards.on .on-step.now { visibility: visible; }
 #fig-mk-one .on-near img { display: block; width: 100%; height: auto; background: #E9E4D6; }
 #fig-mk-one .on-cap { margin-top: 6px; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
@@ -249,7 +250,7 @@
 @media (min-width: 768px) { #fig-mk-try .tr-stage { aspect-ratio: 136 / 66; margin-inline: 0; } #fig-mk-try .tr-ctl:not([hidden]) { display: flex; flex-wrap: wrap; } #fig-mk-try .tr-read:not([hidden]) { grid-template-columns: repeat(3, auto); justify-content: start; } }
 @media (min-width: 1024px) { #fig-mk-try .tr-head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-6); } #fig-mk-try .tr-how { grid-template-columns: 1fr 1fr; gap: var(--space-6); margin-top: 0; } }
 @media (min-width: 1024px) { #fig-mk-stages .st-row { grid-template-columns: 236px 380px minmax(0, 1fr); gap: 8px var(--space-6); } }
-@media print { #fig-mk-boards.on .mb-rows { grid-template-columns: minmax(0, 1fr); overflow: visible; } #fig-mk-boards.on .mb-rows img { opacity: 1; aspect-ratio: auto; } #fig-mk-one .on-go, #fig-mk-one .on-yours, #fig-mk-try .tr-hand { display: none !important; } #fig-mk-boards.on .on-step { grid-area: auto; visibility: visible; break-inside: avoid; } #fig-mk-boards.on .on-steps { gap: var(--space-5); } }
+@media print { #fig-mk-boards.on .mb-rows { grid-template-columns: minmax(0, 1fr); overflow: visible; } #fig-mk-boards.on .mb-rows img { opacity: 1; aspect-ratio: auto; } #fig-mk-one .on-go, #fig-mk-one .on-yours, #fig-mk-try .tr-hand { display: none !important; } #fig-mk-boards.on .on-step { display: grid !important; grid-area: auto; visibility: visible; break-inside: avoid; } #fig-mk-boards.on .on-steps { gap: var(--space-5); } }
 </style>
 
 <div class="kv-wrap kv-chapter">
@@ -307,7 +308,7 @@
 <div class="tr-head"><h4 class="tr-t" id="fig-mk-try-t">Now you: drill, then file to the line</h4>
 <div class="tr-how"><p>Press inside a pencilled outline to drill it. Then pull from the hole towards the line, and stop there. Past the line, the bridge beside it grows thin.</p>
 <p><span class="s" data-src="988b89cc">Filing is slower than drilling, but the hand has more control, and a file pushed hard sideways may snap a narrow bridge.</span> <span class="tr-inf">Inferred</span> That a bridge gives way with less than a third of its width left is this figure’s own rule.</p></div></div>
-<div class="tr-stage" data-plank="/monographs/udayagiri-wooden-cutlery/drawings/drawn-plank-with-knot-2304.webp"><picture><source media="(max-width: 767px)" srcset="/monographs/udayagiri-wooden-cutlery/drawings/drawn-handle-at-rest-near-868.webp"><img src="/monographs/udayagiri-wooden-cutlery/drawings/drawn-handle-at-rest-1360.webp" width="1360" height="660" alt="The pierced end of the spoon, large. Most outlines are filed open into teardrops, hearts and a diamond; toward the tip there are still round holes inside pencilled outlines." loading="lazy" decoding="async"></picture><canvas hidden aria-hidden="true"></canvas></div>
+<div class="tr-stage" data-plank="/monographs/udayagiri-wooden-cutlery/drawings/drawn-handle-to-pierce-1420.webp"><picture><source media="(max-width: 767px)" srcset="/monographs/udayagiri-wooden-cutlery/drawings/drawn-handle-at-rest-near-868.webp"><img src="/monographs/udayagiri-wooden-cutlery/drawings/drawn-handle-at-rest-1360.webp" width="1360" height="660" alt="The pierced end of the spoon, large. Most outlines are filed open into teardrops, hearts and a diamond; toward the tip there are still round holes inside pencilled outlines." loading="lazy" decoding="async"></picture><canvas hidden aria-hidden="true"></canvas></div>
 <div class="tr-ctl tr-hand" hidden><button type="button" class="kv-btn" data-drill>Drill the next hole</button><button type="button" class="kv-btn" data-file>File it to the line</button><button type="button" class="kv-btn" data-far>File past the line</button><button type="button" class="kv-btn" data-again>Start again</button></div>
 <dl class="tr-read tr-hand" hidden><div><dt>Openings filed</dt><dd data-filed>0 of 9</dd></div><div><dt>Thinnest bridge, against the traced spoon’s</dt><dd data-thin>not yet cut</dd></div><div><dt>Bridges broken</dt><dd data-broken>0</dd></div></dl>
 <p class="fig-status" data-fig-status role="status"></p>
