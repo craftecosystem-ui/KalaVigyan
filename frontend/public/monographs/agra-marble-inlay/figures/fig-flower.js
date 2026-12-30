@@ -1,4 +1,4 @@
-BP.figure('fig-mk-stages', function (fig, kit) {
+BP.figure('fig-flower', function (fig, kit) {
   'use strict';
   var box = fig.querySelector('[data-fb]');
   if (!box) return;
