@@ -1,0 +1,109 @@
+name: Layout trial pictures
+
+on:
+  push:
+    branches: [layout-ideas]
+    paths: ["tools/layout_trial/**", "frontend/public/monographs/bidriware/**", "frontend/app/**", "frontend/components/**", "frontend/lib/**", ".github/workflows/layout-trial.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: layout-trial
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    name: Pictures of the trial
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: frontend/package.json
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install
+        working-directory: frontend
+        run: npm ci && npx playwright install --with-deps chromium
+
+      - name: Build the site of this branch on the live site's public data
+        working-directory: frontend
+        env:
+          API_ORIGIN: ${{ vars.API_BASE_URL }}
+          NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: npm run build > build.log 2>&1 || { tail -60 build.log; exit 1; }
+
+      - name: Take the pictures
+        working-directory: frontend
+        env:
+          API_ORIGIN: ${{ vars.API_BASE_URL }}
+          NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
+          TRIAL: http://localhost:3000
+          OUT: ${{ github.workspace }}/layout-run
+        run: |
+          npm run start > start.log 2>&1 &
+          for try in $(seq 60); do curl -sf -o /dev/null http://localhost:3000/crafts && break; sleep 2; done
+          cp ../tools/layout_trial/shoot.mjs ./layout-shoot.mjs && node layout-shoot.mjs || { tail -40 start.log; exit 1; }
+
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: layout-trial
+          path: layout-run
+          if-no-files-found: warn
+          retention-days: 14
+
+  source:
+    name: Typecheck, lint and unit specs without the audit step
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: frontend/package.json
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install npm 12
+        run: npm install --global npm@12 && npm --version
+
+      - name: Install
+        run: npm ci
+
+      - name: No comments in source
+        run: |
+          set -euo pipefail
+          found=$(grep -rnE '^\s*//|/\*|\{/\*' --include='*.ts' --include='*.tsx' --include='*.css' --include='*.mjs' app components lib e2e proxy.ts next.config.ts playwright.config.ts eslint.config.mjs \
+            | grep -vE 'eslint-disable|@ts-expect-error|"[^"]*/\*[^"]*"' || true)
+          if [ -n "$found" ]; then echo "$found"; echo "Remove the comments above."; exit 1; fi
+
+      - name: Typecheck
+        if: ${{ !cancelled() }}
+        run: npx tsc --noEmit
+
+      - name: Lint
+        if: ${{ !cancelled() }}
+        run: npx eslint . --max-warnings=0
+
+      - name: Install Chromium
+        if: ${{ !cancelled() }}
+        run: npx playwright install --with-deps chromium
+
+      - name: Unit specs
+        if: ${{ !cancelled() }}
+        run: npm run test:unit
