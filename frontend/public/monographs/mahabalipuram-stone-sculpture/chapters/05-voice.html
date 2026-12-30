@@ -21,6 +21,7 @@
 #voice .trio { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
 #voice .trio > * { min-width: 0; margin: 0; }
 @media (min-width: 768px) { #voice .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } #voice .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 768px) and (max-width: 1023px) { #fig-ring .trio { grid-template-columns: repeat(4, minmax(0, 1fr)); } #fig-ring .trio > * { grid-column: span 2; } #fig-ring .trio > :last-child { grid-column: 2 / span 2; } }
 @media print { #voice .kv-pick { display: none; } }
 #voice .edge { stroke: var(--dye-mss-ink); stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #voice .top { fill: color-mix(in srgb, var(--dye-mss-rough) 65%, var(--dye-mss-card)); } #voice .blk { fill: var(--dye-mss-rough); } #voice .wood { fill: color-mix(in srgb, var(--dye-mss-kaavi) 50%, var(--dye-mss-hill)); }
