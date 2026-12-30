@@ -1,0 +1,375 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The biological oxygen demand of the samples ranged between 21 and 495 mg/l, and all of them except BG-4, the water sample away from the area, had the higher concentration.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Biological oxygen demand: BOD concentration ranged between 21-495 mg/l for all sample (BG-1,BG-2,BG-3,BG-4) except BG -4 all other samples having higher concentration which is higher than the prescribed limit by Pollution- Control Board, Rajasthan (India)",
+       "locator": "page 64, Discussion"
+      },
+      {
+       "text": "sample collection point (BG-1= dye wash water sample, BG-2= dyeing effluent, BG-3= water sample near dyeing unit, BG-4= water sample away from area)",
+       "locator": "page 62, Figure 1"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "From July to August 2013 total dissolved solids ranged from 223 to 2600 mg/l, highest for dyeing effluent and lowest for the sample taken away from the study area.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Total dissolved solids: TDS ranged between July to august 2013 is 223-2600 mg/l which is highest for dyeing effluent in the month of July and minimum (223 mg/l) for the sample BG-4 taken away form study area",
+       "locator": "page 63, Discussion"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The water samples of the Bagru region exceeded the prescribed permissible limit of total dissolved solids (TDS), chemical and biological oxygen demand (COD and BOD) and electrical conductivity (EC).",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Water Sample Quality in bagru region has been analysed in the present work. water samples showed great variation in the physico-chemical properties and exceeds the prescribed permissible limit of TDS, COD, BOD and EC.",
+       "locator": "page 64, Conclusion"
+      },
+      {
+       "text": "Here: EC= Electrical conductivity; TDS= Total Dissolved Solids; BOD= Biological oxygen demand. COD=Chemical Oxygen Demand",
+       "locator": "key below Table 1 and Table 3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The effluent from the dyeing and printing units of Bagru was discharged on open land and agriculture land.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "The coloured effluents of various cluster units (dyeing and printing units) of Bagru have got much attention to their dual toxicity. Also the effluent from these units and industries were discharged in open land, agriculture land",
+       "locator": "page 61, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "A recommendation for the future was the establishment of a common effluent treatment plant by the state government.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "VI. Recommendation And Future Scope  Encourage cultivation of dye-bearing plants on local wastelands.  Establishment of Common effluent treatment plant (CETP) by State Goverment.",
+       "locator": "page 64, Recommendation And Future Scope"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "About 3000 households once engaged in the craft with vegetable dyes only; hand block printing has declined in Bagru, where only about 600 to 800 households remained.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Thus, the hand block printing practice has declined in Bagru (only about 600-800 households remain now), while screen printing has spread to more urban neighbourhoods in Sanganer (300 units) and Jaipur.",
+       "locator": "p. 7"
+      },
+      {
+       "text": "There were about 3000 households who engaged in the craft using only vegetable dyes.",
+       "locator": "p. 7"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g58-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The label Mahila, a word that means woman, grew out of design training for women printers in Bagru that began in 2016, and by 2018 ten of them had drawn designs of their own.",
+   "sources": [
+    {
+     "url": "https://www.studiobagru.com/mahila-print",
+     "title": "Mahila Print is looking for someone to carry it on (Studio Bagru)",
+     "quotes": [
+      {
+       "text": "Mahila means woman. The label grew out of design training for women printers in Bagru that began in 2016. By 2018 ten of them had drawn designs of their own.",
+       "locator": "The label"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g67-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "There were about fifty to sixty block printing workshops in Bagru, with a community of over five thousand workers.",
+   "sources": [
+    {
+     "url": "https://imp-art.org/articles/bagru/",
+     "title": "Bagru Printing (Impart Encyclopedia of Art, 2022)",
+     "quotes": [
+      {
+       "text": "Today, there are about fifty to sixty blockprinting workshops in Bagru, with a community of over five thousand workers.",
+       "locator": "article, last section"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g58-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "Lalchand Derawala is an artisan-entrepreneur with a National Award for block-printing.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "We were there to meet Lalchand 'Chippa' Derawala, an artisan-entrepreneur with a National Award for block-printing.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Lalchand Derawala ran a hand block printing studio that employed 30 artisans, who printed with wooden blocks and coloured fabric in natural dyes.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "We were there to meet Lalchand 'Chippa' Derawala, an artisan-entrepreneur with a National Award for block-printing. He runs a thriving hand block printing studio that employs 30 artisans who print with wooden blocks and colour fabric in natural dyes",
+       "locator": "caption, with the text that follows"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Asked if he expected his own children to join the family profession someday, Vijendra said that it depends on what their dreams are.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Vijendra’s eyes mist over when asked if he expects them to join the family profession someday, “That depends on what their dreams are,” he says.",
+       "locator": "portrait"
+      },
+      {
+       "text": "Today, Vijendra’s own children",
+       "locator": "portrait, the sentence before"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Vijendra dreamed of becoming an air force pilot and began to sell insurance to earn money; his father passed away in 2007, leaving the small dyeing and printing business to him and his five siblings.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "Studying hard to fulfill his dream of becoming an air force pilot, Vijendra continued to read about the world of textiles, blocks and pigments in his free time",
+       "locator": "portrait"
+      },
+      {
+       "text": "he began to sell insurance to earn money, and was doing reasonably well for himself, when his father passed away in 2007, leaving the small dyeing and printing business to Vijendra and his five siblings",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "According to the story, some warriors became a caste of dyers and tailors: a goddess handed one of a pair of brothers hiding in her temple a needle and thread, the other a red betel leaf to make pigment.",
+   "sources": [
+    {
+     "url": "https://www.freundevonfreunden.com/stories/vijendra-chhipa/",
+     "title": "Vijendra Chhipa (Friends of Friends / Freunde von Freunden, 2015)",
+     "quotes": [
+      {
+       "text": "one pair of Kshatriya brothers hid themselves in the temple of a goddess. Sympathetic to their mortal plight, she offered them a chance at redemption by handing one a needle and thread, and the other, the leaf of a red betel plant to make pigment with.",
+       "locator": "portrait"
+      },
+      {
+       "text": "According to the story, when the entire Kshatriya (warrior) caste was facing genocide at the hands of a vengeful lord called Parashuram, one pair of Kshatriya brothers hid themselves in the temple of a goddess.",
+       "locator": "portrait"
+      },
+      {
+       "text": "it was thus that some warriors were transformed into a caste of “dyers”, or those who make colors with natural pigments, and tailors",
+       "locator": "portrait"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g69-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Asked about the future of block printing, Titanwala, a master printer in Bagru, pointed out that there were not enough skilled artisans and said that the young generation wanted easy work.",
+   "sources": [
+    {
+     "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
+     "title": "Yee, India reinvents its vibrant colors (The Christian Science Monitor, 2012)",
+     "quotes": [
+      {
+       "text": "When asked about the future of block printing, he points out that there aren't enough skilled artisans. \"The young generation wants easy work,\" he says. Skilled artisans like Titanwala are increasingly rare.",
+       "locator": "article"
+      },
+      {
+       "text": "Suraj Narain Titanwala, a master printer in the block-printing town of Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-11"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Titanwala, a master printer in Bagru, learned the craft from his father when he was 11; for seven generations he and his forebears had been block printing in or near Jaipur.",
+   "sources": [
+    {
+     "url": "https://www.csmonitor.com/Arts-Culture/Arts/2012/0223/India-reinvents-its-vibrant-colors",
+     "title": "Yee, India reinvents its vibrant colors (The Christian Science Monitor, 2012)",
+     "quotes": [
+      {
+       "text": "A slight, gray-haired man, Titan­wala learned the craft from his father when he was 11.",
+       "locator": "article"
+      },
+      {
+       "text": "For seven generations, Mr. Titanwala and his forebears have been block printing in or near Jaipur",
+       "locator": "article"
+      },
+      {
+       "text": "Suraj Narain Titanwala, a master printer in the block-printing town of Bagru",
+       "locator": "article"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "The Titanwala Museum is in the basement of a traditional family home, and the museum, which Suraj Narain Titanwala and son Deepak started designing themselves, was opened on 25th Feb. 2019.",
+   "sources": [
+    {
+     "url": "https://shop.museumsofindia.org/node/670",
+     "title": "Titanwala Museum (Museums of India)",
+     "quotes": [
+      {
+       "text": "Nested in the basement of a traditional family home built in stone masonry, the Titanwala Museum showcases the wooden hand block printing tradition of the Namdev followers of the Chippa community of Bagru",
+       "locator": "history of the museum"
+      },
+      {
+       "text": "from the year 2012, Suraj Narain Titanwala and son Deepak started designing the museum themselves and curating their collection dating back to 300 years. The museum was opened on 25th Feb. 2019 by the Textile Minister Smt. Smriti Irani.",
+       "locator": "history of the museum"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g72-01"
+  }
+ ]
+}

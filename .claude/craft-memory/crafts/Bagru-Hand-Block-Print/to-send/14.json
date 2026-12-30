@@ -1,0 +1,130 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "In the mud paste of the artisans at SA Fab, beedhan, or wheat chaff, acts as a fibrous structural reinforcement and prevents the dried clay from fracturing or flaking off when the fabric is manipulated in the dye vats.",
+   "sources": [
+    {
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "The artisans at SA Fab formulate the paste using the following core components",
+       "locator": "section 2"
+      },
+      {
+       "text": "Beedhan (Wheat Chaff): Acts as a fibrous structural reinforcement. The chaff prevents the dried clay from fracturing or flaking off when the fabric is subsequently manipulated in the dye vats.",
+       "locator": "section 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g15-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "GEOLOGY"
+   ],
+   "statement": "The black clay in the paste of the artisans at SA Fab is sourced locally from the banks of the Sanjaria river and acts as the primary physical barrier against dye penetration.",
+   "sources": [
+    {
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "The artisans at SA Fab formulate the paste using the following core components:  Kali Mitti (Black Clay): Sourced locally from the banks of the Sanjaria River, this clay acts as the primary physical barrier against dye penetration.",
+       "locator": "section 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g12-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In the mud paste of the artisans at SA Fab, chuna, or lime, serves as an alkaline binding agent, ensuring that the clay adheres strongly to the cotton fabric.",
+   "sources": [
+    {
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "The artisans at SA Fab formulate the paste using the following core components",
+       "locator": "section 2"
+      },
+      {
+       "text": "Chuna (Calcium Hydroxide / Lime): Serves as an alkaline binding agent, ensuring the clay adheres strongly to the cellulose fibers of the cotton fabric.",
+       "locator": "section 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g13-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "In the mud paste of the artisans at SA Fab, gond, a natural resin from acacia trees, provides the necessary viscosity and adhesion, allowing the paste to be transferred crisply from wooden blocks.",
+   "sources": [
+    {
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "The artisans at SA Fab formulate the paste using the following core components",
+       "locator": "section 2"
+      },
+      {
+       "text": "Gond (Arabic Gum): A natural resin extracted from Acacia trees, providing the necessary viscosity and adhesion to the paste, allowing it to be transferred crisply from wooden blocks.",
+       "locator": "section 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g14-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "PROCESS",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "In the workflow at the SA Fab facilities, the fabric is repeatedly submerged in deep, cold vats of natural indigo, and the areas protected by the dabu paste resist the blue dye.",
+   "sources": [
+    {
+     "url": "https://osf.io/download/vak79/",
+     "title": "Ecological Sustainability and Indigenous Knowledge Systems in Textile Dyeing: The Dabu Mud-Resist Architecture of SA Fab in Bagru, Rajasthan, Saloni Agrawal, preprint, 2026",
+     "doi": "10.31235/osf.io/vak79_v1",
+     "quotes": [
+      {
+       "text": "The operational workflow observed at the SA Fab facilities adheres strictly to historical protocols",
+       "locator": "section 3, step 4"
+      },
+      {
+       "text": "The fabric is repeatedly submerged in deep, cold vats of natural Indigo (Indigofera tinctoria). The areas protected by the Dabu paste resist the blue dye.",
+       "locator": "section 3, step 4"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g19-01"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Bagru prints did not sell well, owing to the presence of cheap imitations in the bazaar, which hurt the interests of Sanganer and Bagru prints alike.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
+     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
+     "quotes": [
+      {
+       "text": "Bagru prints, do not now, as is too well-known to require mention, sell well owing to the presence of cheap imitations in the Bazar, a circumstance extremely prejudicial to the interests of Sanganer and Bagru prints.",
+       "locator": "Page 27, on occupations"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The Chhipas said that they were descended from Namdeva, who lived in Pindalpur.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
+     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
+     "quotes": [
+      {
+       "text": "The Chhipas here say that they are descended from Namdeva who lived in the Pindalpur in the",
+       "locator": "Page 291, answers on origin"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Of the two types of printing work done in Jaipur, Bagru's was sold wholly in Jaipur, generally on Saturday, the market day.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "Of the two types of printing work done in Jaipur, the market for Bagru dye-stamp work is entirely Jaipur. It is generally sold on the market day i.e., on Saturday.",
+       "locator": "Page 35"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-12"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "PROCESS",
+    "ECOLOGY"
+   ],
+   "statement": "When the printed pieces were dry they were sent to Sanganer or Bagroo to be washed in the river after nearly two weeks of soaking, in which they took on a peculiar rosy tint.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "When such pieces are dry, these are sent to Sanganer or Bagroo for being washed in the river after being soaked for nearly two weeks. In this period they receive a peculiar rosy tint which is very lovely to behold.",
+       "locator": "Page 34"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-13"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECOLOGY",
+    "ECONOMICS"
+   ],
+   "statement": "The printing industries were in decline, for competition and rivalry had hit them considerably, and scarce water and imitation goods were making matters worse.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/tyex_journal-of-indian-museums-vol-x-ed-by-dr.-moti-chandra-1954-bombay-museums-association-of-india/Journal%20Of%20Indian%20Museums%20Vol%20X%20ed%20by%20Dr.Moti%20Chandra%201954%20Bombay%20-%20Museums%20Association%20Of%20India_djvu.txt",
+     "title": "Calico Printing of Jaipur, Satya Prakash, Journal of Indian Museums, volume X, 1954",
+     "licence": "Marked public domain (CC0) on archive.org",
+     "quotes": [
+      {
+       "text": "But these industries are now on decline, for competition, rivalry and disputes etc., have affected the industry considerably and matters are becoming more worse owing to the Scarcity of water and owing to the growing competition with imitation goods.",
+       "locator": "Page 35"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-15"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "At Bagru Ishwari Singh himself faced a confederacy of seven States, and the battle of Bagru was fought on 1-7 August 1748.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/dli.csl.7009/7009_djvu.txt",
+     "title": "Fall of the Mughal Empire, volume 1, Jadunath Sarkar",
+     "quotes": [
+      {
+       "text": "None seemed able to resist this confederacy of seven States, till they reached Bagru (23 miles east of Sambhar town.) Here Ishwari Singh himself faced them. The battle began on 1st August with an artillery duel",
+       "locator": "Chapter VII, section 5, page 164"
+      },
+      {
+       "text": "In the battle of Bagru (1-7 August 1748), Ummed Singh was present on the side of Madho Singh",
+       "locator": "Chapter VII, section 14"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g30-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "A Maratha detachment blocked the road to Jaipur in the rear of Ishwari Singh, who took refuge in the fort of Bagru, amidst the greatest hardship.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/dli.csl.7009/7009_djvu.txt",
+     "title": "Fall of the Mughal Empire, volume 1, Jadunath Sarkar",
+     "quotes": [
+      {
+       "text": "Maratha detachment of 5000 horse under Gangadhar blocked the road to Jaipur in the rear of Ishwari Singh and plundered his •country up to the Sambhar lake. Ishwari Singh took refuge in the fort of^Bagru, amidst the greatest hardship.",
+       "locator": "Chapter VII, section 5, battle of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g30-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "GEOGRAPHY",
+    "SOCIETY"
+   ],
+   "statement": "The Thakur of Bagru was the head of the Chutarbhujot sub-clan of the Kachhwaha Rajputs, which is descended from a son of Raja Prithwi Raj I.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/chiefsleadingfam00csba/chiefsleadingfam00csba_djvu.txt",
+     "title": "Chiefs and Leading Families in Rajputana, C. S. Bayley, 1894",
+     "quotes": [
+      {
+       "text": "Thakur Sanwaut Singh of Bagru is the head of the Chutarbhujot 6ub-clan of the Kachhwaha Rajputs which is descended from Bagru. . J Chaturbbuj, a son of Raja Prithwi Raj I (1488 —1528).",
+       "locator": "Jaipur, entry 11, Thakur of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g30-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "A block printed and mud resist cotton cloth, its purple background covered with small red flowers, has the weave structure of a 1/2 warp-faced S twill.",
+   "sources": [
+    {
+     "url": "https://collections.penn.museum/collections/object/304133",
+     "title": "Textile, object number 88-16, Penn Museum collections record",
+     "quotes": [
+      {
+       "text": "Cotton | | Technique | Block Printed \\| Mud Resist \\| Resist Dyed \\| Mordant Dyed \\| Woven | | Iconography | Floral \\| Butti | | Description | For Kagra, to be worn only by a woman. Cotton. Purple background covered with small individual red flowers. The weave structure is a 1/2 warp-faced S twill.",
+       "locator": "Record, details and description"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g45-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The resist areas of the fabric have a pinkish hue, which may be from the red colorant bleeding in the wash, or the fabric may have been dyed pink before the resist block was applied.",
+   "sources": [
+    {
+     "url": "https://collections.penn.museum/collections/object/304133",
+     "title": "Textile, object number 88-16, Penn Museum collections record",
+     "quotes": [
+      {
+       "text": "Note that the resist areas have a pinkish hue—may be from the red colorant bleeding in the wash, or the fabric may have been dyed pink prior to the resist block being applied.",
+       "locator": "Description"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g45-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "According to the local legend, two royal families at Bagru invited the artist community called Chhipa from Sawai Madhopur, nearly 400 years ago, to print fabrics exclusively for them.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "According to the local legend, Bagru printing began at the instance of two royal families at Bagru who invited the artist community called Chhipa from Sawai Madhopur to Bagru, nearly 400 years ago, to print fabrics exclusively for them.",
+       "locator": "section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g49-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Bagru had a revival in the 1960s, with the arrival of western designers of the “hippie trail”, who began using hand block printed textiles to make modern clothing.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "However, Bagru had a revival in the 1960s, with the arrival of western designers as part of the “hippie trail” who began using hand- block printed textiles to make modern, fashionable clothing giving Bagru’s artisans an export market.",
+       "locator": "section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g49-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "GEOGRAPHY",
+    "GEOLOGY"
+   ],
+   "statement": "The Chippa and Raiger communities migrated from Jaipur and settled in Bagru because the Sanjaria river made available water and chikkni mitti, required for the dyeing process.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "The main community of Bagru is Chippa and Raiger. These communities are migrated from jaipur and settled in the Bagru because due to presence of Sanjaria river, there is availability of water and chikkni mitti, required for dyeing process",
+       "locator": "page 61, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g29-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "A gathered, full length ghagara skirt of the early 20th century, of block printed, mordant dyed and resist dyed cotton, has a waist of 26 1/2 inches and a length of 28 3/4 inches.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/asset/ghagara-skirt/XgFpOSvHsGUwTg",
+     "title": "Ghagara Skirt, Craft Revival Trust, Google Arts & Culture",
+     "quotes": [
+      {
+       "text": "Gathered, full length Ghagara skirt. Early 20th century. Block-printed, mordent-dyed and resist-dyed cotton. Waist 26 1/2 in, length 28 3/4 in",
+       "locator": "Description and Details"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g44-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "A block printing park at Bagru was sanctioned under a scheme, and the Jaipur Integrated Texcraft Park at Bagru was expected to be commissioned by October 2012.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1985/policy-brief-sitp.pdf",
+     "title": "Policy Brief 2: Scheme for Integrated Textile Parks (SusTex, SWITCH-Asia)",
+     "quotes": [
+      {
+       "text": "However two handloom parks for the Ikat Handloom products in Andhra Pradesh and Kanchipuram Handloom Silk park in Tamil Nadu, and also a Block Printing park at Bagru-Rajasthan were sanctioned under the scheme.",
+       "locator": "Progress, p. 5"
+      },
+      {
+       "text": "Jaipur Integrated Texcraft Park at Bagru is expected to be commissioned by October 2012",
+       "locator": "Progress, p. 5"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g75-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "POLICY",
+   "fields": [
+    "ECOLOGY"
+   ],
+   "statement": "When the 'Titanwala Museum' in Bagru was inaugurated, the Jaipur MP Ramcharan Bohra requested the setting up of a sewage treatment plant in Bagru.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20260119231559/https://www.business-standard.com/article/pti-stories/smriti-irani-inaugurates-titanwala-museum-in-rajasthan-s-bagru-119022500932_1.html",
+     "title": "Smriti Irani inaugurates Titanwala Museum in Rajasthan's Bagru (PTI in Business Standard, 2019)",
+     "quotes": [
+      {
+       "text": "Union Textiles Minister Smriti Irani Monday inaugurated the 'Titanwala Museum' in Bagru that showcases the Chhipa community's hand-block printing. The Union minister was accompanied by Jaipur MP Ramcharan Bohra who requested for setting up of a sewage treatment plant in Bagru.",
+       "locator": "news report"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g72-06"
+  }
+ ]
+}

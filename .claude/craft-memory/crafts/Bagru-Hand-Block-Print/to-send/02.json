@@ -1,0 +1,458 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [],
+   "statement": "Dhami Kalan was included in Bagru town, and the revenue area of the town with settlement was 41.65 square kilometres.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
+     "title": "Study on decentralised printing cluster of Bagru, Jaipur, and its impact: research plan, Rena Mehta, IIS University, 2010",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Dhami Kalan is included in Bagru town. The revenue area of the town with settlement is 41.65 sq.km.",
+       "locator": "Section on Bagru, before Demography"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g28-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The 2011 census counted 31,229 people in the municipality of Bagru, 16,259 males and 14,970 females.",
+   "sources": [
+    {
+     "url": "https://www.census2011.co.in/data/town/800521-bagru-rajasthan.html",
+     "title": "Bagru Town Population Census 2011, census2011.co.in",
+     "quotes": [
+      {
+       "text": "The Bagru Municipality has population of 31,229 of which 16,259 are males while 14,970 are females as per report released by Census India 2011.",
+       "locator": "Opening paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g28-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [],
+   "statement": "The city of Bagru is divided into 20 wards, for which elections are held every 5 years.",
+   "sources": [
+    {
+     "url": "https://www.census2011.co.in/data/town/800521-bagru-rajasthan.html",
+     "title": "Bagru Town Population Census 2011, census2011.co.in",
+     "quotes": [
+      {
+       "text": "The Bagru city is divided into 20 wards for which elections are held every 5 years.",
+       "locator": "Opening paragraph"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g28-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Even though the Sanjaria river had dried up, many printing families resided in the area.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "due to presence of Sanjaria river, there is availability of water and chikkni mitti, required for dyeing process, even though the river dried up 20years ago, many printing families resides in the area.",
+       "locator": "page 61, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g29-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "statement": "Vast communal drying fields connect the Chhipa Mohalla, the quarters of the village's printers.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "walk through the vast communal drying fields that connect the Chhipa Mohalla —the village printers’ quarters.",
+       "locator": "paragraph 2"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "GEOGRAPHY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "As water preservation in Rajasthan is crucial and the dyes are mostly derived from plants and minerals, villagers now reuse production water to irrigate crops.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints, The Kindcraft, 3 April 2017",
+     "quotes": [
+      {
+       "text": "Water preservation in Rajasthan is crucial and, since the dyes here are mostly derived from plants and minerals, villagers now reuse production water to irrigate crops.",
+       "locator": "Place: The Final Process"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY",
+    "MATERIALS"
+   ],
+   "statement": "A sample of waste water of harda dye showed a pH of 4.46, indicating that it must be acidic.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Exception was sample W13 wastewater of harda dye which has shown the pH 4.46, indicating that it must be acidic in nature.",
+       "locator": "Page 59, Results, pH"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The total dissolved solids in textile waste waters from Bagru ranged from 2320 to 9840, indicating a high amount of inorganic salts.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Table 1: Chemical Analysis of Various textile wastewaters from Bagru (Rajasthan). TDS ppm 2320 9840 4046",
+       "locator": "Page 61, Table 1, title and row TDS: lowest, highest, mean"
+      },
+      {
+       "text": "The value of TDS ranges from 2320 to 9840, indicating the presence of high amount of inorganic salts.",
+       "locator": "Page 59, Results, Total Dissolved Solids"
+      },
+      {
+       "text": "Total Dissolved Solids comprise mainly of inorganic salts",
+       "locator": "Page 59, Results, Total Dissolved Solids"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "The chloride content of the samples of textile waste water ranged from 284 to 4650.5 mg/L, above the permissible standard by WHO and the Indian Standard Specification for Drinking Water.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Chloride content exceeds’ the permissible standard by WHO and Indian Standard Specification for Drinking Water. The chloride content of the samples ranges from 284-4650.5 mg/L. Chloride in textile wastewater also increases due to water softening process",
+       "locator": "Page 60, Results, Chloride"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a test on wheat, the lowest germination, 36.66%, was recorded in seeds irrigated with highly concentrated waste water of harda dye, as compared to 100% in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%)",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a test on wheat, germination was 46.66% in seeds irrigated with waste water of kashish dye, as compared to 100% in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Minimum germination (36.66%) was recorded in seeds. irrigated with highly concentrated wastewater of Harda dye (W13) as compared to control (100%) (Table 3) followed by W7 (46.66%) and W1 (50%). Samples W7 and W1 were wastewater of Kashish dye and Effluent of various textile dye respectively.",
+       "locator": "Page 60, Seed Germination"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "In a test on wheat, textile waste water had an inhibitory effect on seedling growth: the minimum root length was up to 1.03 cm, in contrast with 6.48 cm in the control.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "the wastewater showed inhibitory effect on seedling growth with minimum length of root up to 1.03+0.1 cm and shoot up to 0.74+0.05 cm in contrast with control with 6.48+0.01 cm root length and 5.65+0.04 cm shoot length",
+       "locator": "Page 58, Abstract"
+      },
+      {
+       "text": "phytotoxic effects of textile wastewater on germination and early growth of Triticum aestivum. Triticum aestivum belongs to family Poaceae and commonly referred to as common wheat, bread wheat.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The region of Bagru, with its magnificent history of dyeing and printing work, did not possess many waste water treatment plants.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "The craftsmen of Bagru have preserved the traditional crafts for centuries. With magnificent history of dyeing and printing work, this region does not possess much wastewater treatment plants.",
+       "locator": "Page 58, Study Area"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "A study showed that units in the region, well known for using natural dyes, were using some synthetic dyes and mordants as colour fixers, and that these mordants employed heavy metals.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r_djvu.txt",
+     "title": "An innovative and cost effective phyto-remediation technique for removal of heavy metals from the textile polluted soil and water of Bagru region: research plan, Sudesh, IIS University, July 2012",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Various printing and textile units are located in this region. These units are called as clusters. They are well known for using natural dyes and thus considered as eco-friendly. But the study shows that these units are using some synthetic dyes and mordents as colour fixer.",
+       "locator": "Motivation/Justification"
+      },
+      {
+       "text": "the study shows that these units are using some synthetic dyes and mordents as colour fixer. These mordents employs heavy metals, thus polluting the land and water of this area.",
+       "locator": "Motivation/Justification"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "Most of the printing units, being small scale, hardly possessed any kind of effluent treatment plant, and its high installation cost made it difficult for small-scale industries to adopt.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im/sgng.5475-study-on-decentralised-printing-cluster-of-bagru-jaipur-and-its-im_djvu.txt",
+     "title": "Study on decentralised printing cluster of Bagru, Jaipur, and its impact: research plan, Rena Mehta, IIS University, 2010",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "Most of the printing units being small scale hardly posses any kind of effluent treatment plant.",
+       "locator": "Section after Table 1"
+      },
+      {
+       "text": "the treatment plant has high installation cost for controlling the toxicity due to the waste water produced by the printing units it becomes difficult for small-scale industries to adopt",
+       "locator": "Section after Table 1"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Bodhu Ram, a resident of Kaladera, a village known for its mud resist printing, said that where water could be reached at just 20 ft in 1999, there was no water even up to 500 ft when he spoke.",
+   "sources": [
+    {
+     "url": "https://www.indiawaterportal.org/drinking-water/people-semi-arid-rajasthan-village-battle-coca-cola",
+     "title": "People of a semi-arid Rajasthan village battle Coca-Cola, India Water Portal",
+     "quotes": [
+      {
+       "text": "Bodhu Ram, a resident of Kaladera, says that where water could be reached at just 20 ft in 1999, there is no water even up to 500 ft today.",
+       "locator": "Under 'Open Unhappiness'"
+      },
+      {
+       "text": "Kaladera, a small village about 40 km from Jaipur has always been known for its chaubandi (mud resist printing) and natural dyeing",
+       "locator": "Under 'Open Unhappiness'"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The water was 110 to 115 feet below the surface and went down by one metre every year, said the Bagru artist Vijendra.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "“The water here is 110-115 feet below the surface and every year it goes down by one metre,” concerns Vijendra.",
+       "locator": "section The blocks of Bagru, last paragraph"
+      },
+      {
+       "text": "“My father would print 35-40 metres of clothes every week to sell at the weekly fairs in Jaipur,” says Bagru artist Vijendra Chhippa",
+       "locator": "before the section The blocks of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "To prevent wastage of water in the dry conditions of Rajasthan, the water used in the printing process was recycled and reused until it was no longer usable, and then used for irrigation.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "Owing to the dry conditions of Rajasthan and to prevent the wastage of water, the water used in the printing process is recycled and reused until it is no longer usable when it is used for irrigation.",
+       "locator": "section The blocks of Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "The samples were dye wash water, dyeing effluent, water near a dyeing unit and water away from the area, and they were collected in the months of June, July and August.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "sample collection point (BG-1= dye wash water sample, BG-2= dyeing effluent, BG-3= water sample near dyeing unit, BG-4= water sample away from area)",
+       "locator": "page 62, Figure 1"
+      },
+      {
+       "text": "samples were collected in the month of June, July and August for comparative study of the leaching concentration",
+       "locator": "page 61, Introduction"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "CHEMISTRY"
+   ],
+   "statement": "During July to August 2013 the chemical oxygen demand of the samples ranged between 30 and 2217 mg/l and was highest for dyeing effluent.",
+   "sources": [
+    {
+     "url": "https://www.iosrjournals.org/iosr-jac/papers/vol7-issue4/Version-1/J07416164.pdf",
+     "title": "Influence of dyeing and printing industrial effluent on physicochemical characteristics of water: case study on the printing cluster of Bagru, Neetu Sharma, Sunil K. Sharma and Abhishek Gehlot, IOSR Journal of Applied Chemistry 7(4), 2014",
+     "doi": "10.9790/5736-07416164",
+     "quotes": [
+      {
+       "text": "Chemical oxygen demand: COD ranged between 30-2217 mg/l during July to august 2013 and highest for dyeing effluent",
+       "locator": "page 64, Discussion"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g35-02"
+  }
+ ]
+}

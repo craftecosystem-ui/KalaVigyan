@@ -1,0 +1,268 @@
+<section class="kv-ch" id="market" data-label="Who pays" data-rail="Market" aria-labelledby="market-h">
+<style>
+#fig-pressed-lifted .pd { display: grid; gap: var(--space-7); }
+#fig-pressed-lifted .pl-h { padding-bottom: 8px; border-bottom: 1px solid var(--ink-1); }
+#fig-pressed-lifted ol { display: grid; gap: var(--space-5); margin-top: var(--space-4); }
+#fig-pressed-lifted li { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: var(--space-4); }
+#fig-pressed-lifted path { fill: none; stroke: var(--indigo); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+#fig-pressed-lifted .is-down path { stroke: var(--madder); }
+@media (min-width: 768px) { #fig-pressed-lifted .pd { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#market h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#market .fig-body p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-dye-shares .ds { display: grid; gap: var(--space-6); }
+#fig-dye-shares .ds-a { display: grid; align-items: end; }
+#market #fig-dye-shares .ds-a .ds-w { font: 400 32px/1.15 var(--font-display, var(--font-reading)); }
+#fig-dye-shares .ds-n { fill: var(--madder); }
+#fig-dye-shares .ds-c { fill: none; stroke: var(--ink-2); stroke-width: 1.8; }
+#fig-dye-shares h4 { margin-top: var(--space-3); padding-top: 8px; border-top: 1px solid var(--ink-1); }
+#fig-gi-unused .gt-l { display: grid; align-content: center; }
+#fig-gi-unused .gt-l li { display: grid; grid-template-columns: 118px minmax(0, 1fr); column-gap: var(--space-4); padding-block: 10px; border-top: 1px solid var(--rule); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-gi-unused .gt-l b { font: 600 var(--text-label)/1.7 var(--font-ui); }
+@media (min-width: 1024px) {
+#fig-dye-shares .ds { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-dye-shares .ds-a { min-height: 132px; }
+}#fig-metre .x-bg { fill: var(--dye-bgr-cream); }
+#fig-metre .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-metre .x-fem { fill: var(--dye-bgr-red); }
+#fig-metre .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-metre .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-metre .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-metre .x-red { fill: var(--dye-bgr-red); }
+#fig-metre .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-metre .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-metre .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-metre .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-metre .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-metre .x-g { display: grid; gap: var(--space-6); }
+#fig-metre .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-metre .fig-body .x-t p, #fig-metre .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-metre .x-t > li > svg, #fig-metre .x-t > div > svg { margin-bottom: 8px; }
+#fig-metre .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-metre .mt { display: grid; gap: var(--space-4); }
+#fig-metre .mt li { display: grid; gap: 4px; }
+#fig-metre .mt li p { font: 500 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-metre .mt-l { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.4; }
+@media (min-width: 768px) { #fig-metre .mt li { grid-template-columns: 220px minmax(0, 1fr); column-gap: var(--space-6); align-items: center; } }
+#fig-sold .x-bg { fill: var(--dye-bgr-cream); }
+#fig-sold .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-sold .x-fem { fill: var(--dye-bgr-red); }
+#fig-sold .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-sold .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-sold .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-sold .x-red { fill: var(--dye-bgr-red); }
+#fig-sold .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-sold .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-sold .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-sold .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-sold .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-sold .x-g { display: grid; gap: var(--space-6); }
+#fig-sold .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-sold .fig-body .x-t p, #fig-sold .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-sold .x-t > li > svg, #fig-sold .x-t > div > svg { margin-bottom: 8px; }
+#fig-sold .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+@media (max-width: 639px) { #fig-sold .x-pic text { font-size: 13.8px; } }
+@media (min-width: 768px) { #fig-sold .x-c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#fig-sold .sl-a { fill: none; stroke: var(--dye-bgr-blue-5); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+#fig-sold .sl-r { fill: none; stroke: var(--dye-bgr-red); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 9 7; }
+#fig-day .x-bg { fill: var(--dye-bgr-cream); }
+#fig-day .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-day .x-fem { fill: var(--dye-bgr-red); }
+#fig-day .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-day .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-day .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-day .x-red { fill: var(--dye-bgr-red); }
+#fig-day .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-day .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-day .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-day .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-day .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-day .x-g { display: grid; gap: var(--space-6); }
+#fig-day .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-day .fig-body .x-t p, #fig-day .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-day .x-t > li > svg, #fig-day .x-t > div > svg { margin-bottom: 8px; }
+#fig-day .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-day .dy { display: grid; gap: var(--space-4); }
+#fig-day .dy li { display: grid; gap: 4px; }
+#fig-day .dy li p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-day .dy-l { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.4; }
+#fig-day .dy-p { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-day .dy-p svg { max-width: 360px; }
+#fig-day .dy-on { fill: var(--madder); stroke: var(--madder); stroke-width: 1.4; }
+#fig-day .dy-off { fill: none; stroke: var(--ink-2); stroke-width: 1.6; }
+@media (min-width: 768px) { #fig-day .dy li { grid-template-columns: 300px minmax(0, 1fr); column-gap: var(--space-6); align-items: center; } #fig-day .dy-p { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; } }
+
+#fig-seventeen { --tg-text: var(--ink-1); --tg-quiet: var(--ink-2); --tg-panel: var(--raised); --tg-frame: var(--rule-strong); --tg-pick: var(--indigo); --tg-pick-ground: var(--indigo-wash); --tg-fill: var(--dye-bgr-wood); --tg-line: var(--ink-1); --tg-name: 500 var(--text-label)/1.3 var(--font-ui); --tg-head: 600 var(--text-ui)/1.4 var(--font-ui); --tg-big: 600 var(--text-h4, 1.375rem)/1.25 var(--font-reading); --tg-read: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); --tg-press: var(--target); --tg-width: 620px; }
+#fig-seventeen [hidden] { display: none !important; }
+#fig-seventeen .tg-live { max-width: var(--tg-width); margin-inline: auto; }
+#fig-seventeen .tg-ask { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; } @media (min-width: 640px) { #fig-seventeen .tg-ask { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+#fig-seventeen .tg-ask button { min-height: var(--tg-press); padding: 0 8px; border: 1px solid var(--tg-frame); background: var(--tg-panel); color: var(--tg-text); font: var(--tg-name); cursor: pointer; } #fig-seventeen .tg-ask [aria-pressed="true"] { border-color: var(--tg-pick); box-shadow: inset 0 0 0 1px var(--tg-pick); background: var(--tg-pick-ground); }
+#fig-seventeen .tg-q { margin: var(--space-5) 0 var(--space-3); font: var(--tg-big); color: var(--tg-text); }
+#fig-seventeen .tg-pic { display: block; width: 100%; height: auto; }
+#fig-seventeen .tg-lines path, #fig-seventeen .tg-string { fill: none; stroke: var(--tg-line); stroke-width: 1.2; } #fig-seventeen .tg-lines text { font: 500 13px var(--font-ui); fill: var(--tg-text); } #fig-seventeen .tg-lines { opacity: 0; } #fig-seventeen .is-told .tg-lines { opacity: 1; } #fig-seventeen .is-told .tg-string { opacity: 0; }
+#fig-seventeen .tg-t path { fill: var(--tg-panel); stroke: var(--tg-line); stroke-width: 1.4; } #fig-seventeen .tg-t circle { fill: var(--tg-line); } #fig-seventeen .tg-t.is-guess path { fill: var(--tg-pick-ground); stroke: var(--tg-pick); } #fig-seventeen .tg-t.is-yes path, #fig-seventeen .tg-on { fill: var(--tg-fill); stroke: var(--tg-line); stroke-width: 1.4; } #fig-seventeen .tg-off { fill: none; stroke: var(--tg-quiet); stroke-width: 1.4; }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-seventeen .tg-t { transition: transform 0.7s cubic-bezier(0.3, 0.1, 0.2, 1); } :root:not([data-reduced-motion="true"]) #fig-seventeen .tg-t path { transition: fill 0.4s 0.3s; } }
+#fig-seventeen .tg-ctl { margin-top: var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 var(--space-4); align-items: center; } #fig-seventeen .tg-ctl label { grid-column: 1 / -1; font: var(--tg-name); color: var(--tg-quiet); } #fig-seventeen .tg-ctl b { color: var(--tg-text); } #fig-seventeen .tg-ctl input { width: 100%; height: var(--tg-press); accent-color: var(--tg-pick); } #fig-seventeen .tg-ctl .kv-btn { min-height: var(--tg-press); min-width: 6em; }
+#fig-seventeen .tg-said { min-height: 8.5em; margin-top: var(--space-4); } #fig-seventeen .tg h4 { font: var(--tg-head); color: var(--tg-text); } #fig-seventeen .tg-said p, #fig-seventeen .tg-all p { margin-top: 4px; font: var(--tg-read); color: var(--tg-text); }
+#fig-seventeen .tg-all { display: grid; gap: var(--space-6); } #fig-seventeen .tg-all svg { display: block; width: 100%; margin-bottom: var(--space-3); } @media (min-width: 640px) { #fig-seventeen .tg-all { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); } }
+#fig-seventeen .fig-body { container-type: inline-size; }
+@container (min-width: 1240px) { #fig-seventeen { --tg-width: none; } #fig-seventeen .tg-live { max-width: none; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; } #fig-seventeen .tg-ask, #fig-seventeen .tg-q { grid-column: 1 / -1; } #fig-seventeen .tg-pic { grid-row: 3 / span 2; } #fig-seventeen .tg-ctl { margin-top: 0; } }
+@media print { #fig-seventeen .tg-live { display: none !important; } #fig-seventeen .tg-all[hidden] { display: grid !important; } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="market-h">A name with a certificate, and printers who do not use it</h2>
+<p class="t-lede"><span class="s" data-src="aae23bec">Bagru Hand Block Print is a registered geographical indication for goods in two classes, 24 and 25.</span> <span class="s" data-src="5c502a2d">The clothing in it runs from the fadat and the lugdi to the angochha and the dhoti.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-dye-shares" data-facts="afc0559a dbec6a69 3fe36ff7" aria-labelledby="fig-dye-shares-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-dye-shares-t">Natural dyes: one house, one application, one survey of the trade</h3>
+<p class="chart-dek">Three answers to one question, and each speaks of something else.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="ds"><li><div class="ds-a"><svg viewBox="0 0 328 136" data-fit role="img" aria-labelledby="fig-dye-shares-st fig-dye-shares-sd"><title id="fig-dye-shares-st">Eighty natural to twenty chemical</title><desc id="fig-dye-shares-sd">A hundred printed drops; eighty are red and twenty are outlined.</desc><path transform="translate(12 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(28 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(44 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(60 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(76 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(92 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(108 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(124 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(140 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(156 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(172 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(188 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(204 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(220 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(236 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(252 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(268 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(284 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(300 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(316 16)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(12 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(28 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(44 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(60 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(76 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(92 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(108 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(124 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(140 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(156 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(172 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(188 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(204 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(220 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(236 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(252 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(268 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(284 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(300 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(316 42)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(12 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(28 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(44 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(60 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(76 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(92 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(108 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(124 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(140 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(156 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(172 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(188 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(204 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(220 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(236 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(252 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(268 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(284 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(300 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(316 68)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(12 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(28 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(44 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(60 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(76 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(92 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(108 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(124 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(140 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(156 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(172 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(188 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(204 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(220 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(236 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(252 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(268 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(284 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(300 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(316 94)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(12 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(28 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(44 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(60 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(76 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(92 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(108 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(124 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(140 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(156 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(172 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(188 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(204 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(220 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(236 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(252 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-n"/><path transform="translate(268 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(284 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(300 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/><path transform="translate(316 120)" d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" class="ds-c"/></svg></div><h4>One workshop, 2019</h4><p><span class="s" data-src="afc0559a">Ramkishore Derawala told IANS that natural dyes stay the pivot of dabu, and that, as designers ask for it, some 20 per cent of chemical colour is fitted in with 80 per cent of natural.</span></p></li>
+<li><div class="ds-a"><p class="ds-w">“mostly”</p></div><h4>The whole craft, 2011</h4><p><span class="s" data-src="dbec6a69">The application for the name has the colours of Bagru prints as mostly vegetable dyes.</span></p></li>
+<li><div class="ds-a"><p class="ds-w">“only for specific orders”</p></div><h4>Bagru and Sanganer, 2025</h4><p><span class="s" data-src="3fe36ff7">Kathju and Kashyap, quoting Gaatha, have it the other way round: natural dyes only when a buyer orders them.</span></p></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">One drop is one part in a hundred of the colour in one workshop’s cloth. It does not count workshops, and it must not be read as a share of the town.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-metre" data-facts="a99f9b31 171996ff" aria-labelledby="fig-metre-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-metre-t">One metre of cloth, three prices</h3>
+<p class="chart-dek"><span class="s" data-src="a99f9b31">It has been reported that a metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, and that a screen print costs only 8.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="mt"><li><p><b>By hand, natural dyes</b><br>up to Rs 90</p><svg class="x-pic" viewBox="-6 0 566 50" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="540" height="28" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li><li><p><b>By hand, synthetic pigments</b><br>Rs 18 to 50</p><svg class="x-pic" viewBox="-6 0 566 50" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="108" height="28" fill="var(--dye-bgr-blue-4)" stroke="var(--dye-bgr-rim)" stroke-width="2"/><rect x="114" y="8" width="192" height="28" fill="var(--dye-bgr-blue-4)" fill-opacity="0.45" stroke="var(--dye-bgr-blue-4)" stroke-width="2"/></svg></li><li><p><b>By screen</b><br>Rs 8</p><svg class="x-pic" viewBox="-6 0 566 50" aria-hidden="true" focusable="false"><path class="mt-l" d="M6 42H546"/><rect x="6" y="8" width="48" height="28" fill="var(--dye-bgr-mud)" stroke="var(--dye-bgr-rim)" stroke-width="2"/></svg></li></ol>
+<div class="x-n x-t"><div><h4>What most then used</h4><p><span class="s" data-src="171996ff">Only 19 per cent of the printers in that survey of 80 workers used vegetable dyes. The other 81 had gone over to synthetic ones, as the market asked.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The survey was printed in 2010 and repeats these prices from others. They are prices of that time, and not Bagru’s alone. The pale part of the second bar runs from the lowest price to the highest.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-day" data-facts="8e12cba0 e108c000 64d0dc5c 5d2294c2" aria-labelledby="fig-day-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-day-t">How much is printed, and what is left of it</h3>
+<p class="chart-dek">Metres of cloth, drawn to one scale. Look at the unit of time beside each.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="dy"><li><p><span class="s" data-src="8e12cba0">In a week, Vijendra’s father, by hand: about 35 to 40 metres, sold at the local fair.</span></p><svg class="x-pic" viewBox="-6 0 566 44" aria-hidden="true" focusable="false"><path class="dy-l" d="M6 36H546"/><rect x="6" y="6" width="12.6" height="24" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="1.6"/><rect x="18.6" y="6" width="1.8" height="24" fill="var(--dye-bgr-red)" fill-opacity="0.45" stroke="var(--dye-bgr-red)" stroke-width="2"/></svg></li><li><p><span class="s" data-src="e108c000">In a day, a small unit that prints by hand: 200 to 400 metres.</span></p><svg class="x-pic" viewBox="-6 0 566 44" aria-hidden="true" focusable="false"><path class="dy-l" d="M6 36H546"/><rect x="6" y="6" width="72.0" height="24" fill="var(--dye-bgr-red)" stroke="var(--dye-bgr-rim)" stroke-width="1.6"/><rect x="78.0" y="6" width="72.0" height="24" fill="var(--dye-bgr-red)" fill-opacity="0.45" stroke="var(--dye-bgr-red)" stroke-width="2"/></svg></li><li><p><span class="s" data-src="e108c000">In a day, a small unit that prints with screens: 1,000 to 1,500 metres.</span></p><svg class="x-pic" viewBox="-6 0 566 44" aria-hidden="true" focusable="false"><path class="dy-l" d="M6 36H546"/><rect x="6" y="6" width="360.0" height="24" fill="var(--dye-bgr-mud)" stroke="var(--dye-bgr-rim)" stroke-width="1.6"/><rect x="366.0" y="6" width="180.0" height="24" fill="var(--dye-bgr-mud)" fill-opacity="0.45" stroke="var(--dye-bgr-mud)" stroke-width="2"/></svg></li></ol>
+<div class="dy-p x-g x-t"><div><h4>Of 100 rupees, about 15</h4><svg viewBox="0 0 360 96" role="img" aria-label="Twenty coins of five rupees; three are filled."><circle class="dy-on" cx="20" cy="24" r="14"/><circle class="dy-on" cx="55" cy="24" r="14"/><circle class="dy-on" cx="90" cy="24" r="14"/><circle class="dy-off" cx="125" cy="24" r="14"/><circle class="dy-off" cx="160" cy="24" r="14"/><circle class="dy-off" cx="195" cy="24" r="14"/><circle class="dy-off" cx="230" cy="24" r="14"/><circle class="dy-off" cx="265" cy="24" r="14"/><circle class="dy-off" cx="300" cy="24" r="14"/><circle class="dy-off" cx="335" cy="24" r="14"/><circle class="dy-off" cx="20" cy="68" r="14"/><circle class="dy-off" cx="55" cy="68" r="14"/><circle class="dy-off" cx="90" cy="68" r="14"/><circle class="dy-off" cx="125" cy="68" r="14"/><circle class="dy-off" cx="160" cy="68" r="14"/><circle class="dy-off" cx="195" cy="68" r="14"/><circle class="dy-off" cx="230" cy="68" r="14"/><circle class="dy-off" cx="265" cy="68" r="14"/><circle class="dy-off" cx="300" cy="68" r="14"/><circle class="dy-off" cx="335" cy="68" r="14"/></svg><p>One coin is 5 rupees.</p></div><div class="x-g"><div><h4>On a saree</h4><p><span class="s" data-src="64d0dc5c">A woman of 60 in Bagru said that she used to print 4 or 5 sarees a day at Rs 100 each. Once the materials were paid for, the family was left with about 15.</span></p></div><div><h4>On a design</h4><p><span class="s" data-src="5d2294c2">When a design of Mahila Print is sold, 5 per cent of its value goes straight to the woman who drew it.</span></p></div></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The pale part of a bar runs from the lowest number to the highest. A whole unit has many hands, and the father was one printer, so the first bar cannot be set against the other two as speed.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-sold" data-facts="96f80cce 3bf25e50 0781721d" aria-labelledby="fig-sold-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-sold-t">From the weekly market to the export house</h3>
+<p class="chart-dek">Between the one who prints and the one who wears, a third came in.</p>
+</figcaption>
+<div class="fig-body">
+<div class="x-g x-c2 x-t"><div><svg viewBox="0 0 328 128" class="x-pic" data-fit role="img" aria-labelledby="fig-sold-a-st fig-sold-a-sd"><title id="fig-sold-a-st">Selling at the weekly market</title><desc id="fig-sold-a-sd">An arrow runs from the maker straight to the buyer.</desc><rect class="x-bg" width="328" height="128"/><rect class="x-wh" x="14" y="40" width="92" height="40" rx="3"/><text class="lab" x="60" y="65" text-anchor="middle">maker</text><path class="sl-a" d="M118 60H208M199 53L208 60L199 67"/><rect class="x-wh" x="220" y="40" width="94" height="40" rx="3"/><text class="lab" x="267" y="65" text-anchor="middle">buyer</text></svg><h4>The hatwara</h4><p><span class="s" data-src="96f80cce">At Jaipur’s weekly markets makers sold to local buyers face to face. As export grew in the 1970s and 1980s, export houses came in between.</span></p></div>
+<div><svg viewBox="0 0 328 128" class="x-pic" data-fit role="img" aria-labelledby="fig-sold-b-st fig-sold-b-sd"><title id="fig-sold-b-st">Selling through an export house</title><desc id="fig-sold-b-sd">Arrows run from the maker to the export house and on to the buyer. A broken red arrow brings goods back to the maker.</desc><rect class="x-bg" width="328" height="128"/><rect class="x-wh" x="10" y="26" width="70" height="40" rx="3"/><text class="lab" x="45" y="51" text-anchor="middle">maker</text><path class="sl-a" d="M84 46H108M99 39L108 46L99 53"/><rect class="x-wh" x="112" y="26" width="104" height="40" rx="3"/><text class="lab" x="164" y="51" text-anchor="middle">export house</text><path class="sl-a" d="M220 46H244M235 39L244 46L235 53"/><rect class="x-wh" x="248" y="26" width="70" height="40" rx="3"/><text class="lab" x="283" y="51" text-anchor="middle">buyer</text><path class="sl-r" d="M164 72V104H45V74"/><path class="sl-r" style="stroke-dasharray:none" d="M37 83L45 72L53 83"/></svg><h4>When the goods come back</h4><p><span class="s" data-src="3bf25e50">One Bagru family had printed suit pieces worth Rs 15,000 returned for small faults, or what were called so. Nothing had been paid in advance, and the family bore all the loss.</span></p></div></div>
+<div class="x-n x-t"><div><h4>Why a name was wanted</h4><p><span class="s" data-src="0781721d">Vijendra Chhipa pressed the local representatives for a registered name, so that no middleman or cheat could take the credit for the craft.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The arrows show who sells to whom, and not how much. The one returned order is a single family’s case; who sent it back is not drawn from the source.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-gi-unused" data-facts="0527d07d 7413f853 3fd4caf5 6af1dc64 342b6404" aria-labelledby="fig-gi-unused-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-gi-unused-t">How the name was registered</h3>
+<p class="chart-dek">Four dates, from the day it was asked for to the day it runs out.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="gt-l"><li><b>10 August 2009</b><span><span class="s" data-src="0527d07d">Application number 183 is filed.</span> <span class="s" data-src="342b6404">The applicant is a society of Bagru’s craftsmen.</span></span></li><li><b>4 January 2011</b><span><span class="s" data-src="7413f853">It is printed in the Registry’s journal, number 37, as accepted.</span></span></li><li><b>11 May 2011</b><span><span class="s" data-src="3fd4caf5">The name is registered, with certificate number 150.</span></span></li><li><b>9 August 2029</b><span><span class="s" data-src="6af1dc64">The registration runs to this day, after a renewal in 2022.</span></span></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The dates are the Registry’s.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-seventeen" data-script="/monographs/bagru-hand-block-print/figures/fig-seventeen.js" data-facts="11379a46 502ba8ef d5122348" aria-labelledby="fig-seventeen-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-seventeen-t">Ask seventeen printers</h3>
+<p class="chart-dek">For a paper of 2025 Kathju and Kashyap put questions to 17 people at Bagru. Guess first, then see the tags sort themselves.</p>
+</figcaption>
+<div class="fig-body">
+<div class="tg"><div class="tg-live" data-live hidden>
+<div class="tg-ask" role="group" aria-label="The question"><button type="button" data-ask="0" aria-pressed="true">Use the name</button><button type="button" data-ask="1" aria-pressed="false">Finance</button><button type="button" data-ask="2" aria-pressed="false">Government</button><button type="button" data-ask="3" aria-pressed="false">Workers</button></div>
+<p class="tg-q" data-question>How many use the registered name to sell?</p>
+<svg class="tg-pic" data-pic viewBox="0 0 344 152" role="img" aria-label="Seventeen blank tags in a row."><g class="tg-lines" data-lines><path d="M2 5H342M2 83H342"/><text x="2" y="66" data-yes>Use it</text><text x="2" y="144" data-no>Do not use it</text></g><path class="tg-string" data-string d="M2 50H342"/><g class="tg-t" data-tag="0" style="transform:translate(3px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="1" style="transform:translate(23px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="2" style="transform:translate(43px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="3" style="transform:translate(63px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="4" style="transform:translate(83px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="5" style="transform:translate(103px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="6" style="transform:translate(123px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="7" style="transform:translate(143px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="8" style="transform:translate(163px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="9" style="transform:translate(183px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="10" style="transform:translate(203px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="11" style="transform:translate(223px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="12" style="transform:translate(243px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="13" style="transform:translate(263px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="14" style="transform:translate(283px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="15" style="transform:translate(303px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g><g class="tg-t" data-tag="16" style="transform:translate(323px,50px)"><path d="M0 9L8 0L16 9V44H0Z"/><circle cx="8" cy="9" r="2.4"/></g></svg>
+<div class="tg-ctl"><label for="tg-guess">My guess: <b data-guessed>8 of 17</b></label><input id="tg-guess" type="range" min="0" max="17" step="1" value="8" data-guess><button type="button" class="kv-btn sm" data-show>Show</button></div>
+<div class="tg-said" data-said aria-live="polite"></div></div>
+<ol class="tg-all" data-all><li><svg viewBox="0 0 344 48" role="img" aria-label="1 of 17 tags are filled."><g transform="translate(3 2)"><path transform="translate(0 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(20 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(40 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(60 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(80 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(100 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(120 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(140 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(160 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(180 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(200 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(220 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(240 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(260 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(280 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(300 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(320 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/></g></svg><h4>How many use the registered name to sell? <span>1 of 17.</span></h4><p><span class="s" data-src="11379a46">94 per cent of the 17 said they did not use it as a marketing tool. Those who do not were not aware of it, or of its use for their business.</span></p></li>
+<li><svg viewBox="0 0 344 48" role="img" aria-label="14 of 17 tags are filled."><g transform="translate(3 2)"><path transform="translate(0 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(20 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(40 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(60 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(80 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(100 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(120 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(140 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(160 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(180 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(200 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(220 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(240 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(260 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(280 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(300 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(320 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/></g></svg><h4>How many chose access to finance as a trouble? <span>14 of 17.</span></h4><p><span class="s" data-src="502ba8ef">82.4 per cent chose it, more than chose a lack of support from government.</span></p></li>
+<li><svg viewBox="0 0 344 48" role="img" aria-label="13 of 17 tags are filled."><g transform="translate(3 2)"><path transform="translate(0 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(20 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(40 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(60 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(80 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(100 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(120 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(140 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(160 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(180 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(200 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(220 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(240 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(260 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(280 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(300 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(320 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/></g></svg><h4>How many chose a lack of government support? <span>13 of 17.</span></h4><p><span class="s" data-src="502ba8ef">76.5 per cent. The authors call this one the major obstacle, though one more person chose finance.</span></p></li>
+<li><svg viewBox="0 0 344 48" role="img" aria-label="7 of 17 tags are filled."><g transform="translate(3 2)"><path transform="translate(0 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(20 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(40 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(60 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(80 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(100 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(120 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-on"/><path transform="translate(140 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(160 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(180 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(200 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(220 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(240 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(260 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(280 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(300 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/><path transform="translate(320 0)" d="M0 9L8 0L16 9V44H0Z" class="tg-off"/></g></svg><h4>How many chose too few workers? <span>7 of 17.</span></h4><p><span class="s" data-src="d5122348">41.2 per cent of those asked at Bagru, and 53.1 per cent at Sanganer.</span></p></li></ol></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">One tag is one person asked, and one person is six per cent. The paper gives totals only, so the tags are mixed anew each time, and no tag can be followed from one question to the next. For the troubles, one person could choose several. Sixteen who do not use the name is computed from 94 per cent of 17.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<div class="main prose"><p><span class="s" data-src="fd203b63">The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as block prints.</span> <span class="s" data-src="4a178744">Its Bagru printers also said that an industrial park had drawn buyers away from makers in the old village.</span></p></div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-pressed-lifted" data-facts="c6f587e3 e0ba00e9 89075d2c 19e07035 079ef8e3 b3c2d8d2" aria-labelledby="fig-pressed-lifted-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-pressed-lifted-t">What presses on mud printing, and what lifts it</h3>
+<p class="chart-dek">Three things that weigh on the trade, and three that have carried it on. No source sets one against the other.</p>
+</figcaption>
+<div class="fig-body">
+<div class="pd"><div class="is-down"><h4 class="pl-h">Presses</h4><ol><li><svg viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 4V40M7 28L20 42L33 28"/></svg><div><h4>The hours</h4><p><span class="s" data-src="c6f587e3">From the cutting of blocks to the drying in the sun, writes IANS, dabu is among the most labour-intensive kinds of printing, and that puts its price up.</span></p></div></li><li><svg viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 4V40M7 28L20 42L33 28"/></svg><div><h4>The return</h4><p><span class="s" data-src="e0ba00e9">Kaur wrote in 2011 that beside modern printing dabu had almost lost its place: long to make, with less profit.</span></p></div></li><li><svg viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 4V40M7 28L20 42L33 28"/></svg><div><h4>The copy</h4><p><span class="s" data-src="89075d2c">IANS adds that the powerloom has made it easier to copy its designs, and to steal them.</span></p></div></li></ol></div><div class="is-up"><h4 class="pl-h">Lifts</h4><ol><li><svg viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 44V8M7 20L20 6L33 20"/></svg><div><h4>Changed for new buyers</h4><p><span class="s" data-src="19e07035">Many Chhipas took up easier trades, says Kaur, while some kept dabu alive by fitting it to what buyers now want.</span></p></div></li><li><svg viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 44V8M7 20L20 6L33 20"/></svg><div><h4>Larger shops</h4><p><span class="s" data-src="079ef8e3">Firms such as Fabindia and Aavaran have made it better known, says IANS, and brought other kinds of buyer.</span></p></div></li><li><svg viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 44V8M7 20L20 6L33 20"/></svg><div><h4>More than clothes</h4><p><span class="s" data-src="b3c2d8d2">Impart finds it used often in furnishings, in the home and in accessories, besides garments.</span></p></div></li></ol></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The arrows are all one length: nobody has measured these. The accounts speak of dabu in Rajasthan or in general, and only some of its printers are at Bagru.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>

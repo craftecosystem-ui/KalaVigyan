@@ -1,0 +1,117 @@
+<section class="kv-ch" id="kin" data-label="Kin" data-rail="Kin" aria-labelledby="kin-h">
+<style>
+#kin h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#kin .fig-body li p, #kin .nb-n, #kin .ss > div > p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-neighbour .nb li { display: grid; gap: 8px; padding-block: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-neighbour .nb b { display: block; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-neighbour .nb p { padding-inline-start: 12px; border-inline-start: 6px solid var(--dye-bgr-red); }
+#fig-neighbour .nb p + p { border-inline-start-color: var(--indigo); }
+#fig-neighbour .nb .same p { border-inline-start-color: var(--ink-1); }
+#fig-neighbour .nb-n { padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-mud-kin .mk { display: grid; gap: var(--space-6); }
+#fig-mud-kin .mk > li { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: var(--space-4); align-items: start; }
+#fig-mud-kin .mk-l { stroke: var(--dye-bgr-line); stroke-width: 1.4; }
+#fig-mud-kin .mk-j { fill: none; stroke: var(--ink-1); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+#kin #fig-mud-kin .mk-w { font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-mud-kin .mk ul { display: grid; gap: 3px; margin-block: 8px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-mud-kin .mk ul li { display: flex; align-items: center; gap: 8px; }
+#fig-mud-kin .mk i { flex: none; width: 14px; height: 14px; border: 1px solid var(--ink-2); border-radius: 2px; }
+#fig-same-science .ss { display: grid; gap: var(--space-6); }
+#fig-same-science .ss h4 { margin-top: var(--space-5); }
+#fig-same-science .ss h4:first-child { margin-top: 0; }
+#fig-same-science .ss-g { fill: none; stroke: var(--rule-strong); stroke-width: 1; }
+#fig-same-science .lab { paint-order: stroke; stroke: var(--sunk); stroke-width: 5px; stroke-linejoin: round; }
+#fig-same-science .ss-d { fill: var(--ink-1); }
+#fig-same-science .ss-u { fill: var(--raised); stroke: var(--ink-1); stroke-width: 2; }
+#fig-same-science .ss-k { display: flex; flex-wrap: wrap; gap: 6px var(--space-5); margin-block: 8px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-same-science .ss-k li { display: flex; align-items: center; gap: 8px; }
+#fig-same-science .ss-k i { width: 16px; height: 12px; border: 2px solid var(--ink-1); }
+#fig-same-science .ss-k .d { background: var(--ink-1); }
+#fig-same-science .ss-k .u { background: var(--raised); }
+@media (min-width: 640px) {
+#fig-neighbour .nb li { grid-template-columns: 160px repeat(2, minmax(0, 1fr)); column-gap: var(--space-5); }
+#fig-neighbour .nb .nb-one { grid-column: 2 / span 2; }
+#fig-mud-kin .mk { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+}
+@media (min-width: 1024px) {
+#fig-mud-kin .mk { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-same-science .ss { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); align-items: start; }
+}
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="kin-h">The next town, other muds, and an old page of music</h2>
+<p class="t-lede">Bagru shares its black and red with a neighbour, its mud with other towns of Rajasthan, and the chemistry of its outline with other cloth dyed in iron and tannin.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-neighbour" data-facts="83031700 64deafc6 e78e8373 eb2e77f8 e91fb82b" aria-labelledby="fig-neighbour-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-neighbour-t">Sanganer, next door</h3>
+<p class="chart-dek">Some threads run through both towns’ cloth. Others stop at the seam.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="nb"><li class="same"><h4>Black and red</h4><p class="nb-one"><span class="s" data-src="ddf6d3f0 e78e8373">Both towns print iron and alum, syahi and begar, for black and red.</span></p></li><li><h4>The ground</h4><p><b>Bagru</b><span class="s" data-src="83031700">off-white or fawn</span></p><p><b>Sanganer</b><span class="s" data-src="83031700">always white</span></p></li><li><h4>The taste</h4><p><b>Bagru</b><span class="s" data-src="64deafc6">a folk one, tied to caste, custom and local use</span></p><p><b>Sanganer</b><span class="s" data-src="64deafc6">a courtly one</span></p></li><li><h4>For the neighbours</h4><p><b>Bagru</b><span class="s" data-src="eb2e77f8">prints by which a community could be known</span></p><p><b>Sanganer</b><span class="s" data-src="e78e8373">black and red on white, for turbans and shawls</span></p></li></ol><p class="nb-n">The rest of Sanganer’s story, its court, its river and its flowers, is told on <a href="/crafts/Sanganeri-Hand-Block-Printing">the page of Sanganeri printing</a>.</p>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Mathur calls the ground the one difference; a book of 2000 by Martand Singh, Rta Kapur Chishti and Rahul Jain adds the taste.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-mud-kin" data-facts="ef85c627 37cbbf7a 6a0c8dd8 a40f2468 1fb13fa8 f2800ea5 71689804" aria-labelledby="fig-mud-kin-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-mud-kin-t">Six pots that keep a colour out</h3>
+<p class="chart-dek">Clay, lime and gum come back from town to town. Two of these pots hold no mud at all.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="mk"><li><svg viewBox="0 0 120 130" aria-hidden="true" focusable="false"><rect x="20" y="28.0" width="80" height="22.0" style="fill:var(--dye-bgr-mud)" class="mk-l"/><rect x="20" y="50.0" width="80" height="22.0" style="fill:var(--dye-lime)" class="mk-l"/><rect x="20" y="72.0" width="80" height="22.0" style="fill:var(--dye-harda-dry)" class="mk-l"/><rect x="20" y="94.0" width="80" height="22.0" style="fill:var(--dye-bgr-wood)" class="mk-l"/><path class="mk-j" d="M20 20V110Q20 118 28 118H92Q100 118 100 110V20M12 18H108"/></svg><div><h4>Bagru</h4><p class="mk-w">the Registry’s journal</p><ul><li><i style="background:var(--dye-bgr-mud)"></i>clay</li><li><i style="background:var(--dye-lime)"></i>lime</li><li><i style="background:var(--dye-harda-dry)"></i>wheat flour</li><li><i style="background:var(--dye-bgr-wood)"></i>gum</li></ul><p><span class="s" data-src="ef85c627">The shares change with the kind of mud that is wanted.</span></p></div></li>
+<li><svg viewBox="0 0 120 130" aria-hidden="true" focusable="false"><rect x="20" y="28.0" width="80" height="29.3" style="fill:var(--dye-bgr-mud)" class="mk-l"/><rect x="20" y="57.3" width="80" height="29.3" style="fill:var(--dye-lime)" class="mk-l"/><rect x="20" y="86.7" width="80" height="29.3" style="fill:var(--dye-bgr-wood)" class="mk-l"/><path class="mk-j" d="M20 20V110Q20 118 28 118H92Q100 118 100 110V20M12 18H108"/></svg><div><h4>Kaladera</h4><p class="mk-w">Rosie Wanek</p><ul><li><i style="background:var(--dye-bgr-mud)"></i>sticky pond clay</li><li><i style="background:var(--dye-lime)"></i>lime</li><li><i style="background:var(--dye-bgr-wood)"></i>gum</li></ul><p><span class="s" data-src="37cbbf7a">Three things, mixed into the paste Wanek saw in the workshops there.</span></p></div></li>
+<li><svg viewBox="0 0 120 130" aria-hidden="true" focusable="false"><rect x="20" y="28.0" width="80" height="22.0" style="fill:var(--dye-bgr-mud)" class="mk-l"/><rect x="20" y="50.0" width="80" height="22.0" style="fill:var(--dye-harda-dry)" class="mk-l"/><rect x="20" y="72.0" width="80" height="22.0" style="fill:var(--dye-lime)" class="mk-l"/><rect x="20" y="94.0" width="80" height="22.0" style="fill:var(--dye-bgr-wood)" class="mk-l"/><path class="mk-j" d="M20 20V110Q20 118 28 118H92Q100 118 100 110V20M12 18H108"/></svg><div><h4>Balotra</h4><p class="mk-w">in Rajasthan’s west</p><ul><li><i style="background:var(--dye-bgr-mud)"></i>clay</li><li><i style="background:var(--dye-harda-dry)"></i>beden</li><li><i style="background:var(--dye-lime)"></i>lime</li><li><i style="background:var(--dye-bgr-wood)"></i>natural gum</li></ul><p><span class="s" data-src="6a0c8dd8">Left to ferment for several days.</span></p></div></li>
+<li><svg viewBox="0 0 120 130" aria-hidden="true" focusable="false"><rect x="20" y="28.0" width="80" height="22.0" style="fill:var(--dye-bgr-mud)" class="mk-l"/><rect x="20" y="50.0" width="80" height="22.0" style="fill:var(--dye-bgr-wood)" class="mk-l"/><rect x="20" y="72.0" width="80" height="22.0" style="fill:var(--dye-lime)" class="mk-l"/><rect x="20" y="94.0" width="80" height="22.0" style="fill:var(--dye-river-soil)" class="mk-l"/><path class="mk-j" d="M20 20V110Q20 118 28 118H92Q100 118 100 110V20M12 18H108"/></svg><div><h4>With river silt</h4><p class="mk-w">a recipe without a town</p><ul><li><i style="background:var(--dye-bgr-mud)"></i>river-bed silt</li><li><i style="background:var(--dye-bgr-wood)"></i>local gum</li><li><i style="background:var(--dye-lime)"></i>lime</li><li><i style="background:var(--dye-river-soil)"></i>cane molasses</li></ul><p><span class="s" data-src="a40f2468">Trodden for days until it is right, and then strained.</span></p></div></li>
+<li><svg viewBox="0 0 120 130" aria-hidden="true" focusable="false"><rect x="20" y="28.0" width="80" height="29.3" style="fill:var(--dye-bgr-green)" class="mk-l"/><rect x="20" y="57.3" width="80" height="29.3" style="fill:var(--dye-lime)" class="mk-l"/><rect x="20" y="86.7" width="80" height="29.3" style="fill:var(--dye-bgr-wood)" class="mk-l"/><path class="mk-j" d="M20 20V110Q20 118 28 118H92Q100 118 100 110V20M12 18H108"/></svg><div><h4>Beans</h4><p class="mk-w">gwar wali dabu, says Kaur</p><ul><li><i style="background:var(--dye-bgr-green)"></i>roasted gwar beans</li><li><i style="background:var(--dye-lime)"></i>boiled lime</li><li><i style="background:var(--dye-bgr-wood)"></i>gum solution</li></ul><p><span class="s" data-src="1fb13fa8">The beans are browned, ground, mixed with lime, dried and ground again.</span></p></div></li>
+<li><svg viewBox="0 0 120 130" aria-hidden="true" focusable="false"><rect x="20" y="28.0" width="80" height="29.3" style="fill:var(--dye-bgr-yellow)" class="mk-l"/><rect x="20" y="57.3" width="80" height="29.3" style="fill:var(--dye-bgr-wood)" class="mk-l"/><rect x="20" y="86.7" width="80" height="29.3" style="fill:var(--dye-bgr-red)" class="mk-l"/><path class="mk-j" d="M20 20V110Q20 118 28 118H92Q100 118 100 110V20M12 18H108"/></svg><div><h4>Wax</h4><p class="mk-w">mein ki dabu, says Kaur</p><ul><li><i style="background:var(--dye-bgr-yellow)"></i>honeybee wax</li><li><i style="background:var(--dye-bgr-wood)"></i>chir pine solution</li><li><i style="background:var(--dye-bgr-red)"></i>tilli oil and ghee</li></ul><p><span class="s" data-src="f2800ea5">Heated together.</span> <span class="s" data-src="71689804">Its cloths, Kaur writes, smelt of perfume.</span></p></div></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Each layer is one ingredient a source names. Their depth means nothing: most of these sources give no weights.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-same-science" data-facts="6cea059d 97aeba1b f31a93bc a0bf1103 6401aedc" aria-labelledby="fig-same-science-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-same-science-t">A black that wears out what it colours</h3>
+<p class="chart-dek"><span class="s" data-src="6cea059d">Iron and the tannins of plants make a blue-black together.</span> At Bagru that is the outline: <a class="kv-figref inline" href="#fig-iron-harda" data-fig-ref></a>.</p>
+</figcaption>
+<div class="fig-body">
+<div class="ss"><figure class="plate" id="pic-ink-paper">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/ink-paper-500.jpg" srcset="/monographs/bagru-hand-block-print/img/ink-paper-500.jpg 500w, /monographs/bagru-hand-block-print/img/ink-paper-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="720" alt="A page of old music. The black square notes and heavy letters have turned brown at places, and holes have opened where the ink was thick." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">A manuscript at Evora in Portugal. Its page on Wikimedia Commons says iron ink has eaten the paper.</p><p class="credit" data-credit="ink-paper"></p></figcaption>
+</figure><div><h4>How sour the dyed cloth is</h4><svg viewBox="0 0 300 170" data-fit role="img" aria-labelledby="fig-same-science-st fig-same-science-sd"><title id="fig-same-science-st">pH of cotton with and without the iron black</title><desc id="fig-same-science-sd">In one study cloth dyed with iron and tannin measures 2.65 to 3.91 and undyed cloth 5.36 to 7.46. In another the dyed cotton is 4.08 and the undyed 6.85.</desc><path class="ss-g" d="M68 10V138"/><text class="ax" x="68" y="156" text-anchor="middle">3</text><path class="ss-g" d="M116 10V138"/><text class="ax" x="116" y="156" text-anchor="middle">4</text><path class="ss-g" d="M164 10V138"/><text class="ax" x="164" y="156" text-anchor="middle">5</text><path class="ss-g" d="M212 10V138"/><text class="ax" x="212" y="156" text-anchor="middle">6</text><path class="ss-g" d="M260 10V138"/><text class="ax" x="260" y="156" text-anchor="middle">7</text><text class="lab" x="20" y="24">first study</text><rect x="51.2" y="37" width="60.5" height="14" class="ss-d"/><rect x="181.3" y="37" width="100.8" height="14" class="ss-u"/><text class="lab" x="20" y="88">second study</text><circle cx="119.8" cy="108" r="8" class="ss-d"/><circle cx="252.8" cy="108" r="8" class="ss-u"/></svg><ul class="ss-k"><li><i class="d"></i>dyed with iron and tannin</li><li><i class="u"></i>undyed</li></ul>
+<p><span class="s" data-src="97aeba1b">Heated to age it, the dyed cotton of the first study lost its strength sooner than plain cotton.</span> <span class="s" data-src="f31a93bc">In the second the cloth grew more acid with ageing, and the longest aged was the most fragile.</span></p>
+<h4>On a real old print</h4><p><span class="s" data-src="a0bf1103 6401aedc">It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron on cloth that had myrobalan’s tannin in it, and there the fibres are lost.</span></p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The numbers are pH: the lower, the sourer. Both studies used cloth dyed in a laboratory. Neither tested a print from Bagru, so this is a reason to look after a black outline, not a finding about one.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>

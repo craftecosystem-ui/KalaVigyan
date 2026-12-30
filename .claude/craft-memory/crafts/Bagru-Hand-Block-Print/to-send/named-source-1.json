@@ -1,0 +1,110 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HEALTH",
+   "fields": [],
+   "statement": "The baseline study does not recommend personal protection, as it does not permit the worker to function easily.",
+   "sources": [
+    {
+     "url": "https://www.switch-asia.eu/site/assets/files/1983/research-baseline-study-environment-occupational-health-safety-issues-the-crafts-sector.pdf",
+     "title": "Environment, Occupational Health & Safety in the Craft Sector in India: Baseline study of selected craft clusters (AIACA and The Hazards Centre, 2010)",
+     "quotes": [
+      {
+       "text": "Personal protection is, of course, a possible solution but we do not recommend this as it does not permit the worker to function easily; therefore, all hard surfaces need to be appropriately cushioned while chemicals need to be handled with proper equipment.",
+       "locator": "p. 17"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g55-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "Shivangi Rana and Krishan Kumar write that the use of waste water for irrigation cannot be permitted without treatment.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/IJBSTJournalGroup/IJBST_2017_10_8_58-66_djvu.txt",
+     "title": "Study of phytotoxic effect of textile wastewater on seed germination and seedling growth of Triticum aestivum, Shivangi Rana and Krishan Kumar, International Journal of BioSciences and Technology 10(8), 2017",
+     "quotes": [
+      {
+       "text": "Therefore use of wastewater for irrigation purpose cannot be permitted without treatment.",
+       "locator": "Page 58, Abstract"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g36-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [
+    "GEOGRAPHY",
+    "HISTORY"
+   ],
+   "statement": "The India Resource Center said that groundwater levels in Kala Dera had dropped 22.36 m in the nine years that Coca-Cola had been operating there.",
+   "sources": [
+    {
+     "url": "https://www.indiaresource.org/news/2010/1001.html",
+     "title": "Release on groundwater at Kala Dera, India Resource Center, 11 March 2010",
+     "quotes": [
+      {
+       "text": "In the nine years since Coca-Cola has been operating in Kala Dera, the groundwater levels have dropped 22.36 meters.",
+       "locator": "Paragraph on the government figures"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g33-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "ECOLOGY",
+   "fields": [],
+   "statement": "A paper from the Office of the Textile Commissioner said that no common effluent treatment plant existed in the three clusters, Sanganer, Bagru and Barmer.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "No Common Effluent Treatment Plant exists in all the three clusters.",
+       "locator": "Page 19, point vi"
+      },
+      {
+       "text": "THE ETHNIC PRINTING CLUSTERS – SANGANER, BAGRU AND BARMER",
+       "locator": "Title line"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g37-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Lalchand Derawala is not sure that his grandchildren will follow in the family profession, and says that the sheer physical labour is not something today's youth wants to be a part of.",
+   "sources": [
+    {
+     "url": "https://thebetterindia.com/62715/lalchand-derawala-hand-block-printing-bagru/",
+     "title": "Learn the Different Styles of Hand Block Printing from a National Award Winning Artist (India Kala in The Better India)",
+     "quotes": [
+      {
+       "text": "But I am not sure my grandchildren will follow in the family profession. The sheer physical labour involved in producing a quality handcrafted product, is not something today’s youth wants to be a part of.",
+       "locator": "words of Lalchand Derawala"
+      },
+      {
+       "text": "This is Lalchand Derawala's story of block printing, in his own words: My father would travel to Jaipur to sell the cloth we printed.",
+       "locator": "words of Lalchand Derawala"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g71-10"
+  }
+ ]
+}

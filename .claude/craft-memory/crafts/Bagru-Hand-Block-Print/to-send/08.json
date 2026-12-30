@@ -1,0 +1,199 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "In the traditional printing, animals are not printed on fabric meant for costumes.",
+   "sources": [
+    {
+     "url": "https://www.globalinch.org/craft/hand-block-printing-of-bagru-rajasthan/",
+     "title": "Hand Block Printing of Bagru, Rajasthan (Global InCH)",
+     "quotes": [
+      {
+       "text": "A remarkable feature of the traditional printing is that animals are not printed on fabric meant for costumes.",
+       "locator": "opening"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "The ground of a Bagru print is very often dyed in indigo blue, green and black, while traditional Sanganeri prints are always on a white or pastel background.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "BAGRU PRINT Bagru is famous for it’s alizarine red and iron black. Very often the ground is dyed in Indigo blue, green and black.",
+       "locator": "Section 5, Bagru Print"
+      },
+      {
+       "text": "Traditional Sanganeri prints are always on a white or pastel colour background",
+       "locator": "Section 5, Sanganeri Print"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-07"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [],
+   "statement": "Bagru prints incorporate geometric shapes such as chaupad, or checks, and jaali, a gridded trellis pattern that may have been adapted from Islamic architecture.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "Bagru prints use these natural designs, but also incorporate geometric shapes — such as leher (waves), chaupad (checks), and kangura (triangles), and jaali — a gridded trellis pattern which may have been adapted from Islamic architecture.",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The abundance of empty spaces in modern patterns tends to reveal unintentional dye drips, which often go unnoticed in busier, traditional designs.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "Adapting these motifs to contemporary fashion requires added precision: The abundance of empty spaces in modern patterns tends to reveal the unintentional dye drips which often go unnoticed in busier, traditional designs.",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The patterns of Bagru traditionally denoted marital status and caste: gardeners wore cloth patterned with flowers, middle-aged women wore marigold patterns, and widows could not wear a dagger pattern.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "The patterns of Bagru also traditionally denoted marital status and caste; gardeners wore cloth patterned with flowers, widows could not wear a dagger pattern and middle-aged women wore marigold patterns.",
+       "locator": "section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The very traditional motifs, done with very small blocks, took long to produce, and hence had limited supply and tended to be very expensive, yet demand remained very high, said Rachel of Anokhee.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "“The very traditional motifs done with very small blocks take long to produce and hence have limited supply and tend to be very expensive. Yet demand remains very high,” says Rachel.",
+       "locator": "section Tricks of the trade"
+      },
+      {
+       "text": "“The work is spread across various printing villages/towns although our relationship with Bagru is the longest standing,” says Rachel Bracken- Singh, creative director, Anokhee.",
+       "locator": "section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g68-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "The colour palette of deep red, indigo-blue, green, iron-black and marigold yellow has remained the same, even though chemical dyes have largely replaced the natural dyes of the past.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "the color palette of deep red, indigo-blue, green, iron-black and marigold yellow remains the same even though chemical dyes have largely replaced the natural dyes of the past.",
+       "locator": "section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "The colours and motifs printed on the textile indicated marital status and distinguished the ethnic identity of the wearer.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "The social significance of the printed textile, the colors and motifs printed indicated marital status and distinguished the ethnic identity of the wearer.",
+       "locator": "section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "DESIGN",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Traditional uses of the Bagru cottons were swirling long skirts for women, veil cloths, men's shoulder cloths, jajam and bichauni floor coverings and quilt fabrics.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/asset/bagru-motifs/2AHBzm2B5ua7Ww",
+     "title": "Bagru Motifs, Craft Revival Trust, Google Arts & Culture",
+     "quotes": [
+      {
+       "text": "Traditional uses of the Bagru cottons was for ghagaras - the swirling long skirts for women, dupatta veil cloth, angocha - the male shoulder cloth, jajams and bichauni floor coverings and rezai quilt fabrics.",
+       "locator": "Description"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g47-04"
+  }
+ ]
+}

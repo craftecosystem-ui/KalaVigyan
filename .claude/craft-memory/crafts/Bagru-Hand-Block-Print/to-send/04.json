@@ -1,0 +1,391 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Suraj Narain Titanwala conceived the idea of a museum in the 1990s, on getting the opportunity to visit a folk textile museum in Tokyo to conduct printing demonstrations, and started designing it with son Deepak from the year 2012.",
+   "sources": [
+    {
+     "url": "https://shop.museumsofindia.org/node/670",
+     "title": "Titanwala Museum (Museums of India)",
+     "quotes": [
+      {
+       "text": "Suraj Narain Titanwala, a national awardee, conceived the idea of doing his own museum way back in 1990s when he got the opportunity to visit Hiroko Iwatate’s Folk Textile Museum in Tokyo-Japan to conduct printing demonstrations.",
+       "locator": "history of the museum"
+      },
+      {
+       "text": "from the year 2012, Suraj Narain Titanwala and son Deepak started designing the museum themselves",
+       "locator": "history of the museum"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g72-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The special attractions of the museum are the 300 year old ancestral wooden blocks and the printed samples from 1974 onwards preserved by Titanwala.",
+   "sources": [
+    {
+     "url": "https://shop.museumsofindia.org/node/670",
+     "title": "Titanwala Museum (Museums of India)",
+     "quotes": [
+      {
+       "text": "The museum houses real samples of printed textile, wooden blocks, utensils and tools used in the craft. Special attractions are the 300 year old ancestral wooden blocks and printed samples since 1974 onwards preserved by Titanwala.",
+       "locator": "collection"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g72-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The first gallery of the museum gives an insight into the art of wooden block-making, and the second gallery houses the old wooden blocks which are Suraj Titanwala's family heirloom.",
+   "sources": [
+    {
+     "url": "https://shop.museumsofindia.org/node/670",
+     "title": "Titanwala Museum (Museums of India)",
+     "quotes": [
+      {
+       "text": "The museum has two galleries that explain the step-by-step process of producing a hand-block printed fabric. The first gallery gives an insight into the art of wooden block-making",
+       "locator": "galleries"
+      },
+      {
+       "text": "The second gallery houses the old wooden blocks which are Suraj Titanwala’s family heirloom",
+       "locator": "galleries"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g72-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "What one sees in the museum is demonstrated outside in Titanwala's workshop, where one can try a hand at the printing table.",
+   "sources": [
+    {
+     "url": "https://shop.museumsofindia.org/node/670",
+     "title": "Titanwala Museum (Museums of India)",
+     "quotes": [
+      {
+       "text": "what you see in the Museum is all being demonstrated outside in Titanwala’s workshop. One could try their hand at the printing table",
+       "locator": "workshops"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g72-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "The Titanwala Museum showcases the wooden hand block printing tradition of the Namdev followers of the Chippa community of Bagru.",
+   "sources": [
+    {
+     "url": "https://shop.museumsofindia.org/node/670",
+     "title": "Titanwala Museum (Museums of India)",
+     "quotes": [
+      {
+       "text": "Nested in the basement of a traditional family home built in stone masonry, the Titanwala Museum showcases the wooden hand block printing tradition of the Namdev followers of the Chippa community of Bagru",
+       "locator": "history of the museum"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g69-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Until the 1970s, 400 Chhipa families in Bagru, roughly 5,000 individuals, participated in printing-related activities.",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "Historically, until the 1970s, production was largely organised within households where approximately 95% of Chhipa families in Sanganer and 400 Chhipa families (roughly 5,000 individuals) in Bagru participated in printing-related activities.",
+       "locator": "section 3.1, p. 5"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g58-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "A 60-year-old woman who has printed dabu sarees for 40 years laughed when asked if she works and said: \"No, I just help (madad karti hun).\"",
+   "sources": [
+    {
+     "url": "https://aud.delhi.gov.in/sites/default/files/2026-06/dd_wps_10_2026_chaitanya_3_may_26.pdf",
+     "title": "Khandelwal, Role of Big Capital in Artisanal Production: Labour and Informality in Rajasthan's Hand Block Printing Industry (Digital Working Paper 10/2026)",
+     "quotes": [
+      {
+       "text": "When I asked a 60-year-old woman if she works, she laughed: \"Work? No, I just help (madad karti hun).\" She has printed dabu sarees for 40 years",
+       "locator": "section 3.3"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g59-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "The name of Bagru's Chhipa comes either from a Gujarati word meaning \"to print\" or from two Nepal Bhasa words, chhi, \"to dye\", and pa, \"to leave something to bask in sun\".",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "Bagru has been home to the Chhipa — a clan whose name comes either from a Gujarati word meaning “to print” or from combining two Nepal Bhasa words: ‘chhi’ (“to dye”) and ‘pa’ (“to leave something to bask in sun”)",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g69-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days.",
+   "sources": [
+    {
+     "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+     "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+     "quotes": [
+      {
+       "text": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days.",
+       "locator": "section 5, Impact on Labour"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-14"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "As well as the young men from nearby farming villages who came to Bagru, many even travelled from other parts of the country, predominantly Bihar and Uttar Pradesh, and were trained to be printers.",
+   "sources": [
+    {
+     "url": "https://jgu.s3.ap-south-1.amazonaws.com/jslh/Working+Paper.pdf",
+     "title": "Tokas, Agarwal, Mohan and others, Tracing the Journey of a Craft from 'embeddedness' to 'commercialisation': A Case of Hand Block Printing from the Jaipur Region (Jindal Global University working paper)",
+     "quotes": [
+      {
+       "text": "Young men from nearby farming villages came to Bagru in response to newspaper advertisements and learned the basics of printing in a matter of days. xlvii Many even travelled from other parts of the country, predominantly Bihar and Uttar Pradesh and were trained to be printers.",
+       "locator": "section 5, Impact on Labour"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g63-15"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [],
+   "statement": "Suraj Narain, the patriarch of the Tirtanwala family at Bagru, was a national awardee, and so was Jugal Kishore, who had a tiny showroom.",
+   "sources": [
+    {
+     "url": "https://www.asianage.com/india/all-india/030419/the-sun-baked-legacy-of-bagrus-chippa-made-dyed-textile-prints.html",
+     "title": "Adhikari, The sun-baked legacy of Bagru's Chippa-made dyed textile prints (The Asian Age, 2019)",
+     "quotes": [
+      {
+       "text": "At Bagru, I had the good fortune to meet the Tirtanwala family, whose brand, “Sunrise”, has been catering to the needs of some of India’s best-known boutiques for many years. The patriarch of the family, Suraj Narain, a national awardee, has recently created a museum in the basement of his home.",
+       "locator": "picture caption"
+      },
+      {
+       "text": "From the Tirtanwala family, I visited the tiny showroom of another national awardee, Jugal Kishore.",
+       "locator": "picture caption"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g66-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "Of the 50,000 people in the village, nearly 5,000 were directly involved in printing and 10,000 in supplying and dyeing, and during summers farmers also turned to printing.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the way (Media India Group, 2015)",
+     "quotes": [
+      {
+       "text": "Of the 50,000 people in the village, nearly 5,000 are directly involved in printing while 10,000 are involved in supplying and dyeing. During summers, farmers also turn to printing for livelihood.",
+       "locator": "section The conflicts of growth"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g58-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "SOCIETY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The villagers also engaged in barter: farmers, for instance, exchanged food for Bagru prints.",
+   "sources": [
+    {
+     "url": "https://mediaindia.eu/art/bagru-printers-unblocking-the-way/",
+     "title": "Bagru Printers: Unblocking the Way, Shweta Keshri, Media India Group, 29 October 2015",
+     "quotes": [
+      {
+       "text": "The villagers also engaged in the barter system. Farmers, for instance, exchanged food for Bagru prints.",
+       "locator": "section Tricks of the trade"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g47-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "BOTANY",
+   "fields": [
+    "MATERIALS",
+    "CHEMISTRY"
+   ],
+   "statement": "A study aimed to identify native accumulator plants grown in the Bagru area and to assess their uptake capacity of heavy metals.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r/sgng.5486-an-innovative-and-cost-effective-phyto-remediation-technique-for-r_djvu.txt",
+     "title": "An innovative and cost effective phyto-remediation technique for removal of heavy metals from the textile polluted soil and water of Bagru region: research plan, Sudesh, IIS University, July 2012",
+     "licence": "CC BY-NC-SA 4.0",
+     "quotes": [
+      {
+       "text": "the aim of present study is to identify native accumulator plants grown in Bagru area and to assess their uptake capacity of heavy metals at different pH",
+       "locator": "Motivation/Justification"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g41-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The cloths of Sanganir and Bagroo were well adapted for decoration as well as for personal wear, and the demand for them among Europeans was increasing.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
+     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
+     "quotes": [
+      {
+       "text": "The Sanganir and Bagroo cloths, which are very like them, are admirably adapted for decorative purposes as well as for personal wear, and the demand for them amongst Europeans is increasing.",
+       "locator": "Chapter XII, Textiles, page 51"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "SOCIETY"
+   ],
+   "statement": "Namdeo, the patron of the craft, was worshipped at Sanganir and Bagroo.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
+     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
+     "quotes": [
+      {
+       "text": "the art was introduced from Panderpur in Gujerat, where Namdeo, the patron of the craft, was first taught it by revelation. He is now worshipped at Sanganir and Bagroo.",
+       "locator": "Chapter XII, Textiles, page 49"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS",
+    "MATERIALS"
+   ],
+   "statement": "English calicoes had for many years almost driven the local cloth out of the market, but a reaction in its favour set in owing to the inferiority of the imported cloth.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.536443/2015.536443.london-indo_djvu.txt",
+     "title": "London Indo-Colonial Exhibition of 1886: Handbook of the Jeypore Courts, Thomas Holbein Hendley, 1886",
+     "quotes": [
+      {
+       "text": "English Calicoes have for many years past almost driven the local material out of the market. There is now, however, a reaction in its favour owing to the inferiority of the imported oversized cloth.",
+       "locator": "Chapter XII, Textiles, page 49"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "HISTORY",
+   "fields": [
+    "ECONOMICS"
+   ],
+   "statement": "The chief art industries of Jaipur, in a list with tie and dye work and Malpura felts, began with the cotton prints of Sanganer and Bagru.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/in.ernet.dli.2015.48709/2015.48709.Census-Report--For-Jaipur-State_djvu.txt",
+     "title": "Census Report for Jaipur State, 1903, on the census of 1901",
+     "quotes": [
+      {
+       "text": "The chief art industries of Jaipur are — 1. Cotton prints of Sanganer and Bagru. 2. Tie and Dye work. 3. Malpura felts.",
+       "locator": "Page 27, on occupations"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g43-06"
+  }
+ ]
+}

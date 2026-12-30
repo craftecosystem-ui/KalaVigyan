@@ -1,0 +1,302 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "New blocks are soaked in oil for 10-15 days to soften the grains in the timber.",
+   "sources": [
+    {
+     "url": "https://www.craftmark.org/cms/public/uploads/1595674531.pdf",
+     "title": "Block Printing, Craftmark",
+     "quotes": [
+      {
+       "text": "The new blocks are soaked in oil for 10-15 days to soften the grains in the timber.",
+       "locator": "Page 4, Tools"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g24-13"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The yellow dye is applied like mopping the floor, but gently so that the dhabu does not come off, and loose woven fabric is used to retain enough dye while applying it.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "The application of the yellow dye is like mopping the floor but is done gently so that the ‘dhabu’ does not come off. The idea of using loose woven fabric in the process of dyeing is to retain enough dye while applying it.",
+       "locator": "Page 22, Yellow dyeing"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g23-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "The printing blocks, with motifs engraved on them, come in different shapes and types: rectangular, square, circular, oval and segmental.",
+   "sources": [
+    {
+     "url": "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs/pdf/Journal_37.pdf",
+     "title": "Geographical Indications Journal No. 37, 4 January 2011: application 183, Bagru Hand Block Print",
+     "quotes": [
+      {
+       "text": "blocks of different shapes and types with motifs engraved on their",
+       "locator": "Page 24, Bunta"
+      },
+      {
+       "text": "The different shapes are rectangular, square, circular, oval, segmental etc.",
+       "locator": "Page 24, Bunta"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-06"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "A wire mesh is laid on the saaj, the tray, then a scrap of felt and a cloth of fine cotton, so that the colour stays on the pattern of the wooden blocks and doesn't drip on the fabric.",
+   "sources": [
+    {
+     "url": "https://gaatha.com/bhagru-block-print-rajasthan/",
+     "title": "Bagru Block Print, Rajasthan, Gaatha",
+     "quotes": [
+      {
+       "text": "saaj (the tray) and a wire mesh is laid on top. A scrap of felt is fixed over it, absorbing the colour nicely. Lastly, a cloth of mul mul (fine cotton) is kept on top. This process is done so that the colour stays on the pattern on the wooden blocks and doesn’t drip on the fabric.",
+       "locator": "Paragraph on the printing table"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g24-09"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Dabu hand block printing, or mud resist, was done mainly at Bagru, and was also practised at Akola, Balotra and Sanganer.",
+   "sources": [
+    {
+     "url": "https://www.txcindia.gov.in/html/B_Ethnic%20Printing%20clusters.pdf",
+     "title": "Ethnic printing clusters of Sanganer, Bagru and Barmer, Ram Asrey Lal, Office of the Textile Commissioner, Mumbai",
+     "quotes": [
+      {
+       "text": "Dabu textiles hand block printing (mud resist) is done mainly at Bagru. It is also practiced at Akola, Balotra and also in Sanganer.",
+       "locator": "Page 7, Bagru print"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-b-g51-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "It can take one or two days to carve and prepare a single block, as the selection and seasoning of local woods is an involved process.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "It can take one or two days to carve and prepare a single block as the selection and seasoning of local woods is an involved process and specific to each pattern design.",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "DESIGN"
+   ],
+   "statement": "For printing blocks, sagwaan is favoured when durability and softness is needed, while the relative hardness of sheesham suits intricate or detailed motifs.",
+   "sources": [
+    {
+     "url": "https://thekindcraft.com/bagru/",
+     "title": "Profile: Bagru Textiles' Indian Blockprints (The Kindcraft)",
+     "quotes": [
+      {
+       "text": "when constructing blocks. Sagwaan is favored when durability and softness is needed while, conversely, the relative hardness of Sheesham is suited to intricate or detailed motifs.",
+       "locator": "profile"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-c-g70-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "Alizarin, derived from coal tar, had replaced manjistha, and German chemical indigo its natural form; the same materials were used by the Chippas, block printers, of Bagru, Sanganer and Kaladera.",
+   "sources": [
+    {
+     "url": "https://kalpavriksh.org/wp-content/uploads/2019/05/Natural-Dyeing-paper-December-2001.pdf",
+     "title": "A future vision for natural dyeing in India, Uzramma, December 2001",
+     "quotes": [
+      {
+       "text": "alizarin (derived from coal tar) has replaced manjistha and German chemical 'indigo' its natural form. The same materials, resist and techniques are used by the Chippas, block printers, of Bagru, Sanganer and Kaladera in Rajasthan",
+       "locator": "Printing in Sind and Rajasthan"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-05"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "The artisans smear the cloth with fuller's earth got from the riverside and then dip it in turmeric water to get the beige coloured background.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "The artisans smear the cloth with Fuller’s earth got from the riverside and then dip it in turmeric water to get the beige colored background.",
+       "locator": "book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "GEOGRAPHY"
+   ],
+   "statement": "The bank of the river provided the Chippas with clay, an important ingredient in getting the base colour of the famed Bagru prints.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "The Chippas community settled along the riverside, like any other nomadic settlement. The bank of the river provided them with clay which is an important ingredient in getting the base color of the famed ‘Bagru’ prints.",
+       "locator": "book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g01-04"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "For both direct dye printing and resist printing, the blocks are first soaked overnight in mustard oil or refined oil.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "Two main types of printing are used commonly in Bagru4: direct dye printing and resisting printing. In both procedures, first the blocks are soaked overnight in mustard oil or refined",
+       "locator": "book page 25, last lines"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g24-08"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "BOTANY"
+   ],
+   "statement": "Harda, a fruit considered the most important element of Bagru's printing and dyeing technique, is powdered along with its seed and mixed with water.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "Harda is a fruit that is considered to be the most important element of printing and dyeing technique of Bagru. This fruit along with its seed is powdered and mixed with water.",
+       "locator": "book page 25"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-10"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "HISTORY"
+   ],
+   "statement": "In the past the Chippa printers had block-printed on coarse, hardwearing reja cotton for local tribal and peasant communities; with printing largely for a new urban market, finer textured weaves have replaced it.",
+   "sources": [
+    {
+     "url": "https://artsandculture.google.com/exhibit/wQGDHiAc",
+     "title": "Past-Continuous: Block Printing on Textiles in India, Craft Revival Trust",
+     "quotes": [
+      {
+       "text": "In the past the Chippa community of printers had block-printed on coarse hardwearing Reja cotton for the local tribal and peasant communities. Now printing largely for a new urban market, the base textiles has been replaced by finer textured weaves.",
+       "locator": "section on Bagru"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g60-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "MATERIALS",
+   "fields": [
+    "CLIMATE"
+   ],
+   "statement": "Every dabu workshop develops its own formula for the mud mixture, depending on weather, water quality and textile type.",
+   "sources": [
+    {
+     "url": "https://elle.in/fashion/elle-weaves-dabu-printing-by-jayati-goenka-11847828",
+     "title": "ELLE Weaves: Inside The Earth-Stained World Of Dabu Printing, Anamm Inamdar, 18 May 2026",
+     "quotes": [
+      {
+       "text": "The mud mixture forms the foundation of dabu. Clay from local soil blends with lime, natural gum, and fermented binders until it reaches a dense consistency. Every workshop develops its own formula depending on weather, water quality, and textile type.",
+       "locator": "paragraph on the mud mixture"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-d-g80-07"
+  }
+ ]
+}

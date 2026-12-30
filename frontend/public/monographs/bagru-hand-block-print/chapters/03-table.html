@@ -1,0 +1,246 @@
+<section class="kv-ch" id="table" data-label="On the table" data-rail="Table" aria-labelledby="table-h">
+<style>
+#fig-by-hand .bh-n { margin-top: var(--space-6); }
+#table #fig-by-hand .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#table #fig-by-hand .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#table h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#table .fig-notes > div { break-inside: avoid; }
+#fig-wrong-colours .wc-k { margin-bottom: var(--space-5); align-items: center; }
+#fig-wrong-colours .wc-k[hidden] { display: none; }
+#fig-wrong-colours [data-score] { font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-wrong-colours .wc { display: grid; gap: var(--space-6) var(--space-5); }
+#fig-wrong-colours .wc-p { display: grid; grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr); align-items: start; margin-block: var(--space-2); }
+#fig-wrong-colours .wc-p i { margin-top: 28px; height: 2px; background: var(--ink-1); }
+#fig-wrong-colours .wc-p span { display: block; margin-top: 4px; font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#fig-wrong-colours .wc-e span { font-weight: 600; color: var(--ink-1); }
+#fig-wrong-colours li > p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-wrong-colours .is-hid svg { visibility: hidden; }
+#fig-wrong-colours .is-hid span { visibility: hidden; }
+#fig-wrong-colours .is-hid { border: 2px dashed var(--ink-3); border-radius: 3px; }
+#fig-wrong-colours .wc-c { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+#fig-wrong-colours .wc-c[hidden] { display: none; }
+#fig-wrong-colours .wc-c button { display: flex; align-items: center; gap: 8px; min-height: var(--target); padding: 0 10px; border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); font: 500 var(--text-label)/1 var(--font-ui); color: var(--ink-1); cursor: pointer; }
+#fig-wrong-colours .wc-c i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--dye-bgr-rim); box-shadow: 0 0 0 1px var(--rule-strong); }
+#fig-wrong-colours .wc-c button[aria-disabled="true"] { opacity: 0.55; text-decoration: line-through; }
+#fig-red-pot .rp, #fig-horseshoes .hs, #fig-block .bn { display: grid; gap: var(--space-6); }
+#fig-red-pot .rp-o { fill: none; stroke: var(--dye-bgr-line); stroke-width: 3; stroke-linejoin: round; }
+#fig-red-pot .rp-t { fill: none; stroke: var(--ink-1); stroke-width: 1.4; }
+#fig-red-pot [hidden] { display: none; }
+#fig-red-pot .rp-k { justify-content: center; margin-top: var(--space-3); }
+#fig-red-pot .rp-l { display: grid; gap: var(--space-4); align-content: center; }
+#fig-red-pot .rp-l dt { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-red-pot .rp-l dd, #fig-horseshoes .hs-p, #fig-horseshoes .hs-f, #fig-block .bn > div p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-horseshoes .hs-p { margin-top: var(--space-3); }
+#fig-horseshoes .hs-f { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
+#fig-horseshoes .hs-o { fill: none; stroke: var(--dye-bgr-line); stroke-width: 3; stroke-linecap: round; }
+#fig-horseshoes .hs-i path { fill: none; stroke: var(--dye-bgr-copper); stroke-width: 6; stroke-linecap: round; }
+#fig-horseshoes .hs-i .n { stroke-width: 3; }
+#fig-horseshoes .hs-b { fill: none; stroke: var(--dye-bgr-cream); stroke-width: 1.4; }
+#fig-horseshoes .hs-g { fill: none; stroke: var(--rule); stroke-width: 1; }
+#fig-horseshoes .hs-r { fill: none; stroke: var(--madder); stroke-width: 9; }
+#fig-horseshoes .hs-j { fill: none; stroke: var(--madder); stroke-width: 2; stroke-dasharray: 4 4; }
+#fig-horseshoes .hs-d { fill: none; stroke: var(--ink-1); stroke-width: 1.6; }
+#fig-horseshoes .hs-k { fill: var(--ink-1); }
+#fig-rekh-guide { --fig-drawing-max: 520px; }
+#fig-rekh-guide [hidden] { display: none; }
+#fig-rekh-guide .rg-w { justify-content: center; margin-bottom: var(--space-3); }
+#fig-rekh-guide svg[role="img"] { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; }
+#fig-rekh-guide .rg-c { fill: var(--dye-harda-dry); }
+#fig-rekh-guide .rg-f { fill: var(--dye-bgr-paste); }
+#fig-rekh-guide .rg-l { fill: none; stroke: var(--dye-bgr-black); stroke-width: 4; stroke-linejoin: round; }
+#fig-rekh-guide .rg-b { fill: var(--dye-bgr-wood); fill-opacity: 0.35; stroke: var(--dye-bgr-black); stroke-width: 2.4; }
+#fig-rekh-guide .rg-m { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: var(--space-3); }
+#fig-rekh-guide .rg-m button { min-width: var(--target); height: var(--target); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 600 var(--text-label)/1 var(--font-ui); cursor: pointer; display: grid; place-items: center; }
+#fig-rekh-guide .rg-m svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
+#fig-rekh-guide .rg-m .go { padding: 0 var(--space-5); }
+#fig-block .bn .plate + *, #fig-block .bn > div > .plate { margin-top: var(--space-5); }
+#fig-block .bn > div > .plate { max-width: 320px; }
+#fig-block .bn-m { margin-top: var(--space-6); }
+#fig-block .bn-m p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#table #fig-block .plate .cap { font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#table #fig-block .plate .credit { font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-block .bn h4 { margin-top: var(--space-5); }
+#fig-block .bn h4:first-child { margin-top: 0; }
+#fig-block .bn > div p { margin-top: 6px; }
+#fig-block .bn-w { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+#fig-block .bn-w li { padding: 5px 12px; border: 1px solid var(--rule-strong); border-radius: 999px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+@media (min-width: 640px) {
+#fig-wrong-colours .wc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#fig-horseshoes .hs { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
+}
+@media (min-width: 768px) {
+#fig-red-pot .rp { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+#fig-block .bn { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: center; }
+}
+@media (min-width: 1200px) {
+#fig-wrong-colours .wc { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#fig-red-pot .rp { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr) minmax(0, 0.95fr); align-items: center; }
+}
+@media print { #fig-rekh-guide .rg-m, #fig-rekh-guide .rg-w, #fig-red-pot .rp-k, #fig-wrong-colours .wc-k { display: none; } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="table-h">What goes down on the table, and what the printer has to trust</h2>
+<p class="t-lede"><span class="s" data-src="ddf6d3f0">Two pastes are printed on the pale cloth, an iron one called syahi and an alum one called begar.</span> Neither is a dye, and only one of them shows what it will become.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-wrong-colours" data-script="/monographs/bagru-hand-block-print/figures/fig-wrong-colours.js" data-facts="b705626e a8df033b eccaa4c2 9fe651b2 0451cf5c e3dc7783 4f5ca2b5 92cccda1" aria-labelledby="fig-wrong-colours-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-wrong-colours-t">Printed in the wrong colours</h3>
+<p class="chart-dek">Five things a Bagru cloth is given, each as it looks when it goes on and as it looks when the cloth is done. One of the five tells the truth.</p>
+</figcaption>
+<div class="fig-body">
+<div class="wc-k fig-key" data-keys hidden><button type="button" aria-pressed="false" data-guess>Hide the ends and guess</button><span data-score></span></div>
+<ol class="wc"><li data-pair="iron" data-end="black"><h4>Iron paste</h4><div class="wc-p"><div><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><g transform="translate(24 6) scale(0.6)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-black)"/></g></svg><span>black</span></div><i aria-hidden="true"></i><div class="wc-e" data-e><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><g transform="translate(24 6) scale(0.6)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-black)"/></g></svg><span>Black</span></div></div><div class="wc-c" data-chips hidden role="group" aria-label="Iron paste: what will it be?"><button type="button" data-c="black"><i style="background:var(--dye-bgr-black)"></i>Black</button><button type="button" data-c="red"><i style="background:var(--dye-bgr-red)"></i>Red</button><button type="button" data-c="cream"><i style="background:var(--dye-bgr-cream)"></i>Cream</button><button type="button" data-c="green"><i style="background:var(--dye-bgr-green)"></i>Green</button></div><p data-why><span class="s" data-src="b705626e">It shows black the moment the block lifts, so here the eye is right.</span></p></li><li data-pair="alum" data-end="red"><h4>Red paste</h4><div class="wc-p"><div><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><g transform="translate(24 6) scale(0.6)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-paste)"/></g></svg><span>earth red</span></div><i aria-hidden="true"></i><div class="wc-e" data-e><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><g transform="translate(24 6) scale(0.6)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/></g></svg><span>Red</span></div></div><div class="wc-c" data-chips hidden role="group" aria-label="Red paste: what will it be?"><button type="button" data-c="black"><i style="background:var(--dye-bgr-black)"></i>Black</button><button type="button" data-c="red"><i style="background:var(--dye-bgr-red)"></i>Red</button><button type="button" data-c="cream"><i style="background:var(--dye-bgr-cream)"></i>Cream</button><button type="button" data-c="green"><i style="background:var(--dye-bgr-green)"></i>Green</button></div><p data-why><span class="s" data-src="a8df033b eccaa4c2">What shows first is the paste with its red earth in it. The alum turns red in the dye pot.</span></p></li><li data-pair="mud" data-end="cream"><h4>Mud</h4><div class="wc-p"><div><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><g transform="translate(24 6) scale(0.6)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-mud)"/></g></svg><span>grey</span></div><i aria-hidden="true"></i><div class="wc-e" data-e><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-blue-3);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><g transform="translate(24 6) scale(0.6)"><path d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/></g></svg><span>Cream</span></div></div><div class="wc-c" data-chips hidden role="group" aria-label="Mud: what will it be?"><button type="button" data-c="black"><i style="background:var(--dye-bgr-black)"></i>Black</button><button type="button" data-c="red"><i style="background:var(--dye-bgr-red)"></i>Red</button><button type="button" data-c="cream"><i style="background:var(--dye-bgr-cream)"></i>Cream</button><button type="button" data-c="green"><i style="background:var(--dye-bgr-green)"></i>Green</button></div><p data-why><span class="s" data-src="9fe651b2">The darkest-looking print is the one that leaves the cloth pale.</span></p></li><li data-pair="harda" data-end="cream"><h4>Harda, over all</h4><div class="wc-p"><div><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-harda-dry);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/></svg><span>yellow</span></div><i aria-hidden="true"></i><div class="wc-e" data-e><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-cream);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/></svg><span>Cream</span></div></div><div class="wc-c" data-chips hidden role="group" aria-label="Harda, over all: what will it be?"><button type="button" data-c="black"><i style="background:var(--dye-bgr-black)"></i>Black</button><button type="button" data-c="red"><i style="background:var(--dye-bgr-red)"></i>Red</button><button type="button" data-c="cream"><i style="background:var(--dye-bgr-cream)"></i>Cream</button><button type="button" data-c="green"><i style="background:var(--dye-bgr-green)"></i>Green</button></div><p data-why><span class="s" data-src="0451cf5c e3dc7783">A creamish yellow bath first; a finished ground that is mostly off-white.</span></p></li><li data-pair="yellow" data-end="green"><h4>Yellow rub</h4><div class="wc-p"><div><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-blue-2);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/><path d="M12 60C30 20 48 70 66 30S100 56 110 22" style="fill:none;stroke:var(--dye-bgr-yellow);stroke-width:13;stroke-linecap:round"/></svg><span>yellow on blue</span></div><i aria-hidden="true"></i><div class="wc-e" data-e><svg viewBox="0 0 120 84" aria-hidden="true" focusable="false"><path d="M3 5L22 3L41 6L63 3L84 6L101 3L117 6L115 25L118 44L115 62L117 80L96 78L74 81L55 78L33 81L16 78L3 80L6 60L3 40L6 22Z" style="fill:var(--dye-bgr-green);stroke:var(--dye-bgr-rim);stroke-width:4;paint-order:stroke"/></svg><span>Green</span></div></div><div class="wc-c" data-chips hidden role="group" aria-label="Yellow rub: what will it be?"><button type="button" data-c="black"><i style="background:var(--dye-bgr-black)"></i>Black</button><button type="button" data-c="red"><i style="background:var(--dye-bgr-red)"></i>Red</button><button type="button" data-c="cream"><i style="background:var(--dye-bgr-cream)"></i>Cream</button><button type="button" data-c="green"><i style="background:var(--dye-bgr-green)"></i>Green</button></div><p data-why><span class="s" data-src="4f5ca2b5 92cccda1">Turmeric and pomegranate rubbed over indigo.</span></p></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn, in colours chosen by eye. How long each one takes to turn is in <a class="kv-figref inline" href="#fig-arrivals" data-fig-ref></a>. The harda bath and the yellow rub are not printed with a block.</p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All five</summary><div class="fig-scroll" role="region" aria-label="Colour when it goes on, and at the end" tabindex="0"><table><caption>Colour when it goes on, and at the end</caption><thead><tr><th scope="col">Laid on the cloth</th><th scope="col">Looks</th><th scope="col">Ends</th></tr></thead><tbody><tr><th scope="row">Iron paste</th><td>black</td><td>black</td></tr>
+<tr><th scope="row">Red paste</th><td>earth red</td><td>red</td></tr>
+<tr><th scope="row">Mud</th><td>grey</td><td>cream</td></tr>
+<tr><th scope="row">Harda, over all</th><td>yellow</td><td>cream</td></tr>
+<tr><th scope="row">Yellow rub</th><td>yellow on blue</td><td>green</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-red-pot" data-script="/monographs/bagru-hand-block-print/figures/fig-red-pot.js" data-facts="a8df033b ddf6d3f0 eccaa4c2" aria-labelledby="fig-red-pot-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-red-pot-t">What is in the red pot, and which part of it makes red</h3>
+<p class="chart-dek"><span class="s" data-src="a8df033b">Raj and Choudhuri give the paste for red as alum, geru and natural gum in water, with ghee and oil stirred in once foam has formed.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="rp"><div class="rp-d"><svg viewBox="0 0 330 214" data-fit role="img" aria-labelledby="fig-red-pot-st fig-red-pot-sd"><title id="fig-red-pot-st">The red pot, cut open</title><desc id="fig-red-pot-sd">Before stirring, five layers: ghee and oil, gum, red earth, alum and water. After stirring, one earth-red paste with pale grains of alum in it.</desc><clipPath id="rp-clip"><path d="M44 50C20 80 16 140 40 176C54 194 166 194 180 176C204 140 200 80 176 50Z"/></clipPath><g clip-path="url(#rp-clip)"><g data-layers><rect x="10" y="54" width="200" height="28" style="fill:var(--dye-bgr-yellow)"/><rect x="10" y="81" width="200" height="28" style="fill:var(--dye-bgr-copper)"/><rect x="10" y="108" width="200" height="28" style="fill:var(--dye-bgr-paste)"/><rect x="10" y="135" width="200" height="28" style="fill:var(--dye-bgr-rim)"/><rect x="10" y="162" width="200" height="28" style="fill:var(--dye-bgr-blue-1)"/></g><g data-mix hidden><rect x="10" y="54" width="200" height="140" style="fill:var(--dye-bgr-paste)"/><g style="fill:var(--dye-bgr-rim)"><circle cx="34" cy="175" r="1.5"/><circle cx="81" cy="89" r="2.5"/><circle cx="109" cy="176" r="1.4"/><circle cx="116" cy="100" r="2.4"/><circle cx="40" cy="159" r="2.9"/><circle cx="45" cy="128" r="2.1"/><circle cx="83" cy="125" r="1.6"/><circle cx="95" cy="87" r="2.0"/><circle cx="163" cy="170" r="3.0"/><circle cx="134" cy="68" r="1.7"/><circle cx="72" cy="108" r="3.0"/><circle cx="112" cy="63" r="2.1"/><circle cx="115" cy="72" r="2.3"/><circle cx="89" cy="73" r="1.5"/><circle cx="80" cy="170" r="2.4"/><circle cx="164" cy="117" r="3.0"/><circle cx="103" cy="77" r="2.5"/><circle cx="83" cy="132" r="2.4"/><circle cx="40" cy="158" r="2.8"/><circle cx="122" cy="84" r="1.8"/><circle cx="178" cy="148" r="2.1"/><circle cx="172" cy="96" r="1.7"/><circle cx="50" cy="156" r="1.8"/><circle cx="172" cy="124" r="2.0"/><circle cx="138" cy="112" r="1.5"/><circle cx="128" cy="163" r="2.6"/><circle cx="89" cy="157" r="3.0"/><circle cx="132" cy="160" r="2.3"/><circle cx="37" cy="104" r="1.4"/><circle cx="102" cy="175" r="1.6"/><circle cx="89" cy="89" r="2.5"/><circle cx="65" cy="100" r="2.9"/><circle cx="162" cy="132" r="1.9"/><circle cx="36" cy="117" r="2.8"/><circle cx="68" cy="114" r="1.7"/><circle cx="79" cy="123" r="2.8"/><circle cx="84" cy="111" r="2.5"/><circle cx="134" cy="108" r="1.8"/><circle cx="52" cy="135" r="2.2"/><circle cx="76" cy="164" r="3.0"/><circle cx="159" cy="126" r="1.7"/><circle cx="180" cy="111" r="2.5"/><circle cx="142" cy="145" r="2.5"/><circle cx="160" cy="63" r="2.4"/><circle cx="181" cy="75" r="2.2"/><circle cx="118" cy="118" r="2.9"/><circle cx="52" cy="157" r="1.9"/><circle cx="131" cy="117" r="2.9"/><circle cx="52" cy="139" r="2.3"/><circle cx="177" cy="104" r="3.0"/><circle cx="124" cy="171" r="2.6"/><circle cx="123" cy="169" r="2.0"/><circle cx="143" cy="122" r="3.1"/><circle cx="120" cy="78" r="1.9"/><circle cx="130" cy="152" r="2.3"/><circle cx="154" cy="132" r="2.3"/><circle cx="67" cy="149" r="3.1"/><circle cx="177" cy="165" r="2.5"/><circle cx="150" cy="104" r="2.1"/><circle cx="58" cy="121" r="1.6"/></g></g></g><path class="rp-o" d="M44 50C20 80 16 140 40 176C54 194 166 194 180 176C204 140 200 80 176 50Z"/><path class="rp-o" d="M38 50H182M44 50C38 40 40 36 34 32M176 50C182 40 180 36 186 32"/><g data-tags><path class="rp-t" d="M208 68H222"/><text class="lab" x="227" y="72">ghee and oil</text><path class="rp-t" d="M208 95H222"/><text class="lab" x="227" y="99">gum</text><path class="rp-t" d="M208 122H222"/><text class="lab" x="227" y="126">geru, red earth</text><path class="rp-t" d="M208 149H222"/><text class="lab" x="227" y="153">alum</text><path class="rp-t" d="M208 176H222"/><text class="lab" x="227" y="180">water</text></g></svg>
+<div class="fig-key rp-k" data-keys hidden><button type="button" aria-pressed="false" data-stir>Stir the pot</button></div></div>
+<dl class="rp-l">
+<div><dt>Alum</dt><dd><span class="s" data-src="eccaa4c2">This is the part the dye joins: where it was printed, the pot turns the cloth red.</span></dd></div>
+<div><dt>Gum</dt><dd><span class="s" data-src="5077ed85">In printing pastes generally, one that is too thin spreads, sinks deep and lets its colour flush.</span></dd></div>
+<div><dt>Geru</dt><dd><span class="s" data-src="e73d56a3">Kaur has it too, and calls it an iron oxide.</span></dd></div>
+<div><dt>Ghee and oil</dt><dd>No source we found says what they do.</dd></div>
+</dl>
+<figure class="plate" id="pic-gum-and-flour">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/gum-and-flour-500.jpg" srcset="/monographs/bagru-hand-block-print/img/gum-and-flour-500.jpg 500w, /monographs/bagru-hand-block-print/img/gum-and-flour-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="1196" alt="Two open hands: in one, clear amber lumps; in the other, a coarse pale flour." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Gum in one hand and spoilt flour in the other, by the look of them, at the Centre’s toolkit workshop in June 2026.</p><p class="credit" data-credit="gum-and-flour"></p></figcaption>
+</figure></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The order of the layers and their depths are drawn for reading. No source gives weights.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-horseshoes" data-facts="cf8043f0 c552eda4 b135b1a6 d7aa16c6 47ae82c4 580317fa" aria-labelledby="fig-horseshoes-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-horseshoes-t">Horseshoes, sugar and time</h3>
+<p class="chart-dek"><span class="s" data-src="c552eda4">Syahi, the black, is made the old way from rusted horseshoe nails and jaggery.</span> <span class="s" data-src="cf8043f0">The iron ferments in it with the sugar and gum.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="hs"><div><svg viewBox="0 0 328 200" data-fit role="img" aria-labelledby="fig-horseshoes-pot-st fig-horseshoes-pot-sd"><title id="fig-horseshoes-pot-st">The black pot, cut open</title><desc id="fig-horseshoes-pot-sd">A clay pot of dark liquid with four horseshoes and some nails lying at the bottom and bubbles rising.</desc><clipPath id="hs-clip"><path d="M84 40C48 80 50 150 92 182H236C278 150 280 80 244 40Z"/></clipPath><g clip-path="url(#hs-clip)"><rect x="40" y="62" width="250" height="124" style="fill:var(--dye-bgr-black)"/></g><g class="hs-i"><path transform="translate(112 160) rotate(-20)" d="M-12 10C-18 -14 18 -14 12 10"/><path transform="translate(152 166) rotate(14)" d="M-12 10C-18 -14 18 -14 12 10"/><path transform="translate(196 162) rotate(-8)" d="M-12 10C-18 -14 18 -14 12 10"/><path transform="translate(226 152) rotate(30)" d="M-12 10C-18 -14 18 -14 12 10"/><path class="n" transform="translate(130 140) rotate(20)" d="M-9 0H9M9 -3V3"/><path class="n" transform="translate(176 142) rotate(-40)" d="M-9 0H9M9 -3V3"/><path class="n" transform="translate(208 136) rotate(60)" d="M-9 0H9M9 -3V3"/><path class="n" transform="translate(146 128) rotate(-10)" d="M-9 0H9M9 -3V3"/></g><g class="hs-b"><circle cx="120" cy="96" r="4"/><circle cx="138" cy="78" r="3"/><circle cx="166" cy="104" r="5"/><circle cx="190" cy="84" r="3.4"/><circle cx="214" cy="100" r="4"/><circle cx="178" cy="72" r="2.6"/><circle cx="150" cy="116" r="2.6"/></g><path class="hs-o" d="M84 40C48 80 50 150 92 182H236C278 150 280 80 244 40Z"/><path class="hs-o" d="M76 40H252"/></svg>
+<p class="hs-p"><span class="s" data-src="b135b1a6">Raj and Choudhuri add starch from tamarind flour.</span></p></div>
+<div><svg viewBox="0 0 328 214" data-fit role="img" aria-labelledby="fig-horseshoes-st fig-horseshoes-sd"><title id="fig-horseshoes-st">How sour the pot grows in thirty days</title><desc id="fig-horseshoes-sd">The measured pH falls to between 3.5 and 4.5 by day 14 and rises to between 5.5 and 6.5 by day 30. The darkest cotton came on day 11.</desc><path class="hs-g" d="M46 176H316"/><text class="ax" x="38" y="180" text-anchor="end">3</text><path class="hs-g" d="M46 136H316"/><text class="ax" x="38" y="140" text-anchor="end">4</text><path class="hs-g" d="M46 96H316"/><text class="ax" x="38" y="100" text-anchor="end">5</text><path class="hs-g" d="M46 56H316"/><text class="ax" x="38" y="60" text-anchor="end">6</text><path class="hs-g" d="M46 16H316"/><text class="ax" x="38" y="20" text-anchor="end">7</text><text class="ax" x="46" y="194" text-anchor="middle">day 0</text><text class="ax" x="109" y="194" text-anchor="middle">7</text><text class="ax" x="172" y="194" text-anchor="middle">14</text><text class="ax" x="235" y="194" text-anchor="middle">21</text><text class="ax" x="316" y="194" text-anchor="middle">30</text><path class="hs-r" d="M172 156V116M316 76V36"/><path class="hs-j" d="M172 136L316 56"/><path class="hs-d" d="M145 16V176"/><circle class="hs-k" cx="145" cy="32" r="6"/><text class="lab" x="156" y="36">darkest, day 11</text><text class="ax" x="46" y="211">pH: the lower, the sourer</text></svg>
+<p class="hs-p"><span class="s" data-src="d7aa16c6">In a study of 2025 the pot had turned strongly acid by day 14, and was less so again by day 30.</span> <span class="s" data-src="47ae82c4">Cotton grew darker as the pot worked, and with cane jaggery the darkest came on day 11.</span></p></div></div>
+<p class="hs-f"><span class="s" data-src="580317fa">Cane jaggery is the kind used at Bagru, the study notes.</span> <span class="s" data-src="92d9fb1a">On cloth treated with harda, the black runs from grey-black to charcoal.</span></p>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The upright bars are the ranges measured; the dashed line only joins them. The pots of the study were made in a laboratory. They do not tell how long a pot at Bagru is left.</p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>The figures</summary><div class="fig-scroll" role="region" aria-label="What the 2025 study measured" tabindex="0"><table><caption>What the 2025 study measured</caption><thead><tr><th scope="col">Day</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">11</th><td>deepest colour on cotton, with organic cane jaggery</td></tr>
+<tr><th scope="row">14</th><td>pH 3.5 to 4.5</td></tr>
+<tr><th scope="row">30</th><td>pH 5.5 to 6.5</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-rekh-guide" data-script="/monographs/bagru-hand-block-print/figures/fig-rekh-guide.js" data-facts="b705626e 3d938ca8" aria-labelledby="fig-rekh-guide-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-rekh-guide-t">Black goes first, because it can be seen</h3>
+<p class="chart-dek"><span class="s" data-src="b705626e">The outline block, rekh, usually prints iron, black at once, and by that line another printer sets the block that fills it.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-dn">
+<div class="fig-drawing"><div data-rg><div class="fig-key rg-w" role="group" aria-label="The outline" data-keys hidden><button type="button" aria-pressed="true" data-lane="seen">Black outline</button><button type="button" aria-pressed="false" data-lane="hidden">Outline not seen</button></div>
+<svg viewBox="0 0 320 220" role="img" aria-labelledby="fig-rekh-guide-st fig-rekh-guide-sd"><title id="fig-rekh-guide-st">Landing the filler block</title><desc id="fig-rekh-guide-sd">A flower outline in black, with an earth-red filling printed a little to one side of it.</desc><rect class="rg-c" width="320" height="220"/><g data-fill transform="translate(168 104)" class="rg-f"><path transform="rotate(0)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(45)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(90)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(135)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(180)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(225)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(270)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(315)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/></g><g data-line transform="translate(160 110)" class="rg-l"><path transform="rotate(0)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(45)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(90)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(135)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(180)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(225)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(270)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><path transform="rotate(315)" d="M0 -14C-17 -34 -13 -58 0 -72C13 -58 17 -34 0 -14Z"/><circle r="8"/></g><g data-block transform="translate(168 104)" class="rg-b" hidden><rect x="-84" y="-84" width="168" height="168" rx="6"/><path d="M-10 0H10M0 -10V10"/></g></svg>
+<div class="rg-m" data-pad hidden><button type="button" data-dx="-4" data-dy="0" aria-label="Left"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8L10 13"/></svg></button><button type="button" data-dx="0" data-dy="-4" aria-label="Up"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10L8 5L13 10"/></svg></button><button type="button" data-dx="0" data-dy="4" aria-label="Down"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6L8 11L13 6"/></svg></button><button type="button" data-dx="4" data-dy="0" aria-label="Right"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3L11 8L6 13"/></svg></button><button type="button" class="go" data-strike>Strike</button></div></div></div>
+<div class="fig-notes">
+<div><h4>The blocks by name</h4><p><span class="s" data-src="3d938ca8">The Registry’s journal names three: gad, rekh and data; a segment, generally a quarter of a circle, is a chand.</span></p></div>
+<div><h4>What the drawing shows</h4><p>The filling has landed a little up and to the right of its line. Move the filler block and strike again. Then do it with the outline hidden, which is our own what-if: at Bagru the line is usually black.</p></div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Drawn. The miss is counted as if the flower were 8 centimetres wide.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-block" data-facts="993efed1 ff32f1b8 f36c796c 27f549e9" aria-labelledby="fig-block-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-block-t">A bunta, the block that prints</h3>
+<p class="chart-dek"><span class="s" data-src="993efed1">A bunta carries its motif on the under face and a handle above, on which the printer strikes to pass the motif to the cloth.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="bn"><figure class="plate" id="pic-bunta">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/bunta-500.jpg" srcset="/monographs/bagru-hand-block-print/img/bunta-500.jpg 500w, /monographs/bagru-hand-block-print/img/bunta-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="1280" alt="A carved wooden block held over a tray of thick yellow paste. The raised leaves and flowers are yellow; the wood cut away between them is dark." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">A block lifted from its tray. The parts left standing have taken the yellow; the ground cut away has not.</p><p class="credit" data-credit="bunta"></p></figcaption>
+</figure>
+<div><h4>Who cuts it, and with what</h4><p><span class="s" data-src="ff32f1b8">Turners called Kharadiyes make Bagru’s blocks from dried wood.</span> <span class="s" data-src="f36c796c">They cut the motif with kalams, steel chisels of different widths and edges.</span></p>
+<h4>Five woods the journal names</h4><ul class="bn-w"><li>shisham</li><li>gurjan</li><li>mango</li><li>teak</li><li>ardu</li></ul>
+<h4>How it is loaded</h4><p><span class="s" data-src="fac892a3">The journal has the printer squat at a low bench padded with layers of heavy cloth, press the block on a pad soaked in dye, and stamp.</span></p>
+<figure class="plate" id="pic-block-jaipur">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/block-jaipur-500.jpg" srcset="/monographs/bagru-hand-block-print/img/block-jaipur-500.jpg 500w, /monographs/bagru-hand-block-print/img/block-jaipur-768.jpg 768w" sizes="(min-width: 1024px) 460px, 100vw" width="768" height="576" alt="A square block of reddish wood with rows of small raised flowers on its face and part of its handle behind." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">A block of shisham, cut in Jaipur in 2015 and not known to have been used at Bagru. Its handle shows behind.</p><p class="credit" data-credit="block-jaipur"></p></figcaption>
+</figure></div></div>
+<div class="fig-notes bn-m"><div><h4>How deep a block is</h4><p><span class="s" data-src="27f549e9">Rajasthan’s printing blocks are generally half an inch deep, and are made by local carpenters called batkare.</span></p></div><div><h4>Said of the first photograph</h4><p>Its page on Wikimedia Commons calls the block teak and says it is used at Bagru. It names no workshop and no year, and the yellow is not one of the pastes in this chapter.</p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Teak and shisham are the usual English spellings; the journal’s are kept.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-by-hand" data-facts="9a5ff71b" aria-labelledby="fig-by-hand-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-by-hand-t">Where the hand shows</h3>
+<p class="chart-dek"><span class="s" data-src="9a5ff71b">The printers thump the blocks on to the cloth, and one design can take from 3 to 16 of them.</span> In the upper rows this sprig lies down, and in the lower rows it stands.</p>
+</figcaption>
+<div class="fig-body">
+<figure class="plate" id="pic-sprigs">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/sprigs-960.jpg" srcset="/monographs/bagru-hand-block-print/img/sprigs-360.jpg 360w, /monographs/bagru-hand-block-print/img/sprigs-960.jpg 960w" sizes="(min-width: 1200px) 990px, 100vw" width="960" height="641" alt="Red and cream crosshatched cotton with rows of small black sprigs. In the upper part the sprigs lie on their sides; below they stand upright. Where the two meet, several run into each other. Some are blacker than others." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">A detail of a cloth by Giriraj Prasad Chhipa of Jaipur, whose workshop calls it Bagru work.</p><p class="credit" data-credit="sprigs"></p></figcaption>
+</figure>
+<div class="fig-notes bh-n"><div><h4>Where two rows meet</h4><p>Along the seam a lying sprig and a standing one touch, and in places one is stamped on top of the other.</p></div><div><h4>Not one like the next</h4><p>Some strikes are full and black. Others are grey at the edge, or miss the tip of a leaf.</p></div><div><h4>A ground of crossing lines</h4><p>The red lines cross like threads. They are colour on the cloth, not the weave, which is far finer.</p></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Read by us from the photograph. Whether the block was turned or the cloth was, it does not say.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>
