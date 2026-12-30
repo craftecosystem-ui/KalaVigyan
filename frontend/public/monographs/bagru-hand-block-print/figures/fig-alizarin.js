@@ -1,10 +1,18 @@
 BP.figure('fig-alizarin', function (fig, kit) {
   'use strict';
-  var stage = fig.querySelector('[data-stage]'), group = fig.querySelector('[data-atoms]');
-  var lines = Array.prototype.slice.call(fig.querySelectorAll('[data-bonds] path')), balls = Array.prototype.slice.call(group.children);
-  var flat = balls.map(function (ball) { return [Number(ball.getAttribute('cx')) - 240, 165 - Number(ball.getAttribute('cy'))]; });
-  var radius = balls.map(function (ball) { return Number(ball.getAttribute('r')); });
-  var ends = lines.map(function (line) { return line.getAttribute('d').match(/-?[\d.]+/g).map(Number).map(function (n, i) { return i % 2 ? 165 - n : n - 240; }); });
+  var stage = fig.querySelector('[data-stage]');
+  var mols = Array.prototype.slice.call(fig.querySelectorAll('[data-mol]')).map(read), group, lines, balls, flat, radius, ends;
+  function read(mol) {
+    var one = { el: mol, group: mol.querySelector('[data-atoms]') };
+    one.lines = Array.prototype.slice.call(mol.querySelectorAll('[data-bonds] path'));
+    one.balls = Array.prototype.slice.call(one.group.children);
+    one.flat = one.balls.map(function (ball) { return [Number(ball.getAttribute('cx')) - 240, 165 - Number(ball.getAttribute('cy'))]; });
+    one.radius = one.balls.map(function (ball) { return Number(ball.getAttribute('r')); });
+    one.ends = one.lines.map(function (line) { return line.getAttribute('d').match(/-?[\d.]+/g).map(Number).map(function (n, i) { return i % 2 ? 165 - n : n - 240; }); });
+    return one;
+  }
+  function show(n) { var m = mols[n]; group = m.group; lines = m.lines; balls = m.balls; flat = m.flat; radius = m.radius; ends = m.ends; mols.forEach(function (o, i) { if (i === n) o.el.removeAttribute('display'); else o.el.setAttribute('display', 'none'); }); }
+  show(0);
   var turn = 0.35, tip = -0.5, held = null, seen = false, rest = false, last = 0, swing = 0, moving = false;
   function at(x, y) {
     var u = x * Math.cos(turn), d = -x * Math.sin(turn), v = y * Math.cos(tip) - d * Math.sin(tip), z = y * Math.sin(tip) + d * Math.cos(tip), k = 620 / (620 - z);
@@ -46,9 +54,19 @@ BP.figure('fig-alizarin', function (fig, kit) {
       kit.say(on ? button.textContent + ' atoms are shown.' : 'All the atoms are shown.');
     });
   });
+  var which = Array.prototype.slice.call(fig.querySelectorAll('[data-show]')), SAY = ['alizarin: three rings in a row, four oxygens at the edge', 'purpurin: the same three rings with a fifth oxygen, marked in red'];
+  which.forEach(function (button, n) {
+    button.addEventListener('click', function () {
+      show(n); draw();
+      which.forEach(function (other) { other.setAttribute('aria-pressed', String(other === button)); });
+      kinds.forEach(function (kind) { if (kind.getAttribute('data-kind') === 'o') kind.textContent = (n ? 5 : 4) + ' oxygen'; });
+      stage.setAttribute('aria-label', 'A molecule of ' + SAY[n] + '. Drag it, or use the arrow keys, to turn it.');
+      kit.say(n ? 'Purpurin: one oxygen more, marked in red.' : 'Alizarin.');
+    });
+  });
   stage.tabIndex = 0;
   stage.setAttribute('aria-label', 'A molecule of alizarin: three rings in a row, four oxygens at the edge. Drag it, or use the arrow keys, to turn it.');
-  fig.querySelector('.ml-ctl').hidden = false;
+  Array.prototype.forEach.call(fig.querySelectorAll('.ml-ctl'), function (el) { el.hidden = false; });
   kit.seen(function (yes) { seen = yes; if (yes) wake(); });
   draw();
 });
