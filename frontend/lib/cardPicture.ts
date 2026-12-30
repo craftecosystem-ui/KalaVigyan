@@ -27,8 +27,11 @@ export type ListedPicture = {
   site: string;
   changes: string | null;
   focus: string | null;
+  maker?: string;
+  objectNumber?: string;
 };
 
+export const USED_BY_PERMISSION = "used by permission";
 export const LISTED_PICTURES_PATH = "/craft-pictures";
 
 const LISTED = listed as Record<string, ListedPicture>;
@@ -43,6 +46,12 @@ export function ownPagePicture(slug: string): CardPicture | null {
   return read.pictures[slug.toLowerCase()] ?? null;
 }
 
+function listedCredit(picture: ListedPicture): string {
+  const from = picture.licence === USED_BY_PERMISSION ? picture.objectNumber : `via ${picture.site}`;
+  const photo = [`Photo: ${picture.author}`, picture.licence, from, picture.changes].filter(Boolean).join(", ");
+  return picture.maker ? `Work: ${picture.maker}. ${photo}` : photo;
+}
+
 export function listedPicture(picture: ListedPicture): CardPicture {
   return {
     src: `${LISTED_PICTURES_PATH}/${picture.file}`,
@@ -50,7 +59,7 @@ export function listedPicture(picture: ListedPicture): CardPicture {
     height: picture.height,
     alt: picture.alt,
     note: picture.note,
-    credit: [`Photo: ${picture.author}`, picture.licence, `via ${picture.site}`, picture.changes].filter(Boolean).join(", "),
+    credit: listedCredit(picture),
     pageUrl: picture.pageUrl,
     licenceUrl: picture.licenceUrl,
     focus: picture.focus
