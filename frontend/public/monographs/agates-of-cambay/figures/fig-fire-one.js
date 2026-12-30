@@ -99,4 +99,6 @@ BP.figure('fig-fire-one', function (fig, kit) {
   });
   blank(false);
   one.querySelector('[data-ctl]').hidden = false;
+  fig.querySelector('[data-still]').hidden = true;
+  fig.querySelector('[data-ask]').hidden = false;
 });
