@@ -6,6 +6,7 @@ import { expect, test, type Browser, type BrowserContextOptions, type Locator, t
 import { craftWays, type CraftWay } from "../lib/craftWays";
 import { EXPLORE_DOORS, EXPLORE_PATH } from "../lib/exploreDoors";
 import { builtPageWithCard } from "../lib/server/builtPageCard";
+import { builtPageWide } from "../lib/server/builtPageWide";
 import { builtPageWithWays } from "../lib/server/builtPageWays";
 import { doorsInBuild } from "../lib/server/exploreRoutes";
 import { handmadePicture } from "../lib/server/handmadePictures";
@@ -313,7 +314,7 @@ for (const name of builtMonographs()) {
     const served = await request.get(`/crafts/${name.toUpperCase()}`);
     expect(served.status()).toBe(200);
     const written = builtPageWithWays(name, readFileSync(join(MONOGRAPHS_FOLDER, name, BUILT_PAGE_FILE), "utf8"), ways);
-    expect((await served.text()) === builtPageWithCard(written, handmadePicture(MONOGRAPHS_FOLDER, name)), "the page is its file, its links and its share card").toBe(true);
+    expect((await served.text()) === builtPageWide(name, builtPageWithCard(written, handmadePicture(MONOGRAPHS_FOLDER, name))), "the page is its file, its links, its share card and its wide layout").toBe(true);
     expect(served.headers()["content-type"].toLowerCase()).toBe(file.headers()["content-type"].toLowerCase());
     expect(served.headers()["cache-control"]).toBe("public, max-age=0, must-revalidate");
     expect(served.headers()["x-robots-tag"]).toBeUndefined();

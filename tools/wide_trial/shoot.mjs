@@ -132,7 +132,7 @@ async function slices(page, width) {
   return { total, out };
 }
 
-async function differing(a, b) {
+async function differing(a, b, width) {
   let points = 0;
   let of = 0;
   const where = [];
@@ -141,10 +141,19 @@ async function differing(a, b) {
     const [x, y] = await Promise.all([a.out[at], b.out[at]].map((png) => sharp(png).removeAlpha().raw().toBuffer()));
     const size = Math.min(x.length, y.length);
     let here = 0;
-    for (let i = 0; i < size; i += 3) if (x[i] !== y[i] || x[i + 1] !== y[i + 1] || x[i + 2] !== y[i + 2]) here += 1;
+    const box = [1e9, 1e9, 0, 0];
+    for (let i = 0; i < size; i += 3) if (x[i] !== y[i] || x[i + 1] !== y[i + 1] || x[i + 2] !== y[i + 2]) {
+      here += 1;
+      const left = (i / 3) % width;
+      const top = Math.floor(i / 3 / width);
+      box[0] = Math.min(box[0], left);
+      box[1] = Math.min(box[1], top);
+      box[2] = Math.max(box[2], left);
+      box[3] = Math.max(box[3], top);
+    }
     points += here;
     of += size / 3;
-    if (here) where.push(`slice ${at}: ${here}`);
+    if (here) where.push(`slice ${at}: ${here} in ${box}`);
   }
   return { points, of, where };
 }
@@ -236,7 +245,7 @@ for (const name of NAMES.split(" ")) {
         shots[look] = await slices(page, width);
         await context.close();
       }
-      const { points, of, where } = await differing(shots.today, shots.trial);
+      const { points, of, where } = await differing(shots.today, shots.trial, width);
       say(`${name} ${width}: PROOF ${points} of ${of} points differ ${where.slice(0, 8).join("; ")}`);
     }
     for (const width of MODE.widths) {

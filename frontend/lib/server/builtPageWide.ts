@@ -14,6 +14,16 @@ export function wideStyles(name: string, root: string = process.cwd()): string {
   return sheets.map((sheet) => readFileSync(sheet, "utf8").trim()).join("\n");
 }
 
+const WIDE_SLOTS: readonly [number, number][] = [
+  [2200, 1.6],
+  [1536, 1.35]
+];
+const SIZES = /(\ssizes="|\simagesizes=")((?:\(min-width: \d+px\) )?(\d+)px[^"]*")/g;
+
+export function wideSizes(page: string): string {
+  return page.replace(SIZES, (_, open: string, sizes: string, px: string) => `${open}${WIDE_SLOTS.map(([from, share]) => `(min-width: ${from}px) ${Math.round(Number(px) * share)}px, `).join("")}${sizes}`);
+}
+
 function onlyOnce(name: string, page: string, mark: string): void {
   if (page.split(mark).length !== 2) throw new Error(`public/monographs/${name}/index.html must hold ${mark} exactly once: the wide layout is written there.`);
 }
@@ -21,5 +31,5 @@ function onlyOnce(name: string, page: string, mark: string): void {
 export function builtPageWide(name: string, page: string, styles: string = wideStyles(name)): string {
   onlyOnce(name, page, BUILT_HEAD_END);
   onlyOnce(name, page, BUILT_BODY);
-  return page.replace(BUILT_HEAD_END, () => `<style id="${WIDE_CLASS}">\n${styles}\n</style>\n${BUILT_HEAD_END}`).replace(BUILT_BODY, () => `<body class="${WIDE_CLASS}">`);
+  return wideSizes(page).replace(BUILT_HEAD_END, () => `<style id="${WIDE_CLASS}">\n${styles}\n</style>\n${BUILT_HEAD_END}`).replace(BUILT_BODY, () => `<body class="${WIDE_CLASS}">`);
 }

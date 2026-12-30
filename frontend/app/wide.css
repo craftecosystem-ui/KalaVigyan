@@ -66,6 +66,14 @@
       grid-column: -3 / span 2;
     }
 
+    .kv-shelf:not([data-open], [data-big]):not(:has(.kv-shelf-wide)) .kv-shelf-lead {
+      grid-column-end: span 3;
+    }
+
+    .kv-shelf:not([data-open], [data-big]):not(:has(.kv-shelf-wide)) .kv-shelf-lead-end {
+      grid-column: -4 / span 3;
+    }
+
     .kv-shelf-wide-7 {
       display: revert-layer;
     }
@@ -78,6 +86,22 @@
   @container kv-shelf (min-width: 1760px) {
     .kv-shelf-grid {
       grid-template-columns: repeat(8, minmax(0, 1fr));
+    }
+
+    .kv-shelf[data-all-at="7"]:not([data-open], [data-big]) .kv-shelf-lead {
+      grid-column-end: span 3;
+    }
+
+    .kv-shelf[data-all-at="7"]:not([data-open], [data-big]) .kv-shelf-lead-end {
+      grid-column: -4 / span 3;
+    }
+
+    .kv-shelf:not([data-open], [data-big]):not(:has(.kv-shelf-wide)) .kv-shelf-lead {
+      grid-column-end: span 4;
+    }
+
+    .kv-shelf:not([data-open], [data-big]):not(:has(.kv-shelf-wide)) .kv-shelf-lead-end {
+      grid-column: -5 / span 4;
     }
 
     .kv-shelf-wide-8 {
@@ -219,32 +243,77 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .kv-wide .kv-ground > div:has([id^="kv-why-here"]) {
-    grid-template-columns: minmax(0, 13fr) minmax(0, 15fr);
+  .kv-wide .kv-ground {
+    container: kv-ground / inline-size;
   }
 
-  .kv-wide .kv-ground [id^="kv-why-here"] {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  @container kv-ground (min-width: 1500px) {
+    .kv-ground-body:has(.kv-ground-places > :nth-child(2)) {
+      grid-template-columns: minmax(0, 13fr) minmax(0, 15fr);
+    }
+
+    .kv-ground-places:has(> :nth-child(2)) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 32px;
+      align-items: start;
+    }
   }
 
-  .kv-wide .bx.bx :is(.rp-p, .rs-t, .mk-t, .tl-t, .ws-t, .ch-t, .ch-inf, .res-s, .lc-s, .note-p, .mol-notes p, .reading p, .lc-fin p, .both p, .lab-same p, .lab-res p, .built li, .voice-q2 p, .qcard blockquote) {
-    max-width: calc(30 * var(--text-body-sm));
+  .kv-wide .spread > .main:has(> .kv-answer-block:is([data-block-kind="process_ladder"], [data-block-kind="compare"], [data-block-kind="lost_wax"], [data-block-kind="mordant_bath"], [data-block-kind="firing"], [data-block-kind="indigo_vat"])) {
+    grid-column: 2 / -1;
+  }
+
+  .kv-wide .main > .kv-answer-block [data-testid="process-ladder"] {
+    display: block;
+    columns: 2;
+    column-gap: 48px;
+  }
+
+  .kv-wide .main > .kv-answer-block [data-testid="process-ladder"] > li {
+    break-inside: avoid;
+  }
+
+  .kv-wide .bx.bx :is(.rp-p, .rs-t, .mk-t, .tl-t, .ws-t, .ch-t, .ch-inf, .res-s, .lc-s, .note-p, .mol-notes p, .mol-side p, .facts p, .colour-key p, .reading p, .lc-fin p, .both p, .lab-same p, .lab-res p, .built li, .voice-q2 p, .qcard blockquote, .kv-differ-item > p, .kv-entry > p) {
+    max-width: 28.5em;
   }
 
   .kv-wide .bx.bx .plate-row.lone .note-p {
-    max-width: calc(26 * var(--text-lede));
+    max-width: 26em;
   }
 
-  .kv-wide .bx.bx .plate .cap {
-    max-width: calc(32 * var(--text-figcaption));
+  .kv-wide .bx.bx :is(.plate .cap, .mol .ms, .differs-body, .voice-q p, .twin-lede, .kv-pull p) {
+    max-width: 27.5em;
   }
 
-  .kv-wide .bx .voice-q p,
-  .kv-wide .bx .twin-lede {
-    max-width: 28em;
+  .kv-wide .bx.bx .kv-voice .voice-q p {
+    max-width: 27.5em;
   }
 
-  .kv-wide .bx :is(.src-line, .rs-cap, .tl-cap, .op-credit) {
-    max-width: 60em;
+  .kv-wide .bx.bx :is(.mol [id$="-d"], .lc-mats, .asknext .aq) {
+    max-width: 32em;
+  }
+
+  .kv-wide .bx.bx :is(.chart-title, .pcap, .ch-src, .kv-differ-topic, .rs-cap) {
+    max-width: 35em;
+  }
+
+  .kv-wide .bx.bx :is(.src-line, .tl-cap, .op-credit, .plate .credit) {
+    max-width: 38em;
+  }
+
+  .kv-wide .kv-answer-block .max-w-measure {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-line {
+    max-width: 28.5em;
+  }
+
+  .kv-wide .kv-wall span.text-caption {
+    max-width: 36em;
+  }
+
+  .kv-wide .kv-credit-columns {
+    columns: 4 330px;
   }
 }

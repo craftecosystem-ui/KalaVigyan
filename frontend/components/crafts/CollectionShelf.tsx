@@ -50,7 +50,7 @@ export function leadPlacement(big: boolean, end: boolean): string {
 function Lead({ shelf, names, priority }: { shelf: AtlasShelf; names?: ShelfNames; priority: boolean }) {
   const lead = shelf.lead;
   if (!lead) return null;
-  const place = cn("snap-start", leadPlacement(shelf.big, shelf.leadEnd), shelf.leadEnd ? "kv-shelf-lead-end" : undefined);
+  const place = cn("kv-shelf-lead snap-start", leadPlacement(shelf.big, shelf.leadEnd), shelf.leadEnd ? "kv-shelf-lead-end" : undefined);
   if (lead.picture) return <PhotoCard plate={lead} picture={lead.picture} size={shelf.big ? "bigLead" : "lead"} priority={priority} className={place} />;
   return <CollectionPlate plate={lead} nativeName={names?.get(lead.craft.slug) ?? null} lead className={place} />;
 }

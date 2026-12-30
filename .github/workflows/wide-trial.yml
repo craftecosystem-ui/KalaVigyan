@@ -32,9 +32,10 @@ jobs:
     name: ${{ matrix.names }}
     needs: plan
     runs-on: ubuntu-26.04
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
+      max-parallel: 14
       matrix:
         names: ${{ fromJSON(needs.plan.outputs.groups) }}
     steps:
