@@ -1,1 +1,9 @@
-{"widths":[1536,1680],"looks":["today","trial"],"whole":true,"dark":false}
+{
+  "before": "43c19fb3263fc114aafdd84fd92489232c8936e1",
+  "groups": ["h-bidriware", "h-kutch-ajrakh", "c-bastar-dhokra", "l-crafts l-crafts-all f-textiles-based-craft-category"],
+  "proof": [1366, 1440],
+  "widths": [1536, 1680, 1920, 2560],
+  "strips": [1920, 2560],
+  "sheets": [1920, 2560],
+  "dark": [1920]
+}

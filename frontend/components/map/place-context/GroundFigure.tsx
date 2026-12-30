@@ -105,7 +105,7 @@ export function GroundFigure({ ground, notes = [], renderUnit }: GroundFigurePro
   const beyond = ground.beyond ?? NO_PINS;
   const rivers = useGroundRivers(ground.rivers, ground.frame);
   return (
-    <figure className="kv-figure" data-testid="why-here" data-places={ground.places.length}>
+    <figure className="kv-figure kv-ground" data-testid="why-here" data-places={ground.places.length}>
       <figcaption className="grid gap-1.5">
         <p className="kv-fig-no">{MAP_KICKER}</p>
         <p className="max-w-measure font-reading text-h3 text-ink-1">{title}</p>

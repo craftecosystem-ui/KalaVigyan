@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { WifiOff } from "lucide-react";
 
 import { InstitutionFooter } from "@/components/landing/Footer";
+import { cn } from "@/lib/utils";
 
 export function SkipLink() {
   return (
@@ -13,9 +14,9 @@ export function SkipLink() {
   );
 }
 
-export function ShellFrame({ nav, onRetry, children }: { nav: ReactNode; onRetry: (() => void) | null; children: ReactNode }) {
+export function ShellFrame({ nav, onRetry, wide = false, children }: { nav: ReactNode; onRetry: (() => void) | null; wide?: boolean; children: ReactNode }) {
   return (
-    <div className="kv-shell">
+    <div className={cn("kv-shell", wide && "kv-wide")}>
       <SkipLink />
       {nav}
       <main id="main-content" tabIndex={-1} className="kv-shell-main kv-shell-wrap">

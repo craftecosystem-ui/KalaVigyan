@@ -1,0 +1,10 @@
+@media (min-width: 1536px) {
+  .kv-wide .kv-fig {
+    zoom: calc(1 + min(0.46 * var(--wide-share), 0.14 + 0.22 * var(--wide-share)));
+  }
+
+  .kv-wide .kv-fig .kv-fig,
+  .kv-wide .kv-fig[id$="differ"] {
+    zoom: 1;
+  }
+}
