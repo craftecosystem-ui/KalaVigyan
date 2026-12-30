@@ -7,7 +7,8 @@ recorded. A picture that is not proven to show its craft carries a visible line 
 Date: 2026-12-30. Status: accepted (the owner, 2026-12-30: the requests were reviewed and permission is
 there). It amends [decision 0309](0309-crafts-stand-in-one-order-everywhere-pages-built-by-hand-then-populated-then-the-rest.md)
 (item 10) and [decision 0258](0258-kalavigyan-is-non-commercial-so-nc-and-nd-terms-are-shown-on-its-pages-nc-never-leaves-them-and-nd-is-never-cropped.md)
-(item 2, the V&A's terms, for these pictures only).
+(item 2, the V&A's terms, for these pictures only). Amended by
+[decision 0313](0313-a-listed-picture-may-stand-under-the-government-open-data-license-india-and-two-more-museum-pictures-are-used-by-permission.md) (two pictures more).
 
 | For | Read |
 |---|---|

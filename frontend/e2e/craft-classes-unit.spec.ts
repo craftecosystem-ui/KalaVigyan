@@ -22,7 +22,7 @@ const FRONTEND = join(__dirname, "..");
 const PUBLIC = join(FRONTEND, "public");
 const GOLDEN = join(FRONTEND, "..", "shared", "craft.catalogue.golden.json");
 const LISTED = Object.entries(listed as Record<string, ListedPicture>);
-const OPEN_TERMS = /^(CC0( 1\.0)?|Public domain|CC BY(-SA)? \d\.\d( [a-z]{2})?)$/;
+const OPEN_TERMS = /^(CC0( 1\.0)?|Public domain|CC BY(-SA)? \d\.\d( [a-z]{2})?|Government Open Data License - India \(GODL\))$/;
 const UNPROVEN = [
   "Ahmedabad-Sodagari-Block-Print",
   "Hand-Made-Carpet-Of-Bhadohi",
@@ -75,6 +75,7 @@ const UNPROVEN = [
   "Metal-Casting",
   "Miraj-Sitar",
   "Mirzapur-Pital-Bartan",
+  "Molela-Clay-Work",
   "Nachiarkoil-Kuthuvilakku-Nachiarkoil-Lamp",
   "Narsapur-Crochet-Lace-Products",
   "Nettle-Fibre",
@@ -189,6 +190,7 @@ test("every listed picture is a small copy on this site under terms the site may
     expect(picture.alt.length, slug).toBeGreaterThan(20);
     if (picture.licence === USED_BY_PERMISSION) continue;
     expect(picture.licence, slug).toMatch(OPEN_TERMS);
+    if (picture.licence.includes("GODL")) expect([picture.author, picture.licenceUrl].join(" "), slug).toMatch(/Government of India.* https:\/\/data\.gov\.in\//);
     expect(picture.pageUrl, slug).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/|clevelandart\.org\/art\/|www\.metmuseum\.org\/art\/collection\/search\/|archive\.org\/details\/|www\.frontiersin\.org\/articles\/)/);
     expect(listedPicture(picture).credit, slug).toMatch(/, via (Wikimedia Commons|Flickr|clevelandart\.org|metmuseum\.org|Internet Archive|Frontiers in Plant Science)(, (converted from PNG to JPEG, )?(cropped and )?resized|, compressed)?$/);
   }
@@ -196,7 +198,7 @@ test("every listed picture is a small copy on this site under terms the site may
 
 test("a museum's picture used by permission says so with its object number, is never called a licence, and names its artist (decision 0310)", () => {
   const permitted = LISTED.filter(([, picture]) => picture.licence === USED_BY_PERMISSION);
-  expect(permitted).toHaveLength(56);
+  expect(permitted).toHaveLength(58);
   for (const [slug, picture] of permitted) {
     expect(picture.licenceUrl, slug).toBeNull();
     expect(picture.pageUrl, slug).toMatch(/^https:\/\/collections\.vam\.ac\.uk\/item\/O\d+\/$/);

@@ -1475,6 +1475,20 @@
     "focus": "50% 55%",
     "objectNumber": "7843(IS)"
   },
+  "Jhabua-Adivasi-Dolls": {
+    "file": "jhabua-adivasi-dolls.jpg",
+    "width": 845,
+    "height": 1280,
+    "alt": "Dolls from Jhabua at a fair in New Delhi: a tall man in a yellow turban and a woman with a pot on her head, with many small dolls in front",
+    "note": null,
+    "author": "President’s Secretariat, Government of India, 2005 (Press Information Bureau, ID 4077)",
+    "licence": "Government Open Data License - India (GODL)",
+    "licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dolls_from_Jhabua,_Madhya_Pradesh_on_display_at_Basant_Saras_(exhibition_cum_sale_of_products_by_rural_craftsmen)_at_Dilli_Haat,_in_New_Delhi_on_April_01,_2005.jpg",
+    "site": "Wikimedia Commons",
+    "changes": "resized",
+    "focus": "50% 20%"
+  },
   "Jute-Craft": {
     "file": "jute-craft.jpg",
     "width": 850,
@@ -1530,6 +1544,21 @@
     "site": "Wikimedia Commons",
     "changes": "resized",
     "focus": null
+  },
+  "Karuppur-Kalamkari-Paintings": {
+    "file": "karuppur-kalamkari-paintings.jpg",
+    "width": 768,
+    "height": 576,
+    "alt": "A white cotton garment from Kodali Karuppur with a deep red border of ogee panels in brushwork and silver-gilt thread, folded in the museum’s store",
+    "note": "Photographed in the museum’s store with its labels. The piece is on loan from the Royal Collection.",
+    "author": "© Victoria and Albert Museum, London",
+    "licence": "used by permission",
+    "licenceUrl": null,
+    "pageUrl": "https://collections.vam.ac.uk/item/O482706/",
+    "site": "V&A collections",
+    "changes": "compressed",
+    "focus": null,
+    "objectNumber": "LOAN:ROYAL.453"
   },
   "Kashmir-Paper-Machie": {
     "file": "kashmir-paper-machie.jpg",
@@ -2358,6 +2387,21 @@
     "changes": "resized",
     "focus": null,
     "objectNumber": "IS.29-1994"
+  },
+  "Molela-Clay-Work": {
+    "file": "molela-clay-work.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A terracotta plaque of the folk hero Dev Narayan on his horse under a cusped arch, a staff in one hand and a snake at his side",
+    "note": "A terracotta plaque from Rajasthan, 1980–82. The museum does not say that it was made at Molela.",
+    "author": "© Victoria and Albert Museum, London",
+    "licence": "used by permission",
+    "licenceUrl": null,
+    "pageUrl": "https://collections.vam.ac.uk/item/O479140/",
+    "site": "V&A collections",
+    "changes": "resized",
+    "focus": "50% 35%",
+    "objectNumber": "IS.3-1983"
   },
   "Moradabad-Metal-Craft": {
     "file": "moradabad-metal-craft.jpg",
