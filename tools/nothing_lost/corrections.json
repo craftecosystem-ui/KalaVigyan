@@ -1,0 +1,37 @@
+[
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "Fig. #fig-murti-stages, the pencil line",
+    "now": "Fig. #fig-pencil-line, the pencil line",
+    "reason": "Row 1, Pencil: the pencil line is drawn in the figure titled \"Pencil rubs off; the scored line stays\"."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "Fig. #fig-murti-stages, the pencil line",
+    "now": "Fig. #fig-pencil-line, the pencil line",
+    "reason": "Row 2, Scored: the same figure says \"the same line scored over with a tool\"."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "the carver’s rough-shaping with a tagi, Fig. #fig-time-map",
+    "now": "the carver’s rough-shaping with a tagi, Fig. #fig-two-orders",
+    "reason": "Row 3, Roughed out: the two orders of work say \"rough-shaped with a tagi\"."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "the GI’s finished surfaces; Fig. #fig-blow-too-many",
+    "now": "the GI’s finished surfaces; Fig. #fig-finish",
+    "reason": "Row 7, Finished: the figure of the finishes goes from file marks to zinc powder."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-which-mountain",
+    "was": "The marks stand at the district centres, as on Fig. #fig-forest-quarry",
+    "now": "The marks stand at the district centres, as on Fig. #fig-stone-map",
+    "reason": "The stone map's key says its circles stand at their district's centre."
+  }
+]
