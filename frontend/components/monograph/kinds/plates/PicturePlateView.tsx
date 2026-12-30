@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 
 import { picturePlateShape, type ChapterOpener, type Picture, type PlateFigure } from "@/lib/componentSpecsPlates";
 import type { ComponentViewProps } from "@/lib/componentViewContract";
+import { openingCloth, openingPicture } from "@/lib/openingCloth";
 import { parseShape } from "@/lib/shape";
 
 import { HeldOrUnitText } from "./HeldText";
@@ -15,9 +16,10 @@ function classList(...names: (string | null | undefined)[]): string {
 }
 
 function PlateFigureView({ picture, figure, stage, renderUnit }: { picture: Picture; figure: PlateFigure; stage: ReactNode; renderUnit: RenderUnit }) {
+  const cloth = stage ? openingCloth(picture) : null;
   const frame = (
     <div className={classList("ph", figure.crop)}>
-      <SpecPicture picture={picture} />
+      <SpecPicture picture={stage ? openingPicture(picture) : picture} />
     </div>
   );
   return (
@@ -37,6 +39,7 @@ function PlateFigureView({ picture, figure, stage, renderUnit }: { picture: Pict
           </p>
         ))}
         <p className="credit">{renderUnit(figure.credit)}</p>
+        {cloth ? <p className="credit">{cloth.note}</p> : null}
       </figcaption>
     </figure>
   );

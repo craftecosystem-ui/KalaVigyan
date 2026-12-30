@@ -144,6 +144,22 @@
 #fig-kit .wx { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-6); align-items: end; }
 #fig-kalams .kl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+@media (min-width: 1024px) {
+#fig-vanish { grid-column: 1 / -1; }
+#fig-vanish .fig-body { padding: 0; background: none; }
+#fig-vanish .vn-s { order: -1; grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin-inline: var(--bleed); }
+#fig-vanish .vn-s li { display: block; padding: 0; border: 0; }
+#fig-vanish .vn-s .vn-t { width: 100%; height: auto; aspect-ratio: 1; border: 0; }
+#fig-vanish .vn-s li > div { padding: 14px 24px 0; }
+#fig-vanish li.on .vn-t { outline-offset: -3px; }
+}
+@media (min-width: 1200px) {
+#fig-vanish > figcaption, #fig-vanish > .fig-foot { margin-inline-start: var(--field); max-width: 1000px; }
+#fig-bench .fig-body { padding: 0; background: none; }
+#fig-bench { grid-column: 1 / -1; }
+#fig-bench > figcaption, #fig-bench > .fig-foot, #fig-bench .bn-2, #pic-hands-setting-wire-hyderabad { margin-inline-start: var(--field); }
+#pic-hands-setting-wire-hyderabad .ph { margin-inline-end: calc(100% - 380px - var(--page) / 2); border-radius: 0; }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -193,7 +209,7 @@
 <p class="chart-dek"><span class="s" data-src="301fd438">The chisel is held in the left hand and the hammer in the right, and the chisel works from right to left.</span></p>
 </figcaption>
 <div class="fig-body"><figure class="plate " id="pic-hands-setting-wire-hyderabad">
-<div class="ph"><img src="/monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg" srcset="/monographs/bidriware/img/hands-setting-wire-hyderabad-500.jpg 500w, /monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg 960w, /monographs/bidriware/img/hands-setting-wire-hyderabad-1600.jpg 1600w" sizes="(min-width: 1200px) 990px, 100vw" width="960" height="638" alt="Two hands at work over a small square tile set in a block of dark wax. One holds an iron chisel upright on the tile; the other holds a hammer and guides a thread of silver wire from a coil." loading="lazy" decoding="async"><svg viewBox="0 0 960 638" data-fit role="img" aria-labelledby="fig-bench-a-st fig-bench-a-sd"><title id="fig-bench-a-st">The bench, labelled</title><desc id="fig-bench-a-sd">Labels on the photograph: a flat chisel upright in the maker’s left hand, a hammer in the right, a coil of silver wire, the piece, and the bed of dark wax that holds it.</desc><path class="pd" d="M720 95L580 160"/><path class="pw" d="M720 95L580 160"/><text class="pl" x="729" y="95" dominant-baseline="central">flat chisel</text><path class="pd" d="M185 48L255 85"/><path class="pw" d="M185 48L255 85"/><text class="pl" x="176" y="48" dominant-baseline="central" text-anchor="end">hammer</text><path class="pd" d="M232 545L222 424"/><path class="pw" d="M232 545L222 424"/><text class="pl" x="223" y="545" dominant-baseline="central" text-anchor="end">silver wire</text><path class="pd" d="M520 590L506 392"/><path class="pw" d="M520 590L506 392"/><text class="pl" x="529" y="590" dominant-baseline="central">the piece</text><path class="pd" d="M722 470L742 380"/><path class="pw" d="M722 470L742 380"/><text class="pl" x="731" y="470" dominant-baseline="central">bed of wax</text></svg></div>
+<div class="ph"><img src="/monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg" srcset="/monographs/bidriware/img/hands-setting-wire-hyderabad-500.jpg 500w, /monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg 960w, /monographs/bidriware/img/hands-setting-wire-hyderabad-1600.jpg 1600w, /monographs/bidriware/img/hands-setting-wire-hyderabad-2400.jpg 2400w" sizes="(min-width: 1200px) 76vw, 100vw" width="960" height="638" alt="Two hands at work over a small square tile set in a block of dark wax. One holds an iron chisel upright on the tile; the other holds a hammer and guides a thread of silver wire from a coil." loading="lazy" decoding="async"><svg viewBox="0 0 960 638" data-fit role="img" aria-labelledby="fig-bench-a-st fig-bench-a-sd"><title id="fig-bench-a-st">The bench, labelled</title><desc id="fig-bench-a-sd">Labels on the photograph: a flat chisel upright in the maker’s left hand, a hammer in the right, a coil of silver wire, the piece, and the bed of dark wax that holds it.</desc><path class="pd" d="M720 95L580 160"/><path class="pw" d="M720 95L580 160"/><text class="pl" x="729" y="95" dominant-baseline="central">flat chisel</text><path class="pd" d="M185 48L255 85"/><path class="pw" d="M185 48L255 85"/><text class="pl" x="176" y="48" dominant-baseline="central" text-anchor="end">hammer</text><path class="pd" d="M232 545L222 424"/><path class="pw" d="M232 545L222 424"/><text class="pl" x="223" y="545" dominant-baseline="central" text-anchor="end">silver wire</text><path class="pd" d="M520 590L506 392"/><path class="pw" d="M520 590L506 392"/><text class="pl" x="529" y="590" dominant-baseline="central">the piece</text><path class="pd" d="M722 470L742 380"/><path class="pw" d="M722 470L742 380"/><text class="pl" x="731" y="470" dominant-baseline="central">bed of wax</text></svg></div>
 <figcaption><p class="cap">Setting silver wire, Hyderabad.</p><p class="credit" data-credit="hands-setting-wire-hyderabad"></p></figcaption>
 </figure>
 <div class="bn-2"><figure class="plate " id="pic-engraving-disc-in-wax">

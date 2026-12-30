@@ -108,6 +108,9 @@
   --dip-2: #475C7A;
   --dip-3: #354660;
   --dip-4: #253045;
+  --dye-cotton-bare: #D4C9B7;
+  --dye-indigo-second: #142D54;
+  --dye-madder-second: #920428;
   --dye-bidri-white: #D6D5CE;
   --dye-bidri-black: #232326;
   --dye-bidri-silver: #BFC2C6;
@@ -1769,6 +1772,39 @@ a[data-fig-ref] { white-space: nowrap; }
 .fig-notes a { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .fig-notes a:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
 @media (max-width: 639px) { .kv-btn.sm, .seg button, .fig-table > summary, .fig-key button { min-height: var(--target); } }
+.kv-ch { --page: 100vw; --bleed: calc(50% - var(--page) / 2); --field: calc(50% - 380px); overflow-x: clip; }
+.lc-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 12px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+.lc-key span { display: inline-flex; align-items: center; gap: 8px; }
+.lc-key i { width: 26px; height: 14px; border: 1px solid var(--ink-2); box-shadow: inset 0 0 0 2px var(--raised); }
+.lc-key .k-b { background: var(--dye-bidri-black); }
+.lc-key .k-s { background: var(--dye-bidri-silver); }
+.on-black { --ink-1: var(--photo-ink-1); --ink-2: var(--photo-ink-2); --ink-3: var(--dye-bidri-silver); --indigo: var(--photo-ink-1); --indigo-hover: var(--photo-ink-1); --rule: var(--ink-line); --rule-strong: var(--photo-quiet-edge); --raised: var(--dye-bidri-black); --ink-line: color-mix(in srgb, var(--dye-bidri-silver) 45%, var(--dye-bidri-black)); color: var(--ink-1); }
+.on-black :focus-visible { outline-color: var(--photo-ink-1); }
+#opening.kv-mast { padding-block: 0 48px; }
+#opening .kv-mast-grid { max-width: none; padding-inline: 0; gap: 0; }
+#opening .mast-label { margin: 0; padding: 28px var(--gutter-r) 26px var(--gutter); border: 0; box-shadow: none; background: var(--dye-bidri-black); }
+#opening .mast-label .lc-title { margin-block: 14px 20px; color: var(--dye-bidri-silver); }
+#opening .lc-key i { border-color: var(--dye-bidri-silver); box-shadow: inset 0 0 0 2px var(--dye-bidri-black); }
+#opening .plate .ph { border-radius: 0; border-block-start: 2px solid var(--dye-bidri-silver); }
+#opening .plate > :not(.ph) { margin-inline: var(--gutter) var(--gutter-r); }
+#opening .kv-mast-lede { margin: 32px var(--gutter-r) 0 var(--gutter); }
+@media (min-width: 1024px) {
+  #opening .kv-mast-grid { --edge: max(48px, calc((var(--page) - var(--content-max)) / 2)); grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr auto auto; }
+  #opening .kv-mast-grid::before { content: ""; grid-area: 1 / 1 / 4 / 2; background: var(--dye-bidri-black); }
+  #opening .kv-mast-lede, #opening .plate { display: contents; }
+  #opening .mast-label { grid-area: 1 / 1; padding: 40px 48px 0 var(--edge); }
+  #opening .kv-mast-lede > :is(.t-lede, .kv-actions) { --ink-1: var(--photo-ink-1); --indigo: var(--photo-ink-1); --rule-strong: var(--photo-quiet-edge); --raised: var(--dye-bidri-black); color: var(--photo-ink-1); }
+  #opening .kv-mast-lede > .t-lede { grid-area: 2 / 1; align-self: end; margin: 32px 48px 0 var(--edge); }
+  #opening .kv-mast-lede > .kv-actions { grid-area: 3 / 1; margin: 24px 48px 40px var(--edge); }
+  #opening .plate .ph { grid-area: 1 / 2 / 4 / 3; align-self: start; border-block-start: 0; border-inline-start: 2px solid var(--dye-bidri-silver); }
+  #opening .kv-mast-lede > .mast-parts { grid-area: 4 / 1 / 6 / 2; margin: 40px 48px 0 var(--edge); }
+  #opening .plate > .mast-dip { grid-area: 4 / 2; margin: 40px var(--edge) 0 40px; }
+  #opening .plate > figcaption { grid-area: 5 / 2; align-self: start; margin: 20px var(--edge) 0 40px; }
+}
+@media (min-width: 1200px) {
+  .kv-ch .spread > .rail .numeral { font-size: calc(2 * var(--text-title)); margin-block-start: -0.06em; }
+  .kv-ch .spread > .main > .t-h2 { font-size: var(--text-h1); line-height: var(--lh-h1); letter-spacing: var(--track-h1); }
+}
 </style>
 <style id="kv-chapter-styles">
 #answer .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
@@ -1936,6 +1972,16 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-table .sf { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #fig-table .sf-2 { grid-template-columns: minmax(0, 2.02fr) minmax(0, 1fr); }
 #fig-table .sf-2 .ph-t .ph { aspect-ratio: 2 / 3; }
+}
+@media (min-width: 1200px) {
+#fig-pandan { grid-column: 1 / -1; }
+#fig-pandan > figcaption, #fig-pandan > .fig-foot, #fig-pandan .fig-body > :not(.pn) { margin-inline-start: var(--field); }
+#fig-pandan .fig-body { padding: 0; background: none; }
+#fig-pandan .pn { margin-inline: var(--bleed); gap: 0; align-items: start; grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr); }
+#fig-pandan .pn .ph { border-radius: 0; }
+#fig-pandan .pn-b { gap: 0; }
+#fig-pandan .pn figcaption, #fig-pandan .pn .kv-pick { padding-inline: 28px; }
+#fig-pandan .pn-a figcaption, #fig-pandan .pn-a .kv-pick { margin-inline-start: var(--field); padding-inline: 0; }
 }
 #inlay .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 #inlay .kv-pick button { min-height: var(--target); }
@@ -2217,6 +2263,12 @@ a[data-fig-ref] { white-space: nowrap; }
 }
 @media (min-width: 1200px) {
 #fig-lifted .fig-notes > .keep:last-child { grid-column: span 2; }
+}
+@media (min-width: 1200px) {
+#black .kv-chapter { padding-block-start: 0; }
+#black .kv-chapter > .spread:first-of-type { position: relative; isolation: isolate; padding-block: 96px 72px; --ink-1: var(--photo-ink-1); --ink-2: var(--photo-ink-2); --ink-3: var(--dye-bidri-silver); --indigo: var(--photo-ink-1); --rule: color-mix(in srgb, var(--dye-bidri-silver) 45%, var(--dye-bidri-black)); color: var(--photo-ink-1); }
+#black .kv-chapter > .spread:first-of-type::before { content: ""; position: absolute; z-index: -1; inset-block: 0; inset-inline: var(--bleed); background: var(--dye-bidri-black); }
+#black .kv-chapter > .spread:first-of-type .t-h2 { color: var(--dye-bidri-silver); }
 }
 #why .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 #why .kv-pick button { min-height: var(--target); }
@@ -2578,6 +2630,22 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-kit .wx { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-6); align-items: end; }
 #fig-kalams .kl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+@media (min-width: 1024px) {
+#fig-vanish { grid-column: 1 / -1; }
+#fig-vanish .fig-body { padding: 0; background: none; }
+#fig-vanish .vn-s { order: -1; grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin-inline: var(--bleed); }
+#fig-vanish .vn-s li { display: block; padding: 0; border: 0; }
+#fig-vanish .vn-s .vn-t { width: 100%; height: auto; aspect-ratio: 1; border: 0; }
+#fig-vanish .vn-s li > div { padding: 14px 24px 0; }
+#fig-vanish li.on .vn-t { outline-offset: -3px; }
+}
+@media (min-width: 1200px) {
+#fig-vanish > figcaption, #fig-vanish > .fig-foot { margin-inline-start: var(--field); max-width: 1000px; }
+#fig-bench .fig-body { padding: 0; background: none; }
+#fig-bench { grid-column: 1 / -1; }
+#fig-bench > figcaption, #fig-bench > .fig-foot, #fig-bench .bn-2, #pic-hands-setting-wire-hyderabad { margin-inline-start: var(--field); }
+#pic-hands-setting-wire-hyderabad .ph { margin-inline-end: calc(100% - 380px - var(--page) / 2); border-radius: 0; }
+}
 #keeping .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 #keeping .kv-pick button { min-height: var(--target); }
 #keeping .kv-pick [aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo-wash); color: var(--indigo-hover); }
@@ -2680,6 +2748,11 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-map .v-w { display: block; } #fig-map .v-n { display: none; }
 #fig-walls .w2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #fig-chevron .cv { grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.35fr) minmax(0, 1.2fr); align-items: start; }
+}
+@media (min-width: 1200px) {
+#bidar .wide:has(> #pic-bidar-fort-outside) { grid-column: 1 / -1; margin-block-start: var(--space-6); }
+#pic-bidar-fort-outside .ph { margin-inline: var(--bleed); border-radius: 0; }
+#pic-bidar-fort-outside figcaption { margin-inline-start: var(--field); }
 }
 #origins .kv-pick { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 #origins .kv-pick button { min-height: var(--target); }
@@ -3371,14 +3444,15 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 <main id="kv-main">
 <section class="kv-ch kv-mast" id="opening" data-ch="0" data-label="Bidriware" data-rail="Opening" aria-labelledby="mast-title">
 <div class="kv-wrap kv-mast-grid">
-<div class="label-card mast-label" data-size="title">
+<div class="label-card mast-label on-black" data-size="title">
 <p class="lc-k"><span>Monograph</span><span>Metal · Inlaid metalwork</span></p>
 <h1 class="lc-title" id="mast-title">Bidriware</h1>
 <div class="lc-meta"><span>Bidar, Karnataka</span></div>
 <p class="lc-prov" id="kv-provenance"><span>Drawn from 89 sources, and 18 from kin monographs counted apart</span><span class="rel-strip" role="img" aria-label="Reliability of the 89 sources: 22 graded A, 25 graded B, 42 graded C"><span class="rs-g"><span class="rel A" aria-hidden="true"></span>A&#8239;22</span><span class="rs-g"><span class="rel B" aria-hidden="true"></span>B&#8239;25</span><span class="rs-g"><span class="rel C" aria-hidden="true"></span>C&#8239;42</span></span></p>
+<p class="lc-key"><span><i class="k-b" aria-hidden="true"></i>The ground is bidri black</span><span><i class="k-s" aria-hidden="true"></i>the line is silver</span></p>
 </div>
 <figure class="plate" id="fig-mast-dip" data-script="/monographs/bidriware/figures/fig-mast-dip.js">
-<div class="ph"><img src="/monographs/bidriware/img/hookah-bowl-roses-cleveland-960.jpg" srcset="/monographs/bidriware/img/hookah-bowl-roses-cleveland-500.jpg 500w, /monographs/bidriware/img/hookah-bowl-roses-cleveland-960.jpg 960w, /monographs/bidriware/img/hookah-bowl-roses-cleveland-1600.jpg 1600w" sizes="(min-width: 1280px) 720px, (min-width: 1024px) 56vw, 100vw" width="960" height="993" alt="A round metal bowl with a short flared neck, photographed against grey. Its ground is black. Rose bushes in bright silver climb all round it, their petals outlined, their stems and flower centres in thin yellow brass; a band of brass drops runs round the foot." fetchpriority="high" decoding="async">
+<div class="ph"><img src="/monographs/bidriware/img/hookah-bowl-roses-cleveland-960.jpg" srcset="/monographs/bidriware/img/hookah-bowl-roses-cleveland-500.jpg 500w, /monographs/bidriware/img/hookah-bowl-roses-cleveland-960.jpg 960w, /monographs/bidriware/img/hookah-bowl-roses-cleveland-1600.jpg 1600w" sizes="(min-width: 1024px) 50vw, 100vw" width="960" height="993" alt="A round metal bowl with a short flared neck, photographed against grey. Its ground is black. Rose bushes in bright silver climb all round it, their petals outlined, their stems and flower centres in thin yellow brass; a band of brass drops runs round the foot." fetchpriority="high" decoding="async">
 <svg class="mast-tint" viewBox="0 0 960 993" aria-hidden="true" focusable="false"><defs><radialGradient id="fig-mast-dip-g" gradientUnits="userSpaceOnUse" cx="420" cy="470" r="525"><stop class="mg1" offset="0"/><stop class="mg2" offset="0.43"/><stop class="mg3" offset="0.76"/><stop class="mg4" offset="1"/></radialGradient></defs><path d="M384 304C379 305 362 304 351 305C340 306 330 308 319 310C308 312 298 315 287 318C276 321 266 325 256 329C246 333 236 338 226 344C216 350 207 356 198 362C189 368 180 376 172 383C164 390 157 397 149 406C141 415 129 429 122 439C115 449 110 458 105 468C100 478 95 488 92 499C89 510 87 521 85 532C83 543 80 554 79 565C78 576 76 587 76 598C76 609 76 620 77 631C78 642 78 653 80 664C82 675 84 684 87 696C90 708 95 723 99 734C103 745 108 754 113 764C118 774 124 782 130 791C136 800 143 809 150 817C157 825 165 834 173 841C181 848 190 855 199 861C208 867 218 874 227 879C236 884 246 889 256 894C266 899 276 903 286 907C296 911 305 915 317 919C329 923 344 927 356 930C368 933 378 934 389 936C400 938 411 939 422 940C433 941 444 942 455 942C466 942 477 943 488 943C499 943 510 943 521 942C532 941 543 940 554 938C565 936 575 935 587 933C599 931 615 927 627 924C639 921 649 917 659 913C669 909 679 905 689 901C699 897 709 892 719 887C729 882 739 876 748 870C757 864 766 858 774 851C782 844 791 837 799 829C807 821 813 813 820 804C827 795 833 786 839 777C845 768 849 759 854 748C859 737 865 722 869 710C873 698 874 689 876 678C878 667 879 656 880 645C881 634 881 623 881 612C881 601 880 590 879 579C878 568 876 557 873 546C870 535 866 526 863 515C860 504 858 493 854 483C850 473 845 465 839 454C833 443 823 429 816 419C809 409 802 401 795 393C788 385 780 377 771 370C762 363 752 357 743 351C734 345 724 340 714 336C704 332 693 328 683 324C673 320 662 318 652 315C642 312 632 310 620 309C608 308 586 308 579 306C572 304 579 303 580 298C581 293 586 280 586 274C586 268 573 265 577 262C581 259 604 258 612 255C620 252 624 248 626 243C628 238 631 231 627 226C623 221 606 221 603 212C600 203 604 185 606 170C608 155 613 134 618 124C623 114 631 113 634 108C637 103 639 98 637 94C635 90 633 86 622 82C611 78 593 74 570 72C547 70 513 68 484 68C455 68 421 70 398 72C375 74 357 78 346 82C335 86 333 90 331 94C329 98 331 102 334 107C337 112 345 112 350 122C355 132 360 155 362 170C364 185 368 203 364 212C360 221 346 220 341 224C336 228 336 230 337 234C338 238 336 243 344 248C352 253 378 257 384 262C390 267 378 270 378 276C378 282 382 293 383 298C384 303 389 303 384 304Z" fill="url(#fig-mast-dip-g)"/></svg><span class="mast-line" aria-hidden="true"></span></div>
 <div class="mast-dip" hidden><label for="fig-mast-dip-r">Lower the bowl into the black bath</label><input type="range" id="fig-mast-dip-r" min="0" max="100" step="1" value="100" aria-valuetext="Black all over"><p class="mast-ends" aria-hidden="true"><span>Before</span><span>After</span></p></div>
 <figcaption><p class="cap"><span class="s" data-src="ddc8493d">The flowering rose bushes on this early hookah bowl would have called to mind poetical works such as the Gulistan of <span class="nw">Sa’di.<button class="kcite" type="button" data-c="f:ddc8493d-7a74-4654-9742-dd758bcbbb39" data-g="g1" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 1" aria-description="Bidri Hookah Bowl with Roses, 2020.207">1</button></span></span> The grey is a tint of ours over the museum’s photograph. A real piece, before and after its bath, is in <a class="kv-figref inline" href="#fig-bath" data-fig-ref>Fig. 1</a>.</p><p class="credit" data-credit="hookah-bowl-roses-cleveland">Photo: <a href="https://clevelandart.org/art/2020.207" rel="noopener" target="_blank">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Cleveland Museum of Art Open Access, cropped to the subject; resized</p></figcaption>
@@ -3469,7 +3543,7 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 <p class="chart-dek">Three photographs of one betel box in Cleveland, taken apart.</p>
 </figcaption>
 <div class="fig-body"><div class="pn"><div class="pn-a"><figure class="plate " id="pic-pandan-chevrons-cleveland">
-<div class="ph"><img src="/monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg" srcset="/monographs/bidriware/img/pandan-chevrons-cleveland-500.jpg 500w, /monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg 960w, /monographs/bidriware/img/pandan-chevrons-cleveland-1600.jpg 1600w" sizes="(min-width: 1200px) 640px, 100vw" width="960" height="794" alt="A domed eight-sided box. Broad zigzags of silver alternate with narrow black zigzags filled with a creeping leaf in silver." loading="lazy" decoding="async"><svg class="pt" viewBox="0 0 960 794" aria-hidden="true" focusable="false"><defs><filter id="fig-pandan-fs" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.08 0.12 0.62 0.86 0.95 1"/><feFuncG type="table" tableValues="0.08 0.1 0.46 0.66 0.76 0.86"/><feFuncB type="table" tableValues="0.08 0.09 0.14 0.24 0.36 0.52"/></feComponentTransfer></filter><filter id="fig-pandan-fb" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.9 0.9 0.46 0.5 0.56 0.62"/><feFuncG type="table" tableValues="0.7 0.7 0.46 0.5 0.56 0.62"/><feFuncB type="table" tableValues="0.24 0.24 0.47 0.51 0.57 0.63"/></feComponentTransfer></filter><clipPath id="fig-pandan-cp"><path d="M94 366Q100 320 110 296Q125 262 155 236Q190 203 230 181Q280 153 334 134Q400 118 472 113Q540 120 603 137Q660 156 708 177Q760 205 799 234Q830 262 847 294Q864 330 870 366V644L760 708L479 744L207 714L94 644Z"/></clipPath></defs><g clip-path="url(#fig-pandan-cp)"><image class="pt-s" data-href="/monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg" width="960" height="794" filter="url(#fig-pandan-fs)"/><image class="pt-b" data-href="/monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg" width="960" height="794" filter="url(#fig-pandan-fb)"/></g></svg><svg viewBox="0 0 960 794" data-fit aria-hidden="true" focusable="false"><path class="pd" d="M540 215L520 84"/><path class="pw" d="M540 215L520 84"/><path class="pd" d="M206 330L120 110"/><path class="pw" d="M206 330L120 110"/><path class="pd" d="M848 384L880 150"/><path class="pw" d="M848 384L880 150"/><text class="pl" x="516" y="70" text-anchor="middle">silver</text><text class="pl" x="24" y="94" text-anchor="start">black skin</text><text class="pl" x="942" y="136" text-anchor="end">lid meets base</text></svg></div>
+<div class="ph"><img src="/monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg" srcset="/monographs/bidriware/img/pandan-chevrons-cleveland-500.jpg 500w, /monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg 960w, /monographs/bidriware/img/pandan-chevrons-cleveland-1600.jpg 1600w" sizes="(min-width: 1200px) 71vw, 100vw" width="960" height="794" alt="A domed eight-sided box. Broad zigzags of silver alternate with narrow black zigzags filled with a creeping leaf in silver." loading="lazy" decoding="async"><svg class="pt" viewBox="0 0 960 794" aria-hidden="true" focusable="false"><defs><filter id="fig-pandan-fs" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.08 0.12 0.62 0.86 0.95 1"/><feFuncG type="table" tableValues="0.08 0.1 0.46 0.66 0.76 0.86"/><feFuncB type="table" tableValues="0.08 0.09 0.14 0.24 0.36 0.52"/></feComponentTransfer></filter><filter id="fig-pandan-fb" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.9 0.9 0.46 0.5 0.56 0.62"/><feFuncG type="table" tableValues="0.7 0.7 0.46 0.5 0.56 0.62"/><feFuncB type="table" tableValues="0.24 0.24 0.47 0.51 0.57 0.63"/></feComponentTransfer></filter><clipPath id="fig-pandan-cp"><path d="M94 366Q100 320 110 296Q125 262 155 236Q190 203 230 181Q280 153 334 134Q400 118 472 113Q540 120 603 137Q660 156 708 177Q760 205 799 234Q830 262 847 294Q864 330 870 366V644L760 708L479 744L207 714L94 644Z"/></clipPath></defs><g clip-path="url(#fig-pandan-cp)"><image class="pt-s" data-href="/monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg" width="960" height="794" filter="url(#fig-pandan-fs)"/><image class="pt-b" data-href="/monographs/bidriware/img/pandan-chevrons-cleveland-960.jpg" width="960" height="794" filter="url(#fig-pandan-fb)"/></g></svg><svg viewBox="0 0 960 794" data-fit aria-hidden="true" focusable="false"><path class="pd" d="M540 215L520 84"/><path class="pw" d="M540 215L520 84"/><path class="pd" d="M206 330L120 110"/><path class="pw" d="M206 330L120 110"/><path class="pd" d="M848 384L880 150"/><path class="pw" d="M848 384L880 150"/><text class="pl" x="516" y="70" text-anchor="middle">silver</text><text class="pl" x="24" y="94" text-anchor="start">black skin</text><text class="pl" x="942" y="136" text-anchor="end">lid meets base</text></svg></div>
 <div class="kv-pick" role="toolbar" aria-label="Light one material" hidden><button class="kv-btn sm" type="button" data-c="all" aria-pressed="true">As it is</button><button class="kv-btn sm" type="button" data-c="silver" aria-pressed="false">The silver</button><button class="kv-btn sm" type="button" data-c="black" aria-pressed="false">The black</button></div><figcaption><p class="cap">A pandan, or betel box: eight sides, a domed lid, silver in zigzags.</p><p class="credit" data-credit="pandan-chevrons-cleveland">Photo: <a href="https://clevelandart.org/art/2020.206" rel="noopener" target="_blank">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Cleveland Museum of Art Open Access, cropped to the subject; resized</p></figcaption>
 </figure></div>
 <div class="pn-b"><figure class="plate " id="pic-pandan-base-cleveland">
@@ -4207,7 +4281,7 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 <p class="chart-dek"><span class="s" data-src="301fd438">The chisel is held in the left hand and the hammer in the right, and the chisel works from right to <span class="nw">left.<button class="kcite" type="button" data-c="f:301fd438-9ac1-43d7-8f65-e9fbb8a0f4cb" data-g="g4" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 4" aria-description="Census of India 1961, Selected Crafts of Andhra Pradesh (surveyed 1966…">4</button></span></span></p>
 </figcaption>
 <div class="fig-body"><figure class="plate " id="pic-hands-setting-wire-hyderabad">
-<div class="ph"><img src="/monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg" srcset="/monographs/bidriware/img/hands-setting-wire-hyderabad-500.jpg 500w, /monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg 960w, /monographs/bidriware/img/hands-setting-wire-hyderabad-1600.jpg 1600w" sizes="(min-width: 1200px) 990px, 100vw" width="960" height="638" alt="Two hands at work over a small square tile set in a block of dark wax. One holds an iron chisel upright on the tile; the other holds a hammer and guides a thread of silver wire from a coil." loading="lazy" decoding="async"><svg viewBox="0 0 960 638" data-fit role="img" aria-labelledby="fig-bench-a-st fig-bench-a-sd"><title id="fig-bench-a-st">The bench, labelled</title><desc id="fig-bench-a-sd">Labels on the photograph: a flat chisel upright in the maker’s left hand, a hammer in the right, a coil of silver wire, the piece, and the bed of dark wax that holds it.</desc><path class="pd" d="M720 95L580 160"/><path class="pw" d="M720 95L580 160"/><text class="pl" x="729" y="95" dominant-baseline="central">flat chisel</text><path class="pd" d="M185 48L255 85"/><path class="pw" d="M185 48L255 85"/><text class="pl" x="176" y="48" dominant-baseline="central" text-anchor="end">hammer</text><path class="pd" d="M232 545L222 424"/><path class="pw" d="M232 545L222 424"/><text class="pl" x="223" y="545" dominant-baseline="central" text-anchor="end">silver wire</text><path class="pd" d="M520 590L506 392"/><path class="pw" d="M520 590L506 392"/><text class="pl" x="529" y="590" dominant-baseline="central">the piece</text><path class="pd" d="M722 470L742 380"/><path class="pw" d="M722 470L742 380"/><text class="pl" x="731" y="470" dominant-baseline="central">bed of wax</text></svg></div>
+<div class="ph"><img src="/monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg" srcset="/monographs/bidriware/img/hands-setting-wire-hyderabad-500.jpg 500w, /monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg 960w, /monographs/bidriware/img/hands-setting-wire-hyderabad-1600.jpg 1600w, /monographs/bidriware/img/hands-setting-wire-hyderabad-2400.jpg 2400w" sizes="(min-width: 1200px) 76vw, 100vw" width="960" height="638" alt="Two hands at work over a small square tile set in a block of dark wax. One holds an iron chisel upright on the tile; the other holds a hammer and guides a thread of silver wire from a coil." loading="lazy" decoding="async"><svg viewBox="0 0 960 638" data-fit role="img" aria-labelledby="fig-bench-a-st fig-bench-a-sd"><title id="fig-bench-a-st">The bench, labelled</title><desc id="fig-bench-a-sd">Labels on the photograph: a flat chisel upright in the maker’s left hand, a hammer in the right, a coil of silver wire, the piece, and the bed of dark wax that holds it.</desc><path class="pd" d="M720 95L580 160"/><path class="pw" d="M720 95L580 160"/><text class="pl" x="729" y="95" dominant-baseline="central">flat chisel</text><path class="pd" d="M185 48L255 85"/><path class="pw" d="M185 48L255 85"/><text class="pl" x="176" y="48" dominant-baseline="central" text-anchor="end">hammer</text><path class="pd" d="M232 545L222 424"/><path class="pw" d="M232 545L222 424"/><text class="pl" x="223" y="545" dominant-baseline="central" text-anchor="end">silver wire</text><path class="pd" d="M520 590L506 392"/><path class="pw" d="M520 590L506 392"/><text class="pl" x="529" y="590" dominant-baseline="central">the piece</text><path class="pd" d="M722 470L742 380"/><path class="pw" d="M722 470L742 380"/><text class="pl" x="731" y="470" dominant-baseline="central">bed of wax</text></svg></div>
 <figcaption><p class="cap">Setting silver wire, Hyderabad.</p><p class="credit" data-credit="hands-setting-wire-hyderabad">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bidri_craft,_Hyderabad,_India.jpg" rel="noopener" target="_blank">TWAS</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener" target="_blank">CC BY-SA 2.0</a>, via Wikimedia Commons, resized</p></figcaption>
 </figure>
 <div class="bn-2"><figure class="plate " id="pic-engraving-disc-in-wax">
@@ -4429,7 +4503,7 @@ html[data-reduced-motion="true"] #fig-inlay-kin .lift { transition: none; }
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread"><div class="wide"><figure class="plate " id="pic-bidar-fort-outside">
-<div class="ph"><img src="/monographs/bidriware/img/bidar-fort-outside-960.jpg" srcset="/monographs/bidriware/img/bidar-fort-outside-500.jpg 500w, /monographs/bidriware/img/bidar-fort-outside-960.jpg 960w, /monographs/bidriware/img/bidar-fort-outside-1600.jpg 1600w" sizes="(min-width: 1200px) 1020px, 100vw" width="960" height="419" alt="A road winds up through battlemented walls to a domed gate under a deep blue sky." loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/monographs/bidriware/img/bidar-fort-outside-960.jpg" srcset="/monographs/bidriware/img/bidar-fort-outside-500.jpg 500w, /monographs/bidriware/img/bidar-fort-outside-960.jpg 960w, /monographs/bidriware/img/bidar-fort-outside-1600.jpg 1600w, /monographs/bidriware/img/bidar-fort-outside-2560.jpg 2560w" sizes="100vw" width="960" height="419" alt="A road winds up through battlemented walls to a domed gate under a deep blue sky." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">Bidar fort: walls inside walls.</p><p class="credit" data-credit="bidar-fort-outside">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bidar_Fort_(outside_view).jpg" rel="noopener" target="_blank">Santosh3397</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener" target="_blank">CC0</a>, via Wikimedia Commons, cropped at the foot; resized</p></figcaption>
 </figure></div></div>
 <div class="spread"><figure class="kv-fig wide" id="fig-map" data-facts="809caf6c 22e4bd7f b4addab9 e71c475c 791a3300 136c5d79 04e2d4e8" aria-labelledby="fig-map-t">
