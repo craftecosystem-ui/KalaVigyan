@@ -359,10 +359,6 @@
     max-width: 34em;
   }
 
-  .kv-wide .kv-line {
-    max-width: 27.5em;
-  }
-
   .kv-wide .kv-wall span.text-caption {
     max-width: 34em;
   }
@@ -429,12 +425,12 @@
   .kv-wide :is(p, dd, li).max-w-measure,
   .kv-wide :is(figcaption.text-figcaption, figcaption > span.font-reading, li.border-madder, .kv-differ-body > p),
   .kv-wide :is(section, div, li, article) > p.font-reading:is(.text-ink-1, .text-body, .text-body-sm, .text-lede):not(.text-center, .text-center > *, .text-center > * > *) {
-    max-width: 31em;
+    max-width: var(--wide-line, 31em);
   }
 
   .kv-wide .kv-change-lane > figcaption,
   .kv-wide li > p.font-ui.text-caption {
-    max-width: 34em;
+    max-width: 33em;
   }
 
   .kv-wide .kv-source-columns:has(> :nth-child(4)) {
@@ -468,26 +464,35 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
+  .kv-wide :is(.kv-line, .kv-trail-step, .kv-idea-card) {
+    --wide-line: 28em;
+  }
+
+  .kv-wide .kv-trail-why {
+    --wide-line: 27em;
+  }
+
   .kv-wide .kv-trail-step figcaption {
-    max-width: 26em;
+    --wide-line: 26em;
   }
 
-  .kv-wide .kv-trail-why section p {
-    max-width: 27em;
+  .kv-wide :is(.kv-trail-ask, .kv-door) {
+    --wide-line: 29em;
   }
 
-  .kv-wide .kv-trail-step section p,
-  .kv-wide .kv-idea-card > p {
-    max-width: 28em;
-  }
-
-  .kv-wide .kv-trail-step p.text-body-sm,
-  .kv-wide .kv-trail-ask > dd,
-  .kv-wide figcaption > span.text-body-sm {
+  .kv-wide .kv-trail-ask > dd {
     max-width: 29em;
   }
 
-  .kv-wide .kv-idea-card > :is(p.text-label, p.text-caption) {
+  .kv-wide .kv-trail-step p.font-ui.text-ui {
+    max-width: 38em;
+  }
+
+  .kv-wide .kv-idea-card > p.font-ui.text-label {
     max-width: 33em;
+  }
+
+  .kv-wide .kv-source-columns span.block.break-words {
+    max-width: 30em;
   }
 }
