@@ -41,6 +41,7 @@ export function servedItems(given) {
     if (moved.has(node)) apart(node, (own) => moved.get(node).push(...own));
     else visited(node);
   };
+  const notes = new Set();
   const isRedrawn = (node) => [...redrawn].some((figure) => figure.contains(node));
   const visited = (node) => {
     if (node.nodeType === 3) {
@@ -49,6 +50,10 @@ export function servedItems(given) {
       return;
     }
     if (node.nodeType !== 1 || node.matches("style, template, [data-drawing]")) return;
+    if (node.hasAttribute("data-notes")) {
+      for (const note of node.children) notes.add(`source beside a passage | ${flat(note.textContent)}`);
+      return;
+    }
     const name = node.localName;
     if (name === "script") {
       items.push(`script | ${node.getAttribute("src") ?? hash(node.textContent)}`);
@@ -73,7 +78,7 @@ export function servedItems(given) {
   };
   root.normalize();
   visit(root);
-  items.push(...[...moved.values()].flat());
+  items.push(...[...moved.values()].flat(), ...[...notes].sort());
   return { items, figures, quotes, tallies, corrected, shaped: shaped.map(Boolean) };
 }
 
@@ -109,6 +114,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     for (const row of copy.querySelectorAll(".kv-src-li")) if (newSource(row)) row.remove();
     for (const line of [...copy.querySelectorAll("#kv-credit-list > *")]) if (newCredit(line)) line.remove();
     for (const svg of copy.querySelectorAll("[data-kv-redrawn] svg")) svg.remove();
+    if (!el.closest("[data-notes]")) for (const list of copy.querySelectorAll("[data-notes]")) list.remove();
     if (!el.closest("[data-kv-moved]")) for (const block of copy.querySelectorAll("[data-kv-moved]")) block.remove();
     for (const svg of copy.querySelectorAll("svg")) svg.replaceWith([...svg.querySelectorAll("text")].map((part) => flat(part.textContent)).sort().join(" "));
     if (known) for (const figure of copy.querySelectorAll("figure[id]")) if (!known.has(figure.id)) figure.remove();
@@ -118,6 +124,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
   };
   const called = (el) => {
     const copy = document.createElement("div");
+    if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
     const said = flat(named.getAttribute("aria-label") || named.getAttribute("alt") || named.textContent || el.getAttribute("class") || "");
@@ -141,7 +148,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
   };
   window.kvEyes = {
     known: () => ({ ids: [...root.querySelectorAll("figure[id]")].map((el) => el.id), sources: names.sourceIds(), credits: [...root.querySelectorAll("#kv-credit-list > *")].map((line) => flat(line.textContent)) }),
-    seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ name: called(el), shown: shown(el) })),
+    seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg, [data-notes]") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ name: called(el), shown: shown(el) })),
     count: () => controls.length,
     near: (at) => controls[at].isConnected && controls[at].scrollIntoView({ block: "center", behavior: "instant" }),
     use: (at) => {
