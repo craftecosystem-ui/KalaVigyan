@@ -72,6 +72,7 @@ export type CraftGround = {
 export type MapPlaceGround = {
   schemaVersion: 1;
   district: string | null;
+  precision?: (typeof PLACE_PRECISIONS)[number];
   longitude: number;
   latitude: number;
   radiusKm: number;
@@ -81,7 +82,8 @@ export type MapPlaceGround = {
   datasets: RegionDataset[];
 };
 export type GroundNote = { reading: NoteReading; unit: string };
-export type WhyHereSpec = { ground: CraftGround; notes: GroundNote[] };
+export type DistrictOutline = { longitude: number; latitude: number; rings: string[] };
+export type WhyHereSpec = { ground: CraftGround; notes: GroundNote[]; outlines?: DistrictOutline[] };
 
 const point: Shape<Point> = {
   expected: "a longitude and a latitude",
@@ -185,6 +187,7 @@ export const craftGroundShape: Shape<CraftGround> = object<CraftGround>({
 export const mapPlaceGroundShape: Shape<MapPlaceGround> = object<MapPlaceGround>({
   schemaVersion: oneOf([1] as const),
   district: nullable(text),
+  precision: optional(oneOf(PLACE_PRECISIONS)),
   longitude: number,
   latitude: number,
   radiusKm: integer,
@@ -196,7 +199,8 @@ export const mapPlaceGroundShape: Shape<MapPlaceGround> = object<MapPlaceGround>
 
 export const whyHereSpecShape: Shape<WhyHereSpec> = object<WhyHereSpec>({
   ground: craftGroundShape,
-  notes: list(object<GroundNote>({ reading: oneOf(NOTE_READINGS), unit: matching(/^[a-z0-9][a-z0-9-]*$/, "a unit id") }))
+  notes: list(object<GroundNote>({ reading: oneOf(NOTE_READINGS), unit: matching(/^[a-z0-9][a-z0-9-]*$/, "a unit id") })),
+  outlines: optional(list(object<DistrictOutline>({ longitude: number, latitude: number, rings: list(matching(/^[A-Za-z0-9_-]+$/, "an encoded ring"), 1) })))
 });
 
 export function parseWhyHereSpec(spec: unknown): WhyHereSpec | null {

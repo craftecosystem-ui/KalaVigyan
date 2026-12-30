@@ -16,6 +16,7 @@ export const TRAILS_PATH = "/trails";
 export const MIN_STOPS = 3;
 export const EARTH_RADIUS_KM = 6371;
 const DISTRICT_POINT = "district-";
+const OWN_POINT = "point-";
 const STATE_POINT = "state-";
 
 export const trailHref = (slug: string) => `${TRAILS_PATH}/${slug}`;
@@ -195,8 +196,8 @@ type Placed = { plan: TrailStop; page: TrailPageRead; at: number; stop: Omit<Tra
 
 function placedStop(plan: TrailStop, at: number, needsSeason: boolean, reads: TrailReads): Placed | null {
   const town = TOWNS[plan.town];
-  const point = reads.points.find((one) => one.key === `${DISTRICT_POINT}${town.district}`);
-  const craft = point?.crafts.find((one) => one.slug === plan.craft);
+  const placedAt = reads.points.filter((one) => one.key === `${DISTRICT_POINT}${town.district}` || one.key.startsWith(OWN_POINT));
+  const craft = placedAt.flatMap((one) => one.crafts).find((one) => one.slug === plan.craft);
   const page = reads.pages.get(plan.craft);
   if (!craft || !page) return null;
   const { claims } = heldRecord([page]);

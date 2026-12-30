@@ -135,7 +135,7 @@ Changes to DR shapes the client assumes:
   - Sources by reliability A to D; one source numbering per page in reading order, then the region route's sources.
   - All evidence: every claim once by discipline and subject, near-duplicates folded under the strongest, hypotheses apart, each tagged Curated, Seed, From answers or Researcher.
 - The crafts index, the map header and the landing count crafts only from the catalogue's `summary` (readers: active, not catch-all rows; decision 0082); no screen states a count of its own, which `e2e/craft-catalogue-unit.spec.ts` checks. Search (`lib/craftCatalogue.searchCatalogue`) answers the matching `concepts` first, each with the crafts it links, then the crafts that match by name, alias, local name, state or family, then the concept-linked crafts.
-- `GET /map/crafts` → `[{key, name, latitude, longitude, total, crafts: [{slug, name}]}]`, one point per place with the crafts practised there.
+- `GET /map/crafts` → `[{key, name, latitude, longitude, total, crafts: [{slug, name}]}]`, one point per place with the crafts practised there; a point at a district's middle also has `places` (decision 0314).
 - `/map` reads `GET /map/layers` and `GET /map/layers/{layer}` (`?layer=` in the URL; `If-None-Match` through the browser cache), as `docs/contracts/region.md` describes (decision 0019).
 
 ### 4.7 Media (decision 0021)
