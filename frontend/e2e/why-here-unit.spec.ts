@@ -15,7 +15,8 @@ import { frameView, kmUnits, placed, ringsIn } from "@/lib/groundFrame";
 import type { ComponentViewProps } from "@/lib/componentViewContract";
 import { APP_KINDS } from "@/lib/monographScopes";
 import { craftGroundShape, mapGroundPath, parseWhyHereSpec, WHY_HERE_KIND, type CraftGround, type GroundNote, type GroundPlace, type MapPlaceGround, type Point } from "@/lib/placeGround";
-import { bandText, commodityWord, elevationText, materialSentence, placesTitle } from "@/lib/placeGroundView";
+import { groundEntries, placeNames } from "@/lib/placeGroundEntries";
+import { bandText, commodityWord, elevationText, materialSentence } from "@/lib/placeGroundView";
 import { parseShape } from "@/lib/shape";
 
 const SHARED = join(__dirname, "..", "..", "shared");
@@ -58,11 +59,11 @@ test("readings are written in metres and kilometres, and a material's deposits a
 });
 
 test("a figure names up to three places and counts the rest", () => {
-  expect(placesTitle([place("Ajrakhpur")])).toBe("Ajrakhpur");
-  expect(placesTitle([place("Ajrakhpur"), place("Dhamadka"), place("Bhuj")])).toBe("Ajrakhpur, Dhamadka and Bhuj");
-  expect(placesTitle(["A", "B", "C", "D", "E"].map((name) => place(name)))).toBe("A, B and 3 more places");
-  expect(mapPins([place("Ajrakhpur")]).map((pin) => pin.label)).toEqual(["Ajrakhpur"]);
-  expect(mapPins([place("Ajrakhpur"), place("Dhamadka")]).map((pin) => pin.label)).toEqual(["1", "2"]);
+  expect(placeNames([place("Ajrakhpur")])).toBe("Ajrakhpur");
+  expect(placeNames([place("Ajrakhpur"), place("Dhamadka"), place("Bhuj")])).toBe("Ajrakhpur, Dhamadka and Bhuj");
+  expect(placeNames(["A", "B", "C", "D", "E"].map((name) => place(name)))).toBe("A, B and 3 more places");
+  expect(mapPins(groundEntries([place("Ajrakhpur")])).map((pin) => pin.label)).toEqual(["Ajrakhpur"]);
+  expect(mapPins(groundEntries([place("Ajrakhpur"), place("Dhamadka")])).map((pin) => pin.label)).toEqual(["1", "2"]);
 });
 
 test("the frame is drawn to scale: the place at its centre and the radius in the same units", () => {

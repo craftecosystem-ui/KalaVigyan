@@ -17,6 +17,7 @@ from app.models import (
     CraftLocation,
     Source,
 )
+from app.research.place_ground import DISTRICT_PRECISION
 from app.research.retrieval import OPEN_CHUNK_ACLS
 from app.research.vocabulary import LEVEL_ORDER
 from app.retrieval.citation_access import (
@@ -332,12 +333,21 @@ async def map_points(session: AsyncSession) -> list[dict[str, Any]]:
                 continue
             place = _map_place(f"state-{point['lgd']}", point["name"], point["latitude"], point["longitude"])
             _with_craft(points, place, slug, name)
-    for slug, name, label, district_lgd, district_name, lat, lon in await _located_crafts(session):
-        if lat is None or lon is None:
-            continue
-        key = f"district-{district_lgd}" if district_lgd else f"point-{lat:.3f},{lon:.3f}"
-        _with_craft(points, _map_place(key, label or district_name or name, lat, lon), slug, name)
+    for row in await _located_crafts(session):
+        if row.latitude is not None and row.longitude is not None:
+            _with_craft(points, _located_place(points, row), row.slug, row.name)
     return _listed_points(points)
+
+
+def _located_place(points: dict[str, dict[str, Any]], row: Any) -> dict[str, Any]:
+    if row.precision != DISTRICT_PRECISION or not row.district_lgd:
+        key = f"point-{row.latitude:.3f},{row.longitude:.3f}"
+        return _map_place(key, row.label or row.district_name or row.name, row.latitude, row.longitude)
+    key = f"district-{row.district_lgd}"
+    place = points.get(key) or _map_place(key, row.district_name, row.latitude, row.longitude) | {"places": []}
+    if row.label and row.label not in place["places"]:
+        place["places"] = sorted([*place["places"], row.label], key=str.casefold)
+    return place
 
 
 async def _practised_crafts(session: AsyncSession) -> Sequence[Any]:
@@ -348,15 +358,17 @@ async def _practised_crafts(session: AsyncSession) -> Sequence[Any]:
 
 
 async def _located_crafts(session: AsyncSession) -> Sequence[Any]:
+    point = func.coalesce(func.geometry(CraftLocation.geom), AdminDistrict.centroid)
     query = (
         select(
             Craft.slug,
             Craft.name,
-            CraftLocation.placeLabel,
-            AdminDistrict.lgd,
-            AdminDistrict.name,
-            func.ST_Y(func.coalesce(func.geometry(CraftLocation.geom), AdminDistrict.centroid)),
-            func.ST_X(func.coalesce(func.geometry(CraftLocation.geom), AdminDistrict.centroid)),
+            CraftLocation.precision,
+            CraftLocation.placeLabel.label("label"),
+            AdminDistrict.lgd.label("district_lgd"),
+            AdminDistrict.name.label("district_name"),
+            func.ST_Y(point).label("latitude"),
+            func.ST_X(point).label("longitude"),
         )
         .join(Craft, Craft.id == CraftLocation.craftId)
         .outerjoin(AdminDistrict, AdminDistrict.lgd == CraftLocation.districtLgd)

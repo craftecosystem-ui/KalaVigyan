@@ -3,6 +3,7 @@ import { DatasetCredit } from "@/components/DatasetCredit";
 import { safeOutboundUrl } from "@/lib/citations";
 import { formatNumber } from "@/lib/measure";
 import type { CraftGround, GroundLayer, GroundPin, GroundRiver } from "@/lib/placeGround";
+import { entryMix, type EntryMix, type GroundEntry } from "@/lib/placeGroundEntries";
 import { commodityWord, elevationText, LAYER_SHORT } from "@/lib/placeGroundView";
 import type { RegionDataset } from "@/lib/regionContract";
 import { wikidataUrl } from "@/lib/supplyView";
@@ -95,27 +96,44 @@ export function GroundCredits({ layers, datasets, sources, marks = NO_MARKS }: C
   );
 }
 
+type TableWords = { entry: string; ground: string; near: string; nearest: string };
+
+const TABLE_WORDS: Readonly<Record<EntryMix, TableWords>> = {
+  places: { entry: "Place", ground: "The ground at each place", near: "a place", nearest: "Nearest place, km" },
+  districts: { entry: "District", ground: "The ground at the middle of each district", near: "the middle of a district", nearest: "Nearest middle of a district, km" },
+  both: { entry: "Place or district", ground: "The ground at each place, or at the middle of its district", near: "a place, or of the middle of its district", nearest: "Nearest place or middle of a district, km" }
+};
+
 const PLACE_COLUMNS: readonly DataColumn[] = [
-  { key: "place", label: "Place" },
   { key: "elevation", label: "Elevation" },
   { key: "river", label: "River, km", numeric: true },
   { key: "lake", label: "Lake, km", numeric: true },
   { key: "deposits", label: "Deposits", numeric: true }
 ];
 
+function placeColumns(mix: EntryMix): DataColumn[] {
+  const entry = { key: "place", label: TABLE_WORDS[mix].entry };
+  return mix === "places" ? [entry, ...PLACE_COLUMNS] : [entry, { key: "names", label: "Places in it" }, ...PLACE_COLUMNS];
+}
+
 const DEPOSIT_COLUMNS: readonly DataColumn[] = [
   { key: "site", label: "Site" },
   { key: "commodities", label: "Commodities" },
   { key: "status", label: "Status" },
-  { key: "distance", label: "Nearest place, km", numeric: true },
+  { key: "distance", label: "", numeric: true },
   { key: "named", label: "Named by a material" }
 ];
 
-function placeRows(ground: CraftGround): DataRow[] {
-  return ground.places.map((place) => ({
+function depositColumns(mix: EntryMix): DataColumn[] {
+  return DEPOSIT_COLUMNS.map((column) => (column.key === "distance" ? { ...column, label: TABLE_WORDS[mix].nearest } : column));
+}
+
+function placeRows(entries: readonly GroundEntry[]): DataRow[] {
+  return entries.map((place) => ({
     key: place.key,
     cells: {
       place: place.name,
+      names: place.middle ? place.places.map((held) => held.name).join(", ") : "",
       elevation: elevationText(place.ground.elevation),
       river: place.ground.river ? formatNumber(place.ground.river.distanceKm) : "",
       lake: place.ground.lake ? formatNumber(place.ground.lake.distanceKm) : "",
@@ -137,15 +155,17 @@ function depositRows(ground: CraftGround): DataRow[] {
   }));
 }
 
-export function groundValueCount(ground: CraftGround): number {
-  return ground.places.length + ground.deposits.length;
+export function groundValueCount(ground: CraftGround, entries: readonly GroundEntry[]): number {
+  return entries.length + ground.deposits.length;
 }
 
-export function GroundTables({ ground }: { ground: CraftGround }) {
+export function GroundTables({ ground, entries }: { ground: CraftGround; entries: readonly GroundEntry[] }) {
+  const mix = entryMix(entries);
+  const words = TABLE_WORDS[mix];
   return (
     <div className="grid gap-6" data-testid="ground-tables">
-      <DataTable caption={`The ground at each place, measured from ${LAYER_SHORT.ETOPO1}, Natural Earth and ${LAYER_SHORT.USGS_MRDS}`} columns={PLACE_COLUMNS} rows={placeRows(ground)} />
-      {ground.deposits.length ? <DataTable caption={`Mineral deposits within ${ground.radiusKm} km of a place`} columns={DEPOSIT_COLUMNS} rows={depositRows(ground)} /> : null}
+      <DataTable caption={`${words.ground}, measured from ${LAYER_SHORT.ETOPO1}, Natural Earth and ${LAYER_SHORT.USGS_MRDS}`} columns={placeColumns(mix)} rows={placeRows(entries)} />
+      {ground.deposits.length ? <DataTable caption={`Mineral deposits within ${ground.radiusKm} km of ${words.near}`} columns={depositColumns(mix)} rows={depositRows(ground)} /> : null}
     </div>
   );
 }
