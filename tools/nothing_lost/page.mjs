@@ -63,6 +63,7 @@ export function installEyes(oldIds) {
   const words = (el) => {
     const copy = el.cloneNode(true);
     for (const part of copy.querySelectorAll("[data-drawing], script, style, .kcite, .src-line, [data-fig-no]")) part.remove();
+    for (const svg of copy.querySelectorAll("svg")) svg.replaceWith([...svg.querySelectorAll("text")].map((part) => flat(part.textContent)).sort().join(" "));
     if (known) for (const figure of copy.querySelectorAll("figure[id]")) if (!known.has(figure.id)) figure.remove();
     return flat(copy.textContent).replace(/\b(Figs?\.?) ?\d+/g, "$1");
   };
@@ -79,7 +80,7 @@ export function installEyes(oldIds) {
   };
   window.kvEyes = {
     ids: () => [...root.querySelectorAll("figure[id]")].map((el) => el.id),
-    seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg")).map((el) => ({ name: called(el), shown: shown(el) })),
+    seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ name: called(el), shown: shown(el) })),
     count: () => controls.length,
     use: (at) => {
       const el = controls[at];

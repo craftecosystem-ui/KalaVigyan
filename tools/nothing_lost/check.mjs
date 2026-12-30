@@ -15,6 +15,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const FRONTEND = join(ROOT, "frontend");
 const { chromium } = createRequire(join(FRONTEND, "package.json"))("@playwright/test");
 const { values, positionals } = parseArgs({ allowPositionals: true, options: { against: { type: "string", default: "origin/main" }, old: { type: "string" }, new: { type: "string" }, out: { type: "string", default: join(tmpdir(), "nothing-lost") }, all: { type: "boolean", default: false } } });
+const local = !values.new;
 const WIDTHS = [360, 1440, 1920];
 const PER_LIST = values.all ? Infinity : 25;
 const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
@@ -50,7 +51,13 @@ async function opened(browser, url, width, ids) {
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error).slice(0, 200)));
   await page.clock.install();
-  await page.addInitScript(() => { Math.random = () => 0.42; });
+  await page.addInitScript(() => {
+    Math.random = () => 0.42;
+    HTMLMediaElement.prototype.play = function play() {
+      this.dispatchEvent(new Event("play"));
+      return Promise.resolve();
+    };
+  });
   await page.goto(url, { waitUntil: "load", timeout: 90000 });
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
   const height = await page.evaluate(() => document.documentElement.scrollHeight);
@@ -87,12 +94,21 @@ function told(title, list) {
   if (list.length > PER_LIST) console.log(`    … ${list.length - PER_LIST} more in the report`);
 }
 
+async function stored(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url} answered ${response.status}`);
+  return response.text();
+}
+
+async function drawn(browser, url) {
+  const { context, page } = await opened(browser, url, 1440);
+  const html = await page.content();
+  await context.close();
+  return html;
+}
+
 async function checked(browser, blank, name, before, now) {
-  const [oldHtml, newHtml] = await Promise.all([before, now].map(async (url) => {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error(`${url} answered ${response.status}`);
-    return response.text();
-  }));
+  const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
   const [was, is] = [await blank.evaluate(servedItems, oldHtml), await blank.evaluate(servedItems, newHtml)];
   const items = compareItems(was.items, is.items);
   const figures = compareFigures(was.figures, is.figures);
@@ -124,7 +140,6 @@ async function checked(browser, blank, name, before, now) {
   return { report, lost };
 }
 
-const local = !values.new;
 const names = positionals.length ? positionals : readdirSync(join(FRONTEND, "public", "monographs")).filter((name) => name !== "kutch-ajrakh" && existsSync(join(FRONTEND, "public", "monographs", name, "index.html")));
 const servers = [];
 let bases;
