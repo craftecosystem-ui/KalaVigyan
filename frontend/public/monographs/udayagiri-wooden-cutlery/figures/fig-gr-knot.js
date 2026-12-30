@@ -202,7 +202,7 @@ BP.figure('fig-gr-knot', function (fig, kit) {
   slide.addEventListener('input', function () {
     ready(function () {
       var angle = Number(slide.value);
-      slide.setAttribute('aria-valuetext', angle + ' degrees between handle and grain');
+      slide.setAttribute('aria-valuetext', 'The spoon turned ' + angle + ' degrees');
       press('');
       pieces = [];
       cut(laid(view.turned[0], view.turned[1], angle, view.turned[2]), true);
