@@ -49,8 +49,4 @@ BP.figure('fig-ask', function (fig, kit) {
   });
   var TRY = hide.textContent;
   hide.addEventListener('click', function () { hide.textContent = hide.getAttribute('aria-pressed') === 'true' ? 'Show all' : TRY; });
-  var tell = kit.say;
-  kit.say = function () {};
-  hide.click();
-  kit.say = tell;
 });

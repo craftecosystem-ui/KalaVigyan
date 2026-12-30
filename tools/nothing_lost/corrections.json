@@ -109,7 +109,7 @@
   {
     "page": "bagru-hand-block-print",
     "redrawn": "fig-crackle",
-    "reason": "Drawn anew: three small sections to one large section under one slider; the three steps, their titles and descriptions kept"
+    "reason": "A close photograph of a crack and one large section under a slider were added; the three small sections, their titles, descriptions and texts stand below"
   },
   {
     "page": "bagru-hand-block-print",
@@ -146,8 +146,8 @@
     "page": "bagru-hand-block-print",
     "figure": "fig-crackle",
     "was": "The three sections are drawn, enlarged and not to scale.",
-    "now": "The section is drawn, enlarged and not to scale, and it stands under the line in the photograph.",
-    "reason": "One section under a slider took the place of three"
+    "now": "The sections are drawn, enlarged and not to scale, and the large one stands under the line in the photograph.",
+    "reason": "A large section under a slider stands above the three"
   },
   {
     "page": "bagru-hand-block-print",
@@ -190,5 +190,15 @@
     "was": "leaf kept pale",
     "now": "flower kept pale",
     "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-no-fine-line",
+    "reason": "Two round details, a fine line and a blunt edge, were added above; the photograph and every text stand as before"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "moved": "#pic-olive-suns",
+    "reason": "The green cloth now follows the drawing it is an example of, in the same figure"
   }
 ]
