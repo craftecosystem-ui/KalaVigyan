@@ -83,6 +83,8 @@ BP.figure('fig-petal-lamp', function (fig, kit) {
     light((event.clientX - box.left) / box.width * 100, (event.clientY - box.top) / box.height * 100);
   });
   label();
+  fig.querySelector('[data-still]').hidden = true;
+  fig.querySelector('[data-ask]').hidden = false;
   fig.querySelector('.pl-do').hidden = false;
   fig.querySelector('.pl-beds').hidden = false;
 });
