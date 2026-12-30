@@ -7,7 +7,9 @@
   }
 
   .kv-open .kv-open-grid.kv-open-grid {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
     max-width: none;
     padding-inline: 0;
   }
@@ -19,12 +21,6 @@
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
-  }
-
-  .kv-open .kv-open-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
   }
 
   .kv-open .kv-open-photo.kv-open-photo {
@@ -83,9 +79,16 @@
     border-radius: 0;
   }
 
+  .bx .colours .pair .sq .swatch {
+    aspect-ratio: 1;
+    overflow: hidden;
+  }
+
   .bx .colours .pair .sq svg {
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
+    width: auto;
+    max-width: none;
+    height: 100%;
+    aspect-ratio: 1;
   }
 
   .bx .colours .pair .pair-arrow {
@@ -109,10 +112,6 @@
   [data-subject="craft:Kutch-Ajrakh"] {
     .bx .four .colours {
       margin-inline: calc(50% - var(--page) / 2);
-    }
-
-    .bx .colours .pair .sq svg {
-      aspect-ratio: 6 / 5;
     }
 
     .bx .lc-steps .lc-sh.lc-sh {
@@ -146,6 +145,10 @@
       inset: min(54%, calc((100svh - 9rem) / 2)) auto auto 50%;
       transform: translate(-50%, -50%);
       width: calc(6.4 * var(--part));
+    }
+
+    .bx .colours .pair .sq .swatch {
+      aspect-ratio: 5 / 7;
     }
 
     .bx .four > .wrap .colours {
@@ -282,6 +285,7 @@
 
     .bx .sec:is(#blue, #red, #black, #white) .spread {
       position: relative;
+      min-height: calc(2.5 * var(--part));
     }
 
     .bx .sec:is(#blue, #red, #black, #white) .sec-h {
@@ -295,7 +299,6 @@
       inset-inline-start: calc(50% - var(--page) / 2);
       width: calc(3 * var(--part));
       height: auto;
-      min-height: 14rem;
       border-radius: 0;
       border: 1px solid var(--ink-2);
       border-inline-start: 0;

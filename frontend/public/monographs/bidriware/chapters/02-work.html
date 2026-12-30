@@ -83,15 +83,17 @@
 #fig-table .sf-2 { grid-template-columns: minmax(0, 2.02fr) minmax(0, 1fr); }
 #fig-table .sf-2 .ph-t .ph { aspect-ratio: 2 / 3; }
 }
+@media (max-width: 639px) {
+#fig-pandan .pn-a .ph { margin-inline: var(--bleed); border-radius: 0; }
+}
 @media (min-width: 1200px) {
 #fig-pandan { grid-column: 1 / -1; }
 #fig-pandan > figcaption, #fig-pandan > .fig-foot, #fig-pandan .fig-body > :not(.pn) { margin-inline-start: var(--field); }
-#fig-pandan .fig-body { padding: 0; background: none; }
 #fig-pandan .pn { margin-inline: var(--bleed); gap: 0; align-items: start; grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr); }
 #fig-pandan .pn .ph { border-radius: 0; }
 #fig-pandan .pn-b { gap: 0; }
 #fig-pandan .pn figcaption, #fig-pandan .pn .kv-pick { padding-inline: 28px; }
-#fig-pandan .pn-a figcaption, #fig-pandan .pn-a .kv-pick { margin-inline-start: var(--field); padding-inline: 0; }
+#fig-pandan .pn-a figcaption, #fig-pandan .pn-a .kv-pick { margin-inline-start: calc(var(--page) / 2 - 380px); padding-inline: 0; }
 }
 </style>
 <div class="kv-wrap kv-chapter">

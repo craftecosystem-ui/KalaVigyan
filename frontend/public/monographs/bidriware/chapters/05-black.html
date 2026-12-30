@@ -70,11 +70,12 @@
 @media (min-width: 1200px) {
 #fig-lifted .fig-notes > .keep:last-child { grid-column: span 2; }
 }
-@media (min-width: 1200px) {
 #black .kv-chapter { padding-block-start: 0; }
-#black .kv-chapter > .spread:first-of-type { position: relative; isolation: isolate; padding-block: 96px 72px; --ink-1: var(--photo-ink-1); --ink-2: var(--photo-ink-2); --ink-3: var(--dye-bidri-silver); --indigo: var(--photo-ink-1); --rule: color-mix(in srgb, var(--dye-bidri-silver) 45%, var(--dye-bidri-black)); color: var(--photo-ink-1); }
+#black .kv-chapter > .spread:first-of-type { position: relative; isolation: isolate; padding-block: 56px 48px; --ink-1: var(--photo-ink-1); --ink-2: var(--photo-ink-2); --ink-3: var(--dye-bidri-silver); --indigo: var(--photo-ink-1); --rule: color-mix(in srgb, var(--dye-bidri-silver) 45%, var(--dye-bidri-black)); color: var(--photo-ink-1); }
 #black .kv-chapter > .spread:first-of-type::before { content: ""; position: absolute; z-index: -1; inset-block: 0; inset-inline: var(--bleed); background: var(--dye-bidri-black); }
 #black .kv-chapter > .spread:first-of-type .t-h2 { color: var(--dye-bidri-silver); }
+@media (min-width: 1200px) {
+#black .kv-chapter > .spread:first-of-type { padding-block: 96px 72px; }
 }
 </style>
 <div class="kv-wrap kv-chapter">
