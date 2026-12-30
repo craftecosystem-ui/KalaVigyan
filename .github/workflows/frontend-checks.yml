@@ -94,7 +94,7 @@ jobs:
       matrix:
         include:
           - part: all but the slow files
-            choose: --grep-invert=monograph-(answers|width|paragraphs)-unit
+            choose: --grep-invert=monograph-(answers|width|paragraphs|lines)-unit
           - part: page answers, 1 of 3
             choose: --grep=monograph-answers-unit --shard=1/3
           - part: page answers, 2 of 3
@@ -111,6 +111,8 @@ jobs:
             choose: --grep=monograph-width-unit --shard=4/4
           - part: page paragraphs
             choose: --grep=monograph-paragraphs-unit
+          - part: label lines in wide drawings
+            choose: --grep=monograph-lines-unit
     defaults:
       run:
         working-directory: frontend
