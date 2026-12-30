@@ -566,6 +566,32 @@
       "retrieved": "2026-12-30",
       "changes": "cut to a small part of the picture",
       "permission": "confirmed by the site's owner in chat, 30 December 2026"
+    },
+    "relief-jaipur": {
+      "licenceUrl": null,
+      "via": "KalaVigyan's map",
+      "retrieved": "2026-12-30",
+      "licence": "Public domain",
+      "files": [
+        "relief-jaipur.webp"
+      ],
+      "shows": "Shaded heights of the land round Jaipur, laid under the travelling map",
+      "author": "Terrain Tiles; SRTM courtesy of the U.S. Geological Survey",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "changes": "cut to the map and made smaller"
+    },
+    "relief-rajasthan": {
+      "licenceUrl": null,
+      "via": "KalaVigyan's map",
+      "retrieved": "2026-12-30",
+      "licence": "Public domain",
+      "files": [
+        "relief-rajasthan.webp"
+      ],
+      "shows": "Shaded heights of the land of eastern Rajasthan, laid under the travelling map",
+      "author": "ETOPO1, NOAA National Centers for Environmental Information",
+      "source": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "changes": "cut to the map"
     }
   }
 }
