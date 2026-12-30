@@ -30,12 +30,13 @@ export function cutWords() {
       const shape = around.localName === "svg" ? !around.parentElement?.closest("svg") : !(around instanceof SVGElement);
       if (!holds || !shape || style.overflowX === "visible") continue;
       const inner = innerOf(around);
-      if (inner.width <= 2 || inner.height <= 2 || (style.clip !== "auto" && style.position === "absolute")) return;
+      if (inner.width <= 2 || inner.height <= 2 || ((style.clip !== "auto" || style.clipPath === "inset(50%)") && style.position === "absolute")) return;
       if (style.overflowX === "auto" || style.overflowX === "scroll") {
         [left, right] = [inner.left, inner.right];
         continue;
       }
       if (style.textOverflow === "ellipsis") return;
+      if (around.matches("svg.geo") && (left >= inner.right || right <= inner.left)) return;
       cuts.push([Math.max(right - inner.right, inner.left - left), `inside ${named(around)}`]);
     }
     if (!floating || (right > 0 && left < width)) cuts.push([Math.max(right - width, -left), "at the window's edge"]);
