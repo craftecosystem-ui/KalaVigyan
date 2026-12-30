@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-harvest-dig",
+    "reason": "The four line drawings of the dig are painted scenes of soil, clump, root and tools; every step, sentence and number stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-barak-clump",
+    "reason": "The clump in section is painted: soil, rings, buds and roots in their own colours, on the same outline and the same markers."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-stuck",
+    "reason": "Arm and body are painted as wood on the same traced outline, and the chisel is the carvers’ own, cut out of the photograph of their kit."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-mend",
+    "reason": "The bitten root, the dust, the glue and the filled pit are painted as material instead of outlines."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-treat",
+    "reason": "Water, fire and borer are painted as material on the same places; all labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-finish",
+    "reason": "The four strips of surface are painted: torn, sanded, sealed, varnished, on the same outline."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-map",
+    "was": "A map about 146 km across",
+    "now": "A map about 163 km across",
+    "reason": "the map’s own scale bar makes it 163 km"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-differ",
+    "was": "37 questions on which",
+    "now": "39 questions on which",
+    "reason": "two more disagreements stand on the board"
+  }
+]

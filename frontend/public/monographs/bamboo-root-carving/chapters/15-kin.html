@@ -77,6 +77,16 @@
 #fig-scans .credit { margin-top: 8px; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
 #fig-scans .credit a { color: var(--indigo); text-underline-offset: 2px; }
 @media print { #fig-scans .scan-canvas, #fig-scans .scan-pick, #fig-scans .scan-ctl { display: none; } #fig-scans .scan-stage > img { visibility: visible; } }
+#kin .en { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--ink-1); }
+#kin .en-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+#kin .en-two img { display: block; width: 100%; height: auto; }
+#kin .en-list { display: grid; gap: var(--space-4); margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#kin .en-list li { padding-top: var(--space-3); border-top: 1px solid var(--rule); font: 400 var(--text-body)/1.5 var(--font-reading); color: var(--ink-1); }
+#kin .en-next { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: var(--space-3) 0 0; padding: 0; list-style: none; }
+#kin .en-next a { display: block; min-height: 44px; font: 500 var(--text-h3)/1.25 var(--font-reading); }
+#kin .en-next p { margin-top: 4px; font: 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-1); }
+@media (min-width: 768px) { #kin .en-next { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-5); } }
+@media (min-width: 1024px) { #kin .en { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-8); align-items: start; } #kin .en-way { grid-column: 1 / -1; } }
 </style>
 
 <div class="kv-wrap kv-chapter">
@@ -241,5 +251,22 @@
 </div>
 </figure></div>
 
+<div class="spread"><div class="wide en" id="kin-end">
+<div class="en-two"><img src="/monographs/bamboo-root-carving/drawings/one-root-01-square-860.webp" width="860" height="860" alt="The root in the ground, its neck joined to the older rhizome, as this page began." loading="lazy" decoding="async"><img src="/monographs/bamboo-root-carving/drawings/one-root-12-square-860.webp" width="860" height="860" alt="The same root as a finished head: a laughing old man, the bamboo’s roots standing up as his hair." loading="lazy" decoding="async"></div>
+<div><h3 class="chart-title">What you take along</h3>
+<ul class="en-list">
+<li>The hair was there first. The carver cuts the face; the bamboo grew the rest, <a class="kv-figref inline" href="#fig-one-root" data-fig-ref></a>.</li>
+<li><span class="s" data-src="21da047e">Three years is the least: younger bamboo may crack, decay or be damaged by insects.</span></li>
+<li><span class="s" data-src="a81a0b0d">The eyes come near the end, very slowly, because crooked eyes spoil the whole piece and the day’s work.</span></li>
+<li>The freckles on a carved cheek are the plant’s own bundles, cut across, <a class="kv-figref inline" href="#fig-inside-cut" data-fig-ref></a>.</li>
+<li><span class="s" data-src="4eb320ad">Roots are growing scarce, the carvers say, as bamboo forests are cleared for rubber.</span></li>
+</ul></div>
+<div class="en-way"><h3 class="chart-title">Go on to the next bench</h3>
+<ul class="en-next">
+<li><a href="/crafts/Cane-Bamboo-Craft">Cane &amp; Bamboo</a><p>The same grass, split along the fibre a root carver has to cut across.</p></li>
+<li><a href="/crafts/Udayagiri-Wooden-Cutlery">Udayagiri wooden cutlery</a><p>Another wood shaped with hand tools, and again by people who sit at the work.</p></li>
+<li><a href="/crafts/Channapatna-Toys-Dolls">Channapatna toys and dolls</a><p><span class="s" data-src="6a5493ef">There the wood turns, and a leaf rubs lac into it until it shines.</span></p></li>
+</ul></div>
+</div></div>
 </div>
 </section>
