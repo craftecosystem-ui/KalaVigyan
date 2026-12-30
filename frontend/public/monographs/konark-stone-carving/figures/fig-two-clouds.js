@@ -4,8 +4,16 @@ BP.figure('fig-two-clouds', function (fig, kit) {
   if (!bar) return;
   var buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
   var parts = Array.prototype.slice.call(fig.querySelectorAll('svg [data-part]'));
+  var plume = fig.querySelector('.du-plume');
+  var remedies = ['cloth', 'water', 'syringe', 'fan'];
   function show(v, say) {
-    parts.forEach(function (p) { p.classList.toggle('lt-dim', v !== 'all' && p.getAttribute('data-part') !== v); });
+    var one = remedies.indexOf(v) >= 0;
+    parts.forEach(function (p) {
+      var part = p.getAttribute('data-part');
+      p.classList.toggle('lt-dim', v !== 'all' && part !== v && !(one && part === 'machine'));
+    });
+    plume.classList.toggle('lt-dim', v === 'hand');
+    if (one) plume.setAttribute('data-with', v); else plume.removeAttribute('data-with');
     buttons.forEach(function (b) {
       var on = b.getAttribute('data-v') === v;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
