@@ -1,6 +1,6 @@
 BP.figure('fig-seventeen', function (fig, kit) {
   'use strict';
-  var ASK = [["How many use the registered name to sell?",1,"Use it","Do not"],["How many chose access to finance as a trouble?",14,"Chose it","Did not"],["How many chose a lack of government support?",13,"Chose it","Did not"],["How many chose too few workers?",7,"Chose it","Did not"]];
+  var ASK = [["How many use the registered name to sell?",1,"Use it","Do not use it"],["How many chose access to finance as a trouble?",14,"Chose it","Did not"],["How many chose a lack of government support?",13,"Chose it","Did not"],["How many chose too few workers?",7,"Chose it","Did not"]];
   var one = function (name) { return fig.querySelector('[data-' + name + ']'); };
   var list = function (query) { return Array.prototype.slice.call(fig.querySelectorAll(query)); };
   var live = one('live'), guess = one('guess'), said = one('said'), tags = list('[data-tag]'), answers = list('[data-all] > li');
@@ -16,7 +16,7 @@ BP.figure('fig-seventeen', function (fig, kit) {
     var n = Number(guess.value);
     one('guessed').textContent = n + ' of 17';
     guess.setAttribute('aria-valuetext', n + ' of 17');
-    tags.forEach(function (tag, i) { tag.classList.remove('is-yes'); tag.classList.toggle('is-guess', i < n); place(tag, i, i < n ? 72 : 84); });
+    tags.forEach(function (tag, i) { tag.classList.remove('is-yes'); tag.classList.toggle('is-guess', i < n); place(tag, i, i < n ? 38 : 50); });
     one('pic').setAttribute('aria-label', 'Seventeen blank tags in a row, ' + n + ' of them lifted for your guess.');
   }
   function start(n) {
@@ -39,7 +39,7 @@ BP.figure('fig-seventeen', function (fig, kit) {
       var on = i < n;
       tags[t].classList.remove('is-guess');
       tags[t].classList.toggle('is-yes', on);
-      if (on) { place(tags[t], yes, 14); yes += 1; } else { place(tags[t], no, 150); no += 1; }
+      if (on) { place(tags[t], yes, 5); yes += 1; } else { place(tags[t], no, 83); no += 1; }
     });
     one('pic').setAttribute('aria-label', ASK[at][2] + ': ' + n + '. ' + ASK[at][3] + ': ' + (17 - n) + '.');
     one('show').textContent = at < ASK.length - 1 ? 'Next' : 'Again';
