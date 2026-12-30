@@ -1,0 +1,113 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { chromium } from "@playwright/test";
+
+const { OUT, TRIAL } = process.env;
+const MODE = JSON.parse(readFileSync("../tools/wide_pictures/mode.json", "utf8"));
+const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1920: 1080, 2560: 1440 };
+const STATES = MODE.states ?? [{ name: "", scheme: "light", set: {} }];
+
+async function settle(page) {
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  for (let pass = 0; pass < 2; pass += 1) {
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.8) {
+        scrollTo(0, y);
+        await new Promise((done) => setTimeout(done, 90));
+      }
+      scrollTo(0, 0);
+    });
+    await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
+  }
+  await page.evaluate(() => document.fonts.ready);
+  await page.waitForTimeout(800);
+}
+
+function measured() {
+  const main = document.querySelector("main");
+  const chapterOf = (el) => el.closest("section[id]")?.id ?? "";
+  const cls = (el) => (typeof el.className === "string" ? el.className.trim() : "");
+  const row = (el) => {
+    const box = el.getBoundingClientRect();
+    return { chapter: chapterOf(el), tag: el.localName, id: el.id, cls: cls(el), x: Math.round(box.x), w: Math.round(box.width), h: Math.round(box.height), y: Math.round(box.y + scrollY) };
+  };
+  const blocks = [...main.querySelectorAll(".spread > *, .kv-spread > *, section > .kv-wrap > *, section .wrap > *")].map(row).filter((one) => one.w && one.h);
+  const figures = [...main.querySelectorAll("figure")].filter((el) => !el.parentElement.closest("figure")).map((el) => {
+    let left = Infinity;
+    let right = -Infinity;
+    for (const part of el.querySelectorAll("svg, img, canvas, table, p, li, button, figcaption, h3, h4")) {
+      const box = part.getBoundingClientRect();
+      if (!box.width || !box.height) continue;
+      left = Math.min(left, box.left);
+      right = Math.max(right, box.right);
+    }
+    const drawings = [...el.querySelectorAll("svg, img, canvas")].map((part) => part.getBoundingClientRect()).filter((box) => box.width > 120).map((box) => `${Math.round(box.width)}x${Math.round(box.height)}`);
+    return { ...row(el), parent: cls(el.parentElement), alone: el.parentElement.children.length, inkLeft: Math.round(left), inkRight: Math.round(right), drawings: drawings.slice(0, 6) };
+  });
+  const words = (sel) => [...main.querySelectorAll(sel)].map((el) => el.textContent.replace(/\s+/g, " ").trim());
+  const count = (sel) => main.querySelectorAll(sel).length;
+  const lines = [];
+  for (const el of main.querySelectorAll("p, li, dd, figcaption, blockquote")) {
+    if (el.querySelector("p, li, dd, ul, ol, div, figure")) continue;
+    const text = el.textContent.replace(/\s+/g, " ").trim();
+    if (text.length < 90 || !el.getBoundingClientRect().width) continue;
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const found = new Map();
+    for (const rect of range.getClientRects()) {
+      const key = Math.round((rect.y + rect.height / 2) / 9);
+      const near = found.get(key) ?? found.get(key - 1) ?? found.get(key + 1);
+      if (near) {
+        near.from = Math.min(near.from, rect.left);
+        near.to = Math.max(near.to, rect.right);
+      } else found.set(key, { from: rect.left, to: rect.right });
+    }
+    const widths = [...found.values()].map((line) => line.to - line.from);
+    const chars = Math.round((text.length * Math.max(...widths)) / widths.reduce((sum, width) => sum + width, 0));
+    if (chars > 78) lines.push(`${chars} ${chapterOf(el)} ${el.localName}.${cls(el)} | ${text.slice(0, 60)}`);
+  }
+  return {
+    counts: { cites: count(".kcite"), sentences: count("span.s"), credits: count(".credit, .op-credit, .photo-credit"), figures: count("figure"), pictures: count("img"), svgs: count("svg"), buttons: count("button"), links: count("a[href]"), tables: count("table") },
+    heads: words("h1, h2, h3, h4"),
+    figures,
+    blocks,
+    lines
+  };
+}
+
+async function visit(browser, name, width, state) {
+  const context = await browser.newContext({ viewport: { width, height: HEIGHTS[width] }, reducedMotion: state.moving ? "no-preference" : "reduce", colorScheme: state.scheme, isMobile: width < 640, hasTouch: width < 640 });
+  const page = await context.newPage();
+  page.on("pageerror", (error) => console.log("page error", name, width, String(error).slice(0, 200)));
+  await page.addInitScript((entries) => { for (const [key, value] of Object.entries(entries)) localStorage.setItem(key, value); }, state.set);
+  await page.goto(`${TRIAL}${MODE.pages[name]}`, { waitUntil: "load", timeout: 90000 });
+  await settle(page);
+  const folder = join(OUT, `${name}-${width}${state.name ? `-${state.name}` : ""}`);
+  mkdirSync(folder, { recursive: true });
+  const total = await page.evaluate(() => document.documentElement.scrollHeight);
+  const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  console.log(name, width, state.name || "light", "height", total, "sideways", over);
+  writeFileSync(join(folder, "measured.json"), JSON.stringify(await page.evaluate(measured), null, 1));
+  if (MODE.text) writeFileSync(join(folder, "text.txt"), await page.evaluate(() => document.querySelector("main").innerText));
+  for (const id of MODE.shots ?? []) {
+    const target = page.locator(id).first();
+    if (await target.count()) await target.screenshot({ path: join(folder, `${id.replace(/[^a-z0-9]+/gi, "_")}.jpg`), type: "jpeg", quality: 88 }).catch((error) => console.log("no shot", id, String(error).slice(0, 120)));
+  }
+  if (MODE.slices !== 0) {
+    const slice = Math.round(width * (width < 640 ? 4 : 1.5));
+    for (let top = 0, at = 0; top < total && at < (MODE.slices ?? 99); top += slice, at += 1) {
+      const clip = { x: 0, y: top, width, height: Math.min(slice, total - top) };
+      writeFileSync(join(folder, `${String(at).padStart(2, "0")}.jpg`), await page.screenshot({ fullPage: true, animations: "disabled", clip, type: "jpeg", quality: 70 }));
+    }
+  }
+  await context.close();
+}
+
+const browser = await chromium.launch();
+const visits = Object.keys(MODE.pages).flatMap((name) => MODE.widths.flatMap((width) => STATES.map((state) => [name, width, state])));
+await Promise.all(
+  Array.from({ length: 3 }, async () => {
+    for (let next = visits.shift(); next; next = visits.shift()) await visit(browser, ...next).catch((error) => console.log("FAILED", next[0], next[1], String(error).slice(0, 300)));
+  })
+);
+await browser.close();

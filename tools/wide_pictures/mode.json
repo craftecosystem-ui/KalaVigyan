@@ -1,0 +1,21 @@
+{
+ "pages": {
+  "ajrakh": "/crafts/Kutch-Ajrakh/monograph",
+  "agates": "/crafts/Agates-Of-Cambay",
+  "agra": "/crafts/Agra-Marble-Inlay",
+  "bamboo": "/crafts/Bamboo-Root-Carving",
+  "bidriware": "/crafts/Bidriware",
+  "blue": "/crafts/Blue-Pottery-Of-Jaipur",
+  "konark": "/crafts/Konark-Stone-Carving",
+  "mahabalipuram": "/crafts/Mahabalipuram-Stone-Sculpture",
+  "nizamabad": "/crafts/Nizamabad-Black-Pottery",
+  "sanganeri": "/crafts/Sanganeri-Hand-Block-Printing",
+  "udayagiri": "/crafts/Udayagiri-Wooden-Cutlery"
+ },
+ "widths": [
+  1440,
+  1920,
+  2560
+ ],
+ "text": true
+}
