@@ -18,6 +18,10 @@
     {
       "slug": "Khurja-Pottery",
       "name": "Khurja Pottery"
+    },
+    {
+      "slug": "Krishnanagar-Terracotta",
+      "name": "Krishnanagar Terracotta"
     }
   ],
   "facts": {
@@ -31404,6 +31408,254 @@
           "locator": "para 9"
         }
       ]
+    },
+    "949cee34-74cb-5ea2-ba59-bb79db4e1f9d": {
+      "text": "Ghurni, a neighbourhood of Krishnanagar in Nadia district of West Bengal, is the centre for the production of clay dolls often called Krishnanagar clay dolls.",
+      "field": "OVERVIEW",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Ghurni is a very important center for the production of clay dolls.",
+          "locator": "V. Study Area, p. 51"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Ghurni is one of the major tourist attractions in the neighborhood of Krishnanagar and is widely known for the production of clay idols, toys, dolls and sculptures.",
+          "locator": "VII. Conclusion, p. 55"
+        },
+        {
+          "sourceId": "8eeb3aaf-de37-5acd-a358-bd386c236178",
+          "quote": "Ghurni is a neighbourhood of Krishnanagar in Nadia district in the Indian state of West Bengal. It is the centre for the production of clay dolls, often referred to as Krishnanagar clay dolls.",
+          "locator": "lead"
+        },
+        {
+          "sourceId": "68ab03b5-f372-5db5-b578-eccd8d8b7cf9",
+          "quote": "Ghurni is situated in the neighborhood of Krishnanagar in the Nadia district of West Bengal.",
+          "locator": "Artisan Community in Ghurni, Krishnanagar- Profile"
+        }
+      ]
+    },
+    "c63cabd4-c94e-5237-a74c-fa2164be85cc": {
+      "text": "Studies call Ghurni famous for its clay dolls and terracotta, or for terracotta clay doll making, and one says the making of terracotta or clay dolls flourished there.",
+      "field": "OVERVIEW",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "5edb5b5c-c33a-5d28-8a45-ecbf4062c66a",
+          "quote": "Ghurni is a neighbourhood of Krishnanagar and it is situated on ward no2 in Krishnanagar. It is famous for production of clay dolls and terracotta.",
+          "locator": "3. Study Area, p. 786"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Terracotta or clay dolls is basically the work of earthen matter and the making of this item have flourished in Ghurni Region in Krishnagar city of West Bengal",
+          "locator": "I. Introduction, p. 49"
+        },
+        {
+          "sourceId": "68ab03b5-f372-5db5-b578-eccd8d8b7cf9",
+          "quote": "Ghurni is a famous place known for its clay dolls and terracotta.",
+          "locator": "Artisan Community in Ghurni, Krishnanagar- Profile"
+        },
+        {
+          "sourceId": "68ab03b5-f372-5db5-b578-eccd8d8b7cf9",
+          "quote": "The Ghurni region is quite famous for terracotta clay doll making",
+          "locator": "Introduction, p. 176"
+        }
+      ]
+    },
+    "ffc9b339-0897-5d51-a7ca-3262cb807d98": {
+      "text": "A study of Ghurni sets out clay doll making in steps: preparing the clay, then making the body of the doll, then decorating it.",
+      "field": "PROCESS",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "b) Making the Body of the Doll: The body of the clay doll is made by hand",
+          "locator": "VI. Data analysis, 3) Stages of Clay Doll Making, p. 52"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "c) Decoration of the Doll: After the body of the doll is prepared, it is painted with colors and decorated with clothes and ornaments.",
+          "locator": "VI. Data analysis, 3) Stages of Clay Doll Making, p. 52"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Stages of Clay Doll Making: Following are the steps used in the clay doll making processa) Preparation of Clay for Doll Making",
+          "locator": "VI. Data analysis, 3) Stages of Clay Doll Making, p. 52"
+        }
+      ]
+    },
+    "571a1dac-8684-5a30-b3d9-1dc9e321f8d0": {
+      "text": "Krishnanagar clay dolls are mainly made of soil or deltaic mud, collected from the river bed or bought from sellers.",
+      "field": "MATERIALS",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Krishnanagar clay dolls are mainly made of the soil or the deltaic mud. After collecting the soil from river bed or from sellers",
+          "locator": "VI. Data analysis, 3a), p. 52"
+        }
+      ]
+    },
+    "da363969-cd51-54c6-a5d2-9f48059b9d79": {
+      "text": "Ghurni lies in the southeastern part of Krishnanagar City and is one of the wards of Krishnanagar Municipality, numbered 2.",
+      "field": "GEOGRAPHY",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "8eeb3aaf-de37-5acd-a358-bd386c236178",
+          "quote": "Ghurni is one of the wards of Krishnanagar municipality",
+          "locator": "Decline"
+        },
+        {
+          "sourceId": "2f4bcdce-9950-54f8-8c9d-202e207d1b66",
+          "quote": "Ghurni is located in the southeastern part of Krishnanagar City.",
+          "locator": "Study Area, p. 58"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Ghurni is situated on word number 2 in Krishnanagar Municipality.",
+          "locator": "V. Study Area, p. 51"
+        }
+      ]
+    },
+    "6c0fbc50-e2d4-5048-8b25-91370fc6b61d": {
+      "text": "Krishnanagar, the district headquarters of Nadia, lies on the right bank of the Jalangi River.",
+      "field": "GEOGRAPHY",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "2f4bcdce-9950-54f8-8c9d-202e207d1b66",
+          "quote": "Krishnanagar city is located on the right bank of the Jalangi River",
+          "locator": "Study Area, p. 58"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Krishnanagar is the district headquarters situated on the bank of Jalangi river in Nadia District.",
+          "locator": "V. Study Area, p. 51"
+        }
+      ]
+    },
+    "2a49b807-c84c-5975-a28b-02dba3bc1233": {
+      "text": "One study says most areas around Ghurni have alluvial, fertile soil, and calls the place a very good source for producing clay dolls and clay idols.",
+      "field": "GEOLOGY",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "68ab03b5-f372-5db5-b578-eccd8d8b7cf9",
+          "quote": "Alluvial soil is composed in most areas because this is an agricultural distribution center with fertile soil. The place is a very good source for producing clay dolls and clay idols.",
+          "locator": "Artisan Community in Ghurni, Krishnanagar- Profile"
+        }
+      ]
+    },
+    "4dc227c6-795f-55db-b775-03f298af3260": {
+      "text": "A geography study of Ghurni says hot weather in summer and dry weather in the winter months help the clay doll industry develop there.",
+      "field": "CLIMATE",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "Hot weather during summer and dry weather conditions during winter months help to develop this industry in this place.",
+          "locator": "V. Study Area, p. 51"
+        }
+      ]
+    },
+    "bbd832d7-8a61-56b8-b588-dd62bc33457e": {
+      "text": "One study reports that the quality of river soil is being reduced by human interference, and that its silt has inferior properties for crafting idols.",
+      "field": "ECOLOGY",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "68ab03b5-f372-5db5-b578-eccd8d8b7cf9",
+          "quote": "The quality of river soil is being reduced due to human interference. The properties of silt are inferior when crafting idols, which leads to the quality of the products.",
+          "locator": "Industry and Its Contemporary Problems"
+        }
+      ]
+    },
+    "3e3b2324-f1e6-5f5f-b52a-1352278f61f8": {
+      "text": "Figure modellers were originally brought to Krishnanagar to make stylised idols for religious worship.",
+      "field": "HISTORY",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "8c299eac-537d-5a3d-8ec6-37327c3e11ab",
+          "quote": "Originally, potters were brought to Krishnanagar to create religious idols",
+          "locator": "paragraph 3"
+        },
+        {
+          "sourceId": "221d5bc3-c661-565c-a64d-c74a3fc84348",
+          "quote": "Figure modellers were originally brought to Krishnanagar by the higher castes to make stylised idols for religious worship",
+          "locator": "paragraph 1"
+        }
+      ]
+    },
+    "faa41215-089f-529f-916e-aef2d5e0d0ca": {
+      "text": "In Krishnanagar, the introduction of Barawari Puja, or community worship, encouraged a new and more naturalistic style of figure modelling.",
+      "field": "HISTORY",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "221d5bc3-c661-565c-a64d-c74a3fc84348",
+          "quote": "Figure modellers were originally brought to Krishnanagar by the higher castes to make stylised idols for religious worship (Ghose, 1981, p.44). The introduction of Barawari Puja (community worship) encouraged a new, more naturalistic style of figure modelling.",
+          "locator": "paragraph 1"
+        }
+      ]
+    },
+    "1591eca9-de2b-55b5-ab6c-d9eb4f226a08": {
+      "text": "GI application 795, for the geographical indication Clay Doll of Krishnanagar, was filed on 15 November 2021.",
+      "field": "ECONOMICS",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "ae605a2a-ef8a-5e82-be7f-56f26976364b",
+          "quote": "| Geographical Indications | Clay Doll of Krishnanagar |",
+          "locator": "Application Details table"
+        },
+        {
+          "sourceId": "ae605a2a-ef8a-5e82-be7f-56f26976364b",
+          "quote": "| Application Number | 795 |",
+          "locator": "Application Details table"
+        },
+        {
+          "sourceId": "ae605a2a-ef8a-5e82-be7f-56f26976364b",
+          "quote": "| Date of Filing | 15-11-2021 |",
+          "locator": "Application Details table"
+        },
+        {
+          "sourceId": "568e9593-8268-5119-ad9c-7a5df929384c",
+          "quote": "The cooperative submitted the application for GI registration in 2021",
+          "locator": "paragraph 20"
+        }
+      ]
+    },
+    "85b82b54-4536-5fef-a2a5-bf07228facd7": {
+      "text": "The applicant for the Clay Doll of Krishnanagar geographical indication is the Ghurni Clay Doll & Terracotta Artisans Cluster Co Operative Industrial Society Limited.",
+      "field": "ECONOMICS",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "ae605a2a-ef8a-5e82-be7f-56f26976364b",
+          "quote": "| Applicant Name | Ghurni Clay Doll & Terracotta Artisans Cluster Co Operative Industrial Society Limited",
+          "locator": "Application Details table"
+        }
+      ]
+    },
+    "9e1af466-3b3a-5217-b216-6baa00c09c00": {
+      "text": "Ghurni's artisans make statues of gods such as Durga, Kali, Radha Krishna and Shiba, and replicas of great persons such as Tagore, Vivekananda, Netaji and Gandhiji.",
+      "field": "DESIGN",
+      "page": "Krishnanagar-Terracotta",
+      "citations": [
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "about 26 percent of dolls are made of God statues like Durga, Kali , Radha Krishna, Shiba etc.",
+          "locator": "VI. Data analysis, 6), p. 54"
+        },
+        {
+          "sourceId": "4419aae3-df56-5276-a31f-1f7b085f8d64",
+          "quote": "About 7 percent of total dolls are the replica of great persons like Rabindranath Tagore, Swami Vivekananda, Netaji, Gandhiji etc.",
+          "locator": "VI. Data analysis, 6), p. 54"
+        }
+      ]
     }
   },
   "sources": {
@@ -36120,6 +36372,61 @@
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
+    },
+    "2f4bcdce-9950-54f8-8c9d-202e207d1b66": {
+      "title": "Creativity by Divine Hands, Yet Struggles for Existence: An Ethnographic Account of the Heritage Craft and Livelihood Resilience among the Statue Makers of Ghurni, Nadia District, West Bengal, India",
+      "authors": [
+        "Abhinandan Das",
+        "Lakshminarayan Satpati"
+      ],
+      "publisher": "Indian Journal of Landscape Systems and Ecological Studies",
+      "year": 2025,
+      "url": "https://www.ilee.org.in/ArchivePdf/Chapter11_5.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Krishnanagar-Terracotta"
+    },
+    "8c299eac-537d-5a3d-8ec6-37327c3e11ab": {
+      "title": "Bengali Clay Modelling",
+      "authors": [],
+      "publisher": "Museums Victoria Collections",
+      "year": null,
+      "url": "https://collections.museumsvictoria.com.au/articles/2795",
+      "kind": "OTHER",
+      "reliability": "A",
+      "page": "Krishnanagar-Terracotta"
+    },
+    "221d5bc3-c661-565c-a64d-c74a3fc84348": {
+      "title": "Krishnanagar Clay Modelling",
+      "authors": [],
+      "publisher": "Museums Victoria Collections",
+      "year": null,
+      "url": "https://collections.museumsvictoria.com.au/articles/2796",
+      "kind": "OTHER",
+      "reliability": "A",
+      "page": "Krishnanagar-Terracotta"
+    },
+    "ae605a2a-ef8a-5e82-be7f-56f26976364b": {
+      "title": "GI Registry public record of Application 795 (Clay Doll of Krishnanagar)",
+      "authors": [],
+      "publisher": "Geographical Indications Registry, IP India",
+      "year": null,
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/795",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Krishnanagar-Terracotta"
+    },
+    "568e9593-8268-5119-ad9c-7a5df929384c": {
+      "title": "Krishnagar clay doll bags GI tag, gives much-needed protection to Ghurni artisans",
+      "authors": [
+        "Statesman News Service"
+      ],
+      "publisher": "The Statesman",
+      "year": 2026,
+      "url": "https://www.thestatesman.com/cities/kolkata/krishnagar-clay-doll-bags-gi-tag-gives-much-needed-protection-to-ghurni-artisans-1503612631.html",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Krishnanagar-Terracotta"
     }
   }
 }
