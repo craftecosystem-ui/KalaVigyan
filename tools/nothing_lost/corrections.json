@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-which-mountain",
+    "reason": "The land is drawn again from the district shapes, so that West Bengal reaches the frame, and one label stands by its line."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-quarry-year",
+    "reason": "Three lines end at the things they name."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-seven-hundred-grams",
+    "reason": "A carver at his stone takes the place of a headless bundle."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-two-clouds",
+    "reason": "The two benches are drawn with a whole carver, by hand and by machine."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-where-it-hurts",
+    "reason": "The seven hurts stand on a whole drawn body, each part lit on its own."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-pathuria-sahi",
+    "reason": "The lane itself is drawn, forty-five houses with the four surnames over the doors; the map stands beside it as an inset."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-forty-five-families",
+    "reason": "The same lane at evening, a lit house for each family still carving, in place of two rows of small icons."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-wheel",
+    "reason": "The photograph of the wheel stands first; the tracing and the plan stay below it."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#fig-seven-states",
+    "reason": "The wheel in seven states opens the page and is carved step by step in chapter 1; the making chapter points to it."
+  }
+]

@@ -10,7 +10,9 @@ BP.figure('fig-where-it-hurts', function (fig, kit) {
     Array.prototype.forEach.call(fig.querySelectorAll('svg [data-body]'), function (part) { part.classList.toggle('du-hot', part.getAttribute('data-body') === lit); });
     if (lit === null) { kit.say('All seven hurts shown.'); return; }
     var b = buttons.filter(function (x) { return x.getAttribute('data-k') === lit; })[0];
-    var words = b && b.parentNode.querySelector('.s');
+    var found = b && b.parentNode.querySelector('.s');
+    var words = found && found.cloneNode(true);
+    if (words) Array.prototype.forEach.call(words.querySelectorAll('sup, a'), function (mark) { mark.remove(); });
     kit.say(lit + ': ' + (words ? words.textContent : ''));
   }
   buttons.forEach(function (button, index) {

@@ -84,7 +84,7 @@
 #fig-two-clouds .du-two { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 #fig-two-clouds .du-two svg { width: 100%; height: auto; max-width: 520px; margin-inline: auto; }
 @media (min-width: 700px) { #fig-two-clouds .du-two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1200px) { #dust #fig-two-clouds .fig-dn.dn-side { columns: 1; } #dust #fig-two-clouds .fig-dn.dn-side > .fig-notes { columns: 3; column-gap: var(--space-6); } #dust #fig-two-clouds .fig-notes > div { break-inside: avoid; } }
+@media (min-width: 1200px) { #dust #fig-two-clouds .fig-dn.dn-side { columns: 1; } #dust #fig-two-clouds .fig-dn.dn-side > .fig-notes { display: block; columns: 3; column-gap: var(--space-6); } #dust #fig-two-clouds .fig-notes > div { break-inside: avoid; } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-two-clouds .du-plume path { transition: transform 900ms var(--ease-out), opacity 900ms var(--ease-out); } }
 #fig-two-clouds .du-plume[data-with="water"] path { opacity: 0.55; }
 #fig-two-clouds .du-plume[data-with="syringe"] path { opacity: 0.6; transform: translate(0, 252px) scaleY(0.4); }
