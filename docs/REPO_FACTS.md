@@ -140,7 +140,7 @@ A Python test is a `test_` function in a `test_` file; a frontend test is a `tes
 
 | What | Count |
 | --- | ---: |
-| Decision records (`docs/decisions/`) | 307 |
+| Decision records (`docs/decisions/`) | 308 |
 | Contracts (`docs/contracts/`) | 40 |
 | Workflows (`.github/workflows/`) | 32 |
 | Curated craft dossiers | 32 |
@@ -156,7 +156,7 @@ A Python test is a `test_` function in a `test_` file; a frontend test is a `tes
 | `frontend/app` | 143 | 11,689 |
 | `frontend/components` | 862 | 60,726 |
 | `frontend/lib` | 432 | 42,203 |
-| `frontend/e2e` | 400 | 45,523 |
+| `frontend/e2e` | 400 | 45,525 |
 | `etl` | 80 | 11,546 |
 | `tools` | 145 | 14,432 |
 | `infra` | 20 | 2,847 |
