@@ -68,6 +68,7 @@
   }
 
   .bx .colours .pair.pair {
+    position: relative;
     max-width: none;
     gap: 0;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -92,7 +93,12 @@
   }
 
   .bx .colours .pair .pair-arrow {
-    display: none;
+    position: absolute;
+    inset: auto calc(50% + 8px) 8px auto;
+    margin: 0;
+    padding: 0;
+    color: var(--ink-1);
+    line-height: inherit;
   }
 
   .bx .colours .pair figcaption {
