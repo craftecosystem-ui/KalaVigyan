@@ -608,10 +608,7 @@ function sourceList(held, numbers, counts, drawnCounts) {
   const groupOf = (id) => {
     const source = held.sources[id];
     if (source.page !== ownPage) return `From the ${names.get(source.page) ?? source.page} monograph, counted apart`;
-    if (source.apart) {
-      const kin = Object.values(held.facts).find((fact) => fact.page !== ownPage && fact.citations.some((citation) => citation.sourceId === id))?.page;
-      return kin ? `From the ${names.get(kin) ?? kin} monograph, counted apart` : "From the kin monographs, counted apart";
-    }
+    if (source.apart) return "From the kin monographs, counted apart";
     return kindGroup(source);
   };
   const titles = [...GROUPS, ...[...new Set(ordered.map(([id]) => groupOf(id)))].filter((title) => !GROUPS.includes(title))];
