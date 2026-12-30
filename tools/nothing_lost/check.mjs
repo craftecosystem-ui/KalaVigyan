@@ -57,6 +57,8 @@ async function opened(browser, url, width, ids) {
       this.dispatchEvent(new Event("play"));
       return Promise.resolve();
     };
+    SpeechSynthesis.prototype.speak = () => {};
+    SpeechSynthesis.prototype.cancel = () => {};
   });
   await page.goto(url, { waitUntil: "load", timeout: 90000 });
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
