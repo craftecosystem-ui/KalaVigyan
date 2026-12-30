@@ -25,11 +25,11 @@ BP.figure('fig-two-cloths', function (fig, kit) {
   }
   cards.forEach(function (card, n) {
     var look = document.createElement('button');
-    look.type = 'button'; look.className = 'tq-b'; look.textContent = 'What colour will this be?';
+    look.type = 'button'; look.setAttribute('data-drawing', 'riddle'); look.className = 'tq-b'; look.textContent = 'What colour will this be?';
     look.addEventListener('click', function () { open(n); });
     card.appendChild(look);
     var spot = document.createElement('button');
-    spot.type = 'button'; spot.className = 'tq-n'; spot.style.left = at[n][0] / 3.2 + '%'; spot.style.top = at[n][1] / 3.2 + '%';
+    spot.type = 'button'; spot.setAttribute('data-drawing', 'riddle'); spot.className = 'tq-n'; spot.style.left = at[n][0] / 3.2 + '%'; spot.style.top = at[n][1] / 3.2 + '%';
     spot.setAttribute('aria-label', 'Place ' + (n + 1) + ': what colour will it be?');
     spot.addEventListener('click', function (event) { event.stopPropagation(); open(n); });
     box.appendChild(spot);

@@ -20,6 +20,4 @@ BP.figure('fig-read-back', function (fig, kit) {
     cards.forEach(function (card) { set(card, on); });
     kit.say(on ? 'The readings are hidden. Say the order to yourself, and then look.' : 'All the readings are shown.');
   });
-  var TRY = hide.textContent;
-  hide.addEventListener('click', function () { hide.textContent = hide.getAttribute('aria-pressed') === 'true' ? 'Show all' : TRY; });
 });
