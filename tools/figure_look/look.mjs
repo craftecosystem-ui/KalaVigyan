@@ -209,10 +209,11 @@ for (const look of [{ w: 390, h: 844 }, { w: 1440, h: 900 }, { w: 2560, h: 1300 
 }
 for (const was of [true, false]) {
   const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }), page = await context.newPage();
-  let raw = 0, packed = 0;
+  let raw = 0, packed = 0; const early = [];
+  page.on("request", (one) => { if (/\/drawings\//.test(one.url())) early.push(one.url().split("/").pop()); });
   page.on("response", async (answer) => { try { const body = await answer.body(); raw += body.length; packed += /html|css|javascript|json|svg/.test(answer.headers()["content-type"] ?? "") ? gzipSync(body).length : body.length; } catch {} });
   await page.goto(URL_ + (was ? "was.html" : ""), { waitUntil: "networkidle" }); await page.waitForTimeout(2500);
-  note(`FIRST LOAD 360 ${was ? "main" : "now"}: ${raw} bytes, ${packed} with text packed`);
+  note(`FIRST LOAD 360 ${was ? "main" : "now"}: ${raw} bytes, ${packed} with text packed; drawings asked for: ${early.join(", ") || "none"}`);
   await context.close();
 }
 await writeFile(`${OUT}/report.txt`, report.join("\n"));
