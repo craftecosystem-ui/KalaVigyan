@@ -18,6 +18,10 @@
   flex: 1 1 auto;
 }
 
+svg.kv-spare.kv-spare {
+  overflow: visible;
+}
+
 .bx.bx :is(.eq-line, .eq-line .side) {
   flex-wrap: wrap;
   min-width: 0;
