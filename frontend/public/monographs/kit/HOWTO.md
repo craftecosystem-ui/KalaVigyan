@@ -47,6 +47,37 @@ drawing (`.fig-stage`) goes to the edges; the words keep to the page's margins.
 - A figure that works has `data-script` and `figures/fig-NAME.js`, a real button of 44 px, the keyboard,
   a status line, and an end state when motion is reduced. It leaves the figures beside it as they are.
 
+## The map of India on every map
+
+Every map of a page has the button "On the map of India", named steps from India to the place, `+` and `−`,
+"Back to the start", drag, two fingers, the wheel once the map has been pressed, and the keyboard (arrows, `+`,
+`-`, `0`). `kit/map.js` does all of it; `kit/india.json` holds the outline and the states once for all pages.
+Both are fetched only when a map comes near.
+
+On a map drawn as one north-up SVG, one attribute is enough. Nothing in the drawing changes:
+
+```html
+<svg viewBox="0 0 328 219" data-kv-map='{"geo":[80.27,13.08,233,37,79.07,12.23,35.5,179.1],
+  "place":{"name":"Mahabalipuram","at":[80.19,12.62],"state":"Tamil Nadu"},
+  "homeName":"The district and its stone"}' ...>
+```
+
+| Key | What it is |
+|---|---|
+| `geo` | Two points of the drawing: longitude, latitude, x, y, then the same for the second. Take two far apart in both directions, from the numbers the map was drawn with, never by eye |
+| `projection` | `"mercator"` if the drawing is; left out for equal steps of latitude |
+| `place` | `name`, `at` (longitude, latitude), `state` as in `india.json`. `"district": true` if the place is known only by its district: it gets a ring and the word district, not a dot. A list if the craft has several places |
+| `homeName` | The name of the step that is the drawing as it stands |
+| `steps` | Only if India, state, drawing is not enough: `{"name","state"}`, `{"name","box":[west,south,east,north]}`, `{"name","view":[x,y,width,height]}` in the drawing's units, and once `{"name","start":true}` |
+| `fade` | Between which sizes the drawing fades out, in widths of the start: `[1.6,3]` |
+
+- One map of a figure is enough when it has several of the same ground: choose the widest.
+- The step names the reader sees are places, not scales: "Rajasthan", "The town".
+- A figure with its own script calls `KV.chart().then(() => KVMap.attach(stage, options))` and may give a
+  `camera` (`get`, `set`) if it moves its map itself: see `bagru-hand-block-print/figures/fig-travel.js`.
+- Not for a map that is not to scale, a plan of a building, or a map of the world.
+- Look at it at each step at 390 and 1440: marks and words keep their size, no word stands on another.
+
 ## Which files
 
 | Touch | Leave |
