@@ -27,6 +27,7 @@
 #fig-two-clocks .sol { fill: var(--dye-bdr-line); stroke: var(--dye-bdr-line); stroke-width: 2; }
 #fig-two-clocks .gapb { fill: none; stroke: var(--dye-bdr-line); stroke-width: 2.2; stroke-dasharray: 5 4; }
 #fig-two-clocks .v-w { display: none; }
+@media (max-width: 1023px) { #fig-two-clocks .v-w circle[cx="774"] + text { text-anchor: end; transform: translateX(-28px); } }
 #fig-two-clocks.bare .told { visibility: hidden; }
 #fig-two-clocks.bare .tf .told { display: none; }
 #fig-two-clocks .tf { display: grid; gap: var(--space-5) var(--space-6); }
