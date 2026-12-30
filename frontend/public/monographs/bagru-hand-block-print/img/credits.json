@@ -42,6 +42,34 @@
       "via": "Field Repository",
       "retrieved": "2026-12-30",
       "changes": "cropped"
+    },
+    "bunta": {
+      "files": [
+        "bunta-500.jpg",
+        "bunta-960.jpg"
+      ],
+      "shows": "A carved wooden printing block, its raised parts yellow with paste, held over a tray of yellow paste; plastic drums behind. The page of the file says the block is used at Bagru",
+      "author": "Blockprint",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hand-carved_teak_wood_printing_block_used_in_Bagru_Rajasthan.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "made smaller"
+    },
+    "dhawadi": {
+      "files": [
+        "dhawadi-500.jpg",
+        "dhawadi-960.jpg"
+      ],
+      "shows": "Branches of Woodfordia fruticosa, thick with small red flowers",
+      "author": "Dinesh Valke",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaliko_(in_Oriya)_(5494154966).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "made smaller"
     }
   }
 }

@@ -9,7 +9,7 @@ BP.figure('fig-second-mud', function (fig, kit) {
   function draw(quiet) {
     var on = buttons.filter(function (button) { return button.getAttribute('aria-pressed') === 'true'; }).map(function (button) { return Number(button.getAttribute('data-n')); });
     var svg = '<rect width="600" height="130" style="fill:var(--dye-bgr-blue-6)"/>';
-    on.forEach(function (n) { svg += '<g transform="translate(' + ((n - 1) * 110 + 40) + ' 5)"><path d="' + LEAF + '" style="fill:var(--dye-bgr-blue-' + n + ')"/></g>'; });
+    on.forEach(function (n) { svg += '<g transform="translate(' + ((n - 1) * 100 - 10) + ' 5)"><path d="' + LEAF + '" style="fill:var(--dye-bgr-blue-' + n + ')"/></g>'; });
     out.innerHTML = svg;
     var names = on.map(function (n) { return WORD[n]; }).join(', ');
     var text = on.length ? 'Saved: the blue of dip ' + on.join(', ') + '. The ground went on to the sixth.' : 'No mud: the whole cloth goes to the deepest blue.';
