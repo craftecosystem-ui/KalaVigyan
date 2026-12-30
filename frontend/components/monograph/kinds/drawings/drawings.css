@@ -170,7 +170,7 @@
   white-space: nowrap;
 }
 
-.aj-river .aj-depth {
+.aj-river :is(.aj-depth, .aj-scale) {
   white-space: normal;
 }
 
