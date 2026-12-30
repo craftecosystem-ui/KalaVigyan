@@ -106,6 +106,8 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    may change, but every word and number in it, every line, link, picture, fact and control must still be
    there. A block put elsewhere is `{"page", "moved": "its first 20 letters or more, or #its-id", "reason"}`:
    its place may change, not what it holds. A sentence said differently is the exact text on main and now.
+   Answers that now begin covered are `{"page", "covered": "id-of-the-figure", "by": "words of the button that
+   opens them all", "reason"}`: the check presses that button first and then asks for all that main shows.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced: the
    workflow "Craft page", started by hand on your branch with the craft's slug, returns pictures at 1440
    and 360. No page scrolls sideways.
