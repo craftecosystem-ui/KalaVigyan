@@ -9,10 +9,9 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { AtlasLists } from "@/components/crafts/AtlasLists";
 import { ledSubFamilyShelves } from "@/components/crafts/shelfLead";
 import { classShelves, craftHref, familyShelf, readerCrafts, sortedFamilies, subFamilyShelves } from "@/lib/atlasCollection";
-import { cardPicture, listedPicture, USED_BY_PERMISSION, type CardPicture, type ListedPicture } from "@/lib/cardPicture";
+import { cardPicture, LISTED_PICTURES, listedPicture, USED_BY_PERMISSION, type CardPicture } from "@/lib/cardPicture";
 import { atlasAddress, CRAFT_CLASSES, classCounts, classLabel, craftClass, shownClasses, shownLine } from "@/lib/craftClasses";
 import { parseCraftCatalogue, type CatalogueCraft } from "@/lib/craftCatalogueContract";
-import listed from "@/lib/craftPictures.json";
 import { builtPageWithCard } from "@/lib/server/builtPageCard";
 import { handmadePictures, namedPicture, titlePicture } from "@/lib/server/handmadePictures";
 
@@ -21,7 +20,7 @@ import nextConfig, { handmadeMonographs, MONOGRAPHS_FOLDER } from "../next.confi
 const FRONTEND = join(__dirname, "..");
 const PUBLIC = join(FRONTEND, "public");
 const GOLDEN = join(FRONTEND, "..", "shared", "craft.catalogue.golden.json");
-const LISTED = Object.entries(listed as Record<string, ListedPicture>);
+const LISTED = Object.entries(LISTED_PICTURES);
 const OPEN_TERMS = /^(CC0( 1\.0)?|Public domain|CC BY(-SA)? \d\.\d( [a-z]{2})?|Government Open Data License - India \(GODL\))$/;
 const UNPROVEN = [
   "Ahmedabad-Sodagari-Block-Print",
@@ -205,14 +204,14 @@ test("a museum's picture used by permission says so with its object number, is n
     expect(picture.objectNumber, slug).toBeTruthy();
     expect(listedPicture(picture).credit, slug).toContain(`Photo: © Victoria and Albert Museum, London, used by permission, ${picture.objectNumber}`);
   }
-  const credit = (slug: string) => listedPicture((listed as Record<string, ListedPicture>)[slug]).credit;
+  const credit = (slug: string) => listedPicture(LISTED_PICTURES[slug]).credit;
   expect(credit("Ganjifa-Cards-Of-Mysore")).toMatch(/^Work: Raghupathi Bhat\. Photo: /);
   expect(credit("Srikalahasthi-Kalamkari")).toMatch(/^Work: Sri Jonnalagadda Gurappa Chetty\. Photo: /);
   expect(credit("Sujini-Embroidery-Work-Of-Bihar")).toMatch(/^Work: Swati Kalsi for Jiyo!, /);
 });
 
 test("a picture that is not proven to show its craft says on the card what it shows", () => {
-  const notes = listed as Record<string, ListedPicture>;
+  const notes = LISTED_PICTURES;
   for (const slug of UNPROVEN) expect(notes[slug]?.note?.length ?? 0, slug).toBeGreaterThan(20);
 });
 

@@ -393,6 +393,14 @@ main#kv-main:has(.fig-stage.bleed) {
   aspect-ratio: 4 / 3;
 }
 
+.kv-wide :is(#fig-pathuria-sahi svg[data-fit] .ps-ink, #fig-unseen-dust svg[data-fit] .lab[x="104"][y="304"]) {
+  fill: var(--dye-lamp-black);
+}
+
+:where(.kv-wide #differ.kv-ch-part:has(.df-h)) {
+  margin-top: var(--space-8);
+}
+
 @media print {
   .kv-fig.full {
     width: auto;
