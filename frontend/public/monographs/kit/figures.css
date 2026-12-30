@@ -216,6 +216,11 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media (min-width: 1536px) {
+  .fig-stage.bleed .art-lab,
+  .kv-fig.full .fig-art .art-lab {
+    font-size: max(var(--text-ui), 0.75vw);
+  }
+
   .kv-wide .spread.spread:not(:has(> :not(.wide, style))) > .wide,
   .kv-monograph .bx.bx :is(.wrap, .sec, .op-r) > figure:is(.vat, .fig, .rp, .mols, .model-frame) {
     --fig-width: min(100vw - 2 * clamp(64px, 5vw, 160px), 2240px);

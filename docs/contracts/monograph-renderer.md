@@ -459,5 +459,6 @@ when any of them changes (`kv-prefs`). The menu's display tools change the app's
 | The page tools, and a generated page's reading chapter with its linked language switch | `frontend/e2e/monograph-tools-unit.spec.ts`, `reading-tools-unit.spec.ts`, `backend/tests/research/test_component_specs_tools.py` and `test_language_links.py` |
 | The first sheet: what it keeps and leaves, its names, its route, and the boxes a page draws named in it | `frontend/e2e/kit-first-sheet-unit.spec.ts` and `kit-first-scopes-unit.spec.ts` |
 | The served page against the approved board | the Monograph parity run (`.github/workflows/monograph-parity.yml`) |
+| Every piece of main's handmade pages, and of the live Kutch Ajrakh page, still stands and works | `node tools/nothing_lost/check.mjs`, run by `.github/workflows/nothing-lost.yml` |
 
 Re-read it when a route draws another subject, a native view replaces a fragment, or a page tool is added.

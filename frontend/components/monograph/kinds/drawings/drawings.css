@@ -398,3 +398,13 @@
     display: none;
   }
 }
+
+@media (min-width: 1536px) {
+  .aj-stages :is(b, i) {
+    font-size: max(var(--text-body), 1.05vw);
+  }
+
+  .aj-stages small {
+    font-size: inherit;
+  }
+}
