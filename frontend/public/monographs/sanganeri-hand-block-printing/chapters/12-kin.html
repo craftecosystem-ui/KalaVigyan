@@ -100,9 +100,21 @@
 #fig-body .hdl { fill: var(--ink-2); stroke: var(--ink-1); stroke-width: 0.8; }
 #fig-body .hdl-max { fill: none; stroke: var(--ink-1); stroke-width: 0.8; stroke-dasharray: 2 2; }
 #fig-body .hdl-new { fill: var(--raised); stroke: var(--ink-1); stroke-width: 1.2; }
-#fig-body .bd { fill: none; stroke: var(--ink-1); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
-#fig-body .hd { fill: var(--raised); stroke: var(--ink-1); stroke-width: 2; }
-#fig-body .fist { fill: var(--ink-1); }
+#fig-body .bo-a { --pr-skin: #A8714B; --pr-shirt: #E3E0D6; --pr-line: #2A211C; --pr-cloth: #7C8794; --pr-apron: #C9BFA6; --pr-hair: #211B18; --pr-shade: #B9BEB5; }
+#fig-body .pr-sh { fill: var(--pr-shade); opacity: .5; }
+#fig-body .pr-sk { fill: var(--pr-skin); stroke: var(--pr-line); stroke-width: 1.3; stroke-linejoin: round; }
+#fig-body .pr-st { fill: var(--pr-shirt); stroke: var(--pr-line); stroke-width: 1.4; stroke-linejoin: round; }
+#fig-body .pr-sv { fill: var(--pr-shirt); stroke: var(--pr-line); stroke-width: 1.4; stroke-linejoin: round; }
+#fig-body .pr-tr { fill: var(--pr-cloth); stroke: var(--pr-line); stroke-width: 1.4; stroke-linejoin: round; }
+#fig-body .pr-ap { fill: var(--pr-apron); stroke: var(--pr-line); stroke-width: 1.2; stroke-linejoin: round; }
+#fig-body .pr-hr { fill: var(--pr-hair); }
+#fig-body .pr-fd { fill: none; stroke: var(--pr-line); stroke-width: .9; stroke-linecap: round; opacity: .45; }
+#fig-body .pr-fc { fill: none; stroke: var(--pr-line); stroke-width: 1.1; stroke-linecap: round; }
+#fig-body .pr-fg { fill: none; stroke: var(--pr-line); stroke-width: 1; stroke-linecap: round; }
+#fig-body .pr-tie { fill: none; stroke: var(--pr-line); stroke-width: 2; }
+#fig-body .bo-a .blk { fill: var(--dye-sng-wood); }
+#fig-body .bo-a .hdl { fill: var(--dye-sng-wood); }
+#fig-body .pr-cut { fill: var(--dye-sng-wood); stroke: var(--ink-1); stroke-width: 0.7; }
 #fig-body .ldr { fill: none; stroke: var(--ink-3); stroke-width: 0.8; stroke-dasharray: 2 2; }
 #fig-body .rg-bg { fill: var(--ground); stroke: var(--rule-strong); stroke-width: 4; }
 #fig-body .rg { fill: none; stroke: var(--chart-series); stroke-width: 4; }
@@ -275,17 +287,37 @@
 <p class="chart-dek"><span class="s" data-src="d24421f1">In hand block textile printing, work is mostly done standing for 30 minutes to 2 hours at a stretch, extending to 8 to 10 hours as required, with high static muscular loads on the forearm.</span></p>
 </figcaption>
 <div class="fig-body bo-grid">
-<div class="bo-a"><svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-body-a-t fig-body-a-d"><title id="fig-body-a-t">A printer standing at the table, fist on the block, with the four sore places marked</title><desc id="fig-body-a-d">A printer stands at a padded table and presses a block with the fist. Rings mark the share of 80 workers reporting disorders in each place: wrists or hands 66.3%, shoulders 61.3%, elbows 53.8%, lower back 48.8%.</desc>
+<div class="bo-a"><svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-body-a-t fig-body-a-d"><title id="fig-body-a-t">A printer standing at the table, fist on the block, with the four sore places marked</title><desc id="fig-body-a-d">A printer stands bent over a padded table: one hand steadies a carved block on the cloth, the fist of the other comes down on its handle. Rings mark the share of 80 workers reporting disorders in each place: wrists or hands 66.3%, shoulders 61.3%, elbows 53.8%, lower back 48.8%.</desc>
 <line class="flr" x1="4" y1="288" x2="324" y2="288"/>
+<g class="pr">
+<ellipse class="pr-sh" cx="140" cy="289" rx="74" ry="4"/>
+<path class="pr-tr b" d="M112 176C104 206 96 232 88 262L84 281L102 283C108 262 122 232 134 204L142 176Z"/>
+<path class="pr-sk" d="M85 279L101 281C101 285 103 287 107 288H78C78 284 82 282 85 279Z"/>
+<path class="pr-tr" d="M120 174C118 204 124 236 128 264L129 281L147 281C149 250 152 212 150 178Z"/>
+<path class="pr-fd" d="M136 184C134 210 138 240 139 276M142 182C142 200 143 214 143 226"/>
+<path class="pr-sk" d="M129 279L147 279C150 283 158 284 162 288H128Z"/>
+<path class="pr-sk far" d="M165 112C178 118 188 126 197 131C204 128 212 126 219 127C223 128 227 131 228 134L226 141C221 143 216 142 212 140C206 142 200 145 194 144C180 142 166 134 156 126Z"/>
+<path class="pr-sv far" d="M156 104C168 106 180 114 188 122L180 137C170 134 160 129 152 122Z"/>
+<path class="pr-st" d="M110 180C108 164 112 146 120 128C126 112 136 98 150 92C160 89 170 93 173 101C176 112 170 124 164 136C158 150 154 166 154 184C140 188 122 187 110 180Z"/>
+<path class="pr-fd" d="M150 184C150 164 154 150 160 138M116 178C116 160 121 144 128 130M128 182C128 172 130 162 133 154"/>
+<path class="pr-ap" d="M112 170C126 176 142 177 155 174L156 214C142 220 124 219 110 212Z"/><path class="pr-fd" d="M120 176L118 212M134 180L133 216M146 178L147 214"/><path class="pr-tie" d="M111 170C126 177 142 178 155 174"/>
+<g transform="translate(24.4 13.8) scale(0.86)"><path class="pr-sk" d="M156 94C158 88 160 82 160 76L176 80C174 87 173 92 174 98C169 103 160 101 156 94Z"/>
+<path class="pr-sk" d="M157 62C158 49 169 41 181 44C192 47 197 56 195 66L198 74L193 76C193 80 191 82 191 84C189 90 182 91 175 88C166 85 157 76 157 62Z"/>
+<path class="pr-hr" d="M155 66C151 50 161 36 178 37C190 38 198 45 197 54C190 51 184 52 179 55C177 60 175 63 172 64C171 61 167 61 166 65C166 69 168 71 170 71C168 77 163 78 160 76C157 74 156 70 155 66Z"/>
+<path class="pr-fc" d="M186 62C188 61 190 61 192 62M187 66L191 67M188 83C186 83 184 82 183 81M170 71C169 69 168 67 169 65"/>
+</g></g>
 <rect class="tbl" x="190" y="150" width="134" height="8"/>
 <line class="tbl-l" x1="198" y1="158" x2="198" y2="288"/><line class="tbl-l" x1="316" y1="158" x2="316" y2="288"/>
 <rect class="clothline" x="190" y="146" width="134" height="4"/>
-<rect class="blk" x="220" y="132" width="34" height="14"/>
-<rect class="hdl" x="233" y="122" width="8" height="10"/>
-<path class="bd" d="M134 186 L128 238 L124 286 M134 186 L146 238 L150 286 M134 186 L142 116 M142 116 L174 150 L232 124"/>
-<circle class="hd" cx="148" cy="92" r="14"/>
-<circle class="fist" cx="236" cy="121" r="7"/>
-<path class="ldr" d="M142 116 L104 104 M134 186 L104 178 M174 150 L222 206 M236 121 L262 86"/>
+<rect class="blk" x="220" y="132" width="34" height="14"/><path class="pr-cut" d="M223 146v-3h5v3M231 146v-3h5v3M239 146v-3h5v3M247 146v-3h4v3"/>
+<rect class="hdl" x="233" y="120" width="8" height="12"/>
+<g class="pr"><path class="pr-sk" d="M162 122C172 130 182 134 190 133C202 127 214 118 224 111L234 119C222 130 206 144 192 149C178 150 162 143 150 133Z"/>
+<path class="pr-sv" d="M136 104C142 95 154 95 161 103C169 112 177 121 184 127L172 146C160 142 147 134 140 124C135 117 133 110 136 104Z"/><path class="pr-fd" d="M172 146C176 140 180 133 184 127M150 112C156 120 162 126 168 131"/>
+<path class="pr-sk" d="M222 110C225 105 232 102 238 103C244 104 247 108 246 113C246 118 243 122 237 123C231 125 225 122 223 118Z"/>
+<path class="pr-fg" d="M232 108C236 107 241 108 246 111M231 113C236 112 241 113 245 115M231 118C235 117 239 118 243 119M229 106C227 110 227 115 230 120"/>
+<path class="pr-fg" d="M218 131C221 131 224 133 226 135M216 136C219 135 222 137 224 139"/>
+</g>
+<path class="ldr" d="M142 104L104 104M118 152L104 173M190 134L224 204M240 106L264 86"/>
 <circle class="rg-bg" cx="92" cy="104" r="12"/><path class="rg" d="M92 92 A12 12 0 1 1 84.2 113.1"/><circle class="rg-bg" cx="92" cy="178" r="12"/><path class="rg" d="M92 166 A12 12 0 0 1 92.9 190"/><circle class="rg-bg" cx="232" cy="214" r="12"/><path class="rg" d="M232 202 A12 12 0 1 1 229.2 225.7"/><circle class="rg-bg" cx="274" cy="78" r="12"/><path class="rg em" d="M274 66 A12 12 0 1 1 263.7 84.2"/>
 <text class="lab strong" x="76" y="100" text-anchor="end">shoulders</text><text class="lab" x="76" y="114" text-anchor="end">61.3%</text>
 <text class="lab strong" x="76" y="174" text-anchor="end">lower back</text><text class="lab" x="76" y="188" text-anchor="end">48.8%</text>
@@ -312,7 +344,7 @@
 </svg><p class="bo-s"><span class="s" data-src="ceb69143">In the same ergonomic study, a skilled worker printed 27 metres of fabric a day with the traditional hand block against 35 metres with modified working conditions, and worked 41 minutes without rest against 57.</span></p></div>
 </div>
 <div class="fig-foot">
-<p class="fig-cap">The study’s printers are hand block printers of no town it names, so it stands here, with the craft’s kin, and not with Sanganer’s own people. The body is drawn standing at the table, as the study describes the work.</p>
+<p class="fig-cap">The study’s printers are hand block printers of no town it names, so it stands here, with the craft’s kin, and not with Sanganer’s own people. The body is drawn standing at the table, as the study describes the work; the lean and the two hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.</p>
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
 <details class="fig-table"><summary>All 10 values</summary><div class="fig-scroll" role="region" aria-label="The study’s values, as a table" tabindex="0"><table><caption>One ergonomic study of hand block printing</caption><thead><tr><th scope="col">Measure</th><th scope="col">Existing block</th><th scope="col">Rounded handle or modified conditions</th></tr></thead><tbody>
