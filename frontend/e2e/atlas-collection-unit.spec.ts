@@ -160,7 +160,11 @@ test("a shelf with no photographed craft leads with its first plate, so the lead
   expect(embroidery.plates).toEqual([]);
   const html = renderToStaticMarkup(createElement(CollectionShelf, { shelf: filled, all: { expand: filled.more } }));
   expect(html.match(/data-lead="true"/g)).toHaveLength(1);
-  expect(html.match(/data-testid="collection-plate"/g)).toHaveLength(5);
+  const cards = html.match(/<[^>]*data-testid="collection-plate"[^>]*>/g) ?? [];
+  expect(cards.filter((card) => !card.includes("kv-shelf-wide"))).toHaveLength(5);
+  expect(cards.filter((card) => card.includes("kv-shelf-wide-7"))).toHaveLength(1);
+  expect(cards).toHaveLength(6);
+  expect(html).toContain('data-all-at="7"');
 });
 
 test("a hub's shelf of seven monographs fills its rows from the start, as an atlas shelf does", () => {

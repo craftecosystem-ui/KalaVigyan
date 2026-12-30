@@ -1,0 +1,215 @@
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createServer } from "node:http";
+import { createRequire } from "node:module";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { parseArgs } from "node:util";
+
+import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
+import { comparePages, compareSeen, compareUses } from "./compare.mjs";
+import { correctedIn, correctionsFor, sortedCorrections } from "./corrections.mjs";
+import { namesOf } from "./names.mjs";
+import { installEyes, servedItems } from "./page.mjs";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
+const FRONTEND = join(ROOT, "frontend");
+const { chromium } = createRequire(join(FRONTEND, "package.json"))("@playwright/test");
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { against: { type: "string", default: "origin/main" }, old: { type: "string" }, new: { type: "string" }, out: { type: "string", default: join(tmpdir(), "nothing-lost") }, all: { type: "boolean", default: false } } });
+const local = !values.new;
+const WIDTHS = [360, 1440, 1920];
+const PER_LIST = values.all ? Infinity : 25;
+const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`;
+const CORRECTIONS = JSON.parse(readFileSync(join(ROOT, "tools", "nothing_lost", "corrections.json"), "utf8"));
+const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
+
+function mainFolder() {
+  const folder = mkdtempSync(join(tmpdir(), "nothing-lost-main-"));
+  const packed = join(folder, "main.tar");
+  execFileSync("git", ["archive", "--format=tar", "-o", packed, values.against, "frontend/public/monographs"], { cwd: ROOT });
+  execFileSync("tar", ["-xf", "main.tar"], { cwd: folder });
+  return join(folder, "frontend", "public");
+}
+
+function serve(folder, page) {
+  const server = createServer((request, response) => {
+    const { pathname } = new URL(request.url, "http://x");
+    const asked = /^\/page\/([\w-]+)$/.exec(pathname);
+    if (asked) {
+      response.setHeader("content-type", "text/html; charset=utf-8");
+      response.end(page(asked[1], readFileSync(join(folder, "monographs", asked[1], "index.html"), "utf8")));
+      return;
+    }
+    const file = [folder, join(FRONTEND, "public")].map((base) => join(base, decodeURIComponent(pathname))).find((path) => /\.\w+$/.test(path) && existsSync(path));
+    response.statusCode = file ? 200 : 404;
+    if (file) response.setHeader("content-type", TYPES[file.split(".").pop()] ?? "application/octet-stream");
+    response.end(file && readFileSync(file));
+  });
+  return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
+}
+
+async function opened(browser, url, width, { known, corrections = [], side = "was", still = false } = {}) {
+  const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
+  const page = await context.newPage();
+  const errors = [];
+  if (still) await page.route(/\/kit\/monograph[\w.-]*\.js/, (route) => route.abort());
+  page.on("pageerror", (error) => errors.push(String(error).slice(0, 200)));
+  await page.clock.install();
+  await page.addInitScript(() => {
+    Math.random = () => 0.42;
+    HTMLMediaElement.prototype.play = function play() {
+      this.dispatchEvent(new Event("play"));
+      return Promise.resolve();
+    };
+    SpeechSynthesis.prototype.speak = () => {};
+    SpeechSynthesis.prototype.cancel = () => {};
+  });
+  await page.goto(url, { waitUntil: "load", timeout: 90000 });
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  const height = await page.evaluate(() => document.documentElement.scrollHeight);
+  for (let y = 0; y < height; y += 700) {
+    await page.evaluate((to) => scrollTo(0, to), y);
+    await page.waitForTimeout(40);
+  }
+  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  if (!still) await drawnOut(page);
+  await page.clock.fastForward(6000);
+  await page.evaluate(NAMES);
+  await page.evaluate(installEyes, { known, corrections, side });
+  return { context, page, errors };
+}
+
+async function drawnOut(page) {
+  for (let quiet = 0, tries = 0, before = -1; quiet < 5 && tries < 300; tries += 1) {
+    await page.waitForTimeout(100);
+    await page.clock.runFor(60);
+    const { waits, parts } = await page.evaluate((native) => ({ waits: (native && window.KV === undefined) || Boolean(document.querySelector("main [aria-busy=true], main .kv-sk")), parts: document.querySelectorAll("main *").length }), !local);
+    quiet = !waits && parts === before ? quiet + 1 : 0;
+    before = parts;
+  }
+}
+
+async function settled(page) {
+  for (let tries = 0; tries < 100 && (await page.locator("main [aria-busy=true]").count()); tries += 1) {
+    await page.waitForTimeout(100);
+    await page.clock.runFor(60);
+  }
+}
+
+async function used(page) {
+  const results = [];
+  const count = await page.evaluate(() => window.kvEyes.count());
+  for (let at = 0; at < count; at += 1) {
+    await page.evaluate((index) => window.kvEyes.near(index), at);
+    await page.waitForTimeout(60);
+    await page.clock.runFor(60);
+    const one = await page.evaluate((index) => window.kvEyes.use(index), at);
+    if (!one.skipped) {
+      await page.clock.fastForward(5000);
+      await page.clock.runFor(60);
+      await settled(page);
+      Object.assign(one, await page.evaluate((index) => window.kvEyes.after(index), at));
+      await page.keyboard.press("Escape");
+    }
+    results.push(one);
+  }
+  return results;
+}
+
+function told(title, list) {
+  if (!list.length) return;
+  console.log(`  ${title}: ${list.length}`);
+  for (const item of list.slice(0, PER_LIST)) console.log(`    - ${String(item).slice(0, 220)}`);
+  if (list.length > PER_LIST) console.log(`    … ${list.length - PER_LIST} more in the report`);
+}
+
+async function stored(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url} answered ${response.status}`);
+  return response.text();
+}
+
+async function drawn(browser, url) {
+  const { context, page } = await opened(browser, url, 1440, { still: true });
+  const html = await page.content();
+  await context.close();
+  return html;
+}
+
+async function lookedAt(browser, [before, now], width, corrections) {
+  const old = await opened(browser, before, width, { corrections, side: "was" });
+  const known = await old.page.evaluate(() => window.kvEyes.known());
+  const fresh = await opened(browser, now, width, { known, corrections, side: "now" });
+  const found = { seen: compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen())), uses: [] };
+  if (width === 1440) {
+    const [usedOld, usedNew] = await Promise.all([used(old.page), used(fresh.page)]);
+    found.uses = compareUses(usedOld, usedNew);
+    found.controls = { before: usedOld.length, used: usedOld.filter((one) => !one.skipped).length, now: usedNew.length };
+  }
+  found.errors = fresh.errors.filter((error) => !old.errors.includes(error));
+  await old.context.close();
+  await fresh.context.close();
+  return found;
+}
+
+async function checked(browser, blank, name, before, now) {
+  const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
+  const listed = correctionsFor(CORRECTIONS, name);
+  const read = async (corrections) => [await blank.evaluate(servedItems, { html: oldHtml, corrections, side: "was" }), await blank.evaluate(servedItems, { html: newHtml, corrections, side: "now" })];
+  const [mainText, pageText] = await read(listed);
+  const { made: corrections, idle, faults: uncorrected } = listed.length ? sortedCorrections(listed, mainText.corrected, pageText.corrected) : { made: [], idle: [], faults: [] };
+  const [was, is] = corrections.length === listed.length ? [mainText, pageText] : await read(corrections);
+  const { items, figures, fallen } = comparePages(was, is);
+  const report = { name, corrections, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
+  for (const width of WIDTHS) {
+    let found = await lookedAt(browser, [before, now], width, corrections);
+    if (found.seen.hidden.length + found.uses.length + found.errors.length) {
+      const again = await lookedAt(browser, [before, now], width, corrections);
+      report.readTwice = [...(report.readTwice ?? []), { width, first: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
+      found = again;
+    }
+    report.hidden[width] = found.seen;
+    if (found.controls) [report.uses, report.controls] = [found.uses, found.controls];
+    report.errors.push(...found.errors);
+  }
+  const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + uncorrected.length + fallen.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
+  console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
+  for (const { width, first } of report.readTwice ?? []) console.log(`  read twice at ${width}: the first reading differed in ${first.hidden.length} things seen, ${first.uses.length} controls and ${first.errors.length} errors, kept in the report`);
+  told("corrected on purpose", corrections.map((one) => `${one.figure}: "${one.was}" is now "${one.now}": ${one.reason}`));
+  told("corrections that excuse nothing here", idle);
+  told("corrections that are not there", uncorrected);
+  told("missing", items.missing);
+  told("out of their order", items.moved);
+  told("tallies fallen", fallen);
+  told("figures missing", figures.missing.map((figure) => `${figure.id} ${figure.name}`));
+  told("figures changed", figures.changed.map((figure) => `${figure.id} ${figure.name}`));
+  for (const [width, seen] of Object.entries(report.hidden)) told(`seen on main, not now, at ${width}`, seen.hidden);
+  told("controls", report.uses);
+  told("new page errors", report.errors);
+  return { report, lost };
+}
+
+const names = positionals.length ? positionals : readdirSync(join(FRONTEND, "public", "monographs")).filter((name) => name !== "kutch-ajrakh" && existsSync(join(FRONTEND, "public", "monographs", name, "index.html")));
+const servers = [];
+let bases;
+if (local) {
+  const folder = mainFolder();
+  servers.push(await serve(folder, (_, html) => html), await serve(join(FRONTEND, "public"), (name, html) => builtPageWide(name, html, wideStyles(name, FRONTEND))));
+  bases = names.filter((name) => existsSync(join(folder, "monographs", name, "index.html"))).map((name) => [name, ...servers.map(({ base }) => `${base}/page/${name}`)]);
+} else bases = names.map((path) => [path, new URL(path, values.old).href, new URL(path, values.new).href]);
+
+const browser = await chromium.launch();
+const blank = await browser.newPage();
+await blank.evaluate(NAMES);
+mkdirSync(values.out, { recursive: true });
+let failed = 0;
+for (const [name, before, now] of bases) {
+  const { report, lost } = await checked(browser, blank, name, before, now);
+  writeFileSync(join(values.out, `${name.replace(/\W+/g, "-").replace(/^-/, "")}.json`), JSON.stringify(report, null, 1));
+  failed += lost ? 1 : 0;
+}
+await browser.close();
+for (const { server } of servers) server.close();
+console.log(failed ? `${failed} of ${bases.length} pages lost something that is on ${local ? values.against : values.old}` : `Nothing lost on ${bases.length} pages`);
+process.exit(failed ? 1 : 0);

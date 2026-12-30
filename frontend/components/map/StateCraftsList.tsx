@@ -1,5 +1,5 @@
 import { SiteLink } from "@/components/ui/SiteLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 import { ALL_INDIA, type StateCraftList, type StateCrafts } from "@/lib/atlasIndex";
 import { isMonograph } from "@/lib/craftOrder";
 import { stateAnchor, stateListDek } from "@/lib/mapStates";

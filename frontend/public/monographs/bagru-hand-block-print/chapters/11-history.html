@@ -1,0 +1,223 @@
+<section class="kv-ch" id="history" data-label="How old?" data-rail="History" aria-labelledby="history-h">
+<style>
+#history #fig-ages-told .plate .cap { margin-top: 0; font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#history #fig-ages-told .plate .credit { margin-top: 8px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-ages-told .at-w { margin-bottom: var(--space-6); }
+#history h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#history .fig-body p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-ages-told .at { display: grid; gap: var(--space-4); }
+#fig-ages-told .at li { display: grid; gap: 4px; }
+#fig-ages-told .sure { padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-ages-told .at-g { fill: none; stroke: var(--rule-strong); stroke-width: 1.4; }
+#fig-ages-told .at-b { fill: none; stroke-width: 7; }
+#fig-ages-told .at-b.maker { stroke: var(--madder); }
+#fig-ages-told .at-b.scholar { stroke: var(--indigo); }
+#fig-ages-told .at-b.press { stroke: var(--ink-3); }
+#fig-ages-told .at-f.maker { fill: var(--madder); }
+#fig-ages-told .at-f.scholar { fill: var(--indigo); }
+#fig-ages-told .at-f.press { fill: var(--ink-3); }
+#fig-ages-told .at-t { fill: var(--raised); stroke: var(--ink-1); stroke-width: 2.4; }
+#fig-ages-told .at-c { fill: var(--ink-1); }
+#fig-ages-told .at-k { display: flex; flex-wrap: wrap; gap: 8px var(--space-5); margin-top: var(--space-5); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-ages-told .at-k li { display: flex; align-items: center; gap: 8px; }
+#fig-ages-told .at-k i { width: 22px; height: 7px; }
+#fig-ages-told .at-k .maker { background: var(--madder); }
+#fig-ages-told .at-k .scholar { background: var(--indigo); }
+#fig-ages-told .at-k .press { background: var(--ink-3); }
+#fig-ages-told .at-k .at-dot { width: 12px; height: 12px; border-radius: 50%; border: 2.4px solid var(--ink-1); }
+#fig-dabu-roads .dw, #fig-dye-change .dc, #fig-market-turns .mt { display: grid; gap: var(--space-6); }
+#fig-dabu-roads .dr-on { fill: var(--madder); stroke: var(--raised); stroke-width: 2; }
+#fig-dabu-roads .dr-n { fill: var(--ink-3); }
+#fig-dabu-roads .dr-p { fill: var(--dye-bgr-blue-2); stroke: var(--ink-1); stroke-width: 2; }
+#fig-dabu-roads .dr-r { fill: none; stroke: var(--ink-1); stroke-width: 2.4; }
+#fig-dabu-roads .dw-g { display: grid; gap: var(--space-6); margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-strong); }
+#fig-dabu-roads .dw-g > div { display: grid; gap: var(--space-5); align-content: center; }
+#fig-dabu-roads .dw-g h4 { margin-block: 0 4px; padding-top: 0; border-top: 0; }
+#fig-dabu-roads .dw-g h4 + p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#history #fig-dabu-roads .plate .cap { font: italic 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#history #fig-dabu-roads .plate .credit { font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-dabu-roads .is-dot { stroke-dasharray: 3 6; }
+#fig-dabu-roads h4 { margin-block: var(--space-3) 4px; padding-top: 8px; border-top: 1px solid var(--ink-1); }
+#fig-dye-change ol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-block: var(--space-3); }
+#fig-dye-change ol li { padding: 7px 12px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raised); font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-dye-change ol .x { display: grid; gap: 3px; border-radius: 12px; text-align: center; border: 2px solid var(--dye-bgr-rim); color: var(--dye-bgr-rim); }
+#fig-dye-change .red { background: var(--dye-bgr-red); }
+#fig-dye-change .blue { background: var(--dye-bgr-blue-5); }
+#fig-dye-change .x span + span { padding-top: 3px; border-top: 1px solid currentColor; }
+#fig-dye-change .x span[hidden] { display: none; }
+#fig-dye-change .x span[hidden] + span { padding-top: 0; border-top: 0; }
+#fig-dye-change .fig-key[hidden] { display: none; }
+#fig-dye-change .dc-n { display: grid; gap: var(--space-4); margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-market-turns .mt-d { margin-bottom: var(--space-4); overflow: hidden; }
+#fig-market-turns .mt-c { stroke: var(--dye-bgr-black); stroke-width: 1.2; }
+#fig-market-turns .mt-y { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+@media (min-width: 640px) {
+#fig-dabu-roads .dw { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-dabu-roads .dw-g { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
+#fig-market-turns .mt { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#fig-dye-change .dc-n { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+}
+@media (min-width: 1024px) {
+#fig-ages-told .at li, #fig-ages-told .at-x { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: var(--space-6); align-items: center; }
+#fig-ages-told .at-x svg { grid-column: 2; }
+#fig-market-turns .mt { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#fig-dye-change .dc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#fig-dye-change .dc .fig-key { grid-column: 1 / -1; }
+}
+@media print { #fig-dye-change .fig-key { display: none; } }#fig-fell-and-rose .x-bg { fill: var(--dye-bgr-cream); }
+#fig-fell-and-rose .x-man { fill: var(--dye-bgr-blue-5); }
+#fig-fell-and-rose .x-fem { fill: var(--dye-bgr-red); }
+#fig-fell-and-rose .x-ln { fill: none; stroke: var(--dye-bgr-black); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#fig-fell-and-rose .x-wood { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-fell-and-rose .x-mud { fill: var(--dye-bgr-mud); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-fell-and-rose .x-red { fill: var(--dye-bgr-red); }
+#fig-fell-and-rose .x-blue { fill: var(--dye-bgr-blue-3); }
+#fig-fell-and-rose .x-wh { fill: var(--dye-bgr-rim); stroke: var(--dye-bgr-black); stroke-width: 1.6; }
+#fig-fell-and-rose .x-dash { fill: none; stroke: var(--dye-bgr-black); stroke-width: 1.8; stroke-dasharray: 5 4; }
+#fig-fell-and-rose .x-pic { border: 2px solid var(--dye-bgr-rim); border-radius: 3px; background: var(--dye-bgr-cream); }
+#fig-fell-and-rose .x-pic .lab { fill: var(--dye-bgr-black); }
+#fig-fell-and-rose .x-g { display: grid; gap: var(--space-6); }
+#fig-fell-and-rose .fig-body h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-fell-and-rose .fig-body .x-t p, #fig-fell-and-rose .fig-body .x-t li > p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-fell-and-rose .x-t > li > svg, #fig-fell-and-rose .x-t > div > svg { margin-bottom: 8px; }
+#fig-fell-and-rose .x-n { max-width: 640px; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--rule-strong); }
+#fig-fell-and-rose .fr-l { fill: none; stroke: var(--ink-1); stroke-width: 2; }
+#fig-fell-and-rose .is-down { fill: var(--madder); }
+#fig-fell-and-rose .is-up { fill: var(--indigo); }
+#fig-fell-and-rose .fr-v { display: none; }
+#fig-fell-and-rose li > svg { width: 34px; }
+@media (min-width: 640px) { #fig-fell-and-rose .x-g { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-fell-and-rose .fr-v { display: block; margin-bottom: var(--space-5); } #fig-fell-and-rose .x-g { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: var(--space-5); } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="history-h">How old is it? What is told, and what can be dated</h2>
+<p class="t-lede"><span class="s" data-src="ed6a373c">Raj and Choudhuri write of a tradition three centuries old.</span> Others give it one or two centuries more, and none of them gives a proof.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-ages-told" data-facts="910135d5 ad845e49 4b2f8e91 abbb65a6 3616371d 9f8ac521 3af57cdf 0aab4505" aria-labelledby="fig-ages-told-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-ages-told-t">Three hundred years, or five hundred</h3>
+<p class="chart-dek"><span class="s" data-src="4b2f8e91">Raj and Choudhuri say it plainly: no authentic record dates Bagru’s printing, and opinions differ.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="at-w"><figure class="plate" id="pic-penn-cloth">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/penn-cloth-1600.jpg" srcset="/monographs/bagru-hand-block-print/img/penn-cloth-360.jpg 360w, /monographs/bagru-hand-block-print/img/penn-cloth-960.jpg 960w, /monographs/bagru-hand-block-print/img/penn-cloth-1600.jpg 1600w" sizes="(min-width: 1200px) 990px, 100vw" width="1600" height="507" alt="A long narrow cotton laid flat on grey, dark red all over from its tiny print, with a dark edge." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The oldest cloth on this page that a museum gives to Bagru: more than four metres of printed cotton, mid to late 1800s. Close views are in <a class="kv-figref inline" href="#fig-purple" data-fig-ref></a>.</p><p class="credit" data-credit="penn-cloth"></p></figcaption>
+</figure></div><ol class="at"><li><div class="at-h"><h4>Mohan Lal Gupta, historian</h4><p><span class="s" data-src="910135d5">2004: “last five centuries”.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><path class="at-b scholar" d="M8.3 13H300.9"/><circle class="at-t" cx="300.9" cy="13" r="5"/><path class="at-f scholar" d="M8.3 3V23l11 -10z"/></svg></li><li><div class="at-h"><h4>IANS, news agency</h4><p><span class="s" data-src="ad845e49">2019: “480 years”.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><path class="at-b press" d="M28.8 13H309.7"/><circle class="at-t" cx="309.7" cy="13" r="5"/><path class="at-f press" d="M28.8 3V23l11 -10z"/></svg></li><li><div class="at-h"><h4>Raj and Choudhuri, as an estimate</h4><p><span class="s" data-src="4b2f8e91">2011: “450 years back”.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><path class="at-b scholar" d="M41.7 13H305.0"/><circle class="at-t" cx="305.0" cy="13" r="5"/><path class="at-f scholar" d="M41.7 3V23l11 -10z"/></svg></li><li><div class="at-h"><h4>One group, told to Raj and Choudhuri</h4><p><span class="s" data-src="abbb65a6">2011: “more than 400 years ago”.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><path class="at-b maker" d="M71.0 13H305.0"/><circle class="at-t" cx="305.0" cy="13" r="5"/><path class="at-f maker" d="M71.0 3V23l11 -10z"/></svg></li><li><div class="at-h"><h4>The printers’ application for the name</h4><p><span class="s" data-src="3616371d">2011: “last 300 years, more than six generations”.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><path class="at-b maker" d="M129.5 13H305.0"/><circle class="at-t" cx="305.0" cy="13" r="5"/><path class="at-f maker" d="M129.5 3V23l11 -10z"/></svg></li><li><div class="at-h"><h4>Mohanty and Mohanty</h4><p><span class="s" data-src="9f8ac521">1983: “some 300 years ago”.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><path class="at-b scholar" d="M113.1 13H288.6"/><circle class="at-t" cx="288.6" cy="13" r="5"/><path class="at-f scholar" d="M113.1 3V23l11 -10z"/></svg></li>
+<li class="sure"><div class="at-h"><h4>What can be dated</h4><p><span class="s" data-src="3af57cdf">A printed cotton from Bagru in the Penn Museum: mid to late 1800s.</span> <span class="s" data-src="0aab4505">The Gazetteer’s line on its chintzes: 1908.</span></p></div><svg viewBox="0 0 328 26" aria-hidden="true" focusable="false"><path class="at-g" d="M6 13H322"/><rect class="at-c" x="205.0" y="3" width="35.1" height="20"/><path class="at-c" d="M244.8 2l7 11l-7 11l-7 -11z"/></svg></li></ol>
+<div class="at-x" aria-hidden="true"><svg viewBox="0 0 328 24" data-fit focusable="false"><path class="at-g" d="M6.0 0v6"/><text class="ax" x="6.0" y="20" text-anchor="start">1500</text><path class="at-g" d="M64.5 0v6"/><text class="ax" x="64.5" y="20" text-anchor="middle">1600</text><path class="at-g" d="M123.0 0v6"/><text class="ax" x="123.0" y="20" text-anchor="middle">1700</text><path class="at-g" d="M181.6 0v6"/><text class="ax" x="181.6" y="20" text-anchor="middle">1800</text><path class="at-g" d="M240.1 0v6"/><text class="ax" x="240.1" y="20" text-anchor="middle">1900</text><path class="at-g" d="M298.6 0v6"/><text class="ax" x="298.6" y="20" text-anchor="middle">2000</text></svg></div>
+<ul class="at-k"><li><i class="maker"></i>told by printers</li><li><i class="scholar"></i>by scholars</li><li><i class="press"></i>by the press</li><li><i class="at-dot"></i>year of the telling</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Each line runs from the year of the telling back to the beginning it tells of; the flag is that beginning, computed by taking away the years. The band is the museum’s own date, drawn as 1840 to 1900.</p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All six tellings</summary><div class="fig-scroll" role="region" aria-label="The age of printing at Bagru, by who tells it" tabindex="0"><table><caption>The age of printing at Bagru, by who tells it</caption><thead><tr><th scope="col">Teller</th><th scope="col">Told in</th><th scope="col">Says</th><th scope="col">Would begin</th></tr></thead><tbody><tr><th scope="row">Mohan Lal Gupta, historian</th><td>2004</td><td>last five centuries</td><td>about 1504</td></tr>
+<tr><th scope="row">IANS, news agency</th><td>2019</td><td>480 years</td><td>about 1539</td></tr>
+<tr><th scope="row">Raj and Choudhuri, as an estimate</th><td>2011</td><td>450 years back</td><td>about 1561</td></tr>
+<tr><th scope="row">One group, told to Raj and Choudhuri</th><td>2011</td><td>more than 400 years ago</td><td>about 1611</td></tr>
+<tr><th scope="row">The printers’ application for the name</th><td>2011</td><td>last 300 years, more than six generations</td><td>about 1711</td></tr>
+<tr><th scope="row">Mohanty and Mohanty</th><td>1983</td><td>some 300 years ago</td><td>about 1683</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-dabu-roads" data-facts="f365de20 282436be da503561 237951f2 e0b8fd32" aria-labelledby="fig-dabu-roads-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-dabu-roads-t">Three stories of where mud printing began</h3>
+<p class="chart-dek">They cannot all be right, and each rests on something different.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="dw">
+<li class=""><svg viewBox="0 0 300 90" data-fit role="img" aria-labelledby="fig-dabu-roads-a-st fig-dabu-roads-a-sd"><title id="fig-dabu-roads-a-st">India only</title><desc id="fig-dabu-roads-a-sd">One mark, India, with no road to it.</desc><circle cx="150" cy="40" r="13" class="dr-on"/><text class="lab" x="150" y="78" text-anchor="middle">India</text></svg><h4>In India, before the Mughals</h4><p><span class="s" data-src="f365de20">Kaur holds that it is Indian and centuries older than the Mughals, and that little cloth has lasted to prove it.</span></p></li>
+<li class=""><svg viewBox="0 0 300 90" data-fit role="img" aria-labelledby="fig-dabu-roads-b-st fig-dabu-roads-b-sd"><title id="fig-dabu-roads-b-st">From India to Central Asia</title><desc id="fig-dabu-roads-b-sd">An arrow runs from India to Central Asia, where a piece of cloth is drawn.</desc><path class="dr-r" d="M84 40H196M188 33l9 7l-9 7"/><circle cx="66" cy="40" r="13" class="dr-on"/><text class="lab" x="66" y="78" text-anchor="middle">India</text><rect class="dr-p" x="212" y="22" width="36" height="36"/><text class="lab" x="230" y="78" text-anchor="middle">Central Asia</text></svg><h4>Carried out of India</h4><p><span class="s" data-src="282436be">Kaur tells of a dabu piece of the eighth century, found in Central Asia and believed to have been printed in India.</span></p></li>
+<li class=""><svg viewBox="0 0 300 90" data-fit role="img" aria-labelledby="fig-dabu-roads-c-st fig-dabu-roads-c-sd"><title id="fig-dabu-roads-c-st">From China to India</title><desc id="fig-dabu-roads-c-sd">A dotted arrow runs from China to India.</desc><path class="dr-r is-dot" d="M212 40H92"/><path class="dr-r" d="M100 33l-9 7l9 7"/><circle cx="66" cy="40" r="8" class="dr-n"/><text class="lab" x="66" y="78" text-anchor="middle">India</text><circle cx="230" cy="40" r="13" class="dr-on"/><text class="lab" x="230" y="78" text-anchor="middle">China</text></svg><h4>Brought from China</h4><p><span class="s" data-src="da503561">IANS writes that the print is believed to have come from China, and does not say who believes it.</span></p></li>
+</ol>
+<div class="dw-g"><figure class="plate" id="pic-resist-fragment-met">
+<div class="ph"><img src="/monographs/bagru-hand-block-print/img/resist-fragment-met-500.jpg" srcset="/monographs/bagru-hand-block-print/img/resist-fragment-met-500.jpg 500w, /monographs/bagru-hand-block-print/img/resist-fragment-met-960.jpg 960w" sizes="(min-width: 1024px) 460px, 100vw" width="960" height="822" alt="A torn piece of blue cotton covered with small pale wheels and crosses in slanting rows." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">What has lasted: a cotton found in Egypt, dated by the Metropolitan Museum to the 13th or 14th century. Its record says block printed and resist dyed.</p><p class="credit" data-credit="resist-fragment-met"></p></figcaption>
+</figure><div><div><h4>A resist, but which?</h4><p>The pale wheels were covered while the rest took the blue: that much can be read from the cloth. The record does not say if the cover was mud, wax or something else, so this piece settles none of the three stories.</p></div><div><h4>Two words in old books</h4><p><span class="s" data-src="237951f2">Kaur points to writings of the medieval age. They have a word for the printing trade, uchcho, and one for the printer, champai.</span></p></div><div><h4>The print without a palace</h4><p><span class="s" data-src="e0b8fd32">Royal houses paid for printing in Rajasthan. The many centres they did not support, says Kaur, had a folk print of their own, and it was dabu.</span></p></div></div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">Signs, not maps. A dotted road is a belief reported without its evidence.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-dye-change" data-script="/monographs/bagru-hand-block-print/figures/fig-dye-change.js" data-facts="2373db17 0176028f 877223a4" aria-labelledby="fig-dye-change-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-dye-change-t">The root became a powder, and the steps stayed</h3>
+<p class="chart-dek">Two colours of Bagru changed their source. In the order of work, one bead changes.</p>
+</figcaption>
+<div class="fig-body">
+<div class="dc" data-dc>
+<div><h4>Red</h4><ol><li>harda</li><li>alum print</li><li>wait, wash</li><li class="x red" data-bead><span data-a>madder root</span><span data-b>synthetic alizarin</span></li><li>copper pot</li></ol><p><span class="s" data-src="2373db17">In 2011 the journal describes the bath as madder’s, and says that synthetic alizarin was then in use because the plant kind was short.</span></p></div>
+<div><h4>Blue</h4><ol><li>mud print</li><li>dry</li><li class="x blue" data-bead><span data-a>plant indigo</span><span data-b>synthetic granules</span></li><li>vat</li><li>air</li></ol><p><span class="s" data-src="0176028f">The same journal has synthetic indigo, bought as granules, in use as well.</span></p></div>
+<div class="fig-key" data-keys hidden role="group" aria-label="The dye"><button type="button" aria-pressed="true" data-s="both">Both</button><button type="button" aria-pressed="false" data-s="a">From the plant</button><button type="button" aria-pressed="false" data-s="b">From the factory</button></div></div>
+<div class="dc-n"><p><span class="s" data-src="877223a4">The printer Ramkishore Derawala told IANS what goes into the workshop’s own dyes: pomegranate rind, onion leftovers, turmeric, alum and iron horseshoes.</span></p><p>How much of Bagru’s colour is natural now has three answers, side by side in <a class="kv-figref inline" href="#fig-dye-shares" data-fig-ref></a>.</p></div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The beads are a short form of the order of work. When either change began at Bagru, no source we found says.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-market-turns" data-facts="a0f6353d 8e9a647f 289f8729 6717b712 7709ce08" aria-labelledby="fig-market-turns-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-market-turns-t">One cloth, four markets</h3>
+<p class="chart-dek"><span class="s" data-src="289f8729">Bagru’s prints were made for village people, and have since been altered and widened for designers and for export.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="mt-d"><svg viewBox="0 0 640 70" data-fit role="img" aria-labelledby="fig-market-turns-st fig-market-turns-sd"><title id="fig-market-turns-st">A cloth folded in four</title><desc id="fig-market-turns-sd">One long printed cloth with three folds; the prints are red and black at the left and grow blue and paler to the right.</desc><path d="M0 4L160 12V66L0 58Z" style="fill:var(--dye-bgr-cream)" class="mt-c"/><path transform="translate(14 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/><path transform="translate(50 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/><path transform="translate(86 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/><path transform="translate(122 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-red)"/><path d="M160 12L320 4V58L160 66Z" style="fill:var(--dye-bgr-cream)" class="mt-c"/><path transform="translate(174 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-black)"/><path transform="translate(210 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-black)"/><path transform="translate(246 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-black)"/><path transform="translate(282 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-black)"/><path d="M320 4L480 12V66L320 58Z" style="fill:var(--dye-bgr-blue-1)" class="mt-c"/><path transform="translate(334 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path transform="translate(370 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path transform="translate(406 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path transform="translate(442 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path d="M480 12L640 4V58L480 66Z" style="fill:var(--dye-bgr-blue-3)" class="mt-c"/><path transform="translate(494 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path transform="translate(530 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path transform="translate(566 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/><path transform="translate(602 14) scale(0.34)" d="M60 112C22 92 16 48 60 10C104 48 98 92 60 112Z" style="fill:var(--dye-bgr-cream)"/></svg></div>
+<ol class="mt">
+<li><span class="mt-y">1700s and 1800s</span><h4>The town’s own trade</h4><p><span class="s" data-src="a0f6353d">The application calls printing the town’s main income in both centuries.</span> <span class="s" data-src="8e9a647f">The journal puts its height in the nineteenth.</span></p></li>
+<li><span class="mt-y">By the early 1980s</span><h4>The fairs fall away</h4><p><span class="s" data-src="6717b712">A book of 2000 says that demand at the local haats had dropped, and that export had begun to hold the trade up.</span></p></li>
+<li><span class="mt-y">2007 to 2008</span><h4>Counted in crores</h4><p><span class="s" data-src="7709ce08">The applicant put the year’s sales of Bagru prints at Rs 70 to 80 crore.</span></p></li>
+<li><span class="mt-y">Now</span><h4>Designers and buyers abroad</h4><p>Who pays, and how much of it reaches the printer, has a chapter of its own.</p></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The cloth is a sign, not a measure: its four parts are not equal in years.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-fell-and-rose" data-facts="5cbb443a d7f5776b fa0d48b3 24cda1e8 2e2be1f5" aria-labelledby="fig-fell-and-rose-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-fell-and-rose-t">Given up more than once</h3>
+<p class="chart-dek">Five accounts of how the cloth sold. Three speak of trouble, and two of a return.</p>
+</figcaption>
+<div class="fig-body">
+<div class="fr-v"><svg viewBox="0 0 1000 78" role="img" aria-labelledby="fig-fell-and-rose-st fig-fell-and-rose-sd"><title id="fig-fell-and-rose-st">The five accounts along the years</title><desc id="fig-fell-and-rose-sd">A line of years from 1880 to 2025, with red marks pointing down at 1886, 1903 and 1954 and blue marks pointing up at the 1960s and 2020.</desc><path class="fr-l" d="M30 44H970"/><path class="fr-l" d="M159.6551724137931 40V50"/><text class="ax" x="159.6551724137931" y="68" text-anchor="middle">1900</text><path class="fr-l" d="M483.7931034482759 40V50"/><text class="ax" x="483.7931034482759" y="68" text-anchor="middle">1950</text><path class="fr-l" d="M807.9310344827586 40V50"/><text class="ax" x="807.9310344827586" y="68" text-anchor="middle">2000</text><path class="is-down" d="M56.896551724137936 12h24l-12 24z"/><path class="is-down" d="M167.1034482758621 12h24l-12 24z"/><path class="is-down" d="M497.7241379310345 12h24l-12 24z"/><path class="is-up" d="M569.0344827586207 36h24l-12 -24z"/><path class="is-up" d="M925.5862068965517 36h24l-12 -24z"/></svg></div>
+<ol class="x-g x-t"><li><svg viewBox="0 0 34 30" aria-hidden="true" focusable="false"><path class="is-down" d="M4 4h26l-13 24z"/></svg><h4>Told in 1886</h4><p><span class="s" data-src="5cbb443a">For many years English calico had almost driven the local cloth out of the market. A return to it had begun, for the foreign cloth was poorer.</span></p></li><li><svg viewBox="0 0 34 30" aria-hidden="true" focusable="false"><path class="is-down" d="M4 4h26l-13 24z"/></svg><h4>Told in 1903</h4><p><span class="s" data-src="d7f5776b">Bagru’s prints did not sell well. Cheap imitations in the bazaar hurt them, and Sanganer’s too.</span></p></li><li><svg viewBox="0 0 34 30" aria-hidden="true" focusable="false"><path class="is-down" d="M4 4h26l-13 24z"/></svg><h4>In a volume of 1954</h4><p><span class="s" data-src="fa0d48b3">The printing trades were in decline, by competition and rivalry. Scarce water and imitations made it worse.</span></p></li><li><svg viewBox="0 0 34 30" aria-hidden="true" focusable="false"><path class="is-up" d="M4 28h26l-13 -24z"/></svg><h4>The 1960s</h4><p><span class="s" data-src="24cda1e8">A revival: designers came from the West on the “hippie trail”, and made modern clothes of hand block prints.</span></p></li><li><svg viewBox="0 0 34 30" aria-hidden="true" focusable="false"><path class="is-up" d="M4 28h26l-13 -24z"/></svg><h4>Told in 2020</h4><p><span class="s" data-src="2e2be1f5">Demand was at its highest yet, and a huge hurdle was the river, dry for fifty years.</span></p></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">A mark says which way an account speaks, not how much was sold. The first speaks of the local cloth, and not of Bagru by name. The accounts were written by different people, and none measures the trade.</p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure>
+</div>
+
+</div>
+</section>

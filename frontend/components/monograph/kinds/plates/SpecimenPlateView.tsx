@@ -1,12 +1,13 @@
+import { CLOTH_LABEL, ClothDrawing } from "@/components/monograph/kinds/drawings/AjrakhDrawings";
 import { specimenPlateShape } from "@/lib/componentSpecsPlates";
 import type { ComponentViewProps } from "@/lib/componentViewContract";
 import { parseShape } from "@/lib/shape";
 
 import { SpecPicture } from "./SpecPicture";
 
-export function SpecimenPlateView({ spec, renderUnit }: ComponentViewProps) {
+export function SpecimenPlateView({ component, spec, renderUnit }: ComponentViewProps) {
   const specimen = parseShape(specimenPlateShape, spec);
-  return (
+  const plate = (
     <div className="hero" data-phase={specimen.phase}>
       <SpecPicture className="hero-img" picture={specimen.picture} />
       <div className="hero-ox" aria-hidden="true"></div>
@@ -30,5 +31,12 @@ export function SpecimenPlateView({ spec, renderUnit }: ComponentViewProps) {
         </aside>
       </div>
     </div>
+  );
+  if (component.label !== CLOTH_LABEL) return plate;
+  return (
+    <>
+      <ClothDrawing />
+      {plate}
+    </>
   );
 }

@@ -17,6 +17,7 @@
 #fig-making-stages .co-s { fill: none; stroke: var(--dye-cobalt); stroke-width: 2.4; vector-effect: non-scaling-stroke; }
 #fig-making-stages .tq { fill: var(--dye-copper-turquoise); stroke: var(--dye-cobalt); stroke-width: 1.8; vector-effect: non-scaling-stroke; }
 #fig-making-stages .fig-legend .k-raw { stroke: var(--dye-cobalt-oxide-black, var(--ink-1)); stroke-width: 2.4; fill: none; }
+#fig-making-stages .fig-legend svg:has(.k-raw) { background: var(--dye-quartz-white); }
 #fig-making-stages .fig-legend .k-rawfill { fill: var(--dye-copper-oxide-black, var(--ink-2)); stroke: var(--ink-2); stroke-width: 1; }
 #fig-making-stages .fig-legend .k-co { fill: var(--dye-cobalt); }
 #fig-making-stages .fig-legend .k-tq { fill: var(--dye-copper-turquoise); }
@@ -77,6 +78,7 @@
 #fig-mould-ash .cav { fill: var(--sunk); stroke: var(--ink-2); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-mould-ash .dough { fill: var(--rule-strong); stroke: var(--ink-1); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
 #fig-mould-ash .ash { fill: url(#fig-mould-ash-dots); stroke: var(--ink-3); stroke-width: 1; vector-effect: non-scaling-stroke; }
+#fig-mould-ash svg[data-fit] .lab[x="164"][y="186"] { fill: var(--ink-1); paint-order: stroke; stroke: var(--sunk); stroke-width: calc(8px * var(--k, 1)); stroke-linejoin: round; }
 #fig-mould-ash .ln { fill: none; stroke: var(--ink-2); stroke-width: 1.2; vector-effect: non-scaling-stroke; stroke-linecap: round; }
 #fig-mould-ash .pit { fill: var(--sunk); stroke: var(--ink-1); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-mould-ash .pit-fill { fill: var(--rule-strong); stroke: var(--ink-1); stroke-width: 1; vector-effect: non-scaling-stroke; }
@@ -185,6 +187,51 @@
 #fig-fifteen-days .fig-legend .k-wait { fill: var(--chart-emph); }
 #fig-fifteen-days .fig-legend .k-none { fill: url(#fig-fifteen-days-none); stroke: var(--rule-strong); }
 #fig-fifteen-days .fig-legend .k-maybe { fill: var(--chart-emph); fill-opacity: 0.45; }
+#fig-vine .ob { fill: var(--raised); stroke: var(--ink-2); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+#fig-vine .sunk { fill: var(--sunk); stroke: none; }
+#fig-vine .ln { fill: none; stroke: var(--ink-2); stroke-width: 1.2; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+#fig-vine .ln3 { fill: none; stroke: var(--ink-3); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+#fig-vine .dot { fill: var(--ink-3); }
+#fig-vine .wt { fill: var(--dye-quartz-white); stroke: var(--ink-2); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+#fig-vine .ash { fill: url(#fig-vine-ash); stroke: var(--ink-3); stroke-width: 1; vector-effect: non-scaling-stroke; }
+#fig-vine .seam { fill: none; stroke: var(--ink-1); stroke-width: 1.6; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+#fig-vine .sketch { fill: none; stroke: var(--ink-3); stroke-width: 0.9; stroke-dasharray: 1.5 2; vector-effect: non-scaling-stroke; }
+#fig-vine .raw { fill: none; stroke: var(--dye-cobalt-oxide-black, var(--ink-1)); stroke-width: 2; vector-effect: non-scaling-stroke; }
+#fig-vine .vi { container-type: inline-size; }
+#fig-vine .vi-in { position: relative; min-height: 380cqw; padding-inline-start: calc(51.6cqw + 16px); }
+#fig-vine .vi-art { position: absolute; inset-block-start: 0; inset-inline-start: 0; width: 51.6cqw; }
+#fig-vine .vi-art img { display: block; width: 100%; height: auto; }
+#fig-vine .vi .plate { position: absolute; inset-inline: calc(51.6cqw + 16px) 12px; }
+#fig-vine .vi .plate .ph { position: absolute; border-radius: 50%; }
+#fig-vine .vi .plate .ph img { width: 100%; height: 100%; object-fit: cover; }
+#fig-vine .vi .plate figcaption { margin-top: 0; }
+#fig-vine .vi .cap { font-size: var(--text-label); }
+#fig-vine .vi-n { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-inline-end: 4px; border-radius: 50%; background: var(--ink-1); color: var(--ground); font: 600 var(--text-caption)/1 var(--font-ui); }
+#fig-vine .vi-1 { inset-block-start: calc(22.27cqw); }
+#fig-vine .vi-1 .ph { inset-block-start: 0; inset-inline-start: calc(-42.37cqw - 16px); width: 31.50cqw; height: 31.50cqw; }
+#fig-vine .vi-1 .ph img { object-position: 50% 78%; }
+#fig-vine .vi-2 { inset-block-start: calc(98.31cqw); }
+#fig-vine .vi-2 .ph { inset-block-start: 0; inset-inline-start: calc(-40.74cqw - 16px); width: 31.50cqw; height: 31.50cqw; }
+#fig-vine .vi-2 .ph img { object-position: 28% 42%; }
+#fig-vine .vi-3 { inset-block-start: calc(174.35cqw); }
+#fig-vine .vi-3 .ph { inset-block-start: 0; inset-inline-start: calc(-42.37cqw - 16px); width: 31.50cqw; height: 31.50cqw; }
+#fig-vine .vi-3 .ph img { object-position: 38% 62%; }
+#fig-vine .vi-4 { inset-block-start: calc(250.40cqw); }
+#fig-vine .vi-4 .ph { inset-block-start: 0; inset-inline-start: calc(-40.74cqw - 16px); width: 31.50cqw; height: 31.50cqw; }
+#fig-vine .vi-4 .ph img { object-position: 50% 50%; }
+#fig-vine .vi-5 { inset-block-start: calc(325.35cqw); }
+#fig-vine .vi-5 .ph { inset-block-start: 0; inset-inline-start: calc(-42.64cqw - 16px); width: 33.68cqw; height: 33.68cqw; }
+#fig-vine .vi-5 .ph img { object-position: 50% 48%; transform: scale(1.12); }
+@media (min-width: 768px) { #fig-vine .vi-in { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 var(--space-5); min-height: 0; padding-inline: 0; } #fig-vine .vi-art { position: static; grid-column: 1 / -1; width: auto; } #fig-vine .vi .plate { position: static; margin-top: var(--space-4); } #fig-vine .vi-1 .ph { inset-block-start: 5.83cqw; inset-inline-start: 3.75cqw; width: 11.94cqw; height: 11.94cqw; } #fig-vine .vi-2 .ph { inset-block-start: 19.86cqw; inset-inline-start: 20.42cqw; width: 11.94cqw; height: 11.94cqw; } #fig-vine .vi-3 .ph { inset-block-start: 5.83cqw; inset-inline-start: 37.08cqw; width: 11.94cqw; height: 11.94cqw; } #fig-vine .vi-4 .ph { inset-block-start: 19.86cqw; inset-inline-start: 53.75cqw; width: 11.94cqw; height: 11.94cqw; } #fig-vine .vi-5 .ph { inset-block-start: 8.75cqw; inset-inline-start: 75.42cqw; width: 19.44cqw; height: 19.44cqw; } }
+#fig-vine .vi .ph { background: var(--dye-quartz-white); overflow: hidden; }
+#fig-vine .vi .ph svg { display: block; width: 100%; height: 100%; }
+#fig-vine .vi .ph .ob, #fig-vine .vi .ph .wt { fill: var(--dye-quartz-white); stroke: var(--dye-copper-oxide-black); stroke-width: 1.6; }
+#fig-vine .vi .ph .ln, #fig-vine .vi .ph .ln3, #fig-vine .vi .ph .sketch, #fig-vine .vi .ph .seam { stroke: var(--dye-copper-oxide-black); }
+#fig-vine .vi .ph .dot { fill: var(--dye-copper-oxide-black); }
+#fig-vine .vi .ph .sunk { fill: none; }
+#fig-vine .vi .ph .ash { stroke: var(--dye-copper-oxide-black); }
+#fig-vine .vi .ph .raw { stroke: var(--dye-cobalt-oxide-black); stroke-width: 2.6; }
+#fig-vine .vi .cap { color: var(--ink-1); font-family: var(--font-ui); font-style: normal; line-height: 1.45; }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -204,6 +251,53 @@
 </div>
 
 
+<div class="spread">
+<figure class="kv-fig wide" id="fig-vine" data-facts="cabbbe10 3fe08915 399af8a9 ab3382a7 38f34785 8a3b9ebd 84a05e0e 60036253" aria-labelledby="fig-vine-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-vine-t">One vine, black and brownish-black until the last tile</h3>
+<p class="chart-dek">The vine is painted in the same two oxides from end to end. It turns blue at the last flower, where the work has been dipped in glaze and fired.</p>
+</figcaption>
+<div class="fig-body">
+<div class="vi"><div class="vi-in"><picture class="vi-art"><source media="(max-width: 767px)" srcset="/monographs/blue-pottery-of-jaipur/drawings/vine-phone-480.webp" width="480" height="3537"><img src="/monographs/blue-pottery-of-jaipur/drawings/vine-1920.webp" width="1920" height="706" alt="A painted vine with five flowers. Its first four flowers, its stem and its leaves are black and brownish-black on an unfired ground; past the joint of the last tile the same vine is glazed, its petals deep blue and its leaves turquoise on white." loading="lazy" decoding="async"></picture>
+<div class="plate vi-1"><div class="ph"><svg viewBox="14 18 300 300" role="img" aria-label="A mound of dough on a slab, a sieve letting powder fall on it"><g>
+<path class="ln3" d="M64 82 Q110 64 156 82"/>
+<ellipse class="ln" cx="110" cy="84" rx="48" ry="10"/>
+<path class="ln3" d="M74 84 H146 M80 80 H140 M86 88 H134 M94 76 V92 M110 74 V94 M126 76 V92"/>
+<circle class="dot" cx="96" cy="112" r="1.4"/><circle class="dot" cx="108" cy="126" r="1.4"/><circle class="dot" cx="118" cy="108" r="1.4"/><circle class="dot" cx="102" cy="146" r="1.4"/><circle class="dot" cx="122" cy="138" r="1.4"/><circle class="dot" cx="112" cy="164" r="1.4"/><circle class="dot" cx="128" cy="170" r="1.4"/>
+<rect class="ob" x="48" y="262" width="232" height="9" rx="2"/>
+<path class="ob" d="M88 262 C92 226 128 206 164 206 C202 206 236 226 240 262 Z"/>
+<path class="ln3" d="M122 236 C138 226 152 224 166 226 M172 242 C188 236 204 238 214 246 M136 252 C150 246 164 246 176 250"/>
+</g></svg></div><p class="cap"><b class="vi-n">1</b> Dough: a mound of it on the slab, sieved powder above it.</p></div>
+<div class="plate vi-2"><div class="ph"><svg viewBox="14 45 300 300" role="img" aria-label="A mould in section, lined with dough and packed with ash"><defs><pattern id="fig-vine-ash" width="6" height="6" patternUnits="userSpaceOnUse"><circle class="dot" cx="1.5" cy="1.5" r="0.9"/><circle class="dot" cx="4.5" cy="4" r="0.7"/></pattern></defs><g>
+<rect class="ob" x="40" y="128" width="248" height="134" rx="3"/>
+<path class="sunk" d="M80 128 A84 84 0 0 0 248 128 Z"/>
+<path class="ob" d="M80 128 A84 84 0 0 0 248 128 L241 128 A77 77 0 0 1 87 128 Z"/>
+<path class="ash" d="M87 128 A77 77 0 0 0 241 128 C214 114 114 114 87 128 Z"/>
+<path class="ln3" d="M252 123 L243 132"/>
+</g></svg></div><p class="cap"><b class="vi-n">3</b> Mould and ash: dough lines the hollow, ash packs it.</p></div>
+<div class="plate vi-3"><div class="ph"><svg viewBox="34 41 260 260" role="img" aria-label="A vase joined from a neck, two halves and a base"><g>
+<rect class="ob" x="100" y="262" width="128" height="9" rx="2"/>
+<path class="ob" d="M140 72 L188 72 L180 84 L180 128.2 A60 60 0 0 1 186 241.8 L194 262 L134 262 L142 241.8 A60 60 0 0 1 148 128.2 L148 84 Z"/>
+<path class="seam" d="M148 128.2 H180 M104 186 H224 M142 241.8 H186"/>
+</g></svg></div><p class="cap"><b class="vi-n">5</b> The vase joined from its parts, the seams dashed.</p></div>
+<div class="plate vi-4"><div class="ph"><svg viewBox="34 41 260 260" role="img" aria-label="A vase with a flower outlined on it, and a brush"><g>
+<rect class="ob" x="100" y="262" width="128" height="9" rx="2"/>
+<path class="wt" d="M140 72 L188 72 L180 84 L180 128.2 A60 60 0 0 1 186 241.8 L194 262 L134 262 L142 241.8 A60 60 0 0 1 148 128.2 L148 84 Z"/>
+<g class="sketch"><ellipse cx="164" cy="170" rx="7" ry="13"/><ellipse cx="181.3" cy="180" rx="7" ry="13" transform="rotate(60 181.3 180)"/><ellipse cx="181.3" cy="200" rx="7" ry="13" transform="rotate(120 181.3 200)"/><ellipse cx="164" cy="210" rx="7" ry="13"/><ellipse cx="146.7" cy="200" rx="7" ry="13" transform="rotate(60 146.7 200)"/><ellipse cx="146.7" cy="180" rx="7" ry="13" transform="rotate(120 146.7 180)"/></g>
+<g class="raw"><ellipse cx="164" cy="170" rx="7" ry="13"/><ellipse cx="181.3" cy="180" rx="7" ry="13" transform="rotate(60 181.3 180)"/><ellipse cx="181.3" cy="200" rx="7" ry="13" transform="rotate(120 181.3 200)"/><circle cx="164" cy="190" r="9"/><path d="M148 96 H180 M148 106 H180"/></g>
+<g transform="translate(-14 0)"><path class="ln" d="M236 110 L196 162"/>
+<path class="ob" d="M236 110 L244 100 L252 106 L242 116 Z"/></g>
+</g></svg></div><p class="cap"><b class="vi-n">8</b> The flower outlined in black cobalt paste.</p></div>
+<figure class="plate vi-5"><div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-af8681e6714b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-af8681e6714b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-af8681e6714b-960.jpg 960w" sizes="(min-width: 1024px) 380px, 180px" width="960" height="1020" alt="A turquoise bowl painted with white and rust-red flowers on a white stem, from above." loading="lazy" decoding="async"></div><figcaption><p class="cap"><b class="vi-n">10</b> A fired bowl, its ground turquoise.</p><p class="credit" data-credit="field-bowl-af8681e6714b"></p></figcaption></figure>
+</div></div>
+</div>
+<div class="fig-foot">
+<p class="fig-cap">The vine and what stands in its first four flowers are drawn, not to scale; the bowl is a photograph. The numbers are those of the stages in <a class="kv-figref inline" href="#fig-making-stages" data-fig-ref></a>.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-making-stages" data-facts="36090219 a254ed53 ae7df742 cabbbe10 a069a372 84a05e0e 06e99db1 1f90e13e edfe5ed5 f1ca0c0f d6bd5eac 9ad56bb8 5f9e5900 3fe08915 399af8a9 716a3833 60036253 5a67d571 8b41b564 ab3382a7 38f34785 9f669c93" aria-labelledby="fig-making-stages-t">
 <figcaption>

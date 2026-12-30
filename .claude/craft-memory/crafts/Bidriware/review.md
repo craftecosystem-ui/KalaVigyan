@@ -235,3 +235,57 @@ A fresh reviewer who built none of it compared every changed line of the page wi
 Verdict: PASS
 
 Page: f23ab6b767a1cbc5
+
+## Review: the new drawing, second look, 2026-12-31
+
+Version: 115d9d0d of `look/bidriware`. It is 2abea77b with three lines of style added in two old figures. Its `Craft page` run (52831468832) and its `Nothing lost` run (52831469206) are green.
+
+### Method
+
+- **What is new.** Fig. 34 (`fig-poppy-bath`) and its words; and the places of a few labels in Fig. 49 (`fig-two-clocks`) below 1024.
+- **Read.** Every change of the page since the first look, words, style and script.
+- **Seen by eye, in the pictures of 2abea77b.** Fig. 34 at 390 and 1440 light and dark and at 2560 light: at rest, at steps 3 and 4, half filed, moved by its handle, and with "Find the silver"; not every state at every size. Fig. 49 at 360, 768 and 1440, light.
+- **Reckoned, not seen.** The last change to Fig. 49 at 768, from the places its style gives the labels.
+- **By hand.** That a finger and the keys can work Fig. 34 was read in its script and in the record of a phone try-out in a browser on the same page (run 52826633380).
+- **Facts.** 2b90646f, 654d3cf4 and 5daf44e5 were read whole in the first look. The sources themselves were not opened.
+- **Not judged.** That the old figures keep their content: a machine check proves it.
+
+### The first look's findings
+
+1. The invitation against the hand: **mended.** "Take the round handle and move the edge of the bath up or down. Choose step 3, then rub across the picture to file the plate level. The slider does all of it too." The handle is on the picture at rest and answers a finger; a tap brings the bath to the finger; from step 3 a finger files the plate.
+2. "Five poppies": **mended.** "A row of poppies, lost until the bath turns the metal black" is true at every width.
+3. The red line: **mended.** It now runs round the wire of both borders too, so "round every piece of silver" is true.
+4. "Sheet of metal": **mended.** "Plate" in the line under the heading, the slider's label and the pictures' titles and descriptions.
+5. The source for a warning not given: **mended.** It is out of the figure's list.
+6. Why Fig. 34 stands beside Fig. 35: **mended.** "Here the five steps are seen on a whole pattern; Fig. 35 explains each of them."
+7. Filing level only in some kinds of inlay: **mended.** "Filed level, as wire work and flush sheet work are."
+8. The veins: **mended.** The caption calls them drawn as cuts, "which is a simplification".
+9. The status line far below on a phone: **mended.** It stands directly under the picture.
+
+### Also checked
+
+- **Links in the dark.** Fig. 34's links stand on the dark ground, not on the pale plate, and read well.
+- **Fig. 49 at 768.** In 2abea77b "about 900 years ago" ran into "Alauddin Ahmad II, 1436 to 1458" and neither could be read. 115d9d0d lifts the first, with its mark, to a row of its own above "the sultans of Bidar", and "Told" above that. The rows then lie about 16 px apart with labels of about 12 px, so nothing should touch.
+
+### Small, and no bar to release
+
+1. Fig. 49 at 360 with the browser's larger text: the first letter of "Alauddin Ahmad II" is cut at the left edge. At ordinary size and at 130 per cent it is whole.
+
+### Verdict
+
+All nine findings are answered. The order of work and the chemistry are the sources', and the heading, the invitation and the status lines are now true of what the reader sees and can do.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit 115d9d0d. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- Two labels on photographs stand a little further left, so that they are whole at 768 px: "wires gone" in `pic-salver-lost-silver-detail` and "the zigzags" in `pic-madrasa-deen-dayal-cleveland`.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: words and drawings in the market chapter were placed anew.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
+
+The page as released:
+
+Page: 9db24c49618b5566

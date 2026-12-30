@@ -55,6 +55,8 @@
 #fig-dough-recipes svg[data-compare] .groups { opacity: 0; }
 #fig-dough-recipes [data-compare][aria-pressed="true"] { background: var(--indigo-wash); border-color: var(--indigo); color: var(--indigo-hover); }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-dough-recipes .core { transition: transform var(--dur-panel) var(--ease-inout), opacity var(--dur-state) var(--ease-out); } }
+#fig-not-thrown svg.nt-wheel[data-fit] .lab.strong[x="8"]:is([y="113"], [y="305"]) { transform: translateY(-3.5px); }
+#fig-not-thrown svg.nt-wheel[data-fit] .lab.strong[x="8"][y="209"] { transform: translateY(-3px); }
 #fig-not-thrown svg.nt-wheel { max-width: 460px; margin-inline: auto; display: block; }
 #fig-not-thrown .nt-grid { display: grid; gap: var(--space-6); }
 #fig-not-thrown .nt-film { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule); }

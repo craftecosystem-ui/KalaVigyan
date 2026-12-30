@@ -51,3 +51,60 @@ I would put it live as it stands.
 
 Verdict: PASS
 Page: f0080ba787af55fd
+
+## Review: the four new drawings, second look, 2026-12-31
+
+Page at commit ba1dec90. Render: the look run on the mended page (363634d2; the later commit only takes out the look's own files).
+
+### Method
+
+- **What is new.** Fig. 10 (`fig-great-eye`), Fig. 18 (`fig-stopped-stone`), Fig. 25 (`fig-six-stages`, Fig. 24 at the first look) and Fig. 46 (`fig-rock-of-years`). A comparison of the page's visible words with `origin/main` finds no other new sentence and no lost one; only figure numbers and source counts moved on.
+- **Seen by eye.** The mended figures at 390 and 1440 light; Fig. 46 at 390 dark; Figs. 10, 18 and 46 at 1440 dark; Fig. 46 at 2560 light and Fig. 25 at 2560 dark. Without script, Fig. 46 at 1440 and Fig. 25 at 390. Fig. 10 after "Raw block"; Fig. 25 with "Turned over" chosen, by mouse and by touch.
+- **Facts.** Every fact the four figures name was read with its quotes in the craft's `citations.json`; eight of them also on the KalaVigyan server. The sources themselves were not opened.
+- **Not judged.** That the old figures are unchanged: a machine check proves it. Mouse, finger and keys were judged from the code and the run's report, not tried by hand.
+
+### The nine points of the first look
+
+1. **Fig. 46 ran on to 2100.** Mended: the rock and the red line end at 2026, on the wide and the upright drawing, and the caption says so.
+2. **Spans that no source dates.** Mended: 600 to 800 is cut whole, 1957 and 1984 are single lines, the caption says what black and pale mean, and the description agrees.
+3. **Grooved squares at stage 2.** Mended: the grid is gone; the 2 is a rough, blunt block.
+4. **The highlight through the 3.** Mended: "Turned over" has its own step with the 3 seen from behind, and the light falls on it whole, on wide screens and on phones.
+5. **The unexplained red rings.** Mended: the caption gives their meaning, cites the carvers (source 44) and leads to Fig. 26.
+6. **"The slab below".** Mended: the slab, Fig. 24, stands directly below the sentence again.
+7. **The eye in the raw rock.** Mended: after "Raw block" no eye can be seen.
+8. **Order and colours in Fig. 10.** Mended: the order cites the GI journal, the other order is linked in Fig. 27, and the colours are named as the drawing's.
+9. **The red outline in Fig. 18.** Mended: the caption says that neither the polish nor the red line has a source for the hill.
+
+### The small points
+
+All mended: "describes", the description of the 2, "smoothed and polished", shorter stage texts, a short true quotation in Fig. 18 ("Not a single one is quite finished"), the buttons of Fig. 46 hidden without script, the word on drawing with a finger, larger stage texts at 2560. The source line of Fig. 46 now shows whole at 1440 in light and dark; it is cut only in the picture without script, at the picture's own lower edge.
+
+### New faults
+
+None found. Links are legible in light and dark, also the source numbers on the panels that stay dark. The links to Figs. 11, 17, 24, 26, 27 and 47 name the right figures.
+
+### Left to taste
+
+- At 2560 the caption of Fig. 46 starts a little to the right of its buttons.
+
+### Verdict
+
+The drawings now say what their sources say, and own what is theirs.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit ba1dec90. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- One sentence of the making chapter was put right (640e9d5f).
+- A new line below Fig. 22 names the licence of the lines drawn over its photograph.
+- "1 face" in `pic-goddess-head-and-crown` stands a little further left, so that it is whole at 360 px with larger text; so does "1 face" in `pic-god-head-and-crown`.
+- Between 1024 and 1199 px "rock nobody touched" stands below its number in `pic-unfinished-grid-close`, and "half of each slot is left" begins at the line of its slots in `pic-split-block-row-of-slots`, so that both are whole with larger text.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: labels and lines stand clear of each other in Figs. 2 and 54, and from 1024 to 1151 px the opening's list of chapters fills the room under the photograph.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
+
+The page as released:
+
+Page: 27175226d23cf72b

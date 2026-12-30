@@ -44,6 +44,9 @@
 #fig-where-gods-went { --fig-drawing-max: 640px; } #fig-price-cubes { --fig-drawing-max: 540px; } @media (min-width: 1024px) { #fig-price-cubes .fig-dn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; } #fig-price-cubes .fig-notes { margin: 0; columns: 1; } }
 #market .m-pol.bar { stroke: var(--dye-mss-card); stroke-width: 2.6; }
 #fig-where-gods-went .way, #fig-where-gods-went .waye { transition: none; }
+#fig-where-gods-went svg[data-fit] .ml[x="163.5"] { text-anchor: start; transform: translate(16.5px, clamp(-18px, calc(40px - 58px * var(--k, 1)), 0px)); }
+#fig-where-gods-went svg[data-fit] .ml[x="139"] { transform: translateX(calc(-3px - 5px * var(--k, 1))); }
+#fig-where-gods-went svg[data-fit] .ml[x="6"] { transform: translateY(max(0px, calc(131px * var(--k, 1) - 50px))); }
 #fig-where-gods-went [data-v="named"] [data-t="open"], #fig-where-gods-went [data-v="open"] [data-t="named"] { opacity: 0.15; } #fig-where-gods-went [data-v="named"] [data-t="open"] text, #fig-where-gods-went [data-v="open"] [data-t="named"] text, #fig-where-gods-went [data-v="named"] text[data-t="open"], #fig-where-gods-went [data-v="open"] text[data-t="named"] { visibility: hidden; }
 @media (min-width: 768px) { #market .gr { grid-template-columns: repeat(2, minmax(0, 1fr)); } #market .gr + .gr .gb, #market .gb { border-inline-start: 1px solid var(--dye-mss-line); } }
 @media (max-width: 767px) { #market .shop .ph { aspect-ratio: 1 / 1; } #market .shop .ph img { height: 100%; } }

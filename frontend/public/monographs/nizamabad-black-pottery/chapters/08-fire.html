@@ -21,6 +21,7 @@
 #fire .ash { fill: var(--sunk); }
 #fire .mk-wall-box { fill: none; stroke: var(--dye-nbp-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-five-fires [data-part] { transition: opacity var(--dur-state) var(--ease-out); } }
+#fire .fr-open { margin-top: var(--space-5); }
 #fire .fr-open > * { min-width: 0; }
 #fire .fr-open .plate { margin: 0; }
 #fire .fr-open .plate .ph { aspect-ratio: 3 / 2; }
@@ -114,6 +115,7 @@
 #fig-clay-events .glow, #fig-clay-events .heatbar { fill: var(--dye-kesari); }
 #fig-clay-events .marker { fill: var(--dye-nbp-black); }
 #fig-clay-events .tick { stroke: var(--dye-nbp-black); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-clay-events svg[data-fit] text[x="168"] { transform: translateX(6px); }
 #fig-clay-events .tick.kin { stroke-dasharray: 2 2; }
 #fig-clay-events svg[data-fit] .lab.kin-l { font-style: italic; }
 #fig-clay-events svg[data-fit] .ev { fill: var(--ink-2); }
@@ -130,6 +132,7 @@
 #fig-ring .fr-ring .cap, #fig-ring .fr-ring .credit { max-inline-size: 60ch; text-align: center; }
 #fig-ring .fr-not { max-inline-size: 62ch; margin: 0 auto var(--space-4); padding: var(--space-3) var(--space-4); border-inline-start: 3px solid var(--madder); background: var(--raised); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-ring .fr-wave { fill: none; stroke: var(--chart-series); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-ring .ax[x="320.0"] { text-anchor: end; }
 #fig-ring .fr-mid { stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
 #fig-ring .fr-axis, #fig-ring .fr-tick { stroke: var(--chart-axis-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-grass-to-blanket .fr-photo { max-width: 260px; margin-inline: auto; }

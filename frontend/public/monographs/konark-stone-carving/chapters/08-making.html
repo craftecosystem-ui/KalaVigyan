@@ -80,6 +80,49 @@
 @media (min-width: 1200px) { #fig-time-map .fig-drawing { max-width: none; } #fig-time-map [data-stage] { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: var(--space-6); row-gap: var(--space-4); align-items: start; } #fig-time-map [data-stage] > * { min-width: 0; margin-top: 0; } #fig-time-map [data-stage] > svg { grid-column: 1; grid-row: 1; } #fig-time-map [data-stage] > .fig-key { grid-column: 1; grid-row: 2; } #fig-time-map .tm-plate { grid-column: 2; grid-row: 1 / span 2; max-width: none; margin: 0; } }
 @media (min-width: 1200px) { #fig-finish .fig-drawing { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-4); align-items: start; } #fig-finish .fig-drawing > * { min-width: 0; margin-top: 0; }  }
 @media (min-width: 1200px) { #fig-blow-too-many .fig-dn { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: var(--space-6); align-items: start; } #fig-blow-too-many .fig-drawing { display: contents; } #fig-blow-too-many [data-stage] { grid-column: 1; grid-row: 1; } #fig-blow-too-many .fig-notes { grid-column: 1; grid-row: 2; columns: 1; } #fig-blow-too-many .bt-plate { grid-column: 2; grid-row: 1 / span 2; max-width: none; margin: 0; } }
+#fig-seven-states .ws-o { pointer-events: none; }
+#fig-seven-states .ws-veil { fill: var(--dye-ksc-khadi); opacity: 0; }
+#fig-seven-states .ws-veil.xx-dim { opacity: 0.66; }
+#fig-seven-states .ws-no circle { r: calc(13px * var(--k, 1)); fill: var(--dye-lamp-black); }
+#fig-seven-states .ws-no .lab { fill: var(--photo-ink-1); }
+#fig-seven-states .fig-key { margin-block: 0 var(--space-4); }
+#fig-seven-states .ws-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: 0 0 var(--space-6); padding: 0; list-style: none; }
+#fig-seven-states .ws-row li { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule-strong); }
+@media (min-width: 640px) { #fig-seven-states .ws-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-seven-states .ws-row { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+#fig-seven-states .fig-status { min-height: 1.4em; margin: 0 0 var(--space-3); }
+#fig-seven-states .fig-body { background: none; }
+#fig-seven-states .ws-row .xx-dim { opacity: 1; }
+#fig-seven-states[data-on] .ws-row li:not(.xx-dim) { border-top-color: var(--ink-1); box-shadow: 0 -2px 0 var(--ink-1); }
+#fig-days-in-stone .tm-days > div > .tm-l { max-width: none; }
+#fig-days-in-stone .tm-days { display: grid; gap: var(--space-5); margin-top: var(--space-5); }
+#fig-days-in-stone .tm-days img { display: block; width: 100%; height: auto; }
+#fig-days-in-stone .tm-days [data-k="crev"] img, #fig-days-in-stone .tm-l1 { width: 39%; }
+#fig-days-in-stone .tm-l { display: grid; gap: 6px; margin-top: 6px; font: 400 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); }
+#fig-days-in-stone .tm-l b { display: block; color: var(--ink-1); font-weight: 600; }
+#fig-days-in-stone .tm-l1 { grid-template-columns: 4fr 1fr; }
+#fig-days-in-stone .tm-l2 { grid-template-columns: 8fr 5fr; }
+#fig-days-in-stone .tm-l span { white-space: nowrap; }
+#fig-days-in-stone .tm-days { margin-top: 0; }
+#fig-raking-sun .rs { display: grid; gap: var(--space-5); }
+#fig-raking-sun .rs > * { min-width: 0; }
+#fig-raking-sun .rs-stage { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: var(--radius-plate); }
+#fig-raking-sun .rs-stage img, #fig-raking-sun .rs-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#fig-raking-sun .rs-stage canvas { opacity: 0; touch-action: pan-y; }
+#fig-raking-sun.rs-on .rs-stage canvas { opacity: 1; }
+#fig-raking-sun.rs-on .armed canvas { touch-action: none; cursor: crosshair; }
+#fig-raking-sun .rs-ctl input { display: block; width: 100%; min-height: var(--target); margin: 0; accent-color: var(--indigo); }
+#fig-raking-sun .rs-ctl > .rs-e { max-width: none; }
+#fig-raking-sun .rs-e { display: flex; justify-content: space-between; font: 500 var(--text-caption)/1.3 var(--font-ui); color: var(--ink-3); }
+#fig-raking-sun .rs-side { display: grid; gap: var(--space-4); align-content: start; }
+#fig-raking-sun .rs-side [hidden] { display: none; }
+#fig-raking-sun .rs-side .kv-pick:not([hidden]) { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+#fig-raking-sun .rs-side .kv-btn { min-height: var(--target); }
+#fig-raking-sun .rs-side h4 { font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-raking-sun .rs-side .keep p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+@media (min-width: 1024px) { #fig-raking-sun .rs { grid-template-columns: minmax(0, 640px) minmax(0, 1fr); gap: var(--space-7); align-items: center; } }
+@media print { #fig-raking-sun .rs-ctl { display: none; } }
+#fig-raking-sun .rs-ctl > .rs-e { margin-top: var(--space-2); }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -91,6 +134,25 @@
 <p class="mk-more"><span class="s" data-src="f0bf86f4">Before the first cut, D’source’s documentation of Bhubaneswar’s stone carving says, its carvers still begin with a prayer asking Mother Earth’s forgiveness for cutting the stone, and for not wasting any stone.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig full" id="fig-seven-states" data-script="/monographs/konark-stone-carving/figures/fig-seven-states.js" data-facts="334a8ef6 7cc31d2e 63305081 9984b9e5 298aa044 a6e43f1e a8ef89fb 0c70f61d" aria-labelledby="fig-seven-states-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-seven-states-t">One wheel, seven states, each carved a little further than the last</h3>
+<p class="chart-dek">Every state is cut in one wheel, under one low light from the left. The seven are those of <a class="kv-figref inline" href="#fig-murti-stages" data-fig-ref></a>.</p>
+</figcaption>
+<div class="fig-stage"><div class="fig-art" style="--art-w: 1440; --art-h: 700; --art-phone-w: 390; --art-phone-h: 640"><picture><source media="(max-width: 767px)" srcset="/monographs/konark-stone-carving/drawings/wheel-seven-states-phone-960.webp" width="960" height="1575"><img src="/monographs/konark-stone-carving/drawings/wheel-seven-states-1920.webp" srcset="/monographs/konark-stone-carving/drawings/wheel-seven-states-1920.webp 1920w, /monographs/konark-stone-carving/drawings/wheel-seven-states-2560.webp 2560w" sizes="100vw" width="1920" height="933" alt="Half a stone wheel lying on a ledge, carved a little further from left to right. At the left only a drawn outline on the bare block, then the line scored in, then a roughed-out mass with chisel furrows, spokes and rim blocked out as planes, recesses full of drilled holes, a rim and spokes carved with toothed tool marks still on them, and at the right the finished wheel with scrolls, rosettes and beaded spokes. The light comes low from the left." loading="lazy" decoding="async"></picture>
+<svg class="ws-o art-desk" data-fit viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="ws-veil" data-k="s1" d="M720 658L40.0 658.0A680 680 0 0 1 107.3 363.0Z"/><g class="ws-no" transform="translate(101.9 516.9)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">1</text></g><path class="ws-veil" data-k="s2" d="M720 658L107.3 363.0A680 680 0 0 1 296.0 126.4Z"/><g class="ws-no" transform="translate(224.3 262.7)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">2</text></g><path class="ws-veil" data-k="s3" d="M720 658L296.0 126.4A680 680 0 0 1 568.7 -5.0Z"/><g class="ws-no" transform="translate(444.9 86.8)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">3</text></g><path class="ws-veil" data-k="s4" d="M720 658L568.7 -5.0A680 680 0 0 1 871.3 -5.0Z"/><g class="ws-no" transform="translate(720.0 24.0)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">4</text></g><path class="ws-veil" data-k="s5" d="M720 658L871.3 -5.0A680 680 0 0 1 1144.0 126.4Z"/><g class="ws-no" transform="translate(995.1 86.8)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">5</text></g><path class="ws-veil" data-k="s6" d="M720 658L1144.0 126.4A680 680 0 0 1 1332.7 363.0Z"/><g class="ws-no" transform="translate(1215.7 262.7)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">6</text></g><path class="ws-veil" data-k="s7" d="M720 658L1332.7 363.0A680 680 0 0 1 1400.0 658.0Z"/><g class="ws-no" transform="translate(1338.1 516.9)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">7</text></g></svg>
+<svg class="ws-o art-phone" data-fit viewBox="0 0 390 640" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="ws-veil" data-k="s1" d="M402 322L402.0 -38.0A360 360 0 0 0 245.8 -2.3Z"/><g class="ws-no" transform="translate(332.6 17.8)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">1</text></g><path class="ws-veil" data-k="s2" d="M402 322L245.8 -2.3A360 360 0 0 0 120.5 97.5Z"/><g class="ws-no" transform="translate(207.5 78.1)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">2</text></g><path class="ws-veil" data-k="s3" d="M402 322L120.5 97.5A360 360 0 0 0 51.0 241.9Z"/><g class="ws-no" transform="translate(120.9 186.6)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">3</text></g><path class="ws-veil" data-k="s4" d="M402 322L51.0 241.9A360 360 0 0 0 51.0 402.1Z"/><g class="ws-no" transform="translate(90.0 322.0)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">4</text></g><path class="ws-veil" data-k="s5" d="M402 322L51.0 402.1A360 360 0 0 0 120.5 546.5Z"/><g class="ws-no" transform="translate(120.9 457.4)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">5</text></g><path class="ws-veil" data-k="s6" d="M402 322L120.5 546.5A360 360 0 0 0 245.8 646.3Z"/><g class="ws-no" transform="translate(207.5 565.9)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">6</text></g><path class="ws-veil" data-k="s7" d="M402 322L245.8 646.3A360 360 0 0 0 402.0 682.0Z"/><g class="ws-no" transform="translate(332.6 626.2)"><circle r="15"/><text class="lab strong" text-anchor="middle" dy="0.35em">7</text></g></svg></div></div>
+<div class="fig-body"><p class="fig-status" data-fig-status role="status"></p><div class="fig-key" role="toolbar" aria-label="Show one state" hidden><button type="button" aria-pressed="false" data-c="s1">1 Pencil</button><button type="button" aria-pressed="false" data-c="s2">2 Scored</button><button type="button" aria-pressed="false" data-c="s3">3 Roughed out</button><button type="button" aria-pressed="false" data-c="s4">4 Planes</button><button type="button" aria-pressed="false" data-c="s5">5 Drilled</button><button type="button" aria-pressed="false" data-c="s6">6 Detailed</button><button type="button" aria-pressed="false" data-c="s7">7 Finished</button></div>
+<ol class="ws-row"><li data-k="s1"><p class="xx-n"><b>1</b>Pencil</p><p class="xx-t">the outline drawn on the sized block</p></li><li data-k="s2"><p class="xx-n"><b>2</b>Scored</p><p class="xx-t">the pencil line cut in with a tool</p></li><li data-k="s3"><p class="xx-n"><b>3</b>Roughed out</p><p class="xx-t">the outer stone knocked away</p></li><li data-k="s4"><p class="xx-n"><b>4</b>Planes</p><p class="xx-t">the block broken into its main planes</p></li><li data-k="s5"><p class="xx-n"><b>5</b>Drilled</p><p class="xx-t">recesses drilled to depth</p></li><li data-k="s6"><p class="xx-n"><b>6</b>Detailed</p><p class="xx-t">features carved, tool marks left</p></li><li data-k="s7"><p class="xx-n"><b>7</b>Finished</p><p class="xx-t">tool marks gone, surfaces finished</p></li></ol>
+</div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn after a wheel of the Sun Temple in a <a href="https://commons.wikimedia.org/wiki/File:Wheel_engraved_in_the_13th_century_built_Konark_Sun_Temple_in_Orissa,_India.jpg" rel="noopener" target="_blank">photograph by Joydeep Chakraborty</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via Wikimedia Commons, and this drawing is under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">same licence</a>. The states are drawn, not photographed. The first line is in pencil, as the carver of <a class="kv-figref inline" href="#fig-pencil-line" data-fig-ref></a> draws it. The spokes and their medallions stand as in the photograph; the carving inside them and on the rim is simplified: rosettes stand where the wheel has figures, plain spirals where its rim is carved. The states are those of today’s carvers and the GI journal; no source here records how the temple’s own wheels were cut.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
 </div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-murti-stages" data-script="/monographs/konark-stone-carving/figures/fig-murti-stages.js" data-facts="334a8ef6 7cc31d2e 63305081 0c70f61d a8ef89fb" aria-labelledby="fig-murti-stages-t">
@@ -114,7 +176,7 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 7 states</summary><div class="fig-scroll" role="region" aria-label="The seven states drawn, and the stage each shows" tabindex="0"><table><caption>The seven states drawn, and the stage each shows</caption><thead><tr><th scope="col">State</th><th scope="col">What the drawing shows</th><th scope="col">Told in</th></tr></thead><tbody><tr><th scope="row">1 Pencil</th><td>the outline in pencil on the sized block</td><td>Fig. 30, the pencil line</td></tr><tr><th scope="row">2 Scored</th><td>the outline cut in as a groove</td><td>Fig. 30, the pencil line</td></tr><tr><th scope="row">3 Roughed out</th><td>the outer stone knocked away, chisel marks on the facets</td><td>the carver’s rough-shaping with a tagi, Fig. 33</td></tr><tr><th scope="row">4 Planes</th><td>the block broken into main planes</td><td>the GI journal’s main planes</td></tr><tr><th scope="row">5 Drilled</th><td>holes drilled into the recesses</td><td>the GI journal’s drilling</td></tr><tr><th scope="row">6 Detailed</th><td>face, hair and ears carved, tool marks left</td><td>the carver’s shaping; the GI’s intricate work</td></tr><tr><th scope="row">7 Finished</th><td>tool marks gone, surfaces finished</td><td>the GI’s finished surfaces; Fig. 37</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>All 7 states</summary><div class="fig-scroll" role="region" aria-label="The seven states drawn, and the stage each shows" tabindex="0"><table><caption>The seven states drawn, and the stage each shows</caption><thead><tr><th scope="col">State</th><th scope="col">What the drawing shows</th><th scope="col">Told in</th></tr></thead><tbody><tr><th scope="row">1 Pencil</th><td>the outline in pencil on the sized block</td><td>Fig. 28, the pencil line</td></tr><tr><th scope="row">2 Scored</th><td>the outline cut in as a groove</td><td>Fig. 28, the pencil line</td></tr><tr><th scope="row">3 Roughed out</th><td>the outer stone knocked away, chisel marks on the facets</td><td>the carver’s rough-shaping with a tagi, Fig. 32</td></tr><tr><th scope="row">4 Planes</th><td>the block broken into main planes</td><td>the GI journal’s main planes</td></tr><tr><th scope="row">5 Drilled</th><td>holes drilled into the recesses</td><td>the GI journal’s drilling</td></tr><tr><th scope="row">6 Detailed</th><td>face, hair and ears carved, tool marks left</td><td>the carver’s shaping; the GI’s intricate work</td></tr><tr><th scope="row">7 Finished</th><td>tool marks gone, surfaces finished</td><td>the GI’s finished surfaces; Fig. 37</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
@@ -160,6 +222,20 @@
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
 <details class="fig-table"><summary>All 4 values</summary><div class="fig-scroll" role="region" aria-label="What stays and what is carved away, as two carvers give it" tabindex="0"><table><caption>What stays and what is carved away, as two carvers give it</caption><thead><tr><th scope="col">Stone worked</th><th scope="col">Stays in the murti</th><th scope="col">Carved away</th></tr></thead><tbody><tr><th scope="row">1 kg</th><td>300 to 350 g</td><td>600 to 700 g</td></tr><tr><th scope="row">10 kg</th><td>3 to 3.5 kg</td><td>6 to 7 kg</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-days-in-stone" data-facts="f8a10545 b22cb620" aria-labelledby="fig-days-in-stone-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-days-in-stone-t">The days, cut in stone: one cell for each</h3>
+<p class="chart-dek">A cell cut deep is a day in the crevices, or on hair, face and ears. A plain cell is a day on the rest. The faint cells are the days a carver gives as a range.</p>
+</figcaption>
+<div class="fig-body"><div class="tm-days"><div data-k="crev"><p class="ah">For each day on the rest, four in the crevices</p><img src="/monographs/konark-stone-carving/drawings/days-one.webp" width="1013" height="351" alt="Four cells cut deep, with curls standing in shadow, and one plain cell." loading="lazy" decoding="async"><p class="tm-l tm-l1"><span><b>4 days</b> the crevices</span><span><b>1 day</b> the rest</span></p></div><div data-k="hard"><p class="ah">Hard stone, diamond tools, one cell a day</p><img src="/monographs/konark-stone-carving/drawings/days-two.webp" width="2597" height="350" alt="Seven cells cut deep with curls and an eighth cut only faintly, then four plain cells and a fifth only faintly raised." loading="lazy" decoding="async"><p class="tm-l tm-l2"><span><b>7 to 8 days</b> hair, face and ears</span><span><b>4 to 5 days</b> the rest</span></p></div></div></div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn, not photographed. The days were told in two interviews and stand in <a class="kv-figref inline" href="#fig-time-map" data-fig-ref></a> as well. The first row is a ratio, not the time of a whole piece. In the second, the carver gives 4 to 5 days for hard stone worked with diamond tools; that these are the rest of the piece is this page’s reading.</p>
+<p class="src-line" data-src-line></p>
 </div>
 </figure>
 </div>
@@ -242,6 +318,28 @@
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
 <details class="fig-table"><summary>All 6 finishes</summary><div class="fig-scroll" role="region" aria-label="The finishes in their order" tabindex="0"><table><caption>The finishes in their order</caption><thead><tr><th scope="col">Step</th><th scope="col">Finish</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">1</th><td>file marks smoothed by sanding</td><td>EPCH report</td></tr><tr><th scope="row">2</th><td>rubbed on an earthen slate before polishing</td><td>a carver at the Centre’s workshop</td></tr><tr><th scope="row">3</th><td>sandpaper from 36</td><td>a carver at the Centre’s workshop</td></tr><tr><th scope="row">4</th><td>up to 3000 paper, not on soft stone</td><td>a carver at the Centre’s workshop</td></tr><tr><th scope="row">5</th><td>traditional powder on a moist muslin cloth</td><td>EPCH report</td></tr><tr><th scope="row">6</th><td>zinc powder, the final polish</td><td>EPCH report</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-raking-sun" data-script="/monographs/konark-stone-carving/figures/fig-raking-sun.js" data-facts="4d68d9c2 63305081 298aa044" aria-labelledby="fig-raking-sun-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-raking-sun-t">Take down the stone, move the sun</h3>
+<p class="chart-dek">Draw the chisel across the wheel: each pass takes off one layer. Then move the sun, and see what the shadows find.</p>
+</figcaption>
+<div class="fig-body"><div class="rs">
+<div class="rs-stage"><img src="/monographs/konark-stone-carving/drawings/raking-sun-900.webp" width="900" height="900" alt="A stone wheel, half taken down. At the left the drawn outline of the spokes on the bare block; across the middle a ragged ledge of chisel furrows; at the right the finished wheel, its rim scrolls, spokes and rosettes throwing long shadows to the lower left." loading="lazy" decoding="async"><canvas aria-hidden="true"></canvas></div>
+<div class="rs-side">
+<div class="rs-ctl" hidden><label class="ah" for="fig-raking-sun-r">The sun: <span data-hour>Morning</span></label><input id="fig-raking-sun-r" type="range" min="0" max="100" step="1" value="22" aria-valuetext="Morning"><p class="rs-e" aria-hidden="true"><span>early</span><span>noon</span><span>late</span></p></div>
+<div class="rs-ctl kv-pick" hidden><button class="kv-btn sm" type="button" data-a="chisel" aria-pressed="false">Take the chisel</button><button class="kv-btn sm" type="button" data-a="layer">Take one layer off everywhere</button><button class="kv-btn sm" type="button" data-a="fresh">A fresh block</button><button class="kv-btn sm" type="button" data-a="first">As at first</button></div>
+<p class="fig-status" data-fig-status role="status"></p>
+<div class="keep"><h4>One way only</h4><p><span class="s" data-src="4d68d9c2">Stone once cut off is thrown away and cannot be used for anything, a carver said, unlike clay, which can be kneaded again with water, because stone has no stickiness.</span></p></div>
+<div class="keep"><h4>What a low sun shows</h4><p>Leave a part unfinished and move the sun to the evening: the tool marks stand up in it. <span class="s" data-src="63305081">After the rough body outline, the intricate work is made, and the tool marks are then removed with flat chisels.</span></p></div>
+</div></div></div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn after a wheel of the Sun Temple in a <a href="https://commons.wikimedia.org/wiki/File:Wheel_engraved_in_the_13th_century_built_Konark_Sun_Temple_in_Orissa,_India.jpg" rel="noopener" target="_blank">photograph by Joydeep Chakraborty</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via Wikimedia Commons, and this drawing is under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">same licence</a>. The first line is in pencil, as in <a class="kv-figref inline" href="#fig-pencil-line" data-fig-ref></a>. The spokes and their medallions stand as in the photograph; the carving inside them and on the rim is simplified: rosettes stand where the wheel has figures, plain spirals where its rim is carved. The order of the work is that of today’s carvers and the GI journal; no source here records how the temple’s own wheels were cut. The sun goes as over a wall that faces south: from the right in the morning, from the left in the evening. The stone, its layers and its light are worked out by the page; nothing here is a photograph.</p>
+<p class="src-line" data-src-line></p>
 </div>
 </figure>
 </div>

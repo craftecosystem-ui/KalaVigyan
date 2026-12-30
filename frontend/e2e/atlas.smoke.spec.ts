@@ -5,7 +5,7 @@ import { gunzipSync } from "node:zlib";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Browser, type Page } from "@playwright/test";
 
-import { readerCrafts } from "../lib/atlasCollection";
+import { readerCrafts } from "../lib/craftLinks";
 import { parseCraftCatalogue } from "../lib/craftCatalogueContract";
 import { handmadeMonographs } from "../next.config";
 
@@ -47,7 +47,7 @@ const classes = (page: Page) => page.getByTestId("craft-class").evaluateAll((fou
 const cards = (page: Page) => page.getByTestId("atlas-collection").locator('[data-testid="photo-card"], [data-testid="collection-plate"]');
 
 async function picturesDrawn(page: Page): Promise<void> {
-  for (const image of await page.getByTestId("atlas-collection").locator("img").all()) {
+  for (const image of await page.getByTestId("atlas-collection").locator("img:visible").all()) {
     await image.scrollIntoViewIfNeeded();
     await expect.soft(image).toHaveJSProperty("complete", true, { timeout: PICTURE_TIMEOUT_MS });
     expect.soft(await image.evaluate((node) => (node as HTMLImageElement).naturalWidth), `a picture that did not load: ${await image.getAttribute("src")}`).toBeGreaterThan(0);

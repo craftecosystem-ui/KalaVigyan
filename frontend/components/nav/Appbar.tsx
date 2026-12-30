@@ -24,12 +24,12 @@ function Lockup({ brand }: { brand: AppbarBrand }) {
   );
 }
 
-export function Appbar({ brandHref, tone = "page", brand = "full", overlay = false, children }: { brandHref: string; tone?: AppbarTone; brand?: AppbarBrand; overlay?: boolean; children?: ReactNode }) {
+export function Appbar({ brandHref, tone = "page", brand = "full", overlay = false, brandAhead = true, children }: { brandHref: string; tone?: AppbarTone; brand?: AppbarBrand; overlay?: boolean; brandAhead?: boolean; children?: ReactNode }) {
   const photo = tone === "photo";
   return (
     <header className={cn("kv-bar", photo && "kv-on-photo")} data-tone={photo ? "photo" : undefined} data-overlay={overlay ? "" : undefined} data-testid="appbar">
       <div className="kv-shell-wrap kv-bar-in flex-wrap">
-        <SiteLink href={brandHref} className="kv-bar-brand">
+        <SiteLink href={brandHref} ahead={brandAhead} className="kv-bar-brand">
           <Lockup brand={brand} />
         </SiteLink>
         {children}

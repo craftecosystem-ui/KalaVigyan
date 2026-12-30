@@ -9,7 +9,7 @@ import { AnchoredPopover } from "@/components/ui/AnchoredPopover";
 import { Sheet } from "@/components/ui/Sheet";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { TextLink } from "@/components/ui/TextLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 
 export type PanelSurface = "popover" | "sheet";
 

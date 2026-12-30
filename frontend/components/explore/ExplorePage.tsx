@@ -43,7 +43,7 @@ function Door({ view, lead = false, side = "start", kicker }: { view: DoorView; 
   return (
     <section
       aria-labelledby={`door-${door.key}`}
-      className={cn("grid min-w-0 gap-4 break-inside-avoid lg:grid-cols-12 lg:gap-x-10", lead ? null : "border-t border-ink-1 pt-6 lg:pt-10")}
+      className={cn("kv-door grid min-w-0 gap-4 break-inside-avoid lg:grid-cols-12 lg:gap-x-10", lead ? null : "border-t border-ink-1 pt-6 lg:pt-10")}
       data-testid="explore-door"
       data-door={door.key}
       data-lead={lead ? "" : undefined}
@@ -68,7 +68,7 @@ export function ExplorePage({ view }: { view: ExploreView }) {
         <h1 className="font-headline text-h2 text-ink-1">Explore</h1>
         {lead ? null : (
           <p className="font-ui text-ui">
-            <SiteLink href="/crafts" className="kv-link pointer-coarse:min-h-11">
+            <SiteLink href="/crafts" ahead={false} className="kv-link pointer-coarse:min-h-11">
               Browse every craft
             </SiteLink>
           </p>

@@ -21,6 +21,7 @@
 #salt .trio { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
 #salt .trio > * { min-width: 0; margin: 0; }
 @media (min-width: 768px) { #salt .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } #salt .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 768px) and (max-width: 1023px) { #salt :is(#fig-salt-year, #fig-salt-skin) .trio { grid-template-columns: repeat(4, minmax(0, 1fr)); } #salt :is(#fig-salt-year, #fig-salt-skin) .trio > * { grid-column: span 2; } #salt :is(#fig-salt-year, #fig-salt-skin) .trio > :first-child { grid-column: 2 / span 2; } }
 @media print { #salt .kv-pick { display: none; } }
 #salt .edge { stroke: var(--dye-mss-ink); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; } #salt .cardf { fill: var(--dye-mss-card); }
 #salt .pair .plate + .plate, #salt .sides + .plate { margin-top: var(--space-5); }

@@ -8,6 +8,7 @@
 #hill svg[data-fit] .pin.on text { fill: var(--dye-mss-card); }
 #hill svg[data-fit] .tag { display: none; fill: var(--dye-mss-ink); font-weight: 600; paint-order: stroke; stroke: var(--dye-mss-card); stroke-width: 5px; stroke-linejoin: round; vector-effect: non-scaling-stroke; transform: translate(calc(17px * var(--k, 1)), calc(4px * var(--k, 1))); }
 #hill svg[data-fit] .tag.l { text-anchor: end; transform: translate(calc(-17px * var(--k, 1)), calc(4px * var(--k, 1))); }
+@media (min-width: 1024px) and (max-width: 1199px) { #hill #pic-unfinished-grid-close svg[data-fit] .tag[x="1330"] { transform: translate(calc(-12px * var(--k, 1)), calc(28px * var(--k, 1))); } #hill #pic-split-block-row-of-slots svg[data-fit] .tag { transform: translate(0, calc(4px * var(--k, 1))); } }
 #hill .mk path { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
 #hill .mk .halo { stroke: var(--dye-mss-ink); stroke-width: 5; }
 #hill .mk .line { stroke: var(--dye-mss-card); stroke-width: 2.4; }
@@ -64,6 +65,15 @@
 #hill .wh-rule { font: 500 var(--text-h3)/1.35 var(--font-headline); }
 #hill .wh-more h4 { margin-bottom: 4px; font: 600 var(--text-label)/1.3 var(--font-ui); }
 #hill .wh-more p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+#fig-stopped-stone { --stage-ground: color-mix(in srgb, var(--dye-mss-ink) 60%, black); }
+#fig-stopped-stone .fig-stage { position: relative; }
+#fig-stopped-stone .ss-say { margin: 0; padding: var(--space-5) var(--fig-side); font: 400 var(--text-body)/1.45 var(--font-reading); color: var(--dye-mss-card); }
+#fig-stopped-stone .ss-say .kcite { color: inherit; }
+@media (min-width: 1024px) {
+  #fig-stopped-stone .ss-say { position: absolute; top: 38.5%; left: calc(50% + min(100%, 2560px) * 0.158); display: flex; align-items: center; box-sizing: border-box; width: calc(min(100%, 2560px) * 0.325); height: 28%; padding: 0; }
+  #fig-stopped-stone .ss-say > .s { min-width: 0; }
+}
+@media (min-width: 1024px) { #fig-stopped-stone .ss-say { font-size: clamp(1.0625rem, 1.6vw, 2.5rem); } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -125,6 +135,18 @@
 </div>
 </figure>
 </div>
+<div class="spread"><figure class="kv-fig full" id="fig-stopped-stone" data-facts="1f4d2ea2" aria-labelledby="fig-stopped-stone-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-stopped-stone-t">Worked from the top down, and stopped</h3>
+</figcaption>
+<div class="fig-stage"><div class="fig-art" style="--art-w: 1440; --art-h: 900; --art-phone-w: 1170; --art-phone-h: 1220"><picture><source media="(max-width: 767px)" srcset="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-stopped-stone-upright-1170.webp"><img src="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-stopped-stone-1440.webp" srcset="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-stopped-stone-1440.webp 1440w, /monographs/mahabalipuram-stone-sculpture/drawings/drawn-stopped-stone-2400.webp 2400w" sizes="100vw" width="1440" height="900" alt="The word Mahabalipuram cut into one block of stone in three rows. Maha, at the top, is finished and polished black. Bali, below it, is blocked out in squares. Puram, at the foot, is only a red outline on raw brown rock." loading="lazy" decoding="sync"></picture></div>
+<p class="ss-say"><span class="s" data-src="1f4d2ea2">“Not a single one is quite finished”, an old survey says of the antiquities here.</span></p></div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn, not photographed. The town’s name is worked in the order the carvers worked a ratha, the top first: see <a class="kv-figref inline" href="#fig-ratha-from-boulder" data-fig-ref></a>. The black polish at the top and the red line at the foot are the drawing’s own; no source here gives either to the hill.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-wood-in-stone" data-script="/monographs/mahabalipuram-stone-sculpture/figures/fig-wood-in-stone.js" data-facts="dd13b88f 9ff13d20" aria-labelledby="fig-wood-in-stone-t">
 <figcaption>

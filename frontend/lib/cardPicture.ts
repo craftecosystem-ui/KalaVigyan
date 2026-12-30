@@ -27,11 +27,40 @@ export type ListedPicture = {
   site: string;
   changes: string | null;
   focus: string | null;
+  maker?: string;
+  objectNumber?: string;
 };
 
+export const USED_BY_PERMISSION = "used by permission";
 export const LISTED_PICTURES_PATH = "/craft-pictures";
 
-const LISTED = listed as Record<string, ListedPicture>;
+type WrittenPicture = Pick<ListedPicture, "width" | "height" | "alt" | "author" | "licence" | "pageUrl"> & Partial<ListedPicture>;
+
+const LICENCE_PAGES: Record<string, string> = {
+  "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0",
+  "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0",
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0",
+  "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0",
+  "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0",
+  "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0",
+  "CC0": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "Public domain": "https://creativecommons.org/publicdomain/mark/1.0/"
+};
+
+function filled(slug: string, written: WrittenPicture): ListedPicture {
+  return {
+    file: `${slug.toLowerCase()}.jpg`,
+    note: null,
+    licenceUrl: LICENCE_PAGES[written.licence] ?? null,
+    site: "Wikimedia Commons",
+    changes: "resized",
+    focus: null,
+    ...written
+  };
+}
+
+export const LISTED_PICTURES: Readonly<Record<string, ListedPicture>> = Object.fromEntries(Object.entries(listed as Record<string, WrittenPicture>).map(([slug, written]) => [slug, filled(slug, written)]));
+
 const NONE = "{}";
 const COMMONS_SITE = /commons\.wikimedia\.org|wikimedia commons/i;
 
@@ -43,6 +72,12 @@ export function ownPagePicture(slug: string): CardPicture | null {
   return read.pictures[slug.toLowerCase()] ?? null;
 }
 
+function listedCredit(picture: ListedPicture): string {
+  const from = picture.licence === USED_BY_PERMISSION ? picture.objectNumber : `via ${picture.site}`;
+  const photo = [`Photo: ${picture.author}`, picture.licence, from, picture.changes].filter(Boolean).join(", ");
+  return picture.maker ? `Work: ${picture.maker}. ${photo}` : photo;
+}
+
 export function listedPicture(picture: ListedPicture): CardPicture {
   return {
     src: `${LISTED_PICTURES_PATH}/${picture.file}`,
@@ -50,7 +85,7 @@ export function listedPicture(picture: ListedPicture): CardPicture {
     height: picture.height,
     alt: picture.alt,
     note: picture.note,
-    credit: [`Photo: ${picture.author}`, picture.licence, `via ${picture.site}`, picture.changes].filter(Boolean).join(", "),
+    credit: listedCredit(picture),
     pageUrl: picture.pageUrl,
     licenceUrl: picture.licenceUrl,
     focus: picture.focus
@@ -69,7 +104,7 @@ function heroPicture(hero: CatalogueHero): CardPicture {
 export function cardPicture(craft: Pick<CatalogueCraft, "slug" | "hero">): CardPicture | null {
   const own = ownPagePicture(craft.slug);
   if (own) return own;
-  const found = LISTED[craft.slug];
+  const found = LISTED_PICTURES[craft.slug];
   if (found) return listedPicture(found);
   return craft.hero ? heroPicture(craft.hero) : null;
 }

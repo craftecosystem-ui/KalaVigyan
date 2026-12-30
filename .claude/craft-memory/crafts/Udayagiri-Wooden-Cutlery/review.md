@@ -253,3 +253,54 @@ The page's earlier verdict stands for everything outside the shelf.
 Verdict: PASS
 
 Page: fcddacfa398085fd
+
+## Review: the four new drawings, second look, 2026-12-31
+
+Page at commit e4156337. Render: run 52820135699 on the mended page (3071f9f0). After it only three things changed on the page: the plank at rest in Fig. 36, one full stop in the caption of Fig. 31, and the columns of the word list. Figs. 31 and 36 were seen again after those changes, at 390 and 1440.
+
+### Method
+
+- **What is new.** Fig. 5 (`fig-spoon-twice`), Fig. 23 (`fig-mk-boards`), Fig. 31 (`fig-gr-length`), Fig. 36 (`fig-gr-plank`). A comparison of the page's visible words with `origin/main` finds no other new sentence and no lost one; only figure numbers and source counts moved on.
+- **Seen by eye.** The four figures at 390 and 1440, between them in light and dark; Figs. 5, 31 and 36 at 2560 light. Without script, Fig. 23 at 1440 and Fig. 36 at 390 and 1440. Fig. 36 with the spoon over the knot. The seven drawings of Fig. 23 also by themselves, as committed.
+- **Facts.** Every fact the four figures name was read with its quotes in the craft's `citations.json`; six of them also on the KalaVigyan server. The sources themselves were not opened.
+- **Reckoned again.** The code of Fig. 36 was run over 12,096 places on the plank, and over the cases that failed at the first look.
+- **Not judged.** That the old figures are unchanged: a machine check proves it. Mouse, finger and keys were judged from the code and the run's report, not tried by hand.
+
+### The six points of the first look
+
+1. **Fig. 36 broke its own rule.** Mended: the hidden weight is gone, and the plain weakest place is told and judged. The spoon that was told 34 per cent is now told 19 and splits; the slider at 20 degrees gives 32 and splits. In none of the 12,096 places does a spoon hold against the rule.
+2. **A knot in the bowl.** Mended: the whole outline is tested. Bowl, handle and pierced end each get their own answer: "The bowl lies over the knot: cut there, the wood leaves a hole."
+3. **The sources of Fig. 23.** Mended: 316e167d and b11820ce stand beside 99ef8b3f, and the source line names the Centre's report.
+4. **The wood that paled.** Mended: one wood on all seven boards, three blocks on the first, and the caption says that the colour is the drawing's.
+5. **Sizes promised in Fig. 6.** Mended: "The one size on record, a six-inch order, is in Fig. 6."
+6. **Rays and labels of Fig. 31.** Mended: the ray without a label is gone and "along the grain" has its ray. "Across" is the blunt end of the shape itself and has no pale line of its own; its label stands at that end.
+
+### The small points
+
+All mended: the handle that "comes apart" is no longer claimed; the knot is seen once after it falls, with a dark hole where it was; Fig. 5 says that ten times is its own scale and that its colours are no named woods; the bowl on boards 3 and 4 is whole; Fig. 31 points to Fig. 32 for the table; Fig. 36 says what it adds to Fig. 37 and how to use a finger; the labels of Fig. 5 are larger at 2560.
+
+### New faults
+
+None found. Links and source numbers are legible in light and dark. The links to Figs. 1, 6, 24, 31, 32 and 37 name the right figures.
+
+### Left to taste
+
+- A thin pale line along the blunt end of Fig. 31 would make "across" a stick like the others.
+
+### Verdict
+
+The figure that judges a spoon now keeps its own rule, and the drawings own what is theirs.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit e4156337. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- The photographs opening chapters 6 and 15 stand 32 px below the text above them, and "Two more satellite counts" in Fig. 44 has room above it.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
+
+The page as released:
+
+Page: afa0e6b9657db41b

@@ -1,3 +1,10 @@
 .kv-why-here {
   margin-block: 3rem;
 }
+
+@media (min-width: 1024px) {
+  :is(.kv-ground-body, [data-testid="why-here"] > .mt-5.grid) > :first-child {
+    position: sticky;
+    top: 72px;
+  }
+}

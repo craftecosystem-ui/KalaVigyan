@@ -105,3 +105,13 @@ test("choosing a craft place on the map opens the ground measured there", () => 
   const html = renderToStaticMarkup(createElement(PlaceGroundView, { ground, headingId: "g" }));
   for (const text of ["The ground here", "Kachchh district", "300–600 m", "ETOPO1, sha256 abcdef012345", "Natural Earth 1:10m rivers, 5.0.0"]) expect(html).toContain(text);
 });
+
+test("the map of Ajrakh's stored page stays beside its text from 1024 px, and lies still below that", async ({ page }) => {
+  const stored = readFileSync(join(__dirname, "..", "..", "backend", "app", "data", "monographs", "Kutch-Ajrakh", "fragments", "kutch-ajrakh__geography__why-here.html"), "utf8");
+  const sheet = readFileSync(join(__dirname, "..", "components", "map", "place-context", "placeContext.css"), "utf8");
+  await page.setContent(`<style>${sheet}</style>${stored}`);
+  for (const [width, position] of [[1023, "static"], [1024, "sticky"], [1440, "sticky"]] as const) {
+    await page.setViewportSize({ width, height: 900 });
+    await expect(page.locator('[data-testid="why-here"] > div').first().locator(":scope > div").first()).toHaveCSS("position", position);
+  }
+});

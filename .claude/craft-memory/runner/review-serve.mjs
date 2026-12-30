@@ -1,6 +1,6 @@
 import { readFile, stat } from "node:fs/promises";
 import { createServer } from "node:http";
-import { extname, resolve, sep } from "node:path";
+import { basename, extname, resolve, sep } from "node:path";
 import { gzipSync } from "node:zlib";
 
 const TYPES = {
@@ -31,6 +31,7 @@ const TYPES = {
 const COMPRESSED = new Set([".html", ".css", ".js", ".mjs", ".json", ".svg", ".txt", ".vtt", ".xml"]);
 const SITE_API = "/api/";
 const INDEX = "index.html";
+const FIGURES = "monographs/kit/figures.css";
 
 function refuse(response, status) {
   response.writeHead(status, { "Content-Type": "text/plain; charset=utf-8" });
@@ -47,10 +48,17 @@ async function servedFile(root, pathname) {
   return (await stat(index).catch(() => null))?.isFile() ? index : null;
 }
 
-async function sendFile(request, response, path) {
+async function withFigures(root, page) {
+  const styles = await readFile(resolve(root, FIGURES), "utf8").catch(() => null);
+  if (styles === null) return page;
+  return Buffer.from(page.toString("utf8").replace("</head>", () => `<style>\n${styles}</style>\n</head>`).replace("<body>", '<body class="kv-wide">'));
+}
+
+async function sendFile(request, response, path, root) {
   const suffix = extname(path).toLowerCase();
   const headers = { "Content-Type": TYPES[suffix] ?? "application/octet-stream", "Cache-Control": "no-store" };
   let body = await readFile(path);
+  if (basename(path) === INDEX) body = await withFigures(root, body);
   if (COMPRESSED.has(suffix) && /\bgzip\b/.test(request.headers["accept-encoding"] ?? "")) {
     body = gzipSync(body);
     headers["Content-Encoding"] = "gzip";
@@ -71,7 +79,7 @@ async function answer(root, site, request, response) {
   const { pathname } = new URL(request.url ?? "/", "http://review.invalid");
   if (pathname.startsWith(SITE_API)) return fromSite(request, response, site);
   const path = await servedFile(root, pathname).catch(() => null);
-  return path === null ? refuse(response, 404) : sendFile(request, response, path);
+  return path === null ? refuse(response, 404) : sendFile(request, response, path, root);
 }
 
 export async function serveStatic(root, site) {

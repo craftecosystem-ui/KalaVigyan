@@ -12,6 +12,7 @@ export type MoleculeScene = {
 };
 export type MoleculeViewer = { show: (element: HTMLElement, sdf: string) => MoleculeScene | null };
 export type SceneViewer = Pick<GLViewer, "rotate" | "zoom" | "spin" | "getCanvas" | "clear" | "destroy">;
+export type DrawnViewer = Pick<GLViewer, "resize" | "getRenderer">;
 export type HeldListener = { target: EventTarget; type: string; listener: EventListenerOrEventListenerObject; options: boolean | EventListenerOptions | undefined };
 type Adding = EventTarget["addEventListener"];
 
@@ -24,6 +25,47 @@ export const SPIN_STEPS_PER_SECOND = 40;
 export const SPIN_SPEED = TURN_DEGREES_PER_SECOND / SPIN_STEPS_PER_SECOND;
 
 let loading: Promise<MoleculeViewer> | null = null;
+let lastTurn: Promise<void> = Promise.resolve();
+
+function nextTask(): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, 0));
+}
+
+export function inTurn<T>(draw: () => T, rest: () => Promise<void> = nextTask): Promise<T> {
+  const drawn = lastTurn.then(rest).then(draw);
+  lastTurn = drawn.then(
+    () => undefined,
+    () => undefined
+  );
+  return drawn;
+}
+
+export function withoutDrawing(viewer: Pick<DrawnViewer, "getRenderer">, change: () => void): void {
+  const renderer: { render?: unknown } = viewer.getRenderer();
+  const own = Object.getOwnPropertyDescriptor(renderer, "render");
+  Object.defineProperty(renderer, "render", { value: () => undefined, configurable: true, writable: true });
+  try {
+    change();
+  } finally {
+    if (own) Object.defineProperty(renderer, "render", own);
+    else delete renderer.render;
+  }
+}
+
+function drawnSize(element: HTMLElement): string {
+  return `${element.offsetWidth}x${element.offsetHeight}@${window.devicePixelRatio}`;
+}
+
+export function resizesOnlyWhenChanged(viewer: DrawnViewer, element: HTMLElement, size: (element: HTMLElement) => string = drawnSize): void {
+  const resize = viewer.resize.bind(viewer);
+  let drawn = size(element);
+  viewer.resize = () => {
+    const now = size(element);
+    if (now === drawn && !viewer.getRenderer().isLost()) return viewer as GLViewer;
+    drawn = now;
+    return resize();
+  };
+}
 
 function contextOf(canvas: HTMLCanvasElement): WebGLRenderingContext | WebGL2RenderingContext | null {
   return canvas.getContext("webgl2") ?? canvas.getContext("webgl");
@@ -120,8 +162,9 @@ function viewerOf(module: ThreeDmol & { default?: ThreeDmol }): MoleculeViewer {
       const { viewer, held } = found;
       viewer.addModel(sdf, "sdf");
       viewer.setStyle({}, { stick: { ...MOLECULE_STYLE.stick }, sphere: { ...MOLECULE_STYLE.sphere } });
-      viewer.zoomTo();
+      withoutDrawing(viewer, () => viewer.zoomTo());
       viewer.render();
+      resizesOnlyWhenChanged(viewer, element);
       return moleculeScene(viewer, element, held);
     }
   };

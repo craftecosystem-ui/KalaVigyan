@@ -79,6 +79,7 @@
 
   @container kv-bar (max-width: 39.99em) {
     .kv-pnav {
+      flex-wrap: wrap;
       justify-content: space-between;
       gap: 0;
     }

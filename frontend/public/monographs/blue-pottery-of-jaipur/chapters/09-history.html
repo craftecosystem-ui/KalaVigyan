@@ -11,6 +11,11 @@
 #history .fig-list .lh .when { font-weight: 400; color: var(--ink-3); }
 #history .fig-list .lh .when::before { content: " · "; }
 #history .fig-list .ptr { font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1024px) and (max-width: 1535px) {
+#fig-kite .fig-list, #fig-delhi .fig-list, #fig-revivals .fig-foot .fig-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+#fig-road .fig-list { display: block; columns: 2; column-gap: var(--space-6); }
+#fig-road .fig-list > li { break-inside: avoid; margin-bottom: 14px; }
+}
 #history .fig-key .k-no { font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
 #fig-road .road-panels { display: grid; gap: 16px; }
 #fig-arrival .tick.alt { stroke-dasharray: 3 2; }
@@ -149,6 +154,8 @@
 #fig-register .register .by { grid-column: 2; color: var(--ink-3); }
 #fig-register .register > li.differ { border-inline-start: 2px solid var(--madder); padding-inline-start: 10px; }
 @media (min-width: 640px) { #fig-register .register > li { grid-template-columns: 76px minmax(0, 1fr) minmax(0, 0.6fr); } #fig-register .register .by { grid-column: 3; } }
+#fig-catalogue svg[data-fit] g.spec { transform: translateY(-4px); }
+#fig-catalogue svg[data-fit] .lab[x="18"][y="204"] { transform: translateY(3px); }
 #fig-catalogue svg { display: block; width: 100%; max-width: 480px; margin-inline: auto; }
 #history .hs-pair { display: grid; gap: var(--space-6); align-items: start; }
 #history .hs-pair > .kv-fig { margin-block: 8px; }

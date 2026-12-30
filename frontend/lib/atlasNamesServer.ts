@@ -1,4 +1,4 @@
-import { readerCrafts } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/craftLinks";
 import { shownName, type NamedCraft } from "@/lib/atlasNames";
 import type { CatalogueCraft, CraftCatalogue } from "@/lib/craftCatalogueContract";
 import { craftOrder, isMonograph } from "@/lib/craftOrder";

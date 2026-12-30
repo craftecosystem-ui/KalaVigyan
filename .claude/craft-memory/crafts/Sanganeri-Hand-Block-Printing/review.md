@@ -276,3 +276,55 @@ Chapters passing: all 17 (01 opening, 02 answer, 03 cloth, 04 block, 05 making, 
 Verdict: PASS
 
 Page: db98ed1e4516d519
+
+## Review: what is new on Sanganeri Hand Block Printing, second look
+
+Verdict: PASS
+
+Version: commit dc8154ec. Scope: the two new figures, and everything that changed on this page since the first look. That the older figures are unchanged is proven by machine and was not repeated here.
+
+What I read:
+- the changes to the page since the first look, the figure's script, and the cited facts with their quotes;
+- Fig. 11 at 390 and 1440, light and dark, at 2560 light, and in use by mouse and finger; Fig. 15 at 390 and 1440 light, and in the first look also at 1440 dark and 2560 light; Fig. 4 at 390 and 1440, light and dark;
+- the recorded notes of the trial by mouse, key and finger, and of the widths. I ran no test myself.
+
+### New figures
+
+#### Fig. 11, print it yourself — PASS
+Against Fig. 12.
+- better: the reader lays the second block and sees by how much it misses. "A hair is one unit of this drawing: no source gives a measure" is honest.
+- The three small points of the first look are answered:
+  - The red bath opens only when both blocks are down, and the words say so. "Red on the alum, black on the iron" is now always true of the cloth shown (0b36a8d4: "red (with alum) and black (with ferrous)").
+  - The figure cites its facts: 4de37203 for harda's yellow ("creamish yellow colour"), 0b36a8d4 for the two colours, 997943d7 and 8554c29f for the tinged ground and the sun.
+  - A filler struck first is called "struck". The number of hairs comes only when the outline is down too.
+- The new sentence after a filler struck first, "lay it now and see how far they miss", leads the reader on. In the trial by finger the figure then says "84 hairs off", in the words and on the button alike.
+- No new defect.
+
+#### Fig. 15, thirteen petals, thirteen stages — PASS
+Against Fig. 16.
+- Unchanged, and no defect. The thirteen petals agree with the stages of Fig. 16, in its own words, and in the trial each opened its own stage.
+- The note is honest: drawn, not to scale, the flower ours, the buti traced from V&A 4497(IS), and hatching where the colour of the dabu is not recorded.
+- better: the whole length of the work in one look.
+
+### Also changed
+
+#### Fig. 4, the gauge — PASS
+- The sheet no longer clips the numbers at its edge. All are whole at 390 and 1440, light and dark, and nothing else in the figure moved.
+
+#### Labels, button rows and equations with larger text — PASS
+- Labels in drawings now grow only as far as the drawing has room. The pages do not scroll sideways at 360, 768 or 1440, also with text at 130 per cent; before, the page ran over at 360 and 768.
+- Small, not from the new figures: at 360 some labels in older drawings still pass their edge by 1 to 5 px, most of all in `#fig-plant-scale` and `#fig-mkt-counts` with larger text. With ordinary text the older page had five such places and this one has four.
+
+References to Figs. 12, 16 and 24 are right. In the figures looked at, nothing overlaps or is cut, and the dark scheme reads well.
+
+### Since the review
+
+The reviewer passed commit dc8154ec. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: a label in the river chapter was placed anew.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
+
+The page as released:
+
+Page: 82c357a090ecd720

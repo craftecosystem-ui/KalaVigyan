@@ -458,6 +458,8 @@ when any of them changes (`kv-prefs`). The menu's display tools change the app's
 | Native views and the whole shell | `frontend/e2e/monograph-native-unit.spec.ts`, and `monograph-native.smoke.spec.ts` against the built site |
 | The page tools, and a generated page's reading chapter with its linked language switch | `frontend/e2e/monograph-tools-unit.spec.ts`, `reading-tools-unit.spec.ts`, `backend/tests/research/test_component_specs_tools.py` and `test_language_links.py` |
 | The first sheet: what it keeps and leaves, its names, its route, and the boxes a page draws named in it | `frontend/e2e/kit-first-sheet-unit.spec.ts` and `kit-first-scopes-unit.spec.ts` |
-| The served page against the approved board | the Monograph parity run (`.github/workflows/monograph-parity.yml`) |
+| The served page against the approved board | the Monograph parity run (`.github/workflows/monograph-parity.yml`), with the drawings added since the approval set aside (`frontend/e2e/parity/parityAdditions.ts`) |
+| No handmade page is wider than its window at 360, 768 and 1440 px, at three text sizes | `frontend/e2e/monograph-width-unit.spec.ts` |
+| Every piece of main's handmade pages, and of the live Kutch Ajrakh page, still stands and works | `node tools/nothing_lost/check.mjs`, run by `.github/workflows/nothing-lost.yml` |
 
 Re-read it when a route draws another subject, a native view replaces a fragment, or a page tool is added.

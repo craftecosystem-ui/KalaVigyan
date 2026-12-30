@@ -7,7 +7,8 @@ import { CollectionShelf, shelfNames, type ShelfNames } from "@/components/craft
 import { CraftWall } from "@/components/crafts/CraftWall";
 import { NamesWall } from "@/components/crafts/NamesWall";
 import { SegmentedChoice } from "@/components/ui/SegmentedChoice";
-import { classPlates, classShelves, readerCrafts } from "@/lib/atlasCollection";
+import { classPlates, classShelves } from "@/lib/atlasCollection";
+import { readerCrafts } from "@/lib/craftLinks";
 import { offersNamesWall, type NamedCraft } from "@/lib/atlasNames";
 import { CLASS_DEKS, CLASS_NAMES, classCounts, craftClass, type CraftClass } from "@/lib/craftClasses";
 import type { CraftCatalogue } from "@/lib/craftCatalogueContract";
@@ -72,7 +73,7 @@ export function AtlasCollection({ catalogue, names, classes, onClasses }: { cata
           <h2 id="atlas-collection" className="font-headline text-h2 text-ink-1">
             The collection
           </h2>
-          <p className="mt-3 max-w-[58ch] font-reading text-body-sm text-ink-2">{COLLECTION_DEK}</p>
+          <p className="kv-line mt-3 max-w-[58ch] font-reading text-body-sm text-ink-2">{COLLECTION_DEK}</p>
         </div>
         {offered ? (
           <div className="grid justify-items-start gap-1.5">

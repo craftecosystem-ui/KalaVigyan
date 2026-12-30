@@ -101,6 +101,48 @@
   #fig-gr-weak > .fig-foot { grid-column: 2; grid-row: 3; }
   #fig-gr-weak .gw-list { margin-top: 0; }
 }
+#fig-gr-length .gl-art { position: relative; margin-top: 18px; color: var(--dye-uday-cut); }
+#fig-gr-length .gl-art img { display: block; width: 100%; height: auto; }
+#fig-gr-length .gl-lab li { position: absolute; font: 500 var(--text-label)/1.25 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+#fig-gr-length .gl-lab b { font-weight: 600; }
+#fig-gr-length .gl-w { display: none; }
+#fig-gr-length .gl-n li { width: 138px; white-space: normal; inset-inline-start: calc(176px + 10px); top: calc(var(--y) * 1%); transform: translateY(-50%); }
+#fig-gr-length .gl-n li:nth-last-child(2) { transform: translateY(-80%); }
+#fig-gr-length .gl-n li:last-child { transform: translateY(10%); }
+@media (max-width: 1023px) {
+  #fig-gr-length .gl-art { width: 176px; margin-inline-start: calc(50% - 160px); }
+  #fig-gr-length .gl-n b { display: inline-block; min-width: 2.9em; }
+  #fig-gr-length .gl-lab li { color: var(--ink-1); }
+  #fig-gr-length .gl-dots { display: none; }
+}
+@media (min-width: 1024px) {
+  #fig-gr-length .gl-n { display: none; }
+  #fig-gr-length .gl-w { display: block; }
+  #fig-gr-length .gl-w li { left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); transform: translate(-50%, -100%); }
+  #fig-gr-length .gl-w li b { display: block; }
+  #fig-gr-length .gl-w li { text-align: center; }
+  #fig-gr-length .gl-w li.end { width: 7.3%; transform: translate(0, -50%); text-align: start; white-space: normal; }
+  #fig-gr-length .gl-w li.dot { transform: translate(-50%, 10px); }
+  #fig-gr-length .gl-w li.dot::before { content: ""; position: absolute; top: -16px; left: calc(50% - 6px); width: 12px; height: 12px; border: 2px solid var(--dye-uday-cut); border-radius: 50%; background: var(--dye-uday-sapwood); }
+}
+#fig-gr-plank .kn-stage { position: relative; overflow: hidden; margin: -16px -16px 0; aspect-ratio: 1; cursor: crosshair; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+#fig-gr-plank .kn-stage img, #fig-gr-plank .kn-stage canvas { position: absolute; inset: 0; display: block; width: 100%; max-width: none; height: 100%; pointer-events: none; }
+#fig-gr-plank [hidden] { display: none; }
+#fig-gr-plank .gr-ctl:not([hidden]) { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-top: var(--space-4); }
+#fig-gr-plank .gr-ctl button { min-height: 48px; }
+#fig-gr-plank .kn-turn { display: grid; max-width: 420px; margin-top: var(--space-3); font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-gr-plank .kn-turn[hidden] { display: none; }
+#fig-gr-plank .kn-turn input { width: 100%; height: 48px; margin: 0; accent-color: var(--indigo); touch-action: pan-y; }
+@media (min-width: 768px) { #fig-gr-plank .kn-stage { aspect-ratio: 1000 / 760; } }
+#fig-gr-plank .fig-body { margin-top: 18px; }
+@media (min-width: 1200px) {
+  #fig-gr-plank { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); column-gap: var(--space-6); align-items: start; }
+  #fig-gr-plank > figcaption { display: block; grid-column: 2; grid-row: 1; }
+  #fig-gr-plank > figcaption > .chart-dek { margin-top: 6px; }
+  #fig-gr-plank > .fig-body { grid-column: 1; grid-row: 1 / span 2; margin-top: 0; }
+  #fig-gr-plank > .fig-foot { display: grid; grid-column: 2; grid-row: 2; }
+}
+@media print { #fig-gr-plank .gr-ctl, #fig-gr-plank .kn-turn { display: none; } }
 </style>
 
 <div class="kv-wrap kv-chapter">
@@ -155,6 +197,24 @@
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
 <details class="fig-table"><summary>All 2 values</summary><div class="fig-scroll" role="region" aria-label="The stiffness ratio, as a table" tabindex="0"><table><caption>Stiffness along and across the grain, as the drawing uses it</caption><thead><tr><th scope="col">Stick</th><th scope="col">Stiffness</th><th scope="col">Sag drawn</th></tr></thead><tbody><tr><td>Grain along</td><td>1</td><td>1 part</td></tr><tr><td>Grain across</td><td>as little as 1/20</td><td>20 parts</td></tr></tbody></table></div></details>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-gr-length" data-facts="0e5ebcf1 5ee0fe6a" aria-labelledby="fig-gr-length-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-gr-length-t">Strength drawn as length: how little is left when the grain slopes</h3>
+<p class="chart-dek"><span class="s" data-src="0e5ebcf1">In tests, wood bent across its grain keeps about a tenth of the strength it has along it.</span> Each pale ray is a stick; its length is the strength left when the grain slopes that far from it.</p>
+</figcaption>
+<div class="gl-art">
+<picture><source media="(max-width: 1023px)" srcset="/monographs/udayagiri-wooden-cutlery/drawings/drawn-strength-as-length-upright-400.webp"><img src="/monographs/udayagiri-wooden-cutlery/drawings/drawn-strength-as-length-1260.webp" srcset="/monographs/udayagiri-wooden-cutlery/drawings/drawn-strength-as-length-1260.webp 1260w, /monographs/udayagiri-wooden-cutlery/drawings/drawn-strength-as-length-2520.webp 2520w" sizes="(min-width: 1200px) 1100px, 100vw" width="2520" height="805" alt="A dark wooden shape like a blade lying on pale wood. Pale rays run from its blunt end to its edge: long along the grain, short across it." loading="lazy" decoding="sync"></picture>
+<ul class="gl-lab gl-w" aria-label="Strength left, by the slope of the grain"><li class="end" style="--x: 92.50; --y: 50.00"><b>100%</b> along the grain</li><li class="top" style="--x: 71.97; --y: 28.99"><b>77%</b> 1 in 10</li><li class="top" style="--x: 53.08; --y: 21.12"><b>54%</b> 1 in 5</li><li class="top" style="--x: 35.70; --y: 18.30"><b>34%</b> 20°</li><li class="top" style="--x: 25.51; --y: 18.90"><b>23%</b> 30°</li><li class="top" style="--x: 17.96; --y: 20.73"><b>15%</b> 45°</li><li class="top" style="--x: 9.03; --y: 22.83"><b>10%</b> across</li><li class="dot" style="--x: 75.63; --y: 70.85"><b>81%</b> in the table</li><li class="dot" style="--x: 53.60; --y: 77.90"><b>55%</b> in the table</li></ul>
+<ul class="gl-lab gl-n" aria-label="Strength left, by the slope of the grain"><li style="--y: 3.54"><b>100%</b> along the grain</li><li style="--y: 25.88"><b>77%</b> 1 in 10</li><li style="--y: 47.30"><b>54%</b> 1 in 5</li><li style="--y: 67.00"><b>34%</b> 20°</li><li style="--y: 78.55"><b>23%</b> 30°</li><li style="--y: 87.11"><b>15%</b> 45°</li><li style="--y: 97.24"><b>10%</b> across</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-cap"><span class="inferred">Inferred</span> The edge of the dark shape is computed from the curve of the bending tests. <span class="gl-dots">The two dots are the Wood Handbook’s table.</span> How close the curve runs to the table is in <a class="kv-figref inline" href="#fig-gr-bridges" data-fig-ref></a>. Nothing here was measured on Udayagiri’s wood.</p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 7 slopes</summary><div class="fig-scroll" role="region" aria-label="Strength by the slope of the grain, as a table" tabindex="0"><table><caption>Share of the straight-grained bending strength that is left</caption><thead><tr><th scope="col">Slope of the grain</th><th scope="col">On the curve</th><th scope="col">In the table</th></tr></thead><tbody><tr><th scope="row">along</th><td>100%</td><td></td></tr><tr><th scope="row">1 in 10</th><td>77%</td><td>81%</td></tr><tr><th scope="row">1 in 5</th><td>54%</td><td>55%</td></tr><tr><th scope="row">20°</th><td>34%</td><td></td></tr><tr><th scope="row">30°</th><td>23%</td><td></td></tr><tr><th scope="row">45°</th><td>15%</td><td></td></tr><tr><th scope="row">across</th><td>10%</td><td></td></tr></tbody></table></div></details>
 </div>
 </figure></div>
 
@@ -292,6 +352,24 @@
 <text class="lab" x="164" y="296" text-anchor="middle">needs more control; the fibres may tear</text>
 </svg>
 <ul class="mk-key" aria-label="Key"><li><svg viewBox="0 0 18 14" aria-hidden="true" focusable="false"><path class="gc-meant" d="M1 7h16"/></svg>the line the carver means</li><li><svg viewBox="0 0 18 14" aria-hidden="true" focusable="false"><path class="gc-cut" d="M2 7h14"/></svg>the cut</li><li><svg viewBox="0 0 18 14" aria-hidden="true" focusable="false"><path class="gc-tear" d="M3 4l4 2M3 10l4 -2M11 6l4 -2M11 8l4 2"/></svg>torn fibres</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-gr-plank" data-script="/monographs/udayagiri-wooden-cutlery/figures/fig-gr-plank.js" data-facts="36bc9742 0e5ebcf1 fd00dc7a" aria-labelledby="fig-gr-plank-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-gr-plank-t">Draw a spoon on the plank, and see whether it holds</h3>
+<p class="chart-dek"><span class="s" data-src="36bc9742">A knot weakens wood: it turns the fibres around it into cross grain.</span> Draw a line, from the bowl to the end of the handle, and the page’s masthead spoon is cut out there. With a finger, draw from side to side, and use the slider to turn the spoon. Not to scale.</p>
+<p class="gr-more"><span class="inferred">Inferred</span> The strength left is computed from the curve of <a class="kv-figref inline" href="#fig-gr-length" data-fig-ref></a>. That a spoon splits when less than a third is left at the weakest place of its handle is this figure’s own rule, and the openings are left out of the sum. <span class="s" data-src="fd00dc7a">Where a knot is cut, a carver said, it leaves a hole:</span> so a spoon that covers any of this knot is lost. <a class="kv-figref inline" href="#fig-gr-knot" data-fig-ref></a> sets two places side by side; here the spoon can lie anywhere.</p>
+</figcaption>
+<div class="fig-body">
+<div class="kn-stage" data-plank="/monographs/udayagiri-wooden-cutlery/drawings/drawn-plank-with-knot-2304.webp"><picture><source media="(max-width: 767px)" srcset="/monographs/udayagiri-wooden-cutlery/drawings/drawn-plank-at-rest-near-1200.webp"><img src="/monographs/udayagiri-wooden-cutlery/drawings/drawn-plank-at-rest-1600.webp" width="1600" height="1216" alt="A pale plank, its grain running from left to right and bending round one dark knot. Two spoons are cut out of it. The one laid along the grain is whole; the one laid across it has split at the neck." loading="lazy" decoding="sync"></picture><canvas hidden aria-hidden="true"></canvas></div>
+<div class="gr-ctl kn-hand" hidden><div class="seg" role="toolbar" aria-label="Where the spoon is laid"><button type="button" data-at="knot" aria-pressed="false" tabindex="0">Over the knot</button><button type="button" data-at="clear" aria-pressed="false" tabindex="-1">Clear of the knot</button></div><button type="button" class="kv-btn sm" data-whole>Make the plank whole</button></div>
+<label class="kn-turn kn-hand" hidden>Turn the spoon against the grain<input type="range" min="0" max="90" step="1" value="0" aria-valuetext="The spoon turned 0 degrees"></label>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>

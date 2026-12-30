@@ -8,7 +8,7 @@ import { ActionGroup } from "@/components/ui/ActionGroup";
 import { Button } from "@/components/ui/button";
 import { Chip } from "@/components/ui/Chip";
 import { SiteLink } from "@/components/ui/SiteLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 import { conceptNeighbours } from "@/lib/atlasIndex";
 import { conceptDek, conceptRows, conceptTerms, craftMeta, fetchSharedConcept, isTermKey, markTerms, RESULT_ROWS_SHOWN, type ConceptRow, type MarkedPart } from "@/lib/atlasSearch";
 import { nodeCraftCount } from "@/lib/conceptGraph";

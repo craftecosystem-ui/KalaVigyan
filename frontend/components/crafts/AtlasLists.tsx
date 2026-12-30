@@ -2,11 +2,11 @@ import { useMemo, type ReactNode } from "react";
 
 import { SiteLink } from "@/components/ui/SiteLink";
 import { TextLink } from "@/components/ui/TextLink";
-import { craftHref, readerCrafts } from "@/lib/atlasCollection";
+import { craftHref, readerCrafts } from "@/lib/craftLinks";
 import { cardPicture } from "@/lib/cardPicture";
 import type { CraftCatalogue } from "@/lib/craftCatalogueContract";
 
-const COLUMNS = "mt-3 gap-x-10 sm:columns-2 lg:columns-3";
+const COLUMNS = "kv-credit-columns mt-3 gap-x-10 sm:columns-2 lg:columns-3";
 const ROW = "break-inside-avoid border-b border-rule py-2 font-ui text-ui font-normal text-ink-2 pointer-coarse:py-3";
 
 function Folded({ title, testId, children }: { title: string; testId: string; children: ReactNode }) {

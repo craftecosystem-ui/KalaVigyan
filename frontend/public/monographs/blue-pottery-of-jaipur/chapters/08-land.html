@@ -59,6 +59,9 @@
 #fig-source-map .sm-k { margin-top: var(--space-3); }
 #fig-source-map .sm-k .fig-legend { gap: 6px 16px; }
 @media (min-width: 1024px) { #fig-source-map .sm-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); } #fig-source-map .sm-map, #fig-source-map .sm-share { max-width: none; } }
+@media (min-width: 640px) and (max-width: 1023px), (min-width: 1280px) { #fig-source-map .lead[d="M150 74L227 93"] { d: path("M100 61.7L227 93"); } }
+@media (min-width: 1024px) and (max-width: 1279px) { #fig-source-map .lead[d="M150 74L227 93"] { d: path("M132 69.6L227 93"); } }
+#land .prose > .t-h3 { margin-bottom: 8px; }
 #fig-shop-prices .pr-axis { display: block; width: 100%; }
 #fig-shop-prices .pr-list { display: grid; gap: 0; margin-top: 4px; }
 #fig-shop-prices .pr-list li { display: grid; gap: 6px; padding: 12px 0; border-top: 1px solid var(--rule); }

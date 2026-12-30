@@ -39,7 +39,7 @@ export function SourcesList({ entries, idPrefix = "source", compact = false, fla
       <h2 id={headingId} className={compact ? "kicker" : "font-headline text-h2 text-ink-1"}>
         Sources
       </h2>
-      <ol className={cn("border-b border-rule", compact ? "mt-2" : "mt-4")}>
+      <ol className={cn("border-b border-rule", compact ? "mt-2" : "kv-source-columns mt-4")}>
         {entries.map((entry) => (
           <SourceRow key={entry.id} entry={entry} idPrefix={idPrefix} flashed={flashIds?.has(entry.id) ?? false} />
         ))}

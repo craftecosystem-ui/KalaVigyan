@@ -157,6 +157,39 @@
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-line-holds .run .lh-halo { animation: block-wick var(--dur-vat) var(--ease-out); } }
 @media (min-width: 1024px) { #fig-line-holds .lh-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-6); align-items: start; } }
 @media print { #fig-line-holds .lh-ctl { display: none; } }
+
+#fig-three-blocks-drawn .rg-row { display: grid; gap: var(--space-5); margin-bottom: var(--space-6); padding-bottom: var(--space-5); border-bottom: 1px solid var(--rule); }
+#fig-three-blocks-drawn .rg-stage { position: relative; touch-action: pan-y; }
+#fig-three-blocks-drawn .rg-stage svg { display: block; width: 100%; height: auto; }
+#fig-three-blocks-drawn[data-live] .rg-stage { touch-action: none; cursor: none; }
+#fig-three-blocks-drawn .rg-stage:focus-visible { outline: 3px solid var(--indigo); outline-offset: 3px; }
+#fig-three-blocks-drawn .rg-cloth { fill: var(--dye-cloth); }
+#fig-three-blocks-drawn[data-phase="harda"] .rg-cloth { fill: var(--dye-harda); }
+#fig-three-blocks-drawn[data-phase="bath"] .rg-cloth { fill: var(--dye-sng-tinge); }
+#fig-three-blocks-drawn .rg-red { fill: var(--dye-begar-red); }
+#fig-three-blocks-drawn[data-phase="harda"] .rg-red { fill: var(--dye-red-ochre); fill-opacity: 0.38; }
+#fig-three-blocks-drawn .rg-black { color: var(--dye-syahi); }
+#fig-three-blocks-drawn .rg-ghost { display: none; color: var(--dye-syahi); fill: var(--dye-syahi); opacity: 0.42; }
+#fig-three-blocks-drawn[data-live] .rg-ghost { display: inline; }
+#fig-three-blocks-drawn [data-live="rekh"] [data-ghost-fill], #fig-three-blocks-drawn[data-live="rekh"] [data-ghost-fill], #fig-three-blocks-drawn[data-live="datai"] [data-ghost-line] { display: none; }
+#fig-three-blocks-drawn .rg-ring { fill: none; stroke: var(--dye-syahi); stroke-width: 1.2; }
+#fig-three-blocks-drawn [data-off] { display: none; }
+#fig-three-blocks-drawn .rg-side { display: grid; gap: var(--space-4); align-content: start; }
+#fig-three-blocks-drawn .rg-rest, #fig-three-blocks-drawn .rg-side .fig-status { margin: 0; font: 400 var(--text-body)/1.5 var(--font-reading); color: var(--ink-1); }
+#fig-three-blocks-drawn .rg-side .fig-status:empty { display: none; }
+#fig-three-blocks-drawn .rg-ctl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+#fig-three-blocks-drawn .rg-ctl button { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 var(--space-3); min-height: 48px; padding: 6px 14px; border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 500 var(--text-ui)/1.3 var(--font-ui); text-align: start; cursor: pointer; }
+#fig-three-blocks-drawn .rg-ctl button small { font: 400 var(--text-label)/1.3 var(--font-ui); }
+#fig-three-blocks-drawn .rg-ctl [data-act="rekh"], #fig-three-blocks-drawn .rg-ctl [data-act="datai"], #fig-three-blocks-drawn .rg-ctl [data-act="strike"], #fig-three-blocks-drawn .rg-ctl .rg-new { grid-column: 1 / -1; }
+#fig-three-blocks-drawn .rg-ctl button[aria-pressed="true"], #fig-three-blocks-drawn .rg-ctl [data-act="strike"]:not(:disabled) { background: var(--indigo); border-color: var(--indigo); color: var(--on-indigo); }
+#fig-three-blocks-drawn .rg-ctl button:disabled { color: var(--ink-3); border-color: var(--rule); cursor: default; }
+#fig-three-blocks-drawn .rg-note { margin: 0; font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1024px) {
+#fig-three-blocks-drawn .rg-row { grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); }
+}
+#fig-three-blocks-drawn .rg-row { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+#fig-block-drawer .bd-credit { margin-top: var(--space-4); font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); max-width: 66ch; }
+#fig-block-drawer .bd-credit a { color: var(--indigo); text-underline-offset: 2px; }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -299,6 +332,44 @@
 </figure>
 </div>
 
+<div class="spread">
+<figure class="kv-fig wide" id="fig-three-blocks-drawn" data-phase="sun" data-script="/monographs/sanganeri-hand-block-printing/figures/fig-three-blocks-drawn.js" data-facts="74729582 aec30ec0 4de37203 0b36a8d4 997943d7 8554c29f" aria-labelledby="fig-three-blocks-drawn-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-three-blocks-drawn-t">Print it yourself: one flower, two blocks</h3>
+<p class="chart-dek"><a class="kv-figref inline" href="#fig-three-blocks" data-fig-ref></a> shows the two prints already in register. Here the blocks are in your hand, and a glass shows by how much the second misses the first.</p>
+</figcaption>
+<div class="fig-body">
+<div class="rg-row">
+<div class="rg-stage" data-stage tabindex="0" role="group" aria-label="The cloth on the table. With a block in hand: arrow keys move it, Shift moves it ten times as far, Enter strikes.">
+<svg viewBox="0 0 980 900" role="img" aria-labelledby="fig-three-blocks-drawn-ft fig-three-blocks-drawn-fd"><title id="fig-three-blocks-drawn-ft">A large flower printed by two blocks, its filler a little off its outline</title><desc id="fig-three-blocks-drawn-fd">A flower of our own drawing: petals, seed head, stem and two leaves in black outline, and a red filler for its petals. At rest the filler lies nine units to the right and six down, so a strip of bare cloth shows along the left rims and red runs past the right ones. A round glass at the lower left enlarges one such place five times.</desc>
+<defs><clipPath id="fig-three-blocks-drawn-gl"><circle cx="168" cy="722" r="148"/></clipPath></defs>
+<rect class="rg-cloth" width="980" height="900"/>
+<g data-print><g data-fill transform="translate(9 6)"><use class="rg-red" href="/monographs/sanganeri-hand-block-printing/drawings/flower-blocks.svg#fill"/></g><g data-line><use class="rg-black" href="/monographs/sanganeri-hand-block-printing/drawings/flower-blocks.svg#line"/></g></g>
+<g class="rg-ghost" data-ghost><use data-ghost-fill href="/monographs/sanganeri-hand-block-printing/drawings/flower-blocks.svg#fill"/><use data-ghost-line href="/monographs/sanganeri-hand-block-printing/drawings/flower-blocks.svg#line"/></g>
+<circle class="rg-cloth" cx="168" cy="722" r="148"/><g clip-path="url(#fig-three-blocks-drawn-gl)"><g data-lens transform="translate(-1197 -1503) scale(5)"><g data-fill transform="translate(9 6)"><use class="rg-red" href="/monographs/sanganeri-hand-block-printing/drawings/flower-blocks.svg#fill"/></g><g data-line><use class="rg-black" href="/monographs/sanganeri-hand-block-printing/drawings/flower-blocks.svg#line"/></g></g></g>
+<circle class="rg-ring" cx="168" cy="722" r="148"/><g data-spot><circle class="rg-ring" cx="273" cy="445" r="29.6"/><path class="rg-ring" d="M259 471L221 587"/></g></svg>
+</div>
+<div class="rg-side">
+<p class="rg-rest" data-rest>Look where the red meets the line. This filler was laid 11 hairs off its outline. Take a new cloth and lay your own.</p>
+<p class="fig-status" data-fig-status role="status"></p>
+<div class="rg-ctl" role="toolbar" aria-label="Print the flower">
+<button type="button" class="rg-new" data-act="fresh">A new cloth</button>
+<button type="button" data-act="rekh" aria-pressed="false"><span><i>Rekh</i>, the outline</span><small data-what="rekh">iron</small></button>
+<button type="button" data-act="datai" aria-pressed="false"><span><i>Datai</i>, the filler</span><small data-what="datai">alum</small></button>
+<button type="button" data-act="strike" disabled>Strike the block</button>
+<button type="button" data-act="bath" disabled>The red bath</button>
+<button type="button" data-act="sun" disabled>Lay in the sun</button>
+</div>
+<p class="rg-note">The flower is ours. A hair is one unit of this drawing: no source gives a measure. Ageing and washing are left out; the bath is told in <a class="kv-figref inline" href="#fig-chem-one-bath" data-fig-ref></a>. The glass enlarges five times.</p>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-three-blocks" data-facts="74729582 aec30ec0 95eded92" aria-labelledby="fig-three-blocks-t">
 <figcaption>

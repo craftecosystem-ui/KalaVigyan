@@ -8,7 +8,7 @@ import { ExplainerSentence } from "@/components/answer/ExplainerSentence";
 import { ChangeCover } from "@/components/science/ChangeCover";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { TextLink } from "@/components/ui/TextLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 import { listedSourceNumbers } from "@/lib/citations";
 import { coverCitations, coverSummary, laneCaption } from "@/lib/scienceChange";
 import { groupedIdeas } from "@/lib/scienceGroups";
@@ -17,7 +17,7 @@ import { ideasByCraft, joinedSources, scienceHref, type CraftIdeas, type IdeaCar
 function Card({ card, priority }: { card: IdeaCard; priority: boolean }) {
   const { lane } = card;
   return (
-    <li className="grid min-w-0 content-start gap-2" data-testid="science-idea">
+    <li className="kv-idea-card grid min-w-0 content-start gap-2" data-testid="science-idea">
       <SiteLink href={scienceHref(card.slug)} tabIndex={-1} aria-hidden className="block min-w-0">
         <ChangeCover lane={lane} priority={priority} />
       </SiteLink>

@@ -1,5 +1,5 @@
 import { SiteLink } from "@/components/ui/SiteLink";
-import { craftHref } from "@/lib/atlasCollection";
+import { craftHref } from "@/lib/craftLinks";
 import { namesByState, type NamedCraft } from "@/lib/atlasNames";
 import { shownNativeName } from "@/lib/editorialText";
 

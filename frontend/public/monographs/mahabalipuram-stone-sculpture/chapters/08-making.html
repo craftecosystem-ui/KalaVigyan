@@ -102,6 +102,30 @@
 #fig-height-and-months .hm-stand { display: none; }
 @media (min-width: 640px) { #fig-height-and-months .hm-stand { display: block; } #fig-height-and-months .hm-lie { display: none; } }
 @media (min-width: 640px) { #fig-height-and-months .hm-stacks { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-3); } }
+#fig-six-stages .os-stage { position: relative; overflow: hidden; margin-top: var(--space-4); background: color-mix(in srgb, var(--dye-mss-ink) 60%, black); color: var(--dye-mss-card); }
+#fig-six-stages .os-stage img { display: block; width: 100%; height: auto; }
+#fig-six-stages .os-veils { position: absolute; inset: 0 0 auto; display: grid; grid-template-rows: 345fr 253fr 252fr 235fr 265fr 260fr 290fr; aspect-ratio: 1230 / 2850; pointer-events: none; }
+#fig-six-stages .os-veils i { background: color-mix(in srgb, var(--dye-mss-ink) 60%, black); opacity: 0; }
+#fig-six-stages .os-stage[data-k] .os-veils i:not(.on) { opacity: 0.68; }
+#fig-six-stages .os-strip { list-style: none; display: grid; gap: var(--space-5); padding: var(--space-5) var(--space-4); }
+#fig-six-stages .os-strip h4 { margin-bottom: 4px; font: 600 var(--text-label)/1.3 var(--font-ui); }
+#fig-six-stages .os-strip li.on h4 { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+#fig-six-stages .os-strip p { font: 400 var(--text-body)/1.45 var(--font-reading); }
+#fig-six-stages .os-strip .kcite { color: inherit; }
+@media (min-width: 1200px) {
+  #fig-six-stages .os-stage { display: grid; }
+  #fig-six-stages .os-stage > picture { position: absolute; inset: 0; }
+  #fig-six-stages .os-stage img { height: 100%; }
+  #fig-six-stages .os-veils { inset: 0; aspect-ratio: auto; }
+  #fig-six-stages .os-strip { position: relative; grid-template-rows: minmax(min-content, 345fr) minmax(min-content, 253fr) minmax(min-content, 252fr) minmax(min-content, 235fr) minmax(min-content, 265fr) minmax(min-content, 260fr) minmax(min-content, 290fr); gap: 0; width: 100%; padding: 0; aspect-ratio: 1440 / 1900; }
+  #fig-six-stages .os-strip li { align-self: center; width: 38%; padding: var(--space-2) 0 var(--space-2) var(--space-6); box-sizing: border-box; }
+  #fig-six-stages .os-strip li:nth-child(n + 3) { width: 47%; }
+  #fig-six-stages .os-strip li:nth-child(n + 5) { width: 58%; }
+}
+@media (min-width: 1920px) { #fig-six-stages .os-strip p { font-size: calc(var(--text-body) * 1.4); } #fig-six-stages .os-strip h4 { font-size: calc(var(--text-label) * 1.4); } }
+#fig-six-stages .os-keys button { min-height: var(--target); }
+#fig-six-stages .os-keys:not([hidden]) { margin-top: var(--space-4); }
+@media print { #fig-six-stages .os-stage { print-color-adjust: exact; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -122,7 +146,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-one-slice-t">One slice through six stages: a round body grows inside a square block</h3>
-<p class="chart-dek"><span class="s" data-src="f5b80239">The GI journal makes a typical Mamallapuram piece in six stages, every step of the carving guided by the Shilpa Sastra.</span> Saw the figure through at the chest and look down on the cut.</p>
+<p class="chart-dek"><span class="s" data-src="f5b80239">The GI journal says a typical Mamallapuram piece is done in six stages, every step of the carving guided by the Shilpa Sastra.</span> Saw the figure through at the chest and look down on the cut.</p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing"><div class="fig-key os-keys" role="toolbar" aria-label="The stage of the slab" hidden><button type="button" data-k="1" aria-pressed="false"><b>1</b>The drawing</button><button type="button" data-k="2" aria-pressed="false"><b>2</b>The crude shape</button><button type="button" data-k="3" aria-pressed="false"><b>3</b>Limbs and holes</button><button type="button" data-k="turned" aria-pressed="false">Turned over</button><button type="button" data-k="4" aria-pressed="false"><b>4</b>Smoothed</button><button type="button" data-k="5" aria-pressed="false"><b>5</b>Polished</button><button type="button" data-k="6" aria-pressed="true"><b>6</b>Ornament</button></div>
@@ -138,6 +162,21 @@
 </div>
 </figure>
 </div>
+<div class="spread"><figure class="kv-fig wide" id="fig-six-stages" data-script="/monographs/mahabalipuram-stone-sculpture/figures/fig-six-stages.js" data-facts="f5b80239 ab0c2736 f15613d4 9637b76f 26cb85da 5e4af7d5 6fe6f922 d9b4c72b" aria-labelledby="fig-six-stages-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-six-stages-t">One rock worked through six stages, from the red line to the ornament</h3>
+<p class="chart-dek"><span class="s" data-src="f5b80239">The GI journal describes a typical Mamallapuram piece as made in six stages.</span> Here one standing rock holds them all, and a step for the turning.</p>
+</figcaption>
+<div class="fig-key os-keys" role="toolbar" aria-label="The stage of the rock" hidden><button type="button" data-k="1" aria-pressed="false"><b>1</b>The drawing</button><button type="button" data-k="2" aria-pressed="false"><b>2</b>The crude shape</button><button type="button" data-k="3" aria-pressed="false"><b>3</b>Limbs and holes</button><button type="button" data-k="turned" aria-pressed="false">Turned over</button><button type="button" data-k="4" aria-pressed="false"><b>4</b>Smoothed</button><button type="button" data-k="5" aria-pressed="false"><b>5</b>Polished</button><button type="button" data-k="6" aria-pressed="false"><b>6</b>Ornament</button></div>
+<div class="os-stage"><picture><source media="(max-width: 1199px)" srcset="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-six-stages-near-900.webp"><img src="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-six-stages-1080.webp" srcset="/monographs/mahabalipuram-stone-sculpture/drawings/drawn-six-stages-1080.webp 1080w, /monographs/mahabalipuram-stone-sculpture/drawings/drawn-six-stages-2160.webp 2160w" sizes="(min-width: 1200px) 1280px, 100vw" width="1440" height="1900" alt="One standing rock, cut back in steps from raw to finished, with a numeral in each step. 1 is a red outline on brown rock with thinner red rings about it, 2 a blunt pale block, 3 a rough shape with drilled holes, then the same 3 from behind, its back rounded, 4 smooth, 5 black and polished, 6 black with fine lines cut into it." loading="lazy" decoding="sync"></picture><div class="os-veils" aria-hidden="true"><i data-k="1"></i><i data-k="2"></i><i data-k="3"></i><i data-k="turned"></i><i data-k="4"></i><i data-k="5"></i><i data-k="6"></i></div>
+<ol class="os-strip"><li data-k="1"><h4>Stage 1. The drawing</h4><p><span class="s" data-src="ab0c2736">The sketch goes on to the stone in charcoal and is fixed with red kaavi.</span></p></li><li data-k="2"><h4>Stage 2. The crude shape</h4><p><span class="s" data-src="f15613d4">A machine takes off the stone that the idol does not need.</span></p></li><li data-k="3"><h4>Stage 3. Limbs and holes</h4><p><span class="s" data-src="9637b76f">Outline, limbs and ornaments are carved, and holes are drilled.</span></p></li><li data-k="turned"><h4>Stage 3, turned over</h4><p><span class="s" data-src="26cb85da">The back is cut away too, until the figure is round.</span></p></li><li data-k="4"><h4>Stage 4. Smoothed</h4><p><span class="s" data-src="5e4af7d5">The stone is smoothed and polished, and small faults in the shape go.</span></p></li><li data-k="5"><h4>Stage 5. Polished</h4><p><span class="s" data-src="6fe6f922">An emery or grinding stone rubs the idol, by hand.</span></p></li><li data-k="6"><h4>Stage 6. Ornament</h4><p><span class="s" data-src="4d876a1d">Hammer and chisel cut the ornament and the details of the face.</span></p></li></ol></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="fig-cap">The rock and its numerals are drawn. The rings round the 1 stand for the drawing made again: <span class="s" data-src="d9b4c72b">as the stone comes off, the carvers draw the idol anew, some 10 to 15 times.</span> See <a class="kv-figref inline" href="#fig-draw-again" data-fig-ref></a>. What happens inside the figure at each stage, sawn through at the chest, is in <a class="kv-figref inline" href="#fig-one-slice" data-fig-ref></a>.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-draw-again" data-script="/monographs/mahabalipuram-stone-sculpture/figures/fig-draw-again.js" data-facts="d9b4c72b 7f1640d6 e5c077de" aria-labelledby="fig-draw-again-t">
 <figcaption>

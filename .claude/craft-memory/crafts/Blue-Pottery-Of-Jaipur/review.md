@@ -354,3 +354,71 @@ The page's earlier verdict stands for everything outside the shelf.
 Verdict: PASS
 
 Page: 20d8c4ef1135cbbf
+
+## Review: the new drawings, second look, 2026-12-31
+
+Render: the version judged is 39e2d7d056f9737e1cf6165eb08e81f4822710b0; its runs 52831196436 (Craft page) and 52829037120 (Nothing lost) succeeded. Its pictures: Fig. 20 at 390 dark and 2560 light, Fig. 21 at 1920 light and at 2560 light and dark. The other pictures are of the version before it, e99d320c (390, 1440 and 2560 light; 390 and 1440 dark). The whole difference between the two versions was read.
+
+### Method
+
+- **What is new.** Fig. 1 (`fig-wall`), Fig. 12 (`fig-vine`) and Fig. 20 (`fig-oxide-brush`). This look judges the mends made since the first review, and whatever else changed with them in this page's files.
+- **Seen by eye.** Fig. 1 at rest and before the fire, and with two tiles raw at 2560; Fig. 12 at 390, 1440 dark and 2560; Fig. 20 at rest, painted and fired. Each was seen in light and dark; the widest was seen in light only.
+- **Facts.** 60036253 and 84a05e0e, new to these figures, were read whole with `get_facts`. The others were read whole in the first review. The sources themselves were not opened.
+- **By script only.** Keys, touch and the change of the label "Fired" back and forth were read in the scripts, not tried on a device.
+- **Not judged.** That the old figures are unchanged: a machine check proves it. The page at 768 with text at 130 %: no picture of it was at hand. The new key of Fig. 1 and the label "Not yet fired" in its larger size were read in the code and not seen.
+
+### What was mended
+
+1. **The firing is one family's.** Fig. 1 reads "In one artisan family's kiln: 750 to 850 °C, about five hours."
+2. **An unfired tile is no longer called fired.** The label reads "Not yet fired" as soon as a part is painted, and "Fired" again after the fire.
+3. **Cadmium is a sulfide.** "Each stroke is one colourant: five oxides, and cadmium as its sulfide." The first step is now "Choose a paste", and the captions of Figs. 1 and 20 speak of powders.
+4. **Unfired copper is brownish-black in all three figures**, as its source says, and Fig. 1's title has "two dark oxides".
+5. **Fired iron is red-brown**, on the stroke and on the tile.
+6. **Each step of Fig. 20 keeps its own buttons.** At 2560 the two steps stand side by side, each under its heading.
+7. **Fig. 12 names its sources** for the copper (8a3b9ebd), for the vase in four parts (84a05e0e) and for the glaze (60036253).
+8. **Fig. 1 has dropped the three facts it did not use.**
+9. **The glaze is told.** Fig. 1: "dipped in glaze, then fired". Fig. 12: "dipped in glaze and fired". 60036253 supports both: "After being dipped in the glaze, all pieces are set in the sun to dry."
+10. **The bare ground is the white coat:** "dull white, then white under the glaze".
+11. **Fig. 20 says why it stands beside Fig. 21:** here the pastes as brushwork, there each oxide in its sources' own words.
+12. **The description read aloud says that it is the tile as first shown.**
+13. **The sieve is named**, in the words and in the description.
+14. **The fold is gone** from petals and leaves. The yellow is clear and flat.
+
+### What holds
+
+- Black cobalt to deep blue, and black to brownish-black copper to turquoise, are the sources' words.
+- The numbers on the vine are the right stages of Fig. 13, and the references to Figs. 2, 13 and 21 resolve.
+- The links in the three figures stand on the page's own ground or on its dark panel, not on a panel that stays light, and read clearly in light and dark.
+- Nothing new went wrong in the three figures: no word is cut and no label lies on another.
+
+### The three small points, mended in 39e2d7d0
+
+1. **Fig. 1's key shows the white coat dull, then white.** The two squares now have two colours (#E5E0D4 and #F6F9F8).
+2. **Fig. 1's status line says "the white coat"**, as the key does, and "white under the glaze" after the fire.
+3. **The labels under the tiles of Fig. 20 grow with the window.** At 2560 they are easily read; at 390 they stand whole under their tiles.
+
+The same commit gives Fig. 21, an older figure, one rule of layout: each step's heading now stands above its own buttons, at 1920 and at 2560, in light and dark. Nothing in it is cut or laid over.
+
+### Small
+
+1. In Fig. 21, on a wide window, "Fire the tile" stands at the left of the list of oxides and no longer directly beside the steps. It is easily found; a row of its own would be clearer. This does not hold the page back.
+
+### Verdict
+
+Every fault of the first review is mended, and the words now agree with their sources and with one another.
+
+Verdict: PASS
+
+### Since the review
+
+The reviewer passed commit 39e2d7d0. What changed after it was not part of that review; it was checked by the release's own measures and pictures:
+
+- In Fig. 13 the sign for the unfired cobalt paste has a white ground, so it can be seen in the dark.
+- In Fig. 21 "As painted" and "Fired" grow with the window.
+- The shared stylesheet and script, which the digest below does not cover, changed for every page, some of it while the reviews were being written: labels in drawings grow with larger text only as far as the drawing has room, a label that just misses its edge is shown whole in the empty margin beside it, equations and rows of buttons wrap, and from 1024 px on a wide figure has the width of the page and no longer that of a text column, so its own wide layout finds its room. This rule was looked at before the release at 1024 px on two pages: on Udayagiri Wooden Cutlery with and without it, on Konark Stone Carving with it. Without it words stood one to a line in a column of about 60 px; with it the figures read as designed.
+- From the same last reading: labels in Figs. of the dough, the making, the map of sources and the catalogue of specimens stand clear of what is beside them, and some lists and pictures stand side by side from 1024 px on. The drawings themselves are unchanged.
+- A last reading of the pages in a browser at 1024 and 1440 px led to these changes in the shared stylesheet: the craft's name in the header shortens where room is short and no longer lies under the wordmark; the list of sources flows in columns from 768 px on, where one column could stay empty; and the thin line of each source stands below its link "Open the source", no longer through it.
+
+The page as released:
+
+Page: a474c074054c69e4

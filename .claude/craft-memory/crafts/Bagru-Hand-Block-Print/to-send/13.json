@@ -1,0 +1,160 @@
+{
+ "facts": [
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PROCESS"
+   ],
+   "statement": "After a rinse in a solution of pomegranate peel, the cloth is washed again and then rinsed in a solution of alum and water to fix the colour and also to remove the dabu paste.",
+   "sources": [
+    {
+     "url": "https://www.ulm.edu/employee/joydeep/Files/Vegetable%20dyes_pg-118.pdf",
+     "title": "'Bagru': A traditional printing technique of Rajasthan, Sambaditya Raj and Prabir Kumar Choudhuri, in the Book of Papers, National Workshop and Seminar on Vegetable dye and its application on textiles, Visva-Bharati, 2011",
+     "quotes": [
+      {
+       "text": "It is then rinsed in a pre-boiled and cooled solution of pomegranate peel and water that is prepared a day before. It is washed again and then rinsed in a solution of alum and water to fix the colour and also for removing dabu paste. As the cloth dries the Bagru print appears.",
+       "locator": "book page 27"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g23-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "Of the pre-mordants studied for dyeing bleached cotton with madder, 10% harda and 10% natural potash alum applied in sequence showed the maximum surface colour strength.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "10% harda and 10% natural potash alum applied in sequence, satisfies the most desirable required stoichiometric ratio for effective complexing showing maximum surface color strength (K/S value) than that obtained by using either any of the said single pre-mordants or any other double pre-mordants",
+       "locator": "page 18, section 2.2.3"
+      },
+      {
+       "text": "showing maximum surface color strength (K/S value) than that obtained by using either any of the said single pre-mordants or any other double pre-mordants studied for dyeing bleached cotton fabric with madder/Rubia.",
+       "locator": "page 18, section 2.2.3, end of the same sentence"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g11-01"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "Harda alone was not found to provide sufficient colour yield and colour fastness for the natural dyes, but together with potash alum it gave an encouraging result in dyeing with madder.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "harda alone containing chebulinic acid is not found to provide sufficient color yield and color fastness for these natural dyes, which however when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result",
+       "locator": "page 19, section 2.2.3"
+      },
+      {
+       "text": "when applied with the combination of metallic salts together (here, it is potash alum containing aluminum) give such an encouraging result on the subsequent dyeing with madder",
+       "locator": "page 19, section 2.2.3, end of the same sentence"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g11-02"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "MATERIALS"
+   ],
+   "statement": "In a study of dyeing cotton with madder, 20% harda and 20% potash alum in combination impaired the colour fastness to washing and crocking, and 10% of each, applied in sequence, was the better option.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+       "locator": "page 20, section 2.2.3"
+      },
+      {
+       "text": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+       "locator": "page 18, heading"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g11-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "In a study of dyeing cotton with madder, surface colour strength showed a slow, small increase from 40 to 65°C, almost remained the same up to 80°C and decreased beyond 80°C.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "the dyeing temperature (40–95°C), keeping other variables constant, the surface color strength (K/S values) is found to show a slow increase to a small extent from 40 to 65°C whereafter it almost remains same or at par up to 80°C, after which there is a further decrease beyond 80°C up to 95°C.",
+       "locator": "page 21, section 2.2.4"
+      },
+      {
+       "text": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+       "locator": "page 18, heading"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-03"
+  },
+  {
+   "craft_slug": "Bagru-Hand-Block-Print",
+   "field": "CHEMISTRY",
+   "fields": [
+    "PHYSICS"
+   ],
+   "statement": "In a study of dyeing cotton with madder, the K/S value initially increased up to a dyeing time of 60 minutes and was maximum for that time.",
+   "sources": [
+    {
+     "url": "https://www.intechopen.com/chapters/72769",
+     "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles, Ashis Kumar Samanta, IntechOpen, 2020",
+     "licence": "CC BY 3.0",
+     "doi": "10.5772/intechopen.92601",
+     "quotes": [
+      {
+       "text": "the K/S value initially increases up to 60-min dyeing time and then starts decreasing on further increase in dyeing time from 60 to 120 min, whereas there is hardly any change of the K/S value from that obtained in 60-min dyeing time. Thus, the K/S value is maximum for 60-min dyeing time.",
+       "locator": "page 20, section 2.2.4"
+      },
+      {
+       "text": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+       "locator": "page 18, heading"
+      }
+     ]
+    }
+   ],
+   "idempotency_key": "bgr-a-g10-04"
+  }
+ ]
+}
