@@ -45,10 +45,11 @@ function serve(folder, page) {
   return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
 }
 
-async function opened(browser, url, width, ids) {
+async function opened(browser, url, width, ids, still = false) {
   const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
   const page = await context.newPage();
   const errors = [];
+  if (still) await page.route(/\/kit\/monograph[\w.-]*\.js/, (route) => route.abort());
   page.on("pageerror", (error) => errors.push(String(error).slice(0, 200)));
   await page.clock.install();
   await page.addInitScript(() => {
@@ -77,6 +78,9 @@ async function used(page) {
   const results = [];
   const count = await page.evaluate(() => window.kvEyes.count());
   for (let at = 0; at < count; at += 1) {
+    await page.evaluate((index) => window.kvEyes.near(index), at);
+    await page.waitForTimeout(60);
+    await page.clock.runFor(60);
     const one = await page.evaluate((index) => window.kvEyes.use(index), at);
     if (!one.skipped) {
       await page.clock.fastForward(5000);
@@ -103,7 +107,7 @@ async function stored(url) {
 }
 
 async function drawn(browser, url) {
-  const { context, page } = await opened(browser, url, 1440);
+  const { context, page } = await opened(browser, url, 1440, undefined, true);
   const html = await page.content();
   await context.close();
   return html;

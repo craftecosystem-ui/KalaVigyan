@@ -82,6 +82,7 @@ export function installEyes(oldIds) {
     ids: () => [...root.querySelectorAll("figure[id]")].map((el) => el.id),
     seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ name: called(el), shown: shown(el) })),
     count: () => controls.length,
+    near: (at) => controls[at].isConnected && controls[at].scrollIntoView({ block: "center", behavior: "instant" }),
     use: (at) => {
       const el = controls[at];
       if (!el.isConnected) return { name: "gone", skipped: true };
