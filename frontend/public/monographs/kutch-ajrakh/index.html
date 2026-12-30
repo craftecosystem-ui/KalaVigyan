@@ -7917,11 +7917,11 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
       var z = zoom();
       svgs = svgs.filter(function (svg) { return svg.isConnected; });
       svgs.forEach(function (svg) { arr(svg.querySelectorAll('text')).forEach(function (t) { if (held.has(t)) free(t); }); });
-      if (z <= 1.01) return;
       var todo = [];
       svgs.forEach(function (svg) {
         var box = svg.getBoundingClientRect();
         if (!box.width || !box.height) return;
+        if (z <= 1.01 && svg.matches('.geo, .bx *')) return;
         var clips = getComputedStyle(svg).overflowX !== 'visible', wide = root.clientWidth;
         var from = clips ? Math.max(0, box.left) : 0, to = clips ? Math.min(wide, box.right) : wide;
         arr(svg.querySelectorAll('text')).forEach(function (t) {
@@ -7929,7 +7929,8 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
           if (!b.width || b.right <= from || b.left >= to || (b.left >= from - 0.5 && b.right <= to + 0.5)) return;
           var style = getComputedStyle(t), rtl = style.direction === 'rtl', at = style.textAnchor, mid = (b.left + b.right) / 2;
           var room = at === 'middle' ? 2 * Math.min(mid - from, to - mid) : (at === 'end') !== rtl ? b.right - from : to - b.left;
-          var share = Math.max(1 / z, Math.min(1, (room - 1) / b.width));
+          var seen = parseFloat(style.fontSize) * (svg.getScreenCTM() || { a: 1 }).a;
+          var share = Math.max(Math.min(1 / z, 12 / seen), Math.min(1, (room - 1) / b.width));
           todo.push([t, (parseFloat(style.getPropertyValue('--k')) || 1) * share]);
         });
       });
@@ -7961,13 +7962,16 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
         watch.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['style'], attributeOldValue: true });
       }
       if (!on && watch) { watch.disconnect(); watch = null; }
-      if (on || held.size) later($$('svg').filter(function (s) { return outer(s) === s && s.querySelector('text'); }));
+      later($$('svg').filter(function (s) { return outer(s) === s && s.querySelector('text'); }));
     }
     if (!('MutationObserver' in window)) return whole;
     new MutationObserver(whole).observe(root, { attributes: true, attributeFilter: ['data-larger-text', 'style'] });
     window.addEventListener('resize', whole);
     window.addEventListener('load', whole);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(whole);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(whole);
+      document.fonts.addEventListener('loadingdone', whole);
+    }
     whole();
     return whole;
   })();

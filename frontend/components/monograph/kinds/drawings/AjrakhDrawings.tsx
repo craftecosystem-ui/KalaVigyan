@@ -96,7 +96,7 @@ const PLACES: readonly (Place & { name: string; look?: string })[] = [
   { name: "Dam at Tapar", x: 54.4, y: 61.8, phoneX: 64, phoneY: 53.2 },
   { name: "40 km", x: 37, y: 50.6, phoneX: 32, phoneY: 43.9, look: "on-line" },
   { name: "20 km to the epicentre", x: 67, y: 52.4, phoneX: 42, phoneY: 28.6, look: "on-line" },
-  { name: "Map and depth, each to its own scale", x: 67, y: 66.4, phoneX: 5, phoneY: 92 }
+  { name: "Map and depth, each to its own scale", x: 67, y: 66.4, phoneX: 5, phoneY: 92, look: "aj-scale" }
 ];
 
 export function RiverDrawing() {
