@@ -664,21 +664,12 @@ function citeData(held, numbers, quotes) {
   return JSON.stringify({ s, c: quotes }).replace(/</g, "\\u003c");
 }
 
-function enclosingFigure(page, at) {
-  const open = [];
-  for (const tag of page.slice(0, at).matchAll(/<figure\b|<\/figure>/g)) {
-    if (tag[0] === "</figure>") open.pop();
-    else open.push(tag.index);
-  }
-  return open.at(-1) ?? -1;
-}
-
 function checkedDrawing(page, match, src) {
   const file = join(PAGE, src.slice(SERVED.length + 1));
   if (!existsSync(file)) fail(`the drawing ${src} does not exist`);
   if (readFileSync(file).length > DRAWING_BYTES) fail(`the drawing ${src} is over ${DRAWING_BYTES} bytes`);
   if (attribute(match[0], "alt") === null) fail(`the drawing ${src} has no alt text`);
-  const figure = opening(page, enclosingFigure(page, match.index));
+  const figure = opening(page, page.lastIndexOf("<figure", match.index));
   if (!/\bkv-fig\b/.test(attribute(figure, "class") ?? "") || !attribute(figure, "data-facts")) fail(`the drawing ${src} stands outside a kv-fig figure with data-facts, so no source says what it shows`);
 }
 
