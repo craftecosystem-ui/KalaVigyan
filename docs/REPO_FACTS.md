@@ -156,7 +156,7 @@ A Python test is a `test_` function in a `test_` file; a frontend test is a `tes
 | `frontend/app` | 143 | 11,689 |
 | `frontend/components` | 862 | 60,693 |
 | `frontend/lib` | 432 | 42,203 |
-| `frontend/e2e` | 396 | 45,198 |
+| `frontend/e2e` | 396 | 45,199 |
 | `etl` | 80 | 11,546 |
 | `tools` | 145 | 14,428 |
 | `infra` | 20 | 2,847 |
