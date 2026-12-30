@@ -2,9 +2,11 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "@playwright/test";
 
+import { emptyArea, longLines } from "../tools/wide_pictures/empty.mjs";
+
 const { OUT, TRIAL, PAGE } = process.env;
 const MODE = JSON.parse(readFileSync("../tools/wide_pictures/mode.json", "utf8"));
-const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1920: 1080, 2560: 1440 };
+const HEIGHTS = { 360: 780, 834: 1112, 1194: 834, 1200: 800, 1440: 900, 1536: 864, 1920: 1080, 2560: 1440 };
 const STATES = MODE.states ?? [{ name: "", scheme: "light", set: {} }];
 
 async function settle(page) {
@@ -20,6 +22,15 @@ async function settle(page) {
     await page.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => {});
   }
   await page.evaluate(() => document.fonts.ready);
+  const unread = await page.evaluate(async () => {
+    const late = [];
+    for (const img of document.querySelectorAll("img")) {
+      if (!img.getClientRects().length) continue;
+      await Promise.race([img.decode(), new Promise((_, no) => setTimeout(no, 8000))]).catch(() => late.push(img.currentSrc || img.src));
+    }
+    return late;
+  });
+  if (unread.length) console.log("not decoded", unread.join(" "));
   await page.waitForTimeout(800);
 }
 
@@ -92,20 +103,42 @@ async function visit(browser, name, width, state) {
   console.log(name, width, state.name || "light", "height", total, "sideways", over);
   writeFileSync(join(folder, "measured.json"), JSON.stringify(await page.evaluate(measured), null, 1));
   if (MODE.text) writeFileSync(join(folder, "text.txt"), await page.evaluate(() => document.querySelector("main").innerText));
+  if (state.media) await page.emulateMedia({ media: state.media });
   for (const id of MODE.shots ?? []) {
     const target = page.locator(id).first();
     if (await target.count()) await target.screenshot({ path: join(folder, `${id.replace(/[^a-z0-9]+/gi, "_")}.jpg`), type: "jpeg", quality: 88 }).catch((error) => console.log("no shot", id, String(error).slice(0, 120)));
   }
-  for (const { click, shot, name: called } of MODE.presses ?? []) {
-    await page.locator(click).first().click({ timeout: 8000 }).catch((error) => console.log("no press", click, String(error).slice(0, 160)));
-    await page.waitForTimeout(400);
+  for (const { click, drag, wait, shot, name: called } of MODE.presses ?? []) {
+    if (click) await page.locator(click).first().click({ timeout: 8000 }).catch((error) => console.log("no press", click, String(error).slice(0, 160)));
+    if (drag) {
+      const held = page.locator(drag.on).first();
+      await held.scrollIntoViewIfNeeded();
+      const box = await held.boundingBox();
+      const [x, y] = [box.x + box.width / 2, Math.max(120, box.y + 60)];
+      await page.mouse.move(x, y);
+      await page.mouse.down();
+      await page.mouse.move(x + drag.by[0], y + drag.by[1], { steps: 8 });
+      if (!drag.hold) await page.mouse.up();
+    }
+    await page.waitForTimeout(wait ?? 400);
     await page.locator(shot).first().screenshot({ path: join(folder, `_${called}.jpg`), type: "jpeg", quality: 88 }).catch((error) => console.log("no shot", shot, String(error).slice(0, 120)));
+    if (drag?.hold) await page.mouse.up();
   }
   if (MODE.slices !== 0) {
     const slice = Math.round(width * (width < 640 ? 4 : 1.5));
     for (let top = 0, at = 0; top < total && at < (MODE.slices ?? 99); top += slice, at += 1) {
       const clip = { x: 0, y: top, width, height: Math.min(slice, total - top) };
       writeFileSync(join(folder, `${String(at).padStart(2, "0")}.jpg`), await page.screenshot({ fullPage: true, animations: "disabled", clip, type: "jpeg", quality: 70 }));
+    }
+  }
+  if (MODE.compare && !state.name) {
+    for (const [view, base] of [["live", MODE.compare], ["after", TRIAL]]) {
+      const plain = await context.newPage();
+      await plain.goto(`${base}${MODE.pages[name]}`, { waitUntil: "load", timeout: 90000 });
+      await settle(plain);
+      const found = { ...(await plain.evaluate(emptyArea)), long: (await plain.evaluate(longLines)).length };
+      console.log("EMPTY", name, width, view, found.empty.toFixed(1), "share", found.share.toFixed(2), "height", found.height, "long", found.long);
+      await plain.close();
     }
   }
   await context.close();

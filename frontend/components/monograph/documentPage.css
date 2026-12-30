@@ -84,3 +84,47 @@
 .kv-monograph .bx-pt[data-component-kind="stat_tiles"][data-size="margin"] .ws-stats {
   grid-template-columns: minmax(0, 1fr);
 }
+
+.kv-monograph .kv-open-q > .kicker + .kv-q {
+  margin-block-start: 14px;
+}
+
+.kv-monograph .kv-open-a > .kicker {
+  margin-block-end: 10px;
+}
+
+.kv-monograph .kv-open-a > .kv-open-prov {
+  margin-block-start: 18px;
+}
+
+@media (min-width: 1200px) {
+  .kv-monograph .sec-head > .margin:has(> ul):has(> .margin-plate) {
+    display: grid;
+    grid-template-columns: minmax(0, 13fr) minmax(0, 10fr);
+    column-gap: 24px;
+    align-items: start;
+  }
+
+  .kv-monograph .sec-head > .margin > ul ~ .margin-plate {
+    grid-column: 1;
+    grid-row: 1;
+    margin-block-start: 0;
+  }
+
+  .kv-monograph .sec-head > .margin:has(> .margin-plate) > ul {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1535.98px) {
+  .kv-monograph .bx .sec-head:has(> .margin > ul ~ .margin-plate) {
+    grid-template-columns: var(--rail) minmax(0, 1fr) minmax(0, 500px);
+  }
+}
+
+@media (min-width: 1760px) {
+  .kv-monograph .sec-head > .margin:has(> ul):has(> .margin-plate) {
+    grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+  }
+}
