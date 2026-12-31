@@ -1214,8 +1214,21 @@ main#kv-main:has(.fig-stage.bleed) {
   content: "−";
 }
 
-.kv-fold > summary > h3 {
+.kv-fold.kv-fold > summary > h3 {
+  flex: 0 1 auto;
+  min-width: 0;
   margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.kv-fold > summary > h3 + .kv-fold-n {
+  flex: none;
+}
+
+.kv-fold .credit.credit {
+  font: 400 var(--text-caption) / 1.45 var(--font-ui);
+  color: var(--ink-3);
 }
 
 .kv-fold-t {
@@ -1285,7 +1298,7 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 
   .kv-swipe.kv-swipe.kv-swipe > * {
-    flex: 0 0 100%;
+    flex: 0 0 93%;
     min-width: 0;
     width: auto;
     max-width: none;
@@ -1311,7 +1324,7 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 
   .kv-hold.kv-hold {
-    top: var(--kv-hold-top, 48px);
+    top: calc(var(--kv-hold-top, 48px) - var(--kv-hold-cut, 0px));
   }
 
   .kv-hold-low.kv-hold-low {

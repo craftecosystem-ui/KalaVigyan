@@ -89,14 +89,14 @@ print show everything open, as written.
 | What | By itself | To say otherwise |
 |---|---|---|
 | Control and picture on one screen | In a figure with controls the largest drawing or photograph stays at the top while its controls pass, or a low control stays with a tall picture | `data-kv-hold` on the element that is to stay; `data-kv-hold="no"` on the figure for neither |
-| One step per screen, swiped | A list of four or more pictured items in columns under 190 px, without controls in them, gets Back, Next, "Step 3 of 8" and "All 8 steps" | `data-kv-swipe` on a list of any width; `data-kv-swipe="no"` on it or its figure |
+| One step per screen, swiped | A list of four or more pictured items in columns under 190 px, without controls in them, gets Back, Next, "Step 3 of 8" and "All 8 steps"; an `ul` or `div` says "Picture 3 of 8" | `data-kv-swipe` on a list of any width; `data-kv-swipe="no"` on it or its figure |
 | Notes and sources closed | `.fig-notes`, each figure's `.src-line`, the groups of the source list and the picture credits | Text a reader must not miss does not belong in `.fig-notes` |
 | One credit line | Two or more pictures of a figure with the same author and licence | Nothing to write |
 
 At every width a quiz (`#fig-quiz .qz-list`, `.mk-quiz ol`) asks one question at a time and has "All 16 questions";
 `data-kv-turns="no"` on the figure leaves it whole. After its look the figure says in `data-kv-held` what was
-done: `held above`, `held below`, `fits`, or why nothing could be held: `too tall`, `mixed`, `in a row`, `cut`.
-Two that are too tall need a lower picture at 390, at most 400 px.
+done: `held above`, `held below`, `fits`, or why nothing could be held: `too tall`, `in a row`, `cut`.
+Two that are too tall need a lower picture at 390, at most 430 px.
 
 ## Which files
 

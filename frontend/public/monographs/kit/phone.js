@@ -4,7 +4,7 @@
   if (!KV || KV.turns || !document.querySelector('main figure.kv-fig[data-script]')) return;
   var main = document.querySelector('main');
   var phone = window.matchMedia('(max-width: 767px)');
-  var STEP_LEAST = 4, NARROW_PX = 190, PICTURE_PX = 48, STAGE_W = 180, STAGE_H = 110, STAGE_SHARE = 0.56, CONTROL_SHARE = 0.34, SETTLE_MS = 700, ANSWER_MS = 1200;
+  var STEP_LEAST = 4, NARROW_PX = 190, PICTURE_PX = 48, STAGE_W = 180, STAGE_H = 110, STAGE_SHARE = 0.6, CONTROL_SHARE = 0.34, SETTLE_MS = 700, ANSWER_MS = 1200;
   var CONTROLS = 'button:not(.kcite), select, input:not([type=hidden]), [role=button]:not(.kcite), [role=slider], [role=tab]';
   var BAR = '.kv-turn, .kv-fold, .kvm-bar, .kvm-more, .fig-table, details, .plate .credit';
 
@@ -27,7 +27,7 @@
   function said(text) { return text.replace(/\s+/g, ' ').trim(); }
 
   KV.turns = function (list, options) {
-    var items = arr(list.children), at = 0, whole = false, swipe = options.swipe, quiet = false;
+    var items = arr(list.children), at = 0, whole = false, swipe = Boolean(options.swipe), quiet = false;
     var bar = added(el('div', 'kv-turn')), count = el('p', 'kv-turn-n');
     var back = button('Back', options.one + ' before'), next = button('Next', options.one + ' after'), every = button('');
     bar.setAttribute('role', 'group');
@@ -44,7 +44,7 @@
       back.setAttribute('aria-disabled', String(at === 0));
       next.setAttribute('aria-disabled', String(at === items.length - 1));
       back.hidden = next.hidden = count.hidden = whole;
-      every.textContent = whole ? 'One at a time' : 'All ' + items.length + ' ' + options.many;
+      every.textContent = whole ? 'One at a time' : 'All ' + items.length + (options.many ? ' ' + options.many : '');
       if (swipe) { if (whole) list.removeAttribute('tabindex'); else list.tabIndex = 0; }
     }
     function go(to, still) {
@@ -84,8 +84,8 @@
   };
 
   function quizzes() {
-    all('#fig-quiz .qz-list, .mk-quiz ol').forEach(function (list) {
-      if (list.children.length > 1 && !list.closest('[data-kv-turns="no"]')) KV.turns(list, { one: 'Question', many: 'questions', opens: Boolean(list.closest('.mk-quiz')) });
+    all('#fig-quiz ol, .mk-quiz ol').forEach(function (list) {
+      if (list.children.length > 1 && !list.parentElement.closest('ol') && !list.closest('[data-kv-turns="no"]')) KV.turns(list, { one: 'Question', many: 'questions', opens: Boolean(list.closest('.mk-quiz')) });
     });
   }
 
@@ -104,7 +104,7 @@
 
   function swiped(fig) {
     all('[data-kv-swipe], ol, ul, .fig-body div', fig).filter(stepped).forEach(function (list) {
-      if (!list.kvTurn) KV.turns(list, { one: 'Step', many: 'steps', swipe: true });
+      if (!list.kvTurn) KV.turns(list, list.localName === 'ol' ? { one: 'Step', many: 'steps', swipe: true } : { one: 'Picture', many: '', swipe: true });
     });
   }
 
@@ -186,6 +186,7 @@
     all('.kv-hold-room, .kv-hold, .kv-hold-low, .kv-hold-clip', fig).forEach(function (one) {
       one.classList.remove('kv-hold-room', 'kv-hold', 'kv-hold-low', 'kv-hold-clip');
       one.style.removeProperty('--kv-hold-ground');
+      one.style.removeProperty('--kv-hold-cut');
     });
   }
   function stage(fig, controls) {
@@ -209,6 +210,7 @@
     var controls = all(CONTROLS, fig).filter(function (one) { return !one.closest(BAR) && seen(one); });
     if (!controls.length) return 'none';
     var picture = stage(fig, controls);
+    fig.kvStage = picture;
     if (!picture) return 'no picture';
     controls = controls.filter(function (one) { return !picture.contains(one); });
     if (!controls.length) return 'inside';
@@ -223,10 +225,11 @@
     var tall = window.innerHeight - above, a = art.getBoundingClientRect(), boxes = sides.map(function (one) { return one.getBoundingClientRect(); });
     var top = Math.min.apply(null, boxes.map(function (box) { return box.top; })), low = Math.max.apply(null, boxes.map(function (box) { return box.bottom; }));
     if (Math.max(low, a.bottom) - Math.min(top, a.top) <= tall) return 'fits';
-    var after = top >= a.bottom - 8, before = low <= a.top + 8;
-    if (!after && !before) return 'mixed';
-    var who = null, where = '';
+    if (boxes.some(function (box) { return box.bottom > a.top + 8 && box.top < a.bottom - 8; })) return 'in a row';
+    var before = low <= a.top + 8, after = !before;
+    var over = Math.max(0, picture.getBoundingClientRect().top - a.top - 8), who = null, where = '', cut = 0;
     if (after && a.height <= tall * STAGE_SHARE) { who = art; where = 'kv-hold'; }
+    else if (after && a.height - over <= tall * STAGE_SHARE) { who = art; where = 'kv-hold'; cut = over; }
     else if (before && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold'; }
     else if (before && a.height <= tall * STAGE_SHARE) { who = art; where = 'kv-hold-low'; }
     else if (after && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold-low'; }
@@ -240,6 +243,7 @@
     }
     if (/grid/.test(style.display)) room.classList.add('kv-hold-room');
     who.style.setProperty('--kv-hold-ground', ground(who));
+    who.style.setProperty('--kv-hold-cut', cut + 'px');
     who.classList.add(where);
     document.documentElement.style.setProperty('--kv-hold-top', above + 'px');
     return where === 'kv-hold' ? 'held above' : 'held below';
