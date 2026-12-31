@@ -13,6 +13,7 @@ const LINE_CLASS = "fig-cap fig-words";
 const LINE_TEXT = "What this figure draws on, in its sources’ own words.";
 const BEFORE_HEAD = "Also listed on this page before";
 const BEFORE = /\n<div class="sources kv-sources" id="kv-sources-before">[^\n]*<\/div>/;
+const UNREAD_BOOK = { reliability: "B", group: "Scholarship", workKind: "scholarly book, its words not yet read here" };
 const NO_WORK = /^(General (textile knowledge|observation|physics analogy|chemistry|construction knowledge|physiology)\b|DCH Science Behind Craft programme\b)/;
 const PASSING = /^(x-amz-[a-z-]+|utm_[a-z]+|expires|signature|key-pair-id|policy|token|fbclid|gclid|error|code)$/i;
 const USAGE = "usage: node tools/quotes_back/quotes-back.mjs --stored <folder> (--page <slug> | --all) [--blocks <file>] [--list <file>] [--check]";
@@ -110,11 +111,13 @@ function storedBooks(versions) {
   return [...books.values()];
 }
 
-function booksBack(versions, facts, told, sourceOf) {
+function booksBack(versions, held, told, sourceOf) {
+  const { facts } = held;
   let back = 0;
   for (const { claim, source, locator } of storedBooks(versions)) {
     if (!facts[claim]?.citations.length || !told.has(claim)) continue;
     const found = sourceOf(source);
+    if (found) Object.assign(held.sources[found.id], UNREAD_BOOK);
     if (!found || facts[claim].citations.some((citation) => citation.sourceId === found.id)) continue;
     facts[claim].citations.push({ sourceId: found.id, quote: "", locator });
     back += 1;
@@ -311,7 +314,7 @@ function worked(craft, chosen, homes) {
     }
     placed.push({ row, home });
   }
-  const books = booksBack(versions, held.facts, told, sourceOf);
+  const books = booksBack(versions, held, told, sourceOf);
   const out = { slug, books, missing: missing.length, sentence: placed.filter(({ home }) => !home.figures).length, figure: placed.filter(({ home }) => home.figures).length, figures: lines.size, homeless, made: [...made], shown: [...shown], bytes: [before.bytes], sources: [Object.keys(before.cites.s).length] };
   if (chosen.check) return out;
   written(citationsPath, held, citationsText);
