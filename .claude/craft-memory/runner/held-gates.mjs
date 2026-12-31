@@ -11,13 +11,14 @@ export function relaxedGates(text) {
   for (const one of listed) {
     const { page, gate, reason, rules, atMost } = one;
     if (!page || !gate || !(reason ?? "").trim()) throw new Error(`a relaxed gate needs its page, its gate and its reason: ${JSON.stringify(one)}`);
-    if (!rules?.length && !(atMost > 0)) throw new Error(`a relaxed gate names the rules or the bytes it lets through, never the whole gate: ${JSON.stringify(one)}`);
+    if (!Object.keys(rules ?? {}).length && !(atMost > 0)) throw new Error(`a relaxed gate names the rules or the bytes it lets through, never the whole gate: ${JSON.stringify(one)}`);
+    if (Object.values(rules ?? {}).some((most) => !(most > 0))) throw new Error(`a relaxed rule names how many places it lets through: ${JSON.stringify(one)}`);
   }
   return listed;
 }
 
 function lets(one, gate) {
-  if (one.rules) return gate.failing?.length > 0 && gate.failing.every(({ id }) => one.rules.includes(id));
+  if (one.rules) return gate.failing?.length > 0 && gate.failing.every(({ id, nodes }) => nodes <= one.rules[id]);
   return gate.firstLoad !== null && gate.firstLoad <= one.atMost;
 }
 
@@ -29,7 +30,8 @@ export function heldTo(report, relaxed) {
   const others = !report.passed && !failing.length && report.verdict?.pass !== false;
   if (others) lines.push(`FAIL  ${report.craft}  its checks do not pass`);
   const pass = !lines.some((line) => line.startsWith("FAIL"));
-  return { pass, lines: [...lines, `${pass ? "pass" : "FAIL"}  ${report.craft}`] };
+  const excepted = pass && lines.length ? "  passed with written exceptions" : "";
+  return { pass, lines: [...lines, `${pass ? "pass" : "FAIL"}  ${report.craft}${excepted}`] };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
