@@ -114,6 +114,7 @@ BP.figure('fig-what-if', function (fig, kit) {
       tried = 0;
       tiles.forEach(function (one) { one.classList.remove('cov'); });
       score();
+      tally.textContent = '';
       if (chosen) hang(now); else ask.textContent = first;
     });
   }
