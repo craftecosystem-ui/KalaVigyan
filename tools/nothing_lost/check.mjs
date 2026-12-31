@@ -163,6 +163,18 @@ async function drawn(browser, url) {
   return html;
 }
 
+const figuresIn = (html) => html.split("<figure").length - 1;
+
+async function bothWhole(browser, before, now) {
+  for (let reading = 1; reading <= READINGS; reading += 1) {
+    const pages = await Promise.all([before, now].map((url) => drawn(browser, url)));
+    const [old, fresh] = pages.map(figuresIn);
+    if (old * 2 >= fresh) return pages;
+    console.log(`${before} was not whole: ${old} figures beside ${fresh}, reading ${reading} of ${READINGS}`);
+  }
+  throw new Error(`${before} was not whole in ${READINGS} readings, so nothing can be compared`);
+}
+
 async function lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced) {
   const old = await opened(browser, before, width, { corrections, shapes, replaced, freed, side: "was" });
   const known = await old.page.evaluate(() => window.kvEyes.known());
@@ -181,7 +193,7 @@ async function lookedAt(browser, [before, now], width, corrections, shapes, cove
 }
 
 async function checked(browser, blank, name, before, now) {
-  const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
+  const [oldHtml, newHtml] = local ? await Promise.all([before, now].map(stored)) : await bothWhole(browser, before, now);
   const listed = correctionsFor(CORRECTIONS, name);
   const shapes = shapesFor(CORRECTIONS, name);
   const covers = coversFor(CORRECTIONS, name);
