@@ -67,6 +67,13 @@
 #fig-kin h5 a { display: inline-flex; align-items: center; min-height: var(--target); text-underline-offset: 3px; }
 #fig-kin .kn p { margin-top: 2px; font: 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-1); }
 @media (min-width: 1024px) { #fig-kin .str { grid-template-columns: repeat(5, minmax(0, 1fr)); } #fig-kin .act { display: block; padding: 0; border-top: 0; } #fig-kin .bx { border-radius: 0; } #fig-kin .act:first-child .bx { border-radius: var(--radius-plate) 0 0 var(--radius-plate); } #fig-kin .act:last-child .bx { border-radius: 0 var(--radius-plate) var(--radius-plate) 0; } #fig-kin .kt { padding: var(--space-3) var(--space-4) 0 0; } }
+#fig-close .cl { background: var(--dye-akik-ink); color: var(--dye-akik-white); }
+#fig-close .cl > img { display: block; width: 100%; height: auto; }
+#fig-close .cl blockquote { margin: 0; padding: var(--space-5) var(--fig-side) var(--space-6); }
+#fig-close .cl p { max-width: 24em; font: 400 var(--text-h2)/1.3 var(--font-reading); }
+#fig-close .cl .cl-by { margin-top: var(--space-3); max-width: none; font: 500 var(--text-ui)/1.4 var(--font-ui); }
+#fig-close .cl .kcite { color: var(--dye-akik-maize); }
+@media (min-width: 1024px) { #fig-close .cl { display: grid; } #fig-close .cl > * { grid-area: 1 / 1; } #fig-close .cl > img { aspect-ratio: 2.2; object-fit: cover; object-position: 50% 100%; } #fig-close .cl blockquote { z-index: 1; align-self: start; padding: var(--space-7) max(var(--fig-side), (100vw - var(--content-max)) / 2); } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -90,6 +97,12 @@
 <p class="src-line" data-src-line></p>
 <details class="fig-table"><summary>All 5 acts</summary><div class="fig-scroll" role="region" aria-label="Kin by the act they share" tabindex="0"><table><caption>Kin by the act they share</caption><thead><tr><th scope="col">Act</th><th scope="col">Kin</th></tr></thead><tbody><tr><th scope="row">Heat</th><td>Nizamabad Black Pottery; Blue Pottery of Jaipur</td></tr><tr><th scope="row">Strike</th><td>Konark Stone Carving</td></tr><tr><th scope="row">Bore</th><td>Bagh Prints of Madhya Pradesh</td></tr><tr><th scope="row">Shine</th><td>Agra Marble Inlay; a polisher at Lucknow</td></tr><tr><th scope="row">Trade</th><td>Agra Marble Inlay</td></tr></tbody></table></div></details>
 </div>
+</figure></div>
+<div class="spread"><figure class="kv-fig full" id="fig-close" data-facts="a57e6519" aria-labelledby="fig-close-t">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-close-t">What the shine was learned for</h3>
+<div class="fig-stage bleed cl"><img src="/monographs/agates-of-cambay/drawings/beads-1600.webp" srcset="/monographs/agates-of-cambay/drawings/beads-800.webp 800w, /monographs/agates-of-cambay/drawings/beads-1600.webp 1600w" sizes="100vw" width="1600" height="800" alt="Computed picture: a long heap of polished beads, red, orange and white, shining on a dark ground." loading="lazy" decoding="async"><blockquote><p><span class="s" data-src="a57e6519">“… worked for two years without any regular pay; only a pittance in terms of a cup of tea daily was given to me.”</span></p><p class="cl-by">A maker at Khambhat, printed in the census monograph of 1961</p></blockquote></div>
+<div class="fig-foot"><p class="fig-cap">The words stand among the makers’ others in <a class="kv-figref inline" href="#fig-voices" data-fig-ref></a>. The beads are computed for this page.</p><p class="src-line" data-src-line></p></div>
 </figure></div>
 </div>
 </section>

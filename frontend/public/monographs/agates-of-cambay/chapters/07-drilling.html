@@ -81,6 +81,49 @@
 #fig-cannon .side svg { max-width: 400px; justify-self: center; }
 #fig-cannon .side h4 { font: 600 var(--text-label)/1.3 var(--font-ui); }
 #fig-cannon .txt { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+#fig-dark .dk { background: var(--dye-akik-ink); color: var(--dye-akik-white); padding-bottom: var(--space-5); }
+#fig-dark .dk-art { position: relative; width: 100%; max-width: 1440px; margin-inline: auto; aspect-ratio: 510 / 220; }
+#fig-dark .dk-art > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#fig-dark .dk-bead { position: absolute; left: 3.93%; top: 31.8%; width: 49%; height: auto; }
+#fig-dark .dull { opacity: 0; }
+#fig-dark .dk:not([data-at="seen"]) .dull { opacity: 1; }
+#fig-dark .dk:not([data-at="seen"]) .clear, #fig-dark .dk:not([data-at="seen"]) .dk-in { opacity: 0; }
+#fig-dark .turned .dk-bead { transform: scaleX(-1); }
+#fig-dark .dk-axis { fill: none; stroke: var(--dye-akik-ink-2); stroke-width: 0.8; stroke-dasharray: 3 5; }
+#fig-dark .dr-steel { fill: var(--dye-akik-iron); }
+#fig-dark .dr-dia { fill: var(--dye-akik-diamond); }
+#fig-dark .dr-wood { fill: var(--dye-akik-bamboo); }
+#fig-dark .dr-grain { fill: none; stroke: var(--dye-akik-ink-2); stroke-width: 0.8; stroke-linecap: round; }
+#fig-dark .dr-shell { fill: var(--dye-akik-horn); stroke: var(--dye-akik-rim); stroke-width: 1; }
+#fig-dark .dr-stick { fill: none; stroke: var(--dye-akik-bamboo); stroke-width: 4; stroke-linecap: round; }
+#fig-dark .dr-string { fill: none; stroke: var(--dye-akik-white); stroke-width: 1.4; stroke-linecap: round; }
+#fig-dark .bo { fill: var(--dye-akik-ink); fill-opacity: 0.86; stroke: var(--dye-akik-white); stroke-width: 1; stroke-linejoin: round; }
+#fig-dark .dk-ctl { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3) var(--space-6); padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2); }
+#fig-dark [hidden] { display: none; }
+#fig-dark .dk-aim { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+#fig-dark .dk-aim label { display: grid; gap: 2px; font: 500 var(--text-label)/1.3 var(--font-ui); }
+#fig-dark .dk-aim input { width: 100%; min-height: var(--target); margin: 0; accent-color: var(--dye-akik-ember); }
+#fig-dark .dk-go .kv-btn { min-height: var(--target); min-width: 13em; }
+#fig-dark .dk-say { min-height: 4.5em; max-width: 34em; font: 400 var(--text-body)/1.5 var(--font-reading); }
+#fig-dark .dk-notes { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4) var(--space-6); margin-top: var(--space-5); padding: 0; list-style: none; }
+#fig-dark .dk-notes h4 { font: 500 var(--text-h3)/1.25 var(--font-reading); }
+#fig-dark .dk-notes p { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+@media (min-width: 768px) { #fig-dark .dk-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-dark .dk-art { margin-block: -3%; max-width: 1280px; } #fig-dark .dk { overflow: clip; } #fig-dark .dk-ctl { position: relative; grid-template-columns: minmax(0, 5fr) auto minmax(0, 5fr); align-items: center; } #fig-dark .dk-say { min-height: 3em; } }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-dark .dk-bead { transition: opacity 700ms ease, transform 600ms ease; } :root:not([data-reduced-motion="true"]) #fig-dark .dk-in { transition: opacity 700ms ease 400ms; } }
+@media print { #fig-dark .dk .dk-ctl { display: none; } }
+#drilling .thread { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin: var(--space-5) 0 0; padding: 0; list-style: none; max-width: 640px; }
+#drilling .thread li { min-width: 0; text-align: center; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-3); }
+#drilling .thread svg { display: block; width: 100%; height: auto; }
+#drilling .thread .th-to .th-s { fill: none; stroke: var(--ink-3); stroke-width: 1.5; }
+#drilling .thread .th-was .th-s { fill-opacity: 0.45; }
+#drilling .thread .th-on { color: var(--ink-1); font-weight: 600; }
+#drilling .thread .th-on svg { border-bottom: 3px solid var(--dye-akik-red-line); }
+#drilling .thread .th-l { fill: none; stroke: var(--ink-3); stroke-width: 2.4; }
+#drilling .thread .th-on .th-l { stroke: var(--dye-akik-ink); }
+#drilling .thread .th-w { fill: none; stroke: var(--dye-akik-white); stroke-width: 2.4; stroke-linecap: round; }
+#drilling .thread .th-to .th-w { stroke: none; }
+@media (max-width: 639px) { #drilling .thread li:not(.th-on) span { display: none; } #drilling .thread li span { display: block; margin-inline: -14px; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -89,9 +132,22 @@
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="drilling-h">Two holes that must meet in the dark</h2>
 <p class="t-lede"><span class="s" data-src="d51693f0">No machine could do it, said the census monograph of 1961: direct and continuous drilling by machine would make heat, and the bead would crack.</span> So how do you bore a hard stone from both ends, by hand, and have the holes meet?</p>
+<ol class="thread" aria-label="Where the stone is in this chapter: drilled"><li class="th-was"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M8 24C6 13 18 7 32 6C48 4 64 8 72 16C78 25 70 37 54 40C36 43 12 39 8 24Z" fill="var(--dye-akik-raw)"/></svg><span>Dug</span></li><li class="th-was"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M8 24C6 13 18 7 32 6C48 4 64 8 72 16C78 25 70 37 54 40C36 43 12 39 8 24Z" fill="var(--dye-akik-maize)"/></svg><span>Dried</span></li><li class="th-was"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M8 24C6 13 18 7 32 6C48 4 64 8 72 16C78 25 70 37 54 40C36 43 12 39 8 24Z" fill="var(--dye-akik-red)"/></svg><span>Fired</span></li><li class="th-was"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 24L14 14L22 16L29 10L38 14L47 9L56 14L64 12L70 24L64 34L55 32L46 38L37 33L28 37L20 31L13 33Z" fill="var(--dye-akik-red)"/></svg><span>Chipped</span></li><li class="th-was"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-rosy)"/></svg><span>Ground</span></li><li class="th-on"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-rosy)"/><path class="th-l" d="M10 24H38M42 24H70"/></svg><span>Drilled</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-orange)"/><path class="th-w" d="M22 17Q36 12 52 15"/></svg><span>Polished</span></li><li class="th-to"><svg viewBox="-10 0 100 48" aria-hidden="true" focusable="false"><path class="th-s" d="M10 18Q40 6 70 18V30Q40 42 10 30Z" fill="var(--dye-akik-orange)"/><path class="th-l" d="M-10 24H10M70 24H90"/></svg><span>Strung</span></li></ol>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
+<div class="spread"><figure class="kv-fig full" id="fig-dark" data-script="/monographs/agates-of-cambay/figures/fig-dark.js" data-facts="2b7b23b3 c230c437 1d0ac363" aria-labelledby="fig-dark-t">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-dark-t">Bore it in the dark</h3>
+<p class="chart-dek">Aim by eye, bore, turn the bead over, and bore again. Only then does the stone go clear.</p>
+<div class="fig-stage bleed dk" data-stage data-at="seen"><div class="dk-art" role="img" aria-label="Drawing: a long red bead lies on its side. A steel drill with a diamond tip, in a wooden shank with a coconut shell at its end, comes from the right; a bow with its string wound round the shank turns it. In the finished state the bead is clear and two holes, one from each end, show inside it, meeting near the middle.">
+<svg viewBox="-255 -110 510 220" focusable="false" aria-hidden="true"><path class="dk-axis" d="M-255 0H255"/><g class="dr" transform="translate(16 0)"><path class="dr-steel" d="M5 -2.6H136V2.6H5Z"/><path class="dr-dia" d="M0 0L6 -4.4L11 0L6 4.4Z"/><path class="dr-wood" d="M134 -5L142 -8.5H222V8.5H142L134 5Z"/><path class="dr-grain" d="M148 -3H214M150 3H206"/><path class="dr-shell" d="M220 -15Q246 -13 246 0Q246 13 220 15Q229 0 220 -15Z"/><g class="bw"><path class="dr-stick" d="M181 -78Q198 0 181 78"/><path class="dr-string" d="M181 -78L178 -8.5M178 8.5L181 78M174 -8.5L180 8.5M178 -8.5L184 8.5"/></g></g></svg>
+<img class="dk-bead dull" src="/monographs/agates-of-cambay/drawings/bead-dull.webp" alt="" width="1000" height="278" loading="lazy" decoding="async"><img class="dk-bead clear" src="/monographs/agates-of-cambay/drawings/bead-clear.webp" alt="" width="1000" height="278" loading="lazy" decoding="async">
+<svg class="dk-in" viewBox="-255 -110 510 220" focusable="false" aria-hidden="true"><path class="bo" data-b="1" d="M-231.6 -6L-105 -1V6L-231.6 1Z"/><path class="bo" data-b="2" d="M11.6 -5L-110 -4V3L11.6 2Z"/></svg></div>
+<div class="dk-ctl" hidden><div class="dk-aim"><label for="fig-dark-h"><span>Lower or higher</span><input id="fig-dark-h" type="range" min="-14" max="14" step="1" value="8"></label><label for="fig-dark-l"><span>Lean of the drill</span><input id="fig-dark-l" type="range" min="-5" max="5" step="0.5" value="-3"></label></div><div class="dk-go"><button type="button" class="kv-btn" data-act="go">Bore from this end</button></div><p class="dk-say">The bead is opaque. Set the drill on the middle of its end, and straight.</p></div></div>
+<ol class="dk-notes"><li><h4>Two ends</h4><p><span class="s" data-src="2b7b23b3">Every bead, however small, is drilled from one end and finished by a second hole from the opposite side, Possehl reported in 1981. How the two meet helps to grade it.</span></p></li><li><h4>The bow turns the drill</h4><p><span class="s" data-src="c230c437">A diamond-tipped bit sits in a wooden shank.</span> <span class="s" data-src="1d0ac363">The monograph of 1961 puts the bow in the right hand and a coconut shell under the left palm.</span></p></li><li><h4>A hole that missed</h4><p><span class="s" data-src="8c7ce7c7">A bead that is not correctly holed is called <i lang="gu-Latn">ghodaveh</i> and is left out when the beads are sorted.</span></p></li></ol>
+<div class="fig-foot"><p class="fig-status" data-fig-status role="status"></p><p class="fig-cap">Drawn, not measured, and turned on its side: a palm that bears down from the top wants the drill upright. The hands are left out. No source we read says by how much two holes may miss; the limits here are ours. The three ways of meeting are set side by side in <a class="kv-figref inline" href="#fig-meet" data-fig-ref></a>, and the whole bench is in <a class="kv-figref inline" href="#fig-rig" data-fig-ref></a>.</p><p class="src-line" data-src-line></p></div>
+</figure></div>
 <div class="spread">
 <figure class="kv-fig wide" id="fig-meet" data-script="/monographs/agates-of-cambay/figures/fig-meet.js" data-facts="2b7b23b3" aria-labelledby="fig-meet-t">
 <figcaption>
