@@ -19,7 +19,8 @@
 #fig-one-firing .arw { fill: none; stroke: var(--ink-2); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
 #fig-one-firing .arh { fill: var(--ink-2); }
 #fig-dome-kiln .dk-stage { position: relative; max-width: 560px; margin-inline: auto; }
-#fig-dome-kiln .dk-stage svg { display: block; width: 100%; }
+#fig-dome-kiln .dk-stage svg { display: block; width: 100%; overflow: visible; }
+#fig-dome-kiln .fig-body { overflow-x: clip; }
 #fig-dome-kiln .wall { fill: var(--raised); stroke: var(--ink-1); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
 #fig-dome-kiln .fig-legend .k-slab { fill: var(--rule-strong); stroke: var(--ink-1); stroke-width: 1; }
 #fire .fire-plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); align-items: start; }
@@ -118,6 +119,9 @@
 #fig-quartz-step .field { fill: url(#fig-quartz-step-melt); }
 #fig-quartz-step .al, #fig-quartz-step svg[data-phase="beta"] .be, #fig-quartz-step .wall { fill: url(#fig-quartz-step-rock); }
 #fig-quartz-step svg[data-phase="beta"] .al { fill: none; }
+#fig-quartz-step .al, #fig-quartz-step .be, #fig-quartz-step .wall, #fig-quartz-step svg[data-phase="beta"] .al, #fig-quartz-step svg[data-phase="beta"] .be { stroke: #45413a; }
+#fig-quartz-step .crack { stroke: #2a211b; }
+#fig-quartz-step .gd { fill: #8a8579; }
 #fig-slow-start svg { display: block; max-width: 520px; margin-inline: auto; }
 #fig-slow-start .body { fill: url(#fig-slow-start-grains); stroke: var(--ink-2); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-slow-start .gp { fill: var(--raised); stroke: var(--ink-3); stroke-width: 0.8; }
@@ -139,6 +143,8 @@
 #fig-slow-start .water { stroke: #7fc0d8; stroke-width: 2; }
 #fig-slow-start .vap { fill: #dff0f6; stroke: #5d8595; }
 #fig-slow-start .cut { fill: #2f3f49; }
+#fig-slow-start .body, #fig-slow-start .flake, #fig-slow-start .cut, #fig-slow-start .pore { stroke: #45413a; }
+#fig-slow-start path.ln[d^="M226 118"] { stroke: #2f3f49; }
 @media (prefers-reduced-motion: no-preference) {
   :root:not([data-reduced-motion="true"]) #fig-slow-start svg.is-heating .rise { animation: fire-rise 2400ms var(--ease-out) both; }
   :root:not([data-reduced-motion="true"]) #fig-slow-start svg.is-heating .move { animation: fire-lift 2400ms var(--ease-inout) both; }
@@ -440,7 +446,7 @@
 </figcaption>
 <div class="fig-body">
 <svg viewBox="0 0 328 380" data-fit role="img" data-phase="alpha" aria-labelledby="fig-quartz-step-st fig-quartz-step-sd"><title id="fig-quartz-step-st">Quartz grains in the body, a temperature ruler, and two cooled walls</title><desc id="fig-quartz-step-sd">Above, seven quartz grains in a glassy body, each drawn solid at its size below about 572 °C, alpha quartz, with a dashed outline at its size above it, beta quartz; the step, a volume change of 2 per cent by Shepard, is drawn far larger than it is so that it shows. Moving the temperature past 572 °C swaps the solid and dashed outlines and marks the strain at the grain edges. In the middle, a ruler from 0 to 1000 °C with a dashed line at 572 °C and the reported firing peaks, 750 to 1000 °C, hatched. Below, two pieces of wall: one cooled slowly over about three days, whole; one cooled too fast through 572 °C, cracked.</desc>
-<defs><pattern id="fig-quartz-step-rock" width="70" height="70" patternUnits="userSpaceOnUse"><image href="/monographs/blue-pottery-of-jaipur/drawings/tex-stone.webp" width="70" height="70"/></pattern><pattern id="fig-quartz-step-melt" width="90" height="90" patternUnits="userSpaceOnUse"><image href="/monographs/blue-pottery-of-jaipur/drawings/tex-glass.webp" width="90" height="90"/></pattern>
+<defs><pattern id="fig-quartz-step-rock" width="70" height="70" patternUnits="userSpaceOnUse"><image href="/monographs/blue-pottery-of-jaipur/drawings/tex-stone.webp" width="70" height="70"/></pattern><pattern id="fig-quartz-step-melt" width="90" height="90" patternUnits="userSpaceOnUse"><rect width="90" height="90" fill="#f4f3ec"/><image href="/monographs/blue-pottery-of-jaipur/drawings/tex-glass.webp" width="90" height="90" opacity="0.45"/></pattern>
 <pattern id="fig-quartz-step-glass" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="gd" cx="2" cy="2" r="0.6"/><circle class="gd" cx="5.5" cy="5" r="0.5"/></pattern>
 <pattern id="fig-quartz-step-grain" width="8" height="8" patternUnits="userSpaceOnUse"><circle class="gd" cx="2" cy="3" r="1"/><circle class="gd" cx="6" cy="6.5" r="0.8"/></pattern>
 <pattern id="fig-quartz-step-differ" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><path class="hd" d="M0 0 V6"/></pattern>
@@ -568,7 +574,7 @@
 <h3 class="chart-title">For comparison: why clay ware comes out red, grey or black</h3>
 <p><span class="s" data-src="943280a2">Jaipur’s ware is white.</span> <span class="s" data-src="9cb6d05c">Hardly any clay is free of iron: Shepard cites two clays with 3.12 and 12.40 per cent of ferric oxide.</span> <span data-facts="9cb6d05c">Most terracotta clays hold several per cent of it <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span> <span class="s" data-src="6786c00e">It lies through the clay as oxides and hydroxides.</span></p>
 <p><span class="s" data-src="9e185486">These are red to brown when they hold all the oxygen they can, and grey when they hold less.</span> <span class="s" data-src="15f7e5c5">With plenty of air the iron becomes red hematite; starved of air it becomes a lower oxide, magnetite, which greys the clay.</span> <span data-facts="9e185486 15f7e5c5">With more oxygen taken from them, these compounds can darken to black <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span></p>
-<p><span data-facts="15f7e5c5">Red hematite is Fe₂O₃; the lower oxides, such as magnetite or FeO, are grey to black <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span> <span class="s" data-src="49f1e3a3">So the potter opens the fire to the air, or smothers it with fuel, dung or sawdust.</span> <span class="s" data-src="4fbe486b">Air gives red and orange ware, smothering gives grey and black.</span> <span class="s" data-src="48723e93">The choice is made above all at the end: black ware gets its smoky, air-starved fire in the final stages of the firing.</span></p>
+<p><span data-facts="15f7e5c5">Red hematite is Fe₂O₃; the lower oxides, such as magnetite or FeO, are grey to black <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span> <span class="s" data-src="49f1e3a3">So the potter opens the fire to the air, or smothers it with fuel, dung or sawdust to cut off oxygen.</span> <span class="s" data-src="4fbe486b">Air gives red and orange ware, smothering gives grey and black.</span> <span class="s" data-src="48723e93">The choice is made above all at the end: black ware gets its smoky, air-starved fire in the final stages of the firing.</span></p>
 <p><span class="s" data-src="c8194b96">Clays and plant tempers also carry plant matter.</span> <span data-facts="c8194b96">Some of it is humic matter <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span> <span class="s" data-src="dffeb387">Sometimes the firing is short, or the fire is starved of air.</span> <span data-facts="dffeb387">The starved fire is one rich in fuel <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span></p>
 <p><span class="s" data-src="8a9cc95d">Carbon burns out from the surfaces inward and needs oxygen and time; where either is short, it stays in the core.</span> <span class="s" data-src="3d61759f">A broken sherd then shows a grey to black core between lighter surfaces.</span> <span class="s" data-src="f74770b4">That core, dark with carbon and with iron short of oxygen, is a record of the firing.</span></p>
 <p><span class="s" data-src="d7a62596">In burning balls of wood charcoal, the carbon core could be seen through the ash until the end.</span> <span data-facts="d7a62596">The inside of a thick lump of charcoal can stay black long after its surface glows, as carbon burns only where oxygen reaches it <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span></p>
