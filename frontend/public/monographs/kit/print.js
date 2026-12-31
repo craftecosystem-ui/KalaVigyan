@@ -11,8 +11,12 @@
   function wait(ms) { return new Promise(function (done) { setTimeout(done, ms); }); }
 
   function styled(node, rules) {
-    if (!before.styles.has(node)) before.styles.set(node, node.getAttribute('style'));
-    Object.keys(rules).forEach(function (name) { node.style.setProperty(name, rules[name], name.indexOf('--') ? 'important' : ''); });
+    if (!before.styles.has(node)) before.styles.set(node, {});
+    var was = before.styles.get(node);
+    Object.keys(rules).forEach(function (name) {
+      if (!(name in was)) was[name] = [node.style.getPropertyValue(name), node.style.getPropertyPriority(name)];
+      node.style.setProperty(name, rules[name], name.indexOf('--') ? 'important' : '');
+    });
   }
 
   function shaped() {
@@ -84,7 +88,9 @@
     before.folded.forEach(function (fold) { fold.open = false; });
     before.named.forEach(function (pair) { pair[0].setAttribute('name', pair[1]); });
     before.steps.forEach(function (step) { step.removeAttribute('data-kv-step'); });
-    before.styles.forEach(function (style, node) { if (style == null) node.removeAttribute('style'); else node.setAttribute('style', style); });
+    before.styles.forEach(function (was, node) {
+      Object.keys(was).forEach(function (name) { if (was[name][0]) node.style.setProperty(name, was[name][0], was[name][1]); else node.style.removeProperty(name); });
+    });
     root.removeAttribute('data-kv-printing');
     before = null;
   }
