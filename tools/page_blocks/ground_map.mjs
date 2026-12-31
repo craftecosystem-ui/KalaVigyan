@@ -42,12 +42,12 @@ function viewOf({ west, south, east, north }) {
   return { width: WIDTH, height: (north - south) * scale, scale, at: ([lon, lat]) => [(lon - west) * squeeze * scale, (north - lat) * scale] };
 }
 
-function clipped(ring, view) {
+function clipped(ring, view, margin = MARGIN) {
   const edges = [
-    [(p) => p[0] >= -MARGIN, 0, -MARGIN],
-    [(p) => p[0] <= view.width + MARGIN, 0, view.width + MARGIN],
-    [(p) => p[1] >= -MARGIN, 1, -MARGIN],
-    [(p) => p[1] <= view.height + MARGIN, 1, view.height + MARGIN],
+    [(p) => p[0] >= -margin, 0, -margin],
+    [(p) => p[0] <= view.width + margin, 0, view.width + margin],
+    [(p) => p[1] >= -margin, 1, -margin],
+    [(p) => p[1] <= view.height + margin, 1, view.height + margin],
   ];
   return edges.reduce((points, [inside, axis, limit]) => {
     const kept = [];
@@ -106,7 +106,8 @@ function drawn(points) {
   const moved = rest.filter(([dx, dy]) => dx || dy).map(([dx, dy]) => `${short(dx)}${dy < 0 ? "" : " "}${short(dy)}`);
   return `M${short(first[0])} ${short(first[1])}${moved.length ? `l${moved.join(" ").replace(/ -/g, "-")}` : ""}`;
 }
-const area = (points) => Math.abs(points.reduce((sum, [x, y], at) => sum + points.at(at - 1)[0] * y - x * points.at(at - 1)[1], 0)) / 2;
+const signed = (points) => points.reduce((sum, [x, y], at) => sum + points.at(at - 1)[0] * y - x * points.at(at - 1)[1], 0) / 2;
+const area = (points) => Math.abs(signed(points));
 
 const areas = (list, view, smallest = SMALLEST) =>
   list
@@ -117,10 +118,7 @@ const areas = (list, view, smallest = SMALLEST) =>
       return `${drawn([...simpler(ring.slice(0, half + 1)).slice(0, -1), ...simpler([...ring.slice(half), ring[0]]).slice(0, -1)])}Z`;
     })
     .join("");
-const covers = (list, view) => {
-  const frame = (view.width + 2 * MARGIN) * (view.height + 2 * MARGIN);
-  return list.map((ring) => clipped(ring.map(view.at), view)).reduce((sum, ring) => sum + (ring.length > 2 ? area(ring) : 0), 0) > frame * 0.995;
-};
+const covers = (list, view) => Math.abs(list.map((ring) => clipped(ring.map(view.at), view, 0)).reduce((sum, ring) => sum + (ring.length > 2 ? signed(ring) : 0), 0)) > view.width * view.height * 0.998;
 const lines = (list, view) => list.flatMap((line) => runs(line.map(view.at), view)).map((run) => drawn(simpler(run))).join("");
 
 const step = (low) => (low === null ? 1 : BREAKS.indexOf(low) + 2);
