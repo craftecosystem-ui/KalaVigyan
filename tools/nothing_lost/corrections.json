@@ -924,6 +924,48 @@
     "reason": "The step is painted now, so its description says what is drawn."
   },
   {
+    "page": "bamboo-root-carving",
+    "figure": "fig-differ",
+    "was": "37 questions on which",
+    "now": "39 questions on which",
+    "reason": "two more disagreements stand on the board"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "Drawn from the carvers’ accounts, in section, not to scale. The root is the dug rhizome traced from its photograph for",
+    "now": "Drawn from the carvers’ accounts, in section, not to scale. The root is the one that becomes a head in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the dug root of",
+    "now": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the root of",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. Steps 1 to 5 draw the dug root traced for",
+    "now": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. The root and the head are those of",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": ", turned in step 3 as that figure turns it onto the head; from step 6 the head is the tribal elder’s traced there. A dashed line is what the step before had and this one took away. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
+    "now": "turns a dug root onto a carved head. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-carve-root",
+    "was": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel. The quarter turn is this page’s reading of two photographs, as in",
+    "now": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel: what a wrong chisel does here is this page’s guess. The three chisels are the carvers’ own, cut out of the photographs in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
     "page": "bidriware",
     "figure": "black",
     "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc",
@@ -1627,6 +1669,16 @@
     "reason": "The outline of India stands over the first map, with a line to where the map lies; every place, spelling and word stands."
   },
   {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-making-stages",
+    "reason": "The ten small line drawings are drawn in their materials, and one large vase grows above them; every word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-dome-kiln",
+    "reason": "The kiln in thin line is a brick kiln one loads and fires; its words, places and rules stand as before."
+  },
+  {
     "page": "konark-stone-carving",
     "redrawn": "fig-which-mountain",
     "reason": "The land is drawn again from the district shapes, so that West Bengal reaches the frame, and one label stands by its line."
@@ -2169,6 +2221,13 @@
     "figure": "opening",
     "was": "Lift our dark tint from the picture",
     "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
+    "reason": "The old label did not say what one would see"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "opening",
+    "was": "Lift our dark tint from the picture",
+    "now": "Lift our dark tint: he turns pale where he was tooled",
     "reason": "The old label did not say what one would see"
   },
   {
@@ -3044,5 +3103,10 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-ppl-body",
     "reason": "The leader of \"loose cloth\" ended as a stub beside its dot; it now runs from the word to the dot. Nothing else in the drawing changed"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-mk-stages",
+    "reason": "Four stills of the film stand large beside the seven boards just above, and the same four moments, drawn from them, take their places here; every word kept"
   }
 ]
