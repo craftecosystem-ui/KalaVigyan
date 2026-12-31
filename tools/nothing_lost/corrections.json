@@ -1,5 +1,106 @@
 [
   {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 12 sources",
+    "now": "Rajasthan · 115 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 18 sources",
+    "now": "Rajasthan · 138 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "combining hand block printing with resist",
+    "now": "a unique combination of hand block printing and resist",
+    "reason": "The source’s own word, unique, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "fig1",
+    "was": "There the dye is leucoindigo, soluble and pale yellow, and it soaks into the",
+    "now": "and it soaks into the",
+    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "rp-blue",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
+    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "model",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "and soluble, with an affinity for the",
+    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "blue",
+    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
+    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
+    "reason": "The count of source [8], only three, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "redrawn": "c-tl",
+    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "A 28",
+    "now": "A 30",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "sources",
+    "was": "They are counted apart from the 44 sources of this answer.",
+    "now": "They are counted apart from the 46 sources of this answer.",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "moved": "69The development of Terminalia chebula Retz.",
+    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 12 sources",
+    "now": "Rajasthan · 102 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 18 sources",
+    "now": "Rajasthan · 126 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "A 28",
+    "now": "A 29",
+    "reason": "One source more, [70], for the pale yellow of the vat."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "sources",
+    "was": "They are counted apart from the 44 sources of this answer.",
+    "now": "They are counted apart from the 45 sources of this answer.",
+    "reason": "One source more, [70], for the pale yellow of the vat."
+  },
+  {
     "page": "agates-of-cambay",
     "moved": "#fig-lit-stone",
     "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
@@ -949,6 +1050,55 @@
     "was": "He described its jasper as blood-red, of the kind found in the basaltic trap of Hindustan, and its heliotrope, or bloodstone, as used in great",
     "now": "He described its jasper as blood-red, of the kind found in the basaltic trap of Hindusthan, and its heliotrope, or bloodstone, as used in great",
     "reason": "The older page’s own word is back."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "now": "They also make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "reason": "The same facts (37398927) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
+    "now": "The Taj Mahal is yellowing. Gems & Gemology blames air pollution and the wear of eight million visitors a year; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
+    "reason": "The same facts (a929dc30) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "reason": "A lost word, limit or name of the older page is back (0f5ef5be)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Malachite, as a mineral, has an adamantine lustre and is transparent to",
+    "now": "Malachite, as a mineral, has a hardness of 3.5 to 4 and an adamantine lustre, and is transparent to",
+    "reason": "A lost word, limit or name of the older page is back (7cefaa30)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet easy to work, having no free",
+    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work with, having no free",
+    "reason": "A lost word, limit or name of the older page is back (0275c9d0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-parents",
+    "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
+    "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
+    "reason": "A lost word, limit or name of the older page is back (863778bb)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-glow",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
   },
   {
     "page": "bagru-hand-block-print",
@@ -2424,6 +2574,34 @@
     "reason": "Its script hid every source mark as if it were a question when a chapter was pressed; the marks stay open now."
   },
   {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is",
+    "now": "In drying films generally, a layer that is thin enough does not crack at all. Above that thickness the cracks stand about as far apart as the layer is",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "All four are in Jaipur district, in three different",
+    "now": "All four are in Jaipur district of Rajasthan, in three different tehsils: the journal has Bagru in Sanganer tehsil, Kaladera in Chomu, and Jahota and Jairampura in",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-safer-table",
+    "was": "The same survey asks for four things: regular rests, better grips, guides for placing the block, and a table of the height that lets the push go straight",
+    "now": "For block and screen printing the same survey asks for four things: regular rests, better grips for blocks and screens, placers and registration guides for placing the block, and a table of the height that lets the push go straight down on the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-same-science",
+    "was": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron on cloth that had myrobalan’s tannin in it, and there the fibres are",
+    "now": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron acetate on cloth that had myrobalan’s tannin in it. Together they ate the cloth, and there the fibres are",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
     "page": "bamboo-root-carving",
     "redrawn": "fig-mkt-roads",
     "reason": "The twenty roads run out from the carver on the floor over painted land, each with its words at its end; every word, dot and ring of the old line stays."
@@ -2798,6 +2976,13 @@
     "figure": "fig-mk-steps",
     "was": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck.",
     "now": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck, its roots standing up as hair.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Surface refinement: the eyes cut, the chisel marks and side-root stubs gone.",
+    "now": "Surface refinement: the eyes cut, the chisel marks gone.",
     "reason": "The step is painted now, so its description says what is drawn."
   },
   {
@@ -5326,6 +5511,34 @@
     "page": "bidriware",
     "moved": "#pic-salver-wire-and-sheet-detail",
     "reason": "the real dish with two of the five stands after the drawings that name them"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "60 g of copper to each kilo of zinc, for the perfect",
+    "now": "60 g of copper to every kilogram of zinc, for the perfect black hue, as a bidri artisan told The News",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "black.",
+    "now": "Minute.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and trained local",
+    "now": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and trained local artisans in the metal",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "artisans.",
+    "now": "craft.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
   },
   {
     "page": "blue-pottery-of-jaipur",
@@ -7902,6 +8115,459 @@
     "was": "a carver says the young",
     "now": "an Odisha stone carver at the Centre’s workshop says that those who do learn give up because of the stone dust they inhale and the crises in getting stone, and that the young",
     "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-murti-stages",
+    "reason": "The seven small heads are one large murti in which the seven states meet; the seven tracings stand in the table under it, and every word is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-one-blow",
+    "was": "A carver",
+    "now": "An Odisha stone carver",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-one-blow",
+    "was": "carver said,",
+    "now": "Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "Its panels",
+    "now": "Konark’s panels",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "temple,",
+    "now": "Surya Temple at Konarak,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "the union",
+    "now": "symbolising the union",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-temple-stones",
+    "was": "sized",
+    "now": "sized, the review says, in thickness and width",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-temple-stones",
+    "was": "Chlorite was",
+    "now": "A review of Konark’s construction says chlorite was",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-temple-stones",
+    "was": "rafted",
+    "now": "carried long distances by rafts",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-uses",
+    "was": "Mayurbhanj,",
+    "now": "Moyurbanj (Mayurbhanj),",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-water-vein",
+    "was": "The carver",
+    "now": "An Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-slice-block",
+    "was": "a sculptor",
+    "now": "the sculptor Arun Yogiraj",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-moving-block",
+    "was": "said rather",
+    "now": "Odisha stone carver said that rather",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-truing-base",
+    "was": "says",
+    "now": "of Bhubaneswar’s stone carving cluster says",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-truing-base",
+    "was": "carver said,",
+    "now": "Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-centre-line",
+    "was": "carver draws",
+    "now": "Odisha stone carver at the Centre’s workshop draws",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pointing",
+    "was": "describes",
+    "now": "on the Bhubaneswar project describes",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "Another carver",
+    "now": "A Puri carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-orders",
+    "was": "carver at",
+    "now": "Odisha stone carver at",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-raking-sun",
+    "was": "a carver",
+    "now": "an Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "carver who",
+    "now": "Puri carver who",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "Odisha’s",
+    "now": "Wikipedia’s article on Odisha’s stone carving says, Odisha’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "upper",
+    "now": "upper part, and that the ASI was seriously considering removing",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "part.",
+    "now": "it.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "through over",
+    "now": "the Jagamohan’s western wall, through over",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "was moist",
+    "now": "drilled from the Jagamohan was moist",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replica-original",
+    "was": "only plain",
+    "now": "only plain slabs for damaged",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "land",
+    "was": "says Orissa's",
+    "now": "of the Bhubaneswar cluster says Orissa's",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-map",
+    "was": "carver named",
+    "now": "Odisha stone carver at the Centre’s workshop named",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-map",
+    "was": "said",
+    "now": "Odisha stone carver at the Centre’s workshop said",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Bhubaneswar of",
+    "now": "Bhubaneswar, spelt Bhuvaneshwar there, of",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Narasimhadeva built the temple to celebrate his victory against a long-threatened Islamic",
+    "now": "the Ganga king Narasimhadeva built the temple to celebrate his victory against the threat of an Islamic invasion that had loomed over his empire for some",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "invasion.",
+    "now": "time.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Gateway,",
+    "now": "Gateway of Konarak’s Black Pagoda,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "his works",
+    "now": "Mohapatra’s works",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "artisans including",
+    "now": "eminent artisans including",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "Forty",
+    "now": "In 2019-20 forty",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "state’s craft",
+    "now": "state’s handicraft training",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-gi-69",
+    "was": "Carving holds",
+    "now": "Carving, registered under application 87, holds",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "state’s export",
+    "now": "export oriented crafts of the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "Dhakotha’s sculptors also go out of the state to give a traditional touch to hotels, temples and bungalows being",
+    "now": "The sculptors of Dhakotha village in Keonjhar also go outside the state to give a traditional touch to hotels, temples and bungalows under",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "built.",
+    "now": "construction.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "dust",
+    "was": "was once",
+    "now": "in the ancient period was",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-seven-hundred-grams",
+    "was": "says carvers",
+    "now": "of Bhubaneswar’s stone carvers says they",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-unseen-dust",
+    "was": "rural Jaipur,",
+    "now": "a study of 121 workers from 19 stone carving units in rural Jaipur, the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "It",
+    "now": "The study of silicosis in stone carvers",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "says, but",
+    "now": "of stone carvers says, but",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-forty-five-families",
+    "was": "need",
+    "now": "definitely need",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "unit is",
+    "now": "production unit in the diagnostic study is",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "Bhubaneswar come from Konark and Puri and pass large orders to units and households",
+    "now": "Bhubaneswar, the diagnostic study says, come from Konark and Puri and pass large orders on sub-contract to units and households there, chosen on personal relationship and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "there.",
+    "now": "capability.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "at statues,",
+    "now": "trained in statues,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "trade, not",
+    "now": "vocation, are not specifically",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "women’s,",
+    "now": "women’s household enterprises,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-scale-stair",
+    "was": "An Odisha stone carver at the Centre’s workshop said people carve Durga on lentils, on masoor dal, and even on",
+    "now": "People carve Durga on lentils, a carver said, on masoor dal, and even on",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "quarry",
+    "was": "An Odisha stone carver at the Centre's workshop said the soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, and is extracted at Dhaukota from mountain",
+    "now": "The soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, a carver said, and is extracted at Dhaukota from mountain",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said that for at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, so carvers keep stone in stock at",
+    "now": "For at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, a carver said, so carvers keep stone in stock at",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said in the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, and stone emerges from deep inside once the topsoil is dug",
+    "now": "In the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, a carver said, and stone emerges from deep inside once the topsoil is dug",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said peak demand comes in the winter months, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer",
+    "now": "Demand peaks in the winter months, a carver said, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pencil-line",
+    "was": "An Odisha stone carver at the Centre’s workshop said the pencil sketch on the stone is scored over with a tool, because the pencil rubs off as the work goes",
+    "now": "The pencil sketch on the stone is scored over with a tool, a carver said, because the pencil rubs off as the work goes",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-tagi-gunati",
+    "was": "An Odisha stone carver at the Centre’s workshop said that if the guna is not struck properly, its sharpness will be",
+    "now": "Strike the guna wrongly, a carver said, and its sharpness will be",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-ghasa",
+    "was": "An Odisha stone carver at the Centre’s workshop said that when a chisel’s sharpness is lost, it goes back to the sharpening stone, the",
+    "now": "When a chisel’s sharpness is lost, a carver said, it goes back to the sharpening stone, the",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-seven-hundred-grams",
+    "was": "An Odisha stone carver at the Centre’s workshop said the waste stone is thrown away, or spread over pits and potholes on unpaved roads to level",
+    "now": "The waste stone is thrown away, a carver said, or spread over pits and potholes on unpaved roads to level",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, and then the piece is rubbed down, which means cleaning it",
+    "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, a carver said, and then the piece is rubbed down, which means cleaning it",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece the carvers can reproduce",
+    "now": "By keeping one finished piece, a carver said, the carvers can reproduce",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -10532,6 +11198,125 @@
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "work",
+    "was": "Next to tourism, says one of the town’s sthapathis, stone is its main work, and many of its idols stand in temples or in",
+    "now": "Next to tourism, one of the town’s sthapathis told the Deccan Chronicle, stone is its main work, and many of its idols stand in temples or in connoisseurs’",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "hill",
+    "was": "Mahabalipuram is known for its rathas, temples in the shape of chariots, for its cave sanctuaries, and for giant reliefs in the open",
+    "now": "Mahabalipuram is known especially for its rathas, temples in the shape of chariots, for its mandapas, or cave sanctuaries, and for giant reliefs in the open air, such as the Descent of the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-honeycomb",
+    "was": "The salt wind strikes from the north as well, and from the east and",
+    "now": "The salt wind from the sea strikes the walls from the north as well, and from the east and south, and it is a major threat to the keeping of the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-honeycomb",
+    "was": "south.",
+    "now": "temple.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-guarding-the-shore",
+    "was": "Benjamin Heyne in 1814 denied that the great town of the stories had ever existed, or been",
+    "now": "Benjamin Heyne in 1814 denied that the great town of the stories, Mahavellyporam, had ever existed as it was described, or been swallowed up by the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-guarding-the-shore",
+    "was": "swallowed.",
+    "now": "sea.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "history",
+    "was": "The researcher Sanni Sivonen argues that the industry you see grew out of a college founded in 1957, and out of",
+    "now": "The researcher Sanni Sivonen argues that the stone carving industry you see grew out of a sculpture college founded in 1957, and out of the growth of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-five-names",
+    "was": "The city of Mamalla: that was a title of the Pallava ruler Narasimhavarman",
+    "now": "The city of Mamalla: that was a title of the Pallava ruler Narasimhavarman I, who ruled from 630 to 668",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-five-names",
+    "was": "I.",
+    "now": "CE.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-three-eyes",
+    "was": "After two national leaders met here in 2019, a free look at boulder and relief became a Rs 40",
+    "now": "After two national leaders, Modi and Xi, met here in 2019, the authorities decided to charge Rs 40 for a look at boulder and relief, Krishna’s Butter Ball and Arjuna’s Penance, which had been",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-three-eyes",
+    "was": "one.",
+    "now": "free.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-where-gods-went",
+    "was": "The GI application lists the United States, Sri Lanka, Burma and the",
+    "now": "The GI application lists the United States of America, Sri Lanka, Burma and the Maldives among the foreign nations the sculptures are exported",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-where-gods-went",
+    "was": "Maldives.",
+    "now": "to.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "kin",
+    "was": "Two Victorian writers even turned one stone against another: they thought the builders here failed because they did not know granite, while those at Elura had long practice with their own rock and",
+    "now": "Two Victorian writers, Fergusson and Burgess, even turned one stone against another: they thought the builders here, at Mahavallipur in their spelling, failed because they did not know granite, while those at Elura had long practice with their own rock and, as a matter of mechanics, succeeded",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "kin",
+    "was": "succeeded.",
+    "now": "perfectly.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-differ-board",
+    "was": "Nine, says the",
+    "now": "Nine, cut in the rocks, says the administration of Chengalpattu",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-differ-board",
+    "was": "Thirteen, says the GI",
+    "now": "Thirteen mandapas, the Varaha and Mahishasuramardini mandapas the notable ones, says the GI",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
     "page": "nizamabad-black-pottery",
     "redrawn": "fig-judge-pond",
     "reason": "The test was a thin line with four dots; now each of the four acts is drawn at its station: a hand rubs the clay, two sacks and the filter cloth, the pot on the wheel, the spade at the pond. Every label and both states stay."
@@ -12089,6 +12874,11 @@
     "reason": "One label is added under Malwa, stated in 2012, for Jain and Hada's account; every line, place and older label of the map stays."
   },
   {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-story",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
     "reason": "One great spoon lies across the whole width with all seven steps in it, block to lace; a press goes through the steps large, and the seven boards stand under it; the boards, words and links are all kept"
@@ -12112,78 +12902,5 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
     "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 12 sources",
-    "now": "Rajasthan · 115 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 18 sources",
-    "now": "Rajasthan · 138 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "combining hand block printing with resist",
-    "now": "a unique combination of hand block printing and resist",
-    "reason": "The source’s own word, unique, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "fig1",
-    "was": "There the dye is leucoindigo, soluble and pale yellow, and it soaks into the",
-    "now": "and it soaks into the",
-    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "rp-blue",
-    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
-    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
-    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "model",
-    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
-    "now": "and soluble, with an affinity for the",
-    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "blue",
-    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
-    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
-    "reason": "The count of source [8], only three, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "redrawn": "c-tl",
-    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "A 28",
-    "now": "A 30",
-    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "sources",
-    "was": "They are counted apart from the 44 sources of this answer.",
-    "now": "They are counted apart from the 46 sources of this answer.",
-    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "moved": "69The development of Terminalia chebula Retz.",
-    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
   }
 ]
