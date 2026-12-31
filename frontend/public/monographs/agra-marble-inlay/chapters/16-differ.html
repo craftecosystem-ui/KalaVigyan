@@ -32,6 +32,11 @@
 #fig-differ .dr-legend li { display: block; position: relative; padding-inline-start: 30px; }
 #fig-differ .dr-legend i { position: absolute; inset-inline-start: 0; top: 0.3em; width: 22px; height: 12px; background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); border: 1px solid var(--rule-strong); }
 @media print { #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: grid; column-count: auto; grid-template-columns: minmax(0, 1fr); } }
+#fig-close .fig-stage img { display: block; width: 100%; height: auto; max-height: 86vh; object-fit: cover; border-radius: var(--radius-plate); }
+#fig-close .mk-last { margin: 0; padding-block: 28px 16px; }
+#fig-close .mk-last p { margin: 0; max-width: 24em; font: 400 var(--text-h2)/1.3 var(--font-reading); color: var(--ink-1); text-wrap: balance; }
+#fig-close .mk-last footer { margin-top: 10px; font: 500 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1200px) { .spread > #fig-close { grid-column: 1 / -1; } }
 #take-along { margin-top: 24px; padding-top: 28px; border-top: 1px solid var(--rule-strong); }
 #take-along .tk-t { font: 480 var(--text-h2)/var(--lh-h2) var(--font-headline); color: var(--ink-1); }
 #take-along .tk-l { display: grid; gap: 18px 28px; margin: 18px 0 0; padding: 0; list-style: none; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
@@ -508,6 +513,14 @@
 </div>
 </figure>
 </div>
+<div class="spread"><figure class="kv-fig full mk-close" id="fig-close" data-facts="5a46b4a0" aria-labelledby="fig-close-t">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-close-t">The flower, finished, with a lamp behind it</h3>
+<div class="fig-stage"><img src="/monographs/agra-marble-inlay/drawings/flower-11-1600.webp" srcset="/monographs/agra-marble-inlay/drawings/flower-11-phone-800.webp 800w, /monographs/agra-marble-inlay/drawings/flower-11-1600.webp 1600w" sizes="(min-width: 1200px) 1312px, 100vw" width="1600" height="1000" alt="The inlaid flower in the dark, lit through the slab: the marble glows, the cornelian petals burn orange and red, the turquoise and the black stem stay dark." loading="lazy" decoding="async"></div>
+<blockquote class="mk-last"><p><span class="s" data-src="5a46b4a0">“We are the 16th generation.”</span></p><footer>Asan Khan, inlay artisan of Taj Ganj, Agra, to The Federal, 2024</footer></blockquote>
+<div class="fig-foot"><p class="fig-cap">The flower of <a class="kv-figref inline" href="#fig-flower" data-fig-ref></a>, drawn for this page, not photographed.</p><p class="src-line" data-src-line></p></div>
+</figure></div>
+
 <div class="spread" data-drawing="more"><div class="wide tk" id="take-along">
 <h3 class="tk-t">What to take along</h3>
 <ol class="tk-l">
