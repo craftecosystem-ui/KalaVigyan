@@ -187,6 +187,7 @@
       one.classList.remove('kv-hold-room', 'kv-hold', 'kv-hold-low', 'kv-hold-clip');
       one.style.removeProperty('--kv-hold-ground');
       one.style.removeProperty('--kv-hold-cut');
+      if (one.style.getPropertyPriority('position')) one.style.removeProperty('position');
     });
   }
   function stage(fig, controls) {
@@ -286,6 +287,8 @@
     who.style.setProperty('--kv-hold-ground', ground(who));
     who.style.setProperty('--kv-hold-cut', cut + 'px');
     who.classList.add(where);
+    if (getComputedStyle(who).position === 'relative') who.style.setProperty('position', 'sticky', 'important');
+    if (getComputedStyle(who).position !== 'sticky') { released(fig); return 'cut'; }
     document.documentElement.style.setProperty('--kv-hold-top', above + 'px');
     return where === 'kv-hold' ? 'held above' : 'held below';
   }

@@ -19,7 +19,8 @@
 }
 
 svg.kv-spare.kv-spare {
-  overflow: visible;
+  overflow: clip;
+  overflow-clip-margin: var(--kv-spare, 0px);
 }
 
 .bx.bx .eq :is(.eq-line, .side),

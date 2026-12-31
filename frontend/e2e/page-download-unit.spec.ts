@@ -26,6 +26,7 @@ import { goldenDocument } from "./monographNative";
 const Frame = MonographFrame as ComponentType<Omit<ComponentProps<typeof MonographFrame>, "children">>;
 const provided = (element: ReactElement) => renderToStaticMarkup(createElement(AuthProvider, null, createElement(ThemeProvider, null, element)));
 const DOWNLOAD = 'data-testid="page-download"';
+const PRINT = "data-kv-print=";
 const ROW = 'data-testid="page-download-row"';
 const CITE = 'data-testid="cite-this"';
 const MAIN = '<div id="kv-main">';
@@ -77,6 +78,7 @@ test("a craft monograph draws Download in the cite block's row, beside Copy cita
   expect(cite).toMatch(new RegExp(`Copy citation</button><button [^>]*${DOWNLOAD}`));
   expect(cite).toContain(`>${PAGE_DOWNLOAD_LABEL}<`);
   expect(html.split(DOWNLOAD).length - 1).toBe(1);
+  expect(html.split(PRINT).length - 1).toBe(1);
   expect(html).not.toContain(ROW);
 });
 
@@ -99,6 +101,7 @@ test("on Kutch Ajrakh the control sits after the approved page's main, which it 
   const close = mainClose(html, open);
   expect(open).toBeGreaterThan(-1);
   expect(html.indexOf(ROW)).toBeGreaterThan(close);
+  expect(html.indexOf(PRINT)).toBeGreaterThan(html.indexOf(ROW));
   expect(html.slice(open, close)).not.toContain("page-download");
   const { document, plan } = shownPage(golden);
   const before = provided(
