@@ -9,6 +9,7 @@ import { CraftWithoutMonograph } from "../components/craft/CraftWithoutMonograph
 import type { CraftPage, PagePlace } from "../lib/craftPageContract";
 import { craftRecordView } from "../lib/craftRecord";
 import { stateMapView } from "../lib/stateMap";
+import india from "../public/monographs/kit/india.json";
 
 import { COUNTRY_CRAFT, STATE_CRAFTS, stateCraftPage } from "./stateMapFixture";
 
@@ -33,6 +34,13 @@ test("one state opens near with its neighbours, several open on the whole of Ind
   expect(INDIA_TOP).toBeLessThan(0);
   expect(one?.zoom).toMatchObject({ states: ["Telangana"], loose: true });
   expect(one?.zoom).not.toHaveProperty("place");
+});
+
+test("a union territory in four parts is drawn with all four", () => {
+  const [west, south] = india.states.find((state) => state.name === "Puducherry")?.box ?? [];
+  expect(india.states.find((state) => state.name === "Puducherry")?.rings).toHaveLength(4);
+  expect(west).toBeCloseTo(75.5, 1);
+  expect(south).toBeCloseTo(10.8, 1);
 });
 
 test("every craft with recorded states gets its map, and one recorded for all of India gets none and no word of it", () => {

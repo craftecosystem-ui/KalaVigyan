@@ -11,6 +11,7 @@ const SCHEMES = ["light", "dark"] as const;
 const STATES_DRAWN = 30;
 const SETTLE_MS = 1300;
 const CREDIT = /Survey of India/;
+const LITTLE = new Set(["Delhi", "Puducherry"]);
 const MAP_FILES = /\/monographs\/kit\/(map\.js|india\.json)$/;
 
 test.beforeAll(() => {
@@ -41,6 +42,17 @@ function drawn(page: Page) {
   });
 }
 
+function nameOnState(page: Page): Promise<boolean> {
+  return page.locator(".kv-state-map > svg").evaluate((map) => {
+    const name = map.querySelector(".kvm-names .is-own")?.getBoundingClientRect();
+    const state = map.querySelector<SVGPathElement>(".kvm-land path.is-whole");
+    const placed = state?.getScreenCTM();
+    if (!name || !state || !placed) return true;
+    const middle = new DOMPoint(name.x + name.width / 2, name.y + name.height / 2).matrixTransform(placed.inverse());
+    return state.isPointInFill(middle);
+  });
+}
+
 for (const viewport of SIZES) {
   for (const colorScheme of SCHEMES) {
     test(`a craft recorded for its states marks them whole on the map of India at ${viewport.width} in ${colorScheme}`, async ({ browser }) => {
@@ -67,13 +79,16 @@ for (const viewport of SIZES) {
         if (single) expect(out).toBeGreaterThan(home * 1.5);
         else expect(out).toBeCloseTo(home, 0);
         await expect.poll(async () => (await drawn(page)).names).toEqual([...states].sort());
+        if (LITTLE.has(states[0])) expect(await nameOnState(page)).toBe(false);
         expect((await drawn(page)).states).toBeGreaterThanOrEqual(STATES_DRAWN);
         await page.locator(".kv-state-map").screenshot({ path: test.info().outputPath(`${slug}-india.png`) });
         const last = states[states.length - 1];
         await bar.getByRole("button", { name: last, exact: true }).click();
         const near = await widthShown(page);
         expect(near).toBeLessThan(out);
-        await expect(page.getByRole("status")).toHaveText(`The map shows ${last}.`);
+        await expect(page.locator(".kv-state-map .kvm-hear")).toHaveText(`The map shows ${last}.`);
+        await expect(page.locator(".kvm-land path.is-shown")).toHaveCount(single ? 0 : 1);
+        expect((await drawn(page)).names).toContain(last);
         await page.locator(".kv-state-map").screenshot({ path: test.info().outputPath(`${slug}-state.png`) });
         await bar.getByRole("button", { name: /^Farther/ }).click();
         const farther = await widthShown(page);

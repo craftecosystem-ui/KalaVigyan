@@ -5,7 +5,7 @@ import { useEffect, type RefObject } from "react";
 export type IndiaPlace = { name: string; at: readonly [number, number]; state: string; district?: boolean };
 type Geo = readonly [number, number, number, number, number, number, number, number];
 export type IndiaZoom = { geo: Geo; place: readonly IndiaPlace[]; homeName: string; loose: true };
-export type StateZoom = { geo: Geo; states: readonly string[]; loose: true };
+export type StateZoom = { geo: Geo; states: readonly string[]; least: number; loose: true };
 
 type KitMap = { attach: (stage: Element, options: IndiaZoom | StateZoom) => Promise<unknown> };
 

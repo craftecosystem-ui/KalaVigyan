@@ -223,6 +223,10 @@
     margin-bottom: 0.875rem;
   }
 
+  .kv-unc-facts {
+    min-width: 0;
+  }
+
   .kv-state-map {
     width: 100%;
     max-width: 640px;

@@ -47,7 +47,7 @@ export function stateMapView(craft: string, recorded: readonly string[]): StateM
   const states = found.map((state) => state.name);
   return {
     states,
-    zoom: { geo: [WEST, NORTH, 0, 0, EAST, SOUTH, (EAST - WEST) * PER_DEGREE_EAST, (NORTH - SOUTH) * PER_DEGREE_NORTH], states, loose: true },
+    zoom: { least: LEAST_WIDTH, geo: [WEST, NORTH, 0, 0, EAST, SOUTH, (EAST - WEST) * PER_DEGREE_EAST, (NORTH - SOUTH) * PER_DEGREE_NORTH], states, loose: true },
     viewBox: found.length === 1 ? viewOf(found[0].box, STATE_ROOM, LEAST_WIDTH) : viewOf(india.box, COUNTRY_ROOM),
     title: `A map of India with ${namesInWords(states)} marked as a whole`,
     caption: captionOf(craft, states)

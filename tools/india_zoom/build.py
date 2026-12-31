@@ -117,6 +117,15 @@ def states(india: BaseGeometry) -> dict[int, BaseGeometry]:
     return {lgd: unary_union(shapes) for lgd, shapes in sorted(held.items())}
 
 
+def apart(whole: dict[int, BaseGeometry]) -> dict[int, BaseGeometry]:
+    found: dict[int, list[BaseGeometry]] = defaultdict(list)
+    for district in json.loads((BOUNDARIES / "district-shapes.json").read_text("utf-8"))["districts"]:
+        shape, lgd = shape_of(district["rings"]), int(district["stateLgd"])
+        if not shape.intersects(whole[lgd]):
+            found[lgd].append(shape)
+    return {lgd: unary_union(shapes) for lgd, shapes in found.items()}
+
+
 def far_land() -> BaseGeometry:
     with urllib.request.urlopen(LAND_URL, timeout=60) as answer:
         packed = answer.read()
@@ -183,16 +192,18 @@ def main() -> None:
     neighbours = json.loads((BOUNDARIES / "neighbours.json").read_text("utf-8"))["countries"]
     near = unary_union([shape_of(country["rings"]) for country in neighbours]).buffer(0).difference(india)
     around = unary_union([near, far_land()]).simplify(AROUND_TOLERANCE)
+    lone = apart(whole)
     drawn = []
     for lgd, shape in zip(whole, coverage_simplify(list(whole.values()), INDIA_TOLERANCE), strict=True):
         inside = shape.representative_point()
+        parts = unary_union([shape, lone[lgd]]) if lgd in lone else shape
         drawn.append(
             {
                 "lgd": lgd,
                 "name": names[lgd],
-                "box": [round(edge, 2) for edge in shape.bounds],
+                "box": [round(edge, 2) for edge in parts.bounds],
                 "at": [round(inside.x, 2), round(inside.y, 2)],
-                "rings": rings(shape),
+                "rings": rings(parts),
             }
         )
     document = {
