@@ -1605,6 +1605,7 @@ main#kv-main:has(.fig-stage.bleed) {
 
 .kv-fold > summary > h3 + .kv-fold-n {
   flex: none;
+  width: auto;
 }
 
 .kv-fold .credit.credit {
@@ -1622,7 +1623,8 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 .kv-fold-n {
-  flex: 1 1 auto;
+  flex: 1 1 0;
+  width: 0;
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
