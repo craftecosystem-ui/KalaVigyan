@@ -492,6 +492,6 @@
 {"kind":"doing","id":"quiz","was":"The quiz","last":"stored document v9","at":["quiz-block"]},
 {"kind":"doing","id":"film","was":"The film of the page","last":"stored document v9","at":["film-block"]},
 {"kind":"doing","id":"structures-in-hindi","was":"The structures in Hindi","last":"stored document v9","at":["fig3-hi"]},
-{"kind":"doing","id":"ground-map","was":"The ground under the craft: its places over relief, rivers and mineral deposits, to press","last":"generated v9","has":["kv-why-here"]},
+{"kind":"doing","id":"ground-map","was":"The ground under the craft: its places over relief, rivers and mineral deposits, to press","last":"generated v9","has":["data-testid=\"why-here\"","data-testid=\"ground-land\"","data-testid=\"ground-water\"","data-testid=\"ground-deposits\"","data-testid=\"ground-pins\"","data-places=\"4\"","every mineral deposit on record within 50 km"]},
 {"kind":"doing","id":"gi-days","was":"From application to certificate took 447 days: 322 to the journal, 125 more","last":"handmade 401cdcdb","has":["447","322","125 days"]}
 ]}
