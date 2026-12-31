@@ -83,7 +83,7 @@
 #fig-water-year svg .yr-m { fill: var(--chart-series); stroke: var(--sunk); stroke-width: 1; }
 #fig-water-year svg .yr-m.is-on { fill: var(--chart-emph); stroke: var(--ink-1); stroke-width: 2; }
 #fig-water-year svg .ax.yr-calm, #fig-water-year svg .ax.yr-num { fill: var(--ink-1); font-weight: 600; }
-#water .w-draw { margin-inline: calc(-1 * var(--space-4)); width: auto; max-width: none; }
+#water .w-draw { margin-inline: calc(-1 * var(--gutter)) calc(-1 * var(--gutter-r)); width: auto; max-width: none; }
 @media (min-width: 640px) { #water .w-draw { margin-inline: auto; width: 100%; max-width: 560px; } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #water [data-k] { transition: opacity var(--dur-state) var(--ease-out); } }
 #water .w-differ { padding-inline-start: 12px; border-inline-start: 2px solid var(--madder); display: grid; gap: 10px; }

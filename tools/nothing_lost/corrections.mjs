@@ -3,6 +3,40 @@ const SHAPE_FIELDS = { redrawn: ["page", "redrawn", "reason"], moved: ["page", "
 const COVER_FIELDS = ["page", "covered", "by", "reason"];
 const MOVED_WORDS = 20;
 
+const SAID_FIELDS = ["page", "said", "by", "was", "now", "reason"];
+
+export function saidFor(list, name) {
+  const said = list.filter((one) => "said" in one);
+  for (const one of said) {
+    for (const field of SAID_FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a corrected answer names no ${field}: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== SAID_FIELDS.length) throw new Error(`a corrected answer names only ${SAID_FIELDS.join(", ")}: ${JSON.stringify(one)}`);
+  }
+  return said.filter((one) => one.page === name);
+}
+
+export function saidRight(uses, now, said) {
+  const right = uses.map((one) => ({ ...one }));
+  const faults = said.flatMap((one) => {
+    const name = `${one.said}: button ${one.by}`;
+    const [old, fresh] = [right, now].map((list) => list.filter((use) => use.name === name));
+    if (old.length !== 1 || fresh.length !== 1 || (old[0].words ?? "").split(one.was).length !== 2 || !(fresh[0].words ?? "").includes(one.now)) return [`${name}: "${one.was}" to "${one.now}" is not what that button says on main and here`];
+    old[0].words = old[0].words.replace(one.was, () => one.now);
+    return [];
+  });
+  return { uses: right, faults };
+}
+
+const FREED_FIELDS = ["page", "freed", "reason"];
+
+export function freedFor(list, name) {
+  const freed = list.filter((one) => "freed" in one);
+  for (const one of freed) {
+    for (const field of FREED_FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`source marks that stay open name no ${field}: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== FREED_FIELDS.length) throw new Error(`source marks that stay open name only ${FREED_FIELDS.join(", ")}: ${JSON.stringify(one)}`);
+  }
+  return freed.filter((one) => one.page === name);
+}
+
 export function coversFor(list, name) {
   const covers = list.filter((one) => "covered" in one);
   for (const one of covers) {
@@ -50,7 +84,7 @@ export function shapeFaults(shapes, onMain, onPage) {
 }
 
 export function correctionsFor(every, name) {
-  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one));
+  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);
   return list.filter((one) => one.page === name);
