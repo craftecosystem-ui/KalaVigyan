@@ -267,7 +267,14 @@
     else if (before && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold'; }
     else if (before && a.height <= tall * STAGE_SHARE) { who = art; where = 'kv-hold-low'; }
     else if (after && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold-low'; }
-    if (!who) return after && under(fig, picture, controls, tall) ? held(fig) : 'too tall';
+    if (!who) {
+      if (!after || !under(fig, picture, controls, tall)) return 'too tall';
+      var then = held(fig);
+      if (/^(fits|held)/.test(then)) return then;
+      released(fig);
+      restored(fig);
+      return 'too tall';
+    }
     var style = getComputedStyle(room);
     if (/flex/.test(style.display) && !/column/.test(style.flexDirection)) return 'in a row';
     for (var up = who.parentElement; up && up !== main; up = up.parentElement) {
