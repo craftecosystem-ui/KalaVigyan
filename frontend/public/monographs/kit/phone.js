@@ -29,7 +29,7 @@
   KV.turns = function (list, options) {
     var items = arr(list.children), at = 0, whole = false, swipe = Boolean(options.swipe), quiet = false;
     var bar = added(el('div', 'kv-turn')), count = el('p', 'kv-turn-n');
-    var back = button('Back', options.one + ' before'), next = button('Next', options.one + ' after'), every = button('');
+    var back = button('Back', 'Back, ' + options.one.toLowerCase() + ' before'), next = button('Next', 'Next, ' + options.one.toLowerCase() + ' after'), every = button('');
     bar.setAttribute('role', 'group');
     bar.setAttribute('aria-label', options.one + ' by ' + options.one.toLowerCase());
     count.setAttribute('role', 'status');
