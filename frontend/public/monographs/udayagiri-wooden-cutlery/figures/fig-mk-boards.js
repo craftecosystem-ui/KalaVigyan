@@ -117,7 +117,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
   var SMALL = { x: 193, y: -31, w: 62, h: 58, q: 14 };
   var narrow = window.matchMedia('(max-width: 767px)');
   var holes = SPOON.split('M').slice(1).map(function (one) { return 'M' + one; });
-  var rim, paths, seats, view, pen, wood = null, asked = null, board, plank, cut, body, wall, base;
+  var rim, paths, seats, view, pen, wood = null, fist = null, held = null, asked = null, board, plank, cut, body, wall, base;
   var open, wide, high, filed = {}, drilled = {}, broken = [], specks = [], last = null, press = null, frame = 0, counted = 0, bases = null;
 
   function sheet(w, h) { var one = document.createElement('canvas'); one.width = Math.round(w); one.height = Math.round(h); return one; }
@@ -169,7 +169,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
   function clear() {
     cut.getContext('2d').setTransform(1, 0, 0, 1, 0, 0);
     cut.getContext('2d').clearRect(0, 0, cut.width, cut.height);
-    filed = {}; drilled = {}; broken = []; specks = []; last = null; press = null;
+    filed = {}; drilled = {}; broken = []; specks = []; last = null; press = null; held = null;
     read();
   }
   function paint(how) { var ctx = cut.getContext('2d'); inUnits(ctx, view.q); ctx.fillStyle = '#000'; ctx.strokeStyle = '#000'; how(ctx); read(); }
@@ -268,7 +268,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     var dx = one.b[0] - one.a[0], dy = one.b[1] - one.a[1], long = Math.hypot(dx, dy) || 1;
     var ux = dx / long, uy = dy / long;
     paint(function (ctx) {
-      ctx.lineWidth = 0.34; ctx.lineJoin = 'round'; ctx.beginPath(); ctx.moveTo(one.a[0] - ux, one.a[1] - uy);
+      ctx.lineWidth = 0.55; ctx.lineJoin = 'round'; ctx.beginPath(); ctx.moveTo(one.a[0] - ux, one.a[1] - uy);
       for (var i = 1; i < 6; i += 1) { var side = (i % 2 ? 1 : -1) * 0.32; ctx.lineTo(one.a[0] + dx * i / 6 - uy * side, one.a[1] + dy * i / 6 + ux * side); }
       ctx.lineTo(one.b[0] + ux, one.b[1] + uy); ctx.stroke();
     });
@@ -280,19 +280,10 @@ BP.figure('fig-mk-try', function (fig, kit) {
   }
 
   function tool(x, y) {
-    pen.save(); inUnits(pen, view.q); pen.translate(x, y); pen.rotate(0.62);
-    pen.shadowColor = 'rgba(40,14,6,0.45)'; pen.shadowBlur = 12; pen.shadowOffsetX = 5; pen.shadowOffsetY = 9;
-    pen.beginPath(); pen.moveTo(-1.2, 0); pen.lineTo(2, -0.62); pen.lineTo(27, -0.95); pen.lineTo(27, 0.95); pen.lineTo(2, 0.62); pen.closePath();
-    var steel = pen.createLinearGradient(0, -1, 0, 1); steel.addColorStop(0, '#C9CBC8'); steel.addColorStop(0.45, '#8D908F'); steel.addColorStop(1, '#5B5E5F');
-    pen.fillStyle = steel; pen.fill();
-    pen.shadowColor = 'transparent'; pen.lineWidth = 0.09; pen.strokeStyle = 'rgba(30,34,36,0.55)'; pen.beginPath();
-    for (var i = 1; i < 44; i += 1) { pen.moveTo(i * 0.5, -0.7); pen.lineTo(i * 0.5 + 0.7, 0.7); }
-    pen.stroke();
-    pen.shadowColor = 'rgba(40,14,6,0.45)';
-    pen.beginPath(); pen.moveTo(26, -1.2); pen.bezierCurveTo(28, -2.3, 33, -2.4, 38, -2); pen.bezierCurveTo(44, -2.4, 48, -2.2, 49, 0); pen.bezierCurveTo(48, 2.2, 44, 2.4, 38, 2); pen.bezierCurveTo(33, 2.4, 28, 2.3, 26, 1.2); pen.closePath();
-    var neem = pen.createLinearGradient(0, -2.3, 0, 2.3); neem.addColorStop(0, '#C79A63'); neem.addColorStop(0.5, '#A87643'); neem.addColorStop(1, '#6E4524');
-    pen.fillStyle = neem; pen.fill(); pen.shadowColor = 'transparent';
-    pen.fillStyle = '#6A6D6C'; pen.fillRect(26, -1.35, 1.6, 2.7);
+    var k = view.q / 15.4;
+    pen.save(); pen.setTransform(1, 0, 0, 1, 0, 0);
+    pen.shadowColor = 'rgba(30,10,4,0.42)'; pen.shadowBlur = 1.6 * view.q; pen.shadowOffsetX = 0.9 * view.q; pen.shadowOffsetY = 1.9 * view.q;
+    pen.drawImage(fist, (x - view.x) * view.q - 612 * k, (y - view.y) * view.q - 556 * k, fist.naturalWidth * k, fist.naturalHeight * k);
     pen.restore();
   }
   function tinted(colour) {
@@ -314,7 +305,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     pen.drawImage(body, 0, 0);
     inUnits(pen, view.q);
     specks.forEach(function (s) { pen.fillStyle = s.c; pen.fillRect(s.x, s.y, s.r, s.r * 0.6); });
-    if (press && press.at) tool(press.at[0], press.at[1]);
+    if (held) tool(held[0], held[1]);
   }
 
   function rest() {
@@ -326,12 +317,13 @@ BP.figure('fig-mk-try', function (fig, kit) {
       [10, 11, 12].forEach(function (at) { ctx.beginPath(); ctx.arc(seats[at].x, seats[at].y, seats[at].r, 0, 7); ctx.fill(); });
       ctx.save(); ctx.clip(paths[11]); ctx.beginPath(); ctx.ellipse(seats[11].x - 0.6, seats[11].y, 5, 2.4, 0, 0, 7); ctx.fill(); ctx.restore();
     });
+    held = [seats[11].x + 3, seats[11].y + 1];
     judge(); draw();
   }
 
   function drill(at) {
     var seat = seats[at];
-    drilled[at] = true; last = at;
+    drilled[at] = true; last = at; held = null;
     paint(function (ctx) { ctx.beginPath(); ctx.arc(seat.x, seat.y, seat.r, 0, 7); ctx.fill(); });
     for (var i = 0; i < 26; i += 1) speck(seat.x + (noise(i + at) - 0.5) * 8, seat.y + (noise(i + at + 50) - 0.5) * 8);
     draw();
@@ -363,19 +355,44 @@ BP.figure('fig-mk-try', function (fig, kit) {
       else quick -= step;
       press.at = [press.at[0] + dx * step, press.at[1] + dy * step];
       rub(press.at[0], press.at[1]);
+      if (!bite) press.hard = 0;
     }
+    held = press.at;
+    var pull = Math.hypot(press.to[0] - press.at[0], press.to[1] - press.at[1]);
+    press.hard = pull > 7 && press.wood > 0.4 && !within(press.at) ? (press.hard || 0) + time : 0;
+    if (press.hard > 260 && shove(press.at)) { press = null; judge(); draw(); kit.say(SNAPPED); return; }
     if (now - counted > 140 && press.wood > press.seen + 0.3) { press.seen = press.wood; var found = judge(); if (found.fresh) report(found); }
     draw();
     frame = requestAnimationFrame(run);
   }
 
-  function load() {
-    if (!asked) asked = new Promise(function (done, failed) {
-      var image = new Image();
-      image.onload = function () { wood = image; done(); };
-      image.onerror = failed;
-      image.src = stage.getAttribute('data-plank');
+  var SNAPPED = 'Pressed hard sideways, and the narrow bridge has snapped. Nothing can put it back.';
+  function within(at) { var plain = sheet(1, 1).getContext('2d'); return NINE.some(function (one) { return plain.isPointInPath(paths[one], at[0], at[1]); }); }
+  function shove(at, own) {
+    var now = bridges(), best = null;
+    Object.keys(now).forEach(function (key) {
+      var one = now[key];
+      if (!one.a || !bases[key] || one.w > 4.5 || broken.some(function (old) { return old.key === key; })) return;
+      if (own && key.split('-').indexOf(String(own)) < 0) return;
+      var near = own ? one.w : Math.hypot((one.a[0] + one.b[0]) / 2 - at[0], (one.a[1] + one.b[1]) / 2 - at[1]);
+      if ((own || near < 4) && (!best || near < best.near)) best = { key: key, a: one.a, b: one.b, near: near };
     });
+    if (!best) return false;
+    broken.push(best); snap(best); held = [best.a[0], best.a[1]];
+    for (var i = 0; i < 18; i += 1) speck((best.a[0] + best.b[0]) / 2 + (noise(i + 3) - 0.5) * 5, (best.a[1] + best.b[1]) / 2 + (noise(i + 33) - 0.5) * 5);
+    return true;
+  }
+
+  function load() {
+    function fetched(src) {
+      return new Promise(function (done, failed) {
+        var image = new Image();
+        image.onload = function () { done(image); };
+        image.onerror = failed;
+        image.src = src;
+      });
+    }
+    if (!asked) asked = Promise.all([fetched(stage.getAttribute('data-plank')), fetched(stage.getAttribute('data-hand'))]).then(function (two) { wood = two[0]; fist = two[1]; });
     return asked;
   }
   function ready(then) {
@@ -408,7 +425,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     if (one) last = one;
     var from = isOpen(at[0], at[1]) ? at : [seats[one].x, seats[one].y];
     canvas.setPointerCapture(event.pointerId);
-    press = { at: from, to: at, wood: 0, seen: 0 };
+    press = { at: from, to: at, wood: 0, seen: 0 }; held = from;
     cancelAnimationFrame(frame); frame = requestAnimationFrame(run);
   });
   canvas.addEventListener('pointermove', function (event) { if (press) press.to = spot(event); });
@@ -433,7 +450,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     ready(function () {
       var next = last && drilled[last] && !filed[last] ? last : NINE.filter(function (at) { return drilled[at] && !filed[at]; })[0];
       if (!next) return kit.say(NINE.every(function (at) { return filed[at]; }) ? 'All nine are filed out to their lines.' : 'No drilled hole is waiting. Drill the next one first.');
-      last = next; filed[next] = true;
+      last = next; filed[next] = true; held = [seats[next].x + 2, seats[next].y + 1];
       paint(function (ctx) { ctx.fill(paths[next]); });
       report(judge(), 'Filed out to its line, and no further.'); draw();
     });
@@ -446,6 +463,14 @@ BP.figure('fig-mk-try', function (fig, kit) {
       paint(function (ctx) { ctx.lineJoin = 'round'; ctx.lineWidth = seats[one].over; ctx.stroke(paths[one]); });
       var found = judge(); draw();
       report(found, 'Filed past the line: the thinnest bridge keeps ' + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.');
+    });
+  });
+  fig.querySelector('[data-push]').addEventListener('click', function () {
+    ready(function () {
+      var one = last && filed[last] ? last : NINE.filter(function (at) { return filed[at]; }).pop();
+      if (!one) return kit.say('File an opening out to its line first. Then there is a bridge to press on.');
+      if (!shove(null, one)) return kit.say('No narrow bridge is left beside this opening.');
+      judge(); draw(); kit.say(SNAPPED);
     });
   });
   fig.querySelector('[data-again]').addEventListener('click', function () {
