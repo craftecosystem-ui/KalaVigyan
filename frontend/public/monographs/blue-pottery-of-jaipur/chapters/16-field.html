@@ -22,20 +22,36 @@
 @media (pointer: coarse) { #fig-field-objects .fg-drawer > summary { min-height: var(--control-h-touch); } }
 #fig-field-objects .fig-body { padding-block: var(--space-2) 0; }
 @media print { #fig-field-objects .fg-chev { display: none; } }
-#fig-scans { margin-top: var(--space-7); }
-#fig-scans .scan-stage { position: relative; width: 100%; max-width: 960px; aspect-ratio: 4 / 3; margin: 0 auto; overflow: hidden; border-radius: 12px; background: radial-gradient(ellipse at 50% 60%, #f6f3ed 0%, #e4ddd2 62%, #d3cbbe 100%); touch-action: pan-y; }
-#fig-scans .scan-stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-#fig-scans .scan-canvas { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; cursor: grab; }
-#fig-scans .scan-canvas:active { cursor: grabbing; }
-#fig-scans .scan-stage[data-live] .scan-canvas { visibility: visible; }
-#fig-scans .scan-stage[data-live] > img { visibility: hidden; }
-#fig-scans .scan-pick, #fig-scans .scan-ctl { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
-#fig-scans .scan-pick[hidden], #fig-scans .scan-ctl[hidden], #fig-scans .scan-ctl button[hidden], #fig-scans .scan-stage > img[hidden], #fig-scans .credit[hidden] { display: none; }
-#fig-scans .scan-pick button, #fig-scans .scan-ctl button { display: inline-flex; align-items: center; min-height: 44px; padding: 4px 16px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raised); color: var(--ink-1); font: 500 var(--text-label)/1.2 var(--font-ui); cursor: pointer; }
-#fig-scans .scan-pick button[aria-pressed="true"], #fig-scans .scan-ctl button[aria-pressed="true"] { background: var(--indigo-wash); border-color: var(--indigo); color: var(--indigo-hover); }
-#fig-scans .credit { margin-top: 8px; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
-#fig-scans .credit a { color: var(--indigo); text-underline-offset: 2px; }
-@media print { #fig-scans .scan-canvas, #fig-scans .scan-pick, #fig-scans .scan-ctl { display: none; } #fig-scans .scan-stage > img { visibility: visible; } }
+#fig-field-objects .fg-go { display: grid; gap: var(--space-3); margin-block: var(--space-4); }
+#fig-field-objects .fg-go[hidden] { display: none; }
+#fig-field-objects .fg-row { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+#fig-field-objects .fg-names button { min-height: var(--chip-h); padding: 0 14px; border: 1px solid var(--rule-strong); border-radius: var(--radius-pill); background: var(--ground); color: var(--ink-1); font: 500 var(--text-label)/1.2 var(--font-ui); cursor: pointer; }
+@media (pointer: coarse) { #fig-field-objects .fg-names button { min-height: var(--chip-h-touch); } }
+#fig-field-objects .fg-names button[aria-pressed="true"] { background: var(--indigo-wash); border-color: var(--indigo); color: var(--indigo-hover); }
+#fig-field-objects .fg-obj { position: relative; }
+#fig-field-objects .fg-pick { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+#fig-field-objects.is-all .fg-pick { display: none; }
+@media screen {
+#fig-field-objects.is-one .ph { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--sunk); }
+#fig-field-objects.is-one .ph img { position: absolute; left: var(--cl); top: var(--ct); width: var(--cz); max-width: none; height: auto; }
+#fig-field-objects.is-one:not(.is-all) .is-big .fg-long { aspect-ratio: auto; }
+#fig-field-objects.is-one:not(.is-all) .is-big .fg-long img { position: static; width: 100%; }
+#fig-field-objects.is-one.is-whole .ph img { inset: 0; width: 100%; height: 100%; object-fit: contain; }
+#fig-field-objects.is-one:not(.is-all) .fg-drawers { display: block; }
+#fig-field-objects.is-one:not(.is-all) .fg-drawer:not(.is-on) { display: none; }
+#fig-field-objects.is-one:not(.is-all) .fg-drawer > summary { pointer-events: none; }
+#fig-field-objects.is-one:not(.is-all) .fg-chev { display: none; }
+#fig-field-objects.is-one:not(.is-all) .fg-drawer .fg-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-3); }
+#fig-field-objects.is-one:not(.is-all) .fg-obj:not(.is-big) figcaption { display: none; }
+#fig-field-objects.is-one:not(.is-all) .fg-obj.is-big { grid-column: 1 / -1; order: -1; }
+#fig-field-objects.is-one:not(.is-all) .is-big .fg-pick { display: none; }
+#fig-field-objects.is-one:not(.is-all) .is-big .cap { font: 400 var(--text-h3)/1.35 var(--font-reading); color: var(--ink-1); }
+}
+@media screen and (min-width: 768px) {
+#fig-field-objects.is-one:not(.is-all) .fg-drawer .fg-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+#fig-field-objects.is-one:not(.is-all) .is-big .plate { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr); gap: var(--space-6); align-items: end; }
+}
+@media print { #fig-field-objects .fg-go, #fig-field-objects .fg-pick { display: none; } }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -50,37 +66,38 @@
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-field-objects" aria-labelledby="fig-field-objects-t">
+<figure class="kv-fig wide" id="fig-field-objects" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-field-objects.js" aria-labelledby="fig-field-objects-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-field-objects-t">Thirty-two objects in twelve drawers, as the field team photographed them</h3>
-<p class="chart-dek">Photographed by Manisha Verma, Reena Parajapati and Nandkishor Kumawat for IIT Kharagpur’s field documentation on 16 September 2026, and shown whole. The cup, plate, bowl, knob and earrings that stand for the kinds the sources name are on the shelves of <a class="kv-figref inline" href="#fig-pot-range" data-fig-ref></a>, the six painted pieces in <a class="kv-figref inline" href="#fig-pot-motifs" data-fig-ref></a>, and the tools in <a class="kv-figref inline" href="#fig-tools" data-fig-ref></a>; none is repeated here.</p>
+<p class="chart-dek">Photographed by Manisha Verma, Reena Parajapati and Nandkishor Kumawat for IIT Kharagpur’s field documentation on 16 September 2026, each shown close, and whole at a button. The cup, plate, bowl, knob and earrings that stand for the kinds the sources name are on the shelves of <a class="kv-figref inline" href="#fig-pot-range" data-fig-ref></a>, the six painted pieces in <a class="kv-figref inline" href="#fig-pot-motifs" data-fig-ref></a>, and the tools in <a class="kv-figref inline" href="#fig-tools" data-fig-ref></a>; none is repeated here.</p>
 </figcaption>
+<div class="fg-go" hidden><div class="fg-names fg-row" role="toolbar" aria-label="Open a drawer"></div><div class="fg-ways fg-row"><button class="kv-btn sm" type="button" data-whole aria-pressed="false">The whole photograph</button><button class="kv-btn sm" type="button" data-all aria-pressed="false">All twelve drawers</button></div></div>
 <div class="fig-body fg-drawers">
 <details class="fg-drawer" open>
 <summary><span class="fg-name">Turtle paperweights</span><span class="fg-n">two objects, four photographs</span><svg class="fg-chev" viewBox="0 0 14 14" width="28" height="28" aria-hidden="true" focusable="false"><path d="M3 5 L7 9 L11 5"/></svg></summary>
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-turtle-paperweight-9296432f04a6">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A turtle paperweight, its cobalt shell painted with white flowers, its head and feet turquoise, from above." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 132.8%; --cl: -16.8%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9296432f04a6-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A turtle paperweight, its cobalt shell painted with white flowers, its head and feet turquoise, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turtle paperweight, its cobalt shell painted with white flowers, its head and feet turquoise, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-turtle-paperweight-9488091d5cfe">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt turtle paperweight from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 154.0%; --cl: -20.0%; --ct: -4.1%"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-9488091d5cfe-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt turtle paperweight from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The cobalt turtle paperweight from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-turtle-paperweight-036f3dd10547">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A turtle paperweight, its turquoise shell painted with a red and white flower, its head and feet yellow, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 150.8%; --cl: -28.6%; --ct: -5.7%"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-036f3dd10547-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A turtle paperweight, its turquoise shell painted with a red and white flower, its head and feet yellow, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turtle paperweight, its turquoise shell painted with a red and white flower, its head and feet yellow, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-turtle-paperweight-57301dd9777c">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise turtle paperweight from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 150.8%; --cl: -15.8%; --ct: -5.7%"><img src="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-turtle-paperweight-57301dd9777c-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise turtle paperweight from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The turquoise turtle paperweight from the side.</p></figcaption>
 </figure>
 </div>
@@ -92,25 +109,25 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-ashtray-0d1c6c5f6a61">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="773" alt="A cobalt ashtray with a white leaf border, from the side." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 124.2%; --cl: -12.8%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-0d1c6c5f6a61-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="773" alt="A cobalt ashtray with a white leaf border, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A cobalt ashtray with a white leaf border, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-ashtray-1d93ac834f05">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt ashtray from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 144.7%; --cl: -27.2%; --ct: -9.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-1d93ac834f05-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt ashtray from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The cobalt ashtray from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-ashtray-316e8d256219">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A yellow ashtray painted with green leaves and a red flower, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 137.8%; --cl: -19.8%; --ct: -3.8%"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-316e8d256219-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A yellow ashtray painted with green leaves and a red flower, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A yellow ashtray painted with green leaves and a red flower, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-ashtray-4033ef19ad3c">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow ashtray from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 152.4%; --cl: -28.0%; --ct: -10.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-ashtray-4033ef19ad3c-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow ashtray from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The yellow ashtray from above.</p></figcaption>
 </figure>
 </div>
@@ -122,37 +139,37 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-incense-stand-61cd221339b2">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="990" alt="A turquoise incense stand painted with white petals round a yellow flower, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: -3.1%"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-61cd221339b2-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="990" alt="A turquoise incense stand painted with white petals round a yellow flower, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turquoise incense stand painted with white petals round a yellow flower, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-incense-stand-d510856331f6">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise incense stand with the yellow flower, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 132.8%; --cl: -10.4%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-d510856331f6-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise incense stand with the yellow flower, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The turquoise incense stand with the yellow flower, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-incense-stand-4b9f6ac71eb4">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A turquoise incense stand painted with white petals round a white flower pierced with holes, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: -19.2%"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-4b9f6ac71eb4-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A turquoise incense stand painted with white petals round a white flower pierced with holes, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turquoise incense stand painted with white petals round a white flower pierced with holes, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-incense-stand-86ec8171ef33">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise incense stand with the white flower, from the side: a shallow dish on a white foot." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 164.5%; --cl: -33.7%; --ct: -21.8%"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-86ec8171ef33-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise incense stand with the white flower, from the side: a shallow dish on a white foot." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The turquoise incense stand with the white flower, from the side: a shallow dish on a white foot.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-incense-stand-6925b7507845">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A yellow incense stand painted with white petals round a cobalt centre, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 132.8%; --cl: -12.0%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-6925b7507845-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A yellow incense stand painted with white petals round a cobalt centre, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A yellow incense stand painted with white petals round a cobalt centre, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-incense-stand-9a44c40059db">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow incense stand from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 132.8%; --cl: -13.6%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-incense-stand-9a44c40059db-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow incense stand from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The yellow incense stand from the side.</p></figcaption>
 </figure>
 </div>
@@ -164,37 +181,37 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-diya-1e66d99a25b2">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="884" alt="A turquoise diya painted with a yellow lotus and a green leaf, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 108.6%; --cl: -2.7%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-1e66d99a25b2-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="884" alt="A turquoise diya painted with a yellow lotus and a green leaf, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turquoise diya painted with a yellow lotus and a green leaf, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-diya-f9bc336e598f">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise diya with the yellow lotus, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 168.3%; --cl: -44.9%; --ct: -22.4%"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-f9bc336e598f-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise diya with the yellow lotus, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The turquoise diya with the yellow lotus, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-diya-55e21f3a7ecb">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A turquoise diya painted with a white flower, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 104.8%; --cl: -4.8%; --ct: -20.9%"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-55e21f3a7ecb-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A turquoise diya painted with a white flower, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turquoise diya painted with a white flower, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-diya-3a433148d089">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise diya with the white flower, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 200.0%; --cl: -34.8%; --ct: -31.8%"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-3a433148d089-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise diya with the white flower, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The turquoise diya with the white flower, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-diya-4ea5203b4796">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A cobalt diya painted with a white and turquoise flower, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 157.3%; --cl: -20.6%; --ct: -5.3%"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-4ea5203b4796-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A cobalt diya painted with a white and turquoise flower, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A cobalt diya painted with a white and turquoise flower, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-diya-f6785560cb07">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt diya from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 141.9%; --cl: -9.3%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-diya-f6785560cb07-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt diya from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The cobalt diya from the side.</p></figcaption>
 </figure>
 </div>
@@ -206,49 +223,49 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-66a9e7f95d24">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1103" alt="A six-pointed cobalt candle stand painted with yellow flowers, from above." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -6.4%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-66a9e7f95d24-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1103" alt="A six-pointed cobalt candle stand painted with yellow flowers, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A six-pointed cobalt candle stand painted with yellow flowers, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-9abd9dd7ac0f">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="The six-pointed cobalt candle stand holding a tealight." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: -27.3%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-9abd9dd7ac0f-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="The six-pointed cobalt candle stand holding a tealight." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The six-pointed cobalt candle stand holding a tealight.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-e95376e0cc36">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The square cobalt candle stand from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 200.0%; --cl: -66.4%; --ct: -25.2%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-e95376e0cc36-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The square cobalt candle stand from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The square cobalt candle stand from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-617883caeea3">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A square cobalt candle stand with white motifs at its corners, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 200.0%; --cl: -59.1%; --ct: -31.2%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-617883caeea3-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A square cobalt candle stand with white motifs at its corners, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A square cobalt candle stand with white motifs at its corners, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-7f8acfc674af">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A yellow lobed candle stand painted with blue lotus flowers, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: -18.4%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-7f8acfc674af-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A yellow lobed candle stand painted with blue lotus flowers, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A yellow lobed candle stand painted with blue lotus flowers, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-54a28cc81fa5">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow lobed candle stand from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 170.3%; --cl: -40.3%; --ct: -19.1%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-54a28cc81fa5-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow lobed candle stand from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The yellow lobed candle stand from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-00fdf41ad4ea">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A yellow star-shaped candle stand painted with white birds with cobalt wings, from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: -27.7%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-00fdf41ad4ea-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A yellow star-shaped candle stand painted with white birds with cobalt wings, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A yellow star-shaped candle stand painted with white birds with cobalt wings, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-candle-stand-99c3f878e12b">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow star-shaped candle stand from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 150.8%; --cl: -28.6%; --ct: -12.6%"><img src="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-candle-stand-99c3f878e12b-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The yellow star-shaped candle stand from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The yellow star-shaped candle stand from the side.</p></figcaption>
 </figure>
 </div>
@@ -260,37 +277,37 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-61f87649fe75">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="An oval turquoise soap case painted with cobalt flowers and white leaves, from above." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -14.4%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-61f87649fe75-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="An oval turquoise soap case painted with cobalt flowers and white leaves, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">An oval turquoise soap case painted with cobalt flowers and white leaves, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-7784a53a9853">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise soap case from the side." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 132.8%; --cl: -24.0%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-7784a53a9853-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The turquoise soap case from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The turquoise soap case from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-2be92ad1b9b9">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="An oval cobalt soap case painted with white flowers and leaves, from above." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -16.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-2be92ad1b9b9-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="An oval cobalt soap case painted with white flowers and leaves, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">An oval cobalt soap case painted with white flowers and leaves, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-3ab8f3dcc0b4">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt soap case from the side." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 132.8%; --cl: -9.5%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-3ab8f3dcc0b4-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt soap case from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The cobalt soap case from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-d2d4462a2697">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="686" alt="An oval white soap case painted with dark green leaves and blue flowers, from above." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 139.9%; --cl: -17.0%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-d2d4462a2697-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="686" alt="An oval white soap case painted with dark green leaves and blue flowers, from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">An oval white soap case painted with dark green leaves and blue flowers, from above.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-350ccad52642">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The white soap case with green leaves and blue flowers, from the side." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 132.8%; --cl: -19.2%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-350ccad52642-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The white soap case with green leaves and blue flowers, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The white soap case with green leaves and blue flowers, from the side.</p></figcaption>
 </figure>
 </div>
@@ -303,13 +320,13 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-c1fdf78a87e7">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="An oval soap case with three drain holes, plain grey-white and unpainted." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -12.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-c1fdf78a87e7-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="An oval soap case with three drain holes, plain grey-white and unpainted." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">An oval soap case with three drain holes, plain grey-white and unpainted.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-soap-case-811e445d14fc">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A second plain, unpainted oval soap case with three drain holes." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -7.1%"><img src="/monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-soap-case-811e445d14fc-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A second plain, unpainted oval soap case with three drain holes." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A second oval soap case, plain and unpainted, with three drain holes.</p></figcaption>
 </figure>
 </div>
@@ -321,13 +338,13 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-pen-stand-a63cb2390e66">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1065" alt="A turquoise pen stand painted with green leaves and a pink bud, from the side." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-a63cb2390e66-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1065" alt="A turquoise pen stand painted with green leaves and a pink bud, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turquoise pen stand painted with green leaves and a pink bud, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-pen-stand-08ee045323e2">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A turquoise pen stand from above." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 147.3%; --cl: -21.1%; --ct: -48.4%"><img src="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-pen-stand-08ee045323e2-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A turquoise pen stand from above." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A turquoise pen stand from above.</p></figcaption>
 </figure>
 </div>
@@ -339,13 +356,13 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-coaster-5f8b26d7e023">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="971" alt="A round cobalt coaster painted with white petals round a white flower." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-coaster-5f8b26d7e023-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="971" alt="A round cobalt coaster painted with white petals round a white flower." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A round cobalt coaster painted with white petals round a white flower.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-coaster-d7a68a76a406">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A round cobalt coaster painted with an orange lotus and a green leaf." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 132.8%; --cl: -23.2%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-coaster-d7a68a76a406-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="A round cobalt coaster painted with an orange lotus and a green leaf." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A round cobalt coaster painted with an orange lotus and a green leaf.</p></figcaption>
 </figure>
 </div>
@@ -358,31 +375,31 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-wall-hook-2cf4eee783c7">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a cobalt ceramic knob painted with yellow petals." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 100.0%; --cl: 0.0%; --ct: -29.2%"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-2cf4eee783c7-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a cobalt ceramic knob painted with yellow petals." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A wall hook with a cobalt ceramic knob painted with yellow petals.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-wall-hook-62c9432b7cad">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a cobalt and white flower-shaped ceramic knob." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -21.9%"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-62c9432b7cad-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a cobalt and white flower-shaped ceramic knob." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A wall hook with a cobalt and white flower-shaped ceramic knob.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-wall-hook-11ecd02c580b">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a ceramic knob shaped as a pink mushroom with red spots." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -28.4%"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-11ecd02c580b-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a ceramic knob shaped as a pink mushroom with red spots." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A wall hook with a ceramic knob shaped as a pink mushroom with red spots.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-wall-hook-b9379390a9ca">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a brown ceramic bird painted with white flowers." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 102.4%; --cl: -2.4%; --ct: -36.5%"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-b9379390a9ca-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a brown ceramic bird painted with white flowers." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A wall hook with a brown ceramic bird painted with white flowers.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-wall-hook-ccdc9fe5f367">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a ceramic plaque shaped as two painted houses." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -19.5%"><img src="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-wall-hook-ccdc9fe5f367-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1280" alt="A wall hook with a ceramic plaque shaped as two painted houses." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A wall hook with a ceramic plaque shaped as two painted houses.</p></figcaption>
 </figure>
 </div>
@@ -394,19 +411,19 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-hand-incense-stand-4ab05d47c5b3">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1531" alt="A hand-shaped incense stand: a turquoise hand over a cobalt base with a turquoise flower, a yellow rim." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -31.2%"><img src="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-4ab05d47c5b3-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1531" alt="A hand-shaped incense stand: a turquoise hand over a cobalt base with a turquoise flower, a yellow rim." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A hand-shaped incense stand: a turquoise hand over a cobalt base with a turquoise flower, a yellow rim.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-hand-incense-stand-70ecbaaa977b">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A hand-shaped incense stand: a turquoise hand over a cobalt base with an orange flower." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 104.8%; --cl: -4.0%; --ct: -34.3%"><img src="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-70ecbaaa977b-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A hand-shaped incense stand: a turquoise hand over a cobalt base with an orange flower." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A hand-shaped incense stand: a turquoise hand over a cobalt base with an orange flower.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-hand-incense-stand-30c18b63ad39">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A hand-shaped incense stand, white, the hand painted green over a green flower." loading="lazy" decoding="async"></div>
+<div class="ph fg-long" style="--cz: 100.0%; --cl: 0.0%; --ct: -20.8%"><img src="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-hand-incense-stand-30c18b63ad39-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A hand-shaped incense stand, white, the hand painted green over a green flower." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A hand-shaped incense stand, white, the hand painted green over a green flower.</p></figcaption>
 </figure>
 </div>
@@ -418,25 +435,25 @@
 <div class="fg-grid">
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-bowl-9b9c50f14bbd">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A cobalt footed bowl with a band of white leaves, from above, its inside plain, white and matte." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 109.0%; --cl: 0.0%; --ct: -27.2%"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-9b9c50f14bbd-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="1275" alt="A cobalt footed bowl with a band of white leaves, from above, its inside plain, white and matte." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A cobalt footed bowl with a band of white leaves, from above, its inside plain, white and matte.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-bowl-c3f1f70ca126">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt footed bowl with white leaves, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 164.5%; --cl: -21.8%; --ct: -19.8%"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-c3f1f70ca126-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The cobalt footed bowl with white leaves, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The cobalt footed bowl with white leaves, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-bowl-bbc9df3f5edb">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="799" alt="A shallow dish with a turquoise rim, its cobalt inside painted with white and rust-red flowers, from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 120.2%; --cl: -3.9%; --ct: 0.0%"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-bbc9df3f5edb-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="799" alt="A shallow dish with a turquoise rim, its cobalt inside painted with white and rust-red flowers, from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A shallow dish with a turquoise rim, its cobalt inside painted with white and rust-red flowers, from the side.</p></figcaption>
 </figure>
 </div>
 <div class="fg-obj">
 <figure class="plate" id="fig-field-objects-bowl-76b8527a9010">
-<div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The shallow dish with the cobalt inside, a second photograph from the side." loading="lazy" decoding="async"></div>
+<div class="ph" style="--cz: 140.5%; --cl: -17.7%; --ct: -5.8%"><img src="/monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-240.jpg 240w, /monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/field-bowl-76b8527a9010-960.jpg 960w" sizes="(min-width: 1200px) 240px, (min-width: 768px) 24vw, 46vw" width="960" height="723" alt="The shallow dish with the cobalt inside, a second photograph from the side." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The shallow dish with the cobalt inside, a second photograph from the side.</p></figcaption>
 </figure>
 </div>
@@ -480,32 +497,6 @@
 <tr><th scope="row">Coaster</th><td>A round cobalt coaster painted with an orange lotus and a green leaf.</td><td>One</td><td>Reena Parajapati</td></tr>
 <tr><th scope="row">Pen stand</th><td>A turquoise pen stand painted with green leaves and a pink bud, from the side.</td><td>Two</td><td>Nandkishor Kumawat</td></tr>
 </tbody></table></div></details>
-</div>
-</figure>
-<figure class="kv-fig wide scan-shelf" id="fig-scans" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-scans.js" aria-labelledby="fig-scans-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-scans-t">Three pieces from the Centre’s workshops, scanned: turn them in your hand</h3>
-<p class="chart-dek">A hand-shaped plaque, a square tile and an oval bowl, each scanned all round by the Centre’s workshop team. Where a photograph shows one face, the scan shows the edges and the back too.</p>
-</figcaption>
-<div class="fig-body">
-<div class="scan-stage" data-stage role="img" aria-label="A hand-shaped plaque with light blue fingers and a dark blue palm painted with a flower." aria-describedby="fig-scans-status">
-<img src="/monographs/blue-pottery-of-jaipur/img/scan-hand-of-blue-blossoms.webp" alt="A hand-shaped plaque with light blue fingers and a dark blue palm painted with a flower." width="1200" height="900" loading="lazy" decoding="async">
-<img src="/monographs/blue-pottery-of-jaipur/img/scan-blue-floral-tile.webp" alt="A square deep blue tile painted with white flowers and green leaves." width="1200" height="900" loading="lazy" decoding="async" hidden>
-<img src="/monographs/blue-pottery-of-jaipur/img/scan-blossom-bowl.webp" alt="An oval bowl painted with blue flowers and white leaves on turquoise, standing upright." width="1200" height="900" loading="lazy" decoding="async" hidden>
-</div>
-<div class="scan-pick" role="toolbar" aria-label="Choose a scanned piece">
-<button type="button" aria-pressed="true" data-scan="/scans/Blue-Pottery-Of-Jaipur/hand-of-blue-blossoms.glb" data-poster="/monographs/blue-pottery-of-jaipur/img/scan-hand-of-blue-blossoms.webp" data-alt="A hand-shaped plaque with light blue fingers and a dark blue palm painted with a flower.">The hand</button>
-<button type="button" aria-pressed="false" tabindex="-1" data-scan="/scans/Blue-Pottery-Of-Jaipur/blue-floral-tile.glb" data-poster="/monographs/blue-pottery-of-jaipur/img/scan-blue-floral-tile.webp" data-alt="A square deep blue tile painted with white flowers and green leaves.">The tile</button>
-<button type="button" aria-pressed="false" tabindex="-1" data-scan="/scans/Blue-Pottery-Of-Jaipur/blossom-bowl.glb" data-poster="/monographs/blue-pottery-of-jaipur/img/scan-blossom-bowl.webp" data-alt="An oval bowl painted with blue flowers and white leaves on turquoise, standing upright.">The bowl</button>
-</div>
-<div class="scan-ctl" data-scan-controls hidden><button type="button" data-reset>Front view</button><button type="button" data-play aria-pressed="false" hidden>Turn it</button></div>
-</div>
-<div class="fig-foot">
-<p class="fig-status" id="fig-scans-status" data-fig-status role="status"></p>
-<p class="credit" data-credit="scan-hand-of-blue-blossoms"></p>
-<p class="credit" data-credit="scan-blue-floral-tile" hidden></p>
-<p class="credit" data-credit="scan-blossom-bowl" hidden></p>
 </div>
 </figure>
 </div>
