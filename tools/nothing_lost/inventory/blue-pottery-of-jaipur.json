@@ -1253,5 +1253,5 @@
 {"kind":"doing","id":"ask-next","was":"Ask next: questions that open an answer","last":"generated","has":["Ask next"]},
 {"kind":"doing","id":"recorded-words","was":"The makers' recorded part: 7 quotations and 78 field pictures, shown from the live list of field voices","last":"generated","file":"frontend/lib/server/builtPageShell.ts","has":["data-kv-field"]},
 {"kind":"doing","id":"material-cards","was":"The material card: maida","last":"generated","at":["more-dough"]},
-{"kind":"doing","id":"expert-reading","was":"Two experts' readings, on climate and on policy","last":"generated"}
+{"kind":"doing","id":"expert-reading","was":"Two experts' readings, on climate and on policy","last":"generated","has":["It gives no rainfall, no temperature and no season","CSIR reports that CGCRI transferred"]}
 ]}
