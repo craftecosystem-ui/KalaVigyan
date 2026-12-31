@@ -34,7 +34,7 @@ export function VoiceItem({ voice }: { voice: PageVoice }) {
   return (
     <li className="min-w-0 border-b border-rule py-5" data-testid="field-voice" data-origin={voice.origin}>
       <figure className="grid max-w-measure gap-2">
-        <blockquote className="grid gap-1.5">
+        <blockquote className="grid gap-1.5 [overflow-wrap:anywhere]">
           <Spoken voice={voice} />
           <English voice={voice} />
         </blockquote>

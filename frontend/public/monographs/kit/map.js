@@ -253,8 +253,14 @@
           var spots = ring.map(function (point) { return at(point[0], point[1]); }), xs = spots.map(function (spot) { return spot[0]; }), ys = spots.map(function (spot) { return spot[1]; });
           return [Math.min.apply(0, xs), Math.min.apply(0, ys), Math.max.apply(0, xs), Math.max.apply(0, ys)];
         }).sort(function (a, b) { return (b[2] - b[0]) * (b[3] - b[1]) - (a[2] - a[0]) * (a[3] - a[1]); })[0], x = (main[0] + main[2]) / 2, y = (main[1] + main[3]) / 2;
-        if ((main[2] - main[0]) / k > 60 || (main[3] - main[1]) / k > 60) return [];
-        return [[main[2] + 6 * k, y, 1], [main[0] - 6 * k, y, -1], [x, main[3] + 12 * k], [x, main[1] - 12 * k]];
+        if ((main[2] - main[0]) / k > 24 || (main[3] - main[1]) / k > 24) return [];
+        function onOther(spot) {
+          var point = svg.createSVGPoint();
+          point.x = spot[0] + (spot[2] || 0) * 30 * k;
+          point.y = spot[1];
+          return within.some(function (name) { return name !== state.name && shapes[name].isPointInFill(point); }) ? 1 : 0;
+        }
+        return [[main[2] + 6 * k, y, 1], [main[0] - 6 * k, y, -1], [x, main[3] + 12 * k], [x, main[1] - 12 * k]].sort(function (a, b) { return onOther(a) - onOther(b); });
       }
       function rank(state) { return within.indexOf(state.name) > -1 ? 3 : /^(Jammu and Kashmir|Ladakh)$/.test(state.name) ? 2 : 0; }
       doc.states.slice().sort(function (a, b) { return rank(b) - rank(a) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
