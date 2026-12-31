@@ -3,14 +3,14 @@
     "page": "/crafts/Kutch-Ajrakh/monograph",
     "figure": "kin",
     "was": "Rajasthan · 12 sources",
-    "now": "Rajasthan · 102 sources",
+    "now": "Rajasthan · 115 sources",
     "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
   },
   {
     "page": "/crafts/Kutch-Ajrakh/monograph",
     "figure": "kin",
     "was": "Rajasthan · 18 sources",
-    "now": "Rajasthan · 126 sources",
+    "now": "Rajasthan · 138 sources",
     "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
   },
   {
@@ -54,13 +54,6 @@
     "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
     "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
     "reason": "The count of source [8], only three, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "sources",
-    "was": "They are counted apart from the 44 sources of this answer.",
-    "now": "They are counted apart from the 45 sources of this answer.",
-    "reason": "One source more, [70], for the pale yellow of the vat."
   },
   {
     "page": "/crafts/Kutch-Ajrakh/monograph",
@@ -12361,5 +12354,18 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
     "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "said": "fig-differ",
+    "by": "All",
+    "was": "45 questions.",
+    "now": "14 questions.",
+    "reason": "The figure holds fourteen questions, as its title says; its script counted the source marks as questions too."
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "freed": "fig-differ",
+    "reason": "Its script hid every source mark as if it were a question when a chapter was pressed; the marks stay open now."
   }
 ]
