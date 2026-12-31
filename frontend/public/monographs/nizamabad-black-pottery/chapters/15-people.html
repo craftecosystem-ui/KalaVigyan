@@ -105,13 +105,14 @@
 #fig-how-many .mk-alt .pm-b { fill: var(--ink-2); }
 #fig-how-many .mk-emph .pm-b, #fig-how-many .mk-emph .pm-h { fill: var(--ink-1); }
 #fig-how-many .mk-mid .pm-b { fill: var(--ink-1); }
-#fig-how-many .mk-gone path { fill: none; stroke: var(--madder); stroke-width: 1px; stroke-dasharray: none; }
-#fig-how-many .mk-range path { fill: none; stroke: var(--ink-2); stroke-width: 0.8px; stroke-dasharray: 1.6 1.2; }
+#fig-how-many .mk-gone.pm-house path { fill: none; stroke: var(--madder); stroke-width: 1px; stroke-dasharray: none; }
+#fig-how-many .mk-range.pm path { fill: none; stroke: var(--ink-2); stroke-width: 0.8px; stroke-dasharray: 1.6 1.2; }
 #fig-how-many .pm-g { fill: none; stroke: var(--rule-strong); stroke-width: 0.8px; }
+#fig-how-many .hm-n { font: 400 var(--text-h3)/1.15 var(--font-headline); color: var(--ink-1); }
 @media (min-width: 900px) {
-#fig-how-many .hm-card { display: grid; grid-template-columns: minmax(0, 24fr) minmax(0, 44fr) minmax(0, 32fr); grid-template-rows: auto auto 1fr; column-gap: var(--space-5); }
+#fig-how-many .hm-card { display: grid; grid-template-columns: minmax(0, 24fr) minmax(0, 44fr) minmax(0, 32fr); grid-template-rows: auto 1fr auto; column-gap: var(--space-5); }
 #fig-how-many .hm-k { grid-area: 1 / 1; }
-#fig-how-many .hm-n { grid-area: 2 / 1; }
+#fig-how-many .hm-n { grid-area: 2 / 1; align-self: start; }
 #fig-how-many .hm-n small { display: block; margin: 2px 0 0; }
 #fig-how-many .hm-marks { grid-area: 1 / 2 / 3 / 3; margin: 0; max-width: 560px; }
 #fig-how-many .hm-card .hm-scale { grid-area: 3 / 2; margin: 6px 0 0; }
