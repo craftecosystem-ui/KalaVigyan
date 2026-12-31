@@ -344,3 +344,21 @@ test("new words that stand elsewhere before them are named or after them are nam
   const both = { ...named, reason: "the steps are of the plate before", others: [0, 1] } as Correction;
   expect(await losses(browserPage, chapter(twice.replaceAll("Plate 4", "Plate 3")), chapter(twice), [both, both])).toEqual([]);
 });
+
+test("the plate whose own number is written in two parts keeps it when the steps before it are corrected", async ({ page: browserPage }) => {
+  const { namesOf } = (await import(join(TOOL, "names.mjs"))) as { namesOf: unknown };
+  const { correctedIn } = (await import(join(TOOL, "corrections.mjs"))) as { correctedIn: unknown };
+  const { installEyes } = (await import(join(TOOL, "page.mjs"))) as { installEyes: (given: object) => void };
+  const { compareSeen } = (await import(join(TOOL, "compare.mjs"))) as { compareSeen: (before: unknown[], after: unknown[]) => { hidden: string[] } };
+  const both = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", others: [0, 1], reason: "the steps are of the plate before" };
+  const drawn = (step: string, own: string) => `<main><section id="steps"><p><b>${step}</b>, step 1</p><p><b>${step}</b>, step 3</p><p><b>Plate 3</b> shows it</p><figure><p>Plate <span>${own}</span></p><h3>Three molecules</h3></figure></section></main>`;
+  const seen = async (html: string, side: string) => {
+    await browserPage.setContent(html);
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, { corrections: [both, both], side });
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => unknown[] } }).kvEyes.seen());
+  };
+  const was = await seen(drawn("Plate 4", "4"), "was");
+  expect(compareSeen(was, [...(await seen(drawn("Plate 3", "4"), "now")), { name: "p More", shown: true }]).hidden).toEqual([]);
+  expect(compareSeen(was, [...(await seen(drawn("Plate 3", "5"), "now")), { name: "p More", shown: true }]).hidden).toHaveLength(2);
+});

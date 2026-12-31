@@ -177,12 +177,13 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
   };
   const holds = (el, one) => {
     const chapter = el.closest(`[id="${one.figure}"]`);
-    if (!chapter || !one.others || side === "was") return Boolean(chapter);
+    if (!chapter || !one.others) return Boolean(chapter);
     const walker = document.createTreeWalker(chapter, 4);
     const nodes = [];
-    while (walker.nextNode()) if (walker.currentNode.data.includes(one.now)) nodes.push(walker.currentNode);
+    while (walker.nextNode()) if (walker.currentNode.data.includes(one[side])) nodes.push(walker.currentNode);
     const named = corrections.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length;
-    return nodes.slice(one.others[0], one.others[0] + named).some((node) => el.contains(node));
+    const before = side === "now" ? one.others[0] : 0;
+    return nodes.slice(before, before + named).some((node) => el.contains(node));
   };
   const asCorrected = (el, said) => corrections.filter((one) => holds(el, one)).reduce((text, one) => text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`), said);
   const called = (el) => {
