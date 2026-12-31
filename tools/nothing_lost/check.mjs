@@ -105,6 +105,9 @@ async function settled(page) {
   }
 }
 
+const DAY = 86_400_000;
+const MORNING = Date.UTC(2027, 0, 1, 9);
+
 async function used(page) {
   const results = [];
   const count = await page.evaluate(() => window.kvEyes.count());
@@ -112,6 +115,7 @@ async function used(page) {
     await page.evaluate((index) => window.kvEyes.near(index), at);
     await page.waitForTimeout(60);
     await page.clock.runFor(60);
+    await page.clock.setSystemTime(MORNING + at * DAY);
     const one = await page.evaluate((index) => window.kvEyes.use(index), at);
     if (!one.skipped) {
       await page.clock.fastForward(5000);

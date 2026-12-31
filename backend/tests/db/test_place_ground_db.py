@@ -5,7 +5,7 @@ from typing import Any
 
 import pytest
 from geoalchemy2 import WKTElement
-from sqlalchemy import delete
+from sqlalchemy import delete, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.data.river_names import NamedRiver
@@ -40,6 +40,7 @@ pytestmark = pytest.mark.db
 STATE, DISTRICT = 990, 990001
 SPOT = (60.5, 10.5)
 ELSEWHERE = (61.2, 11.2)
+MIDDLE = (60.75, 10.25)
 CRAFT = uuid.UUID("9e0d0000-0000-4000-8000-000000000001")
 OPEN_SOURCE = uuid.UUID("9e0d0000-0000-4000-8000-000000000002")
 HIDDEN_SOURCE = uuid.UUID("9e0d0000-0000-4000-8000-000000000003")
@@ -166,7 +167,48 @@ async def test_the_map_reads_the_ground_only_at_a_craft_place(session: AsyncSess
     found = await service.map_ground_at(session, SPOT)
     assert found is not None
     assert (found.district, found.ground.deposit_total) == ("Ground Test District", 1)
+    assert found.precision == "POINT"
     assert await service.map_ground_at(session, (SPOT[0] + 0.3, SPOT[1])) is None
+
+
+async def _known_by_district(session: AsyncSession) -> None:
+    await seed(session)
+    await session.execute(
+        update(AdminDistrict).where(AdminDistrict.lgd == DISTRICT).values(centroid=point(*MIDDLE))
+    )
+    for name in ("Second village", "First village"):
+        session.add(
+            CraftLocation(
+                craftId=CRAFT,
+                precision="DISTRICT",
+                districtLgd=DISTRICT,
+                stateLgd=STATE,
+                placeLabel=name,
+                sourceId=OPEN_SOURCE,
+                role="PRACTISED",
+                evidenceLevel="PROVISIONAL",
+            )
+        )
+    await session.flush()
+
+
+async def test_the_map_says_when_it_measures_from_the_middle_of_a_district(session: AsyncSession) -> None:
+    await _known_by_district(session)
+    found = await service.map_ground_at(session, MIDDLE)
+    assert found is not None
+    assert (found.district, found.precision) == ("Ground Test District", "DISTRICT")
+
+
+async def test_a_mark_at_a_district_s_middle_names_the_district_and_lists_its_places(
+    session: AsyncSession,
+) -> None:
+    await _known_by_district(session)
+    points = {entry["key"]: entry for entry in await knowledge_view.map_points(session)}
+    marked = points[f"district-{DISTRICT}"]
+    assert (marked["name"], marked["places"]) == ("Ground Test District", ["First village", "Second village"])
+    assert (marked["longitude"], marked["latitude"]) == MIDDLE
+    village = points[f"point-{SPOT[1]:.3f},{SPOT[0]:.3f}"]
+    assert (village["name"], "places" in village) == ("Test forge village", False)
 
 
 def dossier_place(

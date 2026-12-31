@@ -1,7 +1,7 @@
 BP.figure('fig-hands-pass', function (fig, kit) {
   'use strict';
   var button = fig.querySelector('[data-act="pass"]');
-  var views = Array.prototype.map.call(fig.querySelectorAll('.fig-drawing svg'), function (view) { return Array.prototype.slice.call(view.querySelectorAll('.stop')); });
+  var views = Array.prototype.map.call(fig.querySelectorAll('.crew, .fig-drawing > svg'), function (view) { return Array.prototype.slice.call(view.querySelectorAll('.stop')); });
   var words = [
     'Weighed out on the merchant’s scales.',
     'To the chipper. The merchant still holds the line.',

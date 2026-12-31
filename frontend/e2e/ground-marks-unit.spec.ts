@@ -95,7 +95,7 @@ test("the figure lists a place abroad in its legend and credits at rest, and a n
   expect(figure).toContain('data-testid="abroad-source"');
   expect(figure).not.toContain(NAMED_RIVER_LABEL);
   expect(figure).not.toContain(OSM_CREDIT);
-  const legend = renderToStaticMarkup(createElement(GroundLegend, { frame: ground().frame, deposits: [], classes: ground().classes, radiusKm: 50, placed: "P", named: { abroad: false, rivers: true } }));
+  const legend = renderToStaticMarkup(createElement(GroundLegend, { frame: ground().frame, deposits: [], classes: ground().classes, reach: "50 km around each place", placed: "P", named: { abroad: false, rivers: true } }));
   expect(legend).toContain(NAMED_RIVER_LABEL);
   expect(legend).not.toContain(ABROAD_LABEL);
 });

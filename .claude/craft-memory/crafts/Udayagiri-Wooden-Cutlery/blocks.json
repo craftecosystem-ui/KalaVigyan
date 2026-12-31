@@ -1,0 +1,1260 @@
+[
+ {
+  "kind": "open",
+  "id": "told-work",
+  "chapter": "02-work",
+  "title": "When is a spoon finished?",
+  "p": [
+   [
+    {
+     "t": "The Centre’s report counts four ways in which a piece must be complete. For use: a bowl deep enough, a handle that sits well in the hand, well-formed prongs, safe edges. For the eye: clear nakshi, regular openings, no stray marks. For strength: whole bridges, enough thickness, no warping. For the fingers: smooth faces and clean openings.",
+     "src": "1ff592ce-b950-4897-b5e7-d588b6ef6200"
+    }
+   ],
+   [
+    {
+     "t": "Sameness is not on the list: quality, the report says, should not be reduced to mechanical uniformity, for it also lies in handmade character, in the fitness of the material and in the craft’s own language.",
+     "src": "1fcf614b-0494-4f37-8fa3-a9028d2150d6"
+    },
+    {
+     "t": "AIACA’s page on the craft expects slight imperfections and variations in genuine Udayagiri cutlery, with a natural, smooth polish, often filed by hand or smoothed by machine.",
+     "src": "69d7fbdb-2de1-4a0e-8cd4-08da1968bb98"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-work",
+  "chapter": "02-work",
+  "title": "More the sources tell about faults, repair and refusal",
+  "groups": [
+   {
+    "title": "First, second, refused",
+    "p": [
+     [
+      {
+       "t": "In the grading the report proposes, a downgraded piece can still be used but falls short of the highest grade, by a rule of the cluster or producers’ group; a rejected one is unsafe, weak, unusable or has lost the craft’s identity.",
+       "src": "12690ece-5738-4c97-88fe-31db74a58be4"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "An honest repair",
+    "p": [
+     [
+      {
+       "t": "Safety comes before saving the piece, and a major defect must not be hidden to sell it as first quality; the report proposes these principles, and the artisans have not yet confirmed them.",
+       "src": "8f1a690a-8248-4dd6-842c-14d91c0b7e58"
+      },
+      {
+       "t": "A repair should not wipe out the maker’s design or falsely imitate another hand, and the fault, its likely cause, the method and the final grade should be written down.",
+       "src": "0d122973-cc8d-4733-af96-2c063d97eca4"
+      },
+      {
+       "t": "No glue, filler or coating should go on without evidence that it is suitable, and what touches food needs evidence of its own.",
+       "src": "ce732fd7-6195-4d8c-ba19-0d5084b06700"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Learning from what failed",
+    "p": [
+     [
+      {
+       "t": "The report would keep an archive of failed and downgraded pieces, each labelled with its wood, product, artisan, stage, date, symptom, likely cause, what was done and the final decision.",
+       "src": "6685b0ba-501d-4008-8ec4-a24690b5e000"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-water",
+  "chapter": "05-water",
+  "title": "How does a carver know that the wood is ready?",
+  "p": [
+   [
+    {
+     "t": "No instrument tells it. The cues may be weight, coolness, the colour of the surface, how the piece bends, how it resists the blade, its sound or the quality of the first cut, the Centre’s report suggests, and calls all of them guesses until the artisans name them.",
+     "src": "e4ae4f60-28f4-4936-ae85-01703b5d4e42"
+    }
+   ],
+   [
+    {
+     "t": "It would set each word beside a reading: ‘too wet’, ‘ready’ or ‘too dry’ beside moisture and weight, ‘light enough’ beside the weight lost, and ‘the sound is correct’ beside a recorded tap.",
+     "src": "d0214fb0-3361-4ae2-83c0-80dfe612f3ab"
+    },
+    {
+     "t": "A cheap pin-type moisture meter could be tried in the same way, to compare with the artisan’s judgement and not to replace it: beside each reading would stand the artisan’s word, the wood, the stage and how it later carved.",
+     "src": "3018e8ff-c786-48b7-bf93-a84ebf03c3df"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-water",
+  "chapter": "05-water",
+  "title": "More the sources tell about the soak, and what is still to be found out",
+  "groups": [
+   {
+    "title": "After the soak",
+    "p": [
+     [
+      {
+       "t": "In the report’s proposed checks, a soaked piece is looked over for cracks, distortion, softness and readiness, by the artisan’s cue and by moisture or weight.",
+       "src": "2313da22-b8b1-44f2-bfe4-d97b9bfd9bcc"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Three questions for small offcuts",
+    "p": [
+     [
+      {
+       "t": "Does one length of soaking suit thin, medium and thick blanks? Do the local woods, once identified, need different treatment? And why do the carvers avoid direct sun and fans? The report would test the last on small offcuts only.",
+       "src": "675575d9-2162-4bc3-95d2-0a8aaac5188e"
+      },
+      {
+       "t": "It would not put an industrial process in place of the four-day soak before testing, and asks that the present way be recorded first.",
+       "src": "9f8022f3-a328-4bbc-8126-fe2b63c0f2af"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The water itself",
+    "p": [
+     [
+      {
+       "t": "No source gives the size of the vessel, the number of blanks in it, where the water goes or how it changes; the report proposes measuring the litres used for each batch and what is let out.",
+       "src": "38c8df43-43e5-44f6-b7ea-5fc8e41c0b43"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-making",
+  "chapter": "06-making",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\"><p>What the making still leaves",
+  "title": "Where a good piece goes wrong",
+  "p": [
+   [
+    {
+     "t": "A fault made early stays. Unsuitable wood may crack, tear or fail to hold detail at every later stage, and a blank cut to the wrong size is hard to put right, the Centre’s report says.",
+     "src": "384bb098-8864-4ec5-86fb-0353138e75e7"
+    },
+    {
+     "t": "A machine only makes the mistake faster: a powered cut in the wrong place can waste wood or weaken a blank more quickly than a slip of the hand, so whoever runs it must still judge the grain, the thickness, the defects and the support.",
+     "src": "415ec04b-8cbe-4c9d-9dd2-880a64baaafa"
+    }
+   ],
+   [
+    {
+     "t": "At the drill, wood tears where the bit comes out, perhaps because nothing backs it, or through the bit’s condition or the pressure; both sides should be looked at at once.",
+     "src": "38882732-0a1a-4217-b25e-c455594584fe"
+    },
+    {
+     "t": "A hole in the wrong place should be compared with the design before it is made larger, and the pattern changed only if the artisan agrees.",
+     "src": "c5e9b4e3-aa42-4413-a732-220d3008e84e"
+    },
+    {
+     "t": "When the knife slips along a fibre and runs past its line, the carver should stop, look at the direction, and correct it only if motif and strength stay whole.",
+     "src": "e27e770e-5645-4766-8199-c7b802de6fac"
+    }
+   ],
+   [
+    {
+     "t": "Uneven prongs come from wrong spacing at marking or shaping, and are refined or marked down. A blurred motif comes from rubbing too much, and is cut again if enough wood is left. Both answers are still to be documented.",
+     "src": "cc61c433-8074-4b74-9c67-73794ef7064a"
+    },
+    {
+     "t": "Sanding too long rounds the nakshi’s edges and costs the design its clarity, and an opening left rough, by a tear at the drill’s exit or by filing cut short, is a worry for touch and hygiene.",
+     "src": "c7b86c6b-c6e6-40a6-bc1b-bb3afd437b94"
+    }
+   ],
+   [
+    {
+     "t": "So the report proposes gates along the way: a faulty blank turned aside before hours go into its nakshi, a weak bridge found before the last sanding. The limits are for the artisans to confirm.",
+     "src": "d8238178-ae09-4736-8ecc-56d8ae45b388"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-making",
+  "chapter": "06-making",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\"><p>What the making still leaves",
+  "title": "More the sources tell about the steps and the tools",
+  "groups": [
+   {
+    "title": "What the later steps do",
+    "p": [
+     [
+      {
+       "t": "In the report’s account filing wears the wood away under control, nakshi cutting makes fine incisions and takes wood out, sanding lowers the roughness, and oil goes into the surface and conditions it.",
+       "src": "016a0691-ca55-4187-8f88-109844fd82f9"
+      },
+      {
+       "t": "After drilling, the report would check under magnification where the hole sits, whether its far side has torn and how the bridges stand.",
+       "src": "50120a05-0f57-4f9f-bfe0-f9d93d2f1cfd"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "From the pattern to the wood",
+    "p": [
+     [
+      {
+       "t": "How the design gets onto the wood is not fully recorded: what marks it, whether a template is used, how symmetry is checked and how a pattern is scaled are open questions, though the marked design decides how far apart the openings stand and how much wood stays between them.",
+       "src": "16140b7d-246a-4d47-822f-a3f342d62ccf"
+      },
+      {
+       "t": "Templates may help with repeat sizes, prices, training and orders, but can harden a free form into one fixed outline; the report would give blank sizes as ranges.",
+       "src": "c84654c2-23ea-4a6a-83ee-661ecc9bc8c3"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "What only the hand knows",
+    "p": [
+     [
+      {
+       "t": "Timing may itself be such knowledge, the report suggests: when to pass from heavy shaping to fine work, when to stop drilling, when the wood has dried too far.",
+       "src": "158febfc-84d6-488f-8c45-f98cb1df8fe2"
+      },
+      {
+       "t": "No formal rule for reading the grain is recorded, but the artisans may sense by eye and touch where a thin handle, a prong or a pierced bridge will be weak.",
+       "src": "4d0e3c3a-8ce7-4ae0-be80-381a730e8454"
+      },
+      {
+       "t": "Tiredness enters the wood too: it can change the grip, the tool’s path, the place of a hole, the symmetry and the feeling that a piece is done, and where wood is only taken away a small slip may spoil the piece for good.",
+       "src": "42922038-c9c5-4339-a905-97df5b2d4e98"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "A dull edge announces itself",
+    "p": [
+     [
+      {
+       "t": "The carver may notice it by greater effort, a changed sound, rougher chips, tearing, or a line that will not hold; these signs should be recorded before any timetable for sharpening, and sharpening should keep each tool’s own shape and not give all one standard bevel.",
+       "src": "56191567-2ea1-4feb-90a0-233f67c18497"
+      },
+      {
+       "t": "A change in the sound of carving, filing or tapping may also tell of harder grain, a loose handle, a thin place or another moisture, though this too is a guess until artisans say so.",
+       "src": "94bcdc57-3fdb-4850-94ed-865cf808cff3"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Caring for each tool",
+    "p": [
+     [
+      {
+       "t": "For the baria, ulli and barsha the report asks to record dull edges, loose handles and split ferrules, for which a sharpening stone, handle blanks and rings might be provided cheaply; for the knives a damaged tip, the shape of the edge and unsafe storage, for which a fine stone, blade guards and a holder.",
+       "src": "4ac954d9-1fd3-4802-bd80-c182aba44782"
+      },
+      {
+       "t": "For files it names clogging, worn teeth and missing handles, for which a file brush, a labelled rack and spare handles; for the barma and drill the bit, chuck, cord and switch; for the paper machine the abrasive, guard, dust outlet and wiring.",
+       "src": "c3cb4600-605a-4152-b6c3-0f6a9385631f"
+      },
+      {
+       "t": "No full routine of care was found, so the report proposes one, still to be tried against real practice: look for looseness and cracks, clean off dust and resin, sharpen, tighten or replace handles, keep dry, store in order.",
+       "src": "5c6d323e-a696-4140-965f-b37552edaa53"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Old tools and new",
+    "p": [
+     [
+      {
+       "t": "The report’s inventory counts the hand saw as an earlier tool still in some use, the cutting machine and the electric drill as mechanical aids brought in, and the rope-worked barma as the older way of piercing.",
+       "src": "8a48cc09-0a14-451a-9c23-9722712a71ce"
+      },
+      {
+       "t": "It treats the drill as part of the process, to be improved in bit, chuck, speed, alignment, support, dust, noise, vibration and training, and asks that the barma still be recorded, as it may stay useful where electricity, repair or delicate control is a concern.",
+       "src": "f3f0d787-3ed7-4b7e-a4be-a6f12d883e15"
+      },
+      {
+       "t": "Before any new machine it would improve the hand tools the carvers have, their handles, edge, weight, balance and care, and measure the neem handles, iron rings and files before setting a standard.",
+       "src": "ebd42e36-6db8-43c6-ba1b-bc79c7c4c916"
+      },
+      {
+       "t": "For the ring that keeps a handle from splitting it wants size, material and way of fitting recorded, and for the handle its diameter, length, texture and balance.",
+       "src": "b5b43a6f-17d5-4049-a231-0b7dfed58e3a"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "What to measure beside the tools",
+    "p": [
+     [
+      {
+       "t": "Beside each stage the report would record four things: the wood’s moisture, which changes its stiffness and resistance; the edge’s sharpness, which bears on force, surface and slipping; the tool’s angle, which governs how it enters and parts the fibres; and the force, which governs how much comes off and what breaks.",
+       "src": "a6781028-b310-4eec-8910-99c87b956f63"
+      },
+      {
+       "t": "The report adds the support under the work, which bears on steadiness and torn exits; the number and length of repeated actions, on fatigue; the speed of a machine, on heat and control; and dust and chips, on sight, health and order.",
+       "src": "952a0b9f-0eeb-4668-bc11-1dc8fe992dd7"
+      },
+      {
+       "t": "Cheap instruments would do: a vernier calliper for thickness, prongs and bridges, a digital scale for water taken up and lost, a moisture meter to compare the stages.",
+       "src": "1127d8e7-0e95-4c9d-a8f6-e0b3cdf017d6"
+      },
+      {
+       "t": "A straightedge would show warping, samples of accepted and refused surfaces would show what the artisans approve, and a simple log of faults would work only where nobody is punished for an entry.",
+       "src": "db038807-9b6c-4565-944b-844358ba545c"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "A kit proposed for Udayagiri",
+    "p": [
+     [
+      {
+       "t": "The Centre’s toolkit report proposes a set of hook knives for spoon carving, a small rotary die grinder, a safety kit, an electric jigsaw, a measuring tape, sandpaper, a polymer mallet and a G-clamp, at an estimated ₹12,200 in all.",
+       "src": "453c7fef-16a6-4782-a954-f417e8e40b7c"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-grain",
+  "chapter": "07-grain",
+  "before": "<div class=\"spread\">\n<div class=\"main\"><p class=\"gr-next\">",
+  "title": "Drier wood, cleaner holes",
+  "p": [
+   [
+    {
+     "t": "Fuzzy grain was the commonest fault when two woods of Borneo, Kempili and Ubar, were bored. Drying them from 14 to 10 per cent moisture cut it by about 23 per cent in the one and 55 per cent in the other.",
+     "src": "a61229b4-e174-4834-9f75-a9a698befa0a"
+    }
+   ],
+   [
+    {
+     "t": "Tests of this kind follow a standard, ASTM D-1666-87: a bored hole is inspected for fuzzy grain, crushing, smoothness and torn cuts, a sanded face for fuzzy grain and scratches.",
+     "src": "743bfb28-6980-41cd-b861-a2ea59608e06"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-grain",
+  "chapter": "07-grain",
+  "before": "<div class=\"spread\">\n<div class=\"main\"><p class=\"gr-next\">",
+  "title": "More the sources tell about tests proposed for Udayagiri’s wood",
+  "groups": [
+   {
+    "title": "Three ways across the grain",
+    "p": [
+     [
+      {
+       "t": "The Centre’s report proposes cutting offcuts along, aslant and across the grain to compare how they fail, drilling with and without a backing, and cutting nakshi lines along and across.",
+       "src": "dcd721b5-377a-4d15-8afb-e69efb615d2f"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Soft, hard, easy to carve",
+    "p": [
+     [
+      {
+       "t": "Density and hardness, measured once the woods are identified, would test the carvers’ own words, soft, hard, strong, durable, premium, easy to carve; a trial of how long an edge lasts would show how often each wood calls for sharpening.",
+       "src": "18c7b527-4c2e-44fb-a690-4e66152e6a8b"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Strength without breaking",
+    "p": [
+     [
+      {
+       "t": "Breaking tests belong on samples released for them, never as routine on pieces for sale; looking, measuring, tapping and weighing may serve there, once they are proved for this product and this wood.",
+       "src": "39662d33-bbdd-4d92-b8ec-2ed65619b201"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "What comes later in the list",
+    "p": [
+     [
+      {
+       "t": "Below its first five tasks the report ranks wetting and drying of surfaces, a study of coconut oil and washing, dust, posture and effort, a first count of yield, water and energy, and supports for the work that can be removed again.",
+       "src": "0c255be4-1787-4bb8-be78-89056abe7833"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-surface",
+  "chapter": "08-surface",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\">\n<p><span class=\"s\" data-src=\"198a0bcf\">",
+  "title": "Serving is not cooking",
+  "p": [
+   [
+    {
+     "t": "A spoon fit to serve hot food is not thereby fit to cook with. The Centre’s report notes that no source says whether each Udayagiri utensil is meant for the fire, for long contact with a hot pan or only for serving.",
+     "src": "d33ff90c-7c54-4230-8356-b9316512fad8"
+    },
+    {
+     "t": "Each use asks its own question: with pickles, what the acid draws out of the wood and does to its colour and surface; with hot food, whether the piece warps, cracks or loses its finish; with a comb, whether it is smooth, gives off oil or irritates the skin.",
+     "src": "55cf4b18-7912-4b54-a9fa-1d98a44dd808"
+    }
+   ],
+   [
+    {
+     "t": "For water, bowls, prongs and pierced handles should be looked at apart: a thin pierced handle may dry fast but stay easily broken, while a thick bowl may hold its moisture longer.",
+     "src": "fb603e0d-6b9b-408e-b636-d53ca8aa3a62"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-surface",
+  "chapter": "08-surface",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\">\n<p><span class=\"s\" data-src=\"198a0bcf\">",
+  "title": "More the sources tell about oil, colour, taste and the rules",
+  "groups": [
+   {
+    "title": "No chemicals, says one source",
+    "p": [
+     [
+      {
+       "t": "Incredible India writes that each piece is carved and filed by hand without chemical treatment, from wood of the local Durgampalli forests.",
+       "src": "b0686a92-1c3f-4ef6-9619-3f7b93a83df0"
+      },
+      {
+       "t": "Artisans report that tests in Nellore found the wood safe for spices, pickles and sugar, and say that it does not spoil.",
+       "src": "50c16c93-dacb-4039-9ae4-a02fc1e89cd8"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Which coconut oil?",
+    "p": [
+     [
+      {
+       "t": "Whether the coconut oil is refined, unrefined or virgin has not been recorded, the report says, nor how much is used, how it is put on, how long it takes to sink in or how often it is renewed.",
+       "src": "05082276-6c99-459a-9f79-67843ae0435d"
+      },
+      {
+       "t": "The report proposes comparing bare wood, oil as the artisans apply it, a measured quantity and a second oiling, and trying any other finish only when the wood is known and the artisans agree.",
+       "src": "58e9e445-fec4-4cee-a554-2ba3a0364953"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Neem oil and paint",
+    "p": [
+     [
+      {
+       "t": "Neem oil, reported on some combs, should not be taken for a finish fit for food without evidence; for the combs themselves the open questions are oil that comes off, smell, sensitive skin, stains, dust that sticks and how long the protection lasts.",
+       "src": "06ed85a8-43cb-4db9-966a-759848e3e590"
+      },
+      {
+       "t": "The pigments, binders, solvents and varnishes on toys and decorative pieces are not identified, so the report advises against calling the toys non-toxic.",
+       "src": "8e9642e7-5001-42b1-b0b6-934e06832633"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Stains, smells and tastes",
+    "p": [
+     [
+      {
+       "t": "Whether spices, pickles, oily food or long storage leave a stain, a smell or a taste is an open question; people should not be asked to taste from pieces whose material has not first been shown to be safe.",
+       "src": "6fc1cb00-ed57-48e4-9225-ee817a9ce5d9"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The fingertip beside the microscope",
+    "p": [
+     [
+      {
+       "t": "The report would keep the artisan’s tests and set a record beside each: a fingertip’s smoothness beside microscopy, an opening held against the light beside a close photograph, and the feel after wetting and drying beside a picture from before.",
+       "src": "e27d538d-5d96-449b-b3a4-825655207343"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Food contact and the rules",
+    "p": [
+     [
+      {
+       "t": "Tests for food contact should begin only when wood and finish are identified, and should include microbes and what passes from the wood or its finish into food.",
+       "src": "216bee5e-6114-4316-aa3e-b1a9e3e1cdfe"
+      },
+      {
+       "t": "FSSAI’s packaging rules give a general principle of food-grade quality, not an approval of these utensils; which rules apply should be cleared with FSSAI, BIS or an accredited laboratory once wood, finish and use are defined.",
+       "src": "97655009-7a37-400a-9d4c-7ef6a505bbd0"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-forest",
+  "chapter": "09-forest",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\"><p>What the timber’s road still leaves",
+  "title": "The rock under the trees",
+  "p": [
+   [
+    {
+     "t": "The Udayagiri droog is a hill of shales and schists, Boswell wrote in 1873, and talcose schist is perhaps the commonest.",
+     "src": "b9cbeebb-30cd-4f9d-8dee-701a920f3494"
+    },
+    {
+     "t": "Some of it splits so evenly that houses are roofed with it; some is so full of talc, and so soft, that it is useless.",
+     "src": "1d4a5d57-32e8-4b54-ab08-a352aa4dd3e3"
+    },
+    {
+     "t": "Beds of compact gneiss and bands of quartz break up the softer rock.",
+     "src": "e45c7e1f-944c-4e6a-a0af-0868e5be9ad7"
+    },
+    {
+     "t": "Garnets are plentiful in the mica and talcose schists, but mostly impure and worth nothing.",
+     "src": "c9424578-9efa-4e49-bfe5-7622d344a941"
+    }
+   ],
+   [
+    {
+     "t": "High on the hill, at about 2,000 feet, is a cool place called Tapaka, ‘oozing’, where water trickles from the boulders above and falls in drops from a height of 20 ft.",
+     "src": "3a60628a-daca-47d9-8ec0-ff9322283444"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "fig-ground",
+  "chapter": "09-forest",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\"><p>What the timber’s road still leaves",
+  "title": "Udayagiri gets about as much rain as its district, and its water table stands highest",
+  "corner": "Measured",
+  "dek": "The left column is Udayagiri’s own mandal, the right the whole district of SPSR Nellore.",
+  "places": [
+   {
+    "name": "Udayagiri mandal"
+   },
+   {
+    "name": "SPSR Nellore district"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Rain in a normal year",
+    "values": [
+     [
+      {
+       "t": "1,033.7 mm",
+       "src": "9909cb59-7412-49c8-bdcf-1deca4b7e2ba"
+      }
+     ],
+     [
+      {
+       "t": "1,052.9 mm",
+       "src": "50e796c3-a0aa-4f79-bb3e-04a69e0a390c"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Rain in 2024-25",
+    "values": [
+     [
+      {
+       "t": "1,113.3 mm, 7.7 per cent above normal",
+       "src": "9909cb59-7412-49c8-bdcf-1deca4b7e2ba"
+      }
+     ],
+     [
+      {
+       "t": "1,120.1 mm, 6.4 per cent above normal",
+       "src": "50e796c3-a0aa-4f79-bb3e-04a69e0a390c"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Northeast monsoon, 2024-25",
+    "values": [
+     [
+      {
+       "t": "542.3 mm, 6.5 per cent below normal",
+       "src": "9909cb59-7412-49c8-bdcf-1deca4b7e2ba"
+      }
+     ],
+     null
+    ]
+   },
+   {
+    "name": "Water table above the sea",
+    "values": [
+     [
+      {
+       "t": "166 m",
+       "src": "6e2c55d9-2ff7-4922-8b07-1f3d0d136766"
+      }
+     ],
+     [
+      {
+       "t": "under 10 m near the coast",
+       "src": "6e2c55d9-2ff7-4922-8b07-1f3d0d136766"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Soils",
+    "values": [
+     null,
+     [
+      {
+       "t": "black, red and sandy; red over 40 per cent of the district, a belt of sand along the coast",
+       "src": "242f7c50-a59c-4409-bf02-8afbc01beb95"
+      },
+      {
+       "t": "black cotton soil over 23 per cent, sandy loams over 34",
+       "src": "cdbc27df-eb1b-44b2-a438-b86c7d8f682a"
+      }
+     ]
+    ]
+   }
+  ],
+  "cap": "The water table is given as a height above the sea, not as a depth below the ground."
+ },
+ {
+  "kind": "more",
+  "id": "more-forest",
+  "chapter": "09-forest",
+  "before": "<div class=\"spread\">\n<div class=\"main prose\"><p>What the timber’s road still leaves",
+  "title": "More the sources tell about the ground, the rain, the sanctuary and what is left over",
+  "groups": [
+   {
+    "title": "A belt of very old rock",
+    "p": [
+     [
+      {
+       "t": "The Nellore Schist Belt is a curved band of Archaean rock about 350 km long and 8 to 50 km wide.",
+       "src": "32df4fb1-c33d-45e3-b267-281379723c33"
+      },
+      {
+       "t": "Its western part is called the Udayagiri group and is mostly of altered sediments; the eastern Vinjamuru group, which lies beneath, is mostly of altered basalts.",
+       "src": "ed1e9def-285e-4b52-b08f-496f349c5a0d"
+      },
+      {
+       "t": "The state’s mines department traces, in its survey of the district, a belt of Dharwar rocks about 25 km wide from north of Udayagiri to south of Gudur.",
+       "src": "a4d40dbc-10e3-427d-887e-fc9454dcf70e"
+      },
+      {
+       "t": "The hills of the Velikonda Range are ancient crystalline rocks, Upper Pre-Cambrian, and their main soils are of the kinds called Ustalfs and Tropepts.",
+       "src": "eeecf89a-148a-4bfd-b91c-a607633697e0"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Iron and copper",
+    "p": [
+     [
+      {
+       "t": "Boswell records iron ore in Udayagiri taluq, near Palampati Kondu, won simply by digging, sifting and washing.",
+       "src": "bb80ca35-cf02-4aee-b2e5-56940a65e7b8"
+      },
+      {
+       "t": "In the jaghire of Gurmanipenta, about 15 miles north-east of Udayagiri, copper ore lay in abundance on or near the surface.",
+       "src": "99405828-9556-43e6-9fd2-df93e51ccc11"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Rain and storms",
+    "p": [
+     [
+      {
+       "t": "The northeast monsoon brings about 31 per cent of the year’s rain in Coastal Andhra Pradesh and about 33 per cent in Rayalaseema.",
+       "src": "680b6b33-e7ec-496f-9cb6-52b1be5d8d4e"
+      },
+      {
+       "t": "In November the month’s rain rises to more than 300 mm over the southern parts of the coast.",
+       "src": "50a6724f-d432-42d2-8c23-932f770b934d"
+      },
+      {
+       "t": "In that season north Tamil Nadu and Coastal Andhra Pradesh are the regions most open to cyclones.",
+       "src": "c3eca374-523d-4345-9ca5-db63fa7e8caa"
+      },
+      {
+       "t": "The district’s rivers and streams lie dry for most of the year and flood in the rains, when the Kandaleru and the Boggeru are at times torrents.",
+       "src": "042b2085-39cb-410b-bf4a-6b71c9eae7bb"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The sanctuary",
+    "p": [
+     [
+      {
+       "t": "It was first proposed, as the Velikonda Wildlife Sanctuary, soon after Jerdon’s Courser, a Critically Endangered bird, was sighted on the western slopes of the Turupukonda hills.",
+       "src": "2998368d-7e61-46f0-9fc7-4e8f6acb5f68"
+      },
+      {
+       "t": "It lies in three forest circles and four forest divisions, Nellore, Rajampet, Kadapa and Proddatur.",
+       "src": "ea525872-5f93-4c0d-af36-f1705e9544f3"
+      },
+      {
+       "t": "A study of the medicinal plants used in and around it lists 308 species of 92 families, 118 of them trees.",
+       "src": "d8057ecc-df62-44ba-a66e-f638b21e2600"
+      },
+      {
+       "t": "In the zone round it the draft notification of 2018 allows no felling, on forest, government, revenue or private land, without the state’s prior permission.",
+       "src": "4679b4b3-440e-4a75-a55f-a2b75d030279"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Timber on the road",
+    "p": [
+     [
+      {
+       "t": "Section 29 of the Andhra Pradesh Forest Act lets the state make rules for the transit of timber by land or water.",
+       "src": "0f21c189-eed2-4c2b-8a72-7e12872ba3c2"
+      },
+      {
+       "t": "Such rules may forbid moving it without a permit from an authorised forest officer, or without that officer’s transit mark.",
+       "src": "3a5e3429-3e32-4d88-8655-b48464a96a92"
+      },
+      {
+       "t": "The Centre’s report would tie each batch of timber to a supplier, place, date, species or local name, quantity and legal document.",
+       "src": "58a9cec6-2caa-46aa-9158-0caec3432f19"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Is it good for nature?",
+    "p": [
+     [
+      {
+       "t": "That a thing is of wood, or made by hand, does not settle it, the report holds: it depends on where the wood comes from, whether it was cut and carried legally, whether the species lasts, how well wood, energy and water are used, how long the piece serves and whether people can live by the work.",
+       "src": "53cd3b4e-2af5-4926-81c3-08bc43ede7bd"
+      },
+      {
+       "t": "That hand work does little harm cannot be claimed without figures for energy, transport and wasted wood, and it is not free of energy either: timber is carried, machines and lamps run, tools are made and sharpened, goods are sent out.",
+       "src": "1757acc6-2882-4b38-abc2-95156be9a269"
+      },
+      {
+       "t": "Tools count too, by their life, spare parts and repair; a cheap machine that nobody nearby can mend may become waste and stop the work.",
+       "src": "f9046adf-ad75-48f8-be4e-4968c4a27dd4"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Offcuts, shavings, dust",
+    "p": [
+     [
+      {
+       "t": "The report maps where leftovers might go, each still to be checked: large offcuts into smaller spoons, toys, handles or samples, small sound pieces into trials, teaching or repairs, shavings into fuel, compost or packing, sawdust into fuel, composites or disposal.",
+       "src": "9c71f457-1242-463b-a1a4-781393f2237b"
+      },
+      {
+       "t": "Not all of it suits compost, animals, fuel or food, because species, finish, glue, oil and dust matter; a piece refused for food may serve another use only if that is safe.",
+       "src": "b971a5a3-5e0b-48c7-86b4-dc6c24ab8833"
+      },
+      {
+       "t": "Nor will every piece rot alike: a bare utensil, an oiled one and a painted toy should not get the same advice on disposal.",
+       "src": "e9b81c74-3c52-4995-9c0c-574afa2fa294"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-history",
+  "chapter": "11-history",
+  "title": "Before the spoons, a capital",
+  "p": [
+   [
+    "Udayagiri was a seat of power long before the first dated record of its spoons.",
+    {
+     "t": "As early as the thirties of the 14th century it was the capital of Kampana-I, one of the five sons of Sangama-I, and it was one of the Vijayanagara empire’s viceregal centres.",
+     "src": "1895b676-e9f8-482e-b863-fa3fe715484c"
+    },
+    {
+     "t": "Its province took in almost the whole of today’s Nellore district and part of YSR district, and its governor was styled ‘Lord of the Eastern Ocean’.",
+     "src": "6a4b8c37-149f-44aa-b721-41579551a2a6"
+    }
+   ],
+   [
+    {
+     "t": "The fort could be reached only by a way through the jungle, so Krishnadevaraya took months to besiege it.",
+     "src": "257205e8-40e6-412e-9779-7bafe3cbc75d"
+    },
+    {
+     "t": "Under him, it is said, the town was eight miles across; after him it shrank to a small village among ruined temples.",
+     "src": "c374dbd3-f0db-4f51-a75f-2c5dbe4f37be"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-history",
+  "chapter": "11-history",
+  "title": "More the sources tell about the fort, its temples and the saint of Rahmatabad",
+  "groups": [
+   {
+    "title": "The province and its governors",
+    "p": [
+     [
+      {
+       "t": "The Udayagiri Rajya met the Kondavidu Rajya in the north, the Chandragiri Rajya in the south and the Penukonda Rajya in the west.",
+       "src": "a864d409-0fed-4548-82bf-abc1391efe5a"
+      },
+      {
+       "t": "In 1382 Harihara-II was represented there by his own son, later Devaraya-I.",
+       "src": "e78d6577-65e1-41c6-9928-e2b7ead61dc6"
+      },
+      {
+       "t": "In 1386 the king built the temple of Siddheswara at Udayagiri and dug a holy tank said to resemble the Manasa Lake.",
+       "src": "7954a7c7-0e26-4a18-9aba-73320e75c5ef"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The fort",
+    "p": [
+     [
+      {
+       "t": "The district says Langula Gajapati, a chieftain of the Gajapatis of Orissa, built it around the 14th century.",
+       "src": "d9744190-fd89-41f8-be50-697d6ca2d953"
+      },
+      "That is the century in which the census handbook, cited above, already has a Vijayanagara prince’s capital here.",
+      {
+       "t": "It is of massive blocks of granite, with walls, bastions and gateways, some still standing.",
+       "src": "8c5c2ea1-f07d-4949-98a9-556e1750ee0e"
+      },
+      {
+       "t": "Inside the walls, the GI application says, are the remains of tombs, temples and palaces; it also names the Chinna Masjid and the Pedda Masjid.",
+       "src": "7188308b-5f99-4943-b5db-44e7b9749dda"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Three temples",
+    "p": [
+     [
+      {
+       "t": "The Krishna temple in the south of the village is of the Pallava type and goes back to the eleventh century; its kalyana mantapam, of the Vijayanagara type, has finely carved pillars.",
+       "src": "9f0e4355-e453-4e2f-9dc6-721727c74e84"
+      },
+      {
+       "t": "On the hill the Vallabhacharya temple, beside its tank, bears the name of its builder, apparently a minister or governor of Krishnadevaraya.",
+       "src": "e2d0ce78-8807-4409-b6d2-7a6352f9fec1"
+      },
+      {
+       "t": "The Ranganayaka temple, of the Chola type, has two high-walled enclosures and an eastern gate left unfinished; after Vijayanagara fell, its image is said to have gone to the temple of the same name in Nellore town.",
+       "src": "c6e1f779-58cb-4dfb-a624-427e01e55d31"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The saint of Rahmatabad",
+    "p": [
+     [
+      {
+       "t": "Khwaja Rahmatullah was born in Belgaum, the district says, the son of Khwaja-E-Alam Nakshband, who had come to India from Tauran, in the north of Afghanistan and present-day Uzbekistan.",
+       "src": "ec9f55a9-3826-4bf5-885f-968227bc69ec"
+      },
+      {
+       "t": "From Nandyal, the same account goes on, he came to Udgir Hill Fort, and in 1748 bought land and settled at Ana Samandar, later called Rahmatabad after him.",
+       "src": "3f587ed9-0333-43fc-9a16-2ef6ef3ee945"
+      },
+      {
+       "t": "He died at Udgir on Friday 26 Rabbi Ul Awwal 1195 Hijri, 22 March 1781, and was brought to Rahmatabad, where he lies in the courtyard of his mosque.",
+       "src": "26664dc6-b5ae-4f1e-8a95-3c5ceb0983d6"
+      },
+      {
+       "t": "His second wife, Syeda Habeebunnisa, a daughter of the Nawab of Kurnool, whom Hindus and Muslims alike called Ammajan, raised the great dome over his grave and lies beside him.",
+       "src": "9bb92966-a89f-474e-a5bf-4cbacf6ffa15"
+      },
+      {
+       "t": "The dargah, at A.S. Peta, 53 km from Nellore and 10 km from Atmakur, is one of the district’s most visited places.",
+       "src": "762e2bd6-cca3-4491-8d13-77bbf5322db9"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "When was his mosque built? The sources differ",
+    "p": [
+     [
+      {
+       "t": "The district says he put up a makeshift mosque, the Madina Masjid, in 1748 and made it a grand one in 1762; Boswell, in 1873, puts the building about 120 years earlier; and Butterworth’s translation of the Persian inscription gives Hijra 1176, AD 1762-63.",
+       "src": "e38f46e7-e138-4776-ab91-853beb44a2f0 af6aba18-c70e-407b-bbd7-bd15969b8fa4 4e6759d4-0fc1-4016-a902-d9d7300854fa"
+      },
+      {
+       "t": "Boswell calls the mosque celebrated, says its founder chose the spot for his own mausoleum, and gives it five minarets with seven golden crowns.",
+       "src": "af6aba18-c70e-407b-bbd7-bd15969b8fa4"
+      },
+      {
+       "t": "An inscription, the district adds, says its stone came from Madina Munawwarah.",
+       "src": "e38f46e7-e138-4776-ab91-853beb44a2f0"
+      },
+      {
+       "t": "The Persian text plays on the founder’s name, the compassion of God.",
+       "src": "4e6759d4-0fc1-4016-a902-d9d7300854fa"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Eight villages, or ten",
+    "p": [
+     [
+      {
+       "t": "The sources differ on the mosque’s endowment as well: Boswell counts eight villages, six bought from Badar-udin Ali Khan, Jaghiredar of Udayagiri, and two given by Omdat-ul-Omrah, Nawab of the Carnatic; the gazetteer brought up to 1938 counts ten.",
+       "src": "e80cb812-d986-4f6e-9f96-e9be5bd94906 85c8dd23-b4ec-467f-a1f1-aa9e9a1d08f5"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The festival, told four ways",
+    "p": [
+     [
+      {
+       "t": "Boswell has the Urus run from the 22nd to the 28th of the third month, with people coming from 30 or 40 miles.",
+       "src": "b6a1af98-efd9-4efe-940d-77c809d836ca"
+      },
+      {
+       "t": "On another page he has it begin six days before the founder’s death day and end three days after, in July, with many pilgrims.",
+       "src": "37a73750-10fd-4386-8b89-ff97e8f6a94b"
+      },
+      {
+       "t": "The 1938 gazetteer gives it nine days.",
+       "src": "85c8dd23-b4ec-467f-a1f1-aa9e9a1d08f5"
+      },
+      {
+       "t": "People came in large numbers from Hyderabad, Cuddapah and Kurnool, it says, and even Hindus made offerings at the tomb.",
+       "src": "f8ee667d-8cc3-426f-92b2-26faa8d799b6"
+      },
+      {
+       "t": "The GI application tells of a Sandal Festival, held every year on the 26th of Rabi-ul-Aval at Udayagiri itself, where it says an 18th-century Sufi saint, Rahamathulla Nayab Rasool, was absorbed in the higher self.",
+       "src": "999a603e-2417-4784-b7eb-cee151f090c3"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-market",
+  "chapter": "12-market",
+  "title": "More the sources tell about the state’s crafts, and what the GI does not certify",
+  "groups": [
+   {
+    "title": "Andhra Pradesh in numbers",
+    "p": [
+     [
+      {
+       "t": "The compendium of the Development Commissioner for Handicrafts gives Andhra Pradesh 65,886 artisans in 29 clusters, and handicraft exports of Rs 134.7 crore in 2024-25.",
+       "src": "19f396c3-d244-4efd-83dc-05da025fc5c6"
+      },
+      {
+       "t": "In the five years to 2024-25 the Ambedkar Hastshilp Vikas Yojana stepped in 172 times in the state’s clusters, with design workshops, seminars and exhibitions among other things, at Rs 806.66 lakh, for 8,208 artisans.",
+       "src": "19b9e361-ceee-4dd9-b031-8b0216e8f713"
+      },
+      {
+       "t": "In the same years 36 design programmes, design workshops and gifts of toolkits among them, reached 1,444 artisans.",
+       "src": "bfe061b8-58ec-46b0-bc74-bd4c5a90661c"
+      },
+      "These are the figures of the whole state and all its crafts, not of Udayagiri."
+     ]
+    ]
+   },
+   {
+    "title": "A name is not a green label",
+    "p": [
+     [
+      {
+       "t": "The GI protects where the cutlery comes from, the Centre’s report says; it does not certify that it is good for the environment. Tied to a written protocol of material and making, it could still help to trace the wood, keep common standards, recognise the authorised users and hold more of the value with them.",
+       "src": "4d5109c5-419f-4b85-aba0-75af01c96bd3"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-people",
+  "chapter": "13-people",
+  "title": "A safer bench, without a stiff one",
+  "p": [
+   [
+    {
+     "t": "Fine carving needs the eye and the hand to change place often, so the Centre’s report would not force a rigid industrial posture on the carvers, but give them a support they can adjust.",
+     "src": "d6dd7684-441c-4711-a32b-0205ce6a8265"
+    },
+    {
+     "t": "Padded rests, jigs or low vices would spare the hand that grips, provided the piece can still be turned and its thin motifs are safe.",
+     "src": "11c5e84b-b681-4a28-aaf1-b4886cc479a4"
+    },
+    {
+     "t": "And since women have so large a part in the craft, tools and seats should not be made for one standard male body or grip.",
+     "src": "c3e76b7c-d82d-4bfa-855a-75bfa7c4b967"
+    }
+   ],
+   [
+    {
+     "t": "Dust should be caught where it is made: by suction at the cutting machine, the drill and the finishing machine, and in a tray under the hand file.",
+     "src": "0461b15d-d68c-4b2c-b394-8dec71986ad0"
+    },
+    {
+     "t": "At the drill the eyes need cover, and the lungs too if there is much dust, but gloves may be a danger of their own, for a turning tool can catch them.",
+     "src": "bdda713b-1ef3-42b8-87c8-03d5d5facd4d"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-people",
+  "chapter": "13-people",
+  "title": "More the sources tell about dangers and care at the bench",
+  "groups": [
+   {
+    "title": "Where the danger sits",
+    "p": [
+     [
+      {
+       "t": "The report places blades and abrasives at cutting and paper finishing, clothes being caught at the turning machines, wood dust at drilling, sanding and finishing, and flying bits at the drill and powered finishing; guards, fitted clothes, suction at the source and eye protection come first.",
+       "src": "b1233867-dcb9-4b13-b052-7fd3b91dae89"
+      },
+      {
+       "t": "It also lists electrical faults, a machine that starts by itself, noise, vibration in the hand and arm, and slips on dust and offcuts; against them earthing, a stop within reach, measured noise, less time with vibrating tools, and a clean floor.",
+       "src": "e428ca9d-3487-4f4e-9fa5-a18ecceffa97"
+      },
+      {
+       "t": "If the hand lies in the cutting path, the work, its support or the guide is to be moved; one never cuts towards an unprotected hand.",
+       "src": "d5fc9398-73ae-4fb9-9ca9-427c6435d43c"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "What the women already do",
+    "p": [
+     [
+      {
+       "t": "At the paper machine they wear kurtas in place of loose dupattas, with caps, masks and glasses.",
+       "src": "33fd7509-8c28-4edb-8ce0-898b72454067"
+      },
+      {
+       "t": "The report reads this as an answer to real risks, and would keep and extend it machine by machine, not shrink it to a general list of protective gear.",
+       "src": "44044c91-0f84-401d-ac88-2f4aff10d8f6"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Signs of tiredness",
+    "p": [
+     [
+      {
+       "t": "A stronger grip than usual, slower work on the motif, and more breakage late in a session are among the signs the report lists; the last could be read from a log of failures by time of day.",
+       "src": "42c9d7b7-6bc0-4ad4-955a-4c2165439fe8"
+      },
+      {
+       "t": "Sharp tools, better care and suitable handles lower the force needed, but should not change the way a tool cuts unless the artisans agree.",
+       "src": "e3ae9465-b843-4606-bf34-ef407770429b"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Oil and offcuts",
+    "p": [
+     [
+      {
+       "t": "Good offcuts, large shavings, fine dust, used abrasives and oily cloths should be kept apart, and cloths with coconut or neem oil stored and thrown away safely.",
+       "src": "8b40a6ad-7049-4ebc-81e1-dd52ccaa2d47"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "A study still to be made",
+    "p": [
+     [
+      {
+       "t": "The report proposes to record strain, not to diagnose illness: effort rated from 0 to 10, a body map without names, dust checked stage by stage and the light on the work measured in lux.",
+       "src": "fd36df81-872f-4711-9c46-d43d49075ed5"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "told-what-if",
+  "chapter": "14-what-if",
+  "before": "<div class=\"spread\">\n<div class=\"wide wi-nm\" id=\"not-measured\"",
+  "title": "Where should a machine stop?",
+  "p": [
+   [
+    {
+     "t": "A craft is not whole because no machine is in it, the Centre’s report says. It is whole as long as knowledge of the wood, the order of the work, the local words, the motifs, the variation of the hand, the maker’s decisions and the place live on.",
+     "src": "bac0c2f8-acd0-4b72-a81f-4130459e9bd2"
+    }
+   ],
+   [
+    {
+     "t": "So the line does not run between handmade and machine-made. A fitting tool takes away strain and danger, evens out the preparation that carries no identity, leaves design, final quality and the variation of the hand to the artisan, and can be paid for, mended and used at home.",
+     "src": "245baa63-16cc-4cb5-891d-cebad57f5f63"
+    },
+    {
+     "t": "An unfitting one flattens the variation, pushes out the skill of nakshi, takes off too much too fast, stands idle for want of an imported part, or lets machine work be sold as handmade, which harms trust and the GI’s name.",
+     "src": "b2e3f78b-01f6-4f38-a64e-604880cf283f"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-what-if",
+  "chapter": "14-what-if",
+  "before": "<div class=\"spread\">\n<div class=\"wide wi-nm\" id=\"not-measured\"",
+  "title": "More the sources tell about how a new tool should be tried",
+  "groups": [
+   {
+    "title": "Safety first",
+    "p": [
+     [
+      {
+       "t": "Mechanisation should begin with safety and ease, the report proposes: a steady hold for the wood, guards, suction, a bench of the right height, better handles, sharp tools and little vibration.",
+       "src": "f9a78711-a236-4a83-a9ee-9c5ec5783c00"
+      },
+      {
+       "t": "The carvers have been trained in modern files and equipment by experts linked to the government, and the report counts training as part of the technology: equipment without teaching, upkeep and safe practice cannot count as a success.",
+       "src": "2f7d04fb-a3b5-4025-ab1c-dad64433446d"
+      },
+      {
+       "t": "The artisan must be able to take over at any moment, no skill that carries the craft’s identity may be pushed out without consent, and women, older artisans and apprentices must be able to use the tool safely.",
+       "src": "952e5d6a-5fec-4f06-822b-e068e403650c"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "A trial one can undo",
+    "p": [
+     [
+      {
+       "t": "A new tool should be tried against the recorded present way, and then adopted, changed, limited or refused; the old way stays until safety, quality, livelihood and culture have been weighed.",
+       "src": "2dfb7988-e782-4fd6-abd1-893c2b2eada9"
+      },
+      {
+       "t": "A moisture meter, a guide for abrasives and better light are among the first trials proposed, and the decision stays with the artisans.",
+       "src": "859fa8bb-557b-47a2-8923-b21ba68ff8f0"
+      },
+      {
+       "t": "If quality rises but identity falls, the change is limited or refused; if artisans differ strongly, their ranges are kept and no one standard is forced; if evidence on food contact is incomplete, no claim of safety is made.",
+       "src": "8675ac7e-023d-4775-a704-1f82805950b6"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Whose tool, whose hands",
+    "p": [
+     [
+      {
+       "t": "Cheap hand tools and gauges would belong to each artisan, large machines to a shared cluster workshop, and a tool bank of a women’s or producers’ group would keep access open.",
+       "src": "14cf73ec-45af-4efa-9836-0c739b919f02"
+      },
+      {
+       "t": "Tests should take in several artisans, women and apprentices among them, separate batches of wood, contrasting seasons, and pieces bare and oiled with coconut or neem, because one sample from one artisan cannot stand for the craft.",
+       "src": "74c3fa5c-5dda-49be-aa82-e76a62f87516"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "With the makers, and in their name",
+    "p": [
+     [
+      {
+       "t": "The experiments should be planned with the artisans and their results brought back to them, with separate consent for interview, photograph, video, sample, publication, archive and commercial use.",
+       "src": "a553ade8-9046-4ce5-83f4-5581d52b6f81"
+      },
+      {
+       "t": "Photographs, film, 3D scans, timings, tool lists, moisture records and notes on motifs should be kept with names and limits on access, not as an open library of patterns, since a leaked pattern invites copying without credit.",
+       "src": "108fd0a5-1735-4f34-bac4-92dfb559b38f"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Not yet studied",
+    "p": [
+     [
+      {
+       "t": "The report lists what is still unstudied: which machines the artisans would accept and which not, the machines’ own data, the cluster’s access to electricity and repair, how output and rejects compare, and how machine work is read under the GI.",
+       "src": "4a333655-ada0-47c2-91ec-1be73c8824f9"
+      }
+     ]
+    ]
+   }
+  ]
+ }
+]

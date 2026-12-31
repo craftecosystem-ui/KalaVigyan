@@ -287,11 +287,6 @@
     container: kv-ground / inline-size;
   }
 
-  .kv-wide .kv-ground-body > :first-child {
-    position: sticky;
-    top: 72px;
-  }
-
   @container kv-ground (min-width: 1760px) {
     .kv-ground-body:has(.kv-ground-places > :nth-child(2)) {
       grid-template-columns: minmax(0, 13fr) minmax(0, 15fr);

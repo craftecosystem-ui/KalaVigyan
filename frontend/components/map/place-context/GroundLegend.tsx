@@ -8,10 +8,11 @@ import type { GroundDeposit, GroundFrame, MineralClass } from "@/lib/placeGround
 import { bandText, elevationStep } from "@/lib/placeGroundView";
 
 export type NamedMarks = { abroad: boolean; rivers: boolean };
-export type GroundLegendProps = { frame: GroundFrame; deposits: readonly GroundDeposit[]; classes: readonly MineralClass[]; radiusKm: number; placed: string; named?: NamedMarks };
+export type GroundLegendProps = { frame: GroundFrame; deposits: readonly GroundDeposit[]; classes: readonly MineralClass[]; reach: string; placed?: string | null; district?: string | null; named?: NamedMarks };
 
 export const ABROAD_LABEL = "A place outside India the sources name";
 export const NAMED_RIVER_LABEL = "A river the sources name";
+export const MIDDLE_LABEL = "The middle of the district";
 const NONE_NAMED: NamedMarks = { abroad: false, rivers: false };
 
 const SWATCH = "inline-block h-3.5 w-5 shrink-0 rounded-plate border border-ink-2 [forced-color-adjust:none]";
@@ -38,6 +39,23 @@ function PinMark() {
   return (
     <svg width={20} height={14} viewBox="0 0 20 14" aria-hidden className="shrink-0 [forced-color-adjust:none]">
       <circle cx={10} cy={7} r={5} fill="var(--terracotta)" stroke="var(--map-label-halo)" strokeWidth={2} />
+    </svg>
+  );
+}
+
+function DistrictMark() {
+  return (
+    <svg width={20} height={14} viewBox="0 0 20 14" aria-hidden className="shrink-0 [forced-color-adjust:none]">
+      <path d="M1 7.5 7.5 1M1 13 13 1M6.5 13 18.5 1M12 13 19 6" fill="none" stroke="var(--terracotta)" strokeWidth={1.4} />
+      <rect x={0.8} y={0.8} width={18.4} height={12.4} fill="none" stroke="var(--terracotta)" strokeWidth={1.6} />
+    </svg>
+  );
+}
+
+function MiddleMark() {
+  return (
+    <svg width={20} height={14} viewBox="0 0 20 14" aria-hidden className="shrink-0 [forced-color-adjust:none]">
+      <path d="M5 7H15M10 2V12" fill="none" stroke="var(--terracotta)" strokeWidth={2} strokeLinecap="round" />
     </svg>
   );
 }
@@ -81,16 +99,18 @@ function Relief({ frame }: { frame: GroundFrame }) {
   );
 }
 
-function Marks({ frame, radiusKm, placed, named }: Pick<GroundLegendProps, "frame" | "radiusKm" | "placed"> & { named: NamedMarks }) {
+function Marks({ frame, reach, placed, district, named }: Pick<GroundLegendProps, "frame" | "reach" | "placed" | "district"> & { named: NamedMarks }) {
   const salt = ringsIn(frame, decodeRings(RANN_RINGS)).length > 0;
   return (
     <ul className="grid gap-1.5" aria-label="Marks">
-      <Row mark={<PinMark />}>{placed}</Row>
+      {placed ? <Row mark={<PinMark />}>{placed}</Row> : null}
+      {district ? <Row mark={<DistrictMark />}>{district}</Row> : null}
+      {district ? <Row mark={<MiddleMark />}>{MIDDLE_LABEL}</Row> : null}
       {named.abroad ? <Row mark={<AbroadMark />}>{ABROAD_LABEL}</Row> : null}
-      <Row mark={<span className="inline-block h-3.5 w-5 shrink-0 rounded-full border border-dashed border-[var(--chart-reference)]" aria-hidden />}>{`${radiusKm} km around each place`}</Row>
-      <Row mark={<span className="inline-block h-0.5 w-5 shrink-0 bg-[var(--map-river)]" aria-hidden />}>River</Row>
+      <Row mark={<span className="inline-block h-3.5 w-5 shrink-0 rounded-full border border-dashed border-[var(--chart-reference)]" aria-hidden />}>{reach}</Row>
+      <Row mark={<span className="inline-block h-0.5 w-5 shrink-0 bg-[var(--map-river)]" aria-hidden />}>Large river</Row>
       {named.rivers ? <Row mark={<NamedRiverMark />}>{NAMED_RIVER_LABEL}</Row> : null}
-      <Row mark={<span className={`${SWATCH} bg-[var(--map-water)]`} aria-hidden />}>Sea, lake or reservoir</Row>
+      <Row mark={<span className={`${SWATCH} bg-[var(--map-water)]`} aria-hidden />}>Sea, large lake or reservoir</Row>
       {salt ? <Row mark={<SaltMark />}>Salt flat</Row> : null}
     </ul>
   );
@@ -112,11 +132,11 @@ function Minerals({ deposits, classes }: Pick<GroundLegendProps, "deposits" | "c
   );
 }
 
-export function GroundLegend({ frame, deposits, classes, radiusKm, placed, named = NONE_NAMED }: GroundLegendProps) {
+export function GroundLegend({ frame, deposits, classes, reach, placed = null, district = null, named = NONE_NAMED }: GroundLegendProps) {
   return (
     <div className="grid gap-x-8 gap-y-4 border-t border-rule pt-3 sm:grid-cols-2 lg:grid-cols-3" data-testid="ground-legend">
       <Relief frame={frame} />
-      <Marks frame={frame} radiusKm={radiusKm} placed={placed} named={named} />
+      <Marks frame={frame} reach={reach} placed={placed} district={district} named={named} />
       <Minerals deposits={deposits} classes={classes} />
     </div>
   );

@@ -46,7 +46,7 @@ from app.models.science import live_process
 from app.research.citations import SourceRef
 from app.research.crafts import CraftRef
 from app.research.datasets import DatasetRef
-from app.research.place_ground import PLACE_PRECISIONS, MapPlaceGround
+from app.research.place_ground import DISTRICT_PRECISION, PLACE_PRECISIONS, POINT_PRECISION, MapPlaceGround
 from app.research.retrieval import RESTRICTED_SENSITIVITY
 from app.research.rivers import HYDRORIVERS_DATASET_CODE
 from app.research.vocabulary import PLACE_ROLES
@@ -237,7 +237,8 @@ async def _rivers(session: AsyncSession, places: Sequence[IndexPlace]) -> tuple[
 
 async def map_ground_at(session: AsyncSession, point: tuple[float, float]) -> MapPlaceGround | None:
     spot = func.ST_SetSRID(func.ST_MakePoint(point[0], point[1]), SRID)
-    if not await _a_craft_place(session, spot):
+    precision = await _placed_by(session, spot)
+    if precision is None:
         return None
     holder = (
         await session.execute(
@@ -251,10 +252,12 @@ async def map_ground_at(session: AsyncSession, point: tuple[float, float]) -> Ma
     values = await district_values(session, [holder.lgd], codes=codes) if holder else ()
     readings, datasets = cited_readings(values, await dataset_records(session, codes))
     found = readings.get(holder.lgd, ()) if holder else ()
-    return map_place_ground(point, holder.name if holder else None, ground_measures(), (found, datasets))
+    return map_place_ground(
+        point, holder.name if holder else None, ground_measures(), (found, datasets), precision=precision
+    )
 
 
-async def _a_craft_place(session: AsyncSession, spot: Any) -> bool:
+async def _placed_by(session: AsyncSession, spot: Any) -> str | None:
     located = select(CraftLocation.id).where(
         CraftLocation.precision.in_(PLACE_PRECISIONS),
         func.ST_DWithin(func.geometry(CraftLocation.geom), spot, PLACE_TOLERANCE_DEGREES),
@@ -264,7 +267,10 @@ async def _a_craft_place(session: AsyncSession, spot: Any) -> bool:
         func.ST_DWithin(AdminDistrict.centroid, spot, PLACE_TOLERANCE_DEGREES),
     )
     found = await session.scalar(select(located.exists().label("found")))
-    return bool(found) or bool(await session.scalar(select(centred.exists().label("found"))))
+    if found:
+        return POINT_PRECISION
+    middle = await session.scalar(select(centred.exists().label("found")))
+    return DISTRICT_PRECISION if middle else None
 
 
 async def _located(session: AsyncSession, craft: Craft) -> tuple[LocatedPlace, ...]:

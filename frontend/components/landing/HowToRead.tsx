@@ -6,7 +6,7 @@ import { ReliabilityMark } from "@/components/editorial/EvidenceMark";
 import { CitedText, useCiteMaps } from "@/components/landing/CitedText";
 import { sourcesInOrder, type LandingContent } from "@/components/landing/landingContent";
 import { useShown } from "@/components/landing/moments/ShownMomentProvider";
-import { TextLink } from "@/components/ui/TextLink";
+import { ApproachLink } from "@/components/ui/ApproachLink";
 import { citationCluster, entryByline, shortTitle, type ClusterEntry } from "@/lib/citationCluster";
 
 export const READING_KEYS = [
@@ -82,9 +82,9 @@ export function HowToRead({ content }: { content: LandingContent }) {
             </h2>
             <p className="kv-howto-example">
               {content.craftPath ? (
-                <TextLink href={content.craftPath} standalone>
+                <ApproachLink href={content.craftPath} className="kv-link" data-standalone="">
                   {exampleLine(content.name)}
-                </TextLink>
+                </ApproachLink>
               ) : (
                 exampleLine(content.name)
               )}

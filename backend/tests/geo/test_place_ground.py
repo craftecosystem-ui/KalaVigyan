@@ -65,7 +65,7 @@ def test_district_readings_must_cite_their_datasets() -> None:
 
 
 def test_the_map_reads_the_same_ground_at_a_craft_place() -> None:
-    found = map_place_ground(ORIGIN, None, direct_measures(fixture_layers()), ((), ()))
+    found = map_place_ground(ORIGIN, None, direct_measures(fixture_layers()), ((), ()), precision="POINT")
     golden = golden_json(GOLDEN_GROUND)["places"][0]["ground"]
     assert found.model_dump(mode="json", by_alias=True)["ground"] == golden
-    assert (found.district, found.radius_km, len(found.layers)) == (None, 50, 4)
+    assert (found.district, found.precision, found.radius_km, len(found.layers)) == (None, "POINT", 50, 4)

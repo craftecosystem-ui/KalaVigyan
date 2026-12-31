@@ -14,6 +14,14 @@
     {
       "slug": "Agra-Marble-Inlay",
       "name": "Agra Marble Inlay"
+    },
+    {
+      "slug": "Agates-Of-Cambay",
+      "name": "Agates of Cambay"
+    },
+    {
+      "slug": "Varanasi-Soft-Stone-Jali-Work",
+      "name": "Varanasi Soft Stone Jali Work"
     }
   ],
   "facts": {
@@ -29118,6 +29126,666 @@
           "locator": "Application 661, raw materials, p. 10"
         }
       ]
+    },
+    "02a3d62a-c7a6-4ef1-b338-ac768822dd1a": {
+      "text": "In a description of 1821, the Bhils who mined carnelian near Ratanpur started work about September and left off in April.",
+      "field": "GEOGRAPHY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "e380c3fe-d74a-539e-9899-b9c3ad6a5039",
+          "quote": "The carnelians come chiefly from mines in the vicinity of Ratanpur",
+          "locator": "Cambay Town, lines 15515-15516"
+        },
+        {
+          "sourceId": "e380c3fe-d74a-539e-9899-b9c3ad6a5039",
+          "quote": "who are the miners, commence their operations about September and leave off in April, when they commence burning the carnelians.",
+          "locator": "Cambay Town, lines 15519-15521"
+        },
+        {
+          "sourceId": "e380c3fe-d74a-539e-9899-b9c3ad6a5039",
+          "quote": "The Bhils, who are the miners",
+          "locator": "Cambay Town, line 15519"
+        },
+        {
+          "sourceId": "e380c3fe-d74a-539e-9899-b9c3ad6a5039",
+          "quote": "The preparation of the stones was thus described in 1821 by",
+          "locator": "Cambay Town, line 15517"
+        }
+      ]
+    },
+    "052c0613-981c-57e7-9e7f-a136907a0e41": {
+      "text": "Crosthwaite wrote that, except for Agra and Muttra, more good stone carving was to be seen at Benares than in any other district of the provinces.",
+      "field": "HISTORY",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "28138a24-6fc9-5345-adb1-87fa19b37e34",
+          "quote": "Benares. - With the exception of Agra and Muttra; there is more good stonecarving to be seen at Benares than in any other district of these Provinces.",
+          "locator": "Benares Division, p. 16"
+        }
+      ]
+    },
+    "05a3cf30-b02a-509e-aa23-60fa6fef1c63": {
+      "text": "Agate beads are the chief products of the craft, with a good market in the countries of the Middle East and on the African coast.",
+      "field": "ECONOMICS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "Agate beads are the chief products, which command a good market in the countries of Middle East and African coast.",
+          "locator": "lines 5828-5829"
+        },
+        {
+          "sourceId": "5e9c4168-043b-5636-88c3-dfc91abad798",
+          "quote": "From Gujarat, these stones travel to popular markets across the Middle East and Africa - they are used in everything from making rosaries to jewellery and home decorations.",
+          "locator": "line 23"
+        }
+      ]
+    },
+    "0a073bb3-5a49-54e9-8751-bbfdd0563d21": {
+      "text": "The GI application says Varanasi, Chandauli, Mirzapur and Sonbhadra districts of Uttar Pradesh have been famous for their exclusive soft stone jali work for generations.",
+      "field": "OVERVIEW",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Varanasi, Chandauli, Mirzapur, and Sonebha dra of Uttar Pradesh are famous for its exclusive Soft Stone Jali Work since generations.",
+          "locator": "Application 556, description of the goods, p. 84"
+        }
+      ]
+    },
+    "0bddade0-f33c-53e7-b4ed-8d41c68855f7": {
+      "text": "At the mine mouth the stones are chipped and classified into three grades: good tukdi, medium gar and low khadya.",
+      "field": "PROCESS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "At the mine mouth, the stones are chipped and classified into three grades, good \"tukdi\", medium \" gar\" and low \"khadya\".",
+          "locator": "lines 5902-5903"
+        }
+      ]
+    },
+    "0d6af966-f02e-50f5-82d0-841778623c13": {
+      "text": "The agates are associated with the Deccan Trap, Mesozoic lava flows of central and western India, and have eroded out of the basalt into the river system.",
+      "field": "GEOLOGY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "The agates are associated with the Deccan Trap of central and western India, a series of Mesozoic lava flows which cover an immense area of the subcontinent.",
+          "locator": "line 8"
+        },
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "Over the millennia the high silica content stones have been eroded from the interstices of the basalt trap rock, from where they have entered the riverine system.",
+          "locator": "line 8"
+        }
+      ]
+    },
+    "0db9f6ca-f4c7-409b-a752-36cb4fa80867": {
+      "text": "At Chanhu-daro, disc-shaped carnelian beads were bored with a chert drill, and their holes are splintered rather than cut.",
+      "field": "CHEMISTRY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "7d7518e1-d432-519b-8214-2b5c11b80cec",
+          "quote": "Each of these beads has been bored with a chert drill of the type that appears in Pl. XCIII, 6-8. All the holes are splintered rather than cut",
+          "locator": "lines 8922-8923"
+        },
+        {
+          "sourceId": "7d7518e1-d432-519b-8214-2b5c11b80cec",
+          "quote": "The majority of the beads found at Chanhu-daro were unfinished",
+          "locator": "line 8916"
+        },
+        {
+          "sourceId": "7d7518e1-d432-519b-8214-2b5c11b80cec",
+          "quote": "are disc-shaped carnelian beads that are made as shown in No. 2",
+          "locator": "lines 8920-8921"
+        }
+      ]
+    },
+    "1a71a7f2-20b8-5d9b-bd10-eb61b65e56e1": {
+      "text": "The first stage of production is mining and selecting the agate nodules that will later be processed into specific types of beads.",
+      "field": "PROCESS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "d9132439-cbd2-5038-9f03-930fc85bc27f",
+          "quote": "The first stage of production is the mining and selection of agate nodules that will eventually be processed into specific types of beads.",
+          "locator": "lines 410-411"
+        }
+      ]
+    },
+    "25df513a-8299-5920-b590-f0190539dc01": {
+      "text": "NABARD places the craft all over Varanasi, in areas such as Ramnagar, Misir Pokhara, Luxa, Sarai Nandan, Lahartara and Bhithari.",
+      "field": "GEOGRAPHY",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "All over Varanasi (U.P.) in the area of Ramnagar, Misir Pokhara, Luxa, Sarai Nandan, Lahartara, Bhithari, etc.",
+          "locator": "row 10, location"
+        }
+      ]
+    },
+    "29c620b5-d210-4ea3-b9bc-850ea8cff5db": {
+      "text": "Cambay's agate guilds used to hold a community dinner once or twice a year in the mangroves of Vadva, a village two miles from the town.",
+      "field": "OVERVIEW",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "57874114-b986-541d-930a-ee05de14647f",
+          "quote": "Muslims and Patels formed majority communities in guilds.",
+          "locator": "paragraph 7.1, lines 3006-3007"
+        },
+        {
+          "sourceId": "57874114-b986-541d-930a-ee05de14647f",
+          "quote": "Their social contacts were kept alive, by arranging a community dinner once or twice a year in the mangroves of the neighbouring village of Vadva, two miles away from Cambay.",
+          "locator": "paragraph 7.1"
+        }
+      ]
+    },
+    "2da7f93a-a86f-413b-8682-46ca23746f4f": {
+      "text": "In Khambhat's large-scale workshops the heating that changes the colour of the stone is carefully monitored by a highly skilled kiln supervisor.",
+      "field": "OVERVIEW",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "a4320069-7d96-5971-a6ea-5cf762614a0b",
+          "quote": "The secondary heating is usually done to change the color of the stone, and in large-scale workshops the heating is carefully monitored by a highly skilled kiln supervisor.",
+          "locator": "lines 316-318"
+        }
+      ]
+    },
+    "31e4033d-5918-5794-96d2-d1adf9fda5fe": {
+      "text": "Akik, the local term for agate, covers varieties of carnelian and forms of chalcedonic silica found in mines, in riverbeds or on hill slopes.",
+      "field": "MATERIALS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "Akik or agate is the general term applied to different varieties or Carnelians, and includes various forms of Chalcedonic silica found either underground in mines, in beds of rivers or on hill slopes.",
+          "locator": "lines 5797-5799"
+        }
+      ]
+    },
+    "32ffbe2e-1406-4bd0-bc3e-92a4584ca0bc": {
+      "text": "The Bombay Gazetteer, printed in 1880, says carnelian mining stands still in the rains from June to October, which break in the last year's pits, and new pits are dug next season.",
+      "field": "GEOGRAPHY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "7f1afe29-5857-54e6-8940-1ac799d58735",
+          "quote": "From the Rajpipla village of Ratanpur or the gem village, considerable quantities of carnelians are sent to Cambay.",
+          "locator": "p. 56, lines 4591-4592"
+        },
+        {
+          "sourceId": "7f1afe29-5857-54e6-8940-1ac799d58735",
+          "quote": "GAZETTEER ii BOMBAY PEESIDENCY. VOLUME VI. lEWA KANTHA, NARUKOT, CAMBAY, AND SURAT STATES. Under Government Orders. iSomfiag: FEINTED AT THE GOVERNMENT CENTEAL,PRBSS. 1880.",
+          "locator": "title page, lines 15-24"
+        },
+        {
+          "sourceId": "7f1afe29-5857-54e6-8940-1ac799d58735",
+          "quote": "During the rains (June - October) work is at a standstill, and the last year's pits are broken in by the rain, and new pits dug at the opening of the next season. Of the value of the outturn of the carnelian mines nothing certain is known.",
+          "locator": "p. 57, lines 4609-4613"
+        }
+      ]
+    },
+    "3458b731-e744-5e28-b09c-f90119851b0d": {
+      "text": "The GI application calls soft stone one of the kinds of limestone found in the country, marble being the hardest form, and NABARD calls it one of the country's softest limestones.",
+      "field": "GEOLOGY",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "While Marble is the hardest form of limestone, Soap Stone is the softest and is easy to work on.",
+          "locator": "Application 556, method of production, p. 86"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Soft Stone is the most appealing of the ki nds of lime stones found in the country.",
+          "locator": "Application 556, method of production, p. 86"
+        },
+        {
+          "sourceId": "e4370cbc-8713-5ba3-98ec-24af4e5774b3",
+          "quote": "The soft stone used in this craft is one of the softest limestones found in the country.",
+          "locator": "the artform"
+        }
+      ]
+    },
+    "4c6581bb-f723-4bb7-a8ff-ddaeceedc18b": {
+      "text": "For flint, which contains chalcedony, the highest useful heating temperature is limited by the start of internal fracturing, which makes the stone chip less well.",
+      "field": "CHEMISTRY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "9575660c-f37d-503b-bc35-67b97c4432da",
+          "quote": "the maximal temperature is limited by the beginning of internal fracturing that reduces knapping quality.",
+          "locator": "lines 561-562"
+        },
+        {
+          "sourceId": "9575660c-f37d-503b-bc35-67b97c4432da",
+          "quote": "Crystallographic and structural transformations of sedimentary chalcedony in flint upon heat treatment",
+          "locator": "lines 20-21"
+        }
+      ]
+    },
+    "594878fa-5de4-5588-b930-8ce67c8877cb": {
+      "text": "Bead-making in the Cambay region seems to have started as early as the third millennium BC with the founding of the Harappan settlement at Lothal.",
+      "field": "HISTORY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "37713cf6-d12a-56c6-a477-c0a410be6f67",
+          "quote": "As per archaeological evidence, the origin of the craft can be traced to nearby Lothal, a Harappan outpost that flourished about 4,000 years ago.",
+          "locator": "line 6"
+        },
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "The craft seems to have started here as early as the third millennium B.C. with the founding of the Harappan settlement at Lothal (Rao 1973, 1979).",
+          "locator": "line 2"
+        }
+      ]
+    },
+    "5d2e5aed-c38e-4a5a-afe7-b8076e7c57f1": {
+      "text": "In the Gulf of Khambhat, whose region has an agate industry, mudflats reach up to 3262 sq. km and the mangroves are sparse and stunted.",
+      "field": "GEOGRAPHY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "45c2c9b9-7f46-55ff-8023-b1d61058be7e",
+          "quote": "The high tidal range in the gulf of Khambhat has",
+          "locator": "p. 217, line 101"
+        },
+        {
+          "sourceId": "45c2c9b9-7f46-55ff-8023-b1d61058be7e",
+          "quote": "given this area a vast region of mudflats, up to 3262 sq. km. The mangroves here are seen to be sparse and stunted.",
+          "locator": "p. 218, lines 105-106"
+        },
+        {
+          "sourceId": "45c2c9b9-7f46-55ff-8023-b1d61058be7e",
+          "quote": "occupational structures of Agate workers in Agate industry in Khambhat region",
+          "locator": "p. 218, lines 125-126"
+        }
+      ]
+    },
+    "61fa0bff-a265-555e-bba5-8c8222d1e67a": {
+      "text": "Varanasi's district page says jali, or fretwork, is carved intricately on soft stone and its making requires supreme mastery of masonry and design.",
+      "field": "OVERVIEW",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "0249d528-2942-5b6f-90b6-e1170efe3728",
+          "quote": "Jali or fretwork is intricately carved on soft stone and its process requires supreme mastery of masonry and design making.",
+          "locator": "description"
+        }
+      ]
+    },
+    "645f44c8-4b23-558f-82d9-05add262ca03": {
+      "text": "Lothal, dated to about 2400-1700 BC, had a large-scale bead industry turning chalcedony, other agates, jasper and rock crystal into beads shipped as far as Mesopotamia.",
+      "field": "HISTORY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "turning them into beads that were used by the Harappans themselves and shipped to places as distant as Mesopotamia.",
+          "locator": "line 2"
+        },
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "This ancient town, which dates to ca. 2400-1700 B.C., had a large scale bead manufacturing operation taking a variety of raw materials -chalcedony and other agates, jasper, rock crystal and the like-and turning them into beads",
+          "locator": "line 2"
+        }
+      ]
+    },
+    "64d1a449-a0ac-5529-b56e-4fc3b91976f9": {
+      "text": "Heating causes a physical change in the stone that makes the next step, chipping, easier, and slow heating drives off intercrystalline water so nodules flake more easily.",
+      "field": "PHYSICS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "This causes a physical change in the stone which makes the next step, chipping, an easier one.",
+          "locator": "line 14"
+        },
+        {
+          "sourceId": "3033aabc-7869-57a7-ac21-569d92e407fb",
+          "quote": "The nodules are then slowly heated to around 340 0 C to drive off the intercrystalline water, making them easier to flake.",
+          "locator": "lines 159-164"
+        }
+      ]
+    },
+    "65ed3d98-c506-4e10-8ae7-1af4b063a0ab": {
+      "text": "One agate bead worked at Cambay is shaped like the giloda, Coccinia indica.",
+      "field": "MATERIALS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "57874114-b986-541d-930a-ee05de14647f",
+          "quote": "Bead shaped like a giloda. i.e., (Coccima indica)",
+          "locator": "glossary, line 7383"
+        }
+      ]
+    },
+    "6bc8c3cc-fddc-51bc-ae6a-11ce82da71b1": {
+      "text": "The GI application gives soapstone as the base material of Varanasi stone craft, with marble and gorara used occasionally.",
+      "field": "MATERIALS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "The base material of stone craft in Varana si is soapstone and occasionallymarble and gorara.",
+          "locator": "Application 556, method of production, raw materials, p. 87"
+        }
+      ]
+    },
+    "6bf33875-a714-555d-b584-f8a6f87a9295": {
+      "text": "NABARD's listing says Varanasi soft stone artisans are famous for making the very popular 'Elephant within the Elephant' art pieces.",
+      "field": "DESIGN",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "f232c687-3d7b-56e1-9f57-9b083cec1411",
+          "quote": "The most popular item is the undercut elephant.",
+          "locator": "paragraph 3"
+        },
+        {
+          "sourceId": "bff6afaf-a1bd-557f-8082-11d3936ff110",
+          "quote": "For example, inside an elephant made of the same stone, another elephant, another elephant or any other animal, bird or figure is engraved inside it.",
+          "locator": "paragraph 2"
+        },
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "The Varanasi artisans of Soft stone craft are famous for making the beautiful Jali with undercut technique and making the very popular 'Elephant within the Elephant' art pieces by their unique human skill",
+          "locator": "row 10, description"
+        }
+      ]
+    },
+    "704e8010-6fb0-4b59-8e4d-a0a7ac8b4a29": {
+      "text": "The Mai Misra, a Sidi musical instrument, is made from dried coconut shells filled with small agate beads.",
+      "field": "MATERIALS",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "950cea41-5dd3-5f56-af97-5299c949b412",
+          "quote": "The Mai Misra musical instrument is made from dried coconut shells filled with small agate beads, and a wooden stick is inserted to hold the instrument",
+          "locator": "p. 269, line 570"
+        },
+        {
+          "sourceId": "950cea41-5dd3-5f56-af97-5299c949b412",
+          "quote": "through the Sidi musical instrument, Mai Misra, which is a coconut rattle",
+          "locator": "p. 269, line 568"
+        }
+      ]
+    },
+    "7078e844-9c08-5b3d-ae4b-e2e5c52effef": {
+      "text": "Agates are semi-precious stones that show a wide spectrum of colours and fancy images, and agate is a microcrystalline quartz in the general category of chalcedony.",
+      "field": "OVERVIEW",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "Agates are semi precious stones which display a wide spectrum of colours and fancy images. One of the most interesting gems of collectors delight, agate is a type of microcrystalline quartz falling under the general category chalcedony.",
+          "locator": "lines 5727-5729"
+        }
+      ]
+    },
+    "8059c7a8-6d22-5699-a5a0-1be49fbe5b6d": {
+      "text": "An artisan working in a Varanasi stone factory told ANI in March 2022 that workshops need a proper exhaust system so that workers can avoid dust.",
+      "field": "HEALTH",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "By ANI | Updated: March 5, 2022 23:30",
+          "locator": "byline"
+        },
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "The stone carvings are found in Ranipur, Madhavpur, Sudamapur, Ramnagar, Sankuldhara, Pokhara areas of Varanasi.",
+          "locator": "paragraph 3"
+        },
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "Harilal, an artisan who works in the Sudamapur stone factory, said",
+          "locator": "paragraph 7"
+        },
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "We want a proper exhaust system in the workshop so that we can avoid dust.",
+          "locator": "paragraph 7"
+        }
+      ]
+    },
+    "864b39c4-f397-5e85-9628-7170be95ebea": {
+      "text": "The geographical area of production of Agates of Cambay is Cambay, which lies in Anand district of Gujarat.",
+      "field": "OVERVIEW",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "(H) Geographical area of production and maps as shown in the page no 253 &254. Cambay is in Anand district of Gujarat.",
+          "locator": "lines 5832-5833"
+        }
+      ]
+    },
+    "95318d31-33c1-4e75-a1e3-65535d3c87c2": {
+      "text": "The agate dust caught in the bag filter of a dust-control device at Khambhat is used for polishing.",
+      "field": "GEOGRAPHY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "21be9041-eb52-5612-b573-be81a0870260",
+          "quote": "The dust collected in the bag filter is used for polishing.",
+          "locator": "line 74"
+        }
+      ]
+    },
+    "986da6bd-8314-5bfd-8678-e2e1dbec5bcb": {
+      "text": "To protect their fingers from injury, the chipping workers wrap them in cotton bandages called anguthia.",
+      "field": "HEALTH",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "To protect the fingers from injury the workers wrap them in cotton bandages called \"anguthia\".",
+          "locator": "lines 5957-5958"
+        }
+      ]
+    },
+    "a28db6f4-0115-5913-9959-4033729fe761": {
+      "text": "Each agate article is shaped according to the size, colour and natural formation of its raw stone, so no two articles have exactly the same colour and design.",
+      "field": "DESIGN",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "The articles to be produced from agate are determined by and shaped according to the size, color, and natural formation of raw stones. The color and design found in one article wouldn't exactly be the same as that in any other article and in that lays its uniqueness.",
+          "locator": "lines 6037-6040"
+        }
+      ]
+    },
+    "addcc357-872e-514a-a619-68920744f941": {
+      "text": "Craftsmen sprinkle water on the stone while they work because friction from constant chiselling makes the tools heat up.",
+      "field": "PHYSICS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "material results in the tools heating up.",
+          "locator": "Application 556, process, p. 88"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Water is sprinkled repeatedly to avoid heat generation.",
+          "locator": "Application 556, process, p. 87"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "The craftsmen, sprinkle water on the stone during the course of their work because of the friction generated due to the constant chiseling away of the unwanted",
+          "locator": "Application 556, process, pp. 87-88"
+        }
+      ]
+    },
+    "ae054d45-2fe5-509d-8069-5aeba5c21016": {
+      "text": "Banaras Handicraft Development Society applied on 25 July 2016 to register Varanasi Soft Stone Jali Work as a geographical indication, application 556.",
+      "field": "ECONOMICS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "cca85b77-1fb3-5ba3-86d2-78d52c62dfd9",
+          "quote": "Application Number | 556 | | Geographical Indications | Varanasi Soft Stone Jali Work | | Status | Registered | | Applicant Name | Banaras Handicraft Development Society |",
+          "locator": "lines 2-5"
+        },
+        {
+          "sourceId": "cca85b77-1fb3-5ba3-86d2-78d52c62dfd9",
+          "quote": "Date of Filing | 25-07-2016 |",
+          "locator": "line 7"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "G.I. APPLICATION NUMBER - 556 Application Date: 25-07-2016 Application is made by Banaras Handicraft Development Society",
+          "locator": "Application 556, p. 83"
+        }
+      ]
+    },
+    "b25f4758-352a-5047-91cc-e86ca8599cf6": {
+      "text": "The GI application says soapstone is the softest form of limestone and easy to work on, so any kind of carving can be done by hand on soft stone.",
+      "field": "MATERIALS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "For this specific property of it, any kind of carving can be done by hand on soft stone.",
+          "locator": "Application 556, method of production, p. 86"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "While Marble is the hardest form of limestone, Soap Stone is the softest and is easy to work on.",
+          "locator": "Application 556, method of production, p. 86"
+        }
+      ]
+    },
+    "cfe45b81-2f40-57af-837b-dda93d4ef24e": {
+      "text": "The geographical area registered for Agates of Cambay is Gujarat, and the goods are semi-precious stones in class 14, registered as handicraft.",
+      "field": "GEOGRAPHY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "Geographical Indication : Agates of Cambay Class : 14 Goods : Semi precious stones",
+          "locator": "lines 5692-5694"
+        },
+        {
+          "sourceId": "0fd382b7-e5cc-5614-b470-03e450dd5bc0",
+          "quote": "| Class | 14 | | Goods | Handicraft | | Geographical Area | Gujarat |",
+          "locator": "lines 42-44"
+        }
+      ]
+    },
+    "d2159fa2-1324-5c87-b2a3-1dd77e6b44a4": {
+      "text": "Possehl describes Cambay, an English corruption of Khambhat, as a coastal Gujarat city and a centre for lapidary craftsmanship whose largest lapidary undertaking is bead-making.",
+      "field": "OVERVIEW",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "Cambay is a small city, population about 50,000, on the coast of Gujarat state in western India. This name is an English corruption of Khambhat. It is a center for lapidary craftsmanship, its products reaching a market on four continents.",
+          "locator": "line 1"
+        },
+        {
+          "sourceId": "08910c09-47a1-599f-849c-8eb38e4c786d",
+          "quote": "The largest of these lapidary undertakings is bead-making, the focus of this paper.",
+          "locator": "line 1"
+        }
+      ]
+    },
+    "dda1f58c-e9d7-537a-ab8b-95e512ad14eb": {
+      "text": "The GI application was facilitated by the Banaras Handicraft Development Industrial Cooperative Society Limited and the Human Welfare Association.",
+      "field": "ECONOMICS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Facilitated by: Banaras Handicraft Development Industrial Cooperative Society Limited, Khojawa, Varanasi Uttar Pradesh and Human Welfare Association",
+          "locator": "Application 556, p. 83"
+        },
+        {
+          "sourceId": "0249d528-2942-5b6f-90b6-e1170efe3728",
+          "quote": "Facilitated by : Banaras Handicraft Development Industrial Cooperative Society Limited and Human Welfare Association",
+          "locator": "GI record"
+        }
+      ]
+    },
+    "e9367473-2412-5b9e-abec-f23e3f0ee92f": {
+      "text": "Soft stones or soapstone are excavated from open mines, and large boulders are carried to workshops where craftsmen give them the desired shapes and sizes.",
+      "field": "PROCESS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Soft Stones/Soap Stone are excavated from open mines. Large sized boulders are carried to the workshops where they are given desire d shapes and sizes by skilled and seasoned craftsmen.",
+          "locator": "Application 556, method of production, p. 86"
+        }
+      ]
+    },
+    "f7d2aa18-784e-536b-95af-4d0cc708083f": {
+      "text": "The GI specification gives agate's chemical composition as SiO2, with silica always predominant, usually alongside alumina and oxide of iron.",
+      "field": "CHEMISTRY",
+      "page": "Agates-Of-Cambay",
+      "citations": [
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "(b) Agate Chemical composition: SiO2",
+          "locator": "line 5781"
+        },
+        {
+          "sourceId": "109f125a-9e64-5e51-a644-d0070d289d58",
+          "quote": "The composition of agate varies greatly, but silica is always predominant, usually with alumina and oxide of iron.",
+          "locator": "lines 5744-5746"
+        }
+      ]
+    },
+    "0e25b427-068f-5d1f-ac9b-0e15c560b336": {
+      "text": "Varanasi soft stone jali pieces are made with an undercut technique from a single piece of stone, without any joints.",
+      "field": "OVERVIEW",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "The Varanasi artisans of Soft stone craft are famous for making the beautiful Jali with undercut technique",
+          "locator": "row 10, Varanasi Soft Stone Jali Work"
+        },
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "The uniqueness is that it is created out of a single piece of stone, without any joints.",
+          "locator": "row 10, Varanasi Soft Stone Jali Work"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "These st one are made without any joints.",
+          "locator": "Application 556, proof of origin, p. 85"
+        },
+        {
+          "sourceId": "bff6afaf-a1bd-557f-8082-11d3936ff110",
+          "quote": "Its specialty is that unique artefacts are made from under cutwork in a single piece of stone without any joints",
+          "locator": "paragraph 2"
+        }
+      ]
+    },
+    "da843bc9-2865-5d54-9464-f551519a1d49": {
+      "text": "Varanasi artisans make jali in up to 3 cuts, an elephant within an elephant within an elephant being a piece of 3-cut jali work.",
+      "field": "PROCESS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "In Varanasi, the artisans are making up to 3 cuts; means 3 different steps of Jali making like - Elephant - within elephant - within elephant is a example of 3 cut Jali work of a elephant piece as a craft.",
+          "locator": "Application 556, process, p. 87"
+        }
+      ]
     }
   },
   "sources": {
@@ -33479,6 +34147,218 @@
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Agra-Marble-Inlay"
+    },
+    "e380c3fe-d74a-539e-9899-b9c3ad6a5039": {
+      "title": "Imperial gazetteer of India ..",
+      "authors": [
+        "Great Britain. India Office",
+        "William Wilson Hunter",
+        "James Sutherland Cotton",
+        "Richard Burn",
+        "William Stevenson Meyer"
+      ],
+      "publisher": "Oxford : Clarendon Press",
+      "year": 1907,
+      "url": "https://archive.org/stream/imperialgazettee09grea/imperialgazettee09grea_djvu.txt",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "28138a24-6fc9-5345-adb1-87fa19b37e34": {
+      "title": "Monograph on Stone Carving in the United Provinces",
+      "authors": [
+        "H. S. Crosthwaite"
+      ],
+      "publisher": null,
+      "year": 1906,
+      "url": "https://archive.org/download/StoneCarvingUP/StoneCarvingUP_djvu.txt",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "5e9c4168-043b-5636-88c3-dfc91abad798": {
+      "title": "Agates of Cambay (One District One Product, Gujarat)",
+      "authors": [],
+      "publisher": "Invest India",
+      "year": null,
+      "url": "https://www.investindia.gov.in/odop/gujarat/cambay",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Agates-Of-Cambay"
+    },
+    "7d7518e1-d432-519b-8214-2b5c11b80cec": {
+      "title": "Chanhu-Daro excavations, 1935-36",
+      "authors": [
+        "Ernest .J.H. Mackay"
+      ],
+      "publisher": "Bharatiya Publishing House, Varanasi",
+      "year": 1976,
+      "url": "https://archive.org/stream/dli.ministry.25495/ignca-522-rb_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "d9132439-cbd2-5038-9f03-930fc85bc27f": {
+      "title": "Sidis and the Agate Bead Industry of Western India (in Sidis and Scholars)",
+      "authors": [
+        "J. Mark Kenoyer",
+        "Kuldeep K. Bhan"
+      ],
+      "publisher": "Harappa.com",
+      "year": null,
+      "url": "https://www.harappa.com/sites/default/files/pdf/Kenoyer2004_Sidis%20in%20the%20Agate%20Bead%20Industry%20of%20Western%20Indi.pdf",
+      "kind": "BOOK_CHAPTER",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "57874114-b986-541d-930a-ee05de14647f": {
+      "title": "Census of India 1961, Volume V, Part VII-A (1): Selected Crafts of Gujarat, Agate Industry of Cambay",
+      "authors": [
+        "R. K. Trivedi"
+      ],
+      "publisher": "Manager of Publications, Delhi (Census of India)",
+      "year": 1964,
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31713/download/34894/44955_1961_SEL.pdf",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "a4320069-7d96-5971-a6ea-5cf762614a0b": {
+      "title": "Contemporary Stone Beadmaking in Khambhat, India: Patterns of Craft Specialization and Organization of Production as Reflected in the Archaeological Record",
+      "authors": [
+        "Jonathan Mark Kenoyer",
+        "Massimo Vidale",
+        "Kuldeep Kumar Bhan"
+      ],
+      "publisher": "World Archaeology (Taylor & Francis)",
+      "year": 1991,
+      "url": "https://www.harappa.com/sites/default/files/pdf/Kenoyer%20Vidale%20Bhan%201991%20Craftspecialization%20Khambhat.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "7f1afe29-5857-54e6-8940-1ac799d58735": {
+      "title": "Gazetteer of the Bombay Presidency",
+      "authors": [
+        "James MacNabb Campbell"
+      ],
+      "publisher": "Bombay : Gov. Central Press",
+      "year": 1883,
+      "url": "https://archive.org/stream/cu31924070623545/cu31924070623545_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "e4370cbc-8713-5ba3-98ec-24af4e5774b3": {
+      "title": "Varanasi Soft Stone Jali Work (NABARD GI products)",
+      "authors": [],
+      "publisher": "National Bank for Agriculture and Rural Development (NABARD)",
+      "year": null,
+      "url": "https://www.nabard.org/GI/GIProductDetails.aspx?Id=74",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "9575660c-f37d-503b-bc35-67b97c4432da": {
+      "title": "Crystallographic and structural transformations of sedimentary chalcedony in flint upon heat treatment",
+      "authors": [
+        "Patrick Schmidt, Sylvie Masse, Guillaume Laurent, Aneta Slodczyk, Éric Le Bourhis, Christian Perrenoud, Jacques Livage, François Fröhlich"
+      ],
+      "publisher": null,
+      "year": 2026,
+      "url": "https://hal.science/hal-01461428v1/file/2012_Schmidt%20et%20al_Crystallographic%20and%20structural%20transformations%20of%20sedimentary%20chalcedony%20in.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "37713cf6-d12a-56c6-a477-c0a410be6f67": {
+      "title": "Beads of brilliance",
+      "authors": [],
+      "publisher": "Millennium Post",
+      "year": null,
+      "url": "https://www.millenniumpost.in/sundaypost/insight/beads-of-brilliance-512889",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Agates-Of-Cambay"
+    },
+    "45c2c9b9-7f46-55ff-8023-b1d61058be7e": {
+      "title": "ECONOMIC DISPARITIES AMONG THE WORKERS OF AGATE INDUSTRY –A CASE STUDY OF KHAMBHAT IN GUJARAT",
+      "authors": [
+        "Mahesh Patel",
+        "J.G Rangiya"
+      ],
+      "publisher": "Gujarat University",
+      "year": 2018,
+      "url": "https://doi.org/10.37867/te100125",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "0249d528-2942-5b6f-90b6-e1170efe3728": {
+      "title": "Varanasi Soft Stone Jali Work (district produce, Varanasi district website)",
+      "authors": [],
+      "publisher": null,
+      "year": null,
+      "url": "https://varanasi.nic.in/district-produce/varanasi-soft-stone-jali-work/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "3033aabc-7869-57a7-ac21-569d92e407fb": {
+      "title": "Stone Beads and Pendant Making Techniques",
+      "authors": [
+        "Jonathan M. Kenoyer"
+      ],
+      "publisher": "Harappa.com",
+      "year": null,
+      "url": "https://www.harappa.com/sites/default/files/pdf/Kenoyer2003_Stone%20Beads%20and%20Pendant%20Making%20Techniques.pdf",
+      "kind": "BOOK_CHAPTER",
+      "reliability": "B",
+      "page": "Agates-Of-Cambay"
+    },
+    "950cea41-5dd3-5f56-af97-5299c949b412": {
+      "title": "Transits of objects and people: traces of histories that connect the Africana Atlantic and Indian Ocean worlds",
+      "authors": [
+        "Neelima Jeychandran"
+      ],
+      "publisher": "Cambridge Core",
+      "year": 2025,
+      "url": "https://www.cambridge.org/core/journals/africa/article/transits-of-objects-and-people-traces-of-histories-that-connect-the-africana-atlantic-and-indian-ocean-worlds/ED5981A2BF2D235399AF36112095D78A",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
+    },
+    "4d50f773-da72-5027-8877-7558d631f9e1": {
+      "title": "UP polls: Varanasi Sculptors urge Modi government to help revive their business",
+      "authors": [
+        "ANI"
+      ],
+      "publisher": "Lokmat Times",
+      "year": 2022,
+      "url": "https://www.lokmattimes.com/national/up-polls-varanasi-sculptors-urge-modi-government-to-help-revive-their-business/",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "cca85b77-1fb3-5ba3-86d2-78d52c62dfd9": {
+      "title": "GI Registry public record of Application 556 (Varanasi Soft Stone Jali Work)",
+      "authors": [],
+      "publisher": "Geographical Indications Registry, IP India",
+      "year": null,
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/556",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "0fd382b7-e5cc-5614-b470-03e450dd5bc0": {
+      "title": "GI Registry public record of Application 101 (Agates of Cambay)",
+      "authors": [],
+      "publisher": "Geographical Indications Registry, IP India",
+      "year": null,
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/101",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Agates-Of-Cambay"
     }
   }
 }

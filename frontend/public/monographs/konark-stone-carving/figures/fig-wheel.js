@@ -30,4 +30,15 @@ BP.figure('fig-wheel', function (fig, kit) {
   });
   show(buttons[0].getAttribute('data-v'), false);
   bar.hidden = false;
+  var pick = fig.querySelector('.wp-pick');
+  var teams = Array.prototype.slice.call(pick.querySelectorAll('button'));
+  teams.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var n = button.getAttribute('data-h');
+      fig.setAttribute('data-h', n);
+      teams.forEach(function (other) { other.setAttribute('aria-pressed', String(other === button)); });
+      kit.say(n === '7' ? 'Seven horses, by the account of twelve pairs of wheels.' : 'Six horses, by UNESCO’s short description.');
+    });
+  });
+  pick.hidden = false;
 });

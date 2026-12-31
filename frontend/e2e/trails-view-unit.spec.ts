@@ -56,6 +56,13 @@ test("every town lies inside the outline of the district it is listed under", ()
   }
 });
 
+test("a craft keeps its stop when its place has a point of its own instead of its district's", () => {
+  const read = reads(trailsFixture());
+  const points = read.points.map((point) => (point.key.startsWith("district-") ? { ...point, key: `point-${point.latitude.toFixed(3)},${point.longitude.toFixed(3)}` } : point));
+  expect(trailView(long, { ...read, points })?.stops.map((stop) => stop.town)).toEqual(trailView(long, read)?.stops.map((stop) => stop.town));
+  expect(trailView(long, { ...read, points: [] })).toBeNull();
+});
+
 test("every trail draws every stop with its sentences, its photograph and its climate", () => {
   const fixture = trailsFixture();
   for (const trail of TRAILS) {

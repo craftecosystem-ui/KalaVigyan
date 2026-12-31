@@ -1,6 +1,8 @@
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 
+import { groundMap } from "./ground_map.mjs";
+
 const [slug, file] = process.argv.slice(2);
 if (!slug || !file) {
   console.error("node tools/page_blocks/build.mjs <page slug> <blocks.json>");
@@ -62,6 +64,10 @@ const KINDS = {
     return figure(block, comparison(block, block.places, rows), prose(block.data));
   },
 
+  groundmap(block) {
+    return groundMap(block, file, figure);
+  },
+
   climate(block) {
     const first = block.first;
     const kinds = { rain: { name: "Rain", unit: "mm", mean: "a year", places: 0, change: 0, tone: "rain" }, warmth: { name: "Warmth", unit: "°C", mean: "through the year", places: 1, change: 2, tone: "heat" } };
@@ -85,7 +91,7 @@ const KINDS = {
       const mean = one.mean ?? values.reduce((sum, value) => sum + value, 0) / values.length;
       const marks = key === "rain" ? values.map((value, at) => `<rect x="${(x(at) - 2).toFixed(1)}" y="${y(value).toFixed(1)}" width="4" height="${(112 - y(value)).toFixed(1)}"/>`).join("") : `<path d="M${values.map((value, at) => `${x(at).toFixed(1)} ${y(value).toFixed(1)}`).join("L")}"/>`;
       const sign = one.change >= 0 ? "+" : "−";
-      const trend = one.trend ? `a trend that stands out from the ups and downs (p ${one.p})` : `no certain trend (p ${one.p})`;
+      const trend = one.trend ? `a trend that stands out from the ups and downs (p ${one.p})` : `no certain trend (p ${one.p})`;
       const words = `${kind.name} averaged ${number(mean, kind.places)} ${kind.unit} ${kind.mean}. Change in ten years: ${sign}${number(Math.abs(one.change), kind.change)} ${kind.unit}, ${trend}.`;
       const ends = `Lowest ${number(low, kind.places)} ${kind.unit} in ${first + values.indexOf(low)}, highest ${number(high, kind.places)} ${kind.unit} in ${first + values.indexOf(high)}.`;
       return `<div class="mk-cl mk-${kind.tone}"><h5>${kind.name}, ${kind.unit}</h5><svg data-fit viewBox="0 0 328 134" role="img" aria-label="${attr(`${place.name}. ${words} ${ends}`)}"><g class="mk-grid">${ticks.map((value) => `<path d="M42 ${y(value).toFixed(1)}H322"/>`).join("")}</g>${ticks.map((value) => `<text class="ax" x="36" y="${(y(value) + 4).toFixed(1)}" text-anchor="end">${number(value, 0)}</text>`).join("")}<g class="mk-marks">${marks}</g><path class="mk-mean" d="M42 ${y(mean).toFixed(1)}H322"/>${years.map((year) => `<text class="ax" x="${x(year - first).toFixed(1)}" y="130" text-anchor="${year === last ? "end" : year === first ? "start" : "middle"}">${year}</text>`).join("")}</svg><p>${words} ${ends}</p></div>`;

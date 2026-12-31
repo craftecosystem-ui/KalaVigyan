@@ -23,7 +23,7 @@ BP.figure('fig-terms', function (fig, kit) {
     return press;
   }
   var bar = fig.querySelector('[role="toolbar"]');
-  var items = Array.prototype.slice.call(fig.querySelectorAll('.tm > div'));
+  var items = Array.prototype.slice.call(fig.querySelectorAll('.tm:not([data-records]) > div'));
   if (!bar || !items.length) return;
   pick(bar, function (choice) {
     var shown = items.filter(function (one) {

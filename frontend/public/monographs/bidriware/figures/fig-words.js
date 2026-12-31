@@ -32,7 +32,45 @@ BP.figure('fig-words', function (fig, kit) {
       one.classList.toggle('dim', !on);
       shown += on ? 1 : 0;
     });
+    var first = cards.filter(function (one) { return !one.classList.contains('dim'); })[0];
+    tell(cards.indexOf(first), true);
     kit.say(choice === 'all' ? 'All eight voices.' : (shown === 1 ? 'One of the eight voices speaks' : shown + ' of the eight voices speak') + ' of this.');
   });
+  var big = document.createElement('div');
+  var turn = document.createElement('div');
+  var at = 0;
+  big.className = 'wo-big';
+  turn.className = 'wo-turn';
+  function open(one) { return !one.classList.contains('dim'); }
+  function tell(index, still) {
+    at = index;
+    big.textContent = '';
+    ['blockquote', '.wo-b'].forEach(function (part) {
+      var copy = cards[at].querySelector(part).cloneNode(true);
+      copy.querySelectorAll('[id]').forEach(function (one) { one.removeAttribute('id'); });
+      big.appendChild(copy);
+    });
+    cards.forEach(function (one, place) { one.classList.toggle('now', place === at); });
+    if (still) return;
+    var said = big.cloneNode(true);
+    said.querySelectorAll('.kcite').forEach(function (one) { one.remove(); });
+    kit.say(said.textContent);
+  }
+  [['Back', -1], ['Next voice', 1]].forEach(function (move) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'kv-btn sm';
+    button.textContent = move[0];
+    button.addEventListener('click', function () {
+      var next = at;
+      do { next = (next + move[1] + cards.length) % cards.length; } while (!open(cards[next]));
+      tell(next);
+    });
+    turn.appendChild(button);
+  });
+  box.insertBefore(turn, box.firstChild);
+  box.insertBefore(big, turn);
+  tell(0, true);
+  fig.classList.add('live');
   box.hidden = false;
 });

@@ -644,7 +644,7 @@ function sourceList(held, numbers, counts, drawnCounts) {
       const link = source.href ? `<a class="kv-src-link" href="${escaped(source.href)}" rel="noopener" target="_blank">Open the source<span class="vh">: ${escaped(shortTitle(source.title))}</span></a>` : "";
       return `<li class="kv-src-li"><button type="button" class="src" data-g="g${n}" aria-pressed="false"><b>${n}</b><span class="src-main"><span class="src-t">${escaped(source.title)}</span><small>${by ? `<span>${escaped(by)}</span>` : ""}${grade}<span>${supports}</span></small>${from}</span></button>${link}</li>`;
     });
-    return rows.length ? `<div class="src-group"><h3>${title}</h3><ul>${rows.join("")}</ul></div>` : "";
+    return rows.length ? `${/^From the (Kutch|Bagh)/.test(title) ? "\n" : ""}<div class="src-group"><h3>${title}</h3><ul>${rows.join("")}</ul></div>` : "";
   }).join("");
 }
 
