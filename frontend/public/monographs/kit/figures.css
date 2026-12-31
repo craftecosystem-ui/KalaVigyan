@@ -1763,3 +1763,85 @@ main#kv-main:has(.fig-stage.bleed) {
   font: 500 var(--text-ui) / 1.4 var(--font-ui);
   color: var(--ink-3);
 }
+
+@media print {
+  body.kv-wide {
+    zoom: 0.8;
+  }
+
+  .kv-wide .kv-fig,
+  .kv-wide .kv-fig.full,
+  .kv-wide .kv-fig .fig-body {
+    break-inside: auto;
+  }
+
+  .kv-wide .kv-fig .fig-notes {
+    display: grid;
+    columns: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4mm 10mm;
+  }
+
+  .kv-wide .kv-fig .fig-notes:not(:has(> :nth-child(2))) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kv-wide .kv-fig .fig-notes:has(> :is(h3, h4, p, ul, ol)) {
+    display: block;
+  }
+
+  .kv-wide .kv-fig .fig-notes > div + div {
+    margin-top: 0;
+  }
+
+  [data-kv-step] {
+    margin-block-start: 3mm;
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-inside: avoid;
+  }
+
+  .kv-wide .fig-notes > *,
+  .kv-wide .fig-drawing > *,
+  .kv-wide .kv-fig li,
+  .kv-wide tr,
+  .kv-wide dl > div {
+    break-inside: avoid;
+  }
+
+  .kv-wide .plate .ph[style*="--kv-shape"] {
+    max-inline-size: calc(135mm * var(--kv-shape));
+  }
+
+  .kv-wide .kv-fig .fig-drawing > svg {
+    max-height: 190mm;
+  }
+
+  .kv-wide .kv-fig .fig-art {
+    width: min(100%, 250mm * var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h)));
+  }
+
+  .kv-wide .kv-fig .fig-body > svg {
+    max-height: 290mm;
+  }
+
+  :has(> svg.geo),
+  :has(> canvas) {
+    break-inside: avoid;
+  }
+
+  .chapter-no,
+  .kicker {
+    break-after: avoid;
+  }
+
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+}

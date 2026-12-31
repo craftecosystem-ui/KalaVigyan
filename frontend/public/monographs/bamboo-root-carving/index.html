@@ -1612,6 +1612,7 @@ details.differs .differs-body { margin-top: 6px; padding-block: 4px 2px; padding
 .fig-body { margin-top: 18px; padding: 16px; background: var(--sunk); border-radius: var(--radius-plate); }
 .fig-body svg { width: 100%; height: auto; }
 .fig-foot { margin-top: 12px; display: grid; gap: 8px; }
+@media (max-width: 767px) { .fig-foot { grid-template-columns: minmax(0, 1fr); } .fig-foot > * { min-width: 0; } }
 .fig-cap { font: italic 400 var(--text-figcaption)/var(--lh-figcaption) var(--font-reading); color: var(--ink-2); }
 .fig-cap .kcite { font-style: normal; }
 .fig-status { min-height: 1.4em; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
@@ -3123,8 +3124,6 @@ body.kv-has-player #toasts { bottom: 112px; }
 #history .fig-key button { min-height: 44px; padding-block: 6px; }
 #fig-hist-record .hr-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-bottom: var(--space-5); }
 #fig-hist-record .hr-cols > * { min-width: 0; }
-@media (max-width: 719px) { #fig-hist-record .fig-foot { grid-template-columns: minmax(0, 1fr); } }
-#fig-hist-record .fig-foot > * { min-width: 0; }
 #fig-hist-record .fig-body svg { max-width: 470px; }
 #fig-hist-record .hr-axis, #fig-hist-record .hr-tick { stroke: var(--chart-axis-line); stroke-width: 1; }
 #fig-hist-record .hr-brk { fill: none; stroke: var(--chart-axis-line); stroke-width: 1.2; }

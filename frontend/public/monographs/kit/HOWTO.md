@@ -104,7 +104,8 @@ the right.
 - These people hold nothing. For a hand on a tool, draw the scene: `tools/people/` has the parts in Python (it needs
   `shapely`). `pose.py` has the postures, `arm2(pen, shoulder, wrist, kind='fist'|'grip_in'|'open')`, `rod`, `hammer`,
   vest, veil, glasses; `finish.py` writes the colours into each shape, with the page's own names if you give them
-  (`{'kn': '--pr-shirt|#E3E0D6'}`); `look.py` makes a picture. `bidri.py`, `blue.py`, `nizamabad.py`,
+  (`{'kn': '--pr-shirt|#E3E0D6'}`); `python tools/people/look.py a.svg out.png 1200`
+  makes a picture (needs node and sharp; `RAS` names the script); `python tools/people/kit.py` writes `people.svg`. `bidri.py`, `blue.py`, `nizamabad.py`,
   `agates.py` and `sanganeri.py` are worked examples, their results are in `tools/people/out/`.
 - Near the reader is the right hand of a person who looks right. Draw order: far arm, tool, upper body, head, near leg,
   near arm. The rod goes in before the hand that closes round it.
