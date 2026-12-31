@@ -2787,46 +2787,6 @@
   },
   {
     "page": "bidriware",
-    "redrawn": "fig-surface",
-    "reason": "the three small drawings became one large surface that the reader dips; words, facts and numbers are the same"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-flask",
-    "reason": "the eight small drawings stay as buttons under one large cut-open mould"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-vanish",
-    "reason": "the same tile, with the groove from the side joined to its slider"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-bath",
-    "reason": "layout and script changed, not the drawing: the strips hang above the bath and are the buttons themselves; every word and choice is kept"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-what-if",
-    "reason": "it begins with the answers covered, and the workshop’s own tile stands beside the dipped one"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-words",
-    "reason": "layout and script changed, not the drawing: one sentence at a time stands large beside the photograph; all eight stay in the list below"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-eighty",
-    "reason": "layout and script changed, and the same teeth are larger and white, with a red line at the gum for those counted; every number is the same"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-dendrite",
-    "reason": "the branches are drawn like those of the bath figure; the scale and its numbers are the same"
-  },
-  {
-    "page": "bidriware",
     "figure": "fig-bath",
     "was": "1. Lift one strip out clean",
     "now": "1. Which will turn black? Press a strip",
@@ -2838,11 +2798,6 @@
     "was": "A narrow metal tile with one silver flower hangs on a thread above a vessel of brown bath. The chosen change is made to the tile, and the tile is dipped.",
     "now": "A narrow metal tile with one silver flower hangs on a thread in a tall vessel. The chosen change is made to the tile, and the brown bath rises over it and sinks again.",
     "reason": "the drawing changed: the tile is larger, and the bath rises over it"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-gold-last",
-    "reason": "the eight small tiles became two large flowers that go through the same steps together; the small ones stay as the still picture"
   },
   {
     "page": "bidriware",
@@ -2860,16 +2815,6 @@
   },
   {
     "page": "bidriware",
-    "moved": "Tilted, and pouredThe frame leans",
-    "reason": "the pouring stands after the holding down, as the census tells it"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-map",
-    "reason": "the same map can be drawn back to the map of India; lines, names and numbers are the same"
-  },
-  {
-    "page": "bidriware",
     "figure": "fig-bath",
     "was": "Four strips, each half in the bath. Look for the one with a line across it.",
     "now": "Four strips, one bath. Look for the one that ends with a line across it.",
@@ -2881,12 +2826,6 @@
     "was": "Two societies, seven years",
     "now": "Two societies rose together, then fell together",
     "reason": "the heading says the finding; the seven years stand in the table and the axis"
-  },
-  {
-    "page": "bidriware",
-    "covered": "fig-what-if",
-    "by": "Show all the answers",
-    "reason": "the figure begins as a guess, as the outside reader asked and main ordered; the button opens every answer"
   },
   {
     "page": "bidriware",
@@ -2936,26 +2875,6 @@
     "was": "A name with a date on it",
     "now": "The name is registered until January 2035",
     "reason": "the heading says the finding that the figure's own cited line gives"
-  },
-  {
-    "page": "bidriware",
-    "moved": "What is missing here: no openly licensed portrait",
-    "reason": "the note that the words are not those of the man in the photograph stands right under that photograph, because a large quotation now stands beside it"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-bath",
-    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-words",
-    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
-  },
-  {
-    "page": "bidriware",
-    "redrawn": "fig-eighty",
-    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
   },
   {
     "page": "bidriware",
@@ -3096,6 +3015,2264 @@
     "was": "Metal into metal, stone into stone",
     "now": "Metal is hammered into metal; stone is glued into stone",
     "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-pandan",
+    "was": "One paper puts the deep matt finish down to three steps together: the alloy, the engraving and an oxidising",
+    "now": "One paper calls the deep matt black finish a distinctive feature, and puts it down to three steps together: the alloy, the engraving and an oxidising",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "At those prices a father might begin to collect years",
+    "now": "The high prices often made it necessary for a father to begin to collect years before his daughter was of an age to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "ahead.",
+    "now": "marry.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "“From the Purnea shop of Loodoo Lall”, says the underside of a basin, in",
+    "now": "“From the Purnea shop of Loodoo Lall”, says a line in English under the rim of a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "English.",
+    "now": "basin.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "It sold widely in Hyderabad because a set was given to the",
+    "now": "It sold widely in Hyderabad because it was the practice there to give the bridegroom a set at his",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "bridegroom.",
+    "now": "marriage.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "Small domes held down light floor cloths on breezy",
+    "now": "Bidri weights shaped as small domes held down the corners of light floor cloths, which the breeze might catch on open",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "A bidri basin at SOAS in London was once listed as a “stone",
+    "now": "One of two bidri objects at SOAS in London, a basin, has a softer black, less uniform in tone than the other’s, and was once listed as a “stone",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "A zinc mirror in Prague is engraved, not inlaid: mirrors are no part of the old",
+    "now": "A round mirror of zinc alloy in Prague is engraved in its light zinc ground, not inlaid with silver: mirrors are no part of the old",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "An account of 1813 has hookahs and betel dishes with festoons, fanciful flowers and leaves, and now and then a little",
+    "now": "An account of 1813 has hookahs and betel dishes decorated chiefly with silver, in festoons, fanciful flowers and leaves, and now and then a little",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "Boxes shaped as fish are common to Lucknow and Bidar, but fish as ornament belong to Lucknow",
+    "now": "Spice boxes shaped as fish are common to Lucknow and Bidar, but fish as ornament belong to Lucknow",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "The best known design in wire, also called star work; phooljhadi is a",
+    "now": "The best known design in tarkashi, the inlay of wire, also called star work; phooljhadi is a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "In 1903 silver wire in tiny crosses or stars, set on the diagonal, came second only to the poppy in",
+    "now": "In 1903, perhaps after the poppy, silver wire alone, in tiny crosses or stars set on the diagonal, was the commonest pattern in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "A list of Hyderabad’s themes has elephants, horses, camels, peacocks and swans, and verses of the",
+    "now": "A list of Hyderabad’s themes has elephants, horses, camels, peacocks and swans, and verses of the Quran in Arabic",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "Quran.",
+    "now": "script.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "An ewer of the mid 17th century bears a line tying it to Timur, probably put there in the",
+    "now": "An ewer of the mid 17th century bears a spurious line tying it to Timur, probably put there in the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "Another popular design runs like a railway track over its",
+    "now": "Another popular design has lines like a railway track crossed by its",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "Zodiac signs came in as well, late in the 20th",
+    "now": "Zodiac signs came in as well, the Impart encyclopedia says, beside designs after the Ajanta murals, towards the end of the 20th",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-motifs",
+    "was": "A forest with deer, cut on a bell-shaped base in the Indian Museum,",
+    "now": "A forest with deer, a rare motif on bidri, is cut on a bell-shaped huqqa base in the Indian Museum,",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-now",
+    "was": "The museum reads the broken lines as water trickling",
+    "now": "Broken silver lines run down the sides of the vase, and the museum reads them as water trickling",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-now",
+    "was": "The dots, set at random, are the evening sky; the museum bought the vase new from a London",
+    "now": "The small inlaid silver dots, set at random, call up the stars in the evening sky; the museum bought the vase new from Evoke, a London",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-now",
+    "was": "Mohammed Abdul Bari and his father spent four months making and laying bidri tiles for Bengaluru’s",
+    "now": "Mohammed Abdul Bari and his father spent four months making and laying bidri tiles for Bengaluru’s international",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-five",
+    "was": "Sahapedia says zar buland and zar nashin differ slightly, zar buland standing higher; the GI application, the Incredible India page and Sahapedia itself also name them together as one",
+    "now": "Sahapedia says zar buland and zar nashin differ slightly, zar buland standing higher; the GI application, the Incredible India page and Sahapedia itself, which says this is often done, also name them together as one",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-five",
+    "was": "In 1856 a writer said the more durable kinds had silver wire in place of",
+    "now": "In 1856 a writer said the more durable kinds of Biddery ware had silver wire in place of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-pad",
+    "was": "The account of 1903 calls raised work one of two main forms of",
+    "now": "The account of 1903 calls raised work, or Zar buland, one of two main forms of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "Early bidris of two metals were never made after 1725, one account says, because brass is hard and slow to",
+    "now": "Early bidris of two metals were never made after 1725, Jagdish Mittal says, because brass is hard and slow to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "Brass, or brass mixed with gold, was favoured at first, and silver generally took its place around 1700 to",
+    "now": "Brass, or brass mixed with gold, was favoured at first for inlay and overlay, and silver generally took its place around",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "1725.",
+    "now": "1700–25.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "Another account keeps brass in Deccan bidri until the eighteenth",
+    "now": "Another account says that silver remains the main inlay metal, though brass was used in Deccan bidri until the eighteenth",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "A mid-17th century base at the V&A is unusual in having brass and nothing",
+    "now": "A mid-17th century water-pipe base at the V&A, made in the Deccan, is unusual among bidri in being inlaid with brass and nothing",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "A base with irises, made in Bidar in the late 17th century, is brass-inlaid",
+    "now": "A huqqa base with irises, made in Bidar in the late 17th century, is brass-inlaid",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-brass",
+    "was": "A brass-inlaid base of Bidar was bought from the 1851 exhibition as “Indian",
+    "now": "The South Kensington Museum bought a brass-inlaid huqqa base of Bidar from the 1851 exhibition as “Indian",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-kilo",
+    "was": "Weighed in water, a bidri box came to 6.98 grams a cubic centimetre and a disc to 6.77; zinc is",
+    "now": "Weighed in water, a bidri box had a mean density of 6.98 grams a cubic centimetre and a disc 6.77, comparable to zinc’s",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "A piece tested for him proved to be zinc with very little",
+    "now": "A piece of a metal statue, considered to be Biddery ware and tested for him, proved to be zinc with a very little",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "12,360 grains of justah, 460 of copper, 414 of",
+    "now": "The workmen took 12,360 grains of justah, 460 of copper and 414 of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "Copper 16 ounces, lead 4, tin 2, melted together; then 16 ounces of zinc to every 3 of",
+    "now": "Copper 16 ounces, lead 4, tin 2, melted together; then 16 ounces of zinc to every 3 of that, as the census monograph quotes",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "that.",
+    "now": "it.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "60 g of copper to each kilo of zinc, for the perfect",
+    "now": "60 g of copper to every kilogram of zinc, for the perfect black hue, as a bidri artisan told The News",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ruler",
+    "was": "black.",
+    "now": "Minute.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-extras",
+    "was": "Four of 27 at the V&A held over 3 per cent lead, perhaps from recycled",
+    "now": "Of 27 bidri items at the V&A, from the 18th to 20th centuries, four held more than 3 per cent lead, perhaps from recycled",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-extras",
+    "was": "They are not consistent, so they are probably",
+    "now": "Lead, tin and iron do not appear consistently, so they are probably",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-dendrite",
+    "was": "The copper is not spread evenly: it gathers in",
+    "now": "The copper is not spread evenly: it gathers in branches, a network of copper-rich",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-dendrite",
+    "was": "branches.",
+    "now": "dendrites.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-dendrite",
+    "was": "In an experimental skin the branches held 12 to 30 per cent copper, and what lay between them 2 to",
+    "now": "In an experimental skin the branches held 12 to 30 per cent copper, and what lay between them, the interdendritic phase, 2 to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-dendrite",
+    "was": "Solid zinc can dissolve only about 2.7 per cent copper, the line on the scale; the rest forms compounds with the",
+    "now": "Of the small amount of copper added, solid zinc can dissolve only about 2.7 per cent, the line on the scale; the rest forms intermetallic compounds with the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "India mastered the making of zinc metal some thousand years ago, before anywhere else: at Zawar, retorts trapped the",
+    "now": "Bidri is a cast zinc alloy, and India mastered the making of zinc metal around one thousand years ago, before anywhere else: at Zawar, retorts trapped the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "European trading companies brought Chinese zinc to India in quantity, and it is the likely zinc of 17th and 18th century",
+    "now": "From the early 17th century European trading companies brought Chinese zinc to India in considerable quantities, and it is the likely zinc of 17th and 18th century",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "Portuguese records show Chinese zinc landed at Goa, the seaport nearest",
+    "now": "Portuguese records from the 18th century show Chinese zinc landed at Goa, the seaport nearest Bidar, the town where bidri production probably",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "Bidar.",
+    "now": "began.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "The chief metal, justah, was a fairly pure zinc and came by sea, the writer believed, from",
+    "now": "At Puraniya, as the account spells the town, the chief metal, justah, was a fairly pure zinc and came by sea, the writer believed, from",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "Two bidri societies were allotted 500 kg of controlled metal each, enough for a month or",
+    "now": "Two bidri societies, Mumtaz Bidri Works and Gulisthan Bidri Works, were allotted 500 kg of controlled metal each, hardly sufficient for 1 or 2 months’",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "two.",
+    "now": "work.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "The controlled rate was about Rs. 3.00 a kilo; the market’s, Rs. 4.50 to",
+    "now": "When the census monograph surveyed the workshops, the controlled rate was about Rs. 3.00 per kg; the local market rate, Rs. 4.50 to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "One report gives 6 kg of zinc and 100 g of silver to an artisan at half price, every two",
+    "now": "One report says the government gives artisans 6 kg of zinc and 100 g of silver at half price, a 50 per cent subsidy, every two",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "The same researchers think it likely that Indian zinc was used when bidri began, from Zawar or the north",
+    "now": "Although the old pieces they tested did not match Zawar, the same researchers think it inherently probable that Indian zinc was used when bidri making began, from Zawar or the north",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "One museum note says bidri is cast from zinc mined at Sawar in",
+    "now": "One museum note says bidri is cast from condensed vapours of zinc mined at Sawar in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-zinc-road",
+    "was": "The link with Zawar seems obvious, yet there is no record that bidri was ever made in",
+    "now": "Bidri is mostly zinc, so a link with Zawar seems obvious, yet there is no record that bidri was ever made in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-surface",
+    "was": "As the bath starts, the alloy’s voltage reads close to zinc’s; as zinc dissolves and the surface grows richer in copper, it moves toward",
+    "now": "As the bath starts, the alloy’s measured voltage, its potential, is close to zinc’s; as zinc dissolves and the surface grows richer in copper, it moves toward",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-surface",
+    "was": "In a patinated disc the chlorine was gathered between the branches, while the oxygen lay fairly evenly over all of",
+    "now": "In a patinated disc the chlorine was gathered between the branches, while the oxygen lay fairly evenly over all of the blackened",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-surface",
+    "was": "it.",
+    "now": "area.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath-parts",
+    "was": "Half a gram did nothing much; at 1 g the skin began to show; past 1.5 g it grew",
+    "now": "In a test bath 0.5 g of potassium nitrate, half a gram, had no significant effect; at 1 g the skin began to show; past 1.5 g it grew",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-heat",
+    "was": "Temperature is said to change how fast the zinc alloy reacts, and the form of the layer and how well it",
+    "now": "The bath’s temperature is said to have a marked effect on how fast the zinc alloy reacts, and on the form of the layer and how well it",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-lifted",
+    "was": "A visitor watched Rasheed Qadri dunk a dull grey vase in boiling mud, stir it, and lift it out glossy black about a minute",
+    "now": "A visitor watched the Bidar artisan Rasheed Qadri dunk a dull grey bidri vase in boiling mud, stir it, and lift it out glossy black about a minute",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-three-answers",
+    "was": "The skin’s small, needle-shaped particles absorb light and so look matt black, with nothing more needed in",
+    "now": "La Niece proposes that the skin looks matt black because its small, needle-shaped particles absorb light, not because of other components in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-three-answers",
+    "was": "On the needle account the low copper matters because it gives the metal a structure on which such fine particles can",
+    "now": "On the needle account the low copper matters because it gives the metal a structure on which such fine particles can form. La Niece proposes that one phase of the zinc-copper alloy, called eta plus epsilon, is the critical factor: its fine structure readily forms skin particles that absorb visible",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-three-answers",
+    "was": "form.",
+    "now": "light.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-three-answers",
+    "was": "The skin of shakudo looks deep black too, though it is made of cuprite and fine gold, and neither is",
+    "now": "The idea that fine particles make the black fits with studies of shakudo: its skin looks deep black too, though it is made of cuprite and fine gold, and neither is",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-pale-crystals",
+    "was": "Every patina tested, old or new, gave the same three main crystals: a zinc hydroxychloride, zinc oxide and copper(I)",
+    "now": "Every patina tested, old or new, gave the same three main crystals: a zinc hydroxychloride called simonkolleite, zinc oxide or zincite, and copper(I)",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-pale-crystals",
+    "was": "Another team read 32 peaks from a bidri surface and named the four main ones as Zn",
+    "now": "By X-ray diffraction another team read 32 peaks from a bidri surface and named the four main ones as Zn",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-pale-crystals",
+    "was": ", a zinc with a little copper, Mg(OH)",
+    "now": "), Mg(OH)",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-thin",
+    "was": "A study of bidri from the British Museum put the skin at about half a micrometre, and found zinc, copper, oxygen, chlorine and carbon in it, with traces of lead and",
+    "now": "A study of bidri from the British Museum put the skin at about half a micrometre (0.5), and found zinc, copper, oxygen, chlorine and carbon in it, with traces of lead and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-thin",
+    "was": "On an experimental patina of the kind made on bidri, a section under the electron microscope showed about three to ten",
+    "now": "On an experimental patina of the kind made on bidri, on a zinc alloy with about 4 per cent copper, a section under the electron microscope showed only about three to ten",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-thin",
+    "was": "Mapped with light, the black on one box was somewhat uneven and tended to lie about 2.5 micrometres below the pale metal",
+    "now": "Mapped with light by an optical interferometer, the black on one box was somewhat uneven and tended to lie about 2.5 micrometres below the pale metal",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "On one box it also found lines about five microns wide, rich in calcium, perhaps laid down in polishing or by",
+    "now": "On one box it also found lines about five microns wide, much richer in calcium than the rest, perhaps a deposit laid down in polishing or by",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "One blackened surface read 91.681 per cent zinc and 6.110",
+    "now": "One blackened surface, with traces of sulphur, potassium, calcium and iron, read 91.681 per cent zinc and 6.110",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "One box read about 85 and 4, a disc about 90 and 3, and the method seemed to read zinc",
+    "now": "One box read about 85 per cent zinc and 4 per cent copper, a disc about 90 and 3, and the method seemed to read zinc",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "Both copper and zinc were wholly oxidised, and lay apart from each other over a few",
+    "now": "Both copper and zinc were wholly oxidised, and lay apart from each other, sideways, over a few microns; for the chlorine that sideways parting was under 0.5",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "There were about 7 zinc atoms to each copper in the skin, and far more in the",
+    "now": "In samples from the British Museum there were about 7 zinc atoms to each copper in the skin, and far more in the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-where-soil",
+    "was": "Some artisans believe that part of the fort was once a mine, and that traces of metal make its soil unlike any",
+    "now": "Some artisans believe that the part of the fort the soil comes from was once a mine, and that metal extracts in the soil make it unlike any",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-shelter",
+    "was": "Sunlight breaks nitrate down, a Bidri maker explains in a news report, and that would be why the sheltered parts are rich in",
+    "now": "Sunlight breaks nitrate down, the Bidri maker Quadri explains in a news report, and that would be why the parts of the fort sheltered from the sun are rich in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-shelter",
+    "was": "It falls on some 45 to 55",
+    "now": "It is generally spread over some 45 to 55",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-clay-inside",
+    "was": "Ordinary soils do not do it: this one",
+    "now": "Ordinary soils do not do it: this one tingles on the tongue, and experienced workers know it by the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-clay-inside",
+    "was": "tingles.",
+    "now": "taste.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-clay-inside",
+    "was": "Researchers put the calcium and magnesium on a finished bidri surface down to the fort clay, and part of its iron to the",
+    "now": "Researchers put the calcium and magnesium on a finished bidri surface down to the fort clay, and part of its iron to the vessel of iron, or aluminium, that the blackening is done",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-clay-inside",
+    "was": "vessel.",
+    "now": "in.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-soil-lives",
+    "was": "Three or four times, then it no longer blackens: how many depends on the size of the pieces and on how long ago the earth was",
+    "now": "It can be used 3 or 4 times, then it no longer blackens: how many depends on the size of the pieces and on how long ago the earth was",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "Two minutes in a nitrate and ammonium chloride bath at 80 °C left a rough surface that nobody wanted: the zinc had gone and left it",
+    "now": "Dipping the alloy for 2 minutes in a bath of potassium nitrate and ammonium chloride at 80 °C left a rough surface that nobody wanted: the zinc had gone and left it",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "One recipe is a part of potassium nitrate, four of ammonium chloride and one of common salt, in hot",
+    "now": "One recipe is 1 part of potassium nitrate, 4 of ammonium chloride and 1 of common salt, sodium chloride, in hot",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "A 24-second dip in a substitute gave a surface close to the fort earth’s",
+    "now": "A 24-second dip in a substitute gave a surface close to the fort earth’s own: 18.91 per cent copper, 60.57 zinc and 20.52 oxygen by",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "own.",
+    "now": "weight.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "RuTAG at IIT Madras made a treated nitrogen compound to stand in for the fort’s",
+    "now": "RuTAG at IIT Madras made a nitrogenous compound, treated in the laboratory, that replicates the fort’s clay-sand and gives bidri its black and silver",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "earth.",
+    "now": "finish.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "IIT Madras worked on it with the handicrafts commissioner’s office and the NGO",
+    "now": "IIT Madras worked on a substitute, a mixture of ammonium chloride and potassium nitrate in de-ionised water, with the office of the Development Commissioner of Handicrafts and the NGO",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "To dissolve less zinc and leave a smoother face, one thesis proposes a thick organic liquid in place of",
+    "now": "To dissolve less zinc and leave a smoother face, one thesis proposes a thick, viscous organic liquid in place of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "Its authorities have restricted access, fearing damage, and the makers have found ways",
+    "now": "Its authorities have restricted access to the soil, fearing damage to the heritage structure, and the makers have found ways",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "One thesis says artisans have no access to the sand",
+    "now": "One thesis says artisans have no access to the sand now, which makes it hard to follow the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "now.",
+    "now": "tradition.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-no-fort",
+    "was": "At Mohammed Rauf’s studio, while the mud was heating, someone whispered that it has to be fetched without the guards",
+    "now": "At the studio of the master craftsman Mohammed Rauf, while the fort mud was heating, someone whispered that it has to be fetched without the guards, the ASI security,",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "Moulds are made in hollow iron frames, the darza boxes, with fine red clay laid over the",
+    "now": "Moulds are made in hollow iron frames, the darza boxes. Ordinary red clay fills them, but for a thin layer of fine red clay, mixed with resin and castor oil, over the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "Sangjeera, a white stone powder, keeps the clay from sticking to the",
+    "now": "Sangjeera, a white stone powder, is dusted on the mould to keep it free from clay residue. It also keeps the clay from sticking to the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "A Kannada account mixes castor oil and ranja into sieved rangoli powder until it turns sticky, then presses it into the",
+    "now": "A Kannada account mixes castor oil and ranja into sieved, smooth rangoli powder until it turns sticky, then presses it into the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "Captain Newbold describes a mould coated with wax and rosin in equal parts, with a little oil, as thick as the vessel’s sides were to",
+    "now": "For Beder ware, Captain Newbold describes a mould coated with wax and rosin in equal parts, with a little oil, as thick as the vessel’s sides were to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-furnace",
+    "was": "For test pieces in Madras the same mixture was taken to 1200 °C, above the melting points of both",
+    "now": "For test pieces in Madras the same mixture, 95 per cent zinc and 5 per cent copper, was taken to 1200 °C. Copper melts at 1083 °C and zinc at 420 °C, so that is above the melting points of both",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-furnace",
+    "was": "Hyderabad’s furnaces burnt spent coal thrown out by locomotives, which poor women picked from the tracks and sold at 50 paise a",
+    "now": "The furnaces of Hyderabad’s bidri workshops burnt spent railway coal, thrown out by locomotives on the tracks. Poor women picked it up and sold it to the workshops at 50 paise a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-furnace",
+    "was": "Much of the alloy that comes off in smoothing and engraving goes back into the",
+    "now": "Much of the alloy that comes off in moulding, smoothing and engraving goes back into the crucible, to be cast",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-furnace",
+    "was": "crucible.",
+    "now": "again.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hollow",
+    "was": "The 1813 account has iron pins driven through the mould to fasten the outer clay to the",
+    "now": "The 1813 account of Biddery ware has iron pins driven through the mould in various directions to fasten the outer clay to the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "pic-hands-setting-wire-hyderabad",
+    "was": "Setting silver wire, Hyderabad.",
+    "now": "A bidri craftsman in Hyderabad hammers silver wire into an engraved design.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "pic-engraving-disc-in-wax",
+    "was": "Cutting comes first: a design showing pale on a darkened disc.",
+    "now": "Cutting comes first: a craftsman works a design into a blackened bidri piece with a chisel. It shows pale on the dark disc.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-groove",
+    "was": "On one old box, an optical instrument found small, neat, round dents in the inlay; its examiners took them for the marks of the",
+    "now": "On one old box, an optical instrument found small, neat, round dents in the inlay; its examiners concluded that these could be where the metal had been hammered into the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-groove",
+    "was": "hammer.",
+    "now": "engravings.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-wire",
+    "was": "A goldsmith turns the bars into wire or sheet, and the bidri workers thin it further",
+    "now": "A goldsmith turns the bars of silver into wire or sheet, and the bidri workers thin it further",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-wire",
+    "was": "One old account presses thin paper into the cut pattern, lays the print on a thin plate of silver, and cuts the silver to that exact",
+    "now": "One old account of Beder ware presses thin paper into the cut pattern, lays the print on a thin plate of silver, and cuts the silver to that exact",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-freehand",
+    "was": "To save time and labour, some makers have turned to screen-printed designs and to plain wire",
+    "now": "To cut production time and labour costs, bidri artisans have turned to screen-printed designs and to tarkashi, plain wire",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-kit",
+    "was": "Boiled together, these make the setting wax that keeps a piece from breaking while it is engraved and the silver is",
+    "now": "Boiled together, 250 g of wax, 250 g of resin, 100 g of wood ash and 100 g of oil make the setting wax that keeps a piece from breaking while it is engraved and the silver is",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-kit",
+    "was": "A file lasted about a month; once used up, it was made into scrapers and",
+    "now": "A file lasted about one month and cost Rs. 1.50 to 18.00, by its size and gauge; once used up, it was made into scrapers and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-count-steps",
+    "was": "A single piece can pass through around eight pairs of",
+    "now": "A single piece can pass through around eight pairs of hands before it is",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-count-steps",
+    "was": "hands.",
+    "now": "finished.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ageing",
+    "was": "One huqqa base in the V&A has lost a large part of its foot and is cracked from the neck moulding to the",
+    "now": "One huqqa base in the V&A has lost a large section of its base and has a wide vertical crack from the neck moulding to the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-ageing",
+    "was": "On a salver in a Czech collection the silver is fairly well kept, but the gold once laid over it is almost all worn",
+    "now": "On a salver in a Czech collection, probably of the turn of the 18th and 19th centuries, the silver is fairly well kept, but the gold once laid over it is almost all worn",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-polish",
+    "was": "The Government Museum in Chennai refits lost inlay with acrylic resin, and stores such pieces dry, in tissue paper inside",
+    "now": "The Government Museum in Chennai advises handling bidri very carefully, refitting lost inlay with acrylic resin, and storing such pieces dry, wrapped in tissue paper inside polythene",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-polish",
+    "was": "polythene.",
+    "now": "bags.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-rust",
+    "was": "A short time in water left a white product on a bidri disc and nothing notable on an inlaid box, which perhaps had been",
+    "now": "A short time in water left a white corrosion product on a bidri disc and no notable difference on an inlaid box, perhaps because the box had been given a waxy",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-rust",
+    "was": "waxed.",
+    "now": "polish.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "When the states were redrawn in 1956 Bidar went to Mysore State, and in that year and the next many bidri makers moved to Hyderabad",
+    "now": "When the states were redrawn in 1956 Bidar went to Mysore State, and in 1956 and 1957 many bidri makers moved to Hyderabad",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "The old bidri market stood in Kusum Gali on Chowbara Road, a main street of the walled city, where the makers also",
+    "now": "The old bidri market stood in Kusum Gali on Chowbara Road, one of the four main streets of the walled city, where the makers worked and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "Hyderabad was the new capital of the Deccan, and the art began to flourish there as makers from Bidar",
+    "now": "Hyderabad was the new capital of the Deccan, and the art began to flourish there as many artisans from Bidar moved",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "arrived.",
+    "now": "there.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "The fort wall is built of huge blocks of reddish",
+    "now": "The fort wall is six miles long, built of huge blocks of reddish laterite and strengthened with 37",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "laterite.",
+    "now": "bastions.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "The moat is 30 feet deep, and the wall’s face stands from 32 feet 8 inches to 43 feet above its",
+    "now": "The moat is 30 feet deep, and the wall’s face, its scarp, stands from 32 feet 8 inches to 43 feet above its",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "The fort had many magazines, and some vaults below ground seem to have been meant for",
+    "now": "The fort had many magazines for arms and explosives, and some vaults below ground seem to have been meant for",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "Some name one reign, that of Ahmed Shah",
+    "now": "Some put the start at Bidar in one reign, that of Ahmed Shah",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "The V&A calls the origin unknown, and dates the oldest surviving pieces to the late 1500s or early",
+    "now": "The V&A calls the origin unknown, and dates the oldest surviving pieces to the late 16th or early 17th century, that is the late 1500s or early",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "Another of its records says the early",
+    "now": "Another of its records, which thinks that bidri was then made only in centres such as Bidar and Hyderabad, says the early",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "Jagdish Mittal took a miniature of that date, in Hyderabad, for the first painting to show",
+    "now": "Jagdish Mittal took a miniature of that date, in the State Museum of Hyderabad, for the first painting to show bidri. It apparently shows a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "bidri.",
+    "now": "huqqa.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "From that century on, bidri turns up regularly in Deccan",
+    "now": "One account has the technique flourish in Bidar and Hyderabad between the sixteenth and nineteenth centuries, and turn up regularly in Deccan paintings from the seventeenth century",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "paintings.",
+    "now": "on.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "A painted vessel is weak proof, though: some may show brass inlaid with black",
+    "now": "A painted vessel is weak proof, though: some decorative objects in the paintings could be taken for bidri, but might instead be meant for brassware inlaid with black",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "No document has been found that is older than the middle of the seventeenth",
+    "now": "Some traditions give bidri to the 15th century Bahmani kingdom, but no document about it has been found that is older than the middle of the 17th",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-two-clocks",
+    "was": "The earliest written mention is in the Chahar Gulshan, a history of India in Persian, itself based on a work of",
+    "now": "The earliest written reference, as Jagdish Mittal identifies it, is in the Chahar Gulshan, a history of India in Persian, itself based on a work of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Abdullah-bin-Khaiser settles at Bijapur and teaches the carpenter Sivanna, said to be the first in India to learn the",
+    "now": "Abdullah-bin-Khaiser, versed in the art, settles at Bijapur and teaches the carpenter Sivanna, said to be the first native of India to learn the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "The craft comes to Ajmer from Iran in the 1100s, and in the 1400s Abdullah-bin-Kaiser moves on to",
+    "now": "By the museum’s information the craft first comes to Ajmer from Iran in the 12th century. In the 1400s the craftsperson Abdullah-bin-Kaiser moves from Ajmer to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Abdullah bin Kaiser comes from Iran at Sultan Ahmed Shah’s call, to decorate palaces and",
+    "now": "Abdullah bin Kaiser, a craftsman from Iran, comes at the call of Sultan Ahmed Shah Bahmani, to decorate the royal palaces and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and trained local",
+    "now": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and trained local artisans in the metal",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "artisans.",
+    "now": "craft.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Kaiser brings the craft but guards its secrets, until some Shetty families learn them and turn to",
+    "now": "Abdullah-bin-Kaiser brings the craft to Bidar but is reluctant to share its secrets. Some Shetty families manage to learn his techniques, and begin to work on zinc",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "zinc.",
+    "now": "instead.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Followers of Khwaja Moinuddin Chisti preach by day, and by night work at bidri to earn their",
+    "now": "Followers of Khwaja Moinuddin Chisti bring bidri art to the Deccan. They spread their religion by day, and practise the art by night to earn a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "bread.",
+    "now": "livelihood.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "Bidri is first made at Bijapur, for temples, early in the fifteenth",
+    "now": "Stephen Markel’s catalogue of metalware at LACMA has bidri first made by artisans in Bijapur, for temple use, early in the fifteenth",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-road",
+    "was": "A Hindu king of Bidar invents the ware, to hold the flowers he offers each day to his household",
+    "now": "It is said that a Hindu king of Bidar invented Bidri ware, and used it to hold the flowers and other offerings he presented each day to his household",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exhibitions",
+    "was": "Bidriware went to the Great Exhibition of 1851, to Paris in 1855 and to the Delhi Durbar of",
+    "now": "Bidriware went to the Great Exhibition of 1851 in London, to the Exposition Universelle of 1855 in Paris and to the Delhi Durbar of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exhibitions",
+    "was": "Fine pieces, some with a little gold, were made for the Prince of",
+    "now": "Fine pieces of bidri, an alloy inlaid with silver and occasionally gold, were made for presentation to the Prince of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exhibitions",
+    "was": "Ottokar Feistmentel bought a piece from the Committee of Bengal’s display; it is now in a Czech",
+    "now": "Ottokar Feistmentel bought a piece at the exhibition, from the Committee of Bengal’s display; it is now in a Czech",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exhibitions",
+    "was": "Trailokya Nath Dass of Murshidabad won a silver medal for a hukka bowl inlaid with",
+    "now": "Trailokya Nath Dass of Murshidabad won a second prize with silver medal, for a hukka bowl he made in teh nashan bidri with",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exhibitions",
+    "was": "Owen Jones took motifs from the bidri at London and Paris into his Grammar of",
+    "now": "Owen Jones reproduced motifs from the bidri shown at the Great Exhibition in London and at the Paris exhibition in his book The Grammar of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exhibitions",
+    "was": "The shows raised demand and new centres sprang up, but designs grew repetitive and the quality fell as makers struggled to keep",
+    "now": "The international exhibitions raised demand and new centres of production sprang up, but designs grew repetitive and the quality fell as makers struggled to keep",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "A school at Bidar taught boys the craft, with the bidri masters Ramanna and Irsangu as",
+    "now": "The census monograph tells of a school organised at Bidar, where boys were trained at the beginning of the twentieth century. The bidri masters Ramanna and Irsangu were the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "The Nizam’s government opened a bidri school at Bidar, which was later merged into the local high",
+    "now": "The Nizam’s government started a training school for bidri at Bidar in 1931, Jagdish Mittal writes. It was merged with the local high school in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "school.",
+    "now": "1938.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "The government’s Artisans Training Institute gave hereditary workers two years’ training and a monthly",
+    "now": "The government began to train bidri workers, Susan Stronge writes. Its Artisans Training Institute gave hereditary workers two years’ training and a monthly",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "The makers’ application, citing the Karnataka Gazetteer, gives Ahmed Shah Bahamani a training centre at",
+    "now": "The makers’ application, citing the Karnataka Gazetteer, says that Ahmed Shah Bahamani set up a training centre for Bidri workers at",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "Large sums were later advanced for its",
+    "now": "Large sums were later advanced, according to an account of Bidar, for its",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "towns",
+    "was": "Bidri grew so popular that working centres opened at Murshidabad in Bengal, Lucknow and",
+    "now": "Bidri grew so popular, the census monograph says, that working centres opened at Murshidabad in Bengal, Lucknow in Uttar Pradesh and Purnea in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "towns",
+    "was": "Purnea.",
+    "now": "Bihar.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "towns",
+    "was": "The Deccan’s own ware had long travelled further, to the Mughal court, to Rajasthan’s and to the Maratha",
+    "now": "The Deccan’s own ware was exported further, to the Mughal court, to the Rajput courts of Rajasthan and to the Maratha",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Under the Asaf Jahi rulers the industry flourished from the early 1700s to the middle of the",
+    "now": "The Asaf Jahi dynasty gave bidri extensive patronage. Under its rulers the industry flourished from the early 18th to the mid-20th century, that is from the early 1700s to the middle of the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Lucknow also raised its patterns above the ground, a style called zarbuland that imitates the crusted copper and brass of",
+    "now": "Lucknow also made a modified form of bidri called zarbuland, its patterns slightly raised above the ground. It imitates encrusted copper and brass ware, specially that of Tanjore in South",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Tanjore.",
+    "now": "India.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Resin and beeswax went into the crucible to prevent",
+    "now": "A mixture of resin and beeswax was thrown into the crucible to prevent",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Some of its ornament looks Chinese, which Sir George Birdwood put down to roads through Sikkim or",
+    "now": "Purnea’s ornament is sometimes of a Chinese character, which Sir George Birdwood supposed to have come by way of Sikkim or",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Subhana, a silversmith of Srinagar, worked his in remarkably little",
+    "now": "Subhana, a silversmith of Srinagar, worked his in remarkably little wire, much less than in any other form of bidri",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "wire.",
+    "now": "ware.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "Bidri vessels have been made in India from at least the seventeenth century until",
+    "now": "Bidri vessels have been made in India from at least the 17th century until the present",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-towns",
+    "was": "today.",
+    "now": "day.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-old-baths",
+    "was": "A paste of sal ammoniac, unrefined nitre and a saline earth from old mud walls gives the",
+    "now": "A paste of sal ammoniac, unrefined nitre and a saline earth from old mud walls gives the stain, a permanent",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-old-baths",
+    "was": "The vase is gently warmed and blackened with a powder, supposed to be chalky earth and muriate of",
+    "now": "The vase is gently heated and, while warm, blackened with a powder, supposed to be chalky earth and muriate of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-old-baths",
+    "was": "The vessel is warmed in the sun, rubbed, and left to cool for several",
+    "now": "The vessel is slightly heated in the sun, rubbed with the colouring preparation, and left to cool for several",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "For bidri as a whole the census guessed at a quarter for raw materials and three quarters for wages and sundries, such as fuel, wax and",
+    "now": "For bidri as a whole the census estimated about a quarter of the cost (25 per cent) for raw materials and about three quarters (75 per cent) for wages and sundries, such as fuel, wax and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "In northern India the employer adds a profit of at least 4 annas to the rupee: a",
+    "now": "In northern India, for bidar work, silver inlaid on a basis of inferior metal, the employer adds a profit of at least 4 annas to the rupee: a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "A teapoy, a small table made at Bidar, is priced at Rs",
+    "now": "Among the prices of typical pieces of bidri, a teapoy, a small table made at Bidar, stands at Rs",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "Silver costs Rs 4.37 a tola in Hyderabad on 24",
+    "now": "Silver bought in the market for bidri costs Rs 4.37 a tola in Hyderabad on the census survey day, 24",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "Copper is Rs 12.50 a kilo in the market; the Department has stopped supplying",
+    "now": "Copper is Rs 12.50 a kilo in the market; the Department has stopped supplying it, on the plea that it is",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "it.",
+    "now": "scarce.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "A keychain takes a day. A medium flower vase takes two or",
+    "now": "A small piece like a keychain takes a maker a day. A medium-sized flower vase can take two to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-silver",
+    "was": "Silver had become three times as dear in six years, a newspaper reported of Bidar’s",
+    "now": "Silver had become three times as dear in six years, adding to the woes of Bidar’s bidri makers, a newspaper",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-silver",
+    "was": "makers.",
+    "now": "reported.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-silver",
+    "was": "So it was watched: one old account has the vessel weighed before the work and again after, to learn the silver",
+    "now": "So it was watched: one old account has the vessel for bidar inlay weighed before the work and again when it was delivered, to learn how much silver had been",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-silver",
+    "was": "Then customers baulk, the makers",
+    "now": "If they raise their prices as silver climbs, customers baulk at buying, the bidri makers",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-silver",
+    "was": "Phool jari prevails, says the researcher Rehaman Patel: it is simpler, and it needs less",
+    "now": "The phool jari design prevails, says the bidri researcher Rehaman Patel: it is relatively simple to make, and it needs less",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "Of eight bidri workshops in Hyderabad in 1966, two were run by co-operative societies, Mumtaz and",
+    "now": "Of eight bidri workshops in Hyderabad in 1966, two were run by co-operative societies, Mumtaz Bidri Works and Gulisthan Bidri",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "Gulisthan.",
+    "now": "Works.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "When orders ran past what the members could make, outsiders were paid by the",
+    "now": "When orders ran past what the members could make, workers from outside the society made pieces at piece",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "piece.",
+    "now": "rates.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "Britain, the United States and the Middle",
+    "now": "According to the census monograph, the regular consumers abroad were the U.K., the U.S.A. and the Middle",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "Makers sell to middlemen. They call the trade unfair: an open market, and no standard",
+    "now": "Makers sell to middlemen, who they say do not trade fairly: it is an open market, with no standard pricing",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "price.",
+    "now": "policy.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-gi",
+    "was": "The same corporation, which the state set up in 1964 to better the makers’",
+    "now": "The same corporation markets Bidriware, the GI application says. It gives the name as Karnataka State Handicrafts Corporation, set up by the state government in 1964 to better the makers’",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "Makers worry about copies, and at Hyderabad fake bidri has sold for more than the real",
+    "now": "Makers worry about copies, and at Hyderabad fake bidri has been made and sold for higher prices than the real",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "“The cuts must be sharp, the silver flush and the blackening even,” says Mohammed Abdul Bari, who works at",
+    "now": "There is no room for shortcuts, says Mohammed Abdul Bari, who works at Bidar: “The cuts must be sharp, the silver flush and the blackening",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "Bidar.",
+    "now": "even.”",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "Screen printing does the work of fifty people at once, with no silver, says the maker",
+    "now": "To bring down prices, artisans now turn to screen printing, which can do the work of 50 workers at once with no silver, says the maker",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "Mujaheed says every buyer is told, and that a practised eye sees the",
+    "now": "Mujaheed vows that every customer is told of the difference at the time of purchase; to the practised eye of a craft enthusiast it is plain to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "difference.",
+    "now": "see.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "One rare piece seen in Hyderabad was more likely painted than blackened with Bidar’s",
+    "now": "A rare kind, munauwatkari, is no longer found in the market. The only piece one study saw was in Hyderabad, and it was more likely painted black than coloured with soil from the Bidar",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "soil.",
+    "now": "Fort.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "A voluntary quality mark began in the state in 1960 and was later extended to Hyderabad’s",
+    "now": "A voluntary quality mark began in the state in 1960 and was later extended by phases to Hyderabad’s",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "The GI’s authorised users live in the Karnataka region, a lawyers’ commentary wrote; Hyderabad’s makers were left",
+    "now": "The GI’s authorised users live in the Karnataka region, the lawyers’ commentary SpicyIP wrote; Hyderabad’s makers were left out",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "out.",
+    "now": "totally.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "At Hyderabad the old designs sell better than the new, and the state’s Lepakshi shops market the",
+    "now": "At Hyderabad the makers inlay new designs too, but the traditional ones are more in demand, and the government’s Lepakshi markets all the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-real",
+    "was": "work.",
+    "now": "products.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "A study at Bidar examined 80 bidri workers, 68 men and 12 women, from 20 to 65 years",
+    "now": "A study at Bidar examined 80 bidri workers, 68 men and 12 women, from 20 to 65 years old, with a mean age of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "old.",
+    "now": "38.33.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "94 per cent had gum disease that was moderate to severe. In 31 per cent it had gone deeper, into what holds the",
+    "now": "94 per cent had gum disease, gingivitis, that was moderate to severe. In 31 per cent it was periodontitis, moderate to severe: it had gone deeper, into what holds the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "Many were worn: 59 per cent rubbed away, 36 per cent ground",
+    "now": "Many were worn: about 59 per cent of the workers had teeth rubbed away (abrasion), and about 36 per cent had them ground down",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "down.",
+    "now": "(attrition).",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "43 used tobacco; 17 smoked",
+    "now": "43 of the 80 (53.8 per cent) used tobacco; 17 (21.3 per cent) smoked",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "Three mouths in the 80 were good, 49 fair and 28",
+    "now": "Oral hygiene was good in three mouths of the 80 (3.8 per cent), fair in 49 (61.3 per cent) and poor in 28 (35 per",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "poor.",
+    "now": "cent).",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "The study cannot say. It looked once, so it cannot tell which came",
+    "now": "The study cannot say. It looked once and gathered exposure and outcome at the same time, so its authors say it is difficult to tell which came",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-eighty",
+    "was": "What did go with gum disease was how often people brushed, with what, and how clean the mouth was; being a man or a woman made no clear",
+    "now": "What did go with gum disease (periodontal disease) was brushing frequency, the type of toothbrush and oral hygiene: how often people brushed, with what, and how clean the mouth was; between men and women there was no significant",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "Shah Rasheed Ahmed Quadri, who began at",
+    "now": "Shah Rasheed Ahmed Quadri, a Bidriware expert who began the art at the age of",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "Shahida Begum, 2011",
+    "now": ", 2011",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "An award-winning maker with a workshop at home in the Bidri colony, she works twelve hours a day beside her",
+    "now": "An award-winning maker with a workshop at home in the Bidri colony, she works 12 hours a day with her",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "Mohammad Mohsin, 2023",
+    "now": "Mohammad Mohsin, a craftsperson of Bidar, 2023",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "“We used to supply mostly to five-star hotels before Covid. Now, they have stopped purchasing from us”. Business fell by nearly three",
+    "now": "“We used to supply mostly to five-star hotels before Covid. Now, they have stopped purchasing from us”, as far fewer foreign tourists came. Business fell by nearly 75 per",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "quarters.",
+    "now": "cent.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-words",
+    "was": "A bidri maker, 2023",
+    "now": "The bidri maker",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "The seller made the goods and hired the workmen by the",
+    "now": "The goods were usually made entirely by the people who sold them, and who hired the workmen from day to",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "Three trades share a vessel, and the inlayer both draws the pattern and finishes the",
+    "now": "One old account has three trades share a vessel: the moulder prepares the metal, casts the vessel and turns it, the carver engraves it, and the inlayer both draws the pattern and finishes the piece, with inlay, colour and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "piece.",
+    "now": "polish.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "A drawing of 1870 shows the engraver at Lucknow: a man in spectacles with a small",
+    "now": "A drawing of 1870 shows the engraver at Lucknow: a man in spectacles in a workshop, engraving a design onto metal with a small",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "Four families of the Hindu brazier caste, in one village, for moulding and",
+    "now": "Four families of the Hindu brazier caste, living in one village, Bellori, for moulding and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "Of 96 workers the census puts 77 Muslims in 55 families, seven Medars and one",
+    "now": "The census, whose survey day was 24 February 1966, counts 96 workers at Bidar: among the adults 77 Muslims from 55 families, 7 Medars and 1",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "In Bidar’s societies the hand that drew and cut earned",
+    "now": "In the census’s list of pay at the bidri co-operative societies of Bidar, the hand that drew and cut earned",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "The societies had Rs 45,000 of capital between them, but the census found them run like private firms, the workers simply on",
+    "now": "The bidri co-operative societies at Bidar had a total working capital of Rs 45,000, but in actual practice they seemed to the census to be working as proprietary concerns, like private firms, the workers treated only as employees and paid",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "At Hyderabad the day began at nine, with Fridays off; in a rush people sat late into the night and through",
+    "now": "At Hyderabad’s two bidri co-operative societies the working day began at 9 a.m., with an hour’s break for lunch, and Friday was the weekly",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "The craft has passed down mostly among Muslim and Lingayat families, a thesis",
+    "now": "The craft has been handed down through the generations mostly among the local Muslim and Lingayat communities, an IIT Madras thesis",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "From moulder to engraver: a museum still shows the hand-over as a model, tools and",
+    "now": "A bidri vessel passes from the moulder to the engraver, who chisels the designs: a museum still shows it as a model, the engraver among his",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hands",
+    "was": "all.",
+    "now": "tools.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Dr Heyné wrote that the work had once enriched the place, and now “scarcely yielded food to five families that",
+    "now": "In an account printed in 1813, Dr Heyné wrote that the work had once enriched the place, and now “scarcely yielded food to five families that",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Registered, and not registered. A",
+    "now": "About 250 registered bidri artisans and 100 unregistered ones, by the account of one",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Artisans at Bidar, most in the Bidri colony. Hyderabad has 20 to 25",
+    "now": "Artisans at Bidar, mostly in the quarters of the Bidri colony. Hyderabad has only 20 to 25",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Making and trading bidri: some years before, and in the",
+    "now": "Around 700 artisans made and traded bidri some years before; in the pandemic only about 180 still",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "pandemic.",
+    "now": "did.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Registered at Bidar, a handful of them",
+    "now": "Artisans registered at Bidar, one report counts, only a handful with the skill to be called a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "masters.",
+    "now": "master.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Craftsmen left in the city, one in ten of a new generation.",
+    "now": "The only craftsmen left in the city, says Narasappa: 90 per cent traditional artisans, 10 per cent of a new",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Narasappa.",
+    "now": "generation.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "Artisans at Bidar, but half are in other work. The maker Mohammad",
+    "now": "Artisans at Bidar, but half have taken up other work, as they do not get enough material or orders. The maker Mohammad",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "The maker Mujaheed tells of a grandfather from Bidar whom the Nizam called to Hyderabad and set to work for the",
+    "now": "Mujaheed, the owner of Gulistan Bidri Works, tells of a grandfather from Bidar whom the Nizam called to Hyderabad and ordered to work for the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "At partition a few experts are said to have gone to Pakistan and started works",
+    "now": "The census reports it said that at partition a few expert craftsmen went to Pakistan and started bidri works",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-makers-count",
+    "was": "The Bidri Colony was built for them at Bidar, at low rents, with room for about 170",
+    "now": "The Bidri Colony was built to house bidri makers at Bidar at subsidised rates, with room for about 170",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-honours",
+    "was": "About twenty makers from Hyderabad and twenty from Bidar try for a place at a show in Boston. Shah Rasheed Ahmed Quadri, the only one chosen, stays four and a half",
+    "now": "About 20 makers from Hyderabad and 20 from Bidar try to be chosen to show bidri in Boston, Shah Rasheed Ahmed Quadri recalls. Quadri, the only one chosen, stays four and a half",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-honours",
+    "was": "Quadri is credited with the phooljhadi design, and with bringing sheet silver",
+    "now": "Quadri is credited with creating bidri’s phooljhadi design, and with reviving the use of sheets in the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-honours",
+    "was": "back.",
+    "now": "craft.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-honours",
+    "was": "National and Shilp Guru awards went to M. A. Rauf and to Shah Rasheed Ahmed Quadri, and a national award to Raj",
+    "now": "Sahapedia names three award winners at Bidar: National and Shilp Guru awards went to M. A. Rauf and to Shah Rasheed Ahmed Quadri, and a national award to Raj",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "Low pay is the main reason there are fewer makers, a study of Bidar",
+    "now": "Low pay is the main cause of the fall in the number of bidri makers, a study of Bidar’s artisans after the pandemic",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "A son, thirty years old, has taken up the profession to continue the family’s",
+    "now": "A son, 30 years old, has also taken up the profession, Quadri says, wishing to continue the family’s",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "Mohammed Abdul Bari studied electronics for a steady job. At sixteen, a shortage of makers brought Bari into the busy family",
+    "now": "Mohammed Abdul Bari studied electronics for a stable career. At 16, a shortage of makers pulled Bari into the busy bidri workshop of Bari’s",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "workshop.",
+    "now": "father.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "Before the pandemic each maker had a monthly order worth five or six thousand rupees from the Cauvery",
+    "now": "Before the pandemic each bidri maker had a monthly order worth about five to six thousand rupees from the Cauvery",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "In 1994 a state survey found most bidri families above the poverty",
+    "now": "In 1994 a survey of rural artisans by the Government of Karnataka found in general that most bidri families were above the poverty line, the GI application",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "line.",
+    "now": "says.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "Young people find it dull, says the workshop owner Khaleel Ahmed, who can pay no more than Rs 500 a",
+    "now": "Younger people find it a lacklustre profession, says Khaleel Ahmed, who owns a bidri workshop, because it cannot pay more than Rs 500 per worker a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "A year earlier a newspaper had put wages at Rs 200 to 400, by skill, and called that too",
+    "now": "A year earlier a newspaper had put wages at Rs 200 to 400 a day, by expertise, and called that not",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "little.",
+    "now": "adequate.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "“Our children don’t want to continue with this work,” says Shahida Begum, 22 years at",
+    "now": "“Our children don’t want to continue with this work as the remuneration is not encouraging,” says Shahida Begum, who has made Bidriware for 22",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "it.",
+    "now": "years.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "A month’s income after the pandemic, 144 makers",
+    "now": "A month’s income after the pandemic, 144 makers at Bidar",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "At Gulistan Bidri Works five or six people work, most of them past",
+    "now": "At Gulistan Bidri Works five or six artisans work under the owner, most of them aged above",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-next",
+    "was": "sixty.",
+    "now": "60.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "Wet polishing oxidises the metal, and the grey oxide gets in the way of the",
+    "now": "In laboratory tests wet polishing would not do: it oxidises the metal, and the grey oxide gets in the way of the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "kin",
+    "was": "Bidri is known only in the Indian",
+    "now": "Bidri is a metalworking technique known only in the Indian",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "The census files bidri under damascene work: one metal encrusted on",
+    "now": "The census files bidriware as a kind of damascene work, a system of ornamentation that encrusts one metal on",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "It began, a history of Bidar says, with the Arab and Persian inlay of silver and gold on steel; putting an alloy in the steel’s place was the Deccan’s own",
+    "now": "Bidri-ware was originally connected, a history of Bidar says, with the Arab and Persian inlay of silver and gold on steel. Using an alloy instead of steel was a development peculiar to India, particularly to the",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "idea.",
+    "now": "Deccan.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "Some vessels only copied it: copper was tinned, the background punched away and the hollows filled with black lac, melted in with a hot",
+    "now": "Some vessels only copied it: copper was tinned, the background chased or punched away and the hollows filled with black lac, melted in with a hot",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "Bidar has a Bidri embroidery too, silver-coloured thread on black cloth, close to Zardosi in its",
+    "now": "Bidar has a Bidri embroidery too, silver-coloured thread on black cloth, close to Zardosi in its motifs and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "Its patterns come mostly from inside the fort, and from the frescos of",
+    "now": "This bidri embroidery takes its patterns mostly from the motifs inside Bidar Fort, and from the frescos of the Ajanta",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-inlay-kin",
+    "was": "Ajanta.",
+    "now": "Caves.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": "Damascene-work, in a glossary of northern India’s",
+    "now": "Damascene-work, in a glossary of northern India’s trades: inlaid work in silver on a basis of inferior metal. The worker is a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": "trades.",
+    "now": "damascene-worker.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": ", to",
+    "now": ", to pull or",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": ", below, and",
+    "now": ", below or bottom, and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": ", mark. Also",
+    "now": ", sign or mark. Also",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": "Silver for the background, the pattern left dark: from",
+    "now": "Sheet silver for the background, the pattern left dark: from the Persian",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-terms",
+    "was": "Copper and silver on one",
+    "now": "Bidri of this kind is on display in Mumbai: copper and silver inlaid on one",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "Koftagiri in a paper, koftgari in a newspaper, damascene-work in a glossary of northern India’s",
+    "now": "Koftagiri in a paper, koftgari in a newspaper, damascene-work in a glossary of northern India’s trades, which explains it as inlaid work in silver on a basis of inferior",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "trades.",
+    "now": "metal.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "Most give about one part in seventeen; museum tests found from 2 to 10 per cent, one writer says 12, and an account of 1813 calls the metal",
+    "now": "Most give about one part in seventeen; museum tests found from 2 to 10 per cent, one writer says 12, and an account of 1813 gives 24 parts to 1 of copper, joined by fusion, and calls the metal mostly",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "A master says neither sun nor rain has reached it; a thesis points to a",
+    "now": "A master, Rasheed Qadri, says the black needs a special soil found only in Bidar Fort, from the depths of old buildings that neither sun nor rain has reached for hundreds of years; a thesis points to a",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "Sal ammoniac alone, or with saltpetre, salt and even copper sulphate; one catalogue leaves the earth",
+    "now": "Sal ammoniac alone, or with saltpetre, salt and even copper sulphate; one catalogue, the official one of the Delhi Exhibition of 1902–1903, leaves the earth out, and colours bidri dark green or black with a paste of sal ammoniac and saltpetre, moistened in rape seed oil and thickened with",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "out.",
+    "now": "charcoal.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "Thirty-six in one newspaper; a paper says four, and lists",
+    "now": "Thirty-six in one newspaper; a paper by Rolla and colleagues says four, and lists three: moulding or casting, carving and inlaying, and oxidising and",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "three.",
+    "now": "finishing.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "Many, says a newspaper; about one in sixteen, says a",
+    "now": "Many, says a newspaper; about one in sixteen, says a survey: of 144 artisans of Bidar city, 93.75 per cent were men and 6.25 per cent",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "survey.",
+    "now": "women.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "January 2006 on the registry’s certificate; the beginning of 2008 in an",
+    "now": "January 2006 on the registry’s certificate; the beginning of 2008 in an article on",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "article.",
+    "now": "Sahapedia.",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "Two chief centres among others, or two and no",
+    "now": "Bidar and Hyderabad: two chief centres among others, or two and no",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-differ",
+    "was": "One paper gives two totals: 96 per cent in its results, 92.1 in its",
+    "now": "One paper on Bidri workers gives two totals: 96 per cent in its results, about 92.1 in its",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-huqqa",
+    "was": "An encyclopedia names a Deccani painting of about 1625, of an officer of African descent smoking a bidri hookah, as the earliest evidence of any bidri",
+    "now": "The Impart encyclopedia names a Deccani painting of about 1625, of an officer of African descent smoking a bidri hookah, as the earliest evidence of any bidri",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "Ewers are on the list of earlier wares, with bowls, boxes for betel, legs for cots, candelabra and rosewater",
+    "now": "Ewers are on the list of earlier wares, with huqqa bases, bowls, boxes for betel leaves, spittoons, legs for cots, candelabra, incense burners and rosewater",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "One huqqa base bears the initials, crest and motto of William Kelso, of the Madras Army from 1803 to",
+    "now": "One huqqa base bears the initials, family crest and motto of William Kelso, who served in the Madras Army from 1803 until he retired in",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-table",
+    "was": "Shirt buttons and cufflinks were a common gift in Hyderabad, Mr Sajjat of INTACH",
+    "now": "Bidri was a common gift in Hyderabad when shirt buttons and cufflinks were in fashion, Mr Sajjat of INTACH",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "The frame is tilted so that the metal can enter at the ingate while the gases",
+    "now": "The frame is tilted at an angle so that the molten zinc alloy can enter at the ingate while the gases",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-count-steps",
+    "was": "A bidri artisan, Khwaja, told a reporter of an eight-stage",
+    "now": "A bidri artisan, Khwaja, told The News Minute that before it attains its final shape a piece goes through an 8-stage",
+    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-surface",
+    "reason": "the three small drawings became one large surface that the reader dips; words, facts and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-flask",
+    "reason": "the eight small drawings stay as buttons under one large cut-open mould"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-vanish",
+    "reason": "the same tile, with the groove from the side joined to its slider"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "layout and script changed, not the drawing: the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-what-if",
+    "reason": "it begins with the answers covered, and the workshop’s own tile stands beside the dipped one"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "layout and script changed, not the drawing: one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "layout and script changed, and the same teeth are larger and white, with a red line at the gum for those counted; every number is the same"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-dendrite",
+    "reason": "the branches are drawn like those of the bath figure; the scale and its numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-gold-last",
+    "reason": "the eight small tiles became two large flowers that go through the same steps together; the small ones stay as the still picture"
+  },
+  {
+    "page": "bidriware",
+    "moved": "Tilted, and pouredThe frame leans",
+    "reason": "the pouring stands after the holding down, as the census tells it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-map",
+    "reason": "the same map can be drawn back to the map of India; lines, names and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "covered": "fig-what-if",
+    "by": "Show all the answers",
+    "reason": "the figure begins as a guess, as the outside reader asked and main ordered; the button opens every answer"
+  },
+  {
+    "page": "bidriware",
+    "moved": "What is missing here: no openly licensed portrait",
+    "reason": "the note that the words are not those of the man in the photograph stands right under that photograph, because a large quotation now stands beside it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
   },
   {
     "page": "bidriware",
