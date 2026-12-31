@@ -644,7 +644,7 @@ function sourceList(held, numbers, counts, drawnCounts) {
       const supports = supportLine(counts.get(id) ?? 0, drawnCounts.get(id) ?? 0);
       const from = source.page !== ownPage ? `<span class="mg">From the ${escaped(names.get(source.page) ?? source.page)} monograph</span>` : "";
       const link = source.href ? `<a class="kv-src-link" href="${escaped(source.href)}" rel="noopener" target="_blank">Open the source<span class="vh">: ${escaped(shortTitle(source.title))}</span></a>` : "";
-      const also = (source.also ?? []).map((one) => `<a class="kv-src-link" href="${escaped(one.href)}" rel="noopener" target="_blank">Also cited: ${escaped(shortTitle(one.title))}</a>`).join("");
+      const also = (source.also ?? []).map((one) => `<a class="kv-src-link also" href="${escaped(one.href)}" rel="noopener" target="_blank">Also cited: ${escaped(shortTitle(one.title))}</a>`).join("");
       return `<li class="kv-src-li"><button type="button" class="src" data-g="g${n}" aria-pressed="false"><b>${n}</b><span class="src-main"><span class="src-t">${escaped(source.title)}</span><small>${by ? `<span>${escaped(by)}</span>` : ""}${grade}<span>${supports}</span></small>${from}</span></button>${link}${also}</li>`;
     });
     return rows.length ? `<div class="src-group"><h3>${title}</h3><ul>${rows.join("")}</ul></div>` : "";
