@@ -58,5 +58,17 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-wet-cut",
     "reason": "The brown block and the plain wheel are now drawn stone and the diamond blade of the photograph on this page"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-deeper-pit",
+    "was": "Shapes and benches are ours.",
+    "now": "Shapes, benches, people and cranes are ours.",
+    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-deeper-pit",
+    "reason": "The brown steps are now stone, with people and machines, more of them the deeper the pit"
   }
 ]
