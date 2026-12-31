@@ -5704,6 +5704,15 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-six-stages",
+    "pictures": [
+      "/monographs/mahabalipuram-stone-sculpture/drawings/drawn-six-stages-near-900.webp",
+      "/monographs/mahabalipuram-stone-sculpture/drawings/drawn-six-stages-1080.webp"
+    ],
+    "reason": "The seated poet now holds the six stages in one rock; the earlier rock with its numerals still stands in the same figure, under him"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-deeper-pit",
     "was": "Shapes and benches are ours.",
     "now": "Shapes, benches, people and cranes are ours.",
@@ -5743,6 +5752,34 @@
     "was": "Lift our dark tint from the picture",
     "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
     "reason": "The old label did not say what one would see"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-six-stages",
+    "was": "Here one standing rock holds them all, and a step for the turning.",
+    "now": "Here one seated figure holds them all, still raw rock behind the head and finished at the foot, and there is a step for the turning. Press a stage to see all of him at that stage.",
+    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-six-stages",
+    "was": "The rock and its numerals are drawn. The rings round the 1 stand for the drawing made again:",
+    "now": "The rock and its numerals are drawn by us. The rings round the 1 stand for the drawing made again.",
+    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-differ-board",
+    "was": "Nine, says the",
+    "now": "Nine, cut in the rocks, says the administration of Chengalpattu",
+    "reason": "The answer says more: what is counted, and who says it in full"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-differ-board",
+    "was": "Thirteen, says the GI",
+    "now": "Thirteen mandapas, the Varaha and Mahishasuramardini mandapas the notable ones, says the GI",
+    "reason": "The answer says more: what is counted, and who says it in full"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -5790,7 +5827,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "work",
     "was": "Next to tourism, says one of the town’s sthapathis, stone is its main work, and many of its idols stand in temples or in",
-    "now": "Next to tourism, one of the town’s sthapathis told the Deccan Chronicle, stone is its main work, and many of its idols stand in temples or in connoisseurs’",
+    "now": "Next to tourism, a town sthapathi told the Deccan Chronicle, stone is its main work, and many of its idols stand in temples or in connoisseurs’",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -6224,7 +6261,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "hill",
     "was": "Mahabalipuram is known for its rathas, temples in the shape of chariots, for its cave sanctuaries, and for giant reliefs in the open",
-    "now": "Mahabalipuram is known especially for its rathas, temples in the shape of chariots, for its mandapas, or cave sanctuaries, and for giant reliefs in the open air, such as the Descent of the",
+    "now": "Mahabalipuram is known especially for its rathas, temples in the shape of chariots, its cave sanctuaries, mandapas, and giant reliefs in the open air, like the Descent of the",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -6628,20 +6665,6 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-six-stages",
-    "was": "Here one standing rock holds them all, and a step for the turning.",
-    "now": "Here one seated figure holds them all, still raw rock behind the head and finished at the foot, and there is a step for the turning. Press a stage to see all of him at that stage.",
-    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-six-stages",
-    "was": "The rock and its numerals are drawn. The rings round the 1 stand for the drawing made again:",
-    "now": "The rock and its numerals are drawn by us. The rings round the 1 stand for the drawing made again.",
-    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-draw-again",
     "was": "One carver starts each drawing out at the face, and goes on down the figure only once the face has been checked and is",
     "now": "One carver is reported as saying the work starts at the face, and goes on down the figure only once the face has been checked and is",
@@ -6910,7 +6933,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-honeycomb",
     "was": "The salt wind strikes from the north as well, and from the east and",
-    "now": "The salt wind from the sea strikes the walls from the north as well, and from the east and south, and it is a major threat to the keeping of the",
+    "now": "The salt wind from the sea, a major threat to the keeping of the temple, strikes the walls from the north as well, and from the east and",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -6967,13 +6990,6 @@
     "figure": "fig-honeycomb",
     "was": "spray.",
     "now": "sea-water.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-honeycomb",
-    "was": "south.",
-    "now": "temple.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -7351,7 +7367,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-guarding-the-shore",
     "was": "Benjamin Heyne in 1814 denied that the great town of the stories had ever existed, or been",
-    "now": "Benjamin Heyne in 1814 denied that the great town of the stories, Mahavellyporam, had ever existed as it was described, or been swallowed up by the",
+    "now": "Benjamin Heyne in 1814 denied that the great town of the stories, Mahavellyporam, had ever existed as it was described, or that it was a town the sea had",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -7370,16 +7386,9 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-guarding-the-shore",
-    "was": "swallowed.",
-    "now": "sea.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "figure": "history",
     "was": "The researcher Sanni Sivonen argues that the industry you see grew out of a college founded in 1957, and out of",
-    "now": "The researcher Sanni Sivonen argues that the stone carving industry you see grew out of a sculpture college founded in 1957, and out of the growth of",
+    "now": "Sanni Sivonen argues that the stone carving industry you see grew out of a sculpture college founded in 1957, and out of the growth of",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -7435,7 +7444,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-five-names",
     "was": "The city of Mamalla: that was a title of the Pallava ruler Narasimhavarman",
-    "now": "The city of Mamalla: that was a title of the Pallava ruler Narasimhavarman I, who ruled from 630 to 668",
+    "now": "The city of Mamalla: that was a title of the Pallava ruler of 630 to 668 CE, Narasimhavarman",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -7450,13 +7459,6 @@
     "figure": "fig-five-names",
     "was": "Early Europeans meant the Shore Temple and others a little inland, whose spires they could see from the",
     "now": "The name came from early Europeans. They first meant the Shore Temple and others a little inland, whose spires they could see from the",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-five-names",
-    "was": "I.",
-    "now": "CE.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -7610,7 +7612,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-three-eyes",
     "was": "After two national leaders met here in 2019, a free look at boulder and relief became a Rs 40",
-    "now": "After two national leaders, Modi and Xi, met here in 2019, the authorities decided to charge Rs 40 for a look at boulder and relief, Krishna’s Butter Ball and Arjuna’s Penance, which had been",
+    "now": "After two national leaders, Modi and Xi, met here in 2019, the authorities decided that the look at boulder and relief, Krishna’s Butter Ball and Arjuna’s Penance, free until then, would be a Rs 40",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -7625,13 +7627,6 @@
     "figure": "fig-three-eyes",
     "was": "sculptures.",
     "now": "figures.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-three-eyes",
-    "was": "one.",
-    "now": "free.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -8058,7 +8053,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-where-gods-went",
     "was": "The GI application lists the United States, Sri Lanka, Burma and the",
-    "now": "The GI application lists the United States of America, Sri Lanka, Burma and the Maldives among the foreign nations the sculptures are exported",
+    "now": "Among the foreign nations the sculptures are exported to, the GI application lists the United States of America, Sri Lanka, Burma and the",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -8066,13 +8061,6 @@
     "figure": "fig-where-gods-went",
     "was": "A tourist ordered a statue so heavy that five sculptors loaded it on a truck for the port at",
     "now": "A tourist from Europe ordered a granite statue from five sculptors, and it was so heavy that all five loaded it on a truck for the port at Chennai, to be shipped to",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-where-gods-went",
-    "was": "Maldives.",
-    "now": "to.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -8273,20 +8261,6 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "kin",
-    "was": "Two Victorian writers even turned one stone against another: they thought the builders here failed because they did not know granite, while those at Elura had long practice with their own rock and",
-    "now": "Two Victorian writers, Fergusson and Burgess, even turned one stone against another: they thought the builders here, at Mahavallipur in their spelling, failed because they did not know granite, while those at Elura had long practice with their own rock and, as a matter of mechanics, succeeded",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "kin",
-    "was": "succeeded.",
-    "now": "perfectly.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-added-or-removed",
     "was": "Mostly copper and brass, with a little lead, gold and silver, says Rajendra, who teaches bronze at the college in",
     "now": "Typically copper and brass above all, with a little lead, gold and silver, says Rajendra, who teaches bronze at the college in Mamallapuram, where over half of the town’s sculptors were",
@@ -8318,20 +8292,6 @@
     "figure": "fig-differ-board",
     "was": "An earthquake, or something like",
     "now": "Some natural calamity, says Phillips: an earthquake, or something like",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-differ-board",
-    "was": "Nine, says the",
-    "now": "Nine, cut in the rocks, says the administration of Chengalpattu",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-differ-board",
-    "was": "Thirteen, says the GI",
-    "now": "Thirteen mandapas, the Varaha and Mahishasuramardini mandapas the notable ones, says the GI",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
