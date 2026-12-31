@@ -31,7 +31,7 @@ BP.figure('fig-murti-stages', function (fig, kit) {
   bar.hidden = false;
   go.hidden = false;
   fig.classList.add('ms-live');
-  function source(n) { return base + n + (wide.matches ? '-1080.webp' : '-780.webp'); }
+  function source(n) { return base + n + (wide.matches ? '-1152.webp' : '-780.webp'); }
   function settle(keep) {
     cancelAnimationFrame(run);
     Array.prototype.slice.call(layers.children).forEach(function (layer) { if (layer !== keep) layer.remove(); });
