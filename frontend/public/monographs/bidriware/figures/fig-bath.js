@@ -40,7 +40,8 @@ BP.figure('fig-bath', function (fig, kit) {
   function set(state) {
     strips().forEach(function (one) {
       if (one.getAttribute('data-m') === current && state) one.setAttribute('data-state', state);
-      else one.removeAttribute('data-state');
+      else if (known[one.getAttribute('data-m')]) one.removeAttribute('data-state');
+      else one.setAttribute('data-state', 'bare');
     });
   }
   pick(metals, function (key) {
@@ -52,12 +53,24 @@ BP.figure('fig-bath', function (fig, kit) {
   });
   var clearGuess = pick(guesses, function (key) {
     clearTimeout(timer);
-    if (!current) { clearGuess(''); kit.say('Lift a strip out first.'); return; }
+    if (!current) { clearGuess(''); kit.say('Press a strip first.'); return; }
     var lead = key === TRUTH[current] ? 'Yes: ' : 'No: ';
-    function finish() { set('done'); kit.say(lead + SAID[current]); }
+    function finish() {
+      known[current] = true;
+      set('');
+      words[current].classList.remove('wait');
+      var all = Object.keys(known).length === 4;
+      fig.classList.toggle('solved', all);
+      kit.say(lead + SAID[current] + (all ? ' All four are out, and only the stretch from 2 to 10 per cent copper turned black.' : ''));
+    }
     if (kit.reduced()) { finish(); return; }
     set('under');
     timer = setTimeout(finish, 1100);
   });
+  var words = {};
+  var known = {};
+  Array.prototype.slice.call(fig.querySelectorAll('.bt-stage svg text.lab:not(.strong)')).forEach(function (one, index) { one.classList.add('wait'); words[['zinc', 'alloy', 'brass', 'silver'][index]] = one; });
+  strips().forEach(function (one) { one.setAttribute('data-state', 'bare'); });
+  fig.classList.add('live');
   play.hidden = false;
 });

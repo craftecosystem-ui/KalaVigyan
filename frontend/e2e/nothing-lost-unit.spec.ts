@@ -59,6 +59,21 @@ test("a mark or a quote that now belongs to another source is a loss", async ({ 
   expect(await losses(browserPage, wrongLine)).toContain("figure changed");
 });
 
+test("answers that begin covered are read after their button, and only the named button in the named figure opens them", async ({ page: browserPage }) => {
+  const { coversFor, uncoveredIn } = (await import(join(TOOL, "corrections.mjs"))) as { coversFor: (list: unknown[], name: string) => unknown[]; uncoveredIn: (root: Element, covers: unknown[]) => boolean[] };
+  const cover = { page: "a-craft", covered: LOOK, by: "Show all the answers", reason: "one guesses first" };
+  expect(coversFor([cover], "a-craft")).toEqual([cover]);
+  expect(coversFor([cover], "another")).toEqual([]);
+  expect(() => coversFor([{ ...cover, by: "" }], "a-craft")).toThrow("by");
+  await browserPage.setContent(`<main><figure id="${LOOK}"><button onclick="document.getElementById('answer').hidden = false">Show all  the answers</button><p id="answer" hidden>Oil</p></figure></main>`);
+  await browserPage.evaluate(`void (window.uncover = ${uncoveredIn})`);
+  const opened = (list: unknown[]) => browserPage.evaluate((covers) => (window as unknown as { uncover: typeof uncoveredIn }).uncover(document.querySelector("main") as Element, covers), list);
+  expect(await opened([{ ...cover, covered: "fig-other" }, { ...cover, by: "Show" }])).toEqual([false, false]);
+  await expect(browserPage.locator("#answer")).toBeHidden();
+  expect(await opened([cover])).toEqual([true]);
+  await expect(browserPage.locator("#answer")).toBeVisible();
+});
+
 test("a figure that only gains words, facts and sources has lost nothing, one that loses any of them has", async ({ page: browserPage }) => {
   const richer = MAIN.replace(`data-facts="${LOOK}"`, `data-facts="${LOOK} fact-more"`).replace(`>${LOOK}</h3>`, `>${LOOK}</h3><p>One more thing is known.</p>`).replace("</b> The Gazetteer</p>", "</b> The Gazetteer; <b>2</b> The GI Journal</p>");
   expect(richer).toContain("fact-more");

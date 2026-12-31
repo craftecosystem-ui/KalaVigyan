@@ -1,10 +1,3 @@
-"""Writes frontend/public/monographs/kit/india.json: India's outline with its states, and the land around it.
-
-Everything comes from files the site already uses: the Survey of India outline (indiaGeometry.ts), the state
-lines, the district shapes that say which state an area is, and the neighbours fitted to India's outline.
-Beyond the neighbours' frame the land is Natural Earth 1:50m. Run: python tools/india_zoom/build.py
-"""
-
 from __future__ import annotations
 
 import hashlib

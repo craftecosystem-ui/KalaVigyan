@@ -121,7 +121,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     return box.width > 0 && box.height > 0 && el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
   };
   const all = (selector) => {
-    const found = [...root.querySelectorAll(selector)].filter((el) => !added(el) && !el.closest("[data-kv-redrawn] svg:not([role=button], [role=slider])"));
+    const found = [...root.querySelectorAll(selector)].filter((el) => !added(el) && !el.closest("[data-kv-uncovers]") && !el.closest("[data-kv-redrawn] svg:not([role=button], [role=slider])"));
     return [...found.filter((el) => !el.closest("[data-kv-moved]")), ...found.filter((el) => el.closest("[data-kv-moved]"))];
   };
   const words = (el) => {
@@ -137,6 +137,8 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     if (known) for (const figure of copy.querySelectorAll("figure[id]")) if (!known.has(figure.id)) figure.remove();
     names.rewritten(copy);
     window.kvCorrectedIn(copy, corrections, side);
+    for (const part of copy.querySelectorAll("*")) part.after(" ");
+    for (const part of copy.querySelectorAll("*")) part.prepend(" ");
     return flat(copy.textContent);
   };
   const called = (el) => {

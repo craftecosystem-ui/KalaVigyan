@@ -4,12 +4,13 @@ import { join } from "node:path";
 import { expect, test, type Page } from "@playwright/test";
 
 import { sourcesOfCraft } from "@/lib/handmadeSources";
-import { builtPageInShell, FIELD_SCRIPT, makersChapter, PRINT_LABEL, PRINT_SCRIPT } from "@/lib/server/builtPageShell";
+import { builtPageInShell, EARLIER_EDITIONS, EARLIER_SCRIPT, earlierEdition, FIELD_SCRIPT, makersChapter, PRINT_LABEL, PRINT_SCRIPT } from "@/lib/server/builtPageShell";
 import { handmadeSourceCounts } from "@/lib/server/handmadeSourceCounts";
 
 import { builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
 
 const FIELD = readFileSync(join(MONOGRAPHS_FOLDER, "kit", "field.js"), "utf8");
+const EARLIER = readFileSync(join(MONOGRAPHS_FOLDER, "kit", "earlier.js"), "utf8");
 const PRINT = readFileSync(join(MONOGRAPHS_FOLDER, "kit", "print.js"), "utf8");
 const page = (name: string) => readFileSync(join(MONOGRAPHS_FOLDER, name, "index.html"), "utf8");
 
@@ -34,7 +35,36 @@ test("every handmade page has its makers' chapter, and the recorded words, Print
     expect(served.split(`<div class="kv-field" data-kv-field="${name}" hidden></div>\n${next}`).length - 1, name).toBe(1);
     expect(served.split("data-kv-print").length - 1, name).toBe(1);
     for (const script of [FIELD_SCRIPT, PRINT_SCRIPT]) expect(served.split(script).length - 1, `${name} ${script}`).toBe(1);
+    const earlier = EARLIER_EDITIONS[name];
+    expect(served.split(EARLIER_SCRIPT).length - 1, name).toBe(earlier ? 1 : 0);
+    for (const format of ["pdf", "docx"]) expect(served.split(`data-kv-earlier="/api/crafts/${earlier?.slug}/monograph/${format}"`).length - 1, `${name} ${format}`).toBe(earlier ? 1 : 0);
   }
+  for (const [name, { slug }] of Object.entries(EARLIER_EDITIONS)) expect(slug.toLowerCase()).toBe(name);
+});
+
+test("the earlier edition's files are asked for on a click only, saved under their own name, and a failure is said", async ({ page: browserPage }) => {
+  const asked: string[] = [];
+  let answers = true;
+  await browserPage.route("**/*", (route) => {
+    const url = new URL(route.request().url());
+    if (url.pathname === "/") return route.fulfill({ contentType: "text/html; charset=utf-8", body: `<!doctype html><html><body><main>${earlierEdition("bidriware")}</main><script>${EARLIER}</script></body></html>` });
+    if (url.pathname === "/favicon.ico") return route.fulfill({ status: 404, body: "" });
+    asked.push(url.pathname);
+    if (url.hostname === "files.test") return route.fulfill({ headers: { "Access-Control-Allow-Origin": "*" }, body: "the file" });
+    return answers ? route.fulfill({ json: { fileName: "Monograph_Bidriware_v36.pdf", url: "https://files.test/one" } }) : route.fulfill({ status: 503, body: "" });
+  });
+  await browserPage.goto("https://page.test/");
+  await expect(browserPage.locator(".kv-earlier")).toContainText("version 36 as of");
+  await browserPage.waitForTimeout(300);
+  expect(asked).toEqual([]);
+  const saved = browserPage.waitForEvent("download");
+  await browserPage.getByRole("button", { name: "PDF" }).click();
+  expect((await saved).suggestedFilename()).toBe("Monograph_Bidriware_v36.pdf");
+  await expect(browserPage.locator(".kv-earlier [role=status]")).toHaveText("Saved as Monograph_Bidriware_v36.pdf");
+  expect(asked).toEqual(["/api/crafts/Bidriware/monograph/pdf", "/one"]);
+  answers = false;
+  await browserPage.getByRole("button", { name: "Word" }).click();
+  await expect(browserPage.locator(".kv-earlier [role=status]")).toContainText("could not be made just now");
 });
 
 test("the first recorded words and pictures stand in the page, the rest open on request, and nothing the old page left out is shown", async ({ page: browserPage }) => {

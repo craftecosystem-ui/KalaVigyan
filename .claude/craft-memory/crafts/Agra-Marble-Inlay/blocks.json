@@ -1,0 +1,232 @@
+[
+ {
+  "kind": "climate",
+  "id": "fig-climate",
+  "first": 1981,
+  "places": [
+   {
+    "key": "agra",
+    "name": "Agra district",
+    "rain": {
+     "values": [
+      738.3,
+      822.6,
+      966.4,
+      665.2,
+      1169.6,
+      574.4,
+      478.0,
+      911.2,
+      700.0,
+      992.4,
+      714.2,
+      743.5,
+      1007.8,
+      957.1,
+      906.6,
+      1147.4,
+      882.5,
+      1063.9,
+      814.5,
+      754.6,
+      697.6,
+      542.2,
+      898.8,
+      658.7,
+      673.4,
+      613.5,
+      780.5,
+      1190.9,
+      582.7,
+      1050.6,
+      982.6,
+      1008.5,
+      1029.6,
+      601.1,
+      765.5,
+      868.0,
+      711.8,
+      1100.4,
+      931.2,
+      731.1,
+      957.9,
+      882.8,
+      761.3,
+      1275.0,
+      1264.2
+     ],
+     "mean": 857.1,
+     "change": 32.6,
+     "p": "0.214",
+     "trend": false
+    },
+    "warmth": {
+     "values": [
+      27.19,
+      26.69,
+      26.08,
+      26.78,
+      27.05,
+      26.48,
+      27.56,
+      27.32,
+      26.59,
+      26.71,
+      26.9,
+      26.88,
+      27.07,
+      26.94,
+      27.14,
+      27.08,
+      26.0,
+      27.07,
+      27.46,
+      27.42,
+      27.31,
+      28.02,
+      27.3,
+      27.82,
+      27.26,
+      27.99,
+      27.47,
+      27.25,
+      28.19,
+      28.22,
+      27.27,
+      27.24,
+      26.92,
+      27.29,
+      27.71,
+      28.2,
+      27.88,
+      27.59,
+      27.24,
+      27.19,
+      27.46,
+      27.7,
+      27.18,
+      27.72,
+      27.4
+     ],
+     "mean": 27.3,
+     "change": 0.2,
+     "p": "&lt; 0.001",
+     "trend": true
+    }
+   }
+  ],
+  "data": "Yearly means of the whole district. Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara, <a href=\"https://doi.org/10.15780/G2JQ0P\" rel=\"noopener\" target=\"_blank\">doi 10.15780/G2JQ0P</a>, CC BY 4.0. Warmth: GHCN CAMS 2 m air temperature, NOAA PSL, Boulder, Colorado, <a href=\"https://doi.org/10.1029/2007JD008470\" rel=\"noopener\" target=\"_blank\">doi 10.1029/2007JD008470</a>, public domain (U.S. Government work on a federal server).",
+  "chapter": "09-air",
+  "title": "Forty-five years over Agra: the air grows warmer, and the rain swings from 478 to 1,275 mm with no certain trend",
+  "dek": "How much rain and heat the district gets, year by year. The values are the district’s, not the Taj Mahal’s."
+ },
+ {
+  "kind": "ground",
+  "id": "fig-ground",
+  "title": "The ground under the lanes: three quarters cropland, a slightly alkaline soil, a river close by",
+  "corner": "Measured",
+  "dek": "One reading for the whole of Agra district, not for each lane.",
+  "places": [
+   {
+    "name": "Agra district"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Height above the sea",
+    "values": [
+     "100 to 300 m"
+    ]
+   },
+   {
+    "name": "To the nearest large river",
+    "unit": "km, from the middle of the district",
+    "places": 1,
+    "max": 334.2,
+    "values": [
+     17.3
+    ]
+   },
+   {
+    "name": "To the nearest large lake",
+    "unit": "km, from the middle of the district",
+    "places": 1,
+    "max": 334.2,
+    "values": [
+     334.2
+    ]
+   },
+   {
+    "name": "Cropland, 2021",
+    "unit": "per cent of the ground",
+    "places": 1,
+    "max": 100,
+    "values": [
+     76.1
+    ]
+   },
+   {
+    "name": "Under trees, 2021",
+    "unit": "per cent of the ground",
+    "places": 1,
+    "max": 100,
+    "values": [
+     6.5
+    ]
+   },
+   {
+    "name": "Clay in the topmost 5 cm of soil",
+    "unit": "per cent, from a model",
+    "places": 1,
+    "max": 100,
+    "values": [
+     25.4
+    ]
+   },
+   {
+    "name": "pH of the topmost 5 cm of soil",
+    "unit": "7 is neutral; from a model",
+    "places": 1,
+    "bar": false,
+    "values": [
+     8.1
+    ]
+   }
+  ],
+  "data": "Soil: SoilGrids 2.0, ISRIC, CC BY 4.0. Land cover: ESA WorldCover 2021, CC BY 4.0. Height, in bands, and distances: KalaVigyan’s record of the district."
+ },
+ {
+  "kind": "card",
+  "id": "cards-glue",
+  "title": "At a glance: the glue paste",
+  "cards": [
+   {
+    "name": "Inlay glue paste",
+    "note": "holds the stone in its groove",
+    "rows": [
+     {
+      "name": "Made of",
+      "is": {
+       "t": "Sugar cane, beeswax, honey, lemon juice, marble dust and lentils, a design magazine reports.",
+       "src": "aba7d260"
+      }
+     },
+     {
+      "name": "The recipe",
+      "is": {
+       "t": "Outlook Traveller found it hard to figure out; the artisans call it a trade secret.",
+       "src": "94289d1d"
+      }
+     },
+     {
+      "name": "Beside it",
+      "is": {
+       "t": "Araldite is the modern way, charcoal the traditional one, the GI application says.",
+       "src": "786eb00e"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

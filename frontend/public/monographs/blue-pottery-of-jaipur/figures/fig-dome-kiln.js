@@ -1,8 +1,8 @@
 BP.figure('fig-dome-kiln', function (fig, kit) {
   'use strict';
   var NS = 'http://www.w3.org/2000/svg';
-  var WIDE = 328;
-  var TALL = 460;
+  var FROM = '/monographs/blue-pottery-of-jaipur/drawings/piece-';
+  var broad = window.matchMedia('(min-width: 768px)');
   var stage = fig.querySelector('.dk-stage');
   var svg = stage.querySelector('svg');
   var piecesLayer = svg.querySelector('[data-pieces]');
@@ -13,11 +13,11 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
   var lidButton = fig.querySelector('[data-lid-toggle]');
   var fireButton = fig.querySelector('[data-fire]');
   var KINDS = {
-    vase: { name: 'vase', w: 26, h: 40, d: 'M-7 -40 L7 -40 L5 -36 L5 -29 A13 13 0 0 1 6 -5.5 L8 0 L-8 0 L-6 -5.5 A13 13 0 0 1 -5 -29 L-5 -36 Z' },
-    bowl: { name: 'bowl', w: 30, h: 16, d: 'M-15 -16 L15 -16 Q13 -2 6 -1 L6 0 L-6 0 L-6 -1 Q-13 -2 -15 -16 Z' },
-    plate: { name: 'plate', w: 36, h: 6, d: 'M-18 -6 L18 -6 Q16 -1 8 -1 L8 0 L-8 0 L-8 -1 Q-16 -1 -18 -6 Z' },
-    cup: { name: 'cup', w: 18, h: 20, d: 'M-9 -20 L9 -20 L7 0 L-7 0 Z' },
-    tile: { name: 'tile', w: 14, h: 4, d: 'M-7 -4 H7 V0 H-7 Z' }
+    vase: { name: 'vase', w: 26, h: 40 },
+    bowl: { name: 'bowl', w: 30, h: 16 },
+    plate: { name: 'plate', w: 36, h: 6 },
+    cup: { name: 'cup', w: 18, h: 20 },
+    tile: { name: 'tile', w: 14, h: 4 }
   };
   var PLACES = [
     { id: 'fl', name: 'the floor, left of the centre', x0: 70, x1: 144, y: 250, h: 46, box: [66, 204, 142, 256] },
@@ -74,7 +74,15 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     return list.map(function (kind) { return KINDS[kind].name; }).join(', ');
   }
 
+  function cool() {
+    if (firing) clearTimeout(firing);
+    firing = null;
+    svg.classList.remove('is-firing');
+    svg.removeAttribute('data-fired');
+  }
+
   function render() {
+    cool();
     clear(piecesLayer);
     clear(ringsLayer);
     clear(blockLayer);
@@ -84,7 +92,9 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
       var laid = arrange(place, list);
       list.forEach(function (kind, i) {
         var group = make('g', { transform: 'translate(' + round(laid.xs[i]) + ' ' + place.y + ')' });
-        group.appendChild(make('path', { 'class': 'wt', d: KINDS[kind].d }));
+        ['dull', 'fired'].forEach(function (state) {
+          group.appendChild(make('image', { 'class': 'pc-' + state, href: FROM + kind + '-' + state + '.webp', x: -23, y: -45.2, width: 46, height: 50 }));
+        });
         piecesLayer.appendChild(group);
       });
       laid.touch.forEach(function (i) {
@@ -99,7 +109,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     });
     var blocked = load.core.length > 0;
     svg.setAttribute('data-core', blocked ? 'blocked' : 'open');
-    if (blocked) blockLayer.appendChild(make('path', { 'class': 'block', d: 'M152 112 L176 136 M176 112 L152 136' }));
+    if (blocked) blockLayer.appendChild(make('path', { 'class': 'block' }));
     return { touching: touching, blocked: blocked };
   }
 
@@ -168,13 +178,8 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
   places.setAttribute('aria-label', 'Places in the kiln');
   PLACES.forEach(function (place) {
     var button = document.createElement('button');
-    var box = place.box;
     button.type = 'button';
     button.className = 'dk-place';
-    button.style.left = ((box[0] + box[2]) / 2 / WIDE * 100).toFixed(3) + '%';
-    button.style.top = ((box[1] + box[3]) / 2 / TALL * 100).toFixed(3) + '%';
-    button.style.width = ((box[2] - box[0]) / WIDE * 100).toFixed(3) + '%';
-    button.style.height = ((box[3] - box[1]) / TALL * 100).toFixed(3) + '%';
     var label = document.createElement('span');
     label.className = 'vh';
     button.appendChild(label);
@@ -182,6 +187,23 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     placeButtons.push(button);
   });
   stage.appendChild(places);
+
+  function lay() {
+    var view = broad.matches ? [-20, 8, 620, 342] : [-16, 8, 360, 492];
+    svg.setAttribute('viewBox', view.join(' '));
+    svg.querySelector('.stills').setAttribute('transform', broad.matches ? 'translate(352 -190) scale(1.12)' : 'translate(0 42)');
+    PLACES.forEach(function (place, index) {
+      var box = place.box;
+      var style = placeButtons[index].style;
+      style.left = (((box[0] + box[2]) / 2 - view[0]) / view[2] * 100).toFixed(3) + '%';
+      style.top = (((box[1] + box[3]) / 2 - view[1]) / view[3] * 100).toFixed(3) + '%';
+      style.width = ((box[2] - box[0]) / view[2] * 100).toFixed(3) + '%';
+      style.height = ((box[3] - box[1]) / view[3] * 100).toFixed(3) + '%';
+    });
+    window.dispatchEvent(new Event('resize'));
+  }
+  broad.addEventListener('change', lay);
+  lay();
 
   roving(placeButtons, function (at) { pressPlace(PLACES[at]); });
   roving(tray, function (at) {
@@ -207,10 +229,12 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     var count = PLACES.reduce(function (total, place) { return total + load[place.id].length; }, 0);
     if (lid === 'open') { kit.say('Close the top first: the kiln is closed from the top before it is fired.'); return; }
     if (!count) { kit.say('The kiln is empty. Load it first.'); return; }
+    svg.getBoundingClientRect();
+    svg.setAttribute('data-fired', '');
     if (!kit.reduced()) {
       svg.classList.add('is-firing');
       if (firing) clearTimeout(firing);
-      firing = setTimeout(function () { svg.classList.remove('is-firing'); firing = null; }, 4000);
+      firing = setTimeout(function () { svg.classList.remove('is-firing'); firing = null; }, 5000);
     }
     var said = [result.blocked ? 'A piece blocks the centre, so the heat cannot rise freely through it.' : 'The heat rises through the open centre to every slab.'];
     if (result.touching.length === 1) said.push('One pair of pieces touches: they may turn black.');

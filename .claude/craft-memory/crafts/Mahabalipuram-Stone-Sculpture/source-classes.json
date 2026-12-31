@@ -332,5 +332,81 @@
   "grade": "A",
   "group": "Government records",
   "reason": "UNESCO World Heritage Centre page of the listed monuments"
+ },
+ "https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs%2FIPOJournal%2F1_2559_1%2FJournal_101.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Geographical Indications Journal No. 101, the GI Registry's official journal (Varanasi Soft Stone Jali Work)",
+  "apart": false
+ },
+ "https://www.penn.museum/sites/expedition/cambay-beadmaking/": {
+  "kind": "museum magazine article by a scholar",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Expedition is the Penn Museum’s magazine"
+ },
+ "https://archive.org/stream/dli.ministry.25495/ignca-522-rb_djvu.txt": {
+  "kind": "printed book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A printed book read in the Internet Archive scan; not a peer-reviewed article"
+ },
+ "https://archive.org/download/StoneCarvingUP/StoneCarvingUP_djvu.txt": {
+  "kind": "historical primary",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Provincial monograph written to a government order (Allahabad: Government Press, 1906)",
+  "apart": false
+ },
+ "https://www.harappa.com/sites/default/files/pdf/Kenoyer2003_Stone%20Beads%20and%20Pendant%20Making%20Techniques.pdf": {
+  "kind": "scholarly book chapter",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A chapter by the archaeologists who worked at Khambhat, hosted at harappa.com"
+ },
+ "https://censusindia.gov.in/nada/index.php/catalog/31713/download/34894/44955_1961_SEL.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A census monograph; not peer reviewed"
+ },
+ "https://www.harappa.com/sites/default/files/pdf/Kenoyer2004_Sidis%20in%20the%20Agate%20Bead%20Industry%20of%20Western%20Indi.pdf": {
+  "kind": "scholarly book chapter",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A chapter by the archaeologists who worked at Khambhat, hosted at harappa.com"
+ },
+ "https://www.lokmattimes.com/national/up-polls-varanasi-sculptors-urge-modi-government-to-help-revive-their-business/": {
+  "kind": "news article",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "ANI report in Lokmat Times, newspaper",
+  "apart": false
+ },
+ "https://ipindia.nic.in/girindia/journal/Supplementary_Journal_1.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Geographical Indications Journal, Supplementary 1, the GI Registry's official journal (Agates of Cambay)",
+  "apart": false
+ },
+ "https://web.archive.org/web/20250209100251/https://pmc.ncbi.nlm.nih.gov/articles/PMC2796742/": {
+  "kind": "peer-reviewed article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Indian Journal of Occupational and Environmental Medicine"
+ },
+ "https://archive.org/stream/imperialgazettee09grea/imperialgazettee09grea_djvu.txt": {
+  "kind": "government gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An official gazetteer read in the Internet Archive scan; not peer reviewed"
+ },
+ "https://archive.org/stream/cu31924070623545/cu31924070623545_djvu.txt": {
+  "kind": "government gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An official gazetteer read in the Internet Archive scan; not peer reviewed"
  }
 }

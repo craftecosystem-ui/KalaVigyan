@@ -25894,6 +25894,59 @@
           "locator": "§ \"Craft Revival Trust New Delhi, India\""
         }
       ]
+    },
+    "1fac1254-3647-531d-b434-7d24aeee602a": {
+      "text": "The GI registry's document list for application 147 includes a certificate of registration dated 19 March 2009.",
+      "field": "ECONOMICS",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "citations": [
+        {
+          "sourceId": "75f7f28a-8e42-599b-9678-c47a46243460",
+          "quote": "147 - Certificate of Registration - 19-03-2009",
+          "locator": "line 287"
+        }
+      ]
+    },
+    "a026f5b6-201b-563f-bdb1-1615e9b71645": {
+      "text": "In the traditional Japanese procedure, the indigo fermentation mixture is maintained above pH 10.3-10.5 by adding lime hydrate.",
+      "field": "MATERIALS",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "citations": [
+        {
+          "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
+          "quote": "The resulting indigo-reduced fermentation mixture is maintained at a pH greater than 10.3-10.5 by adding lime hydrate (Ca(OH) 2 ) and is stirred once daily.",
+          "locator": "§ \"Traditional Procedures for Indigo Dyeing in Japan\""
+        }
+      ]
+    },
+    "a5761723-d8b3-5547-aa5c-919a865593de": {
+      "text": "Indigo is not soluble in water whereas leucoindigo is; indigo is transformed to leucoindigo by indigo-reducing bacteria.",
+      "field": "MATERIALS",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "citations": [
+        {
+          "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
+          "quote": "Indigo is transformed to leucoindigo by the action of indigo-reducing bacteria (indigo → leucoindigo) ( Figure 1 ). Although indigo is not soluble in water, leucoindigo is soluble in water.",
+          "locator": "§ \"Introduction\""
+        }
+      ]
+    },
+    "3b496f4d-f5c3-410c-b58f-098b6f3eb372": {
+      "text": "In a study of dyeing cotton with madder, 20% harda and 20% potash alum in combination impaired the colour fastness to washing and crocking, and 10% of each, applied in sequence, was the better option.",
+      "field": "CHEMISTRY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "ae30fce8-f590-5cb5-9a8f-f979f376f118",
+          "quote": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+          "locator": "page 20, section 2.2.3"
+        },
+        {
+          "sourceId": "ae30fce8-f590-5cb5-9a8f-f979f376f118",
+          "quote": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+          "locator": "page 18, heading"
+        }
+      ]
     }
   },
   "sources": {
@@ -29264,6 +29317,18 @@
       "kind": "PAPER",
       "reliability": "B",
       "page": "Block-Printing-Of-Akola"
+    },
+    "ae30fce8-f590-5cb5-9a8f-f979f376f118": {
+      "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles",
+      "authors": [
+        "Ashis Kumar Samanta"
+      ],
+      "publisher": "IntechOpen",
+      "year": 2020,
+      "url": "https://doi.org/10.5772/intechopen.92601",
+      "kind": "BOOK_CHAPTER",
+      "reliability": null,
+      "page": "Bagru-Hand-Block-Print"
     }
   }
 }
