@@ -42,14 +42,18 @@ def arm2(pen, sh, wrist, side=1, cloth='kn', sleeve=1.2, kind='fist', hdeg=None,
         else: 
             c=along(sh,el,min(1,sleeve)-.1); a=math.degrees(math.atan2(el[1]-sh[1],el[0]-sh[0])); pen.line(put([(1.4,-5.8),(2.4,0),(1.4,5.8)],c,a),'ln')
     return el,w
-def legs_crossed(pen, hip, G, cloth='td', far=True):
-    """seated on the ground with crossed legs: the far knee, the near thigh, the shin folded back under it, a bare foot"""
+def legs_crossed(pen, hip, G, cloth='td', part='all'):
+    """seated on the ground with crossed legs; part 'far' goes before the upper body, 'near' after it"""
     x=hip[0]
-    if far: pen.solid(limb([(x+4,hip[1]),(x+37,G-13),(x+20,G-5)],[9.5,7.6,5.4],1),cloth)
-    if far: pen.solid(poly(spl([(x+20,G-9),(x+31,G-7),(x+38,G-3.4),(x+37,G-.4),(x+22,G-.6),(x+15,G-4)])),'sk')
-    s=big(limb([(x,hip[1]+1),(x+38,G-7.4),(x+12,G-5)],[11.4,7.4,5],2.4)); pen.solid(s,cloth)
-    pen.line([(x+34,G-3.6),(x+24,G-8),(x+12,G-9)],'ln'); pen.line([(x+8,hip[1]-6),(x+13,hip[1]-1),(x+12,hip[1]+4)],'ln'); pen.line([(x+39,G-11),(x+35,G-9),(x+33,G-5.6)],'ln')
-    pen.solid(poly(spl([(x+4,G-6.4),(x+12,G-7),(x+15,G-3.6),(x+10,G-.4),(x-6,G-.2),(x-10,G-2.6),(x-6,G-4.6)])),'sk')
+    if part in('far','all'):
+        pen.solid(limb([(x+4,hip[1]),(x+38,G-17),(x+22,G-7)],[10,8.4,6],1),cloth)
+        pen.solid(poly(spl([(x+24,G-9),(x+40,G-8),(x+50,G-4.6),(x+52,G-1.6),(x+48,G-.3),(x+30,G-.3),(x+22,G-3)])),'sk'); pen.line([(x+49.4,G-.8),(x+49.6,G-2.6)],'ln')
+    if part in('near','all'):
+        s=big(limb([(x-1,hip[1]+1.5),(x+20,G-13),(x+41,G-9.6),(x+18,G-6)],[12.2,11.4,8.4,6],3)); s=s.intersection(poly([(x-60,G-60),(x+90,G-60),(x+90,G),(x-60,G)]))
+        pen.solid(big(s),cloth); pen.line([(x+38,G-4),(x+27,G-7.4),(x+14,G-7.6)],'ln'); pen.line([(x+8,G-20.5),(x+14,G-16),(x+13,G-11)],'ln'); pen.line([(x+44,G-13.6),(x+38.6,G-12),(x+36.4,G-9)],'ln')
+def joint(pen, el, upper, cls='sk', r=7):
+    """hides the seam where a moving forearm is laid over an upper arm"""
+    pen.path(upper.intersection(Point(el).buffer(r)).buffer(-.42),cls)
 def legs_squat(pen, hip, G, foot_x, cloth='td', bare=False):
     f=foot_x
     for dx in (5,0):
