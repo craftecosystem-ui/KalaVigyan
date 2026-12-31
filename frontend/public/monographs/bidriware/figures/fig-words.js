@@ -40,6 +40,7 @@ BP.figure('fig-words', function (fig, kit) {
   var turn = document.createElement('div');
   var at = 0;
   big.className = 'wo-big';
+  big.setAttribute('data-drawing', '');
   turn.className = 'wo-turn';
   function open(one) { return !one.classList.contains('dim'); }
   function tell(index, still) {

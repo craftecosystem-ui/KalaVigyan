@@ -140,21 +140,30 @@ jobs:
         working-directory: frontend
         run: npm ci && npx playwright install --with-deps chromium
 
-      - name: Build this branch on the live site's public data
+      - name: Serve the live site's public data with this branch's own Kutch Ajrakh document
+        env:
+          LIVE: ${{ vars.API_BASE_URL }}
+        run: |
+          (node tools/nothing_lost/branch-data.mjs "$LIVE" 8000 > branch-data.log 2>&1 &)
+          for try in $(seq 20); do curl -sf -o /dev/null http://127.0.0.1:8000/branch-data && break; sleep 1; done
+
+      - name: Build this branch on that data
         working-directory: frontend
         env:
-          API_ORIGIN: ${{ vars.API_BASE_URL }}
+          API_ORIGIN: http://127.0.0.1:8000
           NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
           NEXT_TELEMETRY_DISABLED: "1"
         run: npm run build > build.log 2>&1 || { sleep 60; npm run build > build.log 2>&1; } || { sleep 180; npm run build > build.log 2>&1; } || { tail -60 build.log; exit 1; }
 
       - name: Compare with the live page
         env:
-          API_ORIGIN: ${{ vars.API_BASE_URL }}
+          API_ORIGIN: http://127.0.0.1:8000
           NEXT_PUBLIC_API_URL: ${{ vars.API_BASE_URL }}
         run: |
           (cd frontend && npm run start > start.log 2>&1 &)
           for try in $(seq 60); do curl -sf -o /dev/null http://localhost:3000/crafts && break; sleep 2; done
+          curl -sf -o /dev/null http://localhost:3000/crafts/Kutch-Ajrakh/monograph
+          test "$(curl -sf http://127.0.0.1:8000/branch-data)" -gt 0 || { echo "The page was not drawn from this branch's document"; exit 1; }
           node tools/nothing_lost/check.mjs /crafts/Kutch-Ajrakh/monograph --old "${{ vars.WEB_ORIGIN || 'https://kalavigyan.vercel.app' }}" --new http://localhost:3000 --out "$RUNNER_TEMP/nothing-lost"
 
       - name: Keep the report

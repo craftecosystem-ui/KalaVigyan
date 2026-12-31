@@ -398,8 +398,7 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "apart": false,
-  "byline": "Wikipedia contributors",
-  "hide": true
+  "byline": "Wikipedia contributors"
  },
  "https://en.wikipedia.org/wiki/Nizamabad_black_clay_pottery": {
   "kind": "encyclopedia article",
@@ -423,8 +422,7 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors",
-  "hide": true
+  "byline": "Wiktionary contributors"
  },
  "https://en.wiktionary.org/wiki/भट्ठी": {
   "kind": "dictionary entry",
@@ -432,8 +430,7 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors",
-  "hide": true
+  "byline": "Wiktionary contributors"
  },
  "https://gaatha.org/Craft-of-India/khavda-pottery-kutch-gujarat/": {
   "kind": "web article",
