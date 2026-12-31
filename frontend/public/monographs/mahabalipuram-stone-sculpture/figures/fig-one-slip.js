@@ -8,7 +8,9 @@ BP.figure('fig-one-slip', function (fig, kit) {
   var hit = fig.querySelector('.sp-hit');
   var mend = fig.querySelector('.sp-mend');
   var act = fig.querySelector('.sp-act');
+  var him = fig.querySelector('.sp-him');
   function set(broken) {
+    him.classList.toggle('whole', !broken);
     whole.style.display = broken ? 'none' : 'inline';
     broke.style.display = broken ? 'inline' : 'none';
     word.style.display = broken ? 'inline' : 'none';
