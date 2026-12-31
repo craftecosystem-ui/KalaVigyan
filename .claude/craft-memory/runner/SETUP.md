@@ -27,7 +27,7 @@ The run asks nothing of a person. It stops before the usage limit, and the next 
 
 `touched-pages.mjs` names the handmade pages a pull request changes, and every one of them when it changes the shared kit (`frontend/public/monographs/kit/`, its notes aside), this runner or the workflow. The `Craft page` workflow shares them out over four machines and holds each to all its gates with a full `--gates-only` render; `held-gates.mjs` reads the reports and ends red for a page that fails or was not measured. Kutch Ajrakh is held in its own job by the same rule.
 
-A gate is relaxed for a page only in `relaxed-gates.json`, with the page, the gate, the written reason, and how far it goes: the rules it lets through (`rules`) or the most bytes (`atMost`). Anything beyond that is red.
+A gate is relaxed for a page only in `relaxed-gates.json`, with the page, the gate, the written reason, and how far it goes: the rules it lets through with the most places for each (`rules`), or the most bytes (`atMost`). Anything beyond that is red, one place more too; a page that ends green this way is named "passed with written exceptions" in the log.
 
 ## A quick render from a lane branch
 
