@@ -1,11 +1,12 @@
 export function servedItems(given) {
-  const { html, corrections = [], shapes = [], side = "was" } = typeof given === "string" ? { html: given } : given;
+  const { html, corrections = [], shapes = [], replaced = [], side = "was" } = typeof given === "string" ? { html: given } : given;
   const page = new DOMParser().parseFromString(html, "text/html");
   const root = page.querySelector("main");
   if (!root) throw new Error("no main");
   const names = window.kvNamesOf(page);
   const [quotes, tallies] = [names.quotes(), names.tallies()];
   const shaped = window.kvShapedIn ? window.kvShapedIn(root, shapes) : [];
+  const swapped = new Map((window.kvReplacedIn ? window.kvReplacedIn(root, replaced, side) : []).map((el, at) => [el ?? at, null]));
   const redrawn = new Set(shaped.filter((el, at) => el && shapes[at].redrawn));
   const moved = new Map(shaped.flatMap((el, at) => (el && shapes[at].moved ? [[el, []]] : [])));
   names.rewritten(root);
@@ -48,7 +49,8 @@ export function servedItems(given) {
     open.length = within;
   };
   const entered = (node) => {
-    if (moved.has(node)) apart(node, (own) => moved.get(node).push(...own));
+    if (swapped.has(node)) apart(node, (own) => swapped.set(node, own));
+    else if (moved.has(node)) apart(node, (own) => moved.get(node).push(...own));
     else visited(node);
   };
   const notes = new Set();
@@ -71,7 +73,7 @@ export function servedItems(given) {
       return;
     }
     if (name === "figure" || node.hasAttribute("data-component")) {
-      figures.push({ id: node.id || node.getAttribute("data-component") || "", name: flat((node.querySelector(".chart-title, h2, h3, h4, figcaption") ?? node).textContent).slice(0, 70), mark: isRedrawn(node) ? "redrawn" : hash(markup(node)), items: [] });
+      figures.push({ id: node.id || node.getAttribute("data-component") || "", name: flat((node.querySelector(".chart-title, h2, h3, h4, figcaption") ?? node).textContent).slice(0, 70), mark: isRedrawn(node) ? "redrawn" : hash(markup(node)), replaced: [...swapped.keys()].some((one) => typeof one === "object" && one.contains(node)), items: [] });
       open.push(figures.at(-1));
     }
     if (name === "img" || name === "source" || name === "video" || name === "audio" || name === "iframe") put(`${name} | ${node.getAttribute("src") ?? ""} ${node.getAttribute("srcset") ?? ""} | ${node.getAttribute("alt") ?? node.getAttribute("title") ?? ""}`);
@@ -99,14 +101,15 @@ export function servedItems(given) {
   visit(root);
   for (const figure of redrawn) if (figure) items.push(...(drawnWords.get(figure) ?? []).sort().map((word) => `drawn word | ${word}`));
   items.push(...[...moved.values()].flat(), ...[...notes].sort());
-  return { items, figures, quotes, tallies, corrected, shaped: shaped.map(Boolean) };
+  return { items, figures: figures.filter((figure) => !figure.replaced), quotes, tallies, corrected, shaped: shaped.map(Boolean), swapped: [...swapped.values()] };
 }
 
-export function installEyes({ known: before, corrections = [], shapes = [], freed = [], side = "was" } = {}) {
+export function installEyes({ known: before, corrections = [], shapes = [], replaced = [], freed = [], side = "was" } = {}) {
   const free = side === "was" ? new Set(freed.map((one) => one.freed)) : new Set();
   const markOf = (part, name) => (name === "hidden" && part.matches("button.kcite") && free.has(part.closest("figure[id]")?.id) ? null : part.getAttribute(name));
   const root = document.querySelector("main");
   (window.kvShapedIn ? window.kvShapedIn(root, shapes) : []).forEach((el, at) => el?.setAttribute(shapes[at].redrawn ? "data-kv-redrawn" : "data-kv-moved", ""));
+  for (const el of window.kvReplacedIn ? window.kvReplacedIn(root, replaced, side) : []) el?.setAttribute("data-kv-replaced", "");
   const known = before && new Set(before.ids);
   const knownSources = before && new Set(before.sources);
   const knownCredits = before && new Set(before.credits);
@@ -116,7 +119,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], free
     return Boolean(knownSources && row && !knownSources.has(names.sourceOf(row.getAttribute("data-g"))));
   };
   const flat = (text) => text.replace(/\s+/g, " ").trim();
-  const added = (el) => Boolean(el.closest("[data-drawing]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
+  const added = (el) => Boolean(el.closest("[data-drawing], [data-kv-replaced]")) || newSource(el) || newCredit(el) || Boolean(known && el.closest("figure[id]") && !known.has(el.closest("figure[id]").id));
   const newCredit = (el) => {
     const line = el.closest("#kv-credit-list > *");
     return Boolean(knownCredits && line && !knownCredits.has(flat(line.textContent)));
@@ -133,7 +136,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], free
   const words = (el) => {
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
-    for (const part of copy.querySelectorAll("[data-drawing], script, style")) part.remove();
+    for (const part of copy.querySelectorAll("[data-drawing], [data-kv-replaced], script, style")) part.remove();
     for (const row of copy.querySelectorAll(".kv-src-li")) if (newSource(row)) row.remove();
     for (const line of [...copy.querySelectorAll("#kv-credit-list > *")]) if (newCredit(line)) line.remove();
     for (const svg of copy.querySelectorAll("[data-kv-redrawn] svg")) svg.remove();
@@ -142,21 +145,40 @@ export function installEyes({ known: before, corrections = [], shapes = [], free
     for (const svg of copy.querySelectorAll("svg")) svg.replaceWith([...svg.querySelectorAll("text")].map((part) => flat(part.textContent)).sort().join(" "));
     if (known) for (const figure of copy.querySelectorAll("figure[id]")) if (!known.has(figure.id)) figure.remove();
     names.rewritten(copy);
-    window.kvCorrectedIn(copy, corrections, side);
+    let room = copy;
+    for (let above = el.parentElement?.closest("figure[id], section[id]"); corrections.length && above; above = above.parentElement?.closest("figure[id], section[id]")) {
+      const shell = document.createElement(above.localName);
+      shell.id = above.id;
+      shell.append(room);
+      room = shell;
+    }
+    const scope = document.createElement("div");
+    scope.append(room);
+    window.kvCorrectedIn(scope, corrections, side);
     for (const part of copy.querySelectorAll("*")) part.after(" ");
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
     return dayOfReading(flat(copy.textContent));
   };
-  const asCorrected = (el, said) => corrections.filter((one) => el.closest(`[id="${one.figure}"]`)).reduce((text, one) => text.replace(one[side], () => `[corrected: ${one.reason}]`), said);
+  const holds = (el, one) => {
+    const chapter = el.closest(`[id="${one.figure}"]`);
+    if (!chapter || !one.among || side === "was") return Boolean(chapter);
+    const walker = document.createTreeWalker(chapter, 4);
+    const nodes = [];
+    while (walker.nextNode()) if (walker.currentNode.data.includes(one.now)) nodes.push(walker.currentNode);
+    const named = corrections.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length;
+    return nodes.slice(0, named).some((node) => el.contains(node));
+  };
+  const asCorrected = (el, said) => corrections.filter((one) => holds(el, one)).reduce((text, one) => text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`), said);
   const called = (el) => {
-    if (el.matches(".src-line")) return `the sources of ${place(el).id || flat(place(el).textContent).slice(0, 40)}`;
-    if (el.localName === "figure" && el.id) return `figure#${el.id}`;
+    if (el.matches(".src-line")) return { name: `the sources of ${place(el).id || flat(place(el).textContent).slice(0, 40)}` };
+    if (el.localName === "figure" && el.id) return { name: `figure#${el.id}` };
     const copy = document.createElement(el.parentElement?.closest("blockquote, q") ? "blockquote" : "div");
     if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
     const said = flat(named.getAttribute("aria-label") || named.getAttribute("alt") || named.textContent || el.getAttribute("class") || "");
-    return `${el.localName}${el.id ? `#${el.id}` : ""} ${asCorrected(el, said).slice(0, 90)}`;
+    const [kind, full] = [`${el.localName}${el.id ? `#${el.id}` : ""}`, asCorrected(el, said)];
+    return { name: `${kind} ${full.slice(0, 90)}`, full: `${kind} ${full}` };
   };
   const CONTROLS = "button:not(.kcite, .kcite *), summary, select, input:not([type=hidden]), [role=button]:not(.kcite, .kcite *), [role=tab], [role=slider]";
   const listed = (el) => (el.matches(".kv-sources .src[data-g]") ? names.sourceOf(el.getAttribute("data-g")) : undefined);
@@ -180,13 +202,13 @@ export function installEyes({ known: before, corrections = [], shapes = [], free
   };
   window.kvEyes = {
     known: () => ({ ids: [...root.querySelectorAll("figure[id]")].map((el) => el.id), sources: names.sourceIds(), credits: [...root.querySelectorAll("#kv-credit-list > *")].map((line) => flat(line.textContent)) }),
-    seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg, [data-notes]") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ name: called(el), shown: shown(el) })),
+    seen: () => all("figure, img, svg, video, canvas, table, iframe, button, input, select, summary, a[href], p, li, h1, h2, h3, h4, dt, dd").filter((el) => !el.closest("svg svg, [data-notes]") && (!/^(p|li|h\d|dt|dd)$/.test(el.localName) || flat(el.textContent))).map((el) => ({ ...called(el), shown: shown(el) })),
     count: () => controls.length,
     near: (at) => controls[at].isConnected && controls[at].scrollIntoView({ block: "center", behavior: "instant" }),
     use: (at) => {
       const el = controls[at];
       if (!el.isConnected) return { name: "gone", skipped: true };
-      const name = `${place(el).id ? `${place(el).id}: ` : ""}${called(el)}`;
+      const name = `${place(el).id ? `${place(el).id}: ` : ""}${called(el).name}`;
       if (!shown(el) || el.disabled) return { name, skipped: true };
       el.scrollIntoView({ block: "center", behavior: "instant" });
       const box = el.getBoundingClientRect();

@@ -20,6 +20,10 @@ on:
       - "tools/nothing_lost/**"
       - ".github/workflows/nothing-lost.yml"
   workflow_dispatch:
+    inputs:
+      only:
+        description: One page to compare, such as kutch-ajrakh; leave it empty for all
+        default: ""
 
 permissions:
   contents: read
@@ -43,14 +47,18 @@ jobs:
 
       - name: Name them
         id: pages
+        env:
+          ONLY: ${{ inputs.only }}
         run: |
           set -euo pipefail
+          if [ "$ONLY" = kutch-ajrakh ]; then echo "pages=[]" | tee -a "$GITHUB_OUTPUT"; exit 0; fi
           folder=frontend/public/monographs
           all=$(git ls-tree --name-only -d origin/main $folder/ | xargs -n1 basename | grep -vxE 'kit|kutch-ajrakh' | while read -r page; do if git cat-file -e "origin/main:$folder/$page/index.html" 2>/dev/null; then echo "$page"; fi; done)
           joined=origin/main; case "$GITHUB_REF_NAME" in pass2/*) if git rev-parse -q --verify origin/try-maps > /dev/null; then joined=origin/try-maps; fi ;; esac
           changed=$(git diff --name-only "$joined...HEAD")
           own=$(for page in $all; do if grep -qE "^($folder/$page/|frontend/app/monographs/wide/$page\.css)" <<< "$changed"; then echo "$page"; fi; done)
           case "$GITHUB_REF_NAME" in pass2/*) pages=$own ;; *) pages=$all ;; esac
+          if [ -n "$ONLY" ]; then pages=$(grep -xF -- "$ONLY" <<< "$all"); fi
           if [ -z "$pages" ]; then echo "::error::Nothing was compared: every page of this branch is already in $joined, and the verdict is that of its own run."; exit 1; fi
           echo "pages=$(jq -cRn '[inputs | select(length > 0)]' <<< "$pages")" | tee -a "$GITHUB_OUTPUT"
 
@@ -122,7 +130,7 @@ jobs:
 
   ajrakh:
     name: Every piece of the live Kutch Ajrakh page still stands and works
-    if: github.repository == 'craftecosystem-ui/KalaVigyan' && !startsWith(github.ref_name, 'pass2/')
+    if: github.repository == 'craftecosystem-ui/KalaVigyan' && !startsWith(github.ref_name, 'pass2/') && (!inputs.only || inputs.only == 'kutch-ajrakh')
     runs-on: ubuntu-26.04
     timeout-minutes: 60
     steps:

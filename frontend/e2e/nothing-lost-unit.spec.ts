@@ -260,3 +260,53 @@ test("a paragraph named as moved may stand elsewhere, whole", async ({ page: bro
   expect(await shapeLosses(browserPage, was, now, [named])).toEqual([]);
   expect(await shapeLosses(browserPage, was, now.replace('href="/x"', 'href="/y"'), [named])).toEqual(["link | /x"]);
 });
+
+test("a mark that still names every source main gave it is seen, one that lost a source is not", async () => {
+  const { compareSeen } = (await import(join(TOOL, "compare.mjs"))) as { compareSeen: (before: unknown[], after: unknown[]) => { hidden: string[] } };
+  const seen = (full: string, shown = true) => ({ name: full.slice(0, 90), full, shown });
+  const [two, three] = ["button Source Dyeing cotton fabrics is an ancient art + The GI Journal", "button Source Alizarin, a web book + Dyeing cotton fabrics is an ancient art + The GI Journal"].map((said) => seen(said));
+  const more = seen("p One more sentence stands here.");
+  expect(compareSeen([two], [three, more]).hidden).toEqual([]);
+  expect(compareSeen([three], [two, more]).hidden).toEqual([three.name]);
+  expect(compareSeen([two], [{ ...three, shown: false }, more]).hidden).toEqual([two.name]);
+  expect(compareSeen([two, two], [three, more, more]).hidden).toEqual([two.name]);
+  expect(compareSeen([seen("p Alizarin is a red dye of madder.")], [seen("p Alizarin is a dye of madder."), more]).hidden).toHaveLength(1);
+  expect(compareSeen([seen("li Next")], [seen("li Next to it"), more]).hidden).toEqual(["li Next"]);
+});
+
+test("a figure that takes another's place tells each of its pieces, by the same words or by the ones named", async ({ page: browserPage }) => {
+  const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) };
+  const entry = { page: "a", replaced: "Map of four places and their rivers", by: "Map of two districts and their rivers", told: [["Nearest river", "Nearest large river"]], reason: "the values are the district's" };
+  expect(tool.replacedFor([entry], "a")).toEqual([entry]);
+  expect(tool.replacedFor([entry], "b")).toEqual([]);
+  expect(() => tool.replacedFor([{ ...entry, told: [["River"]] }], "a")).toThrow("told");
+  expect(() => tool.replacedFor([{ ...entry, by: "Map" }], "a")).toThrow("20 letters");
+  await browserPage.evaluate(`void (window.kvNamesOf = ${tool.namesOf}, window.kvReplacedIn = ${tool.replacedIn})`);
+  const drawn = (title: string, body: string) => `<main><p>Before it.</p><figure><h3>${title}</h3>${body}</figure><p>After it.</p></main>`;
+  const was = drawn(entry.replaced, "<p>Nearest river</p><p>192.3 km</p><a href='/x'>Source</a>");
+  const found = async (now: string, list: unknown[]) => {
+    const read = (html: string, side: string) => browserPage.evaluate(tool.servedItems, { html, replaced: list, side });
+    const [old, fresh] = [await read(was, "was"), await read(now, "now")];
+    const { items, figures } = tool.comparePages(old, fresh);
+    return [...items.missing, ...figures.missing.map(() => "figure missing"), ...tool.replacedFaults(list, old.swapped, fresh.swapped)];
+  };
+  const now = drawn(entry.by, "<p>Nearest large river</p><p>192.3 km</p><a href='/x'>Source</a><p>More</p>");
+  expect(await found(now, [])).toContain("figure missing");
+  const named = [{ ...entry, told: [...entry.told, [entry.replaced, entry.by]] }];
+  expect(await found(now, named)).toEqual([]);
+  expect(await found(now, [entry])).toEqual([`${entry.replaced}: text | ${entry.replaced}`]);
+  expect(await found(now.replace("192.3", "192.8"), named)).toEqual([`${entry.replaced}: text | 192.3 km`]);
+  expect(await found(now.replace("/x", "/y"), named)).toEqual([`${entry.replaced}: link | /x`]);
+  expect(await found(now.replace("Before it.", ""), named)).toEqual(["text | Before it."]);
+  expect((await found(now.replace(entry.by, "Another map"), named)).join()).toContain("not on this page");
+});
+
+test("new words that stand elsewhere too are named among how many they stand", async ({ page: browserPage }) => {
+  const chapter = (words: string) => MAIN.replace("<main>", `<main><section id="steps">${words}</section>`);
+  const was = chapter("<p><b>Plate 4</b>, step 1</p><p><b>Plate 3</b> shows it</p>");
+  const now = chapter("<p><b>Plate 3</b>, step 1</p><p><b>Plate 3</b> shows it</p>");
+  const named = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", reason: "the step is of plate 3" };
+  expect(await losses(browserPage, now, was, [named])).not.toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, among: 2 } as Correction])).toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, among: 3 } as Correction])).not.toEqual([]);
+});
