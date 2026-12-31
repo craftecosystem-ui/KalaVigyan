@@ -47,13 +47,14 @@ BP.figure('fig-words', function (fig, kit) {
     big.textContent = '';
     ['blockquote', '.wo-b'].forEach(function (part) {
       var copy = cards[at].querySelector(part).cloneNode(true);
-      copy.querySelectorAll('.kcite, sup').forEach(function (one) { one.remove(); });
       copy.querySelectorAll('[id]').forEach(function (one) { one.removeAttribute('id'); });
-      copy.querySelectorAll('[data-src]').forEach(function (one) { one.removeAttribute('data-src'); });
       big.appendChild(copy);
     });
     cards.forEach(function (one, place) { one.classList.toggle('now', place === at); });
-    if (!still) kit.say(big.textContent);
+    if (still) return;
+    var said = big.cloneNode(true);
+    said.querySelectorAll('.kcite').forEach(function (one) { one.remove(); });
+    kit.say(said.textContent);
   }
   [['Back', -1], ['Next voice', 1]].forEach(function (move) {
     var button = document.createElement('button');
