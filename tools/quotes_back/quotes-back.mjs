@@ -13,7 +13,7 @@ const LINE_CLASS = "fig-cap fig-words";
 const LINE_TEXT = "What this figure draws on, in its sources’ own words.";
 const BEFORE_HEAD = "Also listed on this page before";
 const BEFORE = /\n<div class="sources kv-sources" id="kv-sources-before">[^\n]*<\/div>/;
-const UNREAD_BOOK = { reliability: "B", group: "Scholarship", workKind: "scholarly book, its words not yet read here" };
+const UNREAD_BOOK = { reliability: "B", group: "Scholarship", authors: ["A book whose words are not yet read here"], workKind: undefined };
 const NO_WORK = /^(General (textile knowledge|observation|physics analogy|chemistry|construction knowledge|physiology)\b|DCH Science Behind Craft programme\b)/;
 const PASSING = /^(x-amz-[a-z-]+|utm_[a-z]+|expires|signature|key-pair-id|policy|token|fbclid|gclid|error|code)$/i;
 const USAGE = "usage: node tools/quotes_back/quotes-back.mjs --stored <folder> (--page <slug> | --all) [--blocks <file>] [--list <file>] [--check]";
