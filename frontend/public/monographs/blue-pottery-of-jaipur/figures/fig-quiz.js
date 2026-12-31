@@ -49,4 +49,33 @@ BP.figure('fig-quiz', function (fig, kit) {
       });
     });
   });
+
+  var bar = fig.querySelector('.qz-go');
+  var back = bar.querySelector('[data-back]');
+  var next = bar.querySelector('[data-on]');
+  var all = bar.querySelector('[data-all]');
+  var place = bar.querySelector('.qz-at');
+  var at = 0;
+
+  function ask(index, quiet) {
+    at = Math.max(0, Math.min(items.length - 1, index));
+    items.forEach(function (item, one) { item.classList.toggle('is-on', one === at); });
+    back.disabled = at === 0;
+    next.disabled = at === items.length - 1;
+    place.textContent = (at + 1) + ' of ' + items.length;
+    if (!quiet) kit.say('Question ' + (at + 1) + ' of ' + items.length + '. ' + tally());
+  }
+
+  back.addEventListener('click', function () { ask(at - 1); });
+  next.addEventListener('click', function () { ask(at + 1); });
+  all.addEventListener('click', function () {
+    var on = fig.classList.toggle('is-all');
+    all.setAttribute('aria-pressed', String(on));
+    back.hidden = next.hidden = place.hidden = on;
+    kit.say(on ? 'All eleven questions shown.' : 'One question at a time.');
+  });
+
+  fig.classList.add('is-one');
+  bar.hidden = false;
+  ask(0, true);
 });

@@ -236,5 +236,27 @@
     "covered": "fig-two-hundred",
     "by": "All eight questions side by side",
     "reason": "The eight small drawings stand behind this button; the large one answers the same eight questions one at a time."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-kite",
+    "reason": "The kite fight stands over the full width, and the reader draws the potter's string; the three tellings, the record, the dish and the table keep every word."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-kite",
+    "by": "Read the three tellings",
+    "reason": "The tellings come one by one once the string is cut; the button shows them at once, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-quiz",
+    "reason": "One large question at a time; all eleven, their answers and their sources are kept."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-quiz",
+    "by": "All eleven at once",
+    "reason": "One question is asked at a time; the button shows all eleven, and so does the page without script and in print."
   }
 ]
