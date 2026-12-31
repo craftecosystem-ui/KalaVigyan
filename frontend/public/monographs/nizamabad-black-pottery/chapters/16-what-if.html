@@ -92,7 +92,7 @@
 @media (min-width: 1024px) { #fig-what-if .wi-lab { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } #what-if .wi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } #not-measured .wi-nm-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-5); } }
 @media print { #fig-what-if .wi-ctl .fig-key, #fig-what-if .wi-reset { display: none; } }
 #what-if .wi-card { display: flex; flex-direction: column; }
-#what-if .wi-card > .fig-body { order: -1; }
+#what-if .wi-card > .fig-body { order: -1; margin-block-end: var(--space-3); }
 @media print { #what-if .wi-grid { display: block; } #what-if .wi-card { break-inside: avoid; margin-block-end: 18px; } #what-if .wi-card .fig-body svg { max-width: 260px; } }
 </style>
 <div class="kv-wrap kv-chapter">

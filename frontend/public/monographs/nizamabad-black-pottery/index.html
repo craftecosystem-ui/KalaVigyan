@@ -3998,7 +3998,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (min-width: 1024px) { #fig-what-if .wi-lab { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } #what-if .wi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } #not-measured .wi-nm-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-5); } }
 @media print { #fig-what-if .wi-ctl .fig-key, #fig-what-if .wi-reset { display: none; } }
 #what-if .wi-card { display: flex; flex-direction: column; }
-#what-if .wi-card > .fig-body { order: -1; }
+#what-if .wi-card > .fig-body { order: -1; margin-block-end: var(--space-3); }
 @media print { #what-if .wi-grid { display: block; } #what-if .wi-card { break-inside: avoid; margin-block-end: 18px; } #what-if .wi-card .fig-body svg { max-width: 260px; } }
 #kin .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #fig-kin-shared .lt-keys { margin-block: var(--space-3); }
@@ -7024,7 +7024,7 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <path class="fing" d="M111.9 117.6 C111.1 118.2 107.0 120.1 107.0 121.3 C107.0 122.6 111.1 124.4 111.9 125.0"/>
 <path class="fing" d="M105.7 139.9 C104.9 140.5 100.8 142.4 100.8 143.6 C100.8 144.9 104.9 146.7 105.7 147.4"/>
 <path class="fing" d="M107.0 153.6 C106.1 154.2 102.0 156.0 102.0 157.3 C102.0 158.5 106.1 160.4 107.0 161.0"/>
-</svg></div><div><svg viewBox="0 0 328 334" data-fit role="img" aria-labelledby="fig-low-stool-mt fig-low-stool-md"><title id="fig-low-stool-mt">Where the work aches: the Nizamabad potters' words beside four studies of India's potters and clay workers</title><desc id="fig-low-stool-md">Seven body sites across: neck, shoulder, wrist, lower back, hip, knee, legs. One row for each account. Nizamabad's potters at the Centre's workshop say the shoulder, the wrist, the lower back and, working standing, the legs. In Pottery Town, Bengaluru, 72 per cent of potters and statue makers felt it in the lower back, 58 per cent in the neck and shoulders, and some in the wrists. Of 80 potters in Paschim Medinipur, 60 per cent or more had disorders in the neck, shoulder, lower back, hip and knee. Ghurni's clay-doll sculptors complained most of the shoulder and lower back. Every one of 30 Jaipur blue-pottery workers reported the lower back and the knee. Circle area is the share where a study measured it; a ring marks a site named without a share.</desc>
+</svg></div><div><svg viewBox="0 0 328 360" data-fit role="img" aria-labelledby="fig-low-stool-mt fig-low-stool-md"><title id="fig-low-stool-mt">Where the work aches: the Nizamabad potters' words beside four studies of India's potters and clay workers</title><desc id="fig-low-stool-md">Seven body sites across: neck, shoulder, wrist, lower back, hip, knee, legs. One row for each account. Nizamabad's potters at the Centre's workshop say the shoulder, the wrist, the lower back and, working standing, the legs. In Pottery Town, Bengaluru, 72 per cent of potters and statue makers felt it in the lower back, 58 per cent in the neck and shoulders, and some in the wrists. Of 80 potters in Paschim Medinipur, 60 per cent or more had disorders in the neck, shoulder, lower back, hip and knee. Ghurni's clay-doll sculptors complained most of the shoulder and lower back. Every one of 30 Jaipur blue-pottery workers reported the lower back and the knee. Circle area is the share where a study measured it; a ring marks a site named without a share.</desc>
 <text class="lab strong" x="26" y="14" text-anchor="middle">neck</text>
 <text class="lab strong" x="72" y="30" text-anchor="middle">shoulder</text>
 <text class="lab strong" x="118" y="14" text-anchor="middle">wrist</text>
@@ -7045,7 +7045,7 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <circle class="none" cx="256" cy="76" r="1.6"/>
 <circle class="said own" cx="302" cy="76" r="7"/>
 <text class="ax" x="302" y="99" text-anchor="middle">said</text>
-<line class="row-rule" x1="4" y1="102" x2="324" y2="102"/>
+<g transform="translate(0 6)"><line class="row-rule" x1="4" y1="100" x2="324" y2="100"/>
 <text class="lab" x="4" y="117">Pottery Town, Bengaluru: % in discomfort</text>
 <circle class="share" cx="26" cy="134" r="9.9"/>
 <text class="ax" x="26" y="157" text-anchor="middle">58%</text>
@@ -7057,8 +7057,8 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <text class="ax" x="164" y="157" text-anchor="middle">72%</text>
 <circle class="none" cx="210" cy="134" r="1.6"/>
 <circle class="none" cx="256" cy="134" r="1.6"/>
-<circle class="none" cx="302" cy="134" r="1.6"/>
-<line class="row-rule" x1="4" y1="160" x2="324" y2="160"/>
+<circle class="none" cx="302" cy="134" r="1.6"/></g>
+<g transform="translate(0 12)"><line class="row-rule" x1="4" y1="158" x2="324" y2="158"/>
 <text class="lab" x="4" y="175">Paschim Medinipur, 80 potters: disorders</text>
 <circle class="share" cx="26" cy="192" r="10.1"/>
 <text class="ax" x="26" y="215" text-anchor="middle">60+%</text>
@@ -7071,8 +7071,8 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <text class="ax" x="210" y="215" text-anchor="middle">60+%</text>
 <circle class="share" cx="256" cy="192" r="10.1"/>
 <text class="ax" x="256" y="215" text-anchor="middle">60+%</text>
-<circle class="none" cx="302" cy="192" r="1.6"/>
-<line class="row-rule" x1="4" y1="218" x2="324" y2="218"/>
+<circle class="none" cx="302" cy="192" r="1.6"/></g>
+<g transform="translate(0 18)"><line class="row-rule" x1="4" y1="216" x2="324" y2="216"/>
 <text class="lab" x="4" y="233">Ghurni clay-doll sculptors: most complaints</text>
 <circle class="none" cx="26" cy="250" r="1.6"/>
 <circle class="said" cx="72" cy="250" r="7"/>
@@ -7082,8 +7082,8 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <text class="ax" x="164" y="273" text-anchor="middle">most</text>
 <circle class="none" cx="210" cy="250" r="1.6"/>
 <circle class="none" cx="256" cy="250" r="1.6"/>
-<circle class="none" cx="302" cy="250" r="1.6"/>
-<line class="row-rule" x1="4" y1="276" x2="324" y2="276"/>
+<circle class="none" cx="302" cy="250" r="1.6"/></g>
+<g transform="translate(0 24)"><line class="row-rule" x1="4" y1="274" x2="324" y2="274"/>
 <text class="lab" x="4" y="291">Jaipur, 30 blue-pottery workers: all of them</text>
 <circle class="none" cx="26" cy="308" r="1.6"/>
 <circle class="none" cx="72" cy="308" r="1.6"/>
@@ -7093,7 +7093,7 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <circle class="none" cx="210" cy="308" r="1.6"/>
 <circle class="share" cx="256" cy="308" r="13.0"/>
 <text class="ax" x="256" y="331" text-anchor="middle">100%</text>
-<circle class="none" cx="302" cy="308" r="1.6"/>
+<circle class="none" cx="302" cy="308" r="1.6"/></g>
 </svg></div></div></div>
 <div class="fig-notes"><div><h4>Nizamabad, sitting</h4><p><span class="s" data-src="3b7644fe">Sitting at the work brings lower back pain and a paunch, a potter at the Centre’s 2026 workshop said, for those who sit 8 hours a <span class="nw">day.<button class="kcite" type="button" data-c="f:3b7644fe-438f-4e8c-babf-7f80e5b13f14" data-g="g70" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 70" aria-description="Field interview with Nizamabad's black potters: the body at work…">70</button></span></span> <span class="s" data-src="4fad456a">The potters sit on a low seat or stool; a chair still means bending down but gives the feet and hands support, while working standing makes the legs <span class="nw">hurt.<button class="kcite" type="button" data-c="f:4fad456a-00f0-4608-b8b4-2ce0c681cb90" data-g="g70" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 70" aria-description="Field interview with Nizamabad's black potters: the body at work…">70</button></span></span> <span class="s" data-src="4b118386">Theirs is home-based work done for themselves, a Nizamabad potter at the Centre’s 2026 workshop said, not under anyone, often until late at night, with a walk or a rest every two <span class="nw">hours.<button class="kcite" type="button" data-c="f:4b118386-51f9-4e77-aa97-a3a6ca84c6a4" data-g="g70" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 70" aria-description="Field interview with Nizamabad's black potters: the body at work…">70</button></span></span></p></div><div><h4>Four studies elsewhere</h4><p>One row each in the matrix: Pottery Town, Bengaluru; Paschim Medinipur; Ghurni’s clay-doll makers; Jaipur’s blue pottery.</p><details class="fig-table"><summary>The four studies, in their words</summary><p><span class="s" data-src="16b4fa21">A study of Pottery Town, Bengaluru, found its potters and statue makers in significant discomfort, especially in the lower back (72%), the neck and shoulders (58%) and the wrists, from awkward postures and repetitive <span class="nw">strain.<button class="kcite" type="button" data-c="f:16b4fa21-1d69-4ae6-9c0c-9673dc9b3e78" data-g="g111" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 111" aria-description="Assessing the Ergonomic and Anthropometric Challenges of the Potters…">111</button></span></span> <span class="s" data-src="8f46722e">Poor seating (80%) and inadequate lighting (65%) added to their fatigue and cut their <span class="nw">precision.<button class="kcite" type="button" data-c="f:8f46722e-466d-4f29-bacf-e6e5ce12a525" data-g="g111" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 111" aria-description="Assessing the Ergonomic and Anthropometric Challenges of the Potters…">111</button></span></span> <span class="s" data-src="6ef89537">Their RULA and REBA posture scores averaged between 5 and 9, a medium to high <span class="nw">risk.<button class="kcite" type="button" data-c="f:6ef89537-10c1-4a27-b246-d07c1ede1f22" data-g="g111" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 111" aria-description="Assessing the Ergonomic and Anthropometric Challenges of the Potters…">111</button></span></span> <span class="s" data-src="b8c1363e">Of eighty potters chosen at random in Paschim Medinipur district, West Bengal, 60% or more had musculoskeletal disorders in the neck, shoulder, lower back, hip and <span class="nw">knee.<button class="kcite" type="button" data-c="f:b8c1363e-ab25-462e-b732-3a51079e7891" data-g="g112" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 112" aria-description="An Assessment of the Physiological Health and Occupational Health…">112</button></span></span> <span class="s" data-src="7d67d6ee">60% of the men and 40% of the women among them were overweight, and 5% of the women <span class="nw">obese.<button class="kcite" type="button" data-c="f:7d67d6ee-2c0a-4913-ab36-3e5e9a5c6b91" data-g="g112" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 112" aria-description="An Assessment of the Physiological Health and Occupational Health…">112</button></span></span> <span class="s" data-src="07f0f320">An ergonomics study of potters and sculptors in West Bengal’s unorganised sector found their awkward work postures harmful, with profound deviations from the natural curvature of various body <span class="nw">parts.<button class="kcite" type="button" data-c="f:07f0f320-ad02-4f77-a905-cdbf22058b12" data-g="g115" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 115" aria-description="A Comparative Ergonomics Postural Assessment of Potters and Sculptors in…">115</button></span></span> <span class="s" data-src="a28c3fb9">A study of 50 clay-doll sculptors and 30 non-sculptors in Ghurni, Krishnanagar, in the Nadia district of West Bengal, found the sculptors complained most of pain in the shoulder and lower <span class="nw">back.<button class="kcite" type="button" data-c="f:a28c3fb9-4321-4da6-bb02-6187250779a7" data-g="g113" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 113" aria-description="Prevalence of Work Related Musculoskeletal Disorder: A Potential Threat…">113</button></span></span> <span class="s" data-src="05731ab3">Their postures scored medium risk, and the study suggested breaks such as 15 minutes after 2 hours of continuous work, which may ease their musculoskeletal <span class="nw">stress.<button class="kcite" type="button" data-c="f:05731ab3-9124-42a7-bc3e-7d2816d989b8" data-g="g113" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 113" aria-description="Prevalence of Work Related Musculoskeletal Disorder: A Potential Threat…">113</button></span></span> <span class="s" data-src="cfbadfcd">In a body-part discomfort survey of 30 male blue pottery workers, every one reported discomfort in the lower back and <span class="nw">knee.<button class="kcite" type="button" data-c="f:cfbadfcd-6a75-5268-9f2d-997234d28fc6" data-g="g114" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 114" aria-description="Design of Blue Pottery Working Table for Indian Population Using Taguchi…">114</button></span></span></p></details></div><div><h4>Insurance</h4><p><span class="s" data-src="818dc3c2">A review of Nizamabad’s black pottery business suggests that officials and private and public bodies step forward so that the potters can have insurance for their health and for damaged <span class="nw">products.<button class="kcite" type="button" data-c="f:818dc3c2-4eaf-4fd8-9686-6fb14030ac1a" data-g="g16" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 16" aria-description="An Analysis of Challenges and Future Prospect of Nizamabad’s Black…">16</button></span></span></p></div></div>
 </div></div>
@@ -7259,7 +7259,7 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing ld-drawing">
-<div class="ld-grid fx-light"><div><svg viewBox="0 0 328 150" data-fit role="img" aria-labelledby="fig-ponds-by-use-st fig-ponds-by-use-sd"><title id="fig-ponds-by-use-st">A dry pond bed and a potter’s pit no deeper than two metres</title><desc id="fig-ponds-by-use-sd">A section through a village pond in the dry season: the water has shrunk to the middle, and on the exposed bed a pit is dug by hand, its depth marked as no more than 2 metres, the limit under which the Uttar Pradesh rule does not count digging clay for pottery as mining. The drawing is schematic: no source gives the pond’s own depth.</desc>
+<div class="ld-grid fx-light"><div><svg viewBox="0 0 328 168" data-fit role="img" aria-labelledby="fig-ponds-by-use-st fig-ponds-by-use-sd"><title id="fig-ponds-by-use-st">A dry pond bed and a potter’s pit no deeper than two metres</title><desc id="fig-ponds-by-use-sd">A section through a village pond in the dry season: the water has shrunk to the middle, and on the exposed bed a pit is dug by hand, its depth marked as no more than 2 metres, the limit under which the Uttar Pradesh rule does not count digging clay for pottery as mining. The drawing is schematic: no source gives the pond’s own depth.</desc>
 <path class="pd-earth" d="M0 40H54C88 40 96 118 164 118C232 118 240 40 274 40H328V150H0Z"/>
 <path class="pd-water" d="M118 100C140 116 188 116 210 100Z"/>
 <path class="pd-pit" d="M70 56H100V86H70Z"/>
@@ -7269,7 +7269,7 @@ body:has(#fig-one-pot-grows[data-mine="yes"]) #kin .ke-vn { display: none; }
 <text class="lab" x="4" y="30">dry bank</text>
 <text class="lab" x="230" y="134" text-anchor="middle">water left in summer</text>
 <path class="pd-lead" d="M200 122L182 108"/>
-<text class="lab" x="164" y="146" text-anchor="middle">schematic: no source gives a pond’s depth</text>
+<text class="lab" x="164" y="163" text-anchor="middle">schematic: no source gives a pond’s depth</text>
 </svg>
 </div><div><p class="ld-sub" aria-hidden="true">Who could dig, and on what terms</p>
 <svg viewBox="0 0 328 276" data-fit role="img" aria-labelledby="fig-ponds-by-use-st2 fig-ponds-by-use-sd2"><title id="fig-ponds-by-use-st2">The terms of the ponds, from 1895 to 2022</title><desc id="fig-ponds-by-use-sd2">A rail of seven records. 1895: the village potter digs a tank’s clay free, giving the landlords household vessels in return. 1911: fishing rights in the smaller lakes and tanks sold for a lump sum each season. 1961: village potters once dug clay from ponds or waste land free, and after zamindari’s abolition paid the Gaon Samaj or the pond’s owner. The GI’s statement of case: clay from two lakes, collected without charge in summer with a hired cart and a mule, and restrictions on lake clay announced. The minor minerals rule: hand digging for pottery not counted as mining in a pit no deeper than 2 metres. 2022, The Wire: land leased to 27 people seized and a pond built on it, and clay that cost Rs 300 to 400 a tractor nearby now fetched from distant villages at Rs 2,500 for half the quantity. Filled marks are terms that cost the potter; open marks are free.</desc>
