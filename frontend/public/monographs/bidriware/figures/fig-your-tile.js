@@ -12,7 +12,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
   var whole = fig.querySelector('[data-a="whole"]'), next = fig.querySelector('[data-a="next"]'), all = fig.querySelector('[data-a="all"]');
   var paper = getComputedStyle(fig);
   var DARK = paper.getPropertyValue('--dye-bidri-black').trim();
-  var LIGHT = paper.getPropertyValue('--photo-ink-1').trim(), CARD = paper.getPropertyValue('--dye-bdr-card').trim();
+  var LIGHT = paper.getPropertyValue('--photo-ink-1').trim(), CARD = paper.getPropertyValue('--dye-bdr-card').trim(), LEAD = paper.getPropertyValue('--dye-bdr-lead').trim();
   var EDGE = 68, W = 1720, H = 800, TW = 1584, TH = 664, SPOTS = [0, 1, 2, 3, 4].map(function (n) { return [84 + 283.2 * (n + 0.5), 92, 0.2268]; });
   var PLANT = document.getElementById('fig-poppy-bath-p').getAttribute('d'), MID = 600, HEAD = 76, SIZE = 'wide-1584';
   var CUT = 4, WIRE = 5, FILE = 6, DIP = 7, LAST = 9;
@@ -128,10 +128,10 @@ BP.figure('fig-your-tile', function (fig, kit) {
       var radius = Math.hypot(TW, TH) * 1.02 * part;
       facePen.save(); facePen.beginPath();
       for (var turn = 0; turn <= 72; turn += 1) { var way = turn / 72 * Math.PI * 2, far = radius * (1 + 0.05 * Math.sin(way * 5 + part * 6) + 0.03 * Math.sin(way * 9)); facePen.lineTo(TW - 90 + Math.cos(way) * far, 80 + Math.sin(way) * far); }
-      facePen.closePath(); facePen.shadowColor = LIGHT; facePen.shadowBlur = 10; facePen.fillStyle = LIGHT; facePen.fill(); facePen.clip(); facePen.shadowColor = 'transparent'; facePen.drawImage(art.polished, 0, 0); facePen.restore();
+      facePen.closePath(); facePen.shadowColor = LIGHT; facePen.shadowBlur = 10; facePen.fillStyle = LIGHT; facePen.fill(); facePen.clip(); facePen.shadowColor = 'transparent'; facePen.drawImage(art.molten, 0, 0); facePen.restore();
       return;
     }
-    if (step === 1) { facePen.drawImage(art.polished, 0, 0); facePen.globalAlpha = Math.min(1, part * 1.8); facePen.drawImage(art.cast, 0, 0); facePen.globalAlpha = 1; return; }
+    if (step === 1) { facePen.drawImage(art.molten, 0, 0); facePen.globalAlpha = Math.min(1, part * 1.8); facePen.drawImage(art.cast, 0, 0); facePen.globalAlpha = 1; return; }
     if (step === 2) { facePen.drawImage(art.cast, 0, 0); sweep(art.smoothed, part); return; }
     if (step === 3) { facePen.drawImage(art.smoothed, 0, 0); sweep(art.passing, part, true); return; }
     if (bathed) {
@@ -166,6 +166,12 @@ BP.figure('fig-your-tile', function (fig, kit) {
     if (clay) { view.globalAlpha = clay; view.drawImage(art.clay, 0, 0); view.globalAlpha = 1; }
     view.save(); view.shadowColor = DARK; view.shadowBlur = 34; view.shadowOffsetY = wax || clay === 1 ? 0 : 12; view.fillStyle = DARK; view.fillRect(EDGE, EDGE, TW, TH); view.restore();
   }
+  function pour(x, low) {
+    var shade = view.createLinearGradient(x - 15, 0, x + 15, 0);
+    [[0, DARK], [0.25, LIGHT], [0.5, LEAD], [0.75, LIGHT], [1, DARK]].forEach(function (stop) { shade.addColorStop(stop[0], stop[1]); });
+    view.save(); view.shadowColor = DARK; view.shadowBlur = 16; view.shadowOffsetX = 9; view.fillStyle = shade;
+    view.beginPath(); view.moveTo(x - 15, -10); view.quadraticCurveTo(x - 9, low / 2, x - 15, low); view.ellipse(x, low, 15, 7, 0, Math.PI, 0, true); view.quadraticCurveTo(x + 9, low / 2, x + 15, -10); view.closePath(); view.fill(); view.restore();
+  }
   function render() {
     queued = 0;
     if (!awake) return;
@@ -175,7 +181,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
     view.drawImage(face, EDGE, EDGE);
     if (step === 0) {
       view.save(); view.lineWidth = 26; view.strokeStyle = DARK; view.globalAlpha = 0.35; view.beginPath(); view.rect(EDGE, EDGE, TW, TH); view.clip(); view.strokeRect(EDGE, EDGE, TW, TH); view.restore();
-      if (part < 1) { view.strokeStyle = LIGHT; view.lineWidth = 26; view.beginPath(); view.moveTo(EDGE + TW - 90, -10); view.lineTo(EDGE + TW - 90, EDGE + 84); view.stroke(); }
+      if (part < 1) { pour(EDGE + TW - 90, EDGE + 84); }
     } else { view.strokeStyle = LIGHT; view.globalAlpha = 0.35; view.lineWidth = 2; view.strokeRect(EDGE, EDGE, TW, TH); view.globalAlpha = 1; }
     if (level < H) {
       view.save(); view.beginPath(); view.moveTo(0, H); view.lineTo(0, level);
@@ -362,8 +368,8 @@ BP.figure('fig-your-tile', function (fig, kit) {
   if (window.matchMedia('(max-width: 767px)').matches) { W = 1000; H = 1000; TW = 864; TH = 864; SPOTS = [[258, 114.5, 0.3], [606, 114.5, 0.3]]; SIZE = 'phone-864'; }
   [cut, driven, filed, work, face, part2, own, lit].forEach(function (one) { one.width = TW; one.height = TH; });
   canvas.width = W; canvas.height = H; level = H;
-  Promise.all([picture('floor', 'mould-floor-900.webp'), picture('cast', 'tile-as-cast-900.webp'), picture('smoothed', 'tile-smoothed-900.webp'), picture('passing', 'tile-passing-black-900.webp'), picture('black', 'tile-black-900.webp'), picture('hammered', 'silver-hammered-900.webp'), picture('polished', 'silver-polished-900.webp'), picture('wax', 'bed-of-wax-1000.webp'), picture('clay', 'clay-bed-1000.webp'), picture('mud', 'soil-bath-1100.webp'), picture('hammer', 'hammer-560.webp'), picture('file', 'flat-file-760.webp'), picture('sunk', 'tile-cut-' + SIZE + '.webp'), picture('raised', 'tile-silver-' + SIZE + '.webp'), picture('faint', 'tile-filed-' + SIZE + '.webp'), picture('oiled', 'tile-oil-' + SIZE + '.webp'), hand.decode()]).then(function () {
-    ['floor', 'cast', 'smoothed', 'passing', 'black', 'hammered', 'polished', 'mud'].forEach(function (name) { spread(name, TW, TH); });
+  Promise.all([picture('floor', 'mould-floor-900.webp'), picture('cast', 'tile-as-cast-900.webp'), picture('smoothed', 'tile-smoothed-900.webp'), picture('passing', 'tile-passing-black-900.webp'), picture('black', 'tile-black-900.webp'), picture('hammered', 'silver-hammered-900.webp'), picture('polished', 'silver-polished-900.webp'), picture('wax', 'bed-of-wax-1000.webp'), picture('clay', 'clay-bed-1000.webp'), picture('mud', 'soil-bath-1100.webp'), picture('molten', 'metal-molten-900.webp'), picture('hammer', 'hammer-560.webp'), picture('file', 'flat-file-760.webp'), picture('sunk', 'tile-cut-' + SIZE + '.webp'), picture('raised', 'tile-silver-' + SIZE + '.webp'), picture('faint', 'tile-filed-' + SIZE + '.webp'), picture('oiled', 'tile-oil-' + SIZE + '.webp'), hand.decode()]).then(function () {
+    ['floor', 'cast', 'smoothed', 'passing', 'black', 'hammered', 'polished', 'mud', 'molten'].forEach(function (name) { spread(name, TW, TH); });
     ['wax', 'clay'].forEach(function (name) { spread(name, W, H); });
     clean(); plants(); full(drivenPen); full(filedPen); bathed = true; step = LAST; part = 1;
     awake = true; panel.hidden = false; take.hidden = false; stage.classList.add('awake'); paintTabs(); render();
