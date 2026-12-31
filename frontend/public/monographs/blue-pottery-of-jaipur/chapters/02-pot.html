@@ -126,8 +126,9 @@
 #pot .bp-more[open] > summary { margin-bottom: var(--space-3); }
 @media print { #pot .bp-more > summary { display: none; } }
 #fig-pot-range .pr-grid { grid-template-columns: minmax(0, 1fr); }
+#fig-pot-range .pr-ph figcaption, #fig-pot-range .pr-ph figcaption p { max-width: none; }
 #fig-pot-range .pr-named { grid-column: 1 / -1; margin-top: var(--space-5); }
-@media (min-width: 640px) { #fig-pot-range .pr-sh:nth-child(3) .pr-row { grid-template-columns: repeat(6, minmax(0, 1fr)); } #fig-pot-range .pr-sh:nth-child(3) .pr-it { grid-column: span 2; } #fig-pot-range .pr-sh:nth-child(3) .pr-it:nth-child(-n+2) { grid-column: span 3; } }
+@media (min-width: 640px) { #fig-pot-range .pr-sh:nth-child(3) .pr-row { grid-template-columns: repeat(6, minmax(0, 1fr)); } #fig-pot-range .pr-sh:nth-child(3) .pr-it { grid-column: span 2; } #fig-pot-range .pr-sh:nth-child(3) .pr-it:nth-child(n+7) { grid-column: span 3; } }
 #fig-scans .scan-stage { position: relative; width: 100%;  aspect-ratio: 4 / 3; margin: 0 auto; overflow: hidden; border-radius: 12px; background: radial-gradient(ellipse at 50% 60%, #f6f3ed 0%, #e4ddd2 62%, #d3cbbe 100%); touch-action: pan-y; }
 #fig-scans .scan-stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 #fig-scans .scan-canvas { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; cursor: grab; }
