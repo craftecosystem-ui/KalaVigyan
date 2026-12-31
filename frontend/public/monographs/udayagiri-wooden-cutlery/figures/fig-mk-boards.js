@@ -2,14 +2,18 @@ BP.figure('fig-mk-boards', function (whole, kit) {
   'use strict';
   var fig = whole.querySelector('#fig-mk-one');
   var rows = Array.prototype.slice.call(whole.querySelectorAll('.mb-rows > li'));
+  var great = whole.querySelector('#fig-mk-great');
   var steps = Array.prototype.slice.call(fig.querySelectorAll('.on-step'));
-  var stage = fig.querySelector('.on-art');
+  var parts = Array.prototype.slice.call(great.querySelectorAll('.gs-names > li'));
+  var every = great.querySelector('[data-all]'), picture = great.querySelector('.gs-all');
+  var narrow = window.matchMedia('(max-width: 767px)');
+  var stage = great.querySelector('.on-art');
   var under = stage.querySelector('.on-under');
   var over = stage.querySelector('.on-over');
-  var slide = fig.querySelector('.on-slide input');
-  var back = fig.querySelector('[data-back]');
-  var next = fig.querySelector('[data-next]');
-  var last = steps.length - 1, at = 0, shown = -1, frame = 0, hold = null;
+  var slide = great.querySelector('.on-slide input');
+  var back = great.querySelector('[data-back]');
+  var next = great.querySelector('[data-next]');
+  var last = steps.length - 1, all = true, at = 0, shown = -1, frame = 0, hold = null;
 
   function name(n) { return steps[n].getAttribute('data-name'); }
   function source(img, n) {
@@ -37,6 +41,33 @@ BP.figure('fig-mk-boards', function (whole, kit) {
     return button;
   });
 
+  parts.forEach(function (part, n) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', 'Step ' + (n + 1) + ', ' + name(n) + ', the whole spoon');
+    button.addEventListener('click', function () { go(n); });
+    part.appendChild(button);
+  });
+  function together(yes) {
+    if (all === yes) return;
+    var held = great.contains(document.activeElement);
+    all = yes;
+    great.classList.toggle('steps', !yes);
+    whole.classList.toggle('all', yes);
+    every.setAttribute('aria-pressed', String(yes));
+    next.textContent = yes ? 'Start with the block' : 'Next step';
+    if (yes) {
+      cancelAnimationFrame(frame);
+      shown = -1; at = 0;
+      back.disabled = next.disabled = false;
+      parts.concat(rows).forEach(function (one) { one.classList.remove('now'); });
+      buttons.forEach(function (button) { button.setAttribute('aria-pressed', 'false'); button.tabIndex = 0; });
+      kit.say('All seven steps at once.');
+    }
+    if (held && document.activeElement.offsetParent === null) (yes ? every : next).focus({ preventScroll: true });
+    if (narrow.matches || great.getBoundingClientRect().top < 0) great.scrollIntoView({ block: 'start', behavior: 'auto' });
+  }
+
   function put(value) {
     at = Math.max(0, Math.min(last, value));
     var low = Math.min(last - 1, Math.floor(at)), part = at - low, near = Math.round(at);
@@ -47,18 +78,21 @@ BP.figure('fig-mk-boards', function (whole, kit) {
     slide.setAttribute('aria-valuetext', part > 0 && part < 1 ? 'Between step ' + (low + 1) + ', ' + name(low) + ', and step ' + (low + 2) + ', ' + name(low + 1) : 'Step ' + (near + 1) + ', ' + name(near));
     if (near === shown) return;
     shown = near;
-    steps.forEach(function (step, n) { step.classList.toggle('now', n === near); });
+    steps.concat(parts).forEach(function (one, n) { one.classList.toggle('now', n % steps.length === near); });
     rows.forEach(function (row, n) { row.classList.toggle('now', n === near); buttons[n].setAttribute('aria-pressed', String(n === near)); buttons[n].tabIndex = n === near ? 0 : -1; });
-    back.disabled = near === 0;
+    back.disabled = false;
     next.disabled = near === last;
     var list = rows[near].parentElement;
     if (list.scrollWidth > list.clientWidth) list.scrollTo({ left: rows[near].offsetLeft - (list.clientWidth - rows[near].offsetWidth) / 2, behavior: kit.reduced() ? 'auto' : 'smooth' });
   }
   function go(to, quietly) {
     cancelAnimationFrame(frame);
+    if (to < 0) return together(true);
     to = Math.max(0, Math.min(last, to));
+    var first = all;
+    together(false);
     if (!quietly) kit.say('Step ' + (to + 1) + ' of ' + steps.length + ', ' + name(to) + '.');
-    if (kit.reduced()) return put(to);
+    if (first || kit.reduced()) return put(to);
     var from = at, start = null, time = Math.min(1500, 420 + 700 * Math.abs(to - from));
     frame = requestAnimationFrame(function run(now) {
       if (start === null) start = now;
@@ -78,8 +112,14 @@ BP.figure('fig-mk-boards', function (whole, kit) {
     event.preventDefault();
     go(Math.round(at) + to);
   });
+  every.addEventListener('click', function () { together(true); });
   back.addEventListener('click', function () { go(shown - 1); });
-  next.addEventListener('click', function () { go(shown + 1); });
+  next.addEventListener('click', function () { go(all ? 0 : shown + 1); });
+  picture.addEventListener('click', function (event) {
+    var box = picture.getBoundingClientRect(), along = narrow.matches ? (event.clientY - box.top) / box.height : (event.clientX - box.left) / box.width, best = 0;
+    parts.forEach(function (part, n) { if (Math.abs(parseFloat(part.style.getPropertyValue('--x')) - along * 100) < Math.abs(parseFloat(parts[best].style.getPropertyValue('--x')) - along * 100)) best = n; });
+    go(best);
+  });
   stage.addEventListener('pointerdown', function (event) {
     if (event.button) return;
     cancelAnimationFrame(frame);
@@ -100,7 +140,7 @@ BP.figure('fig-mk-boards', function (whole, kit) {
   stage.addEventListener('pointerup', lift);
   stage.addEventListener('pointercancel', lift);
 
-  whole.classList.add('on');
+  whole.classList.add('on', 'all');
   steps.forEach(function (step) {
     var first = document.getElementById(step.getAttribute('data-still')), told = first && first.querySelector('.cap');
     if (!first) return;
@@ -112,8 +152,7 @@ BP.figure('fig-mk-boards', function (whole, kit) {
     step.insertBefore(still, step.firstChild);
     step.classList.add('with-still');
   });
-  fig.querySelectorAll('.on-hand-ctl[hidden]').forEach(function (one) { one.hidden = false; });
-  put(0);
+  great.querySelectorAll('.on-hand-ctl[hidden]').forEach(function (one) { one.hidden = false; });
 });
 BP.figure('fig-mk-try', function (fig, kit) {
   'use strict';
