@@ -840,5 +840,17 @@
     :is(.kv-pop, .kv-sheet, .kv-scrim, .kv-toast) {
       display: none !important;
     }
+
+    :is(.kv-ground-body, .kv-ground-body > div, .kv-ground-places) {
+      display: block !important;
+    }
+
+    :is(.kv-ground-body, .kv-ground-body > div, .kv-ground-places) > * + * {
+      margin-block-start: 2rem;
+    }
+
+    .kv-ground-places > * {
+      break-inside: avoid;
+    }
   }
 }
