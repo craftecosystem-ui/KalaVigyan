@@ -50,6 +50,7 @@ export function namesOf(page) {
       while (walker.nextNode()) walker.currentNode.data = walker.currentNode.data.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
     }
     for (const mark of root.querySelectorAll("[data-fig-no], [data-ch-no]")) mark.textContent = "its own number";
+    for (const said of root.querySelectorAll("[data-fig-status]")) said.textContent = said.textContent.replace(/([.!?])\d+(,\d+)*(?=\s|$)/g, "$1");
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.replaceChildren();
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.removeAttribute("aria-label");
     const quoted = (el) => Boolean(el?.closest("blockquote, q"));

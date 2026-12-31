@@ -15,5 +15,5 @@ export function WhyHereView({ spec, unitRefs, renderUnit }: ComponentViewProps) 
   const parsed = useMemo(() => parseWhyHereSpec(spec), [spec]);
   const notes = useMemo(() => (parsed ? heldNotes(parsed.notes, unitRefs) : []), [parsed, unitRefs]);
   if (!parsed) return null;
-  return <GroundFigure ground={parsed.ground} notes={notes} renderUnit={renderUnit} />;
+  return <GroundFigure ground={parsed.ground} notes={notes} outlines={parsed.outlines} renderUnit={renderUnit} />;
 }

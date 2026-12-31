@@ -1,16 +1,15 @@
-import { PLACE_ROLE_LABEL } from "@/lib/craftPlaces";
 import { formatMeasure, formatNumber } from "@/lib/measure";
 import type { Elevation, GroundAt, GroundLayer, GroundLayerKey, GroundNote, GroundPlace, GroundReading, MaterialDeposits, NoteReading, Water } from "@/lib/placeGround";
+import { listText, rolesText } from "@/lib/placeGroundEntries";
 import type { RegionDataset } from "@/lib/regionContract";
 import { periodText, valueLabel } from "@/lib/regionView";
 
 export const ELEVATION_BREAKS = [100, 300, 600, 1000, 2000, 4000] as const;
-export const PLACES_NAMED = 3;
 
 export const READING_TITLE: Readonly<Record<NoteReading, string>> = {
   elevation: "Elevation",
-  river: "Nearest river",
-  lake: "Nearest lake",
+  river: "Nearest large river",
+  lake: "Nearest large lake",
   deposits: "Deposits",
   rainfall: "Rainfall",
   soil: "Soil",
@@ -73,11 +72,6 @@ export function commodityWord(name: string): string {
   return COMMODITY_WORDS[name] ?? name.toLowerCase();
 }
 
-export function listText(words: readonly string[], joiner = "and"): string {
-  if (words.length <= 1) return words.join("");
-  return `${words.slice(0, -1).join(", ")} ${joiner} ${words[words.length - 1]}`;
-}
-
 export function depositTotal(at: GroundAt): number {
   return at.depositClasses.reduce((sum, tally) => sum + tally.count, 0);
 }
@@ -105,26 +99,22 @@ export function layerNote(layer: GroundLayer | undefined): string {
   return layer ? `${LAYER_SHORT[layer.key]}, ${layer.edition}` : "";
 }
 
+const SHARE_OF_MAPPED = "fraction";
+
+export function readingScope(reading: Pick<GroundReading, "stat" | "unit">): string | null {
+  if (reading.stat === "DISTRICT_MEAN") return "Mean over the district";
+  if (reading.stat === "SHARE" && reading.unit === SHARE_OF_MAPPED) return "Share of the district’s mapped area";
+  if (reading.stat === "NORMAL") return "Climate normal of the district";
+  return null;
+}
+
 export function datasetNote(dataset: RegionDataset | undefined, reading: GroundReading): string {
   return [dataset?.title, dataset?.edition, reading.resolution, periodText(reading.period)].filter(Boolean).join(" · ");
 }
 
 export function placeLine(place: GroundPlace): string {
-  const roles = place.roles.map((role) => PLACE_ROLE_LABEL[role]).join(" · ");
   const where = [place.district, place.state].filter(Boolean).join(", ");
-  return [roles, where].filter(Boolean).join(" · ");
-}
-
-export function placesTitle(places: readonly Pick<GroundPlace, "name">[]): string {
-  const names = places.map((place) => place.name);
-  if (names.length <= PLACES_NAMED) return listText(names);
-  const rest = names.length - (PLACES_NAMED - 1);
-  return `${names.slice(0, PLACES_NAMED - 1).join(", ")} and ${rest} more places`;
-}
-
-export function frameDek(radiusKm: number, places: number): string {
-  const around = places === 1 ? "the place" : `each of the ${places} places`;
-  return `Relief in elevation bands, rivers and lakes, and every mineral deposit on record within ${radiusKm} km of ${around} where the craft is practised.`;
+  return [rolesText(place), where].filter(Boolean).join(" · ");
 }
 
 export function notesFor(notes: readonly GroundNote[], reading: NoteReading): string[] {

@@ -1,0 +1,631 @@
+[
+ {
+  "kind": "climate",
+  "id": "fig-climate",
+  "first": 1981,
+  "places": [
+   {
+    "key": "chengalpattu",
+    "name": "Chengalpattu district",
+    "rain": {
+     "values": [
+      1700.7,
+      986.0,
+      1776.4,
+      1534.2,
+      1721.3,
+      985.2,
+      1255.5,
+      1161.6,
+      1182.1,
+      1431.7,
+      1209.8,
+      953.1,
+      1496.7,
+      1192.1,
+      1304.1,
+      1539.7,
+      1282.6,
+      1333.8,
+      1221.9,
+      1135.2,
+      1359.0,
+      1014.3,
+      1140.8,
+      1406.1,
+      1792.4,
+      1106.1,
+      1324.1,
+      1516.4,
+      1192.0,
+      1679.4,
+      1374.6,
+      1068.1,
+      1186.3,
+      1051.6,
+      1693.1,
+      882.7,
+      1444.5,
+      1072.9,
+      1135.9,
+      1492.4,
+      1871.7,
+      1257.2,
+      1256.2,
+      1614.2,
+      1176.8
+     ],
+     "mean": 1322.5,
+     "change": -7.38,
+     "p": "0.868",
+     "trend": false
+    },
+    "warmth": {
+     "values": [
+      28.97,
+      29.36,
+      29.52,
+      28.91,
+      29.17,
+      29.27,
+      29.57,
+      29.36,
+      29.02,
+      29.16,
+      29.38,
+      29.14,
+      29.27,
+      29.32,
+      29.29,
+      29.22,
+      29.61,
+      29.96,
+      29.35,
+      29.21,
+      30.14,
+      30.26,
+      30.28,
+      29.78,
+      30.11,
+      29.99,
+      29.91,
+      29.89,
+      30.38,
+      30.17,
+      29.9,
+      30.55,
+      30.3,
+      30.76,
+      30.82,
+      31.17,
+      31.08,
+      30.79,
+      31.21,
+      30.81,
+      30.51,
+      30.37,
+      31.08,
+      31.37,
+      30.62
+     ],
+     "mean": 30.0,
+     "change": 0.48,
+     "p": "&lt; 0.001",
+     "trend": true
+    }
+   }
+  ],
+  "data": "Yearly means of the whole district. Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara, <a href=\"https://doi.org/10.15780/G2JQ0P\" rel=\"noopener\" target=\"_blank\">doi 10.15780/G2JQ0P</a>, CC BY 4.0. Warmth: GHCN CAMS 2 m air temperature, NOAA PSL, Boulder, Colorado, <a href=\"https://doi.org/10.1029/2007JD008470\" rel=\"noopener\" target=\"_blank\">doi 10.1029/2007JD008470</a>, public domain (U.S. Government work on a federal server).",
+  "chapter": "10-salt",
+  "title": "Forty-five years over Chengalpattu: hotter by about half a degree each ten years, the rain with no trend",
+  "dek": "The rain and the warmth of the district the town lies in. They are the district’s means, not the Shore Temple’s."
+ },
+ {
+  "kind": "ground",
+  "id": "fig-ground",
+  "chapter": "11-land",
+  "title": "What lies under the craft: clay, crops and a river seven kilometres off",
+  "corner": "Measured",
+  "dek": "All values are the district’s, not the town’s; the distances are from the middle of the district.",
+  "places": [
+   {
+    "name": "Chengalpattu district",
+    "note": "where Mahabalipuram lies"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Nearest large river",
+    "unit": "km",
+    "places": 1,
+    "values": [
+     7.3
+    ],
+    "bar": false
+   },
+   {
+    "name": "Nearest large lake",
+    "unit": "km",
+    "places": 1,
+    "values": [
+     230.0
+    ],
+    "bar": false
+   },
+   {
+    "name": "Rain in a year, 1981 to 2025",
+    "unit": "mm",
+    "places": 0,
+    "values": [
+     1322
+    ],
+    "bar": false
+   },
+   {
+    "name": "Clay in the topsoil",
+    "unit": "per cent of weight",
+    "places": 1,
+    "values": [
+     31.8
+    ],
+    "max": 100
+   },
+   {
+    "name": "Acidity of the topsoil",
+    "unit": "pH",
+    "places": 2,
+    "values": [
+     6.75
+    ],
+    "bar": false
+   },
+   {
+    "name": "Under trees",
+    "unit": "per cent of the land",
+    "places": 1,
+    "values": [
+     24.7
+    ],
+    "max": 100
+   },
+   {
+    "name": "Under crops",
+    "unit": "per cent of the land",
+    "places": 1,
+    "values": [
+     38.3
+    ],
+    "max": 100
+   },
+   {
+    "name": "Height",
+    "values": [
+     "up to 100 m"
+    ]
+   },
+   {
+    "name": "Recorded minerals within 50 km",
+    "values": [
+     "iron, one record"
+    ]
+   }
+  ],
+  "data": "Distances: ETOPO1 and Natural Earth 1:10m rivers and lakes 5.0.0, public domain. Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara, CC BY 4.0. Soil, 0 to 5 cm: SoilGrids 2.0, ISRIC, CC BY 4.0, a model of the 2020 release. Land cover: ESA WorldCover 2021 v200, CC BY 4.0. Minerals: USGS Mineral Resources Data System, public domain."
+ },
+ {
+  "kind": "more",
+  "id": "more-land",
+  "chapter": "11-land",
+  "title": "What becomes of the stone that is cut away",
+  "groups": [
+   {
+    "p": [
+     [
+      {
+       "t": "Waste granite goes into construction and onto railway tracks, Mahabalipuram’s carvers say.",
+       "src": "286c832c"
+      }
+     ],
+     [
+      {
+       "t": "In Mathivanan’s interview the carvers put the dust on the plants of their farm, among them coconut, banyan, guava and mango trees.",
+       "src": "63e7b172"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "kin",
+  "id": "fig-kin-table",
+  "chapter": "16-kin",
+  "title": "Three stone crafts side by side: hard granite, glassy agate, soft soapstone",
+  "corner": "What is compared",
+  "dek": "Each line is a sentence about that craft, with its source.",
+  "cap": "The old table also named Banda Shazar Patthar; it held no cited sentence for that craft. “Not told here” means that no fact on this page speaks of it.",
+  "crafts": [
+   {
+    "name": "Mahabalipuram"
+   },
+   {
+    "name": "Agates of Cambay",
+    "href": "/crafts/Agates-Of-Cambay"
+   },
+   {
+    "name": "Varanasi soft stone jali",
+    "href": "/crafts/Varanasi-Soft-Stone-Jali-Work"
+   }
+  ],
+  "rows": [
+   {
+    "name": "What it is",
+    "cells": [
+     [
+      {
+       "t": "A registered geographical indication for stone carved by hand: statues of gods and goddesses, human forms and animals.",
+       "src": "24127781 736b0e75"
+      }
+     ],
+     [
+      {
+       "t": "Agates, a finely crystalline quartz of the chalcedony group, worked at Cambay, or Khambhat, in Anand district of Gujarat, a centre for lapidary craft.",
+       "src": "7078e844 864b39c4 d2159fa2"
+      }
+     ],
+     [
+      {
+       "t": "Fretwork carved in soft stone; it asks for supreme mastery of masonry and design, Varanasi’s district page says.",
+       "src": "61fa0bff"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "The stone",
+    "cells": [
+     [
+      {
+       "t": "Granite and sandstone, the GI journal says; it adds that sandstone is used on rare occasions.",
+       "src": "387e99c4 6545a201"
+      }
+     ],
+     [
+      {
+       "t": "<i>Akik</i>, the local word for agate, takes in kinds of carnelian and chalcedony from mines, riverbeds or hill slopes.",
+       "src": "31e4033d"
+      }
+     ],
+     [
+      {
+       "t": "Soapstone, and occasionally marble and gorara, the GI application says.",
+       "src": "6bc8c3cc"
+      },
+      {
+       "t": "It calls marble the hardest form of limestone and soapstone the softest, easy to work on.",
+       "src": "b25f4758"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Where the stone comes from",
+    "cells": [
+     [
+      {
+       "t": "The GI journal finds black, white and green granite, and sandstone, in the region; D’source lists red, black and white granite.",
+       "src": "36cf169e 9e01c314"
+      }
+     ],
+     [
+      {
+       "t": "From the Deccan Trap lavas of central and western India: agates weathered out of the basalt into the rivers.",
+       "src": "0d6af966"
+      }
+     ],
+     [
+      {
+       "t": "NABARD’s listing calls the soft stone one of the softest limestones found in the country; the GI application says it is easy to work on.",
+       "src": "3458b731"
+      },
+      {
+       "t": "It is dug from open mines, and large boulders go to the workshops.",
+       "src": "e9367473"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "What is in it",
+    "cells": [
+     [
+      {
+       "t": "Under the microscope the Shore Temple’s granite is mostly quartz, microcline, orthoclase and plagioclase, with a little brown biotite.",
+       "src": "f0e37a54"
+      },
+      {
+       "t": "A second plaster sample from the Shore Temple has a lime that is not dolomitic, a little more organic matter and more sand.",
+       "src": "19f3998a"
+      }
+     ],
+     [
+      {
+       "t": "Silica, SiO2, always in the greatest part, usually with alumina and oxide of iron.",
+       "src": "f7d2aa18"
+      }
+     ],
+     null
+    ]
+   },
+   {
+    "name": "How it is made",
+    "cells": [
+     [
+      {
+       "t": "The GI journal describes six stages, each step of carving guided by the Shilpa Sastra.",
+       "src": "f5b80239"
+      }
+     ],
+     [
+      {
+       "t": "Nodules are mined and chosen first; at the mine mouth they are sorted into three grades, tukdi, gar and khadya.",
+       "src": "0bddade0 1a71a7f2"
+      }
+     ],
+     [
+      {
+       "t": "In the workshops the boulders are given their shapes and sizes.",
+       "src": "e9367473"
+      },
+      {
+       "t": "The lattice is undercut from a single piece of stone, with no joint.",
+       "src": "0e25b427"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Blow, heat and cracks",
+    "cells": [
+     [
+      {
+       "t": "At the last stage of carving, a piece that breaks cannot be mended, because the stone is so dense.",
+       "src": "772488c8"
+      },
+      {
+       "t": "At Bhima’s Ratha a crack from top to bottom has split the rock in two, and may well have stopped the work.",
+       "src": "6c456ec1"
+      }
+     ],
+     [
+      {
+       "t": "Heating changes the stone so that it chips more easily; slow heating drives off water between the crystals.",
+       "src": "64d1a449"
+      },
+      {
+       "t": "For flint, which holds chalcedony, the useful heat ends where cracks start inside.",
+       "src": "4c6581bb"
+      },
+      {
+       "t": "At Chanhu-daro, carnelian discs were bored with a chert drill, and the holes are splintered, not cut.",
+       "src": "0db9f6ca"
+      }
+     ],
+     [
+      {
+       "t": "Constant chiselling heats the tools by friction, so the carvers sprinkle water on the stone.",
+       "src": "addcc357"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "What it looks like",
+    "cells": [
+     [
+      {
+       "t": "A wide forehead, sharp nose, long eyes, hanging ears and an oval face, usually with a double chin.",
+       "src": "3b0f7f53"
+      }
+     ],
+     [
+      {
+       "t": "Each piece follows the size, colour and natural form of its stone, so no two are quite alike.",
+       "src": "a28db6f4"
+      }
+     ],
+     [
+      {
+       "t": "NABARD’s listing calls the “Elephant within the Elephant” very popular: one elephant is carved inside another.",
+       "src": "6bf33875 da843bc9"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Where it is made",
+    "cells": [
+     [
+      {
+       "t": "Mahabalipuram and places around it, Pooncheri, Echur, Kovalam, Muttukadu and Perumaleri, in Kancheepuram district by the GI journal; other sources put the town in Chengalpattu district.",
+       "src": "16905a27 fc1d7986"
+      }
+     ],
+     [
+      {
+       "t": "The registered area is Gujarat; the goods are semi-precious stones in class 14, a handicraft.",
+       "src": "cfe45b81"
+      }
+     ],
+     [
+      {
+       "t": "All over Varanasi: Ramnagar, Misir Pokhara, Luxa, Sarai Nandan, Lahartara and Bhithari among other areas, NABARD says.",
+       "src": "25df513a"
+      },
+      {
+       "t": "The GI application says the work has been famous for generations in Varanasi, Chandauli, Mirzapur and Sonbhadra districts.",
+       "src": "0a073bb3"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Its past",
+    "cells": [
+     [
+      {
+       "t": "The Pallavas ruled here between the 6th and the 9th centuries, and Mamallapuram was a major port of theirs.",
+       "src": "0e57b6a7 ecde170f"
+      }
+     ],
+     [
+      {
+       "t": "Beads seem to have been made in the region from the third millennium BC: those of Harappan Lothal, dated to about 2400 to 1700 BC, went as far as Mesopotamia.",
+       "src": "594878fa 645f44c8"
+      }
+     ],
+     [
+      {
+       "t": "Crosthwaite’s monograph on the United Provinces saw more good stone carving at Benares than in any other district, Agra and Muttra excepted.",
+       "src": "052c0613"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Season and weather",
+    "cells": [
+     [
+      {
+       "t": "A weather station in the Shore Temple’s grounds read a relative humidity of 31 to 98.97 per cent over the seasons.",
+       "src": "2d52bdc6"
+      }
+     ],
+     [
+      {
+       "t": "In a description of 1821 the Bhils who mined near Ratanpur began about September and stopped in April.",
+       "src": "02a3d62a"
+      },
+      {
+       "t": "The Bombay Gazetteer, printed in 1880, has mining stand still from June to October; the rains break in the old pits, and new ones are dug.",
+       "src": "32ffbe2e"
+      }
+     ],
+     null
+    ]
+   },
+   {
+    "name": "Dust and health",
+    "cells": [
+     [
+      {
+       "t": "Sivonen found stone dust the carvers’ biggest trouble: many had trouble with their eyes and their breathing, and very little protective equipment was used.",
+       "src": "00b8c02f"
+      }
+     ],
+     [
+      {
+       "t": "Those who chip wrap their fingers in cotton bandages, <i>anguthia</i>.",
+       "src": "986da6bd"
+      },
+      {
+       "t": "Dust caught in the bag filter of a control device at Khambhat is used for polishing.",
+       "src": "95318d31"
+      }
+     ],
+     [
+      {
+       "t": "An artisan in a stone factory told ANI in March 2022 that workshops need a proper exhaust system against the dust.",
+       "src": "8059c7a8"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Living things nearby",
+    "cells": [
+     [
+      {
+       "t": "Carvers told Mathivanan that they put the dust on the plants of their farm: coconut, banyan, guava and mango among them.",
+       "src": "63e7b172"
+      },
+      {
+       "t": "Bats have roosted inside the Shore Temple’s ceiling.",
+       "src": "d5754d77"
+      }
+     ],
+     [
+      {
+       "t": "One bead is cut in the shape of the <i>giloda</i>, <i>Coccinia indica</i>.",
+       "src": "65ed3d98"
+      },
+      {
+       "t": "The Sidis’ <i>Mai Misra</i>, an instrument, is dried coconut shells filled with small agate beads.",
+       "src": "704e8010"
+      },
+      {
+       "t": "The agate guilds held a dinner once or twice a year in the mangroves of Vadva, two miles from Cambay.",
+       "src": "29c620b5"
+      },
+      {
+       "t": "Around the Gulf of Khambhat the mudflats reach up to 3,262 sq. km, and the mangroves are sparse and stunted.",
+       "src": "5d2e5aed"
+      }
+     ],
+     null
+    ]
+   },
+   {
+    "name": "Trade and the law",
+    "cells": [
+     [
+      {
+       "t": "Application 426 was advertised as accepted in GI Journal 99 of 14 July 2017, for goods in Class 19.",
+       "src": "be2e0a64"
+      }
+     ],
+     [
+      {
+       "t": "Beads are the chief product, with a good market in the Middle East and on the African coast.",
+       "src": "05a3cf30"
+      }
+     ],
+     [
+      {
+       "t": "Application 556 was made on 25 July 2016 by the Banaras Handicraft Development Society, and facilitated by the Banaras Handicraft Development Industrial Cooperative Society Limited and the Human Welfare Association.",
+       "src": "ae054d45 dda1f58c"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Who works on a piece",
+    "cells": [
+     [
+      {
+       "t": "A small idol is one person’s work, a carver said at the Centre’s field meeting; a bigger one brings in more artisans.",
+       "src": "4336e103"
+      }
+     ],
+     [
+      {
+       "t": "In large workshops a highly skilled supervisor watches the kiln while the stone changes colour.",
+       "src": "2da7f93a"
+      }
+     ],
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "ask",
+  "id": "ask-next",
+  "chapter": "17-reading",
+  "craft": "Mahabalipuram-Stone-Sculpture",
+  "title": "One more to ask",
+  "questions": [
+   "Which stone is used for Mahabalipuram Stone Sculpture, and how is the stone shaped?"
+  ]
+ }
+]

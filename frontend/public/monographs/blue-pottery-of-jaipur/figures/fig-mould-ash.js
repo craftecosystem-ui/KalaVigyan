@@ -4,7 +4,7 @@ BP.figure('fig-mould-ash', function (fig, kit) {
   var moves = Array.prototype.slice.call(fig.querySelectorAll('.fig-key [data-mv]'));
   var panels = Array.prototype.slice.call(fig.querySelectorAll('.mv-st .mvp'));
   var sizes = Array.prototype.slice.call(fig.querySelectorAll('button[data-th]'));
-  var names = { 1: 'Roll', 2: 'Line the mould', 3: 'Pack the ash', 4: 'Wait', 5: 'Tip out and brush', 6: 'Fill the pits' };
+  var names = { 1: 'Roll', 2: 'Line the mould', 3: 'Pack the ash', 4: 'Wait', 5: 'Tip out and brush', 6: 'Fill the pits', 7: 'Join the vase' };
 
   function words(element) {
     var copy = element.cloneNode(true);
@@ -29,7 +29,7 @@ BP.figure('fig-mould-ash', function (fig, kit) {
     panels.forEach(function (panel) { panel.classList.toggle('is-on', panel.getAttribute('data-mv') === String(n)); });
     if (n === 3) pour();
     var panel = panels.filter(function (each) { return each.getAttribute('data-mv') === String(n); })[0];
-    kit.say('Move ' + n + ' of 6, ' + names[n] + ': ' + (panel ? words(panel) : ''));
+    kit.say((n === 7 ? 'Then, ' : 'Move ' + n + ' of 6, ') + names[n] + ': ' + (panel ? words(panel) : ''));
   }
 
   moves.forEach(function (move, index) {

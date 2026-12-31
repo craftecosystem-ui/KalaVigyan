@@ -6,6 +6,12 @@ export type CitationMode = "sheet" | "popover";
 
 export type Theme = "light" | "dark";
 
+export type ControlDocument = { name: string; path: string };
+
+export const CURATED: ControlDocument = { name: "Kutch Ajrakh", path: "/crafts/Kutch-Ajrakh" };
+export const GENERATED: ControlDocument = { name: "Bagh Prints of Madhya Pradesh", path: "/crafts/Bagh-Prints-Of-Madhya-Pradesh" };
+export const HANDMADE: ControlDocument = { name: "Bagru Hand Block Print", path: "/crafts/Bagru-Hand-Block-Print" };
+
 export const SHEET_BELOW_PX = 640;
 export const DIPS = 4;
 export const PLACES: LayerChoice = { kind: "places", index: 0 };

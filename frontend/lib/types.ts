@@ -102,4 +102,5 @@ export type CraftMapPoint = {
   longitude: number;
   total: number;
   crafts: CraftRef[];
+  places?: string[];
 };

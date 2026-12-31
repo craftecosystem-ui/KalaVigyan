@@ -27,6 +27,10 @@ BP.figure('fig-murti-stages', function (fig, kit) {
       var keys = el.getAttribute('data-k').split(' ');
       el.classList.toggle('xx-dim', on && keys.indexOf(key) < 0);
     });
+    var strip = fig.querySelector('.ms-strip');
+    var still = strip.querySelector('[data-k="' + key + '"]');
+    fig.querySelector('.ms-none').hidden = !on || Boolean(still);
+    if (on && still) strip.scrollTo({ left: still.offsetLeft - strip.firstElementChild.offsetLeft, behavior: kit.reduced() ? 'auto' : 'smooth' });
     kit.say(on ? words[key] : "All seven states shown.");
   }
   buttons.forEach(function (button, index) {

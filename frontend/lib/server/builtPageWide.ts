@@ -25,6 +25,12 @@ export function wideSizes(page: string): string {
   return page.replace(SIZES, (_, open: string, sizes: string, px: string) => `${open}${WIDE_SLOTS.map(([from, share]) => `(min-width: ${from}px) ${Math.round(Number(px) * share)}px, `).join("")}${sizes}`);
 }
 
+const CRUMB = /(<p class="kv-crumb">[^<]*) · (?=[^<]*<\/p>)/;
+
+export function wholeCrumb(page: string): string {
+  return page.replace(CRUMB, "$1 ·\u00a0");
+}
+
 function onlyOnce(name: string, page: string, mark: string): void {
   if (page.split(mark).length !== 2) throw new Error(`public/monographs/${name}/index.html must hold ${mark} exactly once: the wide layout is written there.`);
 }
@@ -32,5 +38,5 @@ function onlyOnce(name: string, page: string, mark: string): void {
 export function builtPageWide(name: string, page: string, styles: string = wideStyles(name)): string {
   onlyOnce(name, page, BUILT_HEAD_END);
   onlyOnce(name, page, BUILT_BODY);
-  return wideSizes(page).replace(BUILT_HEAD_END, () => `<style id="${WIDE_CLASS}">\n${styles}\n</style>\n${BUILT_HEAD_END}`).replace(BUILT_BODY, () => `<body class="${WIDE_CLASS}">`);
+  return wholeCrumb(wideSizes(page)).replace(BUILT_HEAD_END, () => `<style id="${WIDE_CLASS}">\n${styles}\n</style>\n${BUILT_HEAD_END}`).replace(BUILT_BODY, () => `<body class="${WIDE_CLASS}">`);
 }

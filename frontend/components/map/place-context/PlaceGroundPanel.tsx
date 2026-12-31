@@ -21,7 +21,7 @@ export function PlaceGroundView({ ground, headingId }: { ground: MapPlaceGround;
         {GROUND_HEADING}
       </h3>
       {ground.district ? <p className="font-ui text-label text-ink-2">{`${ground.district} district`}</p> : null}
-      <GroundFacts at={ground.ground} radiusKm={ground.radiusKm} layers={ground.layers} datasets={ground.datasets} classes={ground.classes} />
+      <GroundFacts at={ground.ground} radiusKm={ground.radiusKm} layers={ground.layers} datasets={ground.datasets} classes={ground.classes} middle={ground.precision === "DISTRICT"} />
     </section>
   );
 }

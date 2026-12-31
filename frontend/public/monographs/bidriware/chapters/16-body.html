@@ -48,6 +48,15 @@
 #fig-other-benches .ob, #fig-other-benches .ob-m { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 #fig-exposure .fig-body > .ex-b { margin-top: 0; }
+#fig-eighty .ei { display: grid; }
+#fig-eighty .ei-c:not([hidden]) { order: -1; margin-bottom: var(--space-5); }
+#fig-eighty .ei-g { justify-items: center; gap: 12px 6px; }
+#fig-eighty .tt { position: relative; width: min(40px, 100%); border-color: var(--rule-strong); }
+#fig-eighty .tt.a, #fig-eighty .tt.b, #fig-eighty .tt.c { background: linear-gradient(105deg, var(--photo-ink-1) 55%, var(--dye-bidri-white)); }
+#fig-eighty .tt.a::before, #fig-eighty .tt.b::before { content: ""; position: absolute; inset: -5px -5px auto; height: 9px; border-radius: 9px 9px 3px 3px; background: var(--dye-bdr-cuprite); }
+#fig-eighty .tt.b::before { background: repeating-linear-gradient(90deg, var(--dye-bdr-cuprite) 0 4px, transparent 4px 7px); }
+#fig-eighty [data-plain] .tt.a::before { background: var(--indigo); }
+#fig-eighty .ei-k .tt { width: 24px; margin-top: 4px; }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -79,7 +88,7 @@
 <div class="spread"><figure class="kv-fig wide" id="fig-exposure" data-facts="3c372ea7 75ff154b 10fb8ecb" aria-labelledby="fig-exposure-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-exposure-t">What the bench gives off</h3>
+<h3 class="chart-title" id="fig-exposure-t">What the bench may give off</h3>
 <p class="chart-dek"><span class="s" data-src="3c372ea7">The same survey says the workers, with their simple handmade tools, may be exposed to copper, silver, lead and trace elements.</span> It names the metals, not the moment.</p>
 </figcaption>
 <div class="fig-body"><div class="ex-b"><div class="keep"><h4>Where this page meets them</h4><p class="an">Copper goes into the crucible (<a class="kv-figref inline" href="#fig-furnace" data-fig-ref></a>), lead goes under raised silver (<a class="kv-figref inline" href="#fig-pad" data-fig-ref></a>), and silver is hammered in by hand (<a class="kv-figref inline" href="#fig-groove" data-fig-ref></a>). The survey does not say which of these moments exposes anybody.</p></div><div class="keep"><h4>What a maker says</h4><p class="an"><span class="s" data-src="75ff154b">Abdul Bari, at his father’s workshop every day, says dust and fumes have never made them ill.</span></p></div><div class="keep"><h4>How long the day is</h4><div class="ex-d" role="img" aria-label="Twenty-four hours in a row, twelve of them filled"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div><p class="an"><span class="s" data-src="10fb8ecb">At the Bidri colony people as old as 80 work for about twelve hours a day.</span> The hours are drawn as a length, not as a time of day.</p></div></div>

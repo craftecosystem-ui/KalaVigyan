@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { HeldText } from "@/components/monograph/kinds/plates/HeldText";
 import { relatedCraftsShape, type RelatedCraft } from "@/lib/componentSpecsData";
 import type { ComponentViewProps } from "@/lib/componentViewContract";
+import { sourcesOfCraft } from "@/lib/handmadeSources";
 import { parseShape } from "@/lib/shape";
 
 const PLATE_BLEED = { x: -50, y: -50, width: 400, height: 250 };
@@ -26,7 +27,7 @@ function CraftCard({ craft, weave, renderUnit }: { craft: RelatedCraft; weave: s
         </span>
         <span className="tp-label">
           <span className="tp-foot">
-            <span>{`${craft.place} · ${craft.sources} sources`}</span>
+            <span>{`${craft.place} · ${sourcesOfCraft(craft.name, craft.sources)} sources`}</span>
             <span className="tags">
               {craft.monograph ? <span className="tag mono">Monograph</span> : null}
               {craft.gi ? (

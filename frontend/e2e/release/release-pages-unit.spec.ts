@@ -6,6 +6,7 @@ import { builtMonographs } from "../../next.config";
 
 import { BUILT_READ, DOCUMENT_READ, HUB_ROOT, RAIL_LINKS, RECORD_ROOT, builtShape, documentShape, hubShape, recordShape } from "../production/pageShapes";
 
+import { CURATED, GENERATED, HANDMADE } from "./controlPlan";
 import { KEY_PAGES, auditPaths, expectedStatus, pageProblems, returnsTo, type KeyPage, type PageSeen } from "./keyPages";
 
 const DOCUMENT_PAGE: KeyPage = { name: "Kutch Ajrakh", path: "/crafts/Kutch-Ajrakh", marker: { kind: "document", heading: /Ajrakh/ }, audit: true };
@@ -52,6 +53,11 @@ test("a craft served from its built page is checked as built, and generated docu
   }
   expect(KEY_PAGES.find((page) => page.path === BUILT_PAGE.path)?.marker).toEqual(BUILT_PAGE.marker);
   expect(crafts.filter((page) => page.marker.kind === "document" && page.path !== "/crafts/Cane-Bamboo-Craft").length).toBeGreaterThanOrEqual(2);
+});
+
+test("the controls are operated on a generated document and on a handmade page, and each is what it is called", () => {
+  const built = builtMonographs().join(",");
+  expect([CURATED, GENERATED, HANDMADE].map(({ path }) => opensAsDocument(path, built))).toEqual([false, false, true]);
 });
 
 test("a built monograph that answers 200 and draws its heading, a chapter section and a cited sentence passes", () => {

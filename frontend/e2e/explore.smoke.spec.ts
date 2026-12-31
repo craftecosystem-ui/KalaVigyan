@@ -289,6 +289,19 @@ test("the science corner and the sound answer the keyboard", async ({ browser })
   await page.context().close();
 });
 
+test("the Atlas is loaded ahead once a reader comes near its link, and not before", async ({ browser }) => {
+  const page = await (await browser.newContext(contextOptions(DESKTOP, "light"))).newPage();
+  const ahead: string[] = [];
+  page.on("request", (request) => {
+    if (request.headers()["next-router-prefetch"] || request.headers()["next-router-segment-prefetch"]) ahead.push(new URL(request.url()).pathname);
+  });
+  await page.goto(EXPLORE_PATH, { waitUntil: "networkidle" });
+  expect(ahead).not.toContain("/crafts");
+  await page.getByTestId("public-nav").getByRole("link", { name: "Atlas" }).hover();
+  await expect.poll(() => ahead).toContain("/crafts");
+  await page.context().close();
+});
+
 test("a phone's first load is light whichever door leads", async ({ browser }) => {
   const lines: string[] = [];
   for (const door of DOORS) {

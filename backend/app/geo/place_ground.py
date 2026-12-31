@@ -222,11 +222,14 @@ def map_place_ground(
     district: str | None,
     measures: Measures,
     readings: tuple[Sequence[GroundReading], Sequence[DatasetRef]],
+    *,
+    precision: str,
 ) -> MapPlaceGround:
     values, datasets = readings
     return MapPlaceGround(
         schema_version=GROUND_SCHEMA_VERSION,
         district=district,
+        precision=precision,
         longitude=round(point[0], DEGREE_PLACES),
         latitude=round(point[1], DEGREE_PLACES),
         radius_km=DEPOSIT_RADIUS_KM,

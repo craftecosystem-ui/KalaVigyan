@@ -664,13 +664,22 @@ function citeData(held, numbers, quotes) {
   return JSON.stringify({ s, c: quotes }).replace(/</g, "\\u003c");
 }
 
+function around(page, at) {
+  const open = [];
+  for (const tag of page.slice(0, at).matchAll(/<(\/?)figure\b[^>]*>/g)) tag[1] ? open.pop() : open.push(tag[0]);
+  return open;
+}
+
 function checkedDrawing(page, match, src) {
   const file = join(PAGE, src.slice(SERVED.length + 1));
   if (!existsSync(file)) fail(`the drawing ${src} does not exist`);
   if (readFileSync(file).length > DRAWING_BYTES) fail(`the drawing ${src} is over ${DRAWING_BYTES} bytes`);
   if (attribute(match[0], "alt") === null) fail(`the drawing ${src} has no alt text`);
-  const figure = opening(page, page.lastIndexOf("<figure", match.index));
-  if (!/\bkv-fig\b/.test(attribute(figure, "class") ?? "") || !attribute(figure, "data-facts")) fail(`the drawing ${src} stands outside a kv-fig figure with data-facts, so no source says what it shows`);
+  const link = page.lastIndexOf("<a ", match.index);
+  if (link > page.lastIndexOf("</a>", match.index) && /^#fig-/.test(attribute(opening(page, link), "href") ?? "")) return;
+  const first = page.indexOf(src);
+  const asked = first < match.index ? first : match.index;
+  if (!around(page, asked).some((figure) => /\bkv-fig\b/.test(attribute(figure, "class") ?? "") && attribute(figure, "data-facts"))) fail(`the drawing ${src} stands outside a kv-fig figure with data-facts, so no source says what it shows`);
 }
 
 function credited(page) {

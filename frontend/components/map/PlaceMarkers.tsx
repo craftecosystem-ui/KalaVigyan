@@ -8,6 +8,7 @@ import type { PlaceMarker } from "@/lib/mapFamilies";
 
 export const MARKER_PX = 4.5;
 export const PLACE_KIND = "Craft place";
+export const DISTRICT_KIND = "Craft district";
 
 export function placeMapMarks(markers: readonly PlaceMarker[], scale: number): MapMark[] {
   return [...markers]
@@ -15,7 +16,8 @@ export function placeMapMarks(markers: readonly PlaceMarker[], scale: number): M
     .map((marker) => {
       const at = project(marker.longitude, marker.latitude);
       const place = { longitude: marker.longitude, latitude: marker.latitude };
-      return { key: marker.key, name: marker.name, kind: PLACE_KIND, x: at.x, y: at.y, r: MARKER_PX * scale, count: marker.crafts.length, crafts: marker.crafts, more: null, place };
+      const named = marker.places ? { name: `${marker.name} district`, kind: DISTRICT_KIND, places: marker.places } : { name: marker.name, kind: PLACE_KIND };
+      return { key: marker.key, ...named, x: at.x, y: at.y, r: MARKER_PX * scale, count: marker.crafts.length, crafts: marker.crafts, more: null, place };
     });
 }
 

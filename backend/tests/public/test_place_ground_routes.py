@@ -60,11 +60,13 @@ def test_an_unknown_craft_and_a_craft_without_a_place_are_not_found(monkeypatch:
 
 
 def test_the_map_reads_the_ground_at_a_craft_place_and_nowhere_else(monkeypatch: pytest.MonkeyPatch) -> None:
-    at = map_place_ground(ORIGIN, "Fixture district", direct_measures(fixture_layers()), ((), ()))
+    at = map_place_ground(
+        ORIGIN, "Fixture district", direct_measures(fixture_layers()), ((), ()), precision="DISTRICT"
+    )
     http = client(monkeypatch, at=at)
     found = http.get("/api/map/ground", params={"longitude": ORIGIN[0], "latitude": ORIGIN[1]})
     assert found.status_code == 200
-    assert found.json()["district"] == "Fixture district"
+    assert (found.json()["district"], found.json()["precision"]) == ("Fixture district", "DISTRICT")
     assert found.json()["ground"] == golden_json(GOLDEN_GROUND)["places"][0]["ground"]
     elsewhere = http.get("/api/map/ground", params={"longitude": 78.0, "latitude": 21.0})
     assert (elsewhere.status_code, elsewhere.json()["detail"]) == (404, route.NOT_A_PLACE_DETAIL)
