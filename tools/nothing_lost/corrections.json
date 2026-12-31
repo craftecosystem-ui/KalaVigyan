@@ -43,5 +43,131 @@
     "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-glaze-coat",
     "reason": "The three coats are drawn as glaze on a porous body, pores where they were; every word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "pot",
+    "was": "A light white pot under a thick glaze, known at a glance by its blue",
+    "now": "Known by its blue, but white underneath: a light pot under a thick glaze",
+    "reason": "The heading says the finding."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "pot",
+    "was": "The Journal of Indian Art describes Jaipur ware as fine white pottery with a thick semi-translucent glaze, the same as Ancient Egypt’s Ushabti",
+    "now": "Fine white pottery with a thick, semi-translucent glaze: the Journal of Indian Art calls Jaipur ware the same as Ancient Egypt’s Ushabti",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "pot",
+    "was": "The GI application form lists very little post-firing shrinkage among its",
+    "now": "It hardly shrinks once fired: the GI application form lists very little post-firing shrinkage among its",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "dough",
+    "was": "The School of Art head potter’s notes describe pulverising the materials and sieving them through wire gauze, then working them with water into a soft paste like bread",
+    "now": "Stone is made to behave like bread: the materials are crushed to powder, sieved through wire gauze and worked with water, the School of Art head potter’s notes say, into a soft paste like bread",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "dough",
+    "was": "Small grinding stones, found on river beds and sold in the local market, are used to grind the multani mitti, saaji, katira gond and",
+    "now": "Small stones, found on river beds and sold in the local market, grind the multani mitti, saaji, katira gond and",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "making",
+    "was": "Hendley’s Jeypore Museum handbook says the vessels are formed in moulds and, after their separate parts are joined, coated with powdered white felspar mixed with starch, then",
+    "now": "The vessels take shape in moulds, in separate parts, Hendley’s Jeypore Museum handbook says; the parts are joined, coated with powdered white felspar mixed with starch, then",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "Oxides that take their colour in the fire",
+    "now": "The colours go on dark: the oxides turn blue and turquoise only in the fire",
+    "reason": "The heading says the finding."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "The CBSE manual says the colouring oxides are bought in the market as small lumps, which are ground with edible gum into a",
+    "now": "The colouring oxides begin as small lumps bought in the market, the CBSE manual says, and are ground with edible gum into a",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "The oxides are mixed with edible gum, which binds them, and crushed on stone before they are brushed",
+    "now": "The gum binds them; mixed with it, they are crushed on stone and then brushed",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fire",
+    "was": "The traditional kiln resembles a dome whose door, also its chimney, sits at the apex in the middle of the",
+    "now": "The door of the traditional kiln is also its chimney: it sits at the top, in the middle of the",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fire",
+    "was": "The kiln is left to cool for about three days, avoiding rapid temperature changes that easily crack the",
+    "now": "After the fire the kiln is left alone for about three days to cool, since a rapid change of temperature easily cracks the",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "land",
+    "was": "Gaatha says the glass powder is made from green glass of the kind used for tea glasses, bought as broken pieces from the kabaadi, a waste material",
+    "now": "The glass powder has had another life: Gaatha says it is made from green glass of the kind used for tea glasses, bought as broken pieces from the kabaadi, a waste material",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "history",
+    "was": "Blue pottery is Turko-Persian in origin, but today is widely known as one of the distinctive crafts of",
+    "now": "The blue came from elsewhere: blue pottery is Turko-Persian in origin, but today is widely known as one of the distinctive crafts of",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "market",
+    "was": "The GI application says artisans are forced to keep low rates because the pottery competes with cheap factory-made",
+    "now": "Artisans are forced to keep their rates low, the GI application says, because the pottery competes with cheap factory-made",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "people",
+    "was": "A 2010 baseline study counted about 1000 people in its blue pottery study cluster employed in its manufacture and export, 370 of them directly in manufacturing and dependent on it for their",
+    "now": "Of about 1000 people employed in making and exporting blue pottery in the cluster a 2010 baseline study counted, 370 worked directly in manufacturing and depended on it for their",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "Spectroscopy shows that tetrahedral Co",
+    "now": "Cobalt colours best with four oxygens around it: spectroscopy shows that this tetrahedral Co",
+    "reason": "The same fact, told from what it means; the sentence keeps its source."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": " is the efficient colouring form of cobalt, and that",
+    "now": " is its efficient colouring form, and that",
+    "reason": "The second half of the same sentence."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "market",
+    "was": "One artisan family says its manufacturing ratio is 50:50, so only half of the items remain fit for sale after",
+    "now": "One artisan family loses every second piece: its manufacturing ratio is 50:50, it says, so only half of the items remain fit for sale after",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
   }
 ]
