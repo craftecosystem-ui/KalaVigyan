@@ -47,7 +47,8 @@ jobs:
           set -euo pipefail
           folder=frontend/public/monographs
           all=$(git ls-tree --name-only -d origin/main $folder/ | xargs -n1 basename | grep -vxE 'kit|kutch-ajrakh' | while read -r page; do if git cat-file -e "origin/main:$folder/$page/index.html" 2>/dev/null; then echo "$page"; fi; done)
-          changed=$(git diff --name-only origin/main...HEAD)
+          joined=origin/main; case "$GITHUB_REF_NAME" in pass2/*) if git rev-parse -q --verify origin/try-maps > /dev/null; then joined=origin/try-maps; fi ;; esac
+          changed=$(git diff --name-only "$joined...HEAD")
           own=$(for page in $all; do if grep -qE "^($folder/$page/|frontend/app/monographs/wide/$page\.css)" <<< "$changed"; then echo "$page"; fi; done)
           case "$GITHUB_REF_NAME" in pass2/*) pages=$own ;; *) pages=$all ;; esac
           echo "pages=$(jq -cRn '[inputs | select(length > 0)]' <<< "$pages")" | tee -a "$GITHUB_OUTPUT"
