@@ -116,7 +116,7 @@ BP.figure('fig-harvest-dig', function (fig, kit) {
   function up() { last = null; }
   canvas.addEventListener('pointerup', up);
   canvas.addEventListener('pointercancel', up);
-  rack.forEach(function (button) { button.addEventListener('click', function () { take(button.getAttribute('data-tool')); if (tool === 'axe' && !stage) say('early'); else if (tool === 'hoe' && !stage) say('hoe'); }); });
+  rack.forEach(function (button) { button.addEventListener('click', function () { take(button.getAttribute('data-tool')); if (tool === 'axe' && !stage) say('early'); else if (tool === 'hoe' && !stage) say('hoe'); else if (tool === 'spade' && !stage) say('start'); }); });
   doIt.addEventListener('click', function () { go(stage + 1, ['neck', 'cut', 'up'][stage]); });
   function begin() {
     cancelAnimationFrame(turning);

@@ -61,7 +61,7 @@
   {
     "page": "bamboo-root-carving",
     "redrawn": "fig-mk-steps",
-    "reason": "The root in the steps is painted on the same outline; every step and label stays."
+    "reason": "The eleven steps show the painted root of the first figure instead of outlines, one root through all of them; every step, tool and sentence stays."
   },
   {
     "page": "bamboo-root-carving",
@@ -82,5 +82,10 @@
     "page": "bamboo-root-carving",
     "redrawn": "fig-work-sizes",
     "reason": "The two traced pieces on the ruler are painted on the same outlines; ruler, ranges and labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-form-waste",
+    "reason": "The dug root at the top is painted on the same outline; the five things it becomes stay."
   }
 ]
