@@ -1862,3 +1862,38 @@ main#kv-main:has(.fig-stage.bleed) {
     widows: 3;
   }
 }
+
+@media print {
+  .kf-in,
+  .kf-in > section,
+  .kf-ph {
+    display: block;
+  }
+
+  .kf-in > * + *,
+  .kf-in > section > * + * {
+    margin-block-start: 5mm;
+  }
+
+  .kf-ph {
+    columns: 2;
+    column-gap: 6mm;
+  }
+
+  .kf-ph li {
+    grid-row: auto;
+    grid-template-rows: none;
+    margin-block-end: 5mm;
+    break-inside: avoid;
+  }
+
+  .kf-ph .plate {
+    grid-row: auto;
+  }
+}
+
+@media print and (min-width: 768px) {
+  .kv-wide .kv-fig .fig-art {
+    width: min(100%, 250mm * var(--art-w) / var(--art-h));
+  }
+}
