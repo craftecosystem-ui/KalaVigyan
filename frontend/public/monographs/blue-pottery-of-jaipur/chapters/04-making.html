@@ -221,12 +221,12 @@
 #fig-fifteen-days .fig-legend .k-maybe { fill: var(--chart-emph); fill-opacity: 0.45; }
 #fig-vine .fig-stage { background: none; }
 #fig-vine .vi { container-type: inline-size; }
-#fig-vine .vi-in { position: relative; --vi-raw: #e6e2d6; --vi-white: #f6f9f8; background: linear-gradient(180deg, var(--vi-raw) 0 87.04%, #79838a 87.04% calc(87.04% + 2px), var(--vi-white) calc(87.04% + 2px)); }
+#fig-vine .vi-in { position: relative; --vi-raw: #e6e2d6; --vi-white: #f6f9f8; background: linear-gradient(180deg, var(--vi-raw) 0 416.92cqw, #79838a 416.92cqw calc(416.92cqw + 2px), var(--vi-white) calc(416.92cqw + 2px)); }
 #fig-vine .vi-art, #fig-vine .vi-art img { display: block; width: 100%; height: auto; }
 #fig-vine .vi .plate, #fig-vine .vi-10 figcaption { display: contents; }
 #fig-vine .vi .ph { position: absolute; margin: 0; border-radius: 50%; overflow: hidden; background: #f4f2ea; }
-#fig-vine .vi .ph img { position: absolute; inset: 6%; width: 88%; height: 88%; object-fit: contain; }
-#fig-vine .vi .ph svg { position: absolute; inset: 6%; width: 88%; height: 88%; overflow: visible; }
+#fig-vine .vi .ph img { position: absolute; inset: 1%; width: 98%; height: 98%; object-fit: contain; }
+#fig-vine .vi .ph svg { position: absolute; inset: 1%; width: 98%; height: 98%; overflow: visible; }
 #fig-vine .vi-10 .ph img { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 48%; transform: scale(1.12); }
 #fig-vine .vs { fill: none; stroke: #6d5a3c; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; } #fig-vine .vm { fill: #efe9da; } #fig-vine .vt { fill: none; stroke: #6d5a3c; stroke-width: 0.8; } #fig-vine .vd { fill: #8b8474; } #fig-vine .vb { stroke: #a9a598; stroke-width: 4; stroke-linecap: round; }
 #fig-vine .vj { fill: none; stroke: #1c1a17; stroke-width: 1.8; stroke-dasharray: 5 4; }
@@ -254,7 +254,9 @@
 #fig-vine .vi-9 .ph { left: 9.23cqw; top: 376.92cqw; width: 28.72cqw; height: 28.72cqw; }
 #fig-vine .vi-9 .cap { left: 55.90cqw; right: max(16px, env(safe-area-inset-right, 0px)); top: 391.28cqw; transform: translateY(-50%); }
 #fig-vine .vi-10 .ph { left: 10.26cqw; top: 428.72cqw; width: 36.92cqw; height: 36.92cqw; }
-#fig-vine .vi-10 figcaption { position: absolute; display: block; left: 59.49cqw; right: max(16px, env(safe-area-inset-right, 0px)); top: 447.18cqw; margin: 0; transform: translateY(-50%); }
+#fig-vine .vi-in { display: grid; grid-template-columns: minmax(0, 1fr); }
+#fig-vine .vi-art { grid-area: 1 / 1; align-self: start; }
+#fig-vine .vi-10 figcaption { display: block; grid-area: 1 / 1; align-self: start; position: relative; margin: calc(416.92cqw + 28px) max(16px, env(safe-area-inset-right, 0px)) 16px 59.49cqw; }
 #fig-vine .vi-10 .cap { position: static; }
 }
 @media (min-width: 768px) {
