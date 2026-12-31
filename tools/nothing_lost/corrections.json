@@ -30,6 +30,38 @@
     "reason": "The large bead is the page's own banded stone in place of a flat red shape; its six faults, their buttons and every word are kept."
   },
   {
+    "page": "agates-of-cambay",
+    "figure": "fig-hands-pass",
+    "was": "Tools stand for the people in this drawing: we found no open photograph of the seven at work.",
+    "now": "First come the people, drawn from words, and below them a tool for each: we found no open photograph of the seven at work.",
+    "reason": "Seven drawn people now stand over the seven tools, so the sentence says what each row is."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-stone-roads",
+    "reason": "The map may now be drawn back to the whole of India, with the state named; every string, place and word of the figure is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-road-home",
+    "reason": "The map may now be drawn back to the whole of India, with the state named; every string, place and word of the figure is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-fingerprint",
+    "reason": "The map may now be drawn back to the whole of India, with the state named; every string, place and word of the figure is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-one-stone",
+    "reason": "Eight large computed pictures of one stone stand over the old strip, which is kept whole with its six workings; the line of sources names what the eight cite."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-hands-pass",
+    "reason": "Seven people at work stand over the seven tools; the tools, the notes and the button are kept."
+  },
+  {
     "page": "agra-marble-inlay",
     "redrawn": "fig-cut-bow",
     "reason": "Fig. 33: the grey hands and the edge-on wheel are drawn anew as one artisan at the wheel, after the photographs; both states of the rod and every label stand."
@@ -939,7 +971,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "opening",
     "was": "Lift our dark tint from the picture",
-    "now": "Lift our dark tint: he turns pale where he was tooled",
+    "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
     "reason": "The old label did not say what one would see"
   },
   {
