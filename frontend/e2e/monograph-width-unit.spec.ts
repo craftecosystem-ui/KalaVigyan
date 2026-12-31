@@ -86,6 +86,8 @@ const PLANTED: readonly [string, string, string | null][] = [
   ["a control pushed over the edge", `${FULL}<button id="planted" type="button" style="position:relative;left:100vw">Dip again</button>`, "planted"],
   ["a word cut by the box around it", '<div id="planted" style="width:120px;overflow:hidden"><span style="white-space:nowrap">resist, mordant, indigo, madder</span></div>', "planted"],
   ["a label cut by its drawing", '<svg id="planted" viewBox="0 0 100 20" width="200" height="40"><text x="80" y="12" font-size="10">Dhamadka</text></svg>', "planted"],
+  ["a label whole in the spare edge of its drawing", '<svg id="planted" viewBox="0 0 100 20" width="200" height="40" style="overflow:clip;overflow-clip-margin:100px"><text x="80" y="12" font-size="10">Dhamadka</text></svg>', null],
+  ["a label past the spare edge of its drawing", '<svg id="planted" viewBox="0 0 100 20" width="200" height="40" style="overflow:clip;overflow-clip-margin:4px"><text x="80" y="12" font-size="10">Dhamadka</text></svg>', "planted"],
   ["a text that scrolls in its own box", `${FULL}<div id="planted" style="width:200px;overflow-x:auto"><p style="white-space:nowrap">${"indigo ".repeat(60)}</p></div>`, null]
 ];
 

@@ -1,18 +1,61 @@
-import math
 import os
 import re
 import sys
 from pathlib import Path
 
-from body import Pen, along, big, limb, poly, put, soft
+from body import Pen, along, angle_of, big, limb, poly, put, soft
 from finish import finish
-from pose import fist, open_hand
+from hands import Hand, fist, open_hand
 from shapely.ops import unary_union
 
 from people import spl
 
 OUT = os.path.join(sys.path[0], "out", "agates-of-cambay")
 os.makedirs(OUT, exist_ok=True)
+RIG_PALM = [
+    (232, 68),
+    (206, 64),
+    (182, 64),
+    (160, 66),
+    (144, 74),
+    (134, 88),
+    (130, 100),
+    (135, 106),
+    (142, 102),
+    (150, 93),
+    (166, 89),
+    (184, 90),
+    (204, 96),
+    (232, 94),
+]
+RIG_FINGER_LINES = (
+    [(146, 78), (140, 90), (137, 102)],
+    [(160, 72), (150, 82), (146, 92)],
+    [(176, 70), (166, 78), (163, 86)],
+)
+RIG_THUMB = [(208, 84), (196, 92), (186, 102), (188, 110), (195, 109), (204, 102), (216, 96)]
+SPIKE_HAND = [
+    (62, 252),
+    (74, 226),
+    (92, 204),
+    (100, 188),
+    (108, 176),
+    (120, 172),
+    (134, 178),
+    (150, 182),
+    (160, 186),
+    (158, 196),
+    (146, 203),
+    (132, 212),
+    (118, 226),
+    (106, 252),
+]
+SPIKE_FINGERS = (
+    [(112, 190), (118, 174), (121, 163)],
+    [(126, 192), (133, 177), (137, 166)],
+    [(140, 193), (147, 180), (151, 170)],
+    [(152, 193), (159, 183), (163, 175)],
+)
 
 
 def f(p, lw=1.8):
@@ -23,6 +66,10 @@ def f(p, lw=1.8):
 
 def half(x0, x1):
     return poly([(x0, -400), (x1, -400), (x1, 600), (x0, 600)])
+
+
+def scaled(pts, k):
+    return [(x / k, y / k) for x, y in pts]
 
 
 def SK(s):
@@ -65,54 +112,19 @@ def rig_leg():
 def rig_palm():
     k = 3.9
     p = Pen(k, 0, 0, tol=0.4)
-    W = half(-60, 328 / k)
-    fore = limb([(96, 17), (74, 20), (58, 20.6)], [5.4, 4.8, 3.4], 0.5).intersection(W)
-
-    def P(a):
-        return [(x / k, y / k) for x, y in a]
-
-    pal = poly(
-        spl(
-            P(
-                [
-                    (232, 68),
-                    (206, 64),
-                    (182, 64),
-                    (160, 66),
-                    (144, 74),
-                    (134, 88),
-                    (130, 100),
-                    (135, 106),
-                    (142, 102),
-                    (150, 93),
-                    (166, 89),
-                    (184, 90),
-                    (204, 96),
-                    (232, 94),
-                ]
-            )
-        )
-    )
-    p.solid(big(soft(unary_union([fore, pal]), 0.6)), "sk")
-    for a in (
-        [(146, 78), (140, 90), (137, 102)],
-        [(160, 72), (150, 82), (146, 92)],
-        [(176, 70), (166, 78), (163, 86)],
-    ):
-        p.line(P(a), "ln")
-    p.solid(
-        poly(spl(P([(208, 84), (196, 92), (186, 102), (188, 110), (195, 109), (204, 102), (216, 96)]))), "sk"
-    )
+    fore = limb([(96, 17), (74, 20), (58, 20.6)], [5.4, 4.8, 3.4], 0.5).intersection(half(-60, 328 / k))
+    palm = poly(spl(scaled(RIG_PALM, k)))
+    p.solid(big(soft(unary_union([fore, palm]), 0.6)), "sk")
+    for a in RIG_FINGER_LINES:
+        p.line(scaled(a, k), "ln")
+    p.solid(poly(spl(scaled(RIG_THUMB, k))), "sk")
     return f(p)
 
 
 def rig_fist():
-    k = 3.5
-    Pen(k, 0, 0, tol=0.4)
     w = (2.4, 52.4)
-    limb([(-12, 62), w], [5, 3.4], 0.5).intersection(half(0, 99))
-    h = Pen(k, 0, 0, tol=0.4)
-    fist(h, w, -34, fore=limb([(-14, 63.4), w], [5, 3.2], 0.5).intersection(half(0, 99)))
+    h = Pen(3.5, 0, 0, tol=0.4)
+    fist(h, Hand(w, -34, limb([(-14, 63.4), w], [5, 3.2], 0.5).intersection(half(0, 99))))
     return f"<g>{f(h)}</g>"
 
 
@@ -127,50 +139,23 @@ def spike_knee():
     return f(p)
 
 
+def spike_finger(p, a):
+    p.solid(limb(a, [2.2, 2, 1.6], 0.2), "sk")
+    p.solid(limb([along(a[1], a[2], -0.45), along(a[1], a[2], 0.5)], [2.35, 2.1], 0.1), "ve")
+    u = angle_of(a[1], a[2])
+    for q in (-0.1, 0.25):
+        p.line(put([(-0.3, -1.9), (0.4, 1.9)], along(a[1], a[2], q), u), "ln")
+
+
 def spike_hold():
     k = 3.7
     p = Pen(k, 0, 0, tol=0.4)
-
-    def P(a):
-        return [(x / k, y / k) for x, y in a]
-
-    s = poly(
-        spl(
-            P(
-                [
-                    (62, 252),
-                    (74, 226),
-                    (92, 204),
-                    (100, 188),
-                    (108, 176),
-                    (120, 172),
-                    (134, 178),
-                    (150, 182),
-                    (160, 186),
-                    (158, 196),
-                    (146, 203),
-                    (132, 212),
-                    (118, 226),
-                    (106, 252),
-                ]
-            )
-        )
-    ).intersection(poly(P([(0, 0), (400, 0), (400, 250), (0, 250)])))
-    p.solid(big(s), "sk")
-    for a in (
-        P([(112, 190), (118, 174), (121, 163)]),
-        P([(126, 192), (133, 177), (137, 166)]),
-        P([(140, 193), (147, 180), (151, 170)]),
-        P([(152, 193), (159, 183), (163, 175)]),
-    ):
-        p.solid(limb(a, [2.2, 2, 1.6], 0.2), "sk")
-        t = limb([along(a[1], a[2], -0.45), along(a[1], a[2], 0.5)], [2.35, 2.1], 0.1)
-        p.solid(t, "ve")
-        u = math.degrees(math.atan2(a[2][1] - a[1][1], a[2][0] - a[1][0]))
-        for q in (-0.1, 0.25):
-            p.line(put([(-0.3, -1.9), (0.4, 1.9)], along(a[1], a[2], q), u), "ln")
-    p.solid(limb(P([(104, 194), (98, 182), (103, 167)]), [2.6, 2.2, 1.7], 0.3), "sk")
-    p.path(limb(P([(106, 200), (104, 192)]), [2.4, 2], 0.1), "sk")
+    sheet = poly(scaled([(0, 0), (400, 0), (400, 250), (0, 250)], k))
+    p.solid(big(poly(spl(scaled(SPIKE_HAND, k))).intersection(sheet)), "sk")
+    for a in SPIKE_FINGERS:
+        spike_finger(p, scaled(a, k))
+    p.solid(limb(scaled([(104, 194), (98, 182), (103, 167)], k), [2.6, 2.2, 1.7], 0.3), "sk")
+    p.path(limb(scaled([(106, 200), (104, 192)], k), [2.4, 2], 0.1), "sk")
     return f(p)
 
 
@@ -178,25 +163,15 @@ def spike_fist():
     k = 3.3
     p = Pen(k, 0, 0, tol=0.4)
     w = (1.2, 75.4)
-    fist(
-        p,
-        w,
-        -86,
-        fore=limb([(-3.5, 92), w], [4.8, 3.2], 0.5).intersection(
-            poly([(-20, 0), (60, 0), (60, 250 / k), (-20, 250 / k)])
-        ),
-    )
+    sheet = poly([(-20, 0), (60, 0), (60, 250 / k), (-20, 250 / k)])
+    fist(p, Hand(w, -86, limb([(-3.5, 92), w], [4.8, 3.2], 0.5).intersection(sheet)))
     return f(p)
 
 
 def wet_hand():
-    k = 2.75
-    Pen(k, 0, 0, flip=1, tol=0.35)
-    w = (57, 34.4)
-    Pen(k, 0, 0, tol=0.35)
-    h = Pen(k, 160, 0, flip=-1, tol=0.35)
+    h = Pen(2.75, 160, 0, flip=-1, tol=0.35)
     w = (4.4, 34.6)
-    open_hand(h, w, 3, fore=limb([(-2, 34.4), w], [3.6, 3], 0.3).intersection(half(0, 60)), curl=1.6)
+    open_hand(h, Hand(w, 3, limb([(-2, 34.4), w], [3.6, 3], 0.3).intersection(half(0, 60)), curl=1.6))
     h.solid(poly([(0, 29.6), (2.6, 29.9), (3, 34.6), (2.6, 39.2), (0, 39.4)]), "kb")
     return f(h, 1.5)
 
