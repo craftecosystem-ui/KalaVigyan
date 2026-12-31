@@ -22,7 +22,7 @@ export async function setAdditionsAside(page: Page): Promise<SetAside> {
         return gone;
       };
       const drawings = [...document.querySelectorAll<HTMLElement>(added)];
-      const names = drawings.map((drawing) => drawing.dataset.drawing ?? "");
+      const names = drawings.map((drawing) => [drawing.dataset.drawing ?? "", ...[...drawing.classList].filter((name) => name.startsWith("kvm-"))].join(" "));
       for (const drawing of drawings) drawing.remove();
       return { drawings: names, layoutRules: [...document.styleSheets].reduce((sum, sheet) => sum + without(sheet), 0) };
     },

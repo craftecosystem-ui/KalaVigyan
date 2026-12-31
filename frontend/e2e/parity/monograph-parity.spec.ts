@@ -23,13 +23,18 @@ import { PageVisit, STEP_MS } from "./parityVisit";
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
 const ADDED = [
-  { drawing: "cloth", times: 1, reason: "the printed cloth of the new opening, beside the approved drawings" },
-  { drawing: "map", times: 5, reason: "the ground, the marks, the buttons, the spoken line and the credit that let the approved map of Kachchh be seen on the map of India" },
-  { drawing: "river", times: 1, reason: "the washing in the river, beside the approved drawings" },
-  { drawing: "star", times: 1, reason: "the star of the pattern, beside the approved drawings" },
-  { drawing: "vat", times: 1, reason: "the large vat, beside the approved one" }
+  { drawing: "cloth", reason: "the printed cloth of the new opening, beside the approved drawings" },
+  { drawing: "map kvm-bar", reason: "the buttons that take the approved map of Kachchh from India to the place" },
+  { drawing: "map kvm-credit", reason: "the credit of the open land data under the map, for paper" },
+  { drawing: "map kvm-hear", reason: "the line that tells a screen reader what the map shows" },
+  { drawing: "map kvm-land", reason: "the land of India and its neighbours under the approved map" },
+  { drawing: "map kvm-over", reason: "the places and names over the approved map" },
+  { drawing: "map kvm-said", reason: "the line that says how the map is moved" },
+  { drawing: "river", reason: "the washing in the river, beside the approved drawings" },
+  { drawing: "star", reason: "the star of the pattern, beside the approved drawings" },
+  { drawing: "vat", reason: "the large vat, beside the approved one" }
 ];
-const ADDITIONS = ADDED.flatMap(({ drawing, times }) => Array.from({ length: times }, () => drawing));
+const ADDITIONS = ADDED.map(({ drawing }) => drawing);
 const COUNTED_SINCE = [
   { was: "Rajasthan · 115 sources", now: "Rajasthan · 119 sources", reason: "Bagru Hand Block Print has 119 sources of its own now" },
   { was: "Rajasthan · 138 sources", now: "Rajasthan · 143 sources", reason: "Sanganeri Hand Block Printing has 143 sources of its own now" }
