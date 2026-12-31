@@ -968,6 +968,101 @@
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-stone-road",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-stone-map",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-two-belts",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-forest-quarry",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-parikrama-flow",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-konark-sea",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-block-roughing-out",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-block-hammer-and-chisel",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-figures-emerging",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-hand-close",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-near-finished",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "every still below is from that one film",
+    "now": "every still here is from that one film",
+    "reason": "The stills stand beside the steps, no longer below them."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "traced from a still of the Centre’s 2026 workshop film. The seven hurts",
+    "now": "drawn after stills of the Centre’s 2026 workshop film; the face is nobody’s. The seven hurts",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "each is placed on this one traced body",
+    "now": "each is placed on this one drawn body",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "Traced from a still of the Centre’s 2026 workshop film",
+    "now": "Drawn after stills of the Centre’s 2026 workshop film",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "sources",
+    "was": "They serve two datasets, each credited here",
+    "now": "They serve the datasets, each credited here",
+    "reason": "The records now serve three datasets, the third the air temperature."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "The Centre’s film follows another piece",
+    "reason": "The line stands with the stills it speaks of."
+  },
+  {
     "page": "mahabalipuram-stone-sculpture",
     "figure": "opening",
     "was": "Lift our dark tint from the picture",
