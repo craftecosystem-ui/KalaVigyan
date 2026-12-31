@@ -101,6 +101,17 @@ BP.figure('fig-mk-boards', function (whole, kit) {
   stage.addEventListener('pointercancel', lift);
 
   whole.classList.add('on');
+  steps.forEach(function (step) {
+    var first = document.getElementById(step.getAttribute('data-still')), told = first && first.querySelector('.cap');
+    if (!first) return;
+    var still = document.createElement('figure'), image = first.querySelector('img').cloneNode(false), said = document.createElement('figcaption');
+    still.className = 'on-still';
+    image.sizes = '(min-width: 1024px) 700px, 100vw';
+    said.textContent = told.textContent + ' From the Centre’s film.';
+    still.appendChild(image); still.appendChild(said);
+    step.insertBefore(still, step.firstChild);
+    step.classList.add('with-still');
+  });
   fig.querySelectorAll('.on-hand-ctl[hidden]').forEach(function (one) { one.hidden = false; });
   put(0);
 });
