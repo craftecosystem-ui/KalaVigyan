@@ -7,24 +7,28 @@ import { useFieldList } from "@/components/craft/useFieldList";
 import { TextLink } from "@/components/ui/TextLink";
 import type { FieldVoicesList, PageVoice } from "@/lib/fieldVoicesContract";
 import { FIRST_QUOTES, FULL_INTERVIEW, HEAR_THE_SPEAKER, interviewPath, MACHINE_TRANSLATION, quotesOf, VOICES_HEADING, voiceScript } from "@/lib/fieldVoicesView";
+import { shownWords } from "@/lib/heldWriting";
 import { cn } from "@/lib/utils";
 
 const QUOTES_NOUN = "quotes";
 
 function Spoken({ voice }: { voice: PageVoice }) {
-  const script = voiceScript(voice.quote, voice.language);
+  const words = shownWords(voice.quote);
+  if (words === null) return null;
+  const script = voiceScript(words, voice.language);
   return (
     <p lang={voice.language} dir="auto" data-script={script} className={cn("font-reading text-quote text-ink-1", script ? null : "italic")}>
-      “{voice.quote}”
+      “{words}”
     </p>
   );
 }
 
 function English({ voice }: { voice: PageVoice }) {
-  if (!voice.english || voice.english === voice.quote) return null;
+  const words = shownWords(voice.english);
+  if (words === null || voice.english === voice.quote) return null;
   return (
     <p lang="en" className="font-reading text-body-sm text-ink-2">
-      {voice.english}
+      {words}
       {voice.englishSource === "MACHINE" ? <span className="ms-2 font-ui text-caption text-ink-3">{MACHINE_TRANSLATION}</span> : null}
     </p>
   );
@@ -34,10 +38,12 @@ export function VoiceItem({ voice }: { voice: PageVoice }) {
   return (
     <li className="min-w-0 border-b border-rule py-5" data-testid="field-voice" data-origin={voice.origin}>
       <figure className="grid max-w-measure gap-2">
-        <blockquote className="grid gap-1.5 [overflow-wrap:anywhere]">
-          <Spoken voice={voice} />
-          <English voice={voice} />
-        </blockquote>
+        {shownWords(voice.quote) ?? shownWords(voice.english) ? (
+          <blockquote className="grid gap-1.5 [overflow-wrap:anywhere]">
+            <Spoken voice={voice} />
+            <English voice={voice} />
+          </blockquote>
+        ) : null}
         {voice.audioPath ? (
           <audio controls preload="none" src={voice.audioPath} aria-label={HEAR_THE_SPEAKER} className="w-full max-w-measure" data-testid="field-voice-audio" />
         ) : null}
