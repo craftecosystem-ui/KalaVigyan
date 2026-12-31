@@ -380,14 +380,18 @@ BP.figure('fig-mk-try', function (fig, kit) {
   var SNAPPED = 'Pressed hard sideways, and the narrow bridge has snapped. Nothing can put it back.';
   function within(at) { var plain = sheet(1, 1).getContext('2d'); return NINE.some(function (one) { return plain.isPointInPath(paths[one], at[0], at[1]); }); }
   function shove(at, own) {
-    var now = bridges(), best = null;
+    var now = bridges(), best = null, spare = null;
     Object.keys(now).forEach(function (key) {
       var one = now[key];
       if (!one.a || !bases[key] || one.w > 6.5 || broken.some(function (old) { return old.key === key; })) return;
-      if (own && key.split('-').indexOf(String(own)) < 0) return;
+      if (own && key.split('-').indexOf(String(own)) < 0) {
+        if (!spare || one.w < spare.near) spare = { key: key, a: one.a, b: one.b, near: one.w };
+        return;
+      }
       var near = own ? one.w : Math.hypot((one.a[0] + one.b[0]) / 2 - at[0], (one.a[1] + one.b[1]) / 2 - at[1]);
       if ((own || near < 5) && (!best || near < best.near)) best = { key: key, a: one.a, b: one.b, near: near };
     });
+    best = best || spare;
     if (!best) return false;
     broken.push(best); snap(best); held = [best.a[0], best.a[1]];
     for (var i = 0; i < 18; i += 1) speck((best.a[0] + best.b[0]) / 2 + (noise(i + 3) - 0.5) * 5, (best.a[1] + best.b[1]) / 2 + (noise(i + 33) - 0.5) * 5);
@@ -480,7 +484,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     ready(function () {
       var one = last && filed[last] ? last : NINE.filter(function (at) { return filed[at]; }).pop();
       if (!one) return kit.say('File an opening out to its line first. Then there is a bridge to press on.');
-      if (!shove(null, one)) return kit.say('No narrow bridge is left beside this opening.');
+      if (!shove(null, one)) return kit.say('No narrow bridge is left to press on. File more openings first.');
       judge(); draw(); kit.say(SNAPPED);
     });
   });
