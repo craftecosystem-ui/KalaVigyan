@@ -11,6 +11,9 @@ const PAGES = join(REPO, "frontend", "public", "monographs");
 const HOMES = join(HERE, "homes.json");
 const LINE_CLASS = "fig-cap fig-words";
 const LINE_TEXT = "What this figure draws on, in its sources’ own words.";
+const BEFORE_HEAD = "Also listed on this page before";
+const BEFORE = /\n<div class="sources kv-sources" id="kv-sources-before">[^\n]*<\/div>/;
+const NO_WORK = /^(General (textile knowledge|observation|physics analogy|chemistry|construction knowledge|physiology)\b|DCH Science Behind Craft programme\b)/;
 const PASSING = /^(x-amz-[a-z-]+|utm_[a-z]+|expires|signature|key-pair-id|policy|token|fbclid|gclid|error|code)$/i;
 const USAGE = "usage: node tools/quotes_back/quotes-back.mjs --stored <folder> (--page <slug> | --all) [--blocks <file>] [--list <file>] [--check]";
 
@@ -88,6 +91,75 @@ function storedQuotes(versions, blocks) {
     rows.set(`${said}\u0000${address(block.address)}`, { said, quote: block.quote, locator: null, source: byAddress.get(address(block.address)) ?? { title: null, url: block.address }, units: new Set([block.where]), claims: new Map() });
   }
   return [...rows.values()];
+}
+
+function storedBooks(versions) {
+  const books = new Map();
+  for (const content of versions) {
+    for (const [unit, list] of Object.entries(content.citations ?? {})) {
+      for (const entry of list) {
+        const source = content.sources[entry.source];
+        if (!source || source.url || words(entry.quote) || NO_WORK.test(source.title)) continue;
+        for (const claim of content.citationClaims?.[unit] ?? []) {
+          const key = `${claim}\u0000${words(source.title)}`;
+          if (!books.has(key)) books.set(key, { claim, source, locator: entry.locator ?? null });
+        }
+      }
+    }
+  }
+  return [...books.values()];
+}
+
+function booksBack(versions, facts, told, sourceOf) {
+  let back = 0;
+  for (const { claim, source, locator } of storedBooks(versions)) {
+    if (!facts[claim]?.citations.length || !told.has(claim)) continue;
+    const found = sourceOf(source);
+    if (!found || facts[claim].citations.some((citation) => citation.sourceId === found.id)) continue;
+    facts[claim].citations.push({ sourceId: found.id, quote: "", locator });
+    back += 1;
+  }
+  return back;
+}
+
+function unlisted(versions, page, held, works) {
+  const cited = Object.values(page.cites.s);
+  const urls = new Set(cited.map((entry) => address(entry[6])).filter(Boolean));
+  const titles = new Set(cited.map((entry) => words(entry[2])));
+  const heldTitles = new Map(Object.values(held.sources).filter((source) => source.url).map((source) => [address(source.url), words(source.title)]));
+  const groups = Object.values(works).map((list) => new Set(list.map(address)));
+  const old = new Map();
+  for (const content of versions) {
+    for (const [id, source] of Object.entries(content.sources ?? {})) {
+      const url = address(source.url);
+      const one = old.get(url || words(source.title)) ?? { source, url, quotes: new Set() };
+      for (const list of Object.values(content.citations ?? {})) for (const entry of list) if (entry.source === id && words(entry.quote)) one.quotes.add(words(entry.quote));
+      old.set(url || words(source.title), one);
+    }
+  }
+  const listed = ({ source, url, quotes }) => urls.has(url) || titles.has(words(source.title)) || titles.has(heldTitles.get(url)) || groups.some((group) => group.has(url) && [...group].some((other) => urls.has(other))) || [...quotes].some((said) => stands(page, said));
+  const out = [...old.values()].filter((one) => !listed(one));
+  const once = new Map(out.map((one) => [words(one.source.title), one.source]));
+  return { before: [...once.values()].filter((source) => !NO_WORK.test(source.title)), noWork: [...once.values()].filter((source) => NO_WORK.test(source.title)) };
+}
+
+const escaped = (text) => String(text).replace(/[&<>"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[char]);
+
+function beforeList(slug, sources) {
+  const path = join(PAGES, slug, "frame.html");
+  const html = readFileSync(path, "utf8");
+  const rows = sources.map((source) => {
+    const by = [source.publisher, source.year].filter(Boolean).join(", ");
+    const title = escaped(decoded(source.title));
+    const link = source.url ? `<a class="kv-src-link" href="${escaped(source.url)}" rel="noopener" target="_blank">Open the source<span class="vh">: ${title}</span></a>` : "";
+    return `<li class="kv-src-li"><span class="src-main"><span class="src-t">${title}</span>${by ? `<small>${escaped(decoded(by))}</small>` : ""}</span>${link}</li>`;
+  });
+  const block = rows.length ? `\n<div class="sources kv-sources" id="kv-sources-before"><div class="src-group"><h3>${BEFORE_HEAD}</h3><ul>${rows.join("")}</ul></div></div>` : "";
+  const place = '<div class="sources kv-sources" id="kv-sources"></div>';
+  const bare = html.replace(BEFORE, "");
+  if (!bare.includes(place)) fail(`${slug}: frame.html has no place for the sources`);
+  const next = bare.replace(place, () => place + block);
+  if (next !== html) writeFileSync(path, next);
 }
 
 function builtPage(slug) {
@@ -239,12 +311,19 @@ function worked(craft, chosen, homes) {
     }
     placed.push({ row, home });
   }
-  const out = { slug, missing: missing.length, sentence: placed.filter(({ home }) => !home.figures).length, figure: placed.filter(({ home }) => home.figures).length, figures: lines.size, homeless, made: [...made], shown: [...shown], bytes: [before.bytes], sources: [Object.keys(before.cites.s).length] };
+  const books = booksBack(versions, held.facts, told, sourceOf);
+  const out = { slug, books, missing: missing.length, sentence: placed.filter(({ home }) => !home.figures).length, figure: placed.filter(({ home }) => home.figures).length, figures: lines.size, homeless, made: [...made], shown: [...shown], bytes: [before.bytes], sources: [Object.keys(before.cites.s).length] };
   if (chosen.check) return out;
   written(citationsPath, held, citationsText);
   if (existsSync(classesPath)) written(classesPath, classes, classesText);
   out.missed = figureLines(slug, lines);
   stitched(craft);
+  const worksPath = join(CRAFTS, craft, "source-works.json");
+  const { before: listedBefore, noWork } = unlisted(versions, builtPage(slug), held, existsSync(worksPath) ? json(worksPath) : {});
+  beforeList(slug, listedBefore);
+  stitched(craft);
+  out.before = listedBefore.map((source) => source.title);
+  out.noWork = noWork.map((source) => source.title);
   const after = builtPage(slug);
   out.lost = [...new Set(Object.values(before.cites.c).flat().map((entry) => words(entry[2])))].filter((said) => said && !stands(after, said)).length;
   out.still = placed.filter(({ row }) => !stands(after, row.said)).map(({ row, home }) => `${home.id} ${row.quote}`);
@@ -270,7 +349,10 @@ for (const craft of crafts) {
   }
   list[told.slug] = told.homeless.map(({ row, why }) => ({ quote: row.quote, locator: row.locator, title: row.source.title, address: row.source.url, units: [...row.units], facts: [...new Set([...row.claims.values()].flat())], why }));
   console.log(`${told.slug}: ${told.missing} missing; ${told.sentence} to a sentence's card, ${told.figure} to ${told.figures} figures, ${told.homeless.length} with no home; ${told.made.length} sources new to the page's file, ${told.shown.length} hidden sources shown again`);
+  if (told.books) console.log(`  ${told.books} times a book stands again as a source of the fact it was named for`);
   if (!chosen.check) {
+    for (const title of told.before) console.log(`  ${BEFORE_HEAD}: ${title}`);
+    for (const title of told.noWork) console.log(`  stays out: ${title}`);
     console.log(`  now ${told.still.length} of the placed still missing, ${told.lost} earlier quotations gone, sources ${told.sources.join(" to ")}, ${told.renumbered} renumbered, index.html ${told.bytes.join(" to ")} bytes`);
     for (const one of told.still) console.log(`  STILL ${one}`);
     for (const figure of told.missed) console.log(`  NO PLACE in ${figure}`);
