@@ -39,13 +39,18 @@ export function namesOf(page) {
           else if (named.length) named.at(-1)[1] += part.textContent;
           else lead += part.textContent;
         }
-        if (named.length) line.textContent = `${lead.replace("Sources:", "Source:")}${inOrder(named.map(([name, title]) => `${name} = ${flat(title).replace(/;$/, "")}`)).join("; ")}`;
+        if (named.length) line.replaceChildren(lead.replace("Sources:", "Source:"), ...inOrder(named.map(([name, title]) => `${name} = ${flat(title).replace(/;$/, "")}`)).map((words) => Object.assign(page.createElement("span"), { textContent: ` ${words} ` })));
       }
       for (const number of root.querySelectorAll("[data-notes] > li > b, .src > b")) if (/^\d+$/.test(number.textContent.trim())) number.textContent = `${source(number.textContent.trim())} = `;
       for (const el of root.querySelectorAll("[data-g]")) groups(el);
       for (const list of root.querySelectorAll("[data-notes], .kv-sources ul")) resorted(list);
     }
+    for (const cite of root.querySelectorAll(".kv-cite")) {
+      const walker = page.createTreeWalker(cite, 4);
+      while (walker.nextNode()) walker.currentNode.data = walker.currentNode.data.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
+    }
     for (const mark of root.querySelectorAll("[data-fig-no]")) mark.textContent = "its own number";
+    for (const said of root.querySelectorAll("[data-fig-status]")) said.textContent = said.textContent.replace(/([.!?])\d+(,\d+)*(?=\s|$)/g, "$1");
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.replaceChildren();
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.removeAttribute("aria-label");
     const quoted = (el) => Boolean(el?.closest("blockquote, q"));
