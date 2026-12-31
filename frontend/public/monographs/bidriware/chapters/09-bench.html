@@ -40,13 +40,13 @@
 #fig-vanish .edgeg.off { opacity: 0; }
 #fig-vanish .ed-o { stroke: var(--dye-bdr-ink); stroke-width: 7; } #fig-vanish .ed-i { stroke: var(--dye-bdr-card); stroke-width: 3; }
 #fig-vanish .ed-b { stroke: var(--dye-bdr-earth); stroke-width: 6; }
-#fig-vanish .vn { display: grid; gap: var(--space-6); }
+#fig-vanish .vn { display: grid; gap: 0 var(--space-6); }
 #fig-vanish .vn > * { min-width: 0; }
 #fig-vanish .vn-l svg { touch-action: pan-y; cursor: ew-resize; }
 #fig-vanish .vn-ctl { margin-top: var(--space-4); }
 #fig-vanish .vn-ctl input { display: block; width: 100%; min-height: 44px; margin: 0; accent-color: var(--indigo); }
 #fig-vanish .vn-e { display: flex; justify-content: space-between; margin-bottom: var(--space-3); font: 500 var(--text-caption)/1.3 var(--font-ui); color: var(--ink-3); }
-#fig-vanish .vn-s { display: grid; align-content: space-between; gap: var(--space-3); }
+#fig-vanish .vn-s { margin-top: var(--space-6); display: grid; align-content: space-between; gap: var(--space-3); }
 #fig-vanish .vn-s li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-4); align-items: start; padding-bottom: var(--space-3); border-bottom: 1px solid var(--rule); }
 #fig-vanish .vn-s li:last-child { border-bottom: 0; }
 #fig-vanish .vn-t { display: block; width: 96px; height: 96px; border: 2px solid var(--dye-bdr-card); }
@@ -94,7 +94,9 @@
 #fig-count-steps .cs-s { display: grid; place-items: center; text-align: center; padding: 4px; background: var(--dye-bidri-black); color: var(--photo-ink-1); border: 2px solid var(--dye-bdr-card); hyphens: auto; }
 #fig-count-steps .cs-x { background: none; color: var(--ink-3); border: 1px dashed var(--rule-strong); }
 @media (min-width: 768px) {
-#fig-vanish .vn { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+#fig-vanish .vn { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; }
+#fig-vanish .vn > * { grid-column: 1; }
+#fig-vanish .vn > .vn-s { grid-column: 2; grid-row: 1 / 5; margin-top: 0; }
 #fig-vanish .vn-real { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 #fig-vanish .vn-real .plate { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: var(--space-4); max-width: none; align-items: end; }
 #fig-vanish .vn-real .fig-notes { columns: 1; }
@@ -194,6 +196,7 @@
 #fig-poppy-bath .find-w { fill: none; stroke: var(--dye-bdr-cuprite); stroke-width: 5.4; }
 #fig-poppy-bath .fig-status { min-height: 2.8em; margin: 0 0 var(--space-3); }
 #fig-poppy-bath .vn-grip { position: absolute; z-index: 1; left: 88%; top: 50%; width: 48px; height: 48px; margin: -24px 0 0 -24px; cursor: ns-resize; touch-action: none; }
+@media (max-width: 599px) { #fig-poppy-bath .vn-l { max-width: 330px; margin-inline: auto; } }
 #fig-poppy-bath .vn-grip[hidden] { display: none; }
 #fig-poppy-bath .vn-grip svg { display: block; width: 100%; height: 100%; }
 #fig-poppy-bath .vn-grip circle { fill: var(--dye-bdr-card); stroke: var(--dye-bdr-ink); stroke-width: 2; }
@@ -266,10 +269,10 @@
 <g clip-path="url(#fig-vanish-c5)"><rect class="m-black" width="320" height="320"/><use class="w-sil" href="#fig-vanish-w"/><use class="hal-b" href="#fig-vanish-m"/><use class="sil" href="#fig-vanish-m"/></g>
 <g data-edge="v" class="edgeg off"><path class="ed-o" d="M0-3V323"/><path class="ed-i" d="M0-3V323"/></g>
 <g data-edge="h" class="edgeg"><path class="ed-b" d="M-3 160H323"/></g>
-<rect class="rimt" x="0" y="0" width="320" height="320"/><path class="sct" d="M300 142V178"/></g></svg>
+<rect class="rimt" x="0" y="0" width="320" height="320"/><path class="sct" d="M300 142V178"/></g></svg></div>
 <div class="vn-side" hidden><p class="ah">The same moment from the side, where the red mark is</p><canvas width="900" height="460" role="img" aria-label="A cut through one groove"></canvas><div class="kv-pick"><button class="kv-btn sm" type="button" data-a="hit">Strike the wire</button></div></div>
 <div class="vn-ctl" hidden><p class="fig-status" data-fig-status role="status" aria-live="polite"></p><label class="ah" for="fig-vanish-r">Work on the tile</label><input id="fig-vanish-r" type="range" min="0" max="400" step="1" value="350"><p class="vn-e" aria-hidden="true"><span>bare metal</span><span>out of the bath</span></p>
-<div class="kv-pick" data-acts><button class="kv-btn sm" type="button" data-a="play">Run the whole work</button><button class="kv-btn sm" type="button" data-a="find" aria-pressed="false">Find the silver</button><button class="kv-btn sm" type="button" data-a="dip">Dip it</button></div></div></div>
+<div class="kv-pick" data-acts><button class="kv-btn sm" type="button" data-a="play">Run the whole work</button><button class="kv-btn sm" type="button" data-a="find" aria-pressed="false">Find the silver</button><button class="kv-btn sm" type="button" data-a="dip">Dip it</button></div></div>
 <ol class="vn-s"><li data-stop="0"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="m-alloy" x="66" y="0" width="188" height="188"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="0" disabled>1. Bare metal</button></p><p class="an"><span class="s" data-src="2b90646f">The smoothed casting is greyish white.</span></p></div></li><li data-stop="1"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="tb" x="66" y="0" width="188" height="188"/><use class="w-cut" href="#fig-vanish-w"/><use class="hal-t" href="#fig-vanish-m"/><use class="cutl" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="100" disabled>2. A black that will not last</button></p><p class="an"><span class="s" data-src="2b90646f">Copper sulphate blackens it for a while, so that the maker can see the lines as they are cut, silvery grey.</span></p></div></li><li data-stop="2"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="tb" x="66" y="0" width="188" height="188"/><use class="w-sil" href="#fig-vanish-w"/><use class="hal-t" href="#fig-vanish-m"/><use class="sil" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="200" disabled>3. Silver in the cuts</button></p><p class="an">Wire in the grooves, sheet in the flowers. For the hammering, see <a class="kv-figref inline" href="#fig-groove" data-fig-ref></a>.</p></div></li><li data-stop="3"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="m-alloy" x="66" y="0" width="188" height="188"/><use class="w-pale" href="#fig-vanish-w"/><use class="hal-a" href="#fig-vanish-m"/><use class="pale" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="300" disabled>4. Filed level</button></p><p class="an"><span class="s" data-src="654d3cf4">In wire work and flush sheet work, file and sandpaper bring silver and alloy to one level; the passing black goes with the dust, and the face is left zinc-white.</span></p></div></li><li data-stop="4"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="m-black" x="66" y="0" width="188" height="188"/><use class="w-sil" href="#fig-vanish-w"/><use class="hal-b" href="#fig-vanish-m"/><use class="sil" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="400" disabled>5. Out of the bath</button></p><p class="an">The drawing is back. For what the bath does, see <a class="kv-figref inline" href="#fig-bath" data-fig-ref></a>.</p></div></li></ol></div>
 <div class="vn-real"><figure class="plate " id="pic-test-disc-silver-wave-rolla">
 <div class="ph"><img src="/monographs/bidriware/img/test-disc-silver-wave-rolla-466.jpg" width="466" height="460" alt="A flat black metal disc on a grey ground, with one bright wavy line of silver running across its right half." loading="lazy" decoding="async"></div>
