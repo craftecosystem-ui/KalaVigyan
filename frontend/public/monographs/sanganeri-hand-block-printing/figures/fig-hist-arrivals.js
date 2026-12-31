@@ -4,7 +4,7 @@ BP.figure('fig-hist-arrivals', function (fig, kit) {
   var keys = Array.prototype.slice.call(fig.querySelectorAll('.fig-key [data-k]'));
   var said = {
     '17': 'Before 1700: from Kathiawar in the mid-17th century, a belief Impart reports, and from Gujarat in the late 16th and early 17th century, as Incredible India tells it.',
-    '18': 'Under Sawai Jai Singh: from Gujarat and Andhra, with Malwa, particularly Sironj, a conjecture of the GI application.',
+    '18': 'Under Sawai Jai Singh: from Gujarat and Andhra, with Malwa, particularly Sironj, a conjecture of the GI application. Jain and Hada state it of Gujarat and Malwa both, in December 2012.',
     '20': 'Around 1960 and the 1970s: Khatri screen printers from Mirpur and Sind, and block carvers from Farrukhabad.'
   };
 
