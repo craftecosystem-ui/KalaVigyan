@@ -921,5 +921,15 @@
     ]
    }
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "07-why-jaipur",
+  "title": "Jaipur, Bharatpur and Bulandshahr: two deposits on record, one of iron and one of copper",
+  "beside": {
+   "Bulandshahr": "left"
+  },
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" data-facts=\"3da710ec 75a15eb0\" aria-labelledby=\"fig-ground-t\">"
  }
 ]

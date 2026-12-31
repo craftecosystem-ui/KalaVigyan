@@ -2850,5 +2850,12 @@
    "What are the stages of Bagru Hand Block Print, from plain cloth to finished print?",
    "What do local water and climate give to the colours of Bagru Hand Block Print?"
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "08-place",
+  "title": "Sixteen deposits on record round five districts, nearly all of them of copper",
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" aria-labelledby=\"fig-ground-t\">"
  }
 ]

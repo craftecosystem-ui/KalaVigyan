@@ -1,0 +1,12 @@
+[
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "06-why-sanganer",
+  "title": "Jaipur at 300 to 600 m, Farrukhabad lower and near a large river, and one iron deposit on record",
+  "beside": {
+   "Farrukhabad": "left"
+  },
+  "before": "<div class=\"spread\" data-sf data-drawing=\"more\">\n<figure class=\"kv-fig wide\" id=\"fig-sf-ground-values\" data-facts=\"5be8238b\" aria-labelledby=\"fig-sf-ground-values-t\">"
+ }
+]

@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "12-bidar",
+  "title": "From Bidar on the plateau to Murshidabad on the plain: six districts, one deposit on record",
+  "beside": {
+   "Bidar": "above",
+   "Vijayapura": "under",
+   "Murshidabad": "left",
+   "Purnia": "left"
+  },
+  "before": "<div class=\"spread\"><figure class=\"kv-fig wide\" id=\"fig-ground\" aria-labelledby=\"fig-ground-t\">"
+ }
+]
