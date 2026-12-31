@@ -151,14 +151,14 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "figure": "colour",
+    "figure": "fig-cobalt-blue",
     "was": "Spectroscopy shows that tetrahedral Co",
     "now": "Cobalt colours best with four oxygens around it: spectroscopy shows that this tetrahedral Co",
     "reason": "The same fact, told from what it means; the sentence keeps its source."
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "figure": "colour",
+    "figure": "fig-cobalt-blue",
     "was": " is the efficient colouring form of cobalt, and that",
     "now": " is its efficient colouring form, and that",
     "reason": "The second half of the same sentence."
@@ -2349,5 +2349,17 @@
     "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-not-thrown",
     "reason": "Two drawn hands stand where a peg and two hooks stood for them; every body, word and button stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-dome-kiln",
+    "was": "All 10 pieces",
+    "now": "All 20 pieces",
+    "reason": "Ten more pieces stand on the middle slabs and by the walls, so that the ware stands close, as in the photographs; the first ten stand in their places."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-cluster-spellings",
+    "reason": "The outline of India stands over the first map, with a line to where the map lies; every place, spelling and word stands."
   }
 ]

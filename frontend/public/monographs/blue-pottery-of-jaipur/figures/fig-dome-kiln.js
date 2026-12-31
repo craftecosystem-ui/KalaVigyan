@@ -20,17 +20,21 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     tile: { name: 'tile', w: 9.8, h: 2.8 }
   };
   var PLACES = [
-    { id: 'fl', name: 'the floor, left of the centre', x0: 74, x1: 144, y: 250, h: 34, box: [70, 214, 148, 253] },
-    { id: 'fr', name: 'the floor, right of the centre', x0: 184, x1: 254, y: 250, h: 34, box: [180, 214, 258, 253] },
-    { id: 'l1', name: 'the lower slab, left', x0: 76, x1: 144, y: 210, h: 34, box: [72, 174, 148, 213] },
-    { id: 'r1', name: 'the lower slab, right', x0: 184, x1: 252, y: 210, h: 34, box: [180, 174, 256, 213] },
-    { id: 'l2', name: 'the middle slab, left', x0: 90, x1: 144, y: 170, h: 32, box: [86, 134, 148, 173] },
-    { id: 'r2', name: 'the middle slab, right', x0: 184, x1: 238, y: 170, h: 32, box: [180, 134, 242, 173] },
+    { id: 'fl', name: 'the floor, left of the centre', x0: 90, x1: 144, y: 250, h: 34, box: [90, 214, 148, 253] },
+    { id: 'fr', name: 'the floor, right of the centre', x0: 184, x1: 238, y: 250, h: 34, box: [180, 214, 238, 253] },
+    { id: 'l1', name: 'the lower slab, left', x0: 106, x1: 144, y: 210, h: 34, box: [105, 174, 148, 213] },
+    { id: 'r1', name: 'the lower slab, right', x0: 184, x1: 224, y: 210, h: 34, box: [180, 174, 224, 213] },
     { id: 'l3', name: 'the upper slab, left', x0: 112, x1: 144, y: 132, h: 30, box: [108, 96, 148, 135] },
     { id: 'r3', name: 'the upper slab, right', x0: 184, x1: 216, y: 132, h: 30, box: [180, 96, 220, 135] },
-    { id: 'core', name: 'the open centre', x0: 150, x1: 178, y: 250, h: 150, box: [149, 96, 179, 256], core: true }
+    { id: 'core', name: 'the open centre', x0: 150, x1: 178, y: 250, h: 150, box: [149, 96, 179, 256], core: true },
+    { id: 'l2', name: 'the middle slab, left', x0: 90, x1: 144, y: 170, h: 32, box: [86, 134, 148, 173], added: true },
+    { id: 'r2', name: 'the middle slab, right', x0: 184, x1: 238, y: 170, h: 32, box: [180, 134, 242, 173], added: true },
+    { id: 'flw', name: 'the floor, by the left wall', x0: 72, x1: 90, y: 250, h: 34, box: [64, 214, 90, 253], added: true },
+    { id: 'frw', name: 'the floor, by the right wall', x0: 238, x1: 256, y: 250, h: 34, box: [238, 214, 264, 253], added: true },
+    { id: 'l1w', name: 'the lower slab, by the left wall', x0: 76, x1: 106, y: 210, h: 34, box: [72, 174, 105, 213], added: true },
+    { id: 'r1w', name: 'the lower slab, by the right wall', x0: 224, x1: 252, y: 210, h: 34, box: [224, 174, 256, 213], added: true }
   ];
-  var REST = { fl: ['vase', 'bowl', 'cup'], fr: ['cup', 'plate', 'cup'], l1: ['cup', 'cup', 'cup', 'cup'], r1: ['bowl', 'bowl', 'tile'], l2: ['cup', 'cup', 'tile'], r2: ['plate', 'cup'], l3: ['vase'], r3: ['bowl'], core: [] };
+  var REST = { fl: ['vase', 'bowl'], fr: ['plate', 'cup'], l1: ['cup', 'cup'], r1: ['bowl', 'tile'], l3: ['vase'], r3: ['cup'], core: [], l2: ['cup', 'cup', 'tile'], r2: ['plate', 'cup'], flw: ['cup'], frw: ['cup'], l1w: ['tile', 'cup'], r1w: ['bowl'] };
   var load = {};
   var lid = 'shut';
   var chosen = null;
@@ -182,6 +186,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     var button = document.createElement('button');
     button.type = 'button';
     button.className = 'dk-place';
+    if (place.added) button.setAttribute('data-drawing', '');
     var label = document.createElement('span');
     label.className = 'vh';
     button.appendChild(label);
