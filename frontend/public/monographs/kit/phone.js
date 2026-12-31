@@ -310,10 +310,14 @@
   var figures = all('figure.kv-fig, figure.kv-made', main).filter(function (fig) { return !fig.parentElement.closest('figure.kv-fig'); });
   var small = false;
 
+  function moved(way) {
+    var held = document.activeElement;
+    folds.forEach(function (one) { one[way](); });
+    if (held && held !== document.activeElement && main.contains(held)) held.focus({ preventScroll: true });
+  }
   function toPhone() {
     if (small) {
-      folds.forEach(function (one) { one.on(); });
-      all('.kv-fold', main).forEach(function (one) { one.open = false; });
+      moved('on');
       return;
     }
     small = true;
@@ -337,7 +341,7 @@
     }
     all('.kv-swipe').forEach(function (list) { if (list.kvTurn) list.kvTurn.end(); });
     figures.forEach(function (fig) { released(fig); restored(fig); fig.kvUnderTried = false; });
-    folds.forEach(function (one) { one.off(); });
+    moved('off');
   }
 
   document.addEventListener('focusin', function (event) {
