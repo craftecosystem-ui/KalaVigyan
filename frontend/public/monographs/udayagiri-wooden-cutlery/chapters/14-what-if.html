@@ -48,7 +48,7 @@
 #fig-what-if .wi-tile { display: block; width: 100%; height: auto; background: var(--raised); border: 1px solid var(--rule); }
 #fig-what-if .wi-lab { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 #fig-what-if .wi-lab > * { min-width: 0; }
-#fig-what-if svg.big { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; }
+#fig-what-if svg.big { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; } @media (max-width: 767px) { #fig-what-if svg.big { max-width: 304px; } }
 #fig-what-if .wi-body { fill: url(#fig-what-if-p-white-along); }
 #fig-what-if [data-on~="across"] .wi-body { fill: url(#fig-what-if-p-white-across); }
 #fig-what-if [data-on~="neem"] .wi-body { fill: url(#fig-what-if-p-neem-along); }
