@@ -233,7 +233,7 @@
       return { unit: unit, place: place };
     });
     var a = piece.getBoundingClientRect(), b = room.getBoundingClientRect();
-    if (b.top >= a.bottom - 8 && b.top <= a.bottom + 64 && b.width >= a.width * 0.8) return true;
+    if (b.top >= a.bottom - 8 && b.top <= a.bottom + 64 && b.width >= a.width * 0.8 && b.right <= window.innerWidth && Math.abs(picture.getBoundingClientRect().width - shown.width) < 2) return true;
     restored(fig);
     return false;
   }
