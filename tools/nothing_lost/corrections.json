@@ -138,6 +138,16 @@
   },
   {
     "page": "agra-marble-inlay",
+    "moved": "A year of burning, on the Taj’s marble: rubbish burnt in the",
+    "reason": "The old heading stands word for word in the same figure, now over the two squares it speaks of; the figure’s first heading names the piece of marble above them."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-air-deposit",
+    "reason": "The two flat grey squares are the same marble in drawn stone, their specks covering the same shares, 0.73 and 0.057; every label, the ruler, the ranges and both buttons stand. Above them stands one great piece of marble at five places."
+  },
+  {
+    "page": "agra-marble-inlay",
     "redrawn": "fig-mak-pit",
     "reason": "Fig. 25: the two pits are drawn anew as cut stone with benches, blocks, light and people at scale; every label, both scales, the four depths, the crane, the rope and bucket and the three years stand."
   },
@@ -173,7 +183,7 @@
     "page": "agra-marble-inlay",
     "figure": "fig-glow",
     "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
-    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Marble is translucent, and light does not stop at its face: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
     "reason": "The same facts (b796b06f) in plainer words."
   },
   {
@@ -269,11 +279,690 @@
     "reason": "The list of pictures follows the order of the page."
   },
   {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-travel",
-    "was": "Whole",
-    "now": "Back to the start",
-    "reason": "Every map has the same button with the same words since it goes out to the map of India, where \"Whole\" would mean India. The button does what it did."
+    "page": "agra-marble-inlay",
+    "figure": "fig-hardness",
+    "was": "In depth-sensing indentation tests, talc gave a Meyer hardness of 0.5 GPa and gypsum 1.7, and single crystals of calcite, quartz and corundum gave 2.2, 14 and",
+    "now": "In depth-sensing indentation tests, polycrystalline talc (1 on the Mohs scale) gave a Meyer hardness of 0.5 GPa and a single crystal of gypsum (2) gave 1.7; single crystals of calcite (3), quartz (7) and corundum (9) gave 2.2, 14 and",
+    "reason": "A lost word, limit or name of the older page is back (2710cd05 72122f5f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "reason": "A lost word, limit or name of the older page is back (0f5ef5be)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Poppies and red lily-like flowers embellish the upper cenotaphs of Mumtaz Mahal and Shah Jahan, poppies being associated with the dead in Islamic",
+    "now": "Gems & Gemology says poppies and red lily-like flowers embellish the upper cenotaphs of Mumtaz Mahal and Shah Jahan, poppies being associated with the dead in Islamic",
+    "reason": "A lost word, limit or name of the older page is back (60e013a9)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Red and yellow were most likely chosen deliberately as the prevailing colours of the floral motif: red blossoms represent death and blood in Persian poetry, and yellow denotes",
+    "now": "It says red and yellow were most likely chosen deliberately as the prevailing colours of the Taj Mahal’s floral motif: red blossoms represent death and blood in Persian poetry, and yellow denotes",
+    "reason": "A lost word, limit or name of the older page is back (771e38d0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "He assigns flowers in the pietra dura of the mausoleum to",
+    "now": "He assigns flowers in the pietra dura of the Taj Mahal’s mausoleum to",
+    "reason": "A lost word, limit or name of the older page is back (c265ead8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-acid-drop",
+    "was": "Gem coral is formed mainly of calcite or of conchiolin, a horny organic",
+    "now": "Gem coral, 3.5 to 4 on the Mohs scale, is formed mainly of calcite or of conchiolin, a horny organic",
+    "reason": "A lost word, limit or name of the older page is back (0d34bbc1)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-colour",
+    "was": "ion that colours lapis lazuli absorbs light most strongly at about 619 nm, measured in solution in an ionic liquid, and at about 650 nm by",
+    "now": "radical anion that colours lapis lazuli absorbs light most strongly at about 619 nm, measured in solution in an ionic liquid, and at about 650 nm by",
+    "reason": "A lost word, limit or name of the older page is back (b6c7a83c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-colour",
+    "was": "Coarse crystals are rare: malachite is usually fine-grained and massive, often banded, and often grown together with other secondary copper",
+    "now": "Coarse crystals are rare: malachite is usually fine-grained and massive, frequently colloform or banded, and often grown together with other secondary copper",
+    "reason": "A lost word, limit or name of the older page is back (9c3df985)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-beds",
+    "was": "Soapstone, in the Indian Bureau of Mines’ words, is a massive talcose rock of variable talc, usually 50 per cent, soft and soapy; talc itself is a hydrous magnesium",
+    "now": "Soapstone, in the Indian Bureau of Mines’ words, is a massive talcose rock of variable talc, usually 50 per cent, soft and soapy; steatite is the massive, compact, cryptocrystalline high-grade variety of talc, and talc itself is a hydrous magnesium",
+    "reason": "A lost word, limit or name of the older page is back (62b935b3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "Writing of the gem materials the Mughal artisans used, Gems & Gemology says lapis lazuli was mined in Afghanistan, turquoise came from Persia, and rubies, sapphire and rock crystal were shipped in from Ceylon and",
+    "now": "Writing of the gem materials the Mughal artisans used, Gems & Gemology says lapis lazuli was mined in Afghanistan, turquoise came from Persia, and rubies, sapphire and rock crystal were shipped in from Ceylon (Sri Lanka) and",
+    "reason": "A lost word, limit or name of the older page is back (a08964cc)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-roads",
+    "was": "Nephrite, Gems & Gemology says, was imported from Khotan and Kashgar in Chinese Turkestan, while jadeite did not arrive from Burma until later in the nineteenth",
+    "now": "Nephrite, Gems & Gemology says, was imported from China, from Khotan and Kashgar in Chinese Turkestan, while jadeite did not arrive from Burma until later in the nineteenth",
+    "reason": "A lost word, limit or name of the older page is back (aeada6a9)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-roads",
+    "was": "India itself was a source of rock crystal, and of agates recovered from the Deccan",
+    "now": "Gems & Gemology says India itself was a source of rock crystal, and of agates recovered from the Deccan",
+    "reason": "A lost word, limit or name of the older page is back (31d4a710)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Malachite, as a mineral, has an adamantine lustre and is transparent to",
+    "now": "Malachite, as a mineral, has a hardness of 3.5 to 4 and an adamantine lustre, and is transparent to",
+    "reason": "A lost word, limit or name of the older page is back (7cefaa30)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-calcitic",
+    "was": "The streaks and bands of grey, green and pink in its other commercial varieties are put down to silicate",
+    "now": "The streaks and bands of grey, green and pink in its other commercial varieties are put down to impurities, silicate",
+    "reason": "A lost word, limit or name of the older page is back (f76541aa)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet easy to work, having no free",
+    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work with, having no free",
+    "reason": "A lost word, limit or name of the older page is back (0275c9d0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-year-grain",
+    "was": "Calcite’s crystal coefficients of thermal expansion are −6.0 and 26.0 millionths per degree Celsius, against dolomite’s 6.0 and",
+    "now": "Calcite’s crystal coefficients of thermal expansion are −6.0 (along a11) and 26.0 (along a33) millionths per degree Celsius, against dolomite’s 6.0 and",
+    "reason": "A lost word, limit or name of the older page is back (c6ebc8d9)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-year-grain",
+    "was": "In finite-element simulations of marble, every microstructure cracked more on cooling than on",
+    "now": "In finite-element simulations of marble, every microstructure showed more microcracking on cooling than on",
+    "reason": "A lost word, limit or name of the older page is back (1240700c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-year-grain",
+    "was": "This mismatch degrades calcitic marbles more than dolomitic ones, and worse where the grain boundaries are straight, the kind drawn in",
+    "now": "This uneven thermal expansion, or anisotropy, degrades calcitic marbles more than dolomitic ones, and worse where the grain boundaries are straight, the kind drawn in",
+    "reason": "A lost word, limit or name of the older page is back (4f302068)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Erskine’s account of 1908, as Kaur quotes it, put Makrana village in the Parbatsar district of Jodhpur State, on the Jodhpur–Bikaner",
+    "now": "Erskine’s account of 1908, as Kaur quotes it, put Makrana village in the Parbatsar district of Jodhpur State, Rajputana, on the Jodhpur–Bikaner",
+    "reason": "A lost word, limit or name of the older page is back (2f64b57a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The firman of 21 January 1632 asked for as many hired carts as possible to be sent to Makrana to carry marble to the capital,",
+    "now": "The firman of 21 January 1632, as Kaur gives it, asked for as many hired carts as possible to be sent to Makrana to carry marble to the capital,",
+    "reason": "A lost word, limit or name of the older page is back (eccdc194)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Gems & Gemology says the stone was cut into blocks and taken to Agra by",
+    "now": "Gems & Gemology too says the marble veneer came from the Makrana quarries, and that the stone was cut into blocks and taken to Agra by",
+    "reason": "A lost word, limit or name of the older page is back (72fef154)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-route",
+    "was": "Beyond the map, the marble is exported mostly to the Gulf, Europe, South East Asia, Russia and",
+    "now": "Beyond the map, the GI journal says, the marble is exported all over the world, mostly to the Gulf, European and South East Asian countries, Russia and",
+    "reason": "A lost word, limit or name of the older page is back (b4967aa0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The IUGS’s heritage-stone record puts the stone in the Proterozoic Delhi Supergroup, in the South Delhi Fold",
+    "now": "The IUGS’s heritage-stone record puts the stone, found around Makrana in Rajasthan, in the Proterozoic Delhi Supergroup, Kumbhalgarh Group, in the South Delhi Fold",
+    "reason": "A lost word, limit or name of the older page is back (6bc7e0e2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-bands",
+    "was": "The GI journal divides the range into 15 blocks by the physical character of their bands, and calls the chausera range the most sought",
+    "now": "The GI journal divides the range broadly into 15 blocks by the physical characteristics of their bands, and calls the chausera range the most sought",
+    "reason": "A lost word, limit or name of the older page is back (3f6a052a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-pit",
+    "was": "Erskine counted twenty-six quarries being worked, giving employment to about 100 labourers daily, mostly of the Silawat",
+    "now": "Erskine, as Kaur quotes him, counted twenty-six quarries being worked, giving employment to about 100 labourers daily, mostly Muhammadans of the Silawat",
+    "reason": "A lost word, limit or name of the older page is back (e016525b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The Makrana Marble GI journal entry states that 90% of India’s marble is from",
+    "now": "The 2014 Makrana Marble GI journal entry states that 90% of India’s marble is from",
+    "reason": "A lost word, limit or name of the older page is back (6f35e59c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "It gives Rajasthan about 95% of the country’s marble processing capacity, and names Makrana first among the state’s processing",
+    "now": "The Indian Minerals Yearbook 2014 gives Rajasthan about 95% of the country’s marble processing capacity, and names Makrana first among the state’s important processing",
+    "reason": "A lost word, limit or name of the older page is back (0f9d3887)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "A mine owner pays the Government of Rajasthan a royalty of Rs 300 for every ton of marble extracted, and Rs 20 crore was paid in the year before the GI journal’s",
+    "now": "A mine owner pays the Government of Rajasthan a royalty of Rs 300 for every ton of marble extracted, and Rs 20 crore was paid in the year before the GI journal’s 2014",
+    "reason": "A lost word, limit or name of the older page is back (2e4bea50)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Under the Marble Development and Conservation Rules of 2002, a marble lease runs twenty to thirty years and needs a mining plan approved by the state",
+    "now": "Under the Marble Development and Conservation Rules, 2002, notified on 15 May 2002, a marble lease runs twenty to thirty years and needs a mining plan approved by the state government, or by a person authorised by the state",
+    "reason": "A lost word, limit or name of the older page is back (c41d96fc)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Workers who lay and polish marble are paid Rs 10 to 15 a square foot, and the others a monthly",
+    "now": "The 2014 GI journal entry says workers who lay and polish marble are paid Rs 10 to 15 a square foot, while the others receive a monthly",
+    "reason": "A lost word, limit or name of the older page is back (a4a6643b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-reserve",
+    "was": "It gives the reserves of the existing mining area and of the areas the state government explored as 55 million",
+    "now": "It gives the estimated reserves of the existing mining area and of the areas the state government explored as 55 million",
+    "reason": "A lost word, limit or name of the older page is back (1d78f13c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-reserve",
+    "was": "The Indian Bureau of Mines put India’s whole marble resources at 1,945 million tonnes on 1 April 2015, of which only about 4.5 million tonnes fall in its Reserves",
+    "now": "The Indian Bureau of Mines estimated India’s total marble resources at 1,945 million tonnes on 1 April 2015, of which only about 4.5 million tonnes (0.23%) fall in its Reserves",
+    "reason": "A lost word, limit or name of the older page is back (2c2b39b3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The Geological Survey of India’s study of 1997-98 says the government received thirteen hundred million rupees a year from Makrana’s mining, yet roads, schools, drinking water and hospitals had not",
+    "now": "The Geological Survey of India’s study of 1997-98 says the government received thirteen hundred million rupees a year from Makrana’s mining, yet basic civic amenities such as roads, schools, drinking water and hospitals had not",
+    "reason": "A lost word, limit or name of the older page is back (51b238d5)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "The mining community calls the waste by its own names: pegmatite is Shaly, calc silicate rock Bhanwara, and dolomite",
+    "now": "The Geological Survey of India records the mining community’s own names for the waste: pegmatite is Shaly, calc silicate rock Bhanwara, and dolomite",
+    "reason": "A lost word, limit or name of the older page is back (31e9ae3a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "The chips and dust left when the blocks are hauled up are burnt into lime for the finer kinds of",
+    "now": "The GI journal says the chips and dust left after the blocks are hauled to the surface are burnt into lime and used for the finer kinds of",
+    "reason": "A lost word, limit or name of the older page is back (53f3119e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "Saxena’s study of the soil at Makrana’s marble works says the slurry powder mixes with the soil and slowly destroys its upper",
+    "now": "Saxena’s 2017 study of the soil at Makrana’s marble industries says the slurry powder from them mixes with the soil and slowly destroys its upper",
+    "reason": "A lost word, limit or name of the older page is back (1b46e54d)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "Washouts from the waste and slurry dumps contaminate the soil and groundwater close to the",
+    "now": "The Geological Survey of India’s study of 1997-98 found washouts from the waste and slurry dumps contaminating soil and groundwater in the immediate vicinity of the",
+    "reason": "A lost word, limit or name of the older page is back (c8b379c8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mk-template",
+    "was": "Dastkari Haat Samiti’s account of Agra stone inlay says each tiny piece is cut by hand on an electric turning wheel, with no pattern or guide for the individual",
+    "now": "Dastkari Haat Samiti’s 2018 account of Agra stone inlay says each tiny piece is cut by hand on an electric turning wheel, with no pattern or guide for the individual",
+    "reason": "A lost word, limit or name of the older page is back (094cf715)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-wa-tajganj",
+    "was": "The ASI’s report for 1903-04 records that people of Tajganj picked up pieces of semi-precious stone that surfaced in the rains between the Taj garden’s west wall and the Khan-i-‘Alam Bagh, where, the story is, the inlay-workers’ sheds",
+    "now": "The ASI’s Annual Report 1903-04 records that people of Tajganj picked up pieces of semi-precious stone that surfaced in the rains between the Taj garden’s west wall and the Khan-i-‘Alam Bagh, where, the story is, the inlay-workers’ sheds",
+    "reason": "A lost word, limit or name of the older page is back (61ad2eaf)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-wa-tajganj",
+    "was": "In early April 2025 UNESCO began a project to conserve parchinkari, centred on the skills, livelihoods and market access of Taj Ganj’s stone inlay",
+    "now": "In early April 2025 UNESCO began a project, ‘World Heritage, Sustainable Development and Local Communities’, to conserve parchinkari, centred on the skills, livelihoods and market access of Taj Ganj’s stone inlay",
+    "reason": "A lost word, limit or name of the older page is back (1a7ae7ce)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-wa-tajganj",
+    "was": "It plans to link them to government welfare schemes and train them in English, design, social media marketing and customer",
+    "now": "It plans to link them to government welfare schemes and train them in English, design innovation, social media marketing and customer",
+    "reason": "A lost word, limit or name of the older page is back (3ea24300)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-agra-book",
+    "was": "Kaur describes the Taj Mahal’s main mausoleum as an octagonal edifice whose arched doorways, walls and floor are adorned with inlay in semi-precious natural stones and",
+    "now": "Kaur’s EGU 2020 presentation describes the Taj Mahal’s main mausoleum as an octagonal edifice whose arched doorways, walls and floor are adorned with inlaid work in semi-precious natural stones and",
+    "reason": "A lost word, limit or name of the older page is back (62d61347)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-wa-dado",
+    "was": "Giraldo-Cañas says the Taj Mahal’s floral panels render plants by three techniques: pietra dura, relief in marble and in red sandstone, and pierced work in",
+    "now": "Giraldo-Cañas says the Taj Mahal’s floral panels render plants by basically three techniques: pietra dura, relief in marble and in red sandstone, and pierced work in",
+    "reason": "A lost word, limit or name of the older page is back (b051e105)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-wa-screen",
+    "was": "The marble screen round the cenotaphs of Mumtaz Mahal and Shah Jahan is decorated with detailed inlay in semi-precious",
+    "now": "The marble screen round the cenotaphs of Mumtaz Mahal and Shah Jahan in the Taj Mahal is decorated with detailed inlay in semi-precious",
+    "reason": "A lost word, limit or name of the older page is back (dd6ea1de)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-wa-itmad-close",
+    "was": "The tomb is decorated with floral motifs inlaid with mother-of-pearl and with stones such as jasper and",
+    "now": "The tomb is decorated with floral motifs inlaid with mother-of-pearl and with semi-precious stones such as jasper and",
+    "reason": "A lost word, limit or name of the older page is back (7937ffed)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "By that order of 30 April 2003, S.O. 489(E), the Ministry of Environment and Forests reconstituted the zone’s pollution authority, superseding its order of 17 May",
+    "now": "By that order of 30 April 2003, S.O. 489(E), the Ministry of Environment and Forests reconstituted the Taj Trapezium Zone Pollution (Prevention and Control) Authority, superseding its order S.O. 350(E) of 17 May",
+    "reason": "A lost word, limit or name of the older page is back (4c6c8588)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "A Rajya Sabha committee reported that the Ministry of Environment declared the Agra-Mathura region an air pollution protected area, the Taj Trapezium Zone, in",
+    "now": "A Rajya Sabha committee reported in 2015 that the Ministry of Environment declared the Agra-Mathura region an air pollution protected area, the Taj Trapezium Zone, in",
+    "reason": "A lost word, limit or name of the older page is back (0f40cf11)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 5 May, after notices to 511 industries, the Supreme Court ordered, on the state pollution board’s report, that they install anti-pollution devices and effluent treatment",
+    "now": "On 5 May, after notices to 511 industries, the Supreme Court ordered, on the report of the Uttar Pradesh Pollution Control Board, that they install anti-pollution devices and effluent treatment",
+    "reason": "A lost word, limit or name of the older page is back (6ec9b078)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 18 May the Government of India appointed a committee under S. Varadharajan to survey the zone and report on its sources of",
+    "now": "On 18 May, on the Supreme Court’s directions, the Government of India appointed a committee under S. Varadharajan to survey the zone and report on its sources of",
+    "reason": "A lost word, limit or name of the older page is back (a305e44a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 5 August the court held natural gas the best fuel for the Mathura refinery’s fired heaters and",
+    "now": "On 5 August, following an Indian Oil Corporation report, the court held natural gas the best option for the Mathura refinery’s fired heaters and",
+    "reason": "A lost word, limit or name of the older page is back (ae53311c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "The Environment (Protection) Rules set sulphur in high-speed diesel at 0.50 per cent by mass from 1 April 1996 in the four metros and the Taj Trapezium, and 0.25 per cent there from 1 October",
+    "now": "The Environment (Protection) Rules set sulphur in high-speed diesel at 0.50 per cent by mass by 1 April 1996 in the four metros and the Taj Trapezium, and 0.25 per cent there by 1 October",
+    "reason": "A lost word, limit or name of the older page is back (8607c3f8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "The state pollution board had identified 510 polluting industries in the zone; the court confined its order to the",
+    "now": "The state pollution board had identified 510 polluting industries in the zone; the court confined its order, to change over to natural gas or stop functioning, to the",
+    "reason": "A lost word, limit or name of the older page is back (c54c7af0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Industries that could not get a gas connection were to stop burning coke or coal in the zone, and might",
+    "now": "Industries that could not get a gas connection, for any reason, were to stop running on coke or coal in the zone, and might",
+    "reason": "A lost word, limit or name of the older page is back (11c7da53)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Those given gas need not move, the court said, since the whole purpose was to banish coke and coal from the",
+    "now": "Those given gas need not move, the court said, since the whole purpose was to stop air pollution by banishing coke and coal from the",
+    "reason": "A lost word, limit or name of the older page is back (f68b0a10)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "The court ordered a hydrocracker unit at the Mathura refinery and a 50-bed hospital for people affected in the",
+    "now": "To control air pollution in the zone, the court ordered a hydrocracker unit at the Mathura refinery and a 50-bed hospital to treat people affected in the",
+    "reason": "A lost word, limit or name of the older page is back (573e7a14)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "It ordered an Agra bypass road, to be finished by the end of December 1996, and a Gokul Barrage to bring life back to the",
+    "now": "It ordered an Agra bypass road to divert traffic from the city, to be finished by the end of December 1996, and a Gokul Barrage to bring life back to the",
+    "reason": "A lost word, limit or name of the older page is back (8e1ddbef)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 19 January 1998 the court ordered the ASI to set up a continuous air-quality station at the Taj; by 2015 the ASI, the CPCB and the state board each ran",
+    "now": "On 19 January 1998 the Supreme Court ordered the ASI to set up a continuous ambient air quality monitoring station at the Taj Mahal; by 2015 the ASI, the CPCB and the UPPCB, the state board, each ran",
+    "reason": "A lost word, limit or name of the older page is back (91adb03e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "A notification of 17 May 1999 created the zone’s pollution authority, chaired by the Commissioner of Agra",
+    "now": "A notification of 17 May 1999 created the Taj Trapezium Zone Pollution (Prevention and Control) Authority, chaired by the Commissioner of Agra",
+    "reason": "A lost word, limit or name of the older page is back (b06e4f03)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Against brown carbon, the zone’s authority reported in 2015 that it had sealed 66 petha units still burning coal and lodged 28 FIRs under a ban on burning cow dung cakes in",
+    "now": "Against brown carbon, the zone’s authority reported in 2015 that it had sealed 66 petha units still burning coal and lodged 28 FIRs under a ban on burning cow dung cakes within the city limits of",
+    "reason": "A lost word, limit or name of the older page is back (c34bf471)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Lal and colleagues add scrubbers on the foundries, the closing of over 200 enterprises and a buffer zone barring new polluting",
+    "now": "Lal and colleagues add scrubbers on the foundries, the closing of over 200 enterprises in Agra and a buffer zone barring new polluting",
+    "reason": "A lost word, limit or name of the older page is back (2dd3da3e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "It sent the state pollution board to examine the 60, reporting after every",
+    "now": "It told the state pollution board to send a team to examine the pollution of the 60, reporting after every",
+    "reason": "A lost word, limit or name of the older page is back (4facf4a1)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Firozabad city had only two continuous air-quality stations, and the court told the zone’s authority to add one in the industrial cluster at",
+    "now": "Firozabad city had only two continuous air-quality stations, and the court told the zone’s authority to add at least one more in the industrial cluster at",
+    "reason": "A lost word, limit or name of the older page is back (a4b8cf0e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-crust",
+    "was": "Marble open to the rain slowly loses material, as the rain washes away the reaction products and lays fresh marble bare; the crusts are formed by sulphur",
+    "now": "Marble open to the rain slowly loses material, NEERI found, as the rain washes away the reaction products and lays fresh marble bare; the crusts are formed by sulphur",
+    "reason": "A lost word, limit or name of the older page is back (ec2f4066)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "By mass, open burning of rubbish deposits about 150 (±130) mg of PM2.5 a square metre a year on the Taj, dung cakes about 12",
+    "now": "By mass, Lal and colleagues estimate, open burning of municipal solid waste deposits about 150 (±130) mg of PM2.5 a square metre a year on the Taj, dung cakes about 12",
+    "reason": "A lost word, limit or name of the older page is back (c73a7fe3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "Electron microscopy found the carbon particles on its surface about 1 micrometre across on",
+    "now": "Scanning electron microscopy found the carbon particles on its surface about 1 micrometre across on",
+    "reason": "A lost word, limit or name of the older page is back (d35eb39c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "Particles washed down in rain were few beside those that settle",
+    "now": "Lal and colleagues found the wet deposition of these particles, the part washed down in rain, small beside the dry deposition, the particles that settle",
+    "reason": "A lost word, limit or name of the older page is back (0694d5a2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "The CPCB began its national monitoring of ambient air in 1984 with 7 stations, at Agra and",
+    "now": "The CPCB began its National Ambient Air Quality Monitoring programme in 1984 with 7 stations, at Agra and",
+    "reason": "A lost word, limit or name of the older page is back (bef98e3d)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Kushwaha and colleagues measured Agra’s PM10 in 2022 at a yearly mean of 198.5, ranging from 30.2 to 365.9, above the limit of 60 in every",
+    "now": "Kushwaha and colleagues measured Agra’s PM10 in 2022 at a yearly mean of 198.5 micrograms a cubic metre, ranging from 30.2 to 365.9, above the national (NAAQS) limit of 60 in every",
+    "reason": "A lost word, limit or name of the older page is back (45870ac4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "A Rajya Sabha committee was told in 2015 that monitoring at the Taj Mahal showed yearly sulphur dioxide and nitrogen dioxide within the",
+    "now": "A Rajya Sabha committee was told in 2015 that monitoring at the Taj Mahal showed annual average sulphur dioxide and nitrogen dioxide within the prescribed",
+    "reason": "A lost word, limit or name of the older page is back (4cc274a2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "In 2002 Nunhai recorded 234 µg/m³ PM10 and 675 suspended particulate",
+    "now": "In 2002 Nunhai, which has no PM2.5 value for that year, recorded yearly averages of 234 µg/m³ PM10 and 675 suspended particulate",
+    "reason": "A lost word, limit or name of the older page is back (8590ca1b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "Itmad-ud-daullah recorded 159 µg/m³ PM10 and 103",
+    "now": "In the same year Itmad-ud-daullah recorded 159 µg/m³ PM10 and 103",
+    "reason": "A lost word, limit or name of the older page is back (d234a569)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "Rambagh recorded 152 µg/m³ PM10 and 99",
+    "now": "Rambagh, also in 2024, recorded 152 µg/m³ PM10 and 99",
+    "reason": "A lost word, limit or name of the older page is back (e2992b5f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "In 2002 the Taj Mahal station recorded yearly averages of 5 µg/m³ sulphur dioxide, 22 nitrogen dioxide, 147 PM10 and 376 suspended particulate",
+    "now": "In 2002 the Taj Mahal station, which has no PM2.5 value for that year, recorded yearly averages of 5 µg/m³ sulphur dioxide, 22 nitrogen dioxide, 147 PM10 and 376 suspended particulate",
+    "reason": "A lost word, limit or name of the older page is back (032d0b97)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-parents",
+    "was": "Sir George Birdwood, Watt wrote, upheld it from the nature of its designs as in all probability an indigenous",
+    "now": "Sir George Birdwood, Watt reported, upheld the Taj’s inlaid work, from the nature of its designs, as in all probability an indigenous",
+    "reason": "A lost word, limit or name of the older page is back (b510545f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-parents",
+    "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
+    "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
+    "reason": "A lost word, limit or name of the older page is back (863778bb)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "Archnet dates the tomb of Itimad-ud-Daulah to",
+    "now": "Nur Jahan commissioned the tomb of Itimad-ud-Daulah on her father’s death in 1622, says Archnet, and Archnet and Wikipedia date it to",
+    "reason": "A lost word, limit or name of the older page is back (6eceb241)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-stones",
+    "was": "Voysey himself took plasma for a mixture of quartz and chlorite, and wrote that its principal use in the mosaic was to vary the shades of the flowers’",
+    "now": "Voysey himself took plasma for a mixture of quartz and chlorite, and wrote that its principal use in the Taj’s mosaic was to vary the shades of the flowers’",
+    "reason": "A lost word, limit or name of the older page is back (53823bcd)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-stones",
+    "was": "Among the agates of the mosaic, in shades of red, white and yellow, Voysey named the ribbon, fortification, tubular, moss or mocha stone, and star",
+    "now": "Among the agates of the Taj’s mosaic, in shades of red, white and yellow, Voysey named the ribbon, fortification, tubular, moss or mocha stone, and star",
+    "reason": "A lost word, limit or name of the older page is back (fb6508de)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-stones",
+    "was": "PBS describes the calligraphy as black marble, the portal frames inlaid in black marble with Koranic",
+    "now": "PBS describes the Taj Mahal’s Koranic calligraphy as black marble, the portal frames inlaid in black marble with Koranic",
+    "reason": "A lost word, limit or name of the older page is back (6fa8edd2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "Gems & Gemology counts over 40 different gem materials referenced in the literature for the Taj Mahal’s",
+    "now": "Gems & Gemology counts over 40 different gem materials referenced in the literature for parchin kari, the Taj Mahal’s",
+    "reason": "A lost word, limit or name of the older page is back (210336e5)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-buyers",
+    "was": "Cindrić describes a major turn in Agra from the 1840s to the 1940s: the patterns of the Taj Mahal’s pacchikari adapted into new compositions on small objects that circulated in India and",
+    "now": "Cindrić describes a major turn in typology in Agra from the 1840s to the 1940s: the patterns of the Taj Mahal’s pacchikari adapted into new compositions on small objects that circulated in India and",
+    "reason": "A lost word, limit or name of the older page is back (8cc096b0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-buyers",
+    "was": "The V&A says the pattern is clearly inspired by the inlaid marble of the imperial monuments of Agra and Delhi built for Shah",
+    "now": "The V&A says the pattern is clearly inspired by the Mughal inlaid marble architectural elements of the imperial monuments of Agra and Delhi built for Shah",
+    "reason": "A lost word, limit or name of the older page is back (3dc336a1)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-hist-frieze",
+    "was": "The V&A’s white marble panel inlaid with carnelian and other hardstones was probably made in Agra in about 1640, and was bought by the South Kensington Museum in",
+    "now": "The V&A’s horizontal white marble panel inlaid with carnelian and other hardstones, 742 by 830 mm, was probably made in Agra in about 1640, and was bought by the South Kensington Museum in",
+    "reason": "A lost word, limit or name of the older page is back (919b8dde)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mkt-gi",
+    "was": "The Textiles Committee of the Ministry of Textiles facilitated",
+    "now": "The Textiles Committee of the Ministry of Textiles, Government of India, facilitated",
+    "reason": "A lost word, limit or name of the older page is back (27363d59)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "The GI’s inspection body has a representative each of the Development Commissioner for Handicrafts, the Export Promotion Council for Handicrafts, the Textiles Committee, the Handicrafts Exporter’s Association and Kaila Devi Jankalyan Samiti, with an awardee and an",
+    "now": "The Agra Stone Inlay Work GI’s inspection body has a representative each of the Development Commissioner for Handicrafts, the Export Promotion Council for Handicrafts, the Textiles Committee, the Handicrafts Exporter’s Association and Kaila Devi Jankalyan Samiti, with an awardee and an",
+    "reason": "A lost word, limit or name of the older page is back (9b0c4d5d)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mkt-chain",
+    "was": "The artisans claim that even government banks do not accept those",
+    "now": "The artisans claim that, though the government issued them the artisan cards, even government banks do not accept those",
+    "reason": "A lost word, limit or name of the older page is back (1917ffec)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "Business Standard reported a demand to restore entry through the Taj Mahal’s south gate, closed to entry in 2017, to raise tourist footfall for the shopkeepers and artists",
+    "now": "Business Standard reported in 2025 a demand to restore entry through the Taj Mahal’s south gate, closed to entry in 2017, to raise tourist footfall for the shopkeepers and artists",
+    "reason": "A lost word, limit or name of the older page is back (45d870eb)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The GI application for Agra’s inlay calls Indian marble one of the hardest materials to work, and the Makrana GI calls its marble harder than the marbles of Greece and Italy yet easy to work for having no free silica; on the scratch scale calcite, marble’s primary mineral, stands at 3 on its",
+    "now": "The GI application for Agra’s inlay calls the work a combination of carving, inlaying, engraving and sculpture, and Indian marble one of the hardest materials to work, and the Makrana GI calls its marble harder than the marbles of Greece and Italy yet very easy to work with, for having no free silica; on the scratch scale calcite, the primary mineral in both marble and limestone, which occurs in almost all rock types, stands at 2.5 on {001} and at 3 on its",
+    "reason": "A lost word, limit or name of the older page is back (8002a791 0275c9d0 9b89970f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "By indentation, calcite, 3 on the Mohs scale, gave 2.2 GPa and fluorite, 4 on it, gave 2.1; ground against quartz at 100, bloodstone gave 167 and red jasper, which contains only granular quartz, 54; and Hänni, Brunk and Franz attribute grinding hardness to a blend of Mohs hardness and fracture surface energy, the scale’s steps not being",
+    "now": "By indentation, calcite, 3 on the Mohs scale, gave 2.2 GPa and fluorite, 4 on it, gave 2.1; ground against quartz at 100, bloodstone gave 167 and red jasper, which contains only granular quartz, 54; and to Hänni, Brunk and Franz grinding hardness seems attributable to a blend of Mohs hardness and fracture surface energy, the scale’s steps not being",
+    "reason": "A lost word, limit or name of the older page is back (2710cd05 65f6a085 b223ac42 08b64e02 c01aeb09)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The U.S. Geological Survey gives lapis lazuli a hardness of 5 to 5.5 on the Mohs scale, and the GIA 5 to 6, depending on its mix of",
+    "now": "The U.S. Geological Survey describes lapis lazuli as a rock composed mainly of the mineral lazurite, with variable amounts of pyrite and white calcite, and gives it a hardness of 5 to 5.5 on the Mohs scale, and the GIA 5 to 6, depending on its mix of",
+    "reason": "A lost word, limit or name of the older page is back (62a90be1 9076989c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The GI application says Agra’s stone inlays are made exactly as in 1633, applied now to souvenirs rather than mausoleums, and that the sequence perfected in the 17th century has remained largely unchanged for over 400 years, as Latif had found Agra’s workmen turning out inlay as minute and delicate as in the Mughal emperors’ days; but Seth and Bhatnagar write that the old techniques, tools and designs are the very reason the artisans cannot compete, and Rizwan Khan said a machine cuts a 3-inch stone in at least an hour, against 8 to 12 hours by",
+    "now": "The GI application says Agra’s stone inlays are made exactly as in 1633, applied now to souvenirs rather than mausoleums, and that the sequence perfected in the 17th century has remained largely unchanged for over 400 years, as Latif had found Agra’s workmen turning out inlay and stone carving as minute and delicate as in the Mughal emperors’ days, and European visitors regarding Agra’s stone-work as its chief speciality; but Seth and Bhatnagar write that the old techniques, tools and designs are the very reason the artisans cannot compete, and Rizwan Khan said a machine cuts a 3-inch stone in at least an hour, against 8 to 12 hours by",
+    "reason": "A lost word, limit or name of the older page is back (4e30efea bae7a480 d246e660 d070511a c3cae0b4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Voysey had the agates and carnelians from the Sone, Nerbaddah and Godaveri rivers and the lapis lazuli said to come from Ceylon and Tibet; Latif’s summary of the Taj’s materials has lapis lazuli from Ceylon and turquoises from Tibet; Gems & Gemology has lapis mined in Afghanistan and turquoise from Persia; the V&A’s Agra panel of about 1640 has lapis from Afghanistan and carnelian and agate from the Indian subcontinent; and Deccan Herald lists lapis from Afghanistan, malachite from South Africa, turquoise from Iran and coral from Italy and",
+    "now": "Voysey had the agates and carnelians from the Sone, Nerbaddah and Godaveri rivers and the lapis lazuli said to come from Ceylon and Tibet; Latif’s summary of the Taj’s materials has lapis lazuli from Ceylon, at Rs. 1,166 a square yard, turquoises from Tibet, and coral from Arabia and the Red Sea; Gems & Gemology has lapis mined in Afghanistan and turquoise from Persia; the V&A’s Agra panel of about 1640 has lapis from Afghanistan and carnelian and agate from the Indian subcontinent; and Deccan Herald lists lapis from Afghanistan, malachite from South Africa, turquoise from Iran and coral from Italy and",
+    "reason": "A lost word, limit or name of the older page is back (a09b9c9e 8b09b080 30a27cb5 a08964cc b9736c19 2b259cc4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Voysey counted twelve kinds of stone in the mosaic of the Taj and Agra’s other buildings, Outlook Traveller says the Taj is ornamented with 28, and Gems & Gemology that over 40 gem materials have been referenced in the",
+    "now": "Voysey counted twelve kinds of stone in the mosaic of the Taj and Agra’s other buildings, including the species of calcedony, all but the shelly limestones being used in the Taj; Outlook Traveller says the Taj is ornamented with 28; and Gems & Gemology that over 40 gem materials have been referenced in the",
+    "reason": "A lost word, limit or name of the older page is back (47836519 cdfceceb 210336e5)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The Geological Survey of India delineates five prominent marble bands, with a cluster of mines about 13 km along the strike; the Makrana GI describes six bands over 20 km; and Gems & Gemology has the quarries stretching more than 22",
+    "now": "The Geological Survey of India delineates five prominent marble bands, with a cluster of mines in 1997-98 about 13 km along the strike; the Makrana GI describes six bands over 20 km; and Gems & Gemology has the quarries that supplied the Taj Mahal stretching more than 22",
+    "reason": "A lost word, limit or name of the older page is back (7002c5bb 516d51c6 14e85d7e 12d9a03a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Gems & Gemology says European artists brought it to work on the Taj, and the V&A that it came from Italy under Jahangir; Outlook Traveller has Shah Jahan bring experts from Persia; Havell found no evidence for the belief that the French goldsmith Austin de Bordeaux designed the Taj’s pietra dura, which he held entirely of the Persian school; and Gems & Gemology also says parchin kari developed independently in India, as Birdwood had held its inlaid work in all probability an indigenous",
+    "now": "Gems & Gemology says European artists brought it to work on the Taj, and the V&A that it came from Italy under Jahangir; Outlook Traveller has Shah Jahan bring experts from Persia; Havell found no evidence worth considering for the common Anglo-Indian belief that the French goldsmith Austin de Bordeaux designed or superintended the Taj’s pietra dura, which he held entirely of the Persian school; and Gems & Gemology also says parchin kari developed independently in India, as Birdwood had held its inlaid work in all probability an indigenous",
+    "reason": "A lost word, limit or name of the older page is back (d3d10f8b 95ecb969 c9def5c9 48ad2e40 acb33fef b510545f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Live History India points to the Qila-i-Kuhna mosque of 1540 as one of India’s earliest inlays, credits Humayun with making inlay a feature of Mughal architecture and has the craft arrive in the 16th century, while the Agra gazetteer has inlay on sandstone long practised under the Pathans and",
+    "now": "Live History India points to the Qila-i-Kuhna mosque of 1540 as one of India’s earliest inlays, credits Humayun with making inlay a feature of Mughal architecture and has the craft arrive in the 16th century and be transformed under Mughal patronage into parchin kari, while the Agra gazetteer calls stone-inlaying a distinctive craft, often wrongly termed mosaic, that reached its zenith in Itimad-ud-daula, the fort and the Taj Mahal, inlay on sandstone long practised under the Pathans and",
+    "reason": "A lost word, limit or name of the older page is back (aed940b5 df0caecf 2ecf0f1c afc6be1b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 remain, in about 300 families of 5 to 6 artisans",
+    "now": "An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 parchin kari artisans remain in Agra, in about 300 families of 5 to 6 artisans",
+    "reason": "A lost word, limit or name of the older page is back (26c07a6c f49df01b 8a7f9bbe 53d7a8a7)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-glow",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
   },
   {
     "page": "bagru-hand-block-print",
@@ -392,6 +1081,28 @@
   },
   {
     "page": "bagru-hand-block-print",
+    "redrawn": "fig-no-fine-line",
+    "reason": "Two round details, a fine line and a blunt edge, were added above; the photograph and every text stand as before"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "moved": "#pic-olive-suns",
+    "reason": "The green cloth now follows the drawing it is an example of, in the same figure"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-three-orders",
+    "reason": "Every step stands on the line as its own patch of printed cloth, with its name at Bagru; the two loops are printed the same way and a third, wrong order beside them; every old word is there"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-travel",
+    "was": "Whole",
+    "now": "Back to the start",
+    "reason": "Every map has the same button with the same words since it goes out to the map of India, where \"Whole\" would mean India. The button does what it did."
+  },
+  {
+    "page": "bagru-hand-block-print",
     "figure": "fig-hands-off",
     "was": "The yellow is seen from above.",
     "now": "The yellow is seen from the side.",
@@ -462,16 +1173,6 @@
   },
   {
     "page": "bagru-hand-block-print",
-    "redrawn": "fig-no-fine-line",
-    "reason": "Two round details, a fine line and a blunt edge, were added above; the photograph and every text stand as before"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "moved": "#pic-olive-suns",
-    "reason": "The green cloth now follows the drawing it is an example of, in the same figure"
-  },
-  {
-    "page": "bagru-hand-block-print",
     "figure": "fig-measured",
     "was": "What was found in the used water",
     "now": "The dye bath leaves the water hungriest for oxygen",
@@ -539,6 +1240,1077 @@
     "was": "It has been reported that a metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, and that a screen print costs only",
     "now": "A metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, it has been reported. A screen print costs only",
     "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "opening",
+    "was": "At Bagru the printers called Chhipas stamp motifs on a light ground with wooden blocks, some printed as colour and some as a resist that keeps colour",
+    "now": "At Bagru the printers called Chhipas print with natural colour, in a traditional way: they stamp motifs on a light ground with wooden blocks, some printed as colour and some as a resist that keeps colour out, write Raj and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "opening",
+    "was": "out.",
+    "now": "Choudhuri.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "opening",
+    "was": "The town is known for dabu, a thick black mud printed on the cloth before it is",
+    "now": "The town is known for its mastery of dabu, a thick black mud printed on the cloth before it is",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "pic-printer-at-bagru",
+    "was": "A printer sets a border block beside its last strike, in a workshop at Bagru. The outline stands dark on the cloth; the filling is still a pale brown.",
+    "now": "A woman prints cloth at Bagru village, Jaipur, in black and red on a cream ground. She sets a border block beside its last strike, in a workshop. The outline stands dark on the cloth; the filling is still a pale brown.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "cloth",
+    "was": "In the past the printing was on reja, a coarse and hardy cotton, for farming and herding people near",
+    "now": "In the past the printing was on reja, a coarse and hardy cotton, for farming and herding people near by, for garments such as ghagras, odhnis, saris and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "cloth",
+    "was": "by.",
+    "now": "2015.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "cloth",
+    "was": "Most Bagru prints are on cotton still, and now they are made into furnishings and a wide range of",
+    "now": "Most Bagru prints are on cotton still, sometimes on cotton with silk, and now they are made into made-up goods, furnishings for the home and a wide range of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-motifs",
+    "was": "Bagru’s motifs are small, says the Registry’s journal, and it sorts them into five",
+    "now": "Bagru’s motifs are small, says the Registry’s journal, and it sorts them into five groups; a motif can belong to one or two of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-motifs",
+    "was": "groups.",
+    "now": "them.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-round-skirt",
+    "was": "The fadat, 4.10 to 4.30 metres of cotton, is the length for a woman’s long skirt; the dhabli, 5.00 to 7.50 metres, is a man’s",
+    "now": "The fadat, 4.10 to 4.30 metres of cotton, is the length for a woman’s long skirt, the ghagra; the dhabli, 5.00 to 7.50 metres, is a man’s",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-round-skirt",
+    "was": "Kamlesh Mathur, quoted by the journal, writes of blue skirts five yards round, with cuckoos and frogs printed along the",
+    "now": "Kamlesh Mathur, quoted by the journal, writes of blue skirts, ghaghras, five yards round, with cuckoos and frogs printed along the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-who-wears",
+    "was": "What began with the Banjaras became liked far beyond",
+    "now": "What began with the Banjaras of Nagore and Kishangarh, writes Mathur, became immensely popular far beyond",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-horseshoes",
+    "was": "Syahi, the black, is made the old way from rusted horseshoe nails and",
+    "now": "Syahi, the iron black, is made the old way by letting rusted horseshoe nails react with",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-horseshoes",
+    "was": "Raj and Choudhuri add starch from tamarind",
+    "now": "Raj and Choudhuri make syahi from iron, molasses and gum, and add starch from tamarind flour. On cloth treated with harda, they note, the paste turns black when the air reaches",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-horseshoes",
+    "was": "flour.",
+    "now": "it.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-block",
+    "was": "They cut the motif with kalams, steel chisels of different widths and",
+    "now": "They, the kharaudis of the journal’s list, cut the motif with kalams, steel chisels of different widths and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-working-cloth",
+    "was": "The work is to be done cold, or the mud may leach out or bleed and spoil the",
+    "now": "The work is to be done cold and less vigorously, or the shapes printed in mud may leach out or bleed and spoil the whole",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-working-cloth",
+    "was": "The yellow is mopped on gently, so that the mud does not come",
+    "now": "The yellow is mopped on as one mops a floor, but gently, so that the mud, the dhabu, does not come",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-working-cloth",
+    "was": "A bath of alum in a copper vessel makes the yellow",
+    "now": "The yellow of turmeric and pomegranate is very fugitive. A bath of diluted alum, fitkari, in a big copper vessel makes the yellow fast; it is a mordant that comes after the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-working-cloth",
+    "was": "fast.",
+    "now": "twill.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-working-cloth",
+    "was": "The flower is our drawing, made after the cloth in the Penn Museum, and the order that made that cloth is our reading. The colours are chosen by us to follow the sources, not measured from dyed cloth. The scouring that comes first is in",
+    "now": "The flower is our drawing, made after the cloth in the Penn Museum, and the order that made that cloth is our reading.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-arrivals",
+    "was": "At the end the cloth lies in tanks for three to four hours or more, until the mud is",
+    "now": "At the end the cloth lies in big tanks for three to four hours or more, until the mud, the resist paste, is soft and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-arrivals",
+    "was": "soft.",
+    "now": "smooth.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "In the old scouring the cloth lay on open ground and was wetted again five to six times a day until it was white and bright, generally for three to six",
+    "now": "In the old scouring with cow dung the cloth lay on open ground and was wetted again five to six times a day until it was white and bright, generally for three to six",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "Raj and Choudhuri saw the paste take two days to prepare: cow dung, soda ash and sesame oil, called hari",
+    "now": "In 2011 Raj and Choudhuri described Chhipas taking two days to prepare the paste: cow dung, soda ash and sesame oil, called hari",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "The starch was put on the warp threads for",
+    "now": "The starch was put on the warp threads for weaving. It is most commonly starch, the size most liked for cotton, a coat that keeps the threads from breaking, and all of it must come off before the cloth is dyed and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "weaving.",
+    "now": "out.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "Cotton has wax, fat and pectin of its own as well, and these throw water",
+    "now": "Cotton has wax, fat and pectin of its own as well, and these throw water off. The waxes and fats lie in the cuticle, the fibre’s skin; in its primary wall lie others, such as pectin, proteins and organic acids. Scouring takes them",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "off.",
+    "now": "finished.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "By 2011 soap had replaced the dung, because the old way was tedious and",
+    "now": "By 2011, says the journal, soap had replaced the cow dung, because the old way was tedious and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hands-off",
+    "was": "The overnight dung bath and its long washing were generally done by",
+    "now": "In the old way the cloth lay overnight in a paste of cow dung and water. The overnight dung bath and its long washing were generally done by",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hands-off",
+    "was": "Four people hold the cloth while a fifth rubs the dye in with a loose woollen",
+    "now": "Four people hold the cloth, printed with dabu, while a fifth rubs the dye of turmeric and pomegranate rinds in with a loose woven woollen",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "mud",
+    "was": "Dabu works as a plain barrier: the clay-rich mud stops dye, cold dyes too, from reaching the cloth under",
+    "now": "Dabu works as a mechanical resist, a plain barrier: the clay-rich mud stops dye, cold dyes too, from reaching the cloth under",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-pot",
+    "was": "Kaur’s recipe for kalidar dabu gives weights: five kilos of kali mitti, about half a litre of water, nearly half a kilo of lime and one kilo of beedan, which is flour that insects have",
+    "now": "Kaur’s recipe for kalidar dabu, among the most popular in Rajasthan, gives weights: five kilos of kali mitti left overnight in about half a litre of water, nearly half a kilo of chuna, which is lime or calcium hydroxide, and one kilo of beedan, which is wheat flour that insects have eaten. Gum solution is added from time to",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-pot",
+    "was": "eaten.",
+    "now": "time.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-pot",
+    "was": "Raj and Choudhuri, and the Registry’s journal, name clay, lime, gum and wheat flour, and give no",
+    "now": "The Registry’s journal names kali mitti, a clay soil, with lime, wheat flour and gum. Raj and Choudhuri name lime, gum, black clay and bedhan, wheat flour spoiled by worms. Neither gives",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "Fine blue lines across a pale dabu shape are cracks in the mud that the dye found, and in mud they fall where they",
+    "now": "Fine blue lines across a pale dabu shape are cracks in the mud that the dye found. In mitti dabu, the mud kind, they fall where they like and are not under",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "like.",
+    "now": "See the whole cloth",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is",
+    "now": "In drying films generally, earlier studies found, a layer below a certain thickness, the critical cracking thickness, does not crack at all. Above it the cracks stand, on average, about as far apart as the layer is",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "A thicker layer generally has fewer cracks, and wider",
+    "now": "A thicker layer generally has fewer cracks, but wider ones on",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "ones.",
+    "now": "average.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-red-lake",
+    "was": "Change the metal and the colour changes with it: when aluminium, copper and iron were tried on cotton with one dye, iron gave the shade nearest to",
+    "now": "Change the metal and the colour changes with it: when aluminium, copper and iron were tried on cotton with one dye, iron gave the shade nearest to grey, the one with the lowest",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-red-lake",
+    "was": "grey.",
+    "now": "chroma.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-vat",
+    "was": "The living plant holds a substance without colour, indican. An enzyme changes it, the air finishes it, and only then is there",
+    "now": "The living plant holds a substance without colour, indican. An enzyme, beta-glucosidase, changes it, the air finishes it, and only then is there",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-molecule",
+    "was": "Shapes computed by PubChem; the colours of the balls are a sign, not their own. One of our sources says more:",
+    "now": "Shapes computed by PubChem (3D conformers); the colours of the balls are a sign, not their own. One of our sources says more:",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-molecule",
+    "was": "the blue molecule is flat, the white one is not, and that is why it has no",
+    "now": "the blue molecule is flat, the white one is not, and that is why it has no colour. In the flat, or planar, one the double bonds are conjugated, and this gives the deep blue; in indigo white the conjugation is",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-molecule",
+    "was": "colour.",
+    "now": "interrupted.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-sunlight",
+    "was": "In bleached paper, the coloured matter takes up light and gives rise to peroxides or free radicals. These then bring on the chemical",
+    "now": "In bleached paper, the coloured matter takes up light and gives rise to peroxides or free radicals. These then bring on, usually by oxidation, the chemical",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "It is known, write Raj and Choudhuri, for no palace and no fort, but for its",
+    "now": "It is known, write Raj and Choudhuri, for no palace and no fort, but for keeping alive a three-centuries-old tradition of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "The registered name covers more than the town: Bagru, Kaladera, Jahota and Jairampura may all use it, with Bagru as the main",
+    "now": "The registered name covers more than the town, but the print is made only in a limited area: Bagru, Kaladera, Jahota and Jairampura may all use the name, with Bagru town as the main production",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "All four are in Jaipur district, in three different",
+    "now": "All four are in Jaipur district of Rajasthan, in three different tehsils: the journal has Bagru in Sanganer tehsil, Kaladera in Chomu, and Jahota and Jairampura in",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "tehsils.",
+    "now": "hardship.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "Once armies met here. A battle was fought at Bagru from 1 to 7 August 1748, and Ishwari Singh, his road to Jaipur cut off, took refuge in its",
+    "now": "Once armies met here. In the battle of Bagru, from 1 to 7 August 1748, Ishwari Singh himself faced a confederacy of seven",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "place",
+    "was": "fort.",
+    "now": "tribute.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-travel",
+    "was": "In 2011 the Chhipa community still worked together in Chhippa Mohalla, by the Sanjaria",
+    "now": "In 2011, wrote Raj and Choudhuri, the Chhipa community still worked together in Chhippa Mohalla, the printers’ quarters, by the Sanjaria",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-island",
+    "was": "Sources quoted by the Registry’s journal take the name from Bagora, an island that the water of the Sanjaria once stood",
+    "now": "Sources quoted by the Registry’s journal take the name, perhaps, from Bagora, an island that the water of the Sanjaria once stood",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-island",
+    "was": "Mohanty and Mohanty have the Sanjaria rise some five kilometres west of the town and water",
+    "now": "Mohanty and Mohanty have the Sanjaria rise some five kilometres west of the town, and say that it was then watering",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "A legend has the Thakur of Bagru bring the first two Chhipa families from Isarda; others then came from",
+    "now": "A legend quoted in the Registry’s journal has the Thakur of Bagru bring the first two Chhipa families from Isarda; others then came from",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "One group told Raj and Choudhuri that it was the Thakur, holding the village on lease, who chose to make Bagru a printing",
+    "now": "One group told Raj and Choudhuri that it was the Thakur, holding the village on lease, who chose to make Bagru a printing town, more than 400 years",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "town.",
+    "now": "Bagru.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "Another group told them it was the brimming river and its clean, sunny",
+    "now": "Another group told Raj and Choudhuri that the abundant water of the brimming Sanjaria river and its clean, sunny bed led the Chhipas to settle at",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "bed.",
+    "now": "printing.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "Mohanty and Mohanty hold this the stronger reason, since the water was plentiful and good for",
+    "now": "Mohanty and Mohanty hold this the stronger reason, since the water was plentiful and had excellent properties for dyeing and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "dyeing.",
+    "now": "ago.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-clay-from",
+    "was": "The Registry’s journal: locally available black clay",
+    "now": "The Registry’s journal: the dabu paste, the resist, is made of locally available black clay",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-clay-from",
+    "was": "Rosie Wanek, on the workshops there: a sticky clay found at the bottom of ponds and river",
+    "now": "Rosie Wanek, on the workshops she visited there: lime and gum, mixed with a sticky clay found naturally at the bottom of ponds and river",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-after-the-wash",
+    "was": "The printers’ application says the units’ waste water is “primarily treated” before the drain, and that the town’s board hands treated water on for",
+    "now": "The printers’ application, in the Geographical Indications Journal of January 2011, says the units’ waste water, the effluent, is “primarily treated” before the common drain, and that the town’s board, the Bagru Municipal Board, hands treated water on for",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-after-the-wash",
+    "was": "The same application says every unit was then planning a common plant, so that the water could be used",
+    "now": "The same application of January 2011 says every unit was then planning a common effluent treatment plant, so that the treated water could be used",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-after-the-wash",
+    "was": "Kathju and Kashyap write that heavy use of chemical dyes, and poorer materials, bring pollution to the place",
+    "now": "Kathju and Kashyap write that heavy use of chemical dyes, “rampant” in their word, and poorer materials, a compromised use of the traditional ones, bring pollution and environmental problems to the place",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-after-the-wash",
+    "was": "No fact on this page says whether the common plant was built. What was measured is in the next figure.",
+    "now": "No fact on this page says whether the common plant was built.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-measured",
+    "was": "From 30 to 2,217, and highest in the waste of the dye",
+    "now": "In July and August 2013, from 30 to 2,217, and highest in the waste of the dye",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-measured",
+    "was": "From 21 to 495. Only the sample taken away from the area did not run",
+    "now": "From 21 to 495. Only BG-4, the sample taken away from the area, did not run",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-measured",
+    "was": "From 284 to 4,650.5, above what the World Health Organization and the Indian standard allow in drinking",
+    "now": "In samples of textile waste water, from 284 to 4,650.5, above what the World Health Organization and the Indian standard allow in drinking",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-measured",
+    "was": "Most units are small and had hardly any plant to treat it: one costs much to put",
+    "now": "Most units are small and had hardly any kind of effluent treatment plant to treat it: one costs much to put in, and that makes it hard for small works to take",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-measured",
+    "was": "in.",
+    "now": "up.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-wheat",
+    "was": "As little as 1.03 centimetres in waste water, against 6.48 without",
+    "now": "As little as 1.03 centimetres in waste water, against 6.48 without it. The waste water held back the growth of the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-wheat",
+    "was": "it.",
+    "now": "seedlings.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-year",
+    "was": "In the hot, dry months workers fill the courtyards with",
+    "now": "The seasons drive the work. In the hot, dry months, until the monsoon brings the work to a halt, workers fill the courtyards with",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-year",
+    "was": "Wide drying fields, shared by all, join up the printers’",
+    "now": "Wide drying fields, shared by all, join up the printers’ quarter, the Chhipa",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-year",
+    "was": "quarter.",
+    "now": "Mohalla.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-year",
+    "was": "Mud on damp ground lets the colours spill, so in the rainy season dabu is not done, says",
+    "now": "The cloth must be properly dry before more dabu goes on. Mud on damp ground lets the colours spill, so in the rainy season dabu is not done, says",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-year",
+    "was": "Most of the work was done in the open, and stopped with the",
+    "now": "Most of the work was done in the open, and stopped with the monsoon. Poor infrastructure made it a seasonal business in all three printing towns, Sanganer, Bagru and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-year",
+    "was": "monsoon.",
+    "now": "Barmer.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-drying",
+    "was": "Left outside till it can go in the",
+    "now": "Left outside in the sun after the dabu is printed, till it is dry and can go in the indigo",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-drying",
+    "was": "The one that must keep out of the light, dry and",
+    "now": "The one that must keep out of the light, dry and folded, in dark places for at least 3 to 4 days, so that the yellow dye",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-drying",
+    "was": "folded.",
+    "now": "sets.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-ages-told",
+    "was": "2004: “last five",
+    "now": "2004, in a book the Registry’s journal quotes: a flourishing industry for the “last five",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-dabu-roads",
+    "was": "Kaur holds that it is Indian and centuries older than the Mughals, and that little cloth has lasted to prove",
+    "now": "Kaur holds that dabu is Indian in origin and was developed centuries before the Mughals invaded India, and that little cloth has lasted to prove",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-dabu-roads",
+    "was": "IANS writes that the print is believed to have come from China, and does not say who believes",
+    "now": "IANS writes that the dabu print is believed to have come from China, and does not say who believes",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-market-turns",
+    "was": "Bagru’s prints were made for village people, and have since been altered and widened for designers and for",
+    "now": "Bagru’s prints were made for village people; their designs and colours have since been improved and made more varied for designers and for",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-market-turns",
+    "was": "A book of 2000 says that demand at the local haats had dropped, and that export had begun to hold the trade",
+    "now": "Handcrafted Indian Textiles, a book of 2000, says that demand for Bagru’s cloth at the local haats had dropped, and that new ways to export had begun to hold the trade",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-market-turns",
+    "was": "The applicant put the year’s sales of Bagru prints at Rs 70 to 80",
+    "now": "The applicant put the year’s total turnover of Bagru hand block prints at Rs 70 to 80",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fell-and-rose",
+    "was": "The printing trades were in decline, by competition and rivalry. Scarce water and imitations made it",
+    "now": "The printing trades were in decline, hurt considerably by competition and rivalry. Scarce water and imitation goods made it",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fell-and-rose",
+    "was": "A revival: designers came from the West on the “hippie trail”, and made modern clothes of hand block",
+    "now": "A revival at Bagru: designers came from the West on the “hippie trail”, and began to make modern clothes of hand block",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fell-and-rose",
+    "was": "Demand was at its highest yet, and a huge hurdle was the river, dry for fifty",
+    "now": "Market demand was at its highest yet, and a huge hurdle in the lives of the printers was the river Sanjaria, dry for fifty",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "people",
+    "was": "The skill, says the journal, belongs to",
+    "now": "The traditional skill, says the journal, is an asset of the Chhipas of Bagru and belongs to",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-men-women",
+    "was": "In 2011 Raj and Choudhuri found colour printed mainly by men; mud had been the women’s by tradition, and men were joining them at",
+    "now": "In 2011 Raj and Choudhuri found colour (direct dye) printed mainly by men; mud (dabu) had been the women’s by tradition, and men were joining them at",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-men-women",
+    "was": "Years later a study of 47 women artisans of Sanganer and Bagru found women gathered in mud printing, the hardest work and the worst paid, and shut out of screen printing but for the side",
+    "now": "Years later a study of 47 women artisans of Sanganer and Bagru found that changes in the work had gathered women in mud printing (dabu), the hardest work and the worst paid, and shut them out of screen printing but for the side",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "Titanwala, a master printer, learned it at 11 from his father. Seven generations of the family had printed with blocks in or near",
+    "now": "Titanwala, a master printer in Bagru, learned it at 11 from his father. Seven generations of the family had printed with blocks in or near",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "Many came from farther off, mostly from Bihar and Uttar",
+    "now": "Many came from farther off, mostly from Bihar and Uttar Pradesh, and were trained as",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "Pradesh.",
+    "now": "developed.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "Each design carries the maker’s",
+    "now": "Each design, wherever it is used in public, carries its own name, the maker’s name and the year it was",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "name.",
+    "now": "day.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "There were not enough skilled people, said Titanwala, and the young wanted easy",
+    "now": "There were not enough skilled people, said Titanwala, asked about the future of block printing, and the young wanted easy",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "That depends on what the children dream of, said the printer",
+    "now": "That depends on what the children dream of, said the printer Vijendra, asked if he expected his own to join the family trade one",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "Vijendra.",
+    "now": "printers.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-how-many",
+    "was": "Dyeing and printing units, small and middling, mainly in Bagru and a few in the villages near it; from the printers’ own application,",
+    "now": "Dyeing and printing units, small and middling, mainly in Bagru and a few in the villages near it; from the printers’ own application, in the GI journal of January",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-how-many",
+    "was": "In the same year Raj and Choudhuri wrote that many Chhipas had given up, while a handful kept to the traditional dyes and",
+    "now": "In the same year Raj and Choudhuri wrote that many Chhipas had given up hand block printing, while a handful kept to the traditional dyes and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-how-many",
+    "was": "3,000 households, then 600 to 800",
+    "now": "About 3,000 households, then about 600 to 800",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-how-many",
+    "was": "50 to 60 workshops, over 5,000 workers",
+    "now": "About 50 to 60 workshops, over 5,000 workers",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-makers",
+    "was": "It counts Ram Kishor Chhipa among the artisans whose vision and skill carried Bagru’s cloth out to the",
+    "now": "The GI journal counts Padma Shri Ram Kishor Chhipa among the artisans whose vision, devotion and skill carried Bagru’s cloth out to the forefront of the world’s textile",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-makers",
+    "was": "world.",
+    "now": "reports.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-makers",
+    "was": "An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans and coloured its cloth with natural",
+    "now": "An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans, printed with wooden blocks and coloured its cloth with natural",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-museum",
+    "was": "The Titanwala Museum lies in the basement of an old family home. Suraj Narain Titanwala and son Deepak began to design it themselves, and it opened on 25 February",
+    "now": "The Titanwala Museum lies in the basement of an old family home. Suraj Narain Titanwala and son Deepak began to design it themselves from the year 2012, and it opened on 25 February",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-museum",
+    "was": "Here are old blocks said to go back 300 years, and samples of print kept from 1974",
+    "now": "The museum’s special attractions are the family’s ancestral blocks, said to go back 300 years, and samples of print that Titanwala has kept from 1974",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-tables-grew",
+    "was": "A workshop that once had low tables two feet long came to be fitted with tables of twenty feet, for large pieces of cloth and larger",
+    "now": "A workshop that once had low tables two feet long, called paatiyas, came to be fitted with tables of twenty feet, for large pieces of cloth and larger orders, a larger",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-tables-grew",
+    "was": "orders.",
+    "now": "output.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-tables-grew",
+    "was": "Vijendra Chhipa’s first memory is of sitting under a table four feet square, at the feet of his father. His own large studio is lined with vast",
+    "now": "Vijendra Chhipa’s first memory is of sitting under a wooden table four feet square, at the feet of his father. His own large studio is lined with vast",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-safer-table",
+    "was": "The same survey asks for four things: regular rests, better grips, guides for placing the block, and a table of the height that lets the push go straight",
+    "now": "For block and screen printing the same survey asks for four things: regular rests, better grips for blocks and screens, placers and registration guides for placing the block, and a table of the height that lets the push go straight down on the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-safer-table",
+    "was": "down.",
+    "now": "block.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fourteen",
+    "was": "Regular medical check-ups can find the early signs of trouble, and changing jobs round lets a person spend less time in bad",
+    "now": "Regular medical check-ups of all workers can find the early signs of trouble in the lungs, and changing jobs round lets a person spend less time in bad air and take in less of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fourteen",
+    "was": "air.",
+    "now": "workers.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fourteen",
+    "was": "Block Shop put 5 per cent of its profits into health projects made with the community, and helped to pay for a clinic on wheels for the whole community of",
+    "now": "Block Shop put 5 per cent of its profits into long-term health projects made with the community, and helped to pay for a clinic on wheels for the whole community of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "market",
+    "was": "Bagru Hand Block Print is a registered geographical indication for goods in two classes, 24 and",
+    "now": "Bagru Hand Block Print is a registered geographical indication for handicraft goods in two classes, 24 and 25, with Rajasthan as its geographical",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "market",
+    "was": "25.",
+    "now": "jazam.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "market",
+    "was": "The clothing in it runs from the fadat and the lugdi to the angochha and the",
+    "now": "The clothing in class 25 runs from the fadat and the lugdi, the dhabli and the angochha to the tehmat, the janani dhoti, the chadara and the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "market",
+    "was": "dhoti.",
+    "now": "2,000.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "market",
+    "was": "The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as block",
+    "now": "The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as genuine block",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-dye-shares",
+    "was": "The application for the name has the colours of Bagru prints as mostly vegetable",
+    "now": "The application for the name has the colours of Bagru prints as mostly vegetable dyes, and Meitei and Ahemad write in 2021 that the printing is done with natural",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-dye-shares",
+    "was": "Kathju and Kashyap, quoting Gaatha, have it the other way round: natural dyes only when a buyer orders",
+    "now": "Kathju and Kashyap, quoting Gaatha, have it the other way round: chemical dyes in abundance, and natural dyes only when a buyer orders",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-metre",
+    "was": "Only 19 per cent of the printers in that survey of 80 workers used vegetable dyes. The other 81 had gone over to synthetic ones, as the market",
+    "now": "Only 19 per cent of the printers in that survey of 80 workers in 14 units used vegetable dyes. The other 81 had gone over to synthetic ones, as the market",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-day",
+    "was": "In a day, a small unit that prints by hand: 200 to 400",
+    "now": "In a day, a small unit that prints by hand, typically, in one study: 200 to 400",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-day",
+    "was": "In a day, a small unit that prints with screens: 1,000 to 1,500",
+    "now": "In a day, a small unit that prints with screens, typically, in the same study: 1,000 to 1,500",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-day",
+    "was": "A woman of 60 in Bagru said that she used to print 4 or 5 sarees a day at Rs 100 each. Once the materials were paid for, the family was left with about",
+    "now": "A woman of 60 in Bagru said that she used to print 4 or 5 sarees a day at Rs 100 each. Once the materials were paid for, the family was left, on each, with about",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-sold",
+    "was": "Vijendra Chhipa pressed the local representatives for a registered name, so that no middleman or cheat could take the credit for the",
+    "now": "Vijendra Chhipa pressed the local representatives for a registered name, the GI tag, for Bagru’s artisans, so that no middleman or cheat could take the credit for the",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-gi-unused",
+    "was": "The applicant is a society of Bagru’s",
+    "now": "The applicant is a society of Bagru’s craftsmen, registered under the Jaipur Cooperative Society Act 1943 with the number",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-gi-unused",
+    "was": "craftsmen.",
+    "now": "640.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-gi-unused",
+    "was": "The registration runs to this day, after a renewal in",
+    "now": "The registration runs to this day, after a renewal in 2022, by a letter dated 22",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-gi-unused",
+    "was": "2022.",
+    "now": "April.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-outside-change",
+    "was": "Cloth is easier to see and to sell. That often presses its makers to turn out more, in less",
+    "now": "Cloth is easier to see, and comes to new markets more easily. That often presses its makers to turn out more, in less",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-outside-change",
+    "was": "Samples dyed with kasim, the fermented black, held well in the wash and under rubbing. In light they held",
+    "now": "Samples dyed with kasim, the fermented black, held well in the wash (good to excellent) and under rubbing (very good to excellent). In light they held",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-neighbour",
+    "was": "a folk one, tied to caste, custom and local",
+    "now": "a folk one, limited in designs and colours, tied to caste, custom and local",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-neighbour",
+    "was": "Mathur calls the ground the one difference; a book of 2000 by Martand Singh, Rta Kapur Chishti and Rahul Jain adds the taste.",
+    "now": "Mathur calls the ground the one difference; Handcrafted Indian Textiles, a book of 2000 by Martand Singh, Rta Kapur Chishti and Rahul Jain, adds the taste and the range of designs and colours.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-mud-kin",
+    "was": "Trodden for days until it is right, and then",
+    "now": "Mixed with water, kneaded by stamping for several days until it is right, and then",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-same-science",
+    "was": "Heated to age it, the dyed cotton of the first study lost its strength sooner than plain",
+    "now": "Heated to age it, the dyed cotton of the first study lost more of its tensile strength, and lost it sooner, than plain",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-same-science",
+    "was": "In the second the cloth grew more acid with ageing, and the longest aged was the most",
+    "now": "That cloth grew more acid as it was aged by force, and the longest aged was the most",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-same-science",
+    "was": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron on cloth that had myrobalan’s tannin in it, and there the fibres are",
+    "now": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron acetate on cloth that had myrobalan’s tannin in it. Together they ate the cloth, and there the fibres are",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-purple",
+    "was": "By the museum’s record the block looks to be about 8 centimetres by",
+    "now": "By the museum’s record the block looks to be about 8 centimetres long and 10",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-purple",
+    "was": "10.",
+    "now": "wide.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-differ",
+    "was": "South-west, about 18 miles, says the Gazetteer of",
+    "now": "South-west, about 18 miles, on the road from Agra to Ajmer, says, as quoted in the GI journal, the Imperial Gazetteer of",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-differ",
+    "was": "It saves water, in the opinion of Rachel of Anokhee: over 90 per cent could be used",
+    "now": "The park at Bagru is an example of water conservation, in the opinion of Rachel of Anokhee: over 90 per cent could be used",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-differ",
+    "was": "Bagru printers told a study that an industrial park had drawn buyers away from the old",
+    "now": "Bagru artisans told a study of 2025 that the opening of an industrial park had drawn possible buyers away from the artisans of the old",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-differ",
+    "was": "From a Gujarati word, “to print”, or from two of Nepal Bhasa: “to dye” and “to leave to bask in the sun”, says The Kind",
+    "now": "From a Gujarati word, “to print”, or from two of Nepal Bhasa: chhi, “to dye”, and pa, “to leave something to bask in sun”, says The Kind",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
@@ -2412,6 +4184,692 @@
     "reason": "The cards became one line; the sentence no longer speaks of cards."
   },
   {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-new-paint",
+    "was": "A potter there said there are two kinds of customer, those who want traditional items and those who want modern ones, and that they do creative work for the second and keep the old patterned system for the",
+    "now": "A potter at the Centre’s 2026 workshop said there are two kinds of customer, those who want traditional items and those who want modern ones, and that they do creative work for the second and keep the old patterned system for the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-three-ponds",
+    "was": "The same monograph says Nizamabad’s ornamental ware used a whitish flaky clay from the bottom of one small pond, named after the place",
+    "now": "The Provinces’ monograph says Nizamabad’s ornamental ware used a whitish flaky clay from the bottom of one small pond, named after the place",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-pond-lives",
+    "was": "Village ponds turned to fish farming stay full of water for one to three years, a potter said, and clay can be dug from them only when the water dries",
+    "now": "Village ponds turned to fish farming stay full of water for one to three years, a potter at the Centre’s 2026 workshop said, and clay can be dug from them only when the water dries",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-pond-lives",
+    "was": "When clay cannot be dug, a potter said, the potters apply to the Sub-Divisional Magistrate and have it excavated through the",
+    "now": "When clay cannot be dug, a potter at the Centre’s 2026 workshop said, the potters apply to the Sub-Divisional Magistrate and have it excavated through the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-pond-lives",
+    "was": "A potter also said the government should make clay available to every kumhar on time, a set amount at a set time, since when clay runs out the potters must search many",
+    "now": "A potter at the Centre’s 2026 workshop also said the government should make clay available to every kumhar on time, a set amount at a set time, since when clay runs out the potters must search many",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-pond-lives",
+    "was": "A potter at the workshop said getting clay is the potters’ main problem and is growing harder, and that if clay is not available in seven to ten years their work will be",
+    "now": "A potter at the Centre’s 2026 workshop said getting clay is the potters’ main problem and is growing harder, and that if clay is not available in seven to ten years their work will be",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-lump-to-pinda",
+    "was": "A potter said the time it takes depends on the weather, and in very hot weather it is ready in 3 to 4",
+    "now": "A potter at the Centre’s 2026 workshop said the time it takes depends on the weather, and in very hot weather it is ready in 3 to 4",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-lump-to-pinda",
+    "was": "The clay was once softened by kneading it with the feet, a potter said, and a pug mill now softens it, which makes it easier to shape on the",
+    "now": "The clay was once softened by kneading it with the feet, a potter at the Centre’s 2026 workshop said, and a pug mill now softens it, which makes it easier to shape on the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-before-dawn",
+    "was": "The Centre’s written process says kabiz is a special lustrous red soil harvested at a local temple site, Avantika Dham or Kotila, which a potter at the workshop placed 35 minutes from the potters’",
+    "now": "The Centre’s written process says kabiz is a special lustrous red soil harvested at a local temple site, Avantika Dham or Kotila, which a potter at the Centre’s 2026 workshop placed 35 minutes from the potters’",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-before-dawn",
+    "was": "A potter said the kavish soil is dug out with a farukha or a kudal, packed in sacks and carried",
+    "now": "A potter at the Centre’s 2026 workshop said the kavish soil is dug out with a farukha or a kudal, packed in sacks and carried",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-sack-recipe",
+    "was": "A potter there said about 400 grams of soda, a little less than half a kilogram, goes into each sack of kavish, a soda like the one used for washing",
+    "now": "A potter at the Centre’s 2026 workshop said about 400 grams of soda, a little less than half a kilogram, goes into each sack of kavish, a soda like the one used for washing",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-sack-recipe",
+    "was": "A Nizamabad potter at the workshop said kavish, the clay coating given to the pots, is made with mango bark, bamboo leaves, araus leaves and soda, mixed and",
+    "now": "A Nizamabad potter at the Centre’s 2026 workshop said kavish, the clay coating given to the pots, is made with mango bark, bamboo leaves, araus leaves and soda, mixed and",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-before-or-after",
+    "was": "In a Nizamabad potter’s account to Ceramics Technical (2014), the pots are dipped in the solution, dried, rubbed with mustard seed oil and engraved before they are baked in the",
+    "now": "In Ram Jatan’s account to Ceramics Technical (2014), the pots are dipped in the solution, dried, rubbed with mustard seed oil and engraved before they are baked in the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fire",
+    "was": "The potters have no way to measure the bhatti’s temperature, a potter told the Centre, so they open it again and again to see whether more cow-dung cakes are",
+    "now": "The potters have no way to measure the bhatti’s temperature, a potter at the Centre’s 2026 workshop said, so they open it again and again to see whether more cow-dung cakes are",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-build-matka",
+    "was": "The furnace is covered with a lid or an iron basin, a tasla, and sealed with a ceramic blanket to hold in its",
+    "now": "The Centre’s written process says the furnace is covered with a lid or an iron basin, a tasla, and sealed with a ceramic blanket to hold in its",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-build-matka",
+    "was": "Goat dung goes in because it is small enough to reach all the way down around the pots, a potter said, where the large cow-dung cakes",
+    "now": "Goat dung goes in because it is small enough to reach all the way down around the pots, a potter at the Centre’s 2026 workshop said, where the large cow-dung cakes",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-fire-faults",
+    "was": "Too high a temperature in the bhatti damages a pot’s shape, a potter told the Centre, makes it begin to melt and raises bubbles on it, so that it is of no",
+    "now": "Too high a temperature in the bhatti damages a pot’s shape, a potter at the Centre’s 2026 workshop said, makes it begin to melt and raises bubbles on it, so that it is of no",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-fire-faults",
+    "was": "When the bhatti grows too hot, he said, a pot sometimes changes colour as well as",
+    "now": "When the bhatti grows too hot, a potter at the Centre’s 2026 workshop said, a pot sometimes changes colour as well as",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-grass-to-blanket",
+    "was": "The fire was once kept down by grass laid on top, smeared with wet clay, and old household cloths over it, a potter said, and a ceramic blanket is used",
+    "now": "The fire was once kept down by grass laid on top, smeared with wet clay, and old household cloths over it, a potter at the Centre’s 2026 workshop said, and a ceramic blanket is used",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-grass-to-blanket",
+    "was": "IICD records the same change: once the firing pit is lit, sand and sacks were once used to hold in the heat, and a master craftsperson now uses ceramic",
+    "now": "IICD records the same change: once the firing pit is lit, sand and sacks were once used to hold in the heat, and the master craftsperson Ramjatan Ji now uses ceramic",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-electric-black",
+    "was": "When a traditional bhatti is not to be had, a potter told the Centre, the potters bake in an electric",
+    "now": "When a traditional bhatti is not to be had, a potter at the Centre’s 2026 workshop said, the potters bake in an electric",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-electric-black",
+    "was": "If some chemical were found to make pots black in an electric bhatti, he said, the potters could use it for the",
+    "now": "If some chemical were found to make pots black in an electric bhatti, a potter at the Centre’s 2026 workshop said, the potters could use it for the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-electric-black",
+    "was": "Its authors designed an affordable kiln for Nizamabad’s potters that burns LPG, meant to lessen pollution and make the work",
+    "now": "Its authors designed a new, affordable kiln for Nizamabad’s potters that burns LPG, meant to lessen pollution and make the work",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-two-blacks",
+    "was": "Black-and-Red Ware: lecture notes say the parts that got no air in the kiln turned black, and those exposed to air",
+    "now": "Black-and-Red Ware: University of Lucknow lecture notes say the parts that got no air in the kiln turned black, in its reducing condition, and, in the oxidizing one, those exposed to air",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-depth",
+    "was": "Black-slipped ware, the study says, was turned on a fast wheel and given a smooth black slip on both faces, perhaps burnished to a gloss, over a grey or blackish-grey",
+    "now": "Black-slipped ware, the Current Science study says, was turned on a fast wheel and given a smooth black slip on both faces, perhaps burnished to a gloss, over a grey or blackish-grey",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-light-means-thin",
+    "was": "A mistake is mostly read from a fired pot’s colour, a potter told the Centre, and a pot that comes out light means the kavish must be made",
+    "now": "A mistake is mostly read from a fired pot’s colour, a potter at the Centre’s 2026 workshop said, and a pot that comes out light means the kavish must be made",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-light-means-thin",
+    "was": "A coating done wrong lowers the quality of the firing, he said, and such faults bring trouble in selling and cancelled",
+    "now": "A coating done wrong lowers the quality of the firing, a potter at the Centre’s 2026 workshop said, and such faults bring trouble in selling and cancelled",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-soak-sherd",
+    "was": "A well-fired pot stays stable and durable, a potter said, while a low-fired tumbler used for drinking water develops a problem after some",
+    "now": "A well-fired pot stays stable and durable, a potter at the Centre’s 2026 workshop said, while a low-fired tumbler used for drinking water develops a problem after some",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-fingerprint",
+    "was": "Feeling the pots by hand sometimes wears the potters’ fingerprints down, a potter there said, until the Aadhaar machine cannot register",
+    "now": "Feeling the pots by hand sometimes wears the potters’ fingerprints down, a potter at the Centre’s 2026 workshop said, until the Aadhaar machine cannot register",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-fingerprint",
+    "was": "Shaping covers the hands in clay, another said, and long work changes their skin, so gloves made for it could be worn to shape the pots",
+    "now": "Shaping covers the hands in clay, another potter at the Centre’s 2026 workshop said, and long work changes their skin, so gloves made for it could be worn to shape the pots",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-fingerprint",
+    "was": "Rubber gloves tear after two or three uses in the filling, so the potters want a finger grip that keeps the thumb safe and does not tear",
+    "now": "Rubber gloves tear after two or three uses in the filling, a potter at the Centre’s 2026 workshop said, so they want a finger grip that keeps the thumb safe and does not tear",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-low-stool",
+    "was": "Sitting at the work brings lower back pain and a paunch, a potter there said, for those who sit 8 hours a",
+    "now": "Sitting at the work brings lower back pain and a paunch, a potter at the Centre’s 2026 workshop said, for those who sit 8 hours a",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-potters-year",
+    "was": "A potter at the workshop said pond clay is to be had in summer, in March and April, when the ponds have dried, and 10 or 5 trolleys of it, as much as each requires, are taken out and",
+    "now": "A potter at the Centre’s 2026 workshop said pond clay is to be had in summer, in March and April, when the ponds have dried, and 10 or 5 trolleys of it, as much as each requires, are taken out and",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-potters-year",
+    "was": "Cow-dung cakes for the firing are bought from neighbouring villages in summer and stored, a potter said, because in winter and the rains they cannot be dried in the",
+    "now": "Cow-dung cakes for the firing are bought from neighbouring villages in summer and stored, a potter at the Centre’s 2026 workshop said, because in winter and the rains they cannot be dried in the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-potters-year",
+    "was": "Work almost halts in the rains and the winter, a potter said, because the moisture keeps the pots from smoothing out, and the potters make very little while they wait for the",
+    "now": "Work almost halts in the rains and the winter, a potter at the Centre’s 2026 workshop said, because the moisture keeps the pots from smoothing out, and the potters make very little while they wait for the",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-six-ages",
+    "was": "A potter told the Times of India in 2015 that over 300 years ago, under the Mughal emperor Aurangzeb, some clay potters from Kutch migrated and settled at",
+    "now": "Sohit Kumar Prajapati told the Times of India in 2015 that over 300 years ago, under the Mughal emperor Aurangzeb, some clay potters from Kutch migrated and settled at",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-documents",
+    "was": "A Nizamabad potter told Ceramics Technical that the British gave a certificate for good work in 1905 to an Azamgarh product made with the naqqashi",
+    "now": "Ram Jatan Ram Prajapati, a Nizamabad potter, told Ceramics Technical that the British gave a certificate for good work in 1905 to an Azamgarh product made with the naqqashi",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-documents",
+    "was": "An Azamgarh potter received the National Award for Master Craftsman from the Government of India in",
+    "now": "Azamgarh potter Ram Jatan Ram Prajapati received the National Award for Master Craftsman from the Government of India in",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-documents",
+    "was": "Another Nizamabad potter is a state awardee of the",
+    "now": "Sohit Kumar Prajapati is a state awardee of the Nizamabad",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-gi-459",
+    "was": "A potter told the Times of India that the potters applied in October 2013 with support from NABARD, Lucknow, and the Varanasi NGO Human Welfare",
+    "now": "Sohit Kumar Prajapati told the Times of India that the potters applied in October 2013 with support from NABARD, Lucknow, and the Varanasi NGO Human Welfare",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-price-ruler",
+    "was": "Buyers who call ask a piece’s width, length, weight and handle width, a potter at the workshop said, which are hard for the potters to measure, and cancel if not",
+    "now": "Buyers who call ask a piece’s width, length, weight and handle width, a potter at the Centre’s 2026 workshop said, which are hard for the potters to measure, and cancel if not",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "The potters sell at exhibitions, entered through the DCH portal or sometimes through an organisation such as an NGO, a potter at the workshop said, and sometimes go to schools as",
+    "now": "The potters sell at exhibitions, entered through the DCH portal or sometimes through an organisation such as an NGO, a potter at the Centre’s 2026 workshop said, and sometimes go to schools as",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "A Nizamabad potter told Ceramics Technical in 2014 that potters once supplied government emporiums, which then stocked only on consignment, leaving potters to their own marketing or",
+    "now": "Ram Jatan told Ceramics Technical in 2014 that potters once supplied government emporiums, which then stocked only on consignment, leaving potters to their own marketing or",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-schemes",
+    "was": "It is heard, a potter said, that in a 10-day training a learner gets 200 rupees with food, drinks and snacks, and an instructor in some places 25,000 rupees for 15",
+    "now": "It is heard, a potter at the Centre’s 2026 workshop said, that in a 10-day training a learner gets 200 rupees with food, drinks and snacks, and an instructor in some places 25,000 rupees for 15",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-schemes",
+    "was": "Handicraft items should be free of GST, a potter said, since an online listing takes the GST number and brings monthly GST to",
+    "now": "Handicraft items should be free of GST, a potter at the Centre’s 2026 workshop said, since an online listing takes the GST number and brings monthly GST to",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-schemes",
+    "was": "The potters need a loan when they expand the business, a potter at the workshop said, because they then keep extra raw",
+    "now": "The potters need a loan when they expand the business, a potter at the Centre’s 2026 workshop said, because they then keep extra raw",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-schemes",
+    "was": "At the exhibitions, a potter said, charges begin to be levied once sales go a little well, and the potters would like some relief from",
+    "now": "At the exhibitions, a potter at the Centre’s 2026 workshop said, charges begin to be levied once sales go a little well, and the potters would like some relief from",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-how-many",
+    "was": "A Nizamabad potter told Ceramics Technical in 2014 that around 80 homes made pottery, about eight to 10 did fancy work and only three made naqqashi",
+    "now": "Ram Jatan Ram Prajapati told Ceramics Technical in 2014 that around 80 homes made pottery, about eight to 10 did fancy work and only three made naqqashi",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-seven-hands",
+    "was": "When an artisan works at home, he said, two, four or five people are engaged behind him and their livelihood runs through him, so if he is taken away their work stops",
+    "now": "When an artisan works at home, a potter at the Centre’s 2026 workshop said, two, four or five people are engaged behind him and their livelihood runs through him, so if he is taken away their work stops",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-mirror-crafts",
+    "was": "An experimental patina of the kind made on bidri measured only about three to ten micrometres thick in",
+    "now": "An experimental patina of the kind made on bidri, on a zinc alloy of about 4% copper, measured only about three to ten micrometres thick in",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-differ",
+    "was": "In a Nizamabad potter’s account to Ceramics Technical the pots are engraved before they are baked in the kiln, but the GI journal says the pottery is incised after the firing that creates its",
+    "now": "In Ram Jatan’s account to Ceramics Technical the pots are engraved before they are baked in the kiln, but the GI journal says the pottery is incised after the firing that creates its",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-differ",
+    "was": "A potter told the Times of India the potters migrated over 300 years ago, under Aurangzeb, and Handmade in India puts it 400 years",
+    "now": "Sohit Kumar Prajapati told the Times of India the potters migrated over 300 years ago, under Aurangzeb, and Handmade in India puts it 400 years",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-differ",
+    "was": "A potter at the Centre’s workshop said the GI came through DC Handicrafts in Banaras, while a potter told the Times of India in 2015 that they applied with NABARD and a Varanasi",
+    "now": "A potter at the Centre’s workshop said the GI came through DC Handicrafts in Banaras, while Sohit Kumar Prajapati told the Times of India in 2015 that they applied with NABARD and a Varanasi",
+    "reason": "The speaker, the workshop or the source is named in full again, as an earlier version of the page named them; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-stone-to-electric",
+    "was": "It measured equivalent top speeds while shaping: 222 rpm on the stick-wheel and 230 rpm on the",
+    "now": "It measured expert potters on the two kinds of non-electric wheel in use in northern India, and found equivalent top speeds while shaping: 222 rpm on the stick-wheel and 230 rpm on the",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-stone-to-electric",
+    "was": "By its measurements a wheel must turn at about 120 rpm while the clay is centred and opened for throwing to be",
+    "now": "By its measurements, offered as a reference for telling the fast wheel apart, a wheel must turn at about 120 rpm while the clay is centred and opened for throwing to be",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-close-the-lid",
+    "was": "Mukharji’s handbook of 1883 gives the ground as black or red, ornamented with a white silvery",
+    "now": "Mukharji’s handbook of 1883 describes the Azamgarh pottery as jugs, plates and cups, on a ground of black or red, ornamented with a white silvery",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "answer",
+    "was": "A 2025 news report fires the pots instead in a sealed iron vessel with cow dung, straw and wood chips, after a glaze of clay and plant matter and a mustard-oil",
+    "now": "A 2025 news report fires the pots instead in a sealed iron vessel with cow dung, straw and wood chips, after the semi-finished wares have had a glaze of clay and plant matter native to the area and, for a mirror finish, a mustard-oil",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-water-ladder",
+    "was": "The 1911 gazetteer says kabsa dries soon and cracks but little, whereas karail shrinks greatly in",
+    "now": "The 1911 gazetteer says kabsa, near the raised waste tracts and lighter both in texture and in colour, dries soon and cracks but little, whereas karail shrinks greatly in",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-differ",
+    "was": "A 2021 review of Indian cooking practices says earthen cookware has been shown not to leach toxic trace elements into",
+    "now": "A 2021 review of Indian cooking practices says earthen cookware, like that of copper, iron and soapstone, has been shown not to leach toxic trace elements into",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-ring",
+    "was": "The potters’ own test is another thing: after the firing a potter strikes each pot and listens for cracks, since a well-baked pot gives a different sound from a damaged",
+    "now": "The potters’ own test, a potter at the Centre’s 2026 workshop said, is another thing: after the firing a potter strikes each pot and listens for cracks, since a well-baked pot gives a different sound from a damaged",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-electric-black",
+    "was": "Much of the work runs on electricity, so it stops when there is none, and high electricity bills cut the",
+    "now": "Much of the work runs on electricity, a potter at the Centre’s 2026 workshop said, so it stops when there is none, and high electricity bills cut the",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-electric-black",
+    "was": "The one-inch blanket sits under chicken-wire mesh, and the brick wall an inch beyond it leaves small pockets of insulating",
+    "now": "The one-inch blanket of ceramic fibre sits under chicken-wire mesh, and the brick wall an inch beyond it leaves small pockets of insulating",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-electric-black",
+    "was": "The paper calls gas a clean fuel that needs no constant stoking or crew, heats faster in short firings, and leaves no ash or cinders on the",
+    "now": "The paper calls gas a clean fuel, less labour-intensive than other fossil fuel or timber, that needs no constant stoking or crew, heats faster in short firings, and leaves no ash or cinders on the",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-four-explanations",
+    "was": "Dobbs calls Azamgarh’s black a burnt colour: an oily substance is made to permeate the clay, and the kiln sealed so that the smoke must leave its carbon in the oily",
+    "now": "Dobbs calls Azamgarh’s black a burnt colour: an oily or resinous substance is made to permeate the clay, and the kiln hermetically sealed so that the smoke must leave its carbon in the oily",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-depth",
+    "was": "The British Museum’s laboratory suggests the ware was dipped unfired in an iron-rich suspension, likely a red earth, fired to 800 °C and cooled in a sealed, reducing",
+    "now": "The British Museum’s laboratory suggests northern black polished ware was dipped unfired in an iron-rich suspension, likely a red earth, fired to 800 °C and cooled in a sealed, reducing",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-two-blacks",
+    "was": "In NIT Rourkela’s method, which an IANS report sets beside Nizamabad’s, wares heated in an air-starved chamber turn black because oil breaks down into carbon monoxide and",
+    "now": "In NIT Rourkela’s method, which an IANS report calls eco-friendly and sets beside Nizamabad’s, black terracotta is heated indirectly: wares in an air-starved chamber turn black because oil breaks down into carbon monoxide and",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-two-blacks",
+    "was": "Keeladi’s Red Slipped Ware gained slight weight at 600 to 800 °C, possibly as its iron turned to Fe₂O₃, the red of its",
+    "now": "Keeladi’s Red Slipped Ware gained slight weight at 600 to 800 °C, possibly as its ferrous iron oxidised to hematite, Fe₂O₃, the red pigment of its",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-eight-recipes",
+    "was": "H. N. Bose’s Modern Pottery Manufacture of 1942 says the engraved designs are filled with an amalgam of mercury with tin or",
+    "now": "H. N. Bose’s Modern Pottery Manufacture of 1942 says the engraved designs of Nizamabad’s wares are often filled with an amalgam of mercury with tin or",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-what-if-no-oil",
+    "was": "Longpi’s potters polish their pots three times, with a bamboo stick, animal bones, stone and beeswax, to smooth them and give them",
+    "now": "Longpi’s potters polish their pots three times, with a bamboo stick called Ham Lel, animal bones, stone and beeswax, to smooth them and give them",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-what-if-cow-dung",
+    "was": "At Aurangabad in Gorakhpur, cow-dung cakes that were once free must now be",
+    "now": "At Aurangabad in Gorakhpur there is not enough fuel in the village, so the cow-dung cakes that were once free and easy for its terracotta artisans to get must now be",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-what-if-cow-dung",
+    "was": "For San Ildefonso’s blackware, Iowa State University’s museums say, the Martinez family smothers the fire, often with cow or horse dung, to carbonize the",
+    "now": "For San Ildefonso’s blackware, Iowa State University’s museums say, the Martinez family smothers the fire, often with cow or horse dung, in a reduction firing that limits the oxygen in the kiln and so gives the black, to carbonize the",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-nizamabad-tons",
+    "was": "A Hindi news report places the Nizamabad area about 15 km from the district",
+    "now": "A Hindi news report places the Nizamabad area, whose pots of black clay have made the district known, about 15 km from the district",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-exposure",
+    "was": "Of eighty bidri workers of Bidar, whose encrusted metal ware may expose them to copper, silver and lead, a study found 94% with moderate to severe",
+    "now": "Of eighty bidri workers of Bidar, in Karnataka, who use simple handmade tools and whose encrusted metal ware may expose them to copper, silver and lead and to trace elements as well, a study found 94% with moderate to severe, chronic and generalized",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-low-stool",
+    "was": "A study of 50 clay-doll sculptors in Ghurni, Krishnanagar, West Bengal, found they complained most of pain in the shoulder and lower",
+    "now": "A study of 50 clay-doll sculptors and 30 non-sculptors in Ghurni, Krishnanagar, in the Nadia district of West Bengal, found the sculptors complained most of pain in the shoulder and lower",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-low-stool",
+    "was": "Theirs is home-based work done for themselves, not under anyone, often until late at night, with a walk or a rest every two",
+    "now": "Theirs is home-based work done for themselves, a Nizamabad potter at the Centre’s 2026 workshop said, not under anyone, often until late at night, with a walk or a rest every two",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-breakage-box",
+    "was": "Couriers should take responsibility for clay products as breakable items, marked as such, and handle them separately rather than throwing",
+    "now": "A Nizamabad potter at the Centre’s 2026 workshop said couriers should take responsibility for clay products as breakable items, marked as such, and handle them separately rather than throwing",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-documents",
+    "was": "It names Azamgarh, with Aligarh, among the places in India with a high reputation for black",
+    "now": "It names Azamgarh, with Aligarh, both in the United Provinces, among the places in India with a high reputation for black",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-schemes",
+    "was": "Nizamabad’s artisans describe easier access to bank loans under it, often with interest subsidies commonly cited at around 25 per",
+    "now": "Nizamabad’s artisans describe easier access to bank loans under it, often with interest subsidies commonly cited in local accounts at around 25 per",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-schemes",
+    "was": "The potters have had 10-day, 20-day and one-month trainings from DCH, with certificates and toolkits holding a chaak and a clay-kneading",
+    "now": "The potters, as some of them described it at the Centre’s 2026 workshop, have had 10-day, 20-day and one-month trainings from DCH, with certificates and toolkits holding a chaak and a clay-kneading",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-price-ruler",
+    "was": "Some have tried a 1-inch grid on two papers, so that a photograph of a piece placed on it shows how many inches it",
+    "now": "Some, a potter at the Centre’s 2026 workshop said, have tried a 1-inch grid on two papers, so that a photograph of a piece placed on it shows how many inches it",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "The potters have put their number on Google and post on Facebook now and then, buyers ask on Instagram where a piece was made, and at exhibitions they hand out their WhatsApp number and visiting",
+    "now": "The potters, one of them told the Centre’s 2026 workshop, have put their number on Google and post on Facebook now and then, buyers ask on Instagram where a piece was made, and at exhibitions they hand out their WhatsApp number and visiting",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "Some sales happen online, through Amazon, Mi Mart and now Reliance, which brings the potters a packaging",
+    "now": "Some sales happen online, a potter at the Centre’s 2026 workshop said, through Amazon, Mi Mart and now Reliance, which brings the potters a packaging",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-gi-459",
+    "was": "The Times of India dates the tag to December",
+    "now": "The Times of India, like Wikipedia, dates the tag to December",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-seven-hands",
+    "was": "Uttar Pradesh’s Additional Chief Secretary for MSME told Rashmi Pratap that each person who learns the craft and starts a workshop can employ three or four",
+    "now": "Uttar Pradesh’s Additional Chief Secretary for MSME told Rashmi Pratap that the craft’s revival is having a cascading effect: each person who learns the craft and starts a workshop can employ three or four",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-work-stops",
+    "was": "Outlook Traveller reports that supply-chain malpractices make clay and the silvery paint’s ingredients scarce and costly, leading many artisans to find other work or leave the",
+    "now": "Outlook Traveller reports that supply-chain malpractices make raw materials, clay especially, and the silvery paint’s ingredients scarce and costly, leading many artisans to find other work or leave the",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-wares",
+    "was": "Lal held that its black gloss came after the firing, the kiln-hot pots coated with an organic liquid, a 2014 study",
+    "now": "Lal held that its black gloss came after the firing, the kiln-hot pots coated with an organic liquid of vegetable or animal origin, a 2014 study",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-wares",
+    "was": "Julián Martínez painted its water serpent with a mixture of wet clay and bee weed, and an innovative firing gave the pot its black-on-black",
+    "now": "Julián Martínez painted its water serpent, Awanyu, with a mixture of wet clay and bee weed, and an innovative firing gave the pot its black-on-black",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-wares",
+    "was": "The pots are heated in a bonfire until red, then covered with dried leaves to turn them black, and rubbed with leaves of Machi",
+    "now": "The pots are heated in a huge bonfire until red, then taken out and covered with dried leaves to turn them black, and rubbed with leaves of the tree Lithocarpus edulis, called Machi",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-wares",
+    "was": "A thermal study of Keeladi’s pottery of the 6th century BCE reads the two colours of its Black-and-Red Ware as limited-oxygen reduction in the core while it was",
+    "now": "A thermal study of Keeladi’s pottery of the 6th century BCE reads the two colours of its Black-and-Red Ware, its dual-redox nature, as limited-oxygen reduction in the core while it was",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-black-wares",
+    "was": "Longpi’s potters, in two villages of Ukhrul district, make their Ham-Pai without the potter’s",
+    "now": "Longpi’s potters, in two villages of Ukhrul district famous for this age-old traditional pottery, make their Ham-Pai without the potter’s",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "black",
+    "was": "A 2018 study in Current Science analysed the kabiz slip of Nizamabad’s black ware by EDX and SEM, beside ancient black wares from four sites in Uttar",
+    "now": "A 2018 study in Current Science analysed the kabiz slip of Nizamabad’s black ware by EDX and SEM, beside ancient black wares from Agiabir, Raipura, Latif Shah and Khairadih, four sites in Uttar",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-water-ladder",
+    "was": "It and the 2012-13 groundwater brochure both name karail, a black soil of the district’s low-lying depressed areas, blackish from organic matter, the gazetteer",
+    "now": "It and the 2012-13 groundwater brochure both name karail, which the brochure spells Karael, a black soil of the district’s low-lying depressed areas, blackish from organic matter, the gazetteer",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "A United Provinces committee on the reorganisation of industries later found the designs, finish and material of the artistic pottery of Khurja, Nizamabad and Chunar all unsuitable or unsatisfactory, and put the value of the three centres’ production at perhaps no more than a few thousand",
+    "now": "A United Provinces committee on the reorganisation of industries later found the designs, finish and material of the artistic pottery that Khurja, Nizamabad and Chunar each made in its own style all unsuitable or unsatisfactory, and put the value of the three centres’ production at perhaps no more than a few thousand",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-how-many",
+    "was": "The 1911 Azamgarh district gazetteer counts 27,512 Kumhars among the district’s numerically strongest Hindu",
+    "now": "The 1911 Azamgarh district gazetteer counts 27,512 Kumhars among the district’s numerically strongest “other” Hindu",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-what-if-low-fired",
+    "was": "Some Khavda pots in Kutch are beaten into shape with a wooden paddle, a stone anvil and wood ash, which improves their thermal shock resistance for",
+    "now": "Some Khavda pots in Kutch are beaten into shape with a wooden paddle, the phaglo, a stone anvil, the kunehra, and wood ash, which improves their thermal shock resistance for",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-carbon-sources",
+    "was": "AIACA’s craft note on Nizamabad’s pottery lists paddy husk, sawdust and dried leaves for the smoke-firing, beside a red ochre slip and mustard or til oil for",
+    "now": "AIACA’s craft note on Nizamabad’s pottery lists the local alluvial clay first, then paddy husk, sawdust and dried leaves for the smoke-firing, beside a red ochre slip, which it calls geru, and mustard or til oil for",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-five-fires",
+    "was": "The oldest account here, Indian Art at Delhi of 1903, fires the finer Azamgarh work in a closed jar inside the kiln, away from the flame, beside damp straw and cow dung or oil",
+    "now": "The oldest account here, Indian Art at Delhi of 1903, fires the finer work of Azamgarh and of Sewan in a closed jar inside the kiln, away from the flame, beside damp straw and cow dung or oil",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "Birdwood’s Industrial Arts of India lists the black and silvery pottery of Azimghar among the principal Indian fancy potteries made purposely for",
+    "now": "Birdwood’s Industrial Arts of India lists the black and silvery pottery of Azimghar, in the North-Western Provinces, among the principal Indian fancy potteries made purposely for",
+    "reason": "A word or a limit that an earlier version of the page told is told again inside its own sentence; same fact, same source."
+  },
+  {
     "page": "sanganeri-hand-block-printing",
     "redrawn": "fig-one-bath",
     "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
@@ -3030,6 +5488,11 @@
     "was": "Where the sources differ, every reading stands in its own words, beginning with the white",
     "now": "Where the sources differ",
     "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-story",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); the eight panels are drawn anew in large part, with whole people at the work and hands traced from photographs in place of the simpler figures. Each panel still shows the same step, and the drawing's words and its controls stay."
   },
   {
     "page": "udayagiri-wooden-cutlery",

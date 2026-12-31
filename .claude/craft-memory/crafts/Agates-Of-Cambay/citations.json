@@ -55286,6 +55286,18 @@
           "locator": "section 3.2, line 44"
         }
       ]
+    },
+    "11682de0-42e3-5868-b088-0acde32c22fb": {
+      "text": "Chengalpattu district came into existence on 29.11.2019, when it was carved out of the erstwhile Kancheepuram district.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "01a3040b-e30c-58ae-b66e-166beca3501e",
+          "quote": "Chengalpattu district came into existence on 29.11.2019, when it was carved out of the erstwhile Kancheepuram district.",
+          "locator": "History"
+        }
+      ]
     }
   },
   "sources": {
@@ -63964,6 +63976,16 @@
       "kind": "GOVERNMENT_REPORT",
       "reliability": "A",
       "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "01a3040b-e30c-58ae-b66e-166beca3501e": {
+      "title": "History",
+      "authors": [],
+      "publisher": "District Administration, Chengalpattu, Government of Tamil Nadu",
+      "year": null,
+      "url": "https://chengalpattu.nic.in/history/",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Mahabalipuram-Stone-Sculpture"
     }
   }
 }

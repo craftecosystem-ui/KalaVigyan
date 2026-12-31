@@ -1255,5 +1255,342 @@
    "Mau": "below"
   },
   "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" data-facts=\"ed82b61d\" aria-labelledby=\"fig-ground-t\">"
+ },
+ {
+  "kind": "open",
+  "id": "clay-made-ready",
+  "chapter": "03-clay",
+  "title": "How any clay body is made ready",
+  "p": [
+   [
+    "This is told of clay ware in general, not of Nizamabad alone.",
+    {
+     "t": "A clay potter starts from local clay, cleaned of stones and roots and sometimes blended.",
+     "src": "e7289197"
+    },
+    {
+     "t": "Water is worked in, and the mass is kneaded until it is even.",
+     "src": "c32c158d"
+    },
+    {
+     "t": "That water fills the spaces between the particles.",
+     "src": "3901e413"
+    },
+    {
+     "t": "Two glass slides with a thin film of water between them behave alike: they slide easily, yet are hard to pull apart.",
+     "src": "fcf8ac0a"
+    },
+    {
+     "t": "So the clay yields under the hands or on the wheel without cracking, and keeps its new shape when let go.",
+     "src": "a73bddee"
+    },
+    {
+     "t": "It can be thrown, coiled or moulded.",
+     "src": "a759e8e0"
+    }
+   ],
+   [
+    {
+     "t": "Clay potters often add temper, which is not plastic: sand, crushed fired pottery (grog) or chopped plant matter.",
+     "src": "ffde28e6"
+    },
+    {
+     "t": "A measured share of it is kneaded into the clay.",
+     "src": "533fc453"
+    },
+    {
+     "t": "Its coarse grains do not shrink with the clay, and so work against its shrinking.",
+     "src": "1c7d8db1"
+    },
+    {
+     "t": "A tempered body therefore shrinks less and is more open in texture.",
+     "src": "c25ea86a"
+    },
+    {
+     "t": "The grains hold the clay back as it shrinks and leave paths by which water escapes.",
+     "src": "cb78a956"
+    },
+    "<span data-facts=\"cb78a956\">The edges of the grains may also stop a crack from spreading <i>(from O. S. Rye’s book Pottery Technology; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "In concrete, sand and gravel hold back the shrinking cement paste in the same way.",
+     "src": "4ef9bdcd"
+    }
+   ],
+   [
+    {
+     "t": "Tempered ware cracks less in drying and firing, and cooking pots stand heating and cooling better, though Shepard adds that temper makes the body weaker.",
+     "src": "99240f46"
+    },
+    "<span data-facts=\"484d9e0a\">When and where a tempering recipe was first used in a region is not settled without dated finds and analyses <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>"
+   ]
+  ],
+  "before": "<div class=\"spread\" data-made=\"more-clay\">"
+ },
+ {
+  "kind": "open",
+  "id": "clay-dried",
+  "chapter": "05-wheel",
+  "title": "How a clay pot shrinks as it dries",
+  "p": [
+   [
+    "This is told of clay ware in general, not of Nizamabad alone.",
+    {
+     "t": "A pot just formed still holds the water that made its clay plastic.",
+     "src": "c0ddeefd"
+    },
+    {
+     "t": "It is best dried slowly and evenly, in the shade, before the fire.",
+     "src": "f00fb976"
+    },
+    {
+     "t": "As the water between the particles leaves, they draw closer until they touch; then the shrinking largely stops.",
+     "src": "0ad30014"
+    },
+    {
+     "t": "The pot becomes visibly smaller, and can bend if one side dries faster.",
+     "src": "b9232e87"
+    },
+    {
+     "t": "Where the wall changes in thickness, or one part shrinks before another, the strain can warp or crack the pot.",
+     "src": "e05cdc7d"
+    },
+    "<span data-facts=\"e05cdc7d\">Rims, handles and joins are most at risk <i>(from O. S. Rye’s book Pottery Technology; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "A drying puddle of fine mud shows the same: its surface dries before the layer below, cracks into polygons and curls.",
+     "src": "9fcdafe7"
+    }
+   ]
+  ],
+  "before": "<div class=\"spread\" data-made=\"more-wheel\">"
+ },
+ {
+  "kind": "open",
+  "id": "clay-rubbed",
+  "chapter": "06-shine",
+  "title": "Why rubbing makes clay shine",
+  "p": [
+   [
+    "This is told of clay ware in general, not of Nizamabad alone.",
+    {
+     "t": "Partly dried clay ware, called leather-hard, is firm but still slightly damp.",
+     "src": "450b4111"
+    },
+    {
+     "t": "In that state the potter rubs it with a smooth pebble or a bone.",
+     "src": "87766a51"
+    },
+    {
+     "t": "The rubbing lays the fine flat particles level with the surface and presses them close, so that it turns smooth and throws back the light.",
+     "src": "c55380a3"
+    },
+    {
+     "t": "That shine survives a low firing.",
+     "src": "bd146fb2"
+    },
+    {
+     "t": "The close surface lets less water through, and is the finer to look at.",
+     "src": "2ec853fd"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "clay-in-fire",
+  "chapter": "08-fire",
+  "title": "How fire turns clay into pottery",
+  "p": [
+   [
+    "This is told of clay ware in general, not of Nizamabad alone.",
+    {
+     "t": "A clay pot that looks dry still holds some water.",
+     "src": "44dc903c"
+    },
+    {
+     "t": "If the fire is brought up fast from the start, that water turns to steam inside the wall.",
+     "src": "56e7aa75"
+    },
+    {
+     "t": "Whole pots can then burst early in the firing.",
+     "src": "6e79fcd3"
+    },
+    "<span data-facts=\"6e79fcd3\">Flakes may also blow off the surface <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>",
+    {
+     "t": "Popcorn bursts in a like way: its water boils inside the hull, and above a certain pressure the hull breaks.",
+     "src": "f5dc6057"
+    },
+    {
+     "t": "So potters warm the ware slowly at first, or dry it near the fire, until that water has gone.",
+     "src": "7b429270"
+    }
+   ],
+   [
+    {
+     "t": "The principal pottery clay is one that holds the mineral kaolinite.",
+     "src": "a5f47c9b"
+    },
+    {
+     "t": "Its layers carry hydroxyl groups: water bound into the mineral, not the water in the pores.",
+     "src": "6e4c2444"
+    },
+    {
+     "t": "Once the fire passes roughly 450 to 600 °C, this bound water goes too.",
+     "src": "029c2f0b"
+    },
+    {
+     "t": "Heating curves show kaolinite taking up much heat, and losing its bound water, in that range.",
+     "src": "dca434a3"
+    },
+    {
+     "t": "The hydroxyls leave as water vapour, and the crystal falls into disordered metakaolin, which does not turn back into plastic clay.",
+     "src": "8dc0edbe"
+    },
+    {
+     "t": "That change, which cannot be undone, marks the step from dried clay to ceramic.",
+     "src": "210ba4f9"
+    },
+    {
+     "t": "A sherd fired so stays hard in water, where dried clay slakes back to mud.",
+     "src": "d5a0b889"
+    },
+    "<span data-facts=\"49c9d8b6\">Archaeologists test sherds by soaking them: underfired ones soften, those fired higher stay hard <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>"
+   ],
+   [
+    {
+     "t": "Most clays, and the sand added to them, also contain quartz.",
+     "src": "d17fc894"
+    },
+    {
+     "t": "Trouble comes when the fire passes quickly through about 573 °C, above all in cooling; yet Shepard, who writes 572 °C, reports no quartz grain in a sherd whose break could be put down to the firing.",
+     "src": "e32375f1"
+    },
+    {
+     "t": "Sharp cracks can open when the kiln cools too fast.",
+     "src": "018e152b"
+    },
+    "<span data-facts=\"018e152b\">Such cracks are often heard as a pinging while the kiln cools <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>",
+    {
+     "t": "A dilatometer, which measures length during heating and cooling, shows a sudden step at that same temperature both ways.",
+     "src": "18419744"
+    }
+   ]
+  ],
+  "before": "<div class=\"spread\" data-made=\"more-fire\">"
+ },
+ {
+  "kind": "open",
+  "id": "clay-red-black",
+  "chapter": "09-black",
+  "title": "Why clay ware comes out red, grey or black",
+  "p": [
+   [
+    "This is told of clay ware in general, not of Nizamabad alone.",
+    {
+     "t": "Hardly any clay is free of iron: Shepard cites two clays with 3.12 and 12.40 per cent of ferric oxide.",
+     "src": "9cb6d05c"
+    },
+    "<span data-facts=\"9cb6d05c\">Most terracotta clays hold several per cent of it <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "It lies through the clay as oxides and hydroxides.",
+     "src": "6786c00e"
+    },
+    {
+     "t": "These are red to brown when they hold all the oxygen they can, and grey when they hold less.",
+     "src": "9e185486"
+    },
+    {
+     "t": "With plenty of air the iron becomes red hematite; starved of air it becomes a lower oxide, magnetite, which greys the clay.",
+     "src": "15f7e5c5"
+    },
+    "<span data-facts=\"9e185486 15f7e5c5\">With more oxygen taken from them, these compounds can darken to black <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "So the potter opens the fire to the air, or smothers it with fuel, dung or sawdust.",
+     "src": "49f1e3a3"
+    },
+    {
+     "t": "Air gives red and orange ware, smothering gives grey and black.",
+     "src": "4fbe486b"
+    },
+    {
+     "t": "The choice is made above all at the end: black ware gets its smoky, air-starved fire in the final stages of the firing.",
+     "src": "48723e93"
+    }
+   ],
+   [
+    {
+     "t": "Clays and plant tempers also carry plant matter.",
+     "src": "c8194b96"
+    },
+    {
+     "t": "Sometimes the firing is short, or the fire is starved of air.",
+     "src": "dffeb387"
+    },
+    {
+     "t": "Carbon burns out from the surfaces inward and needs oxygen and time; where either is short, it stays in the core.",
+     "src": "8a9cc95d"
+    },
+    {
+     "t": "A broken sherd then shows a grey to black core between lighter surfaces.",
+     "src": "3d61759f"
+    },
+    {
+     "t": "That core, dark with carbon and with iron short of oxygen, is a record of the firing.",
+     "src": "f74770b4"
+    },
+    {
+     "t": "In burning balls of wood charcoal, the carbon core could be seen through the ash until the end.",
+     "src": "d7a62596"
+    },
+    "<span data-facts=\"d7a62596\">The inside of a thick lump of charcoal can stay black long after its surface glows, as carbon burns only where oxygen reaches it <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>"
+   ]
+  ],
+  "before": "<div class=\"spread\" data-made=\"more-black\">"
+ },
+ {
+  "kind": "open",
+  "id": "clay-water-pot",
+  "chapter": "09-black",
+  "title": "The plain clay pot that keeps water cool",
+  "p": [
+   [
+    {
+     "t": "A plain clay water jar, such as the botijo of Spain, is porous and has no glaze.",
+     "src": "67ed62a8"
+    },
+    "<span data-facts=\"67ed62a8\">The water pot is fired at a low temperature <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "Low firing leaves its wall porous, with pores that join one another.",
+     "src": "c769be8d"
+    },
+    {
+     "t": "Once filled it does best in a shaded, airy place, as MIT D-Lab advises for coolers made of clay pots.",
+     "src": "a2b4bb98"
+    },
+    {
+     "t": "Water seeps through the pores and evaporates from the outside, which takes heat from the pot and from what is in it.",
+     "src": "bde4269c"
+    },
+    {
+     "t": "The outside of a filled pot stays slightly damp.",
+     "src": "972a9109"
+    },
+    {
+     "t": "Sweating cools the body in the same way: water turning to vapour takes heat from the skin.",
+     "src": "a1ebb0cf"
+    }
+   ],
+   [
+    {
+     "t": "The stored water stays cooler than the air around it, most so in dry weather with moving air.",
+     "src": "d5046b4b"
+    },
+    {
+     "t": "In South Asia such pots are used in summer; for Dhaka, one study works out up to 14 °C of cooling before the monsoon and less than 4 °C during it.",
+     "src": "7f4e2a5e"
+    },
+    "<span data-facts=\"7f4e2a5e\">Users in northern India say so of their own pots: best in the dry summer, less so in the monsoon <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>"
+   ]
+  ],
+  "before": "<div class=\"spread\" data-made=\"more-black\">"
  }
 ]
