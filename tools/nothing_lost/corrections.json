@@ -8141,20 +8141,6 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "answer",
-    "was": "We read him by eye.",
-    "now": "First carve him, stage by stage. Then we read him by eye.",
-    "reason": "The carving of the poet now stands before the reading"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-one-slice",
-    "was": "No body is drawn: this is a plain torso with two arms, and its shape is ours.",
-    "now": "The slab is a plain torso with two arms, and its shape is ours.",
-    "reason": "The body now stands beside every slab, with a line where it is cut"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-upright-blow",
     "reason": "The grey triangle is now a real point chisel on a drawn stone, and a photograph of the two hands stands beside it"
   },
@@ -8162,13 +8148,6 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-forge",
     "reason": "The five steps, before only words, are now five pictures of one chisel on its way round"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-what-if",
-    "was": "Change one thing, and see how we drew the same slab.",
-    "now": "Change one thing, and see how we drew the poet and the same slab.",
-    "reason": "The poet now stands beside each slab"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -8182,22 +8161,8 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-shanakal",
-    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
-    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
-    "reason": "The skin of the stone now stands over each section"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-wet-cut",
     "reason": "The brown block and the plain wheel are now drawn stone and the diamond blade of the photograph on this page"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-deeper-pit",
-    "was": "Shapes and benches are ours.",
-    "now": "Shapes, benches, people and cranes are ours.",
-    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -8218,6 +8183,41 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-shanakal",
     "reason": "The skin of the stone stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-deeper-pit",
+    "was": "Shapes and benches are ours.",
+    "now": "Shapes, benches, people and cranes are ours.",
+    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "answer",
+    "was": "We read him by eye.",
+    "now": "First carve him, stage by stage. Then we read him by eye.",
+    "reason": "The carving of the poet now stands before the reading"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-one-slice",
+    "was": "No body is drawn: this is a plain torso with two arms, and its shape is ours.",
+    "now": "The slab is a plain torso with two arms, and its shape is ours.",
+    "reason": "The body now stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-what-if",
+    "was": "Change one thing, and see how we drew the same slab.",
+    "now": "Change one thing, and see how we drew the poet and the same slab.",
+    "reason": "The poet now stands beside each slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-shanakal",
+    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
+    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
+    "reason": "The skin of the stone now stands over each section"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
