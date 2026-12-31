@@ -53,6 +53,19 @@ def test_a_proof_must_stand_on_the_page_unless_the_sentence_is_out():
     assert proved(Settled("out", OLD, "the source says ten days"), page)
 
 
+def test_a_proof_of_several_parts_needs_each_part_and_no_lone_word_from_a_sentence():
+    page = page_of("<p>The vat is fed with sugar.</p><td>Nine days</td><p>Lime is slaked first.</p>")
+    assert proved(Settled("back", OLD, "the vat is fed / nine days"), page)
+    assert not proved(Settled("back", OLD, "the vat is fed / slaked"), page)
+    assert not proved(Settled("back", OLD, "the vat is fed / with dates and lime"), page)
+
+
+def test_a_label_needs_each_of_its_words_somewhere_on_the_page(monkeypatch, tmp_path):
+    page = "<p>The vat is fed.</p><p>Nine days pass.</p>"
+    assert left(monkeypatch, tmp_path, page, [["Vat, nine days", "version 1", check.LABEL]]) == []
+    assert len(left(monkeypatch, tmp_path, page, [["Vat, ten days", "version 1", check.LABEL]])) == 1
+
+
 def test_a_line_without_a_known_verdict_or_a_proof_settles_nothing(tmp_path):
     path = tmp_path / "x.tsv"
     path.write_text("here\tone\t\nmaybe\ttwo\twords\nout\tthree\twrong\n", encoding="utf-8")

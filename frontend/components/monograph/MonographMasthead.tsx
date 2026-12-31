@@ -8,8 +8,6 @@ import { KIN_SOURCES_ID, sourceSplit } from "@/lib/monographSources";
 export const LISTEN_KIND = "audio_player";
 export const CITE_KIND = "citation_tool";
 export const CITE_LABEL = "Cite this monograph";
-export const PRINT_LABEL = "Print or save as PDF";
-export const PRINT_SCRIPT = "/monographs/kit/print.js";
 const NARROW_SPACE = " ";
 
 export function provenanceLine(tally: GradeTally): { drawn: string; reliability: string } {
@@ -70,10 +68,6 @@ export function MastheadTools({ document, cite }: { document: MonographDocument;
           {CITE_LABEL}
         </a>
       ) : null}
-      <button className="btn" type="button" data-kv-print="">
-        <span role="status">{PRINT_LABEL}</span>
-      </button>
-      <script src={PRINT_SCRIPT} async />
     </div>
   );
 }
