@@ -973,6 +973,10 @@ main#kv-main:has(.fig-stage.bleed) {
   background: var(--turmeric-wash);
 }
 
+.mk-gm-list input:checked + label .mk-note {
+  color: var(--ink-1);
+}
+
 .mk-gm-list input:focus-visible + label {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
