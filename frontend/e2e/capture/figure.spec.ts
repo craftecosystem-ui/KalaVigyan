@@ -25,6 +25,7 @@ const ID_PREFIX = "kv-why-here";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const DOCUMENT = "/api/crafts/Kutch-Ajrakh/monograph";
+const INDIA_ZOOM = "**/monographs/kit/map.js";
 const KIT_CSS = "/monographs/kit/monograph.css";
 const REPORT_DIR = process.env.E2E_REPORT_DIR ?? "figure-run";
 const STEP = process.env.E2E_FIGURE_STEP ?? "capture";
@@ -50,6 +51,7 @@ async function prepared(context: BrowserContext): Promise<void> {
   mkdirSync(join(REPORT_DIR, test.info().project.name), { recursive: true });
   await passPreviewProtection(context, process.env.E2E_BASE_URL ?? "", process.env.E2E_VERCEL_BYPASS ?? "");
   await restingVat(context);
+  await context.route(INDIA_ZOOM, (route) => route.fulfill({ contentType: "text/javascript", body: "window.KVMap = { attach: () => Promise.resolve(null) };" }));
 }
 
 async function frameResidue(page: Page, markup: string, css: string): Promise<Record<string, string>> {
