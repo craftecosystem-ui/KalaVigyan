@@ -82,7 +82,7 @@ BP.figure('fig-what-if', function (fig, kit) {
     });
   });
   again.addEventListener('click', function () { dip(now); });
-  function hide(start) {
+  function hide() {
     covered = !covered;
     right = 0;
     tried = 0;
@@ -90,15 +90,35 @@ BP.figure('fig-what-if', function (fig, kit) {
     cover.textContent = covered ? 'Show all the answers' : 'Cover the answers and guess';
     tiles.forEach(function (one) { one.classList.toggle('cov', covered); });
     score();
-    if (start) return;
-    if (!chosen && !covered) { ask.textContent = first; kit.say('All the answers are open.'); return; }
     if (covered) hang(tiles[1]);
     else hang(now);
   }
-  cover.addEventListener('click', function () { hide(false); });
+  cover.addEventListener('click', hide);
+  function start() {
+    var open = cover.cloneNode(false);
+    open.removeAttribute('aria-pressed');
+    open.removeAttribute('data-cover');
+    open.textContent = 'Show all the answers';
+    covered = true;
+    tiles.forEach(function (one) { one.classList.add('cov'); });
+    score();
+    ask.textContent = 'Change one thing: press a name. Then guess what comes out of the bath.';
+    cover.hidden = true;
+    cover.parentNode.insertBefore(open, cover);
+    open.addEventListener('click', function () {
+      open.remove();
+      cover.removeAttribute('hidden');
+      cover.focus({ preventScroll: true });
+      covered = false;
+      right = 0;
+      tried = 0;
+      tiles.forEach(function (one) { one.classList.remove('cov'); });
+      score();
+      if (chosen) hang(now); else ask.textContent = first;
+    });
+  }
   same.querySelector('svg').innerHTML = tiles[0].querySelector('svg').innerHTML;
   panel.hidden = false;
   fig.classList.add('live');
-  hide(true);
-  ask.textContent = 'Change one thing: press a name. Then guess what comes out of the bath.';
+  start();
 });
