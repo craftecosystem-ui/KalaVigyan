@@ -285,7 +285,7 @@ test("a figure that takes another's place tells each of its pieces, by the same 
   const drawn = (title: string, body: string) => `<main><p>Before it.</p><figure><h3>${title}</h3>${body}</figure><p>After it.</p></main>`;
   const was = drawn(entry.replaced, "<p>Nearest river</p><p>192.3 km</p><a href='/x'>Source</a>");
   const found = async (now: string, list: unknown[]) => {
-    const read = (html: string, side: string) => browserPage.evaluate(tool.servedItems, { html, replaced: list, side });
+    const read = (html: string, side: string) => browserPage.evaluate(tool.servedItems, { html, replaced: list, side }) as Promise<{ swapped: unknown[] }>;
     const [old, fresh] = [await read(was, "was"), await read(now, "now")];
     const { items, figures } = tool.comparePages(old, fresh);
     return [...items.missing, ...figures.missing.map(() => "figure missing"), ...tool.replacedFaults(list, old.swapped, fresh.swapped)];
