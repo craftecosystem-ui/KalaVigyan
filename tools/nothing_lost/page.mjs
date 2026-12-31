@@ -69,7 +69,8 @@ export function servedItems(given) {
     }
     const name = node.localName;
     if (name === "script") {
-      put(`script | ${node.getAttribute("src") ?? hash(node.textContent)}`);
+      if (node.id === "kv-cites") put(...Object.values(JSON.parse(node.textContent || "{}").s ?? {}).map(([, ...row]) => `source row | ${JSON.stringify(row)}`));
+      else put(`script | ${node.getAttribute("src") ?? hash(node.textContent)}`);
       return;
     }
     if (name === "figure" || node.hasAttribute("data-component")) {
@@ -133,6 +134,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
     return [...found.filter((el) => !el.closest("[data-kv-moved]")), ...found.filter((el) => el.closest("[data-kv-moved]"))];
   };
   const dayOfReading = (said) => said.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
+  const WHOLE = 20;
   const words = (el) => {
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
@@ -154,19 +156,22 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
     }
     const scope = document.createElement("div");
     scope.append(room);
-    window.kvCorrectedIn(scope, corrections, side);
+    const placed = window.kvCorrectedIn(scope, corrections, side);
+    for (const heard of copy.querySelectorAll(".kvp-status, .kvp-t")) heard.textContent = heard.textContent.replace(/\d+/g, "…");
     for (const part of copy.querySelectorAll("*")) part.after(" ");
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
-    return dayOfReading(flat(copy.textContent));
+    const said = flat(copy.textContent);
+    const split = corrections.filter((one, at) => !one.after && flat(one[side]).length > WHOLE && placed[at][side] !== placed[at].named && (el.closest(`[id="${one.figure}"]`) || el.querySelector(`[id="${one.figure}"]`)));
+    return dayOfReading(split.reduce((text, one) => (text.split(flat(one[side])).length === 2 ? text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`) : text), said));
   };
   const holds = (el, one) => {
     const chapter = el.closest(`[id="${one.figure}"]`);
-    if (!chapter || !one.among || side === "was") return Boolean(chapter);
+    if (!chapter || !one.after || side === "was") return Boolean(chapter);
     const walker = document.createTreeWalker(chapter, 4);
     const nodes = [];
     while (walker.nextNode()) if (walker.currentNode.data.includes(one.now)) nodes.push(walker.currentNode);
     const named = corrections.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length;
-    return nodes.slice(0, named).some((node) => el.contains(node));
+    return nodes.slice(one.after, one.after + named).some((node) => el.contains(node));
   };
   const asCorrected = (el, said) => corrections.filter((one) => holds(el, one)).reduce((text, one) => text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`), said);
   const called = (el) => {
@@ -176,9 +181,13 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
     if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
-    const said = flat(named.getAttribute("aria-label") || named.getAttribute("alt") || named.textContent || el.getAttribute("class") || "");
-    const [kind, full] = [`${el.localName}${el.id ? `#${el.id}` : ""}`, asCorrected(el, said)];
-    return { name: `${kind} ${full.slice(0, 90)}`, full: `${kind} ${full}` };
+    const spoken = named.getAttribute("aria-label") || named.getAttribute("alt");
+    const said = flat(spoken || named.textContent || el.getAttribute("class") || "");
+    for (const part of named.querySelectorAll("*")) part.before(" ");
+    for (const part of named.querySelectorAll("*")) part.after(" ");
+    const apart = flat(spoken || named.textContent || el.getAttribute("class") || "");
+    const kind = `${el.localName}${el.id ? `#${el.id}` : ""}`;
+    return { name: `${kind} ${asCorrected(el, said).slice(0, 90)}`, full: `${kind} ${asCorrected(el, apart)}` };
   };
   const CONTROLS = "button:not(.kcite, .kcite *), summary, select, input:not([type=hidden]), [role=button]:not(.kcite, .kcite *), [role=tab], [role=slider]";
   const listed = (el) => (el.matches(".kv-sources .src[data-g]") ? names.sourceOf(el.getAttribute("data-g")) : undefined);
@@ -198,7 +207,8 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
       .map((part) => [listed(part) ?? "", part])
       .sort(([a], [b]) => byName(a, b))
       .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : asCorrected(part, flat(part.getAttribute("aria-label") || part.id || numbered(part))).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => markOf(part, name) ?? "-").join("")}${part.value ?? ""}`);
-    return { words: words(room), lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks, overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
+    const heard = [...room.querySelectorAll(".kvp-status, .kvp-t")].map((part) => /(?:of |\/ )(\d+)(?::(\d+))?/.exec(part.textContent)).map((said) => (said ? (said[2] ? Number(said[1]) * 60 + Number(said[2]) : Number(said[1])) : 0));
+    return { words: words(room), heard, lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks, overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
   };
   window.kvEyes = {
     known: () => ({ ids: [...root.querySelectorAll("figure[id]")].map((el) => el.id), sources: names.sourceIds(), credits: [...root.querySelectorAll("#kv-credit-list > *")].map((line) => flat(line.textContent)) }),

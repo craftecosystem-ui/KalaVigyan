@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 
 import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
-import { comparePages, compareSeen, compareUses, replacedFaults } from "./compare.mjs";
+import { comparePages, compareSeen, compareUses, lostTwice, replacedFaults } from "./compare.mjs";
 import { correctedIn, correctionsFor, coversFor, freedFor, replacedFor, replacedIn, saidFor, saidRight, shapedIn, shapeFaults, shapesFor, sortedCorrections, uncoveredIn } from "./corrections.mjs";
 import { namesOf } from "./names.mjs";
 import { installEyes, openedByKit, servedItems } from "./page.mjs";
@@ -187,7 +187,7 @@ async function checked(browser, blank, name, before, now) {
     if (found.seen.hidden.length + found.uses.length + found.errors.length) {
       const again = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced);
       report.readTwice = [...(report.readTwice ?? []), { width, first: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
-      found = again;
+      found = { ...again, seen: { ...again.seen, hidden: lostTwice(found.seen.hidden, again.seen.hidden) }, uses: lostTwice(found.uses, again.uses), errors: lostTwice(found.errors, again.errors) };
     }
     report.hidden[width] = found.seen;
     if (found.controls) [report.uses, report.controls] = [found.uses, found.controls];

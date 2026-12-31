@@ -125,6 +125,8 @@ test("a new control shifts no other, and a control that says or does less is a l
   expect(compareUses(was, [used("fig-a: button New", "more"), used("fig-a: button Next", "stone cut by hand", ["Next true", "New false"]), used("fig-a: button Next", "stone ground"), used("fig-b: button Next", "bowl")])).toEqual([]);
   expect(compareUses(was, was.slice(1)).join("\n")).toContain("not said now: cut");
   expect(compareUses(was, was.slice(0, 2)).join("\n")).toContain("fig-b: button Next\" is gone");
+  expect(compareUses([{ ...was[0], heard: [13, 128] }], [{ ...was[0], heard: [14, 137] }])).toEqual([]);
+  expect(compareUses([{ ...was[0], heard: [13, 128] }], [{ ...was[0], heard: [14, 120] }]).join("\n")).toContain("reads 14 and 120 aloud, 13 and 128 before");
   expect(compareUses(was, [{ ...was[0], marks: ["Next false"] }, was[1], was[2]]).join("\n")).toContain("not so now: Next true");
 });
 
@@ -271,7 +273,17 @@ test("a mark that still names every source main gave it is seen, one that lost a
   expect(compareSeen([two], [{ ...three, shown: false }, more]).hidden).toEqual([two.name]);
   expect(compareSeen([two, two], [three, more, more]).hidden).toEqual([two.name]);
   expect(compareSeen([seen("p Alizarin is a red dye of madder.")], [seen("p Alizarin is a dye of madder."), more]).hidden).toHaveLength(1);
+  const [one, both] = [seen("button Source The Gazetteer of 1884"), seen("button Source The GI Journal + The Gazetteer of 1884")];
+  const [oneMore, bothMore] = [seen("button Source A Census + The Gazetteer of 1884"), seen("button Source A Census + The GI Journal + The Gazetteer of 1884")];
+  expect(compareSeen([one, both], [bothMore, oneMore, more]).hidden).toEqual([]);
   expect(compareSeen([seen("li Next")], [seen("li Next to it"), more]).hidden).toEqual(["li Next"]);
+});
+
+test("what is not seen in one reading but seen in the other is no loss", async () => {
+  const { lostTwice } = (await import(join(TOOL, "compare.mjs"))) as { lostTwice: (first: string[], second: string[]) => string[] };
+  expect(lostTwice(["p Dip 1 of 4", "p Clay"], ["p Clay", "p Dip 2 of 4"])).toEqual(["p Clay"]);
+  expect(lostTwice(["p Clay"], ["p Clay", "p Clay"])).toEqual(["p Clay"]);
+  expect(lostTwice([], ["p Clay"])).toEqual([]);
 });
 
 test("a figure that takes another's place tells each of its pieces, by the same words or by the ones named", async ({ page: browserPage }) => {
@@ -301,12 +313,12 @@ test("a figure that takes another's place tells each of its pieces, by the same 
   expect((await found(now.replace(entry.by, "Another map"), named)).join()).toContain("not on this page");
 });
 
-test("new words that stand elsewhere too are named among how many they stand", async ({ page: browserPage }) => {
+test("new words that stand elsewhere before them are named with how many stand there", async ({ page: browserPage }) => {
   const chapter = (words: string) => MAIN.replace("<main>", `<main><section id="steps">${words}</section>`);
-  const was = chapter("<p><b>Plate 4</b>, step 1</p><p><b>Plate 3</b> shows it</p>");
-  const now = chapter("<p><b>Plate 3</b>, step 1</p><p><b>Plate 3</b> shows it</p>");
+  const was = chapter("<p><b>Plate 3</b> shows it</p><p><b>Plate 4</b>, step 1</p>");
+  const now = chapter("<p><b>Plate 3</b> shows it</p><p><b>Plate 3</b>, step 1</p>");
   const named = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", reason: "the step is of plate 3" };
   expect(await losses(browserPage, now, was, [named])).not.toEqual([]);
-  expect(await losses(browserPage, now, was, [{ ...named, among: 2 } as Correction])).toEqual([]);
-  expect(await losses(browserPage, now, was, [{ ...named, among: 3 } as Correction])).not.toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, after: 1 } as Correction])).toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, after: 2 } as Correction])).not.toEqual([]);
 });

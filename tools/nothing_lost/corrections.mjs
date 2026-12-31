@@ -107,7 +107,7 @@ export function shapeFaults(shapes, onMain, onPage) {
 export function correctionsFor(every, name) {
   const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one || "replaced" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
-  for (const one of list) if ("among" in one && !(Number.isInteger(one.among) && one.among > 0)) throw new Error(`a correction says among how many its new words stand: ${JSON.stringify(one)}`);
+  for (const one of list) if ("after" in one && !(Number.isInteger(one.after) && one.after > 0)) throw new Error(`a correction says after how many of the same words its own stand: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);
   return list.filter((one) => one.page === name);
 }
@@ -125,8 +125,9 @@ export function correctedIn(scope, list, side) {
   });
   list.forEach((one, at) => {
     const { nodes, named } = placed[at];
-    if (!nodes || (placed[at][side] !== named && !(side === "now" && placed[at].now === one.among))) return;
-    const node = nodes.find((held) => held.data.includes(one[side]));
+    if (!nodes || (placed[at][side] !== named && !(side === "now" && placed[at].now === named + (one.after ?? 0)))) return;
+    const before = side === "now" && placed[at].now > named ? one.after : 0;
+    const node = nodes.filter((held) => held.data.includes(one[side]))[before];
     if (node) node.data = node.data.replace(one[side], () => `[corrected: ${one.reason}]`);
   });
   return placed.map(({ was, now, named }) => ({ was, now, named }));
@@ -137,10 +138,10 @@ export function sortedCorrections(list, onMain, onPage) {
   list.forEach((one, at) => {
     const [main, page] = [onMain[at], onPage[at]];
     const named = `${one.figure}: "${one.was}" to "${one.now}"`;
-    if (main.was === main.named && page.now === (one.among ?? page.named)) made.push(one);
+    if (main.was === main.named && page.now === page.named + (one.after ?? 0)) made.push(one);
     else if (main.was === main.named && page.was === page.named) idle.push(`${named}: not made on this page yet`);
     else if (main.now === main.named && page.now === page.named) idle.push(`${named}: main has it, take it out of the list`);
-    else faults.push(`${named}: the old text stands ${main.was} times in that figure on main and the new text ${page.now} times now, not ${one.among ?? main.named}`);
+    else faults.push(`${named}: the old text stands ${main.was} times in that figure on main and the new text ${page.now} times now, not ${main.named + (one.after ?? 0)}`);
   });
   return { made, idle, faults };
 }
