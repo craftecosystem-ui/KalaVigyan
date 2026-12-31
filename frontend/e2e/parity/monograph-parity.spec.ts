@@ -22,7 +22,7 @@ import { PageVisit, STEP_MS } from "./parityVisit";
 
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
-const ADDITIONS = ["cloth", "river", "star", "vat"];
+const ADDITIONS = ["cloth", "map", "map", "map", "map", "map", "river", "star", "vat"];
 const PIXEL_TOLERANCE = 0.02;
 const SHOT_TIMEOUT_MS = 10_000;
 const CHAPTERS_TIMEOUT_MS = 15 * 60_000;
