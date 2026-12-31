@@ -17,7 +17,7 @@ BP.figure('fig-sf-watch', function (fig, kit) {
   }
 
   function go(pane, step, quiet) {
-    var items = all('.pl-steps li', pane);
+    var items = all('.pl-steps > li', pane);
     var part = pane.getAttribute('data-part');
     pane.setAttribute('data-step', String(step));
     items.forEach(function (item, at) { item.hidden = at + 1 !== step; });
@@ -54,7 +54,7 @@ BP.figure('fig-sf-watch', function (fig, kit) {
   });
 
   panes.forEach(function (pane) {
-    var count = all('.pl-steps li', pane).length;
+    var count = all('.pl-steps > li', pane).length;
     pane.querySelector('[data-next]').addEventListener('click', function () {
       var step = Number(pane.getAttribute('data-step'));
       go(pane, step === count ? 1 : step + 1);

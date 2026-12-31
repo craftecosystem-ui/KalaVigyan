@@ -165,7 +165,8 @@
   "reason": "Wikipedia article, continuously revised; shown only where no stronger source states the fact",
   "byline": "Wikipedia contributors",
   "year": null,
-  "apart": false
+  "apart": false,
+  "hide": true
  },
  "https://webbook.nist.gov/cgi/cbook.cgi?ID=C72480": {
   "kind": "compound record",
@@ -857,7 +858,8 @@
   "reason": "Wikipedia article, continuously revised",
   "byline": "Wikipedia contributors",
   "year": null,
-  "apart": false
+  "apart": false,
+  "hide": true
  },
  "https://en.wikipedia.org/wiki/Sodium_nitrite": {
   "kind": "encyclopedia article",
@@ -1025,7 +1027,8 @@
   "reason": "Wikipedia article, continuously revised; shown only where no stronger source states the fact",
   "byline": "Wikipedia contributors",
   "year": null,
-  "apart": false
+  "apart": false,
+  "hide": true
  },
  "https://en.wikipedia.org/wiki/Dravyavati_River": {
   "kind": "encyclopedia article",
