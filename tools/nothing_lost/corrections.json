@@ -951,6 +951,20 @@
     "reason": "A lost word, limit or name of the older page is back (26c07a6c f49df01b 8a7f9bbe 53d7a8a7)."
   },
   {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-pack",
+    "was": "Its cleaning removes loose surface deposits, it said, but may not work on hard crusts formed on the marble by chemical interactions or mineral",
+    "now": "Its cleaning removes loose surface deposits, it said, but may not work on hard crusts formed on the marble by chemical interactions or mineralogical",
+    "reason": "The older page’s own word is back."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-roads",
+    "was": "He described its jasper as blood-red, of the kind found in the basaltic trap of Hindustan, and its heliotrope, or bloodstone, as used in great",
+    "now": "He described its jasper as blood-red, of the kind found in the basaltic trap of Hindusthan, and its heliotrope, or bloodstone, as used in great",
+    "reason": "The older page’s own word is back."
+  },
+  {
     "page": "bagru-hand-block-print",
     "redrawn": "fig-travel",
     "reason": "The map goes out to the map of India, and the name Sawai Madhopur stands on the other side of its dot, where the scale bar does not run into it. Every place, road, stop and word is there."
