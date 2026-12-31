@@ -7,7 +7,7 @@ on:
       - "tools/plain_check/**"
       - ".github/workflows/plain-check.yml"
   push:
-    branches: ["release/**", "try-*"]
+    branches: ["release/**", "try-maps"]
     paths:
       - "frontend/public/monographs/**"
       - "tools/plain_check/**"

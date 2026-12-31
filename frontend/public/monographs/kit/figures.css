@@ -18,6 +18,10 @@
   flex: 1 1 auto;
 }
 
+:where(.kv-swipe > *) {
+  position: relative;
+}
+
 svg.kv-spare.kv-spare {
   overflow: clip;
   overflow-clip-margin: var(--kv-spare, 0px);
