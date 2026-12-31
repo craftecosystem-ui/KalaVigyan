@@ -1,4 +1,5 @@
 import math
+from dataclasses import dataclass, field
 
 from shapely import affinity
 from shapely.geometry import Point, Polygon
@@ -63,9 +64,15 @@ def spline(pts, closed=True, d=1):
     return out + ("Z" if closed else "")
 
 
+@dataclass
 class Pen:
-    def __init__(self, k=1, x=0, y=0, tol=0.5, d=1, flip=1):
-        self.k, self.x, self.y, self.tol, self.d, self.flip, self.out = k, x, y, tol, d, flip, []
+    k: float = 1
+    x: float = 0
+    y: float = 0
+    tol: float = 0.5
+    d: int = 1
+    flip: int = 1
+    out: list[str] = field(default_factory=list)
 
     def p(self, q):
         return (q[0] * self.k * self.flip + self.x, q[1] * self.k + self.y)
@@ -169,7 +176,16 @@ def put(pts, at, deg, k=1):
     return [(at[0] + k * (x * c - y * s), at[1] + k * (x * s + y * c)) for x, y in pts]
 
 
-def head(pen, neck, at, deg, woman=False, bun=True):
+def shift(pts, x, y):
+    return [(x + a, y + b) for a, b in pts]
+
+
+def angle_of(a, b):
+    return math.degrees(math.atan2(b[1] - a[1], b[0] - a[0]))
+
+
+def head(pen, neck, at, deg, hairdo="short"):
+    woman = hairdo != "short"
     pen.solid(
         big(
             soft(
@@ -182,7 +198,7 @@ def head(pen, neck, at, deg, woman=False, bun=True):
         "sk",
     )
     hair = poly(put(HAIR, at, deg))
-    if woman and bun:
+    if hairdo == "bun":
         bun = Point(put([(-10.6, 3.6)], at, deg)[0]).buffer(5)
         hair = unary_union([hair, bun])
     pen.path(soft(hair, 0.4), "hr")
@@ -197,78 +213,6 @@ def head(pen, neck, at, deg, woman=False, bun=True):
         pen.path(poly(put([(8.9, 4.9), (8.2, 4.2), (6.4, 5.2), (6.0, 6), (7.4, 5.6)], at, deg)), "hr")
     if woman:
         pen.path(Point(put([(-0.2, 4.6)], at, deg)[0]).buffer(0.9), "gd")
-
-
-def hand(pen, wrist, deg, kind="grip", flip=1, fore=None):
-
-    def J(q):
-        return big(soft(q if fore is None else unary_union([q, fore]), 0.5))
-
-    def P(pts):
-        return put([(x, y * flip) for x, y in pts], wrist, deg)
-
-    if kind == "grip":
-        s = poly(
-            P(
-                [
-                    (-2, -3),
-                    (3, -3.7),
-                    (7, -3.6),
-                    (10.6, -1.8),
-                    (12.4, 1.6),
-                    (12.4, 5.6),
-                    (11, 8),
-                    (8, 8.6),
-                    (4.4, 7.8),
-                    (2.4, 4.6),
-                    (-2, 3),
-                ]
-            )
-        )
-        pen.solid(J(s), "sk")
-        for x in (5.4, 7.9, 10.2):
-            pen.line(P([(x + 0.6, 1.4), (x + 0.2, 4.6), (x - 0.2, 7.9)]), "ln")
-        pen.line(P([(1.6, 1.0), (3.6, 3.2), (4.2, 6.4)]), "ln")
-    elif kind == "flat":
-        s = poly(
-            P(
-                [
-                    (-2, -2.8),
-                    (4, -3.4),
-                    (8.4, -2.8),
-                    (13, -1.2),
-                    (17.2, 1),
-                    (17.4, 2.4),
-                    (15.6, 2.8),
-                    (10, 2.4),
-                    (6, 3.6),
-                    (2, 3.2),
-                    (-2, 2.8),
-                ]
-            )
-        )
-        th = poly(P([(3, 1), (6, 3), (9.4, 5.6), (8.8, 7), (6.6, 6.6), (2, 3.6)]))
-        pen.solid(J(unary_union([s, th])), "sk")
-        pen.line(P([(9, -0.6), (13, 0.4), (16.6, 1.6)]), "ln")
-    elif kind == "hook":
-        s = poly(
-            P(
-                [
-                    (-2, -2.8),
-                    (4, -3.4),
-                    (9, -3),
-                    (11.4, -0.6),
-                    (11.2, 3.4),
-                    (8.8, 5.4),
-                    (6.6, 4.6),
-                    (7.4, 1.8),
-                    (5, 2.6),
-                    (-2, 2.8),
-                ]
-            )
-        )
-        pen.solid(J(s), "sk")
-        pen.line(P([(8.2, -1.4), (8.9, 1), (8.3, 3.6)]), "ln")
 
 
 def foot(pen, ankle, deg=0, k=1, shin=None):
@@ -287,36 +231,22 @@ def foot(pen, ankle, deg=0, k=1, shin=None):
 UA, FA, TH, SH = 28, 24.5, 41, 39
 
 
-def arm(pen, sh, wrist, side=1, cloth="kn", sleeve=1.0, kind="grip", hdeg=None, flip=1, bangle=False):
-    el, w = ik(sh, wrist, UA, FA, side)
-    fa = math.degrees(math.atan2(w[1] - el[1], w[0] - el[0]))
-    hand(
-        pen,
-        w,
-        fa if hdeg is None else hdeg,
-        kind,
-        flip,
-        limb([along(sh, el, 0.5), el, along(el, w, 0.35), w], [4.6, 4.3, 4.4, 2.9], 0.8),
-    )
-    if bangle:
-        for t in (0.86, 0.92):
-            c = along(el, w, t)
-            n = put([(0, -3.6), (0.7, 0), (0, 3.6)], c, fa)
-            pen.line(n, "bg")
-    end = along(sh, el, min(1, sleeve))
-    pts, rs = [sh, end], [6.9, 6.2]
-    if sleeve > 1:
-        pts.append(along(el, w, sleeve - 1))
-        rs = [6.9, 5.9, 5.4]
-    pen.solid(limb(pts, rs, 0.8), cloth)
-    if sleeve > 1:
-        q = put([(-1.5, -4.5), (1, -1), (-1, 2.5)], el, fa)
-        pen.line(q, "ln")
-    return el, w
+@dataclass(frozen=True)
+class Leg:
+    ankle: tuple
+    side: int = -1
+    cloth: str = "tr"
+    foot_angle: float = 0
+    hem: float = 0.93
+    wide: float = 1.0
+    bare: bool = False
 
 
-def leg(pen, hip, ankle, side=-1, cloth="tr", fdeg=0, hem=0.93, wide=1.0, bare=False):
-    kn, a = ik(hip, ankle, TH, SH, side)
-    foot(pen, a, fdeg, 1, limb([kn, along(kn, a, 0.35), a], [5.4, 5.6, 3.4], 1) if bare else None)
-    pen.solid(limb([hip, kn, along(kn, a, hem)], [9.6 * wide, 7.2 * wide, 5.6 * wide], 1), cloth)
+def leg(pen, hip, pose):
+    kn, a = ik(hip, pose.ankle, TH, SH, pose.side)
+    shin = limb([kn, along(kn, a, 0.35), a], [5.4, 5.6, 3.4], 1) if pose.bare else None
+    foot(pen, a, pose.foot_angle, 1, shin)
+    wide = pose.wide
+    trouser = limb([hip, kn, along(kn, a, pose.hem)], [9.6 * wide, 7.2 * wide, 5.6 * wide], 1)
+    pen.solid(trouser, pose.cloth)
     return kn, a
