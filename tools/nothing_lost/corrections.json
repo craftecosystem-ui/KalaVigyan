@@ -2361,13 +2361,6 @@
   },
   {
     "page": "bidriware",
-    "figure": "fig-ground",
-    "was": "Six districts, measured alike",
-    "now": "Where bidri has been made, the ground differs widely",
-    "reason": "the heading says the finding that the figure's own cited line gives"
-  },
-  {
-    "page": "bidriware",
     "figure": "fig-road",
     "was": "The road in the story",
     "now": "Ten tellings of the road to Bidar, none proven",
@@ -2426,5 +2419,10 @@
     "page": "bidriware",
     "redrawn": "fig-five",
     "reason": "the five sections are drawn as lit metal, each inlay seated in its groove; every word, title and source stays"
+  },
+  {
+    "page": "bidriware",
+    "moved": "#pic-salver-wire-and-sheet-detail",
+    "reason": "the real dish with two of the five stands after the drawings that name them"
   }
 ]
