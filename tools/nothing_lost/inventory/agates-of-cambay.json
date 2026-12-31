@@ -730,7 +730,7 @@
 {"kind":"value","id":"Bharuch: rain in a year, 1981-2025","was":"mean 1007.9 mm/year, +73.93 mm/year per decade, p 0.008, CHIRPS_3_0","needs":[["Bharuch"],["1007.942","1007.94","1007.9","1,008","1008"],["73.931","73.93","73.9","74"]],"word":["rain"],"last":"generated v101"},
 {"kind":"doing","id":"cite","was":"Cite this: the page and its passages, to copy","last":"handmade 71f1ee85","has":["Copy citation"]},
 {"kind":"doing","id":"listen","was":"Listen to the page read aloud","last":"handmade 71f1ee85","has":["Listen"]},
-{"kind":"doing","id":"download","has":["/monograph/pdf","/monograph/docx"],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated"},
+{"kind":"doing","id":"download","has":["slug: \"Agates-Of-Cambay\", version:","data-kv-earlier=\"${asked}/pdf\"","data-kv-earlier=\"${asked}/docx\""],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated","file":"frontend/lib/server/builtPageShell.ts"},
 {"kind":"doing","id":"ground-map","was":"The ground under the craft: its places over relief, rivers and mineral deposits, to press","last":"generated"},
 {"kind":"doing","id":"climate-chart","was":"Rain and warmth, 1981 to 2025, with the change in ten years and whether it is a real trend","last":"generated","any":["fig-climate","fig-rain","fig-rain-warmth","fig-rain-years"]},
 {"kind":"doing","id":"kin-table","was":"Kin crafts side by side: shared materials and steps, each cell cited","last":"generated","any":["fig-kin-table","fig-kin-mirror","fig-sf-kin-table"]},

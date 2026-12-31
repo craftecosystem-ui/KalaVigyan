@@ -1195,7 +1195,7 @@
 {"kind":"value","id":"Puri: rain in a year, 1981-2025","was":"mean 1492.8 mm/year, +30.93 mm/year per decade, p 0.363, CHIRPS_3_0","needs":[["Puri"],["1492.844","1492.84","1492.8","1,493","1493"],["30.927","30.93","30.9","31"]],"word":["rain"],"last":"generated v26"},
 {"kind":"doing","id":"cite","was":"Cite this: the page and its passages, to copy","last":"handmade 71f1ee85","has":["Copy citation"]},
 {"kind":"doing","id":"listen","was":"Listen to the page read aloud","last":"handmade 71f1ee85","has":["Listen"]},
-{"kind":"doing","id":"download","has":["/monograph/pdf","/monograph/docx"],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated"},
+{"kind":"doing","id":"download","has":["slug: \"Konark-Stone-Carving\", version:","data-kv-earlier=\"${asked}/pdf\"","data-kv-earlier=\"${asked}/docx\""],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated","file":"frontend/lib/server/builtPageShell.ts"},
 {"kind":"doing","id":"ground-map","was":"The ground under the craft: its places over relief, rivers and mineral deposits, to press","last":"generated"},
 {"kind":"doing","id":"climate-chart","was":"Rain and warmth, 1981 to 2025, with the change in ten years and whether it is a real trend","last":"generated","any":["fig-climate","fig-rain","fig-rain-warmth","fig-rain-years"]},
 {"kind":"doing","id":"kin-table","was":"Kin crafts side by side: shared materials and steps, each cell cited","last":"generated","any":["fig-kin-table","fig-kin-mirror","fig-sf-kin-table"]},

@@ -1073,7 +1073,7 @@
 {"kind":"value","id":"Sikar: phh2o","was":"7.503 pH, SOILGRIDS_2_0","needs":[["Sikar"],["7.503","7.50","7.5"]],"word":["ph"],"last":"generated v69"},
 {"kind":"doing","id":"cite","was":"Cite this: the page and its passages, to copy","last":"handmade 71f1ee85","has":["Copy citation"]},
 {"kind":"doing","id":"listen","was":"Listen to the page read aloud","last":"handmade 71f1ee85","has":["Listen"]},
-{"kind":"doing","id":"download","has":["/monograph/pdf","/monograph/docx"],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated"},
+{"kind":"doing","id":"download","has":["slug: \"Bagru-Hand-Block-Print\", version:","data-kv-earlier=\"${asked}/pdf\"","data-kv-earlier=\"${asked}/docx\""],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated","file":"frontend/lib/server/builtPageShell.ts"},
 {"kind":"doing","id":"ground-map","was":"The ground under the craft: its places over relief, rivers and mineral deposits, to press","last":"generated"},
 {"kind":"doing","id":"climate-chart","was":"Rain and warmth, 1981 to 2025, with the change in ten years and whether it is a real trend","last":"generated","any":["fig-climate","fig-rain","fig-rain-warmth","fig-rain-years"]},
 {"kind":"doing","id":"kin-table","was":"Kin crafts side by side: shared materials and steps, each cell cited","last":"generated","any":["fig-kin-table","fig-kin-mirror","fig-sf-kin-table"]},
