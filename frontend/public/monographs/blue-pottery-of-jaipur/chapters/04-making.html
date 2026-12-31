@@ -223,7 +223,7 @@
 #fig-vine .vi { container-type: inline-size; }
 #fig-vine .vi-old img { display: block; width: 100%; max-width: 100%; height: auto; margin-block-start: 10px; }
 @media (max-width: 767px) { #fig-vine .vi-old img { width: min(100%, 240px); margin-inline: auto; } }
-@media screen and (min-width: 768px) { #fig-vine .vi-old { grid-column: 1 / -1; } #fig-vine .vi-old > summary { display: flex; } #fig-vine .vi-old > summary::before { display: block; } }
+@media screen and (min-width: 768px) { #fig-vine .vi-old { grid-column: 1 / -1; flex: 1 1 100%; order: 1; } #fig-vine .vi-old > summary { display: flex; } #fig-vine .vi-old > summary::before { display: block; } }
 #fig-vine .vi-in { position: relative; --vi-raw: #e6e2d6; --vi-white: #f6f9f8; background: linear-gradient(180deg, var(--vi-raw) 0 416.92cqw, #79838a 416.92cqw calc(416.92cqw + 2px), var(--vi-white) calc(416.92cqw + 2px)); }
 #fig-vine .vi-art, #fig-vine .vi-art img { display: block; width: 100%; height: auto; }
 #fig-vine .vi div.plate { display: contents; }
