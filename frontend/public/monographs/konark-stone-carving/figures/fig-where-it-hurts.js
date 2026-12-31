@@ -12,7 +12,7 @@ BP.figure('fig-where-it-hurts', function (fig, kit) {
     var b = buttons.filter(function (x) { return x.getAttribute('data-k') === lit; })[0];
     var found = b && b.parentNode.querySelector('.s');
     var words = found && found.cloneNode(true);
-    if (words) Array.prototype.forEach.call(words.querySelectorAll('sup, a'), function (mark) { mark.remove(); });
+    if (words) Array.prototype.forEach.call(words.querySelectorAll('.kcite'), function (mark) { mark.remove(); });
     kit.say(lit + ': ' + (words ? words.textContent : ''));
   }
   buttons.forEach(function (button, index) {

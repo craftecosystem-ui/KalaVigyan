@@ -11,7 +11,7 @@ BP.figure('fig-mast-wheel', function (fig, kit) {
   }
   function play() {
     done();
-    if (kit.reduced()) { kit.say('The seven states stand side by side, from the pencil line at the left to the finished rim at the right.'); return; }
+    if (kit.reduced()) { kit.say('The seven states stand side by side, from the pencil line round to the finished rim.'); return; }
     bare.style.setProperty('--mw', '0deg');
     bare.hidden = false;
     var start = 0, told = -1;

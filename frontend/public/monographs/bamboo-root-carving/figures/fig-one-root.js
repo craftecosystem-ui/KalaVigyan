@@ -5,6 +5,11 @@ BP.figure('fig-one-root', function (fig, kit) {
   var bar = fig.querySelector('.or-way'), buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
   var range = fig.querySelector('.or-range input'), back = fig.querySelector('[data-go="-1"]'), on = fig.querySelector('[data-go="1"]');
   var last = steps.length - 1, at = 0, shown = -1, moving = 0, wide = window.matchMedia('(min-width: 768px)'), ready = {};
+  var words = steps.map(function (step) {
+    var said = step.querySelector('.or-said').cloneNode(true);
+    said.querySelectorAll('sup, button, a').forEach(function (mark) { mark.remove(); });
+    return (step.querySelector('h4').textContent + '. ' + said.textContent).replace(/\s+/g, ' ').trim();
+  });
   function source(n) {
     var no = ('0' + (n + 1)).slice(-2), path = '/monographs/bamboo-root-carving/drawings/one-root-' + no;
     if (!wide.matches) return path + '-square-860.webp';
@@ -62,7 +67,7 @@ BP.figure('fig-one-root', function (fig, kit) {
     n = Math.max(0, Math.min(last, n));
     cancelAnimationFrame(moving);
     var from = at, near = Math.abs(n - from) <= 1.01, turn = moving = -1;
-    kit.say(steps[n].querySelector('h4').textContent.replace(/\s+/g, ' ').trim() + '. ' + steps[n].querySelector('.or-said').textContent.replace(/\s+/g, ' ').trim());
+    kit.say(words[n]);
     if (kit.reduced() || !near || n === from) { fetchStep(n).then(function () { if (moving === turn) draw(n); }); tell(n); return; }
     Promise.all([fetchStep(Math.floor(Math.min(from, n))), fetchStep(Math.ceil(Math.max(from, n)))]).then(function () {
       if (moving !== turn) return;
@@ -111,7 +116,7 @@ BP.figure('fig-one-root', function (fig, kit) {
     event.preventDefault();
     go(n);
   });
-  wide.addEventListener('change', function () { draw(Math.round(at)); });
+  wide.addEventListener('change', function () { draw(at); });
   window.addEventListener('beforeprint', function () { fig.querySelectorAll('.or-steps img').forEach(function (img) { img.loading = 'eager'; }); });
   tell(0);
   put(under, 0);

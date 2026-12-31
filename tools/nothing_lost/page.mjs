@@ -144,6 +144,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
     return flat(copy.textContent);
   };
+  const asCorrected = (el, said) => corrections.filter((one) => el.closest(`[id="${one.figure}"]`)).reduce((text, one) => text.replace(one[side], () => `[corrected: ${one.reason}]`), said);
   const called = (el) => {
     if (el.matches(".src-line")) return `the sources of ${place(el).id || flat(place(el).textContent).slice(0, 40)}`;
     if (el.localName === "figure" && el.id) return `figure#${el.id}`;
@@ -152,8 +153,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
     const said = flat(named.getAttribute("aria-label") || named.getAttribute("alt") || named.textContent || el.getAttribute("class") || "");
-    const corrected = corrections.filter((one) => el.closest(`[id="${one.figure}"]`)).reduce((text, one) => text.replace(one[side], () => `[corrected: ${one.reason}]`), said);
-    return `${el.localName}${el.id ? `#${el.id}` : ""} ${corrected.slice(0, 90)}`;
+    return `${el.localName}${el.id ? `#${el.id}` : ""} ${asCorrected(el, said).slice(0, 90)}`;
   };
   const CONTROLS = "button:not(.kcite, .kcite *), summary, select, input:not([type=hidden]), [role=button]:not(.kcite, .kcite *), [role=tab], [role=slider]";
   const listed = (el) => (el.matches(".kv-sources .src[data-g]") ? names.sourceOf(el.getAttribute("data-g")) : undefined);
@@ -172,7 +172,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
       .filter((part) => !added(part) && (room.closest("[data-kv-moved]") || !part.closest("[data-kv-moved]")))
       .map((part) => [listed(part) ?? "", part])
       .sort(([a], [b]) => byName(a, b))
-      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : flat(part.getAttribute("aria-label") || part.id || numbered(part)).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
+      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : asCorrected(part, flat(part.getAttribute("aria-label") || part.id || numbered(part))).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
     return { words: words(room), lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks, overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
   };
   window.kvEyes = {
@@ -202,4 +202,10 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     },
     after: (at) => (controls[at].isConnected ? state(controls[at]) : { words: "", lit: [], marks: [], overlays: 0 })
   };
+}
+
+export function openedByKit() {
+  const pressed = [...document.querySelectorAll("main [data-kv-all], main .kv-fold:not([open]) > summary")].filter((el) => el.checkVisibility() && el.getBoundingClientRect().height > 0);
+  for (const el of pressed) el.click();
+  return pressed.length;
 }
