@@ -34,7 +34,7 @@ BP.figure('fig-voices', function (fig, kit) {
     var x = LEFT + (RIGHT - LEFT) * part;
     cart.style.transform = 'translate(' + x.toFixed(1) + 'px, ' + (heightAt(x) + 12).toFixed(1) + 'px)';
     wheel.style.transform = 'rotate(' + ((x - LEFT) / 36 * 180 / Math.PI).toFixed(0) + 'deg)';
-    cam.style.transform = narrow.matches ? 'translateX(' + (-Math.max(0, Math.min(880, x - 185))).toFixed(1) + 'px)' : 'none';
+    cam.style.transform = narrow.matches ? 'translateX(' + (-830 * part).toFixed(1) + 'px)' : 'none';
   }
 
   function show(index, quiet) {

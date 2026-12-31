@@ -17,7 +17,7 @@ BP.figure('fig-dust-home', function (fig, kit) {
     });
     rows.forEach(function (row) { row.classList.toggle('is-on', row.getAttribute('data-part') === part); });
     var row = rows.filter(function (one) { return one.getAttribute('data-part') === part; })[0];
-    kit.say(row ? row.querySelector('.dh-n').textContent + '. ' + row.querySelector('.dh-s').textContent : 'All five counts shown.');
+    kit.say(row ? row.querySelector('.dh-n').lastChild.textContent.trim() + ': ' + row.querySelector('b').textContent + '.' : 'All five counts shown.');
   }
 
   function toggle(part) {
