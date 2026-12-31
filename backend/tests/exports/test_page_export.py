@@ -191,7 +191,7 @@ def test_kutch_ajrakh_exports_every_component_chapter_and_source_once() -> None:
     labels = [shown.label for shown in export.figures()]
     assert sorted(labels) == sorted(component.label for component in content.components) and len(labels) == 80
     assert all(shown.title for shown in export.figures())
-    assert len(export.references) == len(content.sources) == 69
+    assert len(export.references) == len(content.sources) == 70
     titles = [chapter.title for chapter in export.chapters]
     assert titles == [chapter.title for chapter in content.chapters if chapter.title in titles]
     assert "The chemistry" in titles and "Sources" in titles
