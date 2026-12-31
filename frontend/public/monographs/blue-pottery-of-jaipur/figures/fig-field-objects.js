@@ -32,8 +32,8 @@ BP.figure('fig-field-objects', function (fig, kit) {
     key.type = 'button';
     key.textContent = drawer.querySelector('.fg-name').textContent;
     key.addEventListener('click', function () {
-      if (fig.classList.contains('is-all')) showAll(false);
       open(at, true);
+      if (fig.classList.contains('is-all')) drawer.scrollIntoView({ block: 'nearest' });
     });
     key.addEventListener('keydown', function (event) {
       var last = keys.length - 1;
