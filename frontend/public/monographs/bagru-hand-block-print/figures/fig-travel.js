@@ -126,6 +126,7 @@ BP.figure('fig-travel', function (fig, kit) {
       svg: map,
       own: false,
       before: ground,
+      after: fig.querySelector('.tv-keys'),
       fades: [ground],
       fade: [5.6, 9],
       geo: [75, 27, 0, 0, 76, 26, 891.8, 1000],
