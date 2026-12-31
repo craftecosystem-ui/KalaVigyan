@@ -1849,3 +1849,15 @@ main#kv-main:has(.fig-stage.bleed) {
     widows: 3;
   }
 }
+
+#kv-sources-before .src-main {
+  display: block;
+  padding: 10px 6px 11px 34px;
+}
+
+#kv-sources-before .src-main small {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--ink-3);
+  font: 400 var(--text-caption) / 1.4 var(--font-ui);
+}
