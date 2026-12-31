@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useMemo } from "react";
+import { useId, useMemo, useRef } from "react";
 
 import { fitScale, fitStyle } from "@/components/charts/useFitScale";
 import { decodeRings } from "@/components/map/basemap";
@@ -10,6 +10,7 @@ import { RotatedLabel } from "@/components/map/physical/RotatedLabel";
 import { PlaceHatch } from "@/components/map/PlaceHatch";
 import { AbroadPins, NamedRivers } from "@/components/map/place-context/GroundBeyond";
 import type { DrawnRiver } from "@/components/map/place-context/useGroundRivers";
+import { useIndiaZoom, type IndiaPlace, type IndiaZoom } from "@/components/map/place-context/useIndiaZoom";
 import { NEIGHBOUR_RINGS } from "@/components/map/place-context/neighbourLand";
 import { RANN_RINGS } from "@/components/map/rannGeometry";
 import { frameView, kmUnits, linePath, placed, ringsIn, ringsPath, type FrameView } from "@/lib/groundFrame";
@@ -19,9 +20,12 @@ import { elevationStep, km } from "@/lib/placeGroundView";
 
 export type MapPin = { key: string; label: string; longitude: number; latitude: number; district?: { rings: readonly Point[][] } };
 export type GroundMarks = { abroad: readonly GroundPin[]; rivers: readonly DrawnRiver[] };
-export type GroundMapProps = { frame: GroundFrame; pins: readonly MapPin[]; deposits: readonly GroundDeposit[]; radiusKm: number; title: string; description: string; marks?: GroundMarks };
+export type GroundMapProps = { frame: GroundFrame; pins: readonly MapPin[]; deposits: readonly GroundDeposit[]; radiusKm: number; title: string; description: string; marks?: GroundMarks; places?: readonly IndiaPlace[] };
+
+export const HOME_NAME = "The ground around";
 
 const NO_MARKS: GroundMarks = { abroad: [], rivers: [] };
+const NO_PLACES: readonly IndiaPlace[] = [];
 
 export const PIN_PX = 5.5;
 export const DEPOSIT_PX = 3.2;
@@ -197,12 +201,21 @@ export function groundScale(view: FrameView): number {
   return fitScale(view.width, 0);
 }
 
-export function GroundMap({ frame, pins, deposits, radiusKm, title, description, marks = NO_MARKS }: GroundMapProps) {
+export function indiaZoom(frame: GroundFrame, view: FrameView, places: readonly IndiaPlace[]): IndiaZoom | null {
+  if (!places.length) return null;
+  return { geo: [frame.west, frame.north, 0, 0, frame.east, frame.south, view.width, view.height], place: places, homeName: HOME_NAME, loose: true };
+}
+
+export function GroundMap({ frame, pins, deposits, radiusKm, title, description, marks = NO_MARKS, places = NO_PLACES }: GroundMapProps) {
   const view = useMemo(() => frameView(frame), [frame]);
+  const zoom = useMemo(() => indiaZoom(frame, view, places), [frame, view, places]);
+  const map = useRef<SVGSVGElement | null>(null);
+  useIndiaZoom(map, zoom);
   const k = groundScale(view);
   const id = useId().replace(/[^a-zA-Z0-9_-]/g, "");
   return (
     <svg
+      ref={map}
       viewBox={`0 0 ${view.width} ${view.height.toFixed(1)}`}
       role="img"
       aria-labelledby={`${id}-t ${id}-d`}

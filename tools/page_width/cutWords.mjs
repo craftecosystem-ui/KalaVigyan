@@ -39,7 +39,8 @@ export function cutWords() {
       }
       if (style.textOverflow === "ellipsis") return;
       if (around.matches("svg.geo") && (left >= inner.right || right <= inner.left)) return;
-      cuts.push([Math.max(right - inner.right, inner.left - left), `inside ${named(around)}`]);
+      const spare = style.overflowX === "clip" ? parseFloat(style.overflowClipMargin) || 0 : 0;
+      cuts.push([Math.max(right - inner.right, inner.left - left) - spare, `inside ${named(around)}`]);
     }
     if (!floating || (right > 0 && left < width)) cuts.push([Math.max(right - width, -left), "at the window's edge"]);
     const [most, where] = cuts.reduce((worst, cut) => (cut[0] > worst[0] ? cut : worst), [0, ""]);
