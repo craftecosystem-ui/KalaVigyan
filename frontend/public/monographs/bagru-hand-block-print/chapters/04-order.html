@@ -36,16 +36,39 @@
 #fig-harda-flat .hf-m { fill: var(--dye-bgr-wood); stroke: var(--dye-bgr-black); stroke-width: 1.4; }
 #fig-harda-flat .hf-h { fill: none; stroke: var(--dye-bgr-wood); stroke-width: 11; stroke-linecap: round; }
 #fig-harda-flat .hf-b { fill: none; stroke: var(--ink-1); stroke-width: 1.4; }
-#fig-three-orders .to { display: grid; gap: var(--space-5); }
-#fig-three-orders .to-l li { position: relative; display: grid; grid-template-columns: 32px minmax(0, 1fr); align-items: center; gap: 10px; min-height: 40px; font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-1); }
-#fig-three-orders .to-l li + li::before { content: ""; position: absolute; inset-inline-start: 15px; top: -6px; height: 12px; width: 2px; background: var(--chart-axis-line); }
-#fig-three-orders .to-l b { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--ink-2); background: var(--raised); font: 600 var(--text-label)/1 var(--font-ui); }
-#fig-three-orders .to-l .to-x b { background: var(--chart-emph); border-color: var(--chart-emph); color: var(--ground); }
-#fig-three-orders .to-loops { display: grid; gap: var(--space-5); align-content: center; }
-#fig-three-orders .to-loop { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: var(--space-4); align-items: center; }
+#fig-three-orders { --to-gap: 8px; --to-knot: 30px; }
+#fig-three-orders .to { display: grid; gap: var(--space-6); }
+#fig-three-orders .to-l, #fig-three-orders .to-p { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4) var(--to-gap); margin: 0; padding: 0; list-style: none; }
+#fig-three-orders .to-l li, #fig-three-orders .to-p li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: start; gap: 6px; text-align: center; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-three-orders .to-l li + li::before, #fig-three-orders .to-p li + li::before { content: ""; position: absolute; top: calc(var(--to-knot) / 2 - 1px); height: 2px; inset-inline-start: calc(50% + var(--to-knot) / 2 - var(--d, 1) * (100% + var(--to-gap))); width: calc(var(--d, 1) * (100% + var(--to-gap)) - var(--to-knot)); background: var(--chart-axis-line); }
+#fig-three-orders .to-l b, #fig-three-orders .to-p b { display: grid; place-items: center; width: var(--to-knot); height: var(--to-knot); border-radius: 50%; border: 2px solid var(--ink-2); background: var(--raised); font: 600 var(--text-label)/1 var(--font-ui); }
+#fig-three-orders .to-x b { background: var(--chart-emph); border-color: var(--chart-emph); color: var(--ground); }
+#fig-three-orders .to-l img, #fig-three-orders .to-p img { display: block; width: 100%; height: 112px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px var(--rule-strong); }
+#fig-three-orders .to-w { font: 400 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); }
+#fig-three-orders .to-loops { display: grid; gap: var(--space-6); }
+#fig-three-orders .to-loop { display: grid; gap: var(--space-4); padding-top: var(--space-5); border-top: 1px solid var(--rule); }
+#fig-three-orders .to-say { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-3); align-items: start; }
 #fig-three-orders .to-loop path { fill: none; stroke: var(--chart-emph); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 #fig-three-orders .to-loop h4 { font: 600 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-1); }
-#fig-three-orders .to-loop p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-three-orders .to-loop p { max-width: 46ch; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+@media (max-width: 639px) {
+#fig-three-orders .to-l li:nth-child(3n + 1)::before, #fig-three-orders .to-p li:nth-child(3n + 1)::before, #fig-three-orders .to-p.two li:nth-child(2n + 1)::before { content: none; }
+#fig-three-orders .to-p.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 640px) and (max-width: 1199px) {
+#fig-three-orders .to-l, #fig-three-orders .to-p { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+#fig-three-orders .to-l li:nth-child(7)::before { content: none; }
+#fig-three-orders .to-l img { height: 190px; }
+#fig-three-orders .to-p img { height: 150px; }
+}
+@media (min-width: 1200px) {
+#fig-three-orders .to-l, #fig-three-orders .to-p { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+#fig-three-orders .to-l img { height: 260px; }
+#fig-three-orders .to-p img { height: 190px; }
+#fig-three-orders .to-loop { position: relative; }
+#fig-three-orders .to-say { position: absolute; inset-inline-start: 0; top: var(--space-5); width: calc((100% - 10 * var(--to-gap)) * 6 / 11 + 5 * var(--to-gap) - var(--space-5)); grid-template-columns: 72px minmax(0, 1fr); gap: var(--space-4); }
+#fig-three-orders .to-p li { grid-column: var(--at); }
+}
 #fig-hands-off .ho { display: grid; gap: var(--space-5); }
 #fig-hands-off .ho li { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: var(--space-4); align-content: start; }
 #fig-hands-off .ho svg { grid-row: 1 / span 2; }
@@ -67,10 +90,6 @@
 #fig-arrivals .ar-r { grid-template-columns: 150px minmax(0, 1fr) 300px; gap: var(--space-5); align-items: center; }
 #fig-arrivals .ar-ax { margin-inline: 178px 328px; }
 #fig-hari-sarana .hs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-#fig-three-orders .to-l { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); }
-#fig-three-orders .to-l li { grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: start; gap: 8px; text-align: center; font-size: var(--text-label); }
-#fig-three-orders .to-l li + li::before { inset-inline-start: calc(-50% + 15px); width: calc(100% - 30px); top: 14px; height: 2px; }
-#fig-three-orders .to-loops { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-7); padding-top: var(--space-5); border-top: 1px solid var(--rule); align-items: start; }
 #fig-hands-off .ho { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 #fig-hands-off .ho li { display: block; }
 #fig-hands-off .ho h4 { margin-top: var(--space-2); }
@@ -429,7 +448,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-three-orders" data-facts="284cbae1 7ca93d96" aria-labelledby="fig-three-orders-t">
+<figure class="kv-fig wide" id="fig-three-orders" data-kv-swipe="no" data-facts="284cbae1 7ca93d96 9fe651b2" aria-labelledby="fig-three-orders-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-three-orders-t">The list is a straight line; the work goes round</h3>
@@ -437,26 +456,45 @@
 </figcaption>
 <div class="fig-body">
 <div class="to"><ol class="to-l">
-<li class=""><b>1</b><span>Scouring</span></li>
-<li class=""><b>2</b><span>Harda</span></li>
-<li class=""><b>3</b><span>Mordant printing</span></li>
-<li class=""><b>4</b><span>Ageing</span></li>
-<li class=""><b>5</b><span>Washing</span></li>
-<li class=""><b>6</b><span>Dyeing</span></li>
-<li class="to-x"><b>7</b><span>Mud printing</span></li>
-<li class="to-x"><b>8</b><span>Indigo</span></li>
-<li class=" to-y"><b>9</b><span>Yellow dyeing</span></li>
-<li class=""><b>10</b><span>Alum fixing</span></li>
-<li class=""><b>11</b><span>Final washing</span></li>
+<li><b>1</b><img src="/monographs/bagru-hand-block-print/drawings/order-white.webp" width="340" height="748" alt="White cloth, nothing on it." loading="lazy" decoding="async"><span>Scouring</span><span class="to-w">white</span></li>
+<li><b>2</b><img src="/monographs/bagru-hand-block-print/drawings/order-harda.webp" width="340" height="748" alt="The cloth is creamish yellow all over." loading="lazy" decoding="async"><span>Harda</span><span class="to-w">creamish yellow</span></li>
+<li><b>3</b><img src="/monographs/bagru-hand-block-print/drawings/order-printed.webp" width="340" height="748" alt="Black outlines round brown-red flowers on yellow cloth." loading="lazy" decoding="async"><span>Mordant printing</span><span class="to-w">black at once, the other paste brown</span></li>
+<li><b>4</b><img src="/monographs/bagru-hand-block-print/drawings/order-printed.webp" width="340" height="748" alt="The same cloth: black outlines, brown-red flowers, yellow ground." loading="lazy" decoding="async"><span>Ageing</span><span class="to-w">the same to the eye</span></li>
+<li><b>5</b><img src="/monographs/bagru-hand-block-print/drawings/order-rinsed.webp" width="340" height="748" alt="Black outlines and brown-red flowers on cream cloth." loading="lazy" decoding="async"><span>Washing</span><span class="to-w">the ground paler</span></li>
+<li><b>6</b><img src="/monographs/bagru-hand-block-print/drawings/order-red.webp" width="340" height="748" alt="Red flowers with black outlines on cream cloth." loading="lazy" decoding="async"><span>Dyeing</span><span class="to-w">red where alum lay</span></li>
+<li class="to-x"><b>7</b><img src="/monographs/bagru-hand-block-print/drawings/order-mud.webp" width="340" height="748" alt="Grey mud over every flower, cracked where it dried, on cream cloth." loading="lazy" decoding="async"><span>Mud printing</span><span class="to-w">mud over each flower</span></li>
+<li class="to-x"><b>8</b><img src="/monographs/bagru-hand-block-print/drawings/order-blue.webp" width="340" height="748" alt="Grey mud over every flower, the cloth between them blue." loading="lazy" decoding="async"><span>Indigo</span><span class="to-w">blue all round the mud</span></li>
+<li class="to-y"><b>9</b><img src="/monographs/bagru-hand-block-print/drawings/order-yellow.webp" width="340" height="748" alt="Grey mud over every flower, the cloth between them green." loading="lazy" decoding="async"><span>Yellow dyeing</span><span class="to-w">the blue turns green</span></li>
+<li><b>10</b><img src="/monographs/bagru-hand-block-print/drawings/order-yellow.webp" width="340" height="748" alt="The same cloth: grey mud over the flowers, green between them." loading="lazy" decoding="async"><span>Alum fixing</span><span class="to-w">the same to the eye</span></li>
+<li><b>11</b><img src="/monographs/bagru-hand-block-print/drawings/order-end-green.webp" width="340" height="748" alt="Red flowers with black outlines on green cloth." loading="lazy" decoding="async"><span>Final washing</span><span class="to-w">red flowers on green</span></li>
 </ol>
 <div class="to-loops">
-<div class="to-loop"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>7 and 8, again and again</h4><p>Mud and dip take turns, as the second round of mud in <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a> shows, and nothing in the list says so.</p></div></div>
-<div class="to-loop"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>Back to 7 before 9</h4><p><span class="s" data-src="7ca93d96">A cloth meant to be green is printed with mud once more before its yellow, so that some places stay blue.</span></p></div></div>
+<div class="to-loop"><div class="to-say"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>7 and 8, again and again</h4><p>Mud and dip take turns, as the second round of mud in <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a> shows, and nothing in the list says so.</p></div></div>
+<ol class="to-p" aria-label="Seven and eight once more">
+<li class="to-x" style="--at:7"><b>7</b><img src="/monographs/bagru-hand-block-print/drawings/order-mud-again.webp" width="340" height="748" alt="Grey mud over the flowers and over small leaves between them, the rest blue." loading="lazy" decoding="async"><span>Mud printing</span><span class="to-w">mud on some leaves too</span></li>
+<li class="to-x" style="--at:8"><b>8</b><img src="/monographs/bagru-hand-block-print/drawings/order-deep-blue.webp" width="340" height="748" alt="Grey mud over flowers and leaves, the cloth between them deep blue." loading="lazy" decoding="async"><span>Indigo</span><span class="to-w">a deeper blue</span></li>
+<li style="--at:11;--d:3"><b>11</b><img src="/monographs/bagru-hand-block-print/drawings/order-end-two-blues.webp" width="340" height="748" alt="Red flowers with black outlines and light blue leaves on deep blue cloth." loading="lazy" decoding="async"><span>Final washing</span><span class="to-w">two blues</span></li>
+</ol></div>
+<div class="to-loop"><div class="to-say"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 20H92A12 12 0 0 1 92 46H30"/><path d="M38 38L28 46L38 54"/></svg><div><h4>Back to 7 before 9</h4><p><span class="s" data-src="7ca93d96">A cloth meant to be green is printed with mud once more before its yellow, so that some places stay blue.</span></p></div></div>
+<ol class="to-p two" aria-label="Seven once more, before nine">
+<li class="to-x" style="--at:7"><b>7</b><img src="/monographs/bagru-hand-block-print/drawings/order-mud-again.webp" width="340" height="748" alt="Grey mud over the flowers and over small leaves between them, the rest blue." loading="lazy" decoding="async"><span>Mud printing</span><span class="to-w">mud on some leaves too</span></li>
+<li style="--at:9;--d:2"><b>9</b><img src="/monographs/bagru-hand-block-print/drawings/order-yellow-kept.webp" width="340" height="748" alt="Grey mud over flowers and leaves, the cloth between them green." loading="lazy" decoding="async"><span>Yellow dyeing</span><span class="to-w">green all round the mud</span></li>
+<li style="--at:10"><b>10</b><img src="/monographs/bagru-hand-block-print/drawings/order-yellow-kept.webp" width="340" height="748" alt="The same cloth: grey mud over flowers and leaves, green between them." loading="lazy" decoding="async"><span>Alum fixing</span><span class="to-w">the same to the eye</span></li>
+<li style="--at:11"><b>11</b><img src="/monographs/bagru-hand-block-print/drawings/order-end-blue-kept.webp" width="340" height="748" alt="Red flowers with black outlines and light blue leaves on green cloth." loading="lazy" decoding="async"><span>Final washing</span><span class="to-w">blue leaves on green</span></li>
+</ol></div>
+<div class="to-loop"><div class="to-say"><svg viewBox="0 0 120 64" aria-hidden="true" focusable="false"><path d="M18 18C54 18 60 46 98 46"/><path d="M18 46C54 46 60 18 98 18"/><path d="M88 10L99 18L88 26"/><path d="M88 38L99 46L88 54"/></svg><div><h4>8 before 7: the same eleven steps, two of them turned about</h4><p><span class="s" data-src="9fe651b2">Mud keeps the dye out of whatever it covers.</span> Here it comes one step too late. The blue has gone over the bare print, and we draw the red gone dark.</p></div></div>
+<ol class="to-p" aria-label="Eight before seven">
+<li class="to-x" style="--at:7"><b>8</b><img src="/monographs/bagru-hand-block-print/drawings/order-blue-over.webp" width="340" height="748" alt="Flowers gone dark purple-brown, almost as dark as their outlines, on blue cloth." loading="lazy" decoding="async"><span>Indigo</span><span class="to-w">blue over the print too</span></li>
+<li class="to-x" style="--at:8"><b>7</b><img src="/monographs/bagru-hand-block-print/drawings/order-blue.webp" width="340" height="748" alt="Grey mud over every flower, the cloth between them blue." loading="lazy" decoding="async"><span>Mud printing</span><span class="to-w">mud, one step too late</span></li>
+<li style="--at:9"><b>9</b><img src="/monographs/bagru-hand-block-print/drawings/order-yellow.webp" width="340" height="748" alt="Grey mud over every flower, the cloth between them green." loading="lazy" decoding="async"><span>Yellow dyeing</span><span class="to-w">the blue turns green</span></li>
+<li style="--at:10"><b>10</b><img src="/monographs/bagru-hand-block-print/drawings/order-yellow.webp" width="340" height="748" alt="The same cloth: grey mud over the flowers, green between them." loading="lazy" decoding="async"><span>Alum fixing</span><span class="to-w">the same to the eye</span></li>
+<li style="--at:11"><b>11</b><img src="/monographs/bagru-hand-block-print/drawings/order-end-dark.webp" width="340" height="748" alt="Dark purple-brown flowers on green cloth; no red is left." loading="lazy" decoding="async"><span>Final washing</span><span class="to-w">dark flowers, no red</span></li>
+</ol></div>
 </div></div>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
-<p class="fig-cap">The same journal gives both the list and the second turn at the mud. To try the turns in another order, go back to <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a>.</p>
+<p class="fig-cap">The same journal gives both the list and the second turn at the mud. To try the turns in another order, go back to <a class="kv-figref inline" href="#fig-working-cloth" data-fig-ref></a>. The patches are drawn, not photographed. The flower and the leaf are ours, and the colours follow the sources as in that figure, but the bare ground is drawn without the stain of the red bath.</p>
 <p class="src-line" data-src-line></p>
 
 </div>
