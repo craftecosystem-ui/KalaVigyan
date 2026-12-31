@@ -1,5 +1,35 @@
 [
   {
+    "page": "agates-of-cambay",
+    "moved": "#fig-lit-stone",
+    "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "#gravel",
+    "reason": "The digging stands before the fire: the chapters now follow the order of the work."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "#fig-groove",
+    "reason": "The grinding stands before the boring, as Fig. 14 has it; it closes the chapter on shaping."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "GravelOut of old rivers",
+    "reason": "The strip follows the order of the work: gravel before fire."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-how-many",
+    "reason": "The seven shares of the survey stand in two groups with their own headings, how they live by it and who they are; every bar and number is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-lab",
+    "reason": "The large bead is the page's own banded stone in place of a flat red shape; its six faults, their buttons and every word are kept."
+  },
+  {
     "page": "agra-marble-inlay",
     "redrawn": "fig-cut-bow",
     "reason": "Fig. 33: the grey hands and the edge-on wheel are drawn anew as one artisan at the wheel, after the photographs; both states of the rod and every label stand."
@@ -367,6 +397,50 @@
     "was": "In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is",
     "now": "In drying films generally, a layer that is thin enough does not crack at all. Above that thickness the cracks stand about as far apart as the layer is",
     "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-harvest-dig",
+    "reason": "The four line drawings of the dig are painted scenes of soil, clump, root and tools; every step, sentence and number stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-barak-clump",
+    "reason": "The clump in section is painted: soil, rings, buds and roots in their own colours, on the same outline and the same markers."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-stuck",
+    "reason": "Arm and body are painted as wood on the same traced outline, and the chisel is the carvers’ own, cut out of the photograph of their kit."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-mend",
+    "reason": "The bitten root, the dust, the glue and the filled pit are painted as material instead of outlines."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-treat",
+    "reason": "Water, fire and borer are painted as material on the same places; all labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-finish",
+    "reason": "The four strips of surface are painted: torn, sanded, sealed, varnished, on the same outline."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-map",
+    "was": "A map about 146 km across",
+    "now": "A map about 163 km across",
+    "reason": "the map’s own scale bar makes it 163 km"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-differ",
+    "was": "37 questions on which",
+    "now": "39 questions on which",
+    "reason": "two more disagreements stand on the board"
   },
   {
     "page": "blue-pottery-of-jaipur",
@@ -765,6 +839,188 @@
     "was": "An Odisha stone carver at the Centre’s workshop said young workers on machines breathe in more dust the faster the work comes out, and hand work breathes in",
     "now": "Young workers on machines breathe in more dust the faster the work comes out, a carver said, and hand work breathes in",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-stone-road",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-stone-map",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-two-belts",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-forest-quarry",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-parikrama-flow",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-konark-sea",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-block-roughing-out",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-block-hammer-and-chisel",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-figures-emerging",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-hand-close",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-near-finished",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "every still below is from that one film",
+    "now": "every still here is from that one film",
+    "reason": "The stills stand beside the steps, no longer below them."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "traced from a still of the Centre’s 2026 workshop film. The seven hurts",
+    "now": "drawn after stills of the Centre’s 2026 workshop film; the face is nobody’s. The seven hurts",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "each is placed on this one traced body",
+    "now": "each is placed on this one drawn body",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "Traced from a still of the Centre’s 2026 workshop film",
+    "now": "Drawn after stills of the Centre’s 2026 workshop film",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "sources",
+    "was": "They serve two datasets, each credited here",
+    "now": "They serve the datasets, each credited here",
+    "reason": "The records now serve three datasets, the third the air temperature."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "The Centre’s film follows another piece",
+    "reason": "The line stands with the stills it speaks of."
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "opening",
+    "was": "Lift our dark tint from the picture",
+    "now": "Lift our dark tint: he turns pale where he was tooled",
+    "reason": "The old label did not say what one would see"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "answer",
+    "was": "We read him by eye.",
+    "now": "First carve him, stage by stage. Then we read him by eye.",
+    "reason": "The carving of the poet now stands before the reading"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-one-slice",
+    "was": "No body is drawn: this is a plain torso with two arms, and its shape is ours.",
+    "now": "The slab is a plain torso with two arms, and its shape is ours.",
+    "reason": "The body now stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-upright-blow",
+    "reason": "The grey triangle is now a real point chisel on a drawn stone, and a photograph of the two hands stands beside it"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-forge",
+    "reason": "The five steps, before only words, are now five pictures of one chisel on its way round"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-what-if",
+    "was": "Change one thing, and see how we drew the same slab.",
+    "now": "Change one thing, and see how we drew the poet and the same slab.",
+    "reason": "The poet now stands beside each slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-what-if",
+    "reason": "The poet of the first figure stands beside each slab in his four other endings"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-one-slip",
+    "reason": "The poet, whole and broken, stands beside the slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-shanakal",
+    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
+    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
+    "reason": "The skin of the stone now stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-wet-cut",
+    "reason": "The brown block and the plain wheel are now drawn stone and the diamond blade of the photograph on this page"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-deeper-pit",
+    "was": "Shapes and benches are ours.",
+    "now": "Shapes, benches, people and cranes are ours.",
+    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-deeper-pit",
+    "reason": "The brown steps are now stone, with people and machines, more of them the deeper the pit"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-coast-map",
+    "reason": "The map has a way to the map of India; nothing in its drawing is changed"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-one-slice",
+    "reason": "The body stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-shanakal",
+    "reason": "The skin of the stone stands over each section"
   },
   {
     "page": "nizamabad-black-pottery",
@@ -1607,6 +1863,33 @@
     "was": "Where the sources differ, every reading stands in its own words, beginning with the white",
     "now": "Where the sources differ",
     "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-field-recipe",
+    "was": "so KalaVigyan names none of them and pictures none.",
+    "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
+    "reason": "the field picture that the earlier page showed is back"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-mk-boards",
+    "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-place-where",
+    "reason": "The same map, now with the button that shows Udayagiri on the map of India; one attribute added, no line changed"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-hist-line",
+    "reason": "The same line told with spoons across the whole width: many, one, two, then a field that fills; the hourglass and all its words stand under it, open on a press"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-mk-stages",
+    "reason": "Four stills of the film stand large beside the seven boards just above, and the same four moments, drawn from them, take their places here; every word kept"
   },
   {
     "page": "bidriware",
