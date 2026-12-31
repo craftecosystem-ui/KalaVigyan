@@ -2072,5 +2072,10 @@
     "page": "konark-stone-carving",
     "moved": "A carved stone Buddha head on a stepped base, outdoors",
     "reason": "The credits stand in the order of the page, where the wheel now comes first."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-how-many",
+    "reason": "Each count is tied to its own source line, so that on a wide window it stands at the end of its own leader; every line, number and word is there."
   }
 ]
