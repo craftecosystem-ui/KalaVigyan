@@ -67,6 +67,21 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
     };
     SpeechSynthesis.prototype.speak = () => {};
     SpeechSynthesis.prototype.cancel = () => {};
+    window.kvPicturesInHand = 0;
+    const { toBlob } = HTMLCanvasElement.prototype;
+    HTMLCanvasElement.prototype.toBlob = function counted(done, ...rest) {
+      window.kvPicturesInHand += 1;
+      const ready = (blob) => {
+        window.kvPicturesInHand -= 1;
+        done(blob);
+      };
+      try {
+        toBlob.call(this, ready, ...rest);
+      } catch (error) {
+        window.kvPicturesInHand -= 1;
+        throw error;
+      }
+    };
   });
   await page.goto(url, { waitUntil: "load", timeout: 90000 });
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
@@ -113,7 +128,8 @@ async function drawnOut(page) {
 }
 
 async function settled(page) {
-  for (let tries = 0; tries < 100 && (await page.locator("main [aria-busy=true]").count()); tries += 1) {
+  const waits = () => page.evaluate(() => window.kvPicturesInHand > 0 || document.querySelector("main [aria-busy=true]") !== null);
+  for (let tries = 0; tries < 100 && (await waits()); tries += 1) {
     await page.waitForTimeout(100);
     await page.clock.runFor(60);
   }
