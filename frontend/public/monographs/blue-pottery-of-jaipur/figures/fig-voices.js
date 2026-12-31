@@ -15,7 +15,7 @@ BP.figure('fig-voices', function (fig, kit) {
   var narrow = window.matchMedia('(max-width: 767px)');
   var LAST = stops.length - 1;
   var LEFT = 150;
-  var RIGHT = 985;
+  var RIGHT = 930;
   var heights = [];
   var at = 0;
 
