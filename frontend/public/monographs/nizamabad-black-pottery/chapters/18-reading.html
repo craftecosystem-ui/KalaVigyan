@@ -103,7 +103,7 @@
 @media print { #fig-words .fig-key { display: none; } #fig-words .gl-e[hidden] { display: grid; } #fig-quiz .qz-ans > summary { display: none; } #fig-quiz .qz-ans::details-content { content-visibility: visible; display: block; } #fig-lang .tl-bar { display: none; } #fig-lang .tl-panel[hidden] { display: block; } #fig-lang[data-tl-on] .tl-lang { display: block; } }
 
 #fig-story .sp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
-#fig-story .sp { min-width: 0; }
+#fig-story .sp { position: relative; min-width: 0; }
 #fig-story .sp-d svg { display: block; width: 100%; max-width: 220px; height: auto; margin-inline: auto; }
 #fig-story .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #fig-story .sp-card { fill: #ECEAE3; }
