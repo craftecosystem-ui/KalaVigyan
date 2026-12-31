@@ -77,8 +77,9 @@
 @media (max-width: 767px) { #fig-voices .rd-go input { order: -1; flex-basis: 100%; } }
 #fig-voices .rd-cart { transform: translate(560px, 476px); }
 #fig-voices .rd-place { font: 400 34px/1 var(--font-headline); fill: var(--dye-lamp-black); }
-#fig-voices .rd-go + .vo-wall { margin-top: var(--space-5); }
-#fig-voices .fig-body { padding: 0; background: none; }
+#fig-voices .rd-go ~ .vo-wall { margin-top: var(--space-5); }
+#fig-voices .fig-body { display: flex; flex-direction: column; padding: 0; background: none; }
+#fig-voices .vo-who { order: 1; }
 #fig-voices .vo-q .kcite { font-size: var(--text-ui); }
 @media (max-width: 767px) { #fig-voices .rd-way { display: none; } }
 #fig-voices .rd-way { font: 500 19px/1 var(--font-ui); fill: var(--dye-lamp-black); }
@@ -179,7 +180,7 @@
 #fig-two-hundred .th-m .d.em { fill: var(--chart-emph); }
 #fig-two-hundred .th-m .d.hol { fill: none; stroke: var(--ink-2); stroke-width: 1.2; stroke-dasharray: 2 1.5; }
 #fig-two-hundred.is-side .th-multi { display: grid; gap: var(--space-5); }
-#fig-two-hundred.is-side .fig-body > svg[data-view], #fig-two-hundred.is-side .fig-key { display: none; }
+#fig-two-hundred.is-side .fig-body > svg[data-view] { display: none; }
 @media (min-width: 640px) { #fig-two-hundred.is-side .th-multi { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 #fig-two-hundred .th-side { margin-bottom: var(--space-3); justify-self: start; }
 #fig-two-hundred .fig-body > svg[data-view] { max-width: 640px; }
@@ -227,17 +228,17 @@
 </g></svg></div></div>
 <div class="fig-body">
 <div class="rd-go" hidden><button class="kv-btn sm" type="button" data-back>Back</button><input type="range" min="1" max="8" step="1" value="1" aria-label="Move the cart along the road"><button class="kv-btn sm" type="button" data-on>Next stop</button><button class="kv-btn sm" type="button" data-all aria-pressed="false">Read all eight at once</button></div>
-<ol class="vo-wall">
-<li class="vo" id="fig-voices-1"><p class="k">Why pottery</p><blockquote class="vo-q"><p><span class="s" data-src="2db47f2e">The water in our area was saline. We could do farming only in the monsoon.</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
-<li class="vo" id="fig-voices-2"><p class="k">Leaving home</p><blockquote class="vo-q"><p><span class="s" data-src="2b9e623f">…I, an eighth-grade dropout, left home at 15 to learn blue pottery in Jaipur and Jodhpur.</span></p></blockquote><div class="say"><p>Two dates for his beginning, side by side; the sources differ.</p><dl class="vo-two"><div><dt>The Federal, 2025</dt><dd><span class="s" data-src="2b9e623f">He founded Ramnarayan Blue Art Potteries on 20 August 1980, The Federal reports.</span></dd></div><div><dt>Urvashi Dev Rawal, 2023</dt><dd><span class="s" data-src="39cbd33e">He began making blue pottery in the mid-1980s</span>, <span class="s" data-src="47b8da4a">and formed his company, RN Blue Art Pottery, in 1990.</span></dd></div></dl></div></li>
-<li class="vo" id="fig-voices-3"><p class="k">The road to Jaipur</p><p class="vo-q vo-big"><span class="s" data-src="39cbd33e">He carried his pieces by bullock cart and bus from Kot Jewar to Jaipur, about 40 km.</span></p><p class="say"><span class="s" data-src="39cbd33e">He worked in different units, and learnt from Kripal Singh Shekhawat.</span></p></li>
-<li class="vo" id="fig-voices-4"><p class="k">A skill that keeps a family home</p><blockquote class="vo-q"><p><span class="s" data-src="c7e39e6f">My father learnt from Ramnarayan ji and he taught my mother and me too. He gave us a skill and made us self-reliant so we don't have to migrate to the city in search of work or beg.</span></p></blockquote><p class="say"><span class="s" data-src="0c2c0fd0">Ramnarayan Prajapati has taught blue pottery to around 300 people from Kot Jewar.</span> Ganesh Sapera, who works with Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
-<li class="vo" id="fig-voices-5"><p class="k">Learning at home</p><blockquote class="vo-q"><p><span class="s" data-src="8f5a0f77">We would see him work every day and learnt the skill. But our father would teach us systematically during the holidays.</span></p></blockquote><p class="say"><span class="s" data-src="8f5a0f77">Vimal, his son, joined the family business in 2019.</span></p></li>
-<li class="vo" id="fig-voices-6"><p class="k">The largest order</p><blockquote class="vo-q"><p><span class="s" data-src="53a476ff">Our entire team of artisans in Kot Jewar worked day and night to finish the order</span></p></blockquote><p class="say"><span class="s" data-src="53a476ff">Vimal, on the order of 2021: 45,000 pieces for a Jaipur export house, worth Rs35 lakh, finished in four and a half months.</span></p></li>
-<li class="vo" id="fig-voices-7"><p class="k">The hours</p><blockquote class="vo-q"><p><span class="s" data-src="015a3b1e">Pottery requires hard work. You have to work for 10-12 hours daily to sustain yourself.</span></p></blockquote><p class="say"><span class="s" data-src="015a3b1e">He says the new generation is not coming forward to learn blue pottery.</span></p></li>
-<li class="vo" id="fig-voices-8"><p class="k">Units that closed</p><blockquote class="vo-q"><p><span class="s" data-src="5d47f104">When the boom in land prices came, many people sold their land and closed their businesses in these areas. Kot Jewar once had 11 units producing Blue Pottery. But today there are just three</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
-</ol>
 <p class="vo-who"><span><b>Ramnarayan Prajapati</b>, Kot Jewar, to Urvashi Dev Rawal (2023) and Veidehi Gite (2025)</span><span><b>Ganesh Sapera</b>, who works with him</span><span><b>Vimal</b>, his son</span></p>
+<ol class="vo-wall">
+<li class="vo"><p class="k">Why pottery</p><blockquote class="vo-q"><p><span class="s" data-src="2db47f2e">The water in our area was saline. We could do farming only in the monsoon.</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
+<li class="vo"><p class="k">Leaving home</p><blockquote class="vo-q"><p><span class="s" data-src="2b9e623f">…I, an eighth-grade dropout, left home at 15 to learn blue pottery in Jaipur and Jodhpur.</span></p></blockquote><div class="say"><p>Two dates for his beginning, side by side; the sources differ.</p><dl class="vo-two"><div><dt>The Federal, 2025</dt><dd><p><span class="s" data-src="2b9e623f">He founded Ramnarayan Blue Art Potteries on 20 August 1980, The Federal reports.</span></p></dd></div><div><dt>Urvashi Dev Rawal, 2023</dt><dd><span class="s" data-src="39cbd33e">He began making blue pottery in the mid-1980s</span>, <span class="s" data-src="47b8da4a">and formed his company, RN Blue Art Pottery, in 1990.</span></dd></div></dl></div></li>
+<li class="vo"><p class="k">The road to Jaipur</p><p class="vo-q vo-big"><span class="s" data-src="39cbd33e">He carried his pieces by bullock cart and bus from Kot Jewar to Jaipur, about 40 km.</span></p><p class="say"><span class="s" data-src="39cbd33e">He worked in different units, and learnt from Kripal Singh Shekhawat.</span></p></li>
+<li class="vo"><p class="k">Learning at home</p><blockquote class="vo-q"><p><span class="s" data-src="8f5a0f77">We would see him work every day and learnt the skill. But our father would teach us systematically during the holidays.</span></p></blockquote><p class="say"><span class="s" data-src="8f5a0f77">Vimal, his son, joined the family business in 2019.</span></p></li>
+<li class="vo"><p class="k">A skill that keeps a family home</p><blockquote class="vo-q"><p><span class="s" data-src="c7e39e6f">My father learnt from Ramnarayan ji and he taught my mother and me too. He gave us a skill and made us self-reliant so we don't have to migrate to the city in search of work or beg.</span></p></blockquote><div class="say"><p>Ganesh Sapera, who works with Ramnarayan Prajapati, to Urvashi Dev Rawal.</p><p><span class="s" data-src="0c2c0fd0">Ramnarayan Prajapati has taught blue pottery to around 300 people from Kot Jewar.</span></p></div></li>
+<li class="vo"><p class="k">The largest order</p><blockquote class="vo-q"><p><span class="s" data-src="53a476ff">Our entire team of artisans in Kot Jewar worked day and night to finish the order</span></p></blockquote><p class="say"><span class="s" data-src="53a476ff">Vimal, on the order of 2021: 45,000 pieces for a Jaipur export house, worth Rs35 lakh, finished in four and a half months.</span></p></li>
+<li class="vo"><p class="k">The hours</p><blockquote class="vo-q"><p><span class="s" data-src="015a3b1e">Pottery requires hard work. You have to work for 10-12 hours daily to sustain yourself.</span></p></blockquote><p class="say"><span class="s" data-src="015a3b1e">He says the new generation is not coming forward to learn blue pottery.</span></p></li>
+<li class="vo"><p class="k">Units that closed</p><blockquote class="vo-q"><p><span class="s" data-src="5d47f104">When the boom in land prices came, many people sold their land and closed their businesses in these areas. Kot Jewar once had 11 units producing Blue Pottery. But today there are just three</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
+</ol>
 </div>
 <div class="fig-foot">
 <p class="fig-cap">The road is the thread of the story: the stops follow the life the reports tell, not places along the way. The scene is drawn, not sourced; the flat roofs, the pots on the roof, the pond and the hills follow a photograph of Kot Jewar by Bibhudutta Baral, Anisha Crasto and Anushree Kumar, NID Bengaluru, <a href="https://www.dsource.in/resource/blue-pottery-jaipur/people-and-place">D’source</a>, CC BY-NC-SA 4.0. The driver is no portrait.</p>

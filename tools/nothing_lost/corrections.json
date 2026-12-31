@@ -12,12 +12,12 @@
   {
     "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-making-stages",
-    "reason": "The ten small line drawings are drawn in their materials, and one large vase grows above them; every word stands."
+    "reason": "The ten stages stand on one drawn bench over the full width, with two hands adapted from the photographs of the work; the reader presses the ash, turns the mould over and brushes. Every word stands."
   },
   {
     "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-dome-kiln",
-    "reason": "The kiln in thin line is a brick kiln one loads and fires; its words, places and rules stand as before."
+    "reason": "The kiln in thin line is a brick kiln one loads and fires, its plates close together on three tiers held by small props, as in the photographs; its words and rules stand as before, and its table names the twenty pieces instead of ten."
   },
   {
     "page": "blue-pottery-of-jaipur",
@@ -188,16 +188,6 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "moved": "#people-kot",
-    "reason": "His pupils follow his own story."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "Ramnarayan Prajapati offered trainees a small stipend",
-    "reason": "His pupils follow his own story."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
     "moved": "#fig-teachers",
     "reason": "His pupils follow his own story."
   },
@@ -213,7 +203,7 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "moved": "Blue pottery is normally made in household units",
+    "moved": "Blue pottery is normally made in household units, though export houses exist",
     "reason": "The household work stands after the women, before the survey."
   },
   {
@@ -250,8 +240,2062 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-wall",
+    "reason": "The wall of tiles, the wonder of the page, stands on the first screen and is fired once on arrival."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-oxide-brush",
+    "reason": "The tile is traced truly from its field photograph: curling stem, flowing leaves, both flowers and both buds; every paste, button and word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-oxide-lab",
+    "reason": "The tile is traced truly from its field photograph, as in the figure before it; every paste, button and word stands."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "#fig-lit-stone",
+    "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "#gravel",
+    "reason": "The digging stands before the fire: the chapters now follow the order of the work."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "#fig-groove",
+    "reason": "The grinding stands before the boring, as Fig. 14 has it; it closes the chapter on shaping."
+  },
+  {
+    "page": "agates-of-cambay",
+    "moved": "GravelOut of old rivers",
+    "reason": "The strip follows the order of the work: gravel before fire."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-how-many",
+    "reason": "The seven shares of the survey stand in two groups with their own headings, how they live by it and who they are; every bar and number is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-lab",
+    "reason": "The large bead is the page's own banded stone in place of a flat red shape; its six faults, their buttons and every word are kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "figure": "fig-hands-pass",
+    "was": "Tools stand for the people in this drawing: we found no open photograph of the seven at work.",
+    "now": "First come the people, drawn from words, and below them a tool for each: we found no open photograph of the seven at work.",
+    "reason": "Seven drawn people now stand over the seven tools, so the sentence says what each row is."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-stone-roads",
+    "reason": "The map may now be drawn back to the whole of India, with the state named; every string, place and word of the figure is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-road-home",
+    "reason": "The map may now be drawn back to the whole of India, with the state named; every string, place and word of the figure is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-fingerprint",
+    "reason": "The map may now be drawn back to the whole of India, with the state named; every string, place and word of the figure is kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-one-stone",
+    "reason": "Eight large computed pictures of one stone stand over the old strip, which is kept whole with its six workings; the line of sources names what the eight cite."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-hands-pass",
+    "reason": "Seven people at work stand over the seven tools; the tools, the notes and the button are kept."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-cut-bow",
+    "reason": "Fig. 33: the grey hands and the edge-on wheel are drawn anew as one artisan at the wheel, after the photographs; both states of the rod and every label stand."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-ppl-body",
+    "reason": "Fig. 61: the grey hand is drawn anew in living colour, holding a stone to the wheel; the red marks and every label stand."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-cut-grits",
+    "reason": "Fig. 36: the five flat sections are now five cut blocks of marble, cornelian and glue; every label, the reflected ray and the key stand."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "redrawn": "fig-story-p4",
+    "reason": "Fig. 67, panel 4: the loose hands at the wheel are drawn anew as the artisan of Fig. 33; the shaped pieces still wait in a row."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "What the GI calls Agra stone inlay, what it is made into, and how fine work is judged",
+    "now": "Stones set flush in marble: what the GI calls Agra stone inlay, what it is made into, and how fine work is judged",
+    "reason": "The heading says the finding."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "now": "Its craftsmen also make tiny replicas of the Taj Mahal, but their real skill, the application says, shows in carving intricate floral and geometrical",
+    "reason": "The same facts (37398927) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "Lapis lazuli owes its colour to sulphur, held in the stone as the S",
+    "now": "The blue of lapis lazuli is sulphur: three sulphur atoms sharing one extra electron, held in the stone as the S",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "radical anion; blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "now": "radical anion. Blue turquoise has copper in its crystal, each copper atom in an octahedron; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Makrana’s and Sirohi’s are the only calcitic marbles in India; every other marble in the country is",
+    "now": "Only two marbles in India are calcitic, that is, made of calcite: Makrana’s and Sirohi’s; every other marble in the country, made of dolomite, is",
+    "reason": "The same facts (2a54db1a) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Makrana lies at the eastern margin of the Thar Desert and has an ancient history of marble",
+    "now": "At the eastern edge of the Thar Desert, Makrana has an ancient history of marble",
+    "reason": "The same facts (8b333576) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "making",
+    "was": "Agra’s artisans use country-made machines for cutting, grinding, buffing and polishing stone, yet curvilinear designs still need skilful handling of chisel and",
+    "now": "Machines made in the country now cut, grind, buff and polish the stone for Agra’s artisans, yet a curved line still needs a skilled hand on chisel and",
+    "reason": "The same facts (89af04fa) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "Gems & Gemology says that in advanced inlays a bow saw coated with abrasives was used to fashion the slivers of gem",
+    "now": "In advanced inlays, Gems & Gemology says, a bow saw coated with abrasives cut the slivers of gem",
+    "reason": "The same facts (d04e2883) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
+    "now": "The Taj Mahal is yellowing. Gems & Gemology names air pollution and the wear of eight million visitors a year as the causes; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
+    "reason": "The same facts (a929dc30) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "The GI application says the artisans perfected its sequence of processes in the 17th century, and that it has remained largely unchanged for over 400",
+    "now": "The artisans perfected its order of steps in the 17th century, the GI application says, and it has remained largely unchanged for over 400",
+    "reason": "The same facts (bae7a480) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "Business Standard reported in 2025 that cheap, low-quality, machine-made goods have flooded the market, and that pachchikari, exquisite and so dearer, finds very few",
+    "now": "Yet cheap, low-quality, machine-made goods have flooded the market, Business Standard reported in 2025, and pachchikari, exquisite and so dearer, finds very few",
+    "reason": "The same facts (98b44fd4) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "people",
+    "was": "Business Standard reported in September 2025 that there are over a thousand pachhikari artists in the Tajganj area alone, all highly skilled but earning a meagre",
+    "now": "In the Tajganj area alone there are over a thousand pachhikari artists, Business Standard reported in September 2025, all highly skilled but earning a meagre",
+    "reason": "The same facts (8a7f9bbe) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "what-if",
+    "was": "Marble decays faster in a humid climate, while in drier regions it can stay resistant to decay for much",
+    "now": "Damp is marble’s enemy: it decays faster in a humid climate, while in drier regions it can resist decay for much",
+    "reason": "The same facts (998364f7) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "kin",
+    "was": "Crosthwaite judged that the best soapstone carving came from Agra, the soft and tenacious stone lending itself readily to the",
+    "now": "Agra also carved a stone softer than marble: the best soapstone carving came from there, Crosthwaite judged, the soft and tenacious stone lending itself readily to the",
+    "reason": "The same facts (b0334789) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "differ",
+    "was": "The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at",
+    "now": "Is marble hard? The Makrana GI calls its own harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only",
+    "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-travel",
+    "was": "Whole",
+    "now": "Back to the start",
+    "reason": "Every map has the same button with the same words since it goes out to the map of India, where \"Whole\" would mean India. The button does what it did."
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-travel",
+    "reason": "The map goes out to the map of India, and the name Sawai Madhopur stands on the other side of its dot, where the scale bar does not run into it. Every place, road, stop and word is there."
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-reach",
+    "reason": "Drawn anew: stick figure to a real person who leans over the table; every distance, label and the slider kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-postures",
+    "reason": "Drawn anew: stick figures to six drawn people; all six names and texts kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-tables-grew",
+    "reason": "Drawn anew: stick figures to people at each table; all heights and texts kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-short-handle",
+    "reason": "Drawn anew: skeleton to a person seen from behind; all sore places kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-safer-table",
+    "reason": "Drawn anew: stick figure to a real person; all measures kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-vat",
+    "reason": "Drawn anew: stick figure to a dyer with rope and cloth; all depths and the slider kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-hands-off",
+    "reason": "Drawn anew: stick men to washers, a carver, printers and dyers; the yellow now seen from the side"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-men-women",
+    "reason": "Drawn anew: signs to three men and three women at their tables; all numbers kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-round-the-chhipa",
+    "reason": "Drawn anew: signs to people at work; all names kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-learned",
+    "reason": "Drawn anew: seven signs to seven printers; the count and colours kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-wrong-colours",
+    "reason": "Drawn anew: one leaf shape to the page's own flower; same colours, same order"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-three-muds",
+    "reason": "Drawn anew: one leaf shape to the page's own flower; same colours and question marks"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-three-dusts",
+    "reason": "Drawn anew: leaf shape to the page's flower under the same dust"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-second-mud",
+    "reason": "Drawn anew: leaf shape to the page's flower; same five shades"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-two-greens",
+    "reason": "Drawn anew: leaf shape to the page's flower; same colours"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-mud-year",
+    "reason": "Drawn anew: two small leaf prints to two small flowers"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-market-turns",
+    "reason": "Drawn anew: leaf prints to flowers in the same colours"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-one-mistake",
+    "reason": "Drawn anew: leaf shape to the page's flower; same faults and question marks"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-cream-or-white",
+    "reason": "Drawn anew: eight tiles with one leaf to two strips of printed cloth; same eight steps, colours and texts"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-crackle",
+    "reason": "A close photograph of a crack and one large section under a slider were added; the three small sections, their titles, descriptions and texts stand below"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-two-cloths",
+    "reason": "Drawn anew: the pattern is as before; the five numbers can now be pressed"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-two-cloths-drawn",
+    "reason": "Drawn anew: the flower is as before; the seam has a grip and begins further right"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hands-off",
+    "was": "The yellow is seen from above.",
+    "now": "The yellow is seen from the side.",
+    "reason": "The drawing now shows it from the side"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "A dashed leaf is a mud past",
+    "now": "A dashed flower is a mud past",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "The three sections are drawn, enlarged and not to scale.",
+    "now": "The sections are drawn, enlarged and not to scale, and the large one stands under the line in the photograph.",
+    "reason": "A large section under a slider stands above the three"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "redrawn": "fig-no-fine-line",
+    "reason": "Two round details, a fine line and a blunt edge, were added above; the photograph and every text stand as before"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "moved": "#pic-olive-suns",
+    "reason": "The green cloth now follows the drawing it is an example of, in the same figure"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-measured",
+    "was": "What was found in the used water",
+    "now": "The dye bath leaves the water hungriest for oxygen",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-after-the-wash",
+    "was": "After the wash",
+    "now": "Four answers to where the used water goes",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-after-the-wash",
+    "was": "Where the used water goes depends on who is asked, and when.",
+    "now": "It depends on who is asked, and when.",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-wells",
+    "was": "How far down the water is",
+    "now": "Water at 20 feet once, and none at 500",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-wheat",
+    "was": "Wheat, watered with dye-house waste",
+    "now": "In two dye-house waters, more than half the wheat did not sprout",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-gi-unused",
+    "was": "How the name was registered",
+    "now": "The name was registered in 2011, and runs to 2029",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-clay-from",
+    "was": "Where the mud comes from",
+    "now": "Black clay soil at Bagru, pond and river clay at Kaladera",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-fourteen",
+    "was": "What fourteen printing units had for those who work there",
+    "now": "In fourteen printing units, a toilet and a room to rest were seldom provided",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-short-handle",
+    "was": "Of 80 hand block printers asked in one study, 66.3 per cent had trouble in the wrists or hands, 61.3 in the shoulders, 53.8 in the elbows and 48.8 in the lower",
+    "now": "Two in three of the hand block printers asked in one study had trouble in the wrists or hands: 66.3 per cent of 80. In the shoulders it was 61.3, in the elbows 53.8, and 48.8 in the lower",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-metre",
+    "was": "It has been reported that a metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, and that a screen print costs only",
+    "now": "A metre printed by hand costs as much as 90 rupees with natural dyes and 18 to 50 with synthetic pigments, it has been reported. A screen print costs only",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is",
+    "now": "In drying films generally, a layer that is thin enough does not crack at all. Above that thickness the cracks stand about as far apart as the layer is",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-harvest-dig",
+    "reason": "The four line drawings of the dig are painted scenes of soil, clump, root and tools; every step, sentence and number stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-barak-clump",
+    "reason": "The clump in section is painted: soil, rings, buds and roots in their own colours, on the same outline and the same markers."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-stuck",
+    "reason": "Arm and body are painted as wood on the same traced outline, and the chisel is the carvers’ own, cut out of the photograph of their kit."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-mend",
+    "reason": "The bitten root, the dust, the glue and the filled pit are painted as material instead of outlines."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-treat",
+    "reason": "Water, fire and borer are painted as material on the same places; all labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-finish",
+    "reason": "The four strips of surface are painted: torn, sanded, sealed, varnished, on the same outline."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-map",
+    "was": "A map about 146 km across",
+    "now": "A map about 163 km across",
+    "reason": "the map’s own scale bar makes it 163 km"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-differ",
+    "was": "37 questions on which",
+    "now": "39 questions on which",
+    "reason": "two more disagreements stand on the board"
+  },
+  {
+    "page": "bidriware",
+    "figure": "black",
+    "was": "The black bath starts by dissolving metal: its ammonium chloride helps the zinc",
+    "now": "Blackening starts with a loss: the ammonium chloride in the bath helps the zinc",
+    "reason": "said more plainly"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-map",
+    "was": "Bidar and Hyderabad, and the line between",
+    "now": "1956: a border moves, and many makers move too",
+    "reason": "the heading says the finding"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-instruments",
+    "was": "Who has looked, and with what",
+    "now": "Four ways of looking, and none settles the black alone",
+    "reason": "the heading says the finding"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-walls",
+    "was": "The fort’s walls, read",
+    "now": "A wall of the same red rock it stands on",
+    "reason": "the heading says the finding"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-exposure",
+    "was": "What the bench gives off",
+    "now": "What the bench may give off",
+    "reason": "the source says only that workers may be exposed"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "The buffing that follows the bath shakes the soft gold out.",
+    "now": "Buffing and polishing shake the soft gold out, so it waits until the last colouring is done.",
+    "reason": "source 25 puts the gold in after the final colouring, because buffing and polishing loosen it; the page said the opposite order in one place"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-surface",
+    "reason": "the three small drawings became one large surface that the reader dips; words, facts and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-flask",
+    "reason": "the eight small drawings stay as buttons under one large cut-open mould"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-vanish",
+    "reason": "the same tile, with the groove from the side joined to its slider"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-what-if",
+    "reason": "it begins with the answers covered, and the workshop’s own tile stands beside the dipped one"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-dendrite",
+    "reason": "the branches are drawn like those of the bath figure; the scale and its numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath",
+    "was": "1. Lift one strip out clean",
+    "now": "1. Which will turn black? Press a strip",
+    "reason": "the strips hang above the bath now, so nothing is lifted out; the question is the one the reader answers"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-what-if",
+    "was": "A narrow metal tile with one silver flower hangs on a thread above a vessel of brown bath. The chosen change is made to the tile, and the tile is dipped.",
+    "now": "A narrow metal tile with one silver flower hangs on a thread in a tall vessel. The chosen change is made to the tile, and the brown bath rises over it and sinks again.",
+    "reason": "the drawing changed: the tile is larger, and the bath rises over it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-gold-last",
+    "reason": "the eight small tiles became two large flowers that go through the same steps together; the small ones stay as the still picture"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "6. Tilted, and poured",
+    "now": "7. Tilted, and poured",
+    "reason": "in the census the worker already stands on the box while the metal is poured, so holding down comes first"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-flask",
+    "was": "7. Held down",
+    "now": "6. Held down",
+    "reason": "in the census the worker already stands on the box while the metal is poured, so holding down comes first"
+  },
+  {
+    "page": "bidriware",
+    "moved": "Tilted, and pouredThe frame leans",
+    "reason": "the pouring stands after the holding down, as the census tells it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-map",
+    "reason": "the same map can be drawn back to the map of India; lines, names and numbers are the same"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bath",
+    "was": "Four strips, each half in the bath. Look for the one with a line across it.",
+    "now": "Four strips, one bath. Look for the one that ends with a line across it.",
+    "reason": "the strips hang above the bath until the reader dips them"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-societies",
+    "was": "Two societies, seven years",
+    "now": "Two societies rose together, then fell together",
+    "reason": "the heading says the finding; the seven years stand in the table and the axis"
+  },
+  {
+    "page": "bidriware",
+    "covered": "fig-what-if",
+    "by": "Show all the answers",
+    "reason": "the figure begins as a guess, as the outside reader asked and main ordered; the button opens every answer"
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-which-mountain",
+    "reason": "The land is drawn again from the district shapes, so that West Bengal reaches the frame, and one label stands by its line."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-quarry-year",
+    "reason": "Three lines end at the things they name."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-seven-hundred-grams",
+    "reason": "A carver at his stone takes the place of a headless bundle."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-two-clouds",
+    "reason": "The two benches are drawn with a whole carver, by hand and by machine."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-where-it-hurts",
+    "reason": "The seven hurts stand on a whole drawn body, each part lit on its own."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-pathuria-sahi",
+    "reason": "The lane itself is drawn, forty-five houses with the four surnames over the doors; the map stands beside it as an inset."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-forty-five-families",
+    "reason": "The same lane at evening, a lit house for each family still carving, in place of two rows of small icons."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-wheel",
+    "reason": "The photograph of the wheel stands first; the tracing and the plan stay below it."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#fig-seven-states",
+    "reason": "The wheel in seven states opens the page and is carved step by step in chapter 1; the making chapter points to it."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-scale-stair",
+    "was": "In the Centre’s field meeting Odisha stone carvers said their work runs from 1 inch to an 8-foot granite sculpture, and to border work of 13, 10 and 8",
+    "now": "How far does the work run? Odisha stone carvers said in the Centre’s field meeting: from 1 inch to an 8-foot granite sculpture, and to border work of 13, 10 and 8",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-scale-stair",
+    "was": "An Odisha stone carver at the Centre’s workshop said people carve Durga on lentils, on masoor dal, and even on",
+    "now": "People carve Durga on lentils, a carver said, on masoor dal, and even on",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "An Odisha stone carver at the Centre’s workshop said muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, and soft stone from",
+    "now": "Muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, a carver said, and soft stone from",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-lost-stones",
+    "was": "An Odisha stone carver at the Centre’s workshop said their family worked kochila stone, then kenduadi stone, then green stone and then red stone, each in turn",
+    "now": "First kochila stone, then kenduadi stone, then green stone, then red stone: a carver’s family worked each in turn, and each in turn",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-water-vein",
+    "was": "An Odisha stone carver at the Centre’s workshop said a stone can split along a water vein under the pressure of work: where the vein is thick it holds, where thin it",
+    "now": "Under the pressure of work a stone can split along a water vein, a carver said: where the vein is thick it holds, where thin it",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-grain",
+    "was": "An Odisha stone carver at the Centre’s workshop said carvers test every stone with chisel blows to find its grain, because on some stone a blow shears off another",
+    "now": "Carvers test every stone with chisel blows to find its grain, a carver said, because on some stone a blow shears off another",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-four-tests",
+    "was": "An Odisha stone carver at the Centre’s workshop said a block is inspected and gauged from all 4 sides to find where its grain aligns before it is worked, since one mistake destroys the piece and wastes days of",
+    "now": "Before it is worked, a block is inspected and gauged from all 4 sides to find where its grain aligns, a carver said, since one mistake destroys the piece and wastes days of",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-flaw-price",
+    "was": "An Odisha stone carver at the Centre’s workshop said that when stone is soft, damp or defective, what should be completed in 1 day takes 4",
+    "now": "When stone is soft, damp or defective, a carver said, what should be completed in 1 day takes 4",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-which-mountain",
+    "was": "An Odisha stone carver at the Centre’s workshop said stone differs with the mountain it comes out of, and that since stone from one mountain once turned out bad, carvers ask those who bring stone which mountain it came",
+    "now": "Stone differs with the mountain it comes out of. Stone from one mountain once turned out bad, a carver said, and since then carvers ask those who bring stone which mountain it came",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "quarry",
+    "was": "An Odisha stone carver at the Centre's workshop said the soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, and is extracted at Dhaukota from mountain",
+    "now": "The soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, a carver said, and is extracted at Dhaukota from mountain",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said that for at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, so carvers keep stone in stock at",
+    "now": "For at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, a carver said, so carvers keep stone in stock at",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said in the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, and stone emerges from deep inside once the topsoil is dug",
+    "now": "In the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, a carver said, and stone emerges from deep inside once the topsoil is dug",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said peak demand comes in the winter months, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer",
+    "now": "Demand peaks in the winter months, a carver said, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-road",
+    "was": "An Odisha stone carver at the Centre's workshop said stone that costs 1 rupee near the quarry costs at least 8 to 10 rupees per kg by the time it reaches the carver, after 3 or 4 checkpoints, loading, unloading, the truck and a",
+    "now": "Stone that costs 1 rupee near the quarry costs at least 8 to 10 rupees per kg by the time it reaches the carver, a carver said, after 3 or 4 checkpoints, loading, unloading, the truck and a",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-moving-block",
+    "was": "An Odisha stone carver at the Centre's workshop said 5 to 7 carvers lift a 4- or 5-foot stone by propping it with a sabal, a lever, and placing pethia stones beneath, since a crane costs a",
+    "now": "It takes 5 to 7 carvers to lift a 4- or 5-foot stone, a carver said, propping it with a sabal, a lever, and placing pethia stones beneath, since a crane costs a",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-moving-block",
+    "was": "An Odisha stone carver at the Centre's workshop said big stones are rolled on kila, wooden logs, and that 7 to 8, 5 or 4 people together flip a stone over to work",
+    "now": "Big stones are rolled on kila, wooden logs, a carver said, and 7 to 8, 5 or 4 people together flip a stone over to work",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-rules",
+    "was": "An Odisha stone carver at the Centre's workshop said the government stopped stone mining by not opening the quarries for auction, so those who supply the stone smuggle out a little now and",
+    "now": "The government stopped stone mining by not opening the quarries for auction, a carver said, so those who supply the stone smuggle out a little now and",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-rules",
+    "was": "An Odisha stone carver at the Centre's workshop said the mines of Kendujhri stone in Odisha's Kendujhri District closed down, as did those of kochila, a soft stone, and of green stone, traders saying the forest would be",
+    "now": "The mines of Kendujhri stone in Odisha’s Kendujhri District closed down, a carver said, as did those of kochila, a soft stone, and of green stone, traders saying the forest would be",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-carver-stock",
+    "was": "An Odisha stone carver at the Centre's workshop said small artisans can stock at most 5 or 10 quintals of stone, pieces within 1 foot, so a 4-foot sculpture cannot be made in the",
+    "now": "Small artisans can stock at most 5 or 10 quintals of stone, pieces within 1 foot, a carver said, so a 4-foot sculpture cannot be made in the",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-carver-stock",
+    "was": "An Odisha stone carver at the Centre's workshop said stone comes by truck to Bhubaneswar or Puri, where carvers buy from an agent, because a truckload bought directly needs at least 5 to 7 lakh",
+    "now": "Stone comes by truck to Bhubaneswar or Puri, where carvers buy from an agent, a carver said, because a truckload bought directly needs at least 5 to 7 lakh",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-truing-base",
+    "was": "An Odisha stone carver at the Centre’s workshop said a 5-foot stone is sized with no machines, only a pointed chisel and hammer, first truing the base that sits on the ground against an L-shaped motam or a large",
+    "now": "A 5-foot stone is sized with no machines, only a pointed chisel and hammer, a carver said. First comes the base that sits on the ground, trued against an L-shaped motam or a large",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-centre-line",
+    "was": "An Odisha stone carver at the Centre’s workshop said that if the stone is 4 feet in length, a 2-foot wide stone is needed for",
+    "now": "If the stone is 4 feet in length, a carver said, a 2-foot wide stone is needed for",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-proportion",
+    "was": "A carver at the Centre’s workshop said a murti has specific proportions and measurements, learned from the father and kept in mind while carving, though they cannot be explained to anyone in",
+    "now": "A murti has specific proportions and measurements, learned from the father and kept in mind while carving, a carver said, though they cannot be explained to anyone in",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pencil-line",
+    "was": "An Odisha stone carver at the Centre’s workshop said the pencil sketch on the stone is scored over with a tool, because the pencil rubs off as the work goes",
+    "now": "The pencil sketch on the stone is scored over with a tool, a carver said, because the pencil rubs off as the work goes",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pointing",
+    "was": "An Odisha stone carver at the Centre’s workshop said a large commission is first modelled in clay, then cast in fibre once the clay model is approved, and only then carved in stone, enlarged accurately with a three-dimensional pointing",
+    "now": "A large commission is first modelled in clay, then cast in fibre once the clay model is approved, a carver said. Only then is it carved in stone, enlarged accurately with a three-dimensional pointing",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "making",
+    "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, and then the piece is rubbed down, which means cleaning it",
+    "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, a carver said, and then the piece is rubbed down, which means cleaning it",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "making",
+    "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece the carvers can reproduce",
+    "now": "By keeping one finished piece, a carver said, the carvers can reproduce",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "An Odisha stone carver at the Centre’s workshop said the crevices take 4 days where the rest of the piece takes one, because the tools cannot get into",
+    "now": "The crevices take 4 days where the rest of the piece takes one, a carver said, because the tools cannot get into",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-machine-hand",
+    "was": "Odisha stone carvers at the Centre’s workshop said a machine can clean out a murti’s nooks and corners but cannot carve the Konark designs, which only the hand can do; one called machine work all Western-art",
+    "now": "A machine can clean out a murti’s nooks and corners but cannot carve the Konark designs, which only the hand can do, carvers said; one called machine work all Western-art",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-finish",
+    "was": "An Odisha stone carver at the Centre’s workshop said sandpaper runs from 36 paper to 3000 paper, but 3000 is not used on soft",
+    "now": "Sandpaper runs from 36 paper to 3000 paper, a carver said, but 3000 is not used on soft",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-repairs",
+    "was": "An Odisha stone carver at the Centre’s workshop said a part that breaks off is joined back, and where it has turned completely to dust, its own stone dust is mixed into an adhesive such as Araldite and applied over it before the carving goes",
+    "now": "A part that breaks off is joined back, a carver said. Where it has turned completely to dust, its own stone dust is mixed into an adhesive such as Araldite and applied over it before the carving goes",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-blow-too-many",
+    "was": "An Odisha stone carver at the Centre’s workshop said the most critical stage is carving the designs at the end, done very lightly and with patience, because if the tool goes slightly askew the piece",
+    "now": "The most critical stage is carving the designs at the end, a carver said, done very lightly and with patience, because if the tool goes slightly askew the piece",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "An Odisha stone carver at the Centre’s workshop said the die grinder, the cutter and a ghasa machine came from outside in the last 10 years or so, while most work is still done with the gunati, the diamond, the tanki and the wooden",
+    "now": "The die grinder, the cutter and a ghasa machine came from outside in the last 10 years or so, a carver said, while most work is still done with the gunati, the diamond, the tanki and the wooden",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-tagi-gunati",
+    "was": "An Odisha stone carver at the Centre’s workshop said that if the guna is not struck properly, its sharpness will be",
+    "now": "Strike the guna wrongly, a carver said, and its sharpness will be",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mallet-hammer",
+    "was": "An Odisha stone carver at the Centre’s workshop said a wooden mallet is used on soft stone and a different hammer on hard",
+    "now": "Soft stone takes a wooden mallet, a carver said, and a different hammer goes to hard",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-blacksmith",
+    "was": "Odisha stone carvers at the Centre’s workshop said a specialised chisel reaches the workshop only when a blacksmith makes and supplies it, and that in Puri the blacksmith is one family of five",
+    "now": "A specialised chisel reaches the workshop only when a blacksmith makes and supplies it, carvers said, and in Puri the blacksmith is one family of five",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-ghasa",
+    "was": "An Odisha stone carver at the Centre’s workshop said that when a chisel’s sharpness is lost, it goes back to the sharpening stone, the",
+    "now": "When a chisel’s sharpness is lost, a carver said, it goes back to the sharpening stone, the",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-diamond-brass",
+    "was": "An Odisha stone carver at the Centre’s workshop said diamond tools, small diamond particles joined by brass brazing, are not available locally but are available in",
+    "now": "Diamond tools, small diamond particles joined by brass brazing, are not available locally, a carver said, but are available in",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-lime-tamarind",
+    "was": "An Odisha stone carver at the Centre's workshop said the artisans of temples like Konark and Puri made their adhesive by boiling or processing lime with tamarind",
+    "now": "The artisans of temples like Konark and Puri made their adhesive themselves, a carver said, by boiling or processing lime with tamarind",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-lime-tamarind",
+    "was": "An Odisha stone carver at the Centre's workshop said wood apple glue, tamarind seed glue and glues made with jaggery and other traditional sticky mixtures were used before ready-made company",
+    "now": "Wood apple glue, tamarind seed glue and glues made with jaggery and other traditional sticky mixtures were used, a carver said, before ready-made company",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-block-not-god",
+    "was": "An Odisha stone carver at the Centre’s workshop said trucks of stone are not let through the checkpoint gate, and are released if a bribe is",
+    "now": "Trucks of stone are not let through the checkpoint gate, a carver said, and are released if a bribe is",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "An Odisha stone carver at the Centre’s workshop said a piece costs stone at 60 rupees a kilo, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
+    "now": "A piece costs stone at 60 rupees a kilo, a carver said, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-seven-hundred-grams",
+    "was": "An Odisha stone carver at the Centre’s workshop said the waste stone is thrown away, or spread over pits and potholes on unpaved roads to level",
+    "now": "The waste stone is thrown away, a carver said, or spread over pits and potholes on unpaved roads to level",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "An Odisha stone carver at the Centre’s workshop said young workers on machines breathe in more dust the faster the work comes out, and hand work breathes in",
+    "now": "Young workers on machines breathe in more dust the faster the work comes out, a carver said, and hand work breathes in",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-stone-road",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-stone-map",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-two-belts",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-forest-quarry",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-parikrama-flow",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-konark-sea",
+    "reason": "The map goes out to the map of India and back; its own lines and words stay."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-block-roughing-out",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-block-hammer-and-chisel",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-figures-emerging",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-hand-close",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "#pic-workshop-film-pink-relief-near-finished",
+    "reason": "Each still stands beside the step it shows."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "every still below is from that one film",
+    "now": "every still here is from that one film",
+    "reason": "The stills stand beside the steps, no longer below them."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "traced from a still of the Centre’s 2026 workshop film. The seven hurts",
+    "now": "drawn after stills of the Centre’s 2026 workshop film; the face is nobody’s. The seven hurts",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "each is placed on this one traced body",
+    "now": "each is placed on this one drawn body",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "Traced from a still of the Centre’s 2026 workshop film",
+    "now": "Drawn after stills of the Centre’s 2026 workshop film",
+    "reason": "The carver is drawn anew after several stills."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "sources",
+    "was": "They serve two datasets, each credited here",
+    "now": "They serve the datasets, each credited here",
+    "reason": "The records now serve three datasets, the third the air temperature."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "The Centre’s film follows another piece",
+    "reason": "The line stands with the stills it speaks of."
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "opening",
+    "was": "Lift our dark tint from the picture",
+    "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
+    "reason": "The old label did not say what one would see"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "answer",
+    "was": "We read him by eye.",
+    "now": "First carve him, stage by stage. Then we read him by eye.",
+    "reason": "The carving of the poet now stands before the reading"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-one-slice",
+    "was": "No body is drawn: this is a plain torso with two arms, and its shape is ours.",
+    "now": "The slab is a plain torso with two arms, and its shape is ours.",
+    "reason": "The body now stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-upright-blow",
+    "reason": "The grey triangle is now a real point chisel on a drawn stone, and a photograph of the two hands stands beside it"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-forge",
+    "reason": "The five steps, before only words, are now five pictures of one chisel on its way round"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-what-if",
+    "was": "Change one thing, and see how we drew the same slab.",
+    "now": "Change one thing, and see how we drew the poet and the same slab.",
+    "reason": "The poet now stands beside each slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-what-if",
+    "reason": "The poet of the first figure stands beside each slab in his four other endings"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-one-slip",
+    "reason": "The poet, whole and broken, stands beside the slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-shanakal",
+    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
+    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
+    "reason": "The skin of the stone now stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-wet-cut",
+    "reason": "The brown block and the plain wheel are now drawn stone and the diamond blade of the photograph on this page"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-deeper-pit",
+    "was": "Shapes and benches are ours.",
+    "now": "Shapes, benches, people and cranes are ours.",
+    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-deeper-pit",
+    "reason": "The brown steps are now stone, with people and machines, more of them the deeper the pit"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-coast-map",
+    "reason": "The map has a way to the map of India; nothing in its drawing is changed"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-one-slice",
+    "reason": "The body stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-shanakal",
+    "reason": "The skin of the stone stands over each section"
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-judge-pond",
+    "reason": "The test was a thin line with four dots; now each of the four acts is drawn at its station: a hand rubs the clay, two sacks and the filter cloth, the pot on the wheel, the spade at the pond. Every label and both states stay."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-sack-recipe",
+    "reason": "Thin half circles that could not be compared became heaps of pieces of 100 grams each, so the masses can be counted by eye; a line says that a piece is 100 g. Every label and both recipes stay."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-settling-bucket",
+    "reason": "The huge flat bucket became one small scene: the mortar and the hand at the pestle, the bucket cut open with its two layers, the cloth it is strained through. Every label and both states stay."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-stone-to-electric",
+    "reason": "The bare section of the old wheel now has the stick in a hole of its rim and the hand that turns it, after Dobbs, whom the notes beside it cite; a label names it. Every other label stays."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-build-matka",
+    "reason": "The furnace was a small diagram of outlines; it is now a large section with a real pit, the round clay pot, carved pots, dung cakes and pellets, and at step 7 night, glowing cakes and pots turned black. The seven steps, both fillings, every number and text stay."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-nizamabad-tons",
+    "reason": "The map goes out to the map of India. Every place, river, pond and word is there."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-from-kutch",
+    "reason": "The map goes out to the map of India. Every road, place and word is there."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-roads-to-buyers",
+    "reason": "The map goes out to the map of India. Every road, place and word is there."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-new-paint",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop, asked what new things the potters had tried, said they had changed the design, while the rest of their material is all the",
+    "now": "Asked what new things the potters had tried, a Nizamabad black potter at the Centre’s 2026 workshop said they had changed the design, while the rest of their material is all the",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-seventy-seven-soils",
+    "was": "A 2020 study of 77 field soils sampled across Azamgarh district at 0 to 20 cm in February 2016 found clay in 28, sandy clay loam in 16, sandy loam in 14, clay loam in 8, sandy clay in 5, loam in 2, silt clay loam in 2, silt clay in 1 and silt loam in",
+    "now": "Clay was the commonest soil in 77 fields sampled across Azamgarh district at 0 to 20 cm in February 2016: a 2020 study found it in 28. Sandy clay loam followed with 16, sandy loam with 14, clay loam with 8, sandy clay with 5, loam with 2, silt clay loam with 2, silt clay with 1 and silt loam with",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-judge-pond",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a pond’s clay is tested by bringing home one or two sacks, filtering it and making a pot on the wheel, and clay is taken from that pond only if the pot",
+    "now": "To test a pond’s clay, the potters bring home one or two sacks, filter it and make a pot on the wheel, a Nizamabad black potter at the Centre’s 2026 workshop said. Clay is taken from that pond only if the pot",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-pond-lives",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said buffaloes and cows once bathed in the ponds and their feet worked the clay into better clay, and that now that cattle are kept at home the ponds’ clay no longer has that",
+    "now": "Buffaloes and cows once bathed in the ponds, and their feet worked the clay into better clay, a Nizamabad black potter at the Centre’s 2026 workshop said. Now the cattle are kept at home, and the ponds’ clay no longer has that",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-lump-to-pinda",
+    "was": "The Centre’s written process for its 2026 workshop says 8 to 10 bags of dried clay are crushed fine and soaked in a water pit, then passed through a cloth filter into a second pit to strain out pebbles and",
+    "now": "First 8 to 10 bags of dried clay are crushed fine and soaked in a water pit, says the Centre’s written process for its 2026 workshop. Then the clay passes through a cloth filter into a second pit, to strain out pebbles and",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-water-ladder",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a pot that has dried turns completely white, which shows it is dry without any",
+    "now": "A pot that has dried turns completely white, a Nizamabad black potter at the Centre’s 2026 workshop said, which shows it is dry without any",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-sack-recipe",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said to one sack of kavish clay the potters add 3 kg of mango bark crushed into small pieces, 100 grams of bamboo leaves and 100 grams of araus",
+    "now": "To one sack of kavish clay the potters add 3 kg of mango bark crushed into small pieces, a Nizamabad black potter at the Centre’s 2026 workshop said, with 100 grams of bamboo leaves and 100 grams of araus",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-reh-to-soda",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said the potters once added the water of reh, a saline efflorescence brought from barren fields where grain does not grow, to make kavish, and now add soda because reh is no longer to be",
+    "now": "Kavish was once made with the water of reh, a salty bloom brought from barren fields where grain does not grow, a Nizamabad black potter at the Centre’s 2026 workshop said. Now the potters add soda, because reh is no longer to be",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-settling-bucket",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a piece of dried kavish is pounded with a little water in an okhli, dissolved and left for seven or eight hours so that the colour stays on top and the rest settles, then strained through a net or cloth, and the pots are coated by",
+    "now": "A piece of dried kavish is pounded with a little water in an okhli, dissolved and left for seven or eight hours, a Nizamabad black potter at the Centre’s 2026 workshop said, so that the colour stays on top and the rest settles. Then it is strained through a net or cloth, and the pots are coated by",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-cake-to-dip",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said the kavish paste is made into round cakes like chipri or upla, dried in the sun and kept in stock, where it serves the work for one, two or three",
+    "now": "The kavish paste is made into round cakes like chipri or upla and dried in the sun, a Nizamabad black potter at the Centre’s 2026 workshop said. Kept in stock, it serves the work for one, two or three",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-slip-faults",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a vessel that is not completely dry will break and crack in the",
+    "now": "A vessel that is not completely dry, a Nizamabad black potter at the Centre’s 2026 workshop said, will break and crack in the",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-stone-to-electric",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said the potters’ wheel, the chakka, was once a stone",
+    "now": "The potters’ wheel, the chakka, a Nizamabad black potter at the Centre’s 2026 workshop said, was once a stone",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-kharad",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a thrown vessel dries for a day at room temperature, then is set on a clay base and scraped and turned with tools called sutuwa, ghont and",
+    "now": "A thrown vessel dries for a day at room temperature, a Nizamabad black potter at the Centre’s 2026 workshop said. Then it is set on a clay base and scraped and turned with tools called sutuwa, ghont and",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-eye-hand-ear",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said the potters judge the clay a piece needs by taking it in the hand, while in many places potters first weigh the clay and only then make the",
+    "now": "The potters judge the clay a piece needs by taking it in the hand, a Nizamabad black potter at the Centre’s 2026 workshop said, while in many places potters first weigh the clay and only then make the",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "nakkashi",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said nakashi is central and takes time to learn, and the engraving must be exact so that the filling goes in properly and attracts the",
+    "now": "Nakashi is central and takes time to learn, a Nizamabad black potter at the Centre’s 2026 workshop said. The engraving must be exact, so that the filling goes in properly and attracts the",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-thumb-work",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said that preparing the paste of lead, zinc and mercury takes practice, to know the proportion that makes it fill properly, and so does carving the nakashi so that the powder fills in",
+    "now": "Two things take practice, a Nizamabad black potter at the Centre’s 2026 workshop said: preparing the paste of lead, zinc and mercury in the proportion that makes it fill properly, and carving the nakashi so that the powder fills in",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-table-shelf",
+    "was": "A potter at the Centre’s 2026 workshop said the metals go only on decorative pieces for display, while cups, plates, glasses and large cooking pots are black-fired without the metal",
+    "now": "The metals go only on decorative pieces for display, a potter at the Centre’s 2026 workshop said, while cups, plates, glasses and large cooking pots are black-fired without the metal",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-fingerprint",
+    "was": "A potter at the Centre’s 2026 workshop said filling tin, mercury and lead into the engraving injures the thumb, and packing the paste beyond the limit damages the thumb’s",
+    "now": "Filling tin, mercury and lead into the engraving injures the thumb, a potter at the Centre’s 2026 workshop said, and packing the paste beyond the limit damages the thumb’s",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-low-stool",
+    "was": "A potter at the Centre’s 2026 workshop said long hours seated at the work make the lower back ache, so the potters rest after about an hour, and eight or ten hours of production make the wrist, shoulder and back",
+    "now": "Long hours seated at the work make the lower back ache, a potter at the Centre’s 2026 workshop said, so the potters rest after about an hour. Eight or ten hours of production make the wrist, shoulder and back",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-ash-blanket",
+    "was": "A potter at the Centre’s 2026 workshop said the potters wear masks and gloves at the bhatti, because the ash and the ceramic blanket make the skin itch and break out, and the masks keep flying ash from being",
+    "now": "The ash and the ceramic blanket make the skin itch and break out, a potter at the Centre’s 2026 workshop said, so the potters wear masks and gloves at the bhatti, and the masks keep flying ash from being",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-potters-year",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said the ponds fill with water in the rainy season, when clay is hard to get, so the potters collect their clay before the monsoon to last the whole",
+    "now": "In the rainy season the ponds fill with water and clay is hard to get, a Nizamabad black potter at the Centre’s 2026 workshop said, so the potters collect their clay before the monsoon to last the whole",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-price-ruler",
+    "was": "A potter at the Centre’s 2026 workshop said prices follow the finishing: a well-finished piece may be priced at 80 and a slightly inferior one 10 to 20 lower, and most sales fall between 500 and",
+    "now": "Prices follow the finishing, a potter at the Centre’s 2026 workshop said: a well-finished piece may be priced at 80 and a slightly inferior one 10 to 20 lower. Most sales fall between 500 and",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-roads-to-buyers",
+    "was": "A potter at the Centre’s 2026 workshop said sales are mostly offline and wholesale, besides the potters’ own shop, with an occasional online advertisement once in one or two",
+    "now": "Sales are mostly offline and wholesale, besides the potters’ own shop, a potter at the Centre’s 2026 workshop said, with an occasional online advertisement once in one or two",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-seven-hands",
+    "was": "A potter at the Centre’s 2026 workshop said the work behind one potter is divided among six or seven people, who make, finish, dry, coat, scrub and fire the",
+    "now": "The work behind one potter is divided among six or seven people, a potter at the Centre’s 2026 workshop said: they make, finish, dry, coat, scrub and fire the",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-learning",
+    "was": "A potter at the Centre’s 2026 workshop said a learner sits in front of a potter to watch the hand movements, picks up the rest of the work by watching in 10 to 20 days, and with purpose learns the craft in one to two years, shaping, finishing and designing being the main",
+    "now": "A learner sits in front of a potter to watch the hand movements, a potter at the Centre’s 2026 workshop said, and picks up the rest of the work by watching in 10 to 20 days. With purpose the craft is learnt in one to two years, shaping, finishing and designing being the main",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-work-stops",
+    "was": "A potter at the Centre’s 2026 workshop said when work stops, it stops for everyone, and workers help with farming or other work, with no company or government system to keep sales going",
+    "now": "When work stops, it stops for everyone, a potter at the Centre’s 2026 workshop said, and workers help with farming or other work, with no company or government system to keep sales going",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "what-if",
+    "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a pot set out in the sun is held and looked at to check whether it is ready for the next step, and then whether it is ready for the coating and for the",
+    "now": "A pot set out in the sun is held and looked at to check whether it is ready for the next step, a Nizamabad black potter at the Centre’s 2026 workshop said, and then whether it is ready for the coating and for the",
+    "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-one-bath",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-gi-clauses",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-printed-through",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-motif-sizes",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-offset-rows",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-garments-scale",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-six-cuts",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-three-blocks",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-long-cloth",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-invisible-alum",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-chem-one-bath",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-dhawai",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-one-cloth",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-hands",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-kin-buti",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-story",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-five-yellow",
+    "reason": "The five ovals are drawn as five people seen from above; the numbers, the cloth, the path and the controls stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-body",
+    "reason": "The printer is drawn as a person bent over the table, after the printer photographed at Sanganer in 2011; rings and numbers stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-body",
+    "was": "The body is drawn standing at the table, as the study describes the work.",
+    "now": "The body is drawn standing at the table, as the study describes the work; the lean and the two hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.",
+    "reason": "says whose posture the new drawing follows"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hands",
+    "was": "as D’source draws the first wash at Sanganer.",
+    "now": "as D’source draws the first wash at Sanganer. The person it draws is a man; the washing the GI journal describes is generally the women’s.",
+    "reason": "the picture under The women who do the washing shows a man"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-place-map",
+    "reason": "The same map can now be drawn out to Rajasthan and to India; its drawing, words and choice stay."
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "sources",
+    "was": ". Used for the Rajasthan inset of the map of the place.",
+    "now": ". Used for the Rajasthan inset of the map of the place and for Jaipur and the ten districts around it.",
+    "reason": "the boundaries now also draw the eleven districts"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "sources",
+    "was": ". CC BY 4.0. Used for monthly and yearly rain, through the district records.",
+    "now": ". CC BY 4.0. Used for monthly and yearly rain, for the 45 years of rain and for the eleven districts, through the district records.",
+    "reason": "the rain data now also draw two more figures"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-motif-sizes",
+    "was": "A gauge to print: one Sanganer cloth’s buta and sprig in the frames the sources give",
+    "now": "A gauge you can print",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-block-drawer",
+    "was": "Blocks of many shapes, set to one shared inch by the grid each was photographed on",
+    "now": "Blocks of many shapes, on one ruler",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-block-woods",
+    "was": "Five woods for a block, cut across and weighed where Gamble describes them: ardu the lightest, gurjun and shisham the heaviest",
+    "now": "Five woods for a block",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-three-blocks",
+    "was": "Rekh and datai: one buti in two blocks, and the two prints in register",
+    "now": "One small flower needs two blocks",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-tray-strike",
+    "was": "The tray and the strike: a pad to charge the block, a pad to print on",
+    "now": "The tray and the strike",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-long-cloth",
+    "was": "One length of cloth through thirteen stages, from scoured white to green and blue",
+    "now": "One cloth, thirteen stages",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-three-accounts",
+    "was": "Three accounts of the work, a century apart: what lasted and what changed",
+    "now": "Three accounts, a century apart",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-dabu-recipes",
+    "was": "Dabu by two recipes: clay or silt, lime and gum, with wheat or with molasses",
+    "now": "Dabu by two recipes",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-five-yellow",
+    "was": "Five people for yellow: four hold the corners, the fifth rubs the dye on",
+    "now": "Five people for one yellow",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "making",
+    "was": "One length of cloth through thirteen stages: yellow, then tinged, white, blue and green",
+    "now": "One cloth goes through thirteen stages",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-fortnight-pot",
+    "was": "The fortnight pot: syahi ferments for about two weeks, and kasim, studied in 2025, was strongly acid by day 14",
+    "now": "The pot that waits a fortnight",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-invisible-alum",
+    "was": "Alum prints clear, so a pinch of red earth shows the printer where it went",
+    "now": "Alum prints clear",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-chem-one-bath",
+    "was": "One bath, two colours: strike the two blocks yourself, and the red and the black come only where each block went",
+    "now": "One bath, two colours",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-madder-molecules",
+    "was": "Madder’s two colourants in three dimensions: purpurin carries one hydroxyl more than alizarin",
+    "now": "Madder’s two colourants in three dimensions",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-red-lake",
+    "was": "Five published formulas for the red lake, side by side: they disagree on which oxygens hold the aluminium, on the calcium and on the count",
+    "now": "Five formulas for one red",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-dhawai",
+    "was": "A flower boiled with the alizarin keeps the red even: without it, the GI warns of patches and staining",
+    "now": "A flower that keeps the red even",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-sun-bleach",
+    "was": "The bleach that chooses: on the wet ground the sun breaks the loose alizarin, while the lake on the print holds",
+    "now": "The sun takes the stain, not the print",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-pleated-tank",
+    "was": "Pleated into the tank: every fold is opened under the liquor, or the air keeps the blue out",
+    "now": "Air in a fold keeps the blue out",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-dabu-cracks",
+    "was": "Dabu cracks as it dries, and the indigo enters only by the cracks: thin crusts stay whole, thick ones crack fewer and wider",
+    "now": "The blue enters by the cracks",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-yellow-fix",
+    "was": "The yellow runs unless alum holds it: a few minutes in the alum, then days in the dark",
+    "now": "The yellow runs unless alum holds it",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-iron-tannin",
+    "was": "Black at once: harda’s tannin holds the iron, and the air darkens it",
+    "now": "Black at once",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "chemistry",
+    "was": "Two mordants, one red bath, and a sun that clears the ground but spares the print",
+    "now": "One bath gives two colours",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-place-map",
+    "was": "One river under five names, from the hills north of Jaipur past Sanganer to the Dhund, and where the clusters' wastewater ends",
+    "now": "One river under five names",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-ground-section",
+    "was": "Under Sanganer, up to 100 m of sand and gravel lie on fractured quartzite, and pooled wastewater sinks through the sandy soil",
+    "now": "Sand and gravel under the town",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-water-draw",
+    "was": "Sanganer block's groundwater development stands at 272.49 per cent; the city's lake has dried, and its water is piped from 120 km away",
+    "now": "More water drawn than the ground gets",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-printers-year",
+    "was": "The printer's year: 91 per cent of the rain falls from June to September, and May and June pass 33 °C",
+    "now": "Four months bring nearly all the rain",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-sun-river-bed",
+    "was": "Over the river bed the sun brings 7.20 kWh a square metre a day in May and 3.83 in December, against 5.44 over the year",
+    "now": "Nearly twice as much sun in May",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-bleach-greens",
+    "was": "Europe cleared its printed cloth on grass by night, out of strong sunshine; Sanganer lays it on the river bed by day",
+    "now": "Europe bleached by night, Sanganer by day",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-why-here",
+    "was": "Why here, in the sources' own words: six claims, two with a measurement beside them, one with a dataset, three with none",
+    "now": "Why here? Six claims",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "why-sanganer",
+    "was": "Water, sun and ground: why the sources say Sanganer, and what they measure there now",
+    "now": "Water, sun and ground",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-dams-to-channel",
+    "was": "A perennial river with a dozen dams, then a nala, then a concrete channel fed by five treatment plants",
+    "now": "From river to nala to concrete",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-nallah-bridges",
+    "was": "Along the nallah, dissolved solids, conductivity, copper and chromium peak at the Sanganer Road bridge, where the units' wastewater comes in",
+    "now": "The nallah is worst at one bridge",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-eleven-wells",
+    "was": "Under the nallah no well has iron within the desirable limit, only three have nitrate within it, and two have too much fluoride",
+    "now": "No well here has its iron right",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-market-dyes",
+    "was": "Eleven of twelve dyes bought in the Sanganer market were mutagenic in 2007; Black and Parrot green reached ratios of 94.5 and 120.6, where 2.0 is the threshold",
+    "now": "Eleven of twelve bazaar dyes were mutagenic",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-who-pays",
+    "was": "Who pays for clean water: the High Court orders the plants built from RIICO’s fines and RIICO’s and the State’s resources, the Tribunal makes the State pay Rs 100 crore, and the units’ share falls from 30 coins in 100 in 2008 to 25 in 2015",
+    "now": "Who pays for clean water",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-thirty-years",
+    "was": "Thirty years of orders: a 1991 survey of 240 units without treatment, a deadline to move in 2004, and a Tribunal committee in 2023",
+    "now": "Thirty years of orders",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-plant-scale",
+    "was": "A plant built for 12.3 million litres a day receives 0.15, while the units make about 24",
+    "now": "A treatment plant that stands nearly empty",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "river",
+    "was": "The river that became a nallah, thirty years of orders, and a treatment plant that stands nearly empty",
+    "now": "The river that became a nallah",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-age",
+    "was": "Twelve answers to how old the printing is, reaching back to the 14th century; the dated record begins in 1703",
+    "now": "How old is it? Twelve answers",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-arrivals",
+    "was": "Printers came from Gujarat, Kathiawar, Malwa and Andhra; carvers from Farrukhabad; screen printers from Sind",
+    "now": "The printers came from elsewhere",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-cloths",
+    "was": "Cloths that dated themselves: thirteen Sanganer cloths hung at their years and drawn at one scale, from a head-dress sealed in 1799 to a dupatta sealed in 1906",
+    "now": "Cloths that dated themselves",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-world",
+    "was": "A flower came in by Company trade; the cloth earned a name in Europe, America and Japan",
+    "now": "A flower came in, a name went out",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-watt",
+    "was": "Watt’s two pages of 1903: the metropolis of calico printing, in a town of dilapidated hovels",
+    "now": "Watt’s two pages of 1903",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-1851",
+    "was": "Two Sanganer cottons of about 1850, the kind whose flat decoration British critics praised at the Great Exhibition",
+    "now": "The kind of cotton Britain praised in 1851",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hist-screen",
+    "was": "Screen printing came around 1960, was recognised by the mid 1970s, and by 2016 did almost four-fifths of Jaipur’s printing",
+    "now": "The screen overtook the block",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "history",
+    "was": "Claimed for five centuries, dated by papers from 1703 and by its own cloth from 1799",
+    "now": "Claimed for centuries, dated from 1703",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-mkt-gi-record",
+    "was": "The record: application 147, the society that holds it, and 253 authorised users",
+    "now": "What the registry holds",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-mkt-export",
+    "was": "Sanganer’s ₹100 crore was almost 15% of India’s ₹690 crore hand block print exports in 2012",
+    "now": "A seventh of India’s printed exports",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-mkt-sari",
+    "was": "A sari, from hands to price: ₹9,000 of labour in a ₹20,000 sari",
+    "now": "Where the price of a sari goes",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-mkt-wages",
+    "was": "Of 681 Chhipa men, 353 earned ₹5,000 to 10,000 a month; of 34 women, 9 earned less than ₹5,000",
+    "now": "What a month of printing pays",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-mkt-counts",
+    "was": "Counts of units run from 52 to 1,255, and of people from 1,500 to 2 lakh, because each counter counted something else",
+    "now": "Nobody counts the same thing",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-one-cloth",
+    "was": "One cloth, six changes: skip the sun and the ground stays tinged; each other slip leaves its own mark on the same cloth",
+    "now": "One cloth, six changes",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-hands",
+    "was": "Six stations, from the washers to the yellow: who does each job, as the sources name them",
+    "now": "Who does which job",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-survey",
+    "was": "715 Chhipa printers, one bar per answer: the 34 women were more often settled in Jaipur, less often schooled, older, and less often content with their pay",
+    "now": "What 715 printers answered",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-voices",
+    "was": "In their own words: the cloth in demand, cloth sent from abroad to be printed, the turn to synthetic dyes, and a plant too costly for small units",
+    "now": "In their own words",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "people",
+    "was": "A skill learnt at home, passed from hand to hand down the length of a cloth, in workshops so small that every worker knows the employer",
+    "now": "A skill learnt at home",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-kin-buti",
+    "was": "One buti, four grounds: white at Sanganer, cream at Bagru, white with red and black in turn at Bagh, indigo at Kutch Ajrakh",
+    "now": "One buti, four grounds",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-kin-steps",
+    "was": "Where Bagru and Kutch Ajrakh part from Sanganer, step by step: the harda, the black and the red drawn, the rest in each craft’s own sources’ words",
+    "now": "Where Bagru and Ajrakh part ways",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-kin-days",
+    "was": "Days in the pot and days in the sun: Sanganer’s iron ferments about a fortnight, and its tapai, at eight to ten days, is the longest whitening after the red drawn here",
+    "now": "Days in the pot, days in the sun",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-same-science",
+    "was": "The same science, named in other crafts’ pages: six mechanisms this page draws, as Bagru, Bagh, Machilipatnam, Dabu and Akola’s sources tell them",
+    "now": "The same science in other crafts",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-body",
+    "was": "What block printing asks of any printer’s body: 66.3% of 80 hand block printers studied reported wrist or hand disorders, and a longer, rounded handle brought that to 36.3%",
+    "now": "What block printing asks of the body",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "kin",
+    "was": "Bagru prints Sanganer’s steps on a cream ground; Kutch Ajrakh clears its whites with dung and sun on a river bank",
+    "now": "How Bagru and Ajrakh differ",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-words",
+    "was": "Words of the workshop: 39 terms, each glossed as its source glosses it, the dye plants with their pictures",
+    "now": "Words of the workshop",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-story",
+    "was": "One cloth through its days, from a night in cow dung to a white ground in the sun, in eight drawn panels",
+    "now": "One cloth through its days",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-quiz",
+    "was": "Check yourself: 16 blanks, each a word from a sentence this page cites",
+    "now": "Check yourself",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "reading",
+    "was": "The page again in sixteen sentences, in English, Hindi and Urdu, with the workshop’s words, one cloth’s days in eight drawn panels, and sixteen questions to test it",
+    "now": "The page again in sixteen sentences",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-field-recipe",
+    "was": "A dyestuff kit and its printed card: fourteen plant materials, from two grams of harsingar flowers for half an hour to a night’s soak of sapan wood, and eight of the kit’s tubs numbered to the rows they look like",
+    "now": "A dyestuff kit and its printed card",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "field",
+    "was": "What the field team photographed in Jaipur: a dyestuff kit with its printed recipe of fourteen plants, read and translated",
+    "now": "What the field team photographed",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-differ",
+    "was": "26 questions on which this page’s sources disagree, each with every reading in its source’s words",
+    "now": "Twenty-six questions the sources answer differently",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "differ",
+    "was": "Where the sources differ, every reading stands in its own words, beginning with the white",
+    "now": "Where the sources differ",
+    "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-field-recipe",
+    "was": "so KalaVigyan names none of them and pictures none.",
+    "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
+    "reason": "the field picture that the earlier page showed is back"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-mk-boards",
+    "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-place-where",
+    "reason": "The same map, now with the button that shows Udayagiri on the map of India; one attribute added, no line changed"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-hist-line",
+    "reason": "The same line told with spoons across the whole width: many, one, two, then a field that fills; the hourglass and all its words stand under it, open on a press"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-mk-stages",
+    "reason": "Four stills of the film stand large beside the seven boards just above, and the same four moments, drawn from them, take their places here; every word kept"
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
     "moved": "#fig-scans",
     "reason": "One turns a real piece before reading the five claims about it."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "A hand-shaped plaque with light blue fingers",
+    "reason": "The list of credits follows the page, and the scans stand in chapter 2 now."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "A square deep blue tile painted with white flowers",
+    "reason": "The list of credits follows the page, and the scans stand in chapter 2 now."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "An oval bowl painted with blue flowers and white leaves",
+    "reason": "The list of credits follows the page, and the scans stand in chapter 2 now."
   },
   {
     "page": "blue-pottery-of-jaipur",
@@ -300,5 +2344,10 @@
     "page": "blue-pottery-of-jaipur",
     "moved": "#fig-lead-out",
     "reason": "What harms stands in one place, chapter 11."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-not-thrown",
+    "reason": "Two drawn hands stand where a peg and two hooks stood for them; every body, word and button stands."
   }
 ]
