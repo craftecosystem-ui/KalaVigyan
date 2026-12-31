@@ -297,7 +297,6 @@ BP.figure('fig-working-cloth', function (fig, kit) {
       });
     });
 
-    // On a phone everything one presses follows the cloth, in the cloth's own box, so that the cloth can stay in view.
     var phone = window.matchMedia('(max-width: 767px)'), under = ['.bn-tray', '.bn-air', '.bn-said', '.bn-start', '.bn-under', '.bn-diary'].map(function (part) {
       var box = fig.querySelector(part), home = document.createComment('');
       box.before(home);

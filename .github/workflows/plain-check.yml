@@ -1,0 +1,35 @@
+name: Plain check
+
+on:
+  pull_request:
+    paths:
+      - "frontend/public/monographs/**"
+      - "tools/plain_check/**"
+      - ".github/workflows/plain-check.yml"
+  push:
+    branches: ["release/**", "try-*"]
+    paths:
+      - "frontend/public/monographs/**"
+      - "tools/plain_check/**"
+      - ".github/workflows/plain-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: plain-check-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  sentences:
+    name: Every sentence an older version told is still told
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Read the twelve pages
+        working-directory: tools
+        run: python3 -m plain_check

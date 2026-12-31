@@ -39,7 +39,7 @@ test("the masthead draws the name over the lede, its cite tool and counts, and t
   expect(html.match(/<h1/g)).toHaveLength(1);
   expect(html).toMatch(/<h1[^>]*>Bagh Print<\/h1>/);
   expect(html).toContain("Bagh print is block printed on the Baghini ");
-  expect(html).toContain('<div class="kv-open-act"><a class="btn" href="#kv-cite-this">Cite this monograph</a></div>');
+  expect(html).toContain('<div class="kv-open-act"><a class="btn" href="#kv-cite-this">Cite this monograph</a><button class="btn" type="button" data-kv-print=""><span role="status">Print or save as PDF</span></button></div>');
   expect(html).toContain('<p class="kv-open-prov"><span class="kv-prov-n">Drawn from 2 sources</span>');
   expect(html).toContain('aria-label="Reliability of the 2 sources: 1 graded A, 1 graded B"');
   expect(html).not.toContain("more for the kin crafts");

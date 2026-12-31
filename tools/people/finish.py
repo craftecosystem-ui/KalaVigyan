@@ -1,4 +1,5 @@
 import re
+from dataclasses import dataclass
 
 INK = "#2C1E1D"
 BASE = {
@@ -78,7 +79,17 @@ def finish(markup, palette=None, stroke=None, scale=1, shade=0.17):
     return re.sub(r'class="([^"]*)"', one, markup)
 
 
-def svg(body, w, h, ident="", title="", desc=""):
-    lab = f' role="img" aria-labelledby="{ident}-st {ident}-sd"' if title else ' aria-hidden="true"'
-    t = f'<title id="{ident}-st">{title}</title><desc id="{ident}-sd">{desc}</desc>' if title else ""
+@dataclass(frozen=True)
+class Label:
+    ident: str
+    title: str
+    desc: str = ""
+
+
+def svg(body, w, h, label=None):
+    lab, t = ' aria-hidden="true"', ""
+    if label:
+        ident = label.ident
+        lab = f' role="img" aria-labelledby="{ident}-st {ident}-sd"'
+        t = f'<title id="{ident}-st">{label.title}</title><desc id="{ident}-sd">{label.desc}</desc>'
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {int(w)} {int(h)}"{lab}>{t}{body}</svg>\n'

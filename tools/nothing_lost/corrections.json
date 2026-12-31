@@ -73,7 +73,7 @@
   {
     "page": "agates-of-cambay",
     "redrawn": "fig-hands-pass",
-    "reason": "Seven people at work stand over the seven tools; the tools, the notes and the button are kept."
+    "reason": "Seven people sit large across the page, each with the tool, the label and the notes that stood below, and the stone between them changes from hand to hand; every tool, word and note and the button are kept."
   },
   {
     "page": "agates-of-cambay",
@@ -2411,6 +2411,18 @@
     "reason": "A hand now holds the scraper, thumb over it and fingers under it. Every label, the time line and the slider stay."
   },
   {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-how-many",
+    "reason": "The marks were small bars in fifteen cards; each count is now a row of drawn potters at the wheel, houses or kilns, as many as before and each worth what it was worth. Every number, label, scale line and sentence stays."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "figure": "fig-documents",
+    "was": "The craft’s past as its documents give it, each card under its own title and date, in the order they were written.",
+    "now": "The craft’s past as its documents give it, each document under its own title and date, in the order they were written.",
+    "reason": "The cards became one line; the sentence no longer speaks of cards."
+  },
+  {
     "page": "sanganeri-hand-block-printing",
     "redrawn": "fig-one-bath",
     "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
@@ -3033,7 +3045,7 @@
   {
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
-    "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
+    "reason": "One great spoon lies across the whole width with all seven steps in it, block to lace; a press goes through the steps large, and the seven boards stand under it; the boards, words and links are all kept"
   },
   {
     "page": "udayagiri-wooden-cutlery",
