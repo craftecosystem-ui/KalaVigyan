@@ -12,6 +12,7 @@ SPOKEN_ATTRIBUTE = re.compile(r'(?:alt|aria-label|title|data-[a-z-]*)="([^"]{4,}
 ESCAPED = re.compile(r"\\u([0-9a-fA-F]{4})")
 BLOCK_TAGS = r"(?:p|li|h\d|figcaption|tr|section|dt|dd|blockquote|button|text|figure|summary|article)\b"
 BLOCK = re.compile(rf"</?{BLOCK_TAGS}[^>]*>([^<]*(?:<(?!/?{BLOCK_TAGS})[^>]*>[^<]*)*)")
+CELL = re.compile(rf"</?(?:td|th|div|g|svg|label|{BLOCK_TAGS[3:-3]})\b[^>]*>|<[^>]+>")
 BLOCK_LETTERS_LEAST = 13
 BLOCK_WORDS_LEAST = 3
 SAME_SHARE = 0.75
@@ -27,10 +28,15 @@ class Page:
     drawn: str
     blocks: list[tuple[frozenset[str], str]]
     held: dict[str, list[int]] = field(repr=False)
+    cells: frozenset[str] = field(repr=False)
+    words: frozenset[str] = field(repr=False)
 
     def tells(self, sentence: str) -> bool:
         said = f" {spoken(sentence)} "
         return said in self.read or said in self.drawn
+
+    def holds_the_words(self, label: str) -> bool:
+        return telling(label) <= self.words
 
     def closest(self, sentence: str) -> tuple[float, frozenset[str], str]:
         wanted = telling(sentence)
@@ -60,12 +66,10 @@ def page_of(source: str, scripts: str = "") -> Page:
     for index, (words, _) in enumerate(blocks):
         for word in words:
             held[word].append(index)
-    return Page(
-        f" {spoken(visible)} ",
-        f" {spoken(unescaped(drawn))} ",
-        blocks,
-        dict(held),
-    )
+    read = f" {spoken(visible)} "
+    said = f" {spoken(unescaped(drawn))} "
+    cells = frozenset(spoken(part) for part in CELL.split(SCRIPT_OR_STYLE.sub(" ", source)))
+    return Page(read, said, blocks, dict(held), cells, telling(visible) | telling(unescaped(drawn)))
 
 
 def page_in(folder: Path) -> Page:
