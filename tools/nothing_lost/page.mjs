@@ -142,7 +142,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     return flat(copy.textContent);
   };
   const called = (el) => {
-    const copy = document.createElement("div");
+    const copy = document.createElement(el.parentElement?.closest("blockquote, q") ? "blockquote" : "div");
     if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
