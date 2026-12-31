@@ -24823,6 +24823,23 @@
           "locator": "para 8"
         }
       ]
+    },
+    "50ebcaab-b2c6-5463-89b1-6f405d7687f1": {
+      "text": "The formula of sodium sulfite is Na2SO3, written Na2O3S in PubChem.",
+      "field": "CHEMISTRY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "54f8e6ba-c74a-5543-aec2-8424a32f189f",
+          "quote": "Sodium Sulfite",
+          "locator": "Title"
+        },
+        {
+          "sourceId": "54f8e6ba-c74a-5543-aec2-8424a32f189f",
+          "quote": "Na2O3S",
+          "locator": "Molecular Formula"
+        }
+      ]
     }
   },
   "sources": {
@@ -28366,6 +28383,16 @@
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Block-Printing-Of-Akola"
+    },
+    "54f8e6ba-c74a-5543-aec2-8424a32f189f": {
+      "title": "Sodium sulfite (PubChem CID 24437)",
+      "authors": [],
+      "publisher": "National Library of Medicine",
+      "year": null,
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24437",
+      "kind": "COMPOUND_RECORD",
+      "reliability": "A",
+      "page": "Bagru-Hand-Block-Print"
     }
   }
 }

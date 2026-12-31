@@ -32,7 +32,7 @@ NUMBER_WORDS = frozenset(
 )
 ENDINGS = ("ations", "ation", "ings", "ing", "edly", "ed", "ies", "es", "s", "ly")
 STEM_LEAST = 4
-TAG = re.compile(r"<[^>]+>")
+TAG = re.compile(r"</?[A-Za-z][^<>]*>|<![^<>]*>")
 SENTENCE_END = re.compile(r"(?<=[.!?\u0964])\s+(?=[^a-z])|\n+")
 SENTENCE_WORDS_LEAST = 4
 

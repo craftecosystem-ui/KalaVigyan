@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, type ComponentType } from "react";
+import { useEffect, useRef, useState, type ComponentType } from "react";
 import { AlertCircle, Printer } from "lucide-react";
 
 import { DownloadTrigger } from "@/components/learn/DownloadTrigger";
@@ -30,14 +30,15 @@ export function PageDownloadFailed() {
 }
 
 export function PagePrint() {
+  useEffect(() => {
+    if (document.querySelector(`script[src="${PRINT_SCRIPT}"]`)) return;
+    document.head.append(Object.assign(document.createElement("script"), { src: PRINT_SCRIPT }));
+  }, []);
   return (
-    <>
-      <Button variant="quiet" size="sm" data-kv-print="">
-        <Printer aria-hidden />
-        <span role="status">{PAGE_PRINT_LABEL}</span>
-      </Button>
-      <script src={PRINT_SCRIPT} async />
-    </>
+    <Button variant="quiet" size="sm" data-kv-print="">
+      <Printer aria-hidden />
+      <span role="status">{PAGE_PRINT_LABEL}</span>
+    </Button>
   );
 }
 

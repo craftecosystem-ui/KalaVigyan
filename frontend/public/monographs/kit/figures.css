@@ -1768,6 +1768,19 @@ main#kv-main:has(.fig-stage.bleed) {
   color: var(--ink-3);
 }
 
+#kv-sources-before .src-main {
+  display: block;
+  padding-block: 10px 11px;
+  padding-inline: 34px 6px;
+}
+
+#kv-sources-before .src-main small {
+  display: block;
+  margin-block-start: var(--space-1);
+  color: var(--ink-3);
+  font: 400 var(--text-caption) / 1.4 var(--font-ui);
+}
+
 @media print {
   body.kv-wide {
     zoom: 0.8;

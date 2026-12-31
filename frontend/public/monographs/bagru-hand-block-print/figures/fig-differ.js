@@ -2,7 +2,7 @@ BP.figure('fig-differ', function (fig, kit) {
   'use strict';
   var keys = fig.querySelector('[data-keys]');
   var buttons = Array.prototype.slice.call(keys.querySelectorAll('button'));
-  var cards = Array.prototype.slice.call(fig.querySelectorAll('[data-c]'));
+  var cards = Array.prototype.slice.call(fig.querySelectorAll('[data-c]:not(.kcite)'));
   keys.hidden = false;
   buttons.forEach(function (button) {
     button.addEventListener('click', function () {
