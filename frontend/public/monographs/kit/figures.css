@@ -856,6 +856,17 @@ main#kv-main:has(.fig-stage.bleed) {
     grid-template-rows: subgrid;
   }
 
+  .mk-place:only-child {
+    grid-row: auto;
+    grid-column: 1 / -1;
+    grid-template: none / repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-7);
+  }
+
+  .mk-place:only-child > h4 {
+    grid-column: 1 / -1;
+  }
+
   .kv-wide .kv-fig.kv-made .fig-foot > :is(.src-line, .mk-data) {
     max-width: none;
     columns: 3 18rem;
