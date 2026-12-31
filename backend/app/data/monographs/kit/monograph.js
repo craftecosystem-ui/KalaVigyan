@@ -119,23 +119,28 @@
     function free(text) { text.style.removeProperty('--k'); held.delete(text); }
     function spare(svg) {
       var by = 14, box = svg.getBoundingClientRect(), wide = root.clientWidth, view = svg.viewBox && svg.viewBox.baseVal, at = svg.getScreenCTM(), out = 0, all;
-      if (svg.matches('.geo') || !view || !view.width || !at || getComputedStyle(svg).overflowX === 'visible') return false;
+      if (svg.matches('.geo') || !view || !view.width || !at || getComputedStyle(svg).overflowX === 'visible') return 0;
       arr(svg.querySelectorAll('text')).forEach(function (t) {
         var b = t.getBoundingClientRect();
         if (!b.width || b.right <= box.left || b.left >= box.right) return;
         out = Math.max(out, box.left - b.left, b.right - box.right, b.left < 2 || b.right > wide - 2 ? by + 1 : 0);
       });
-      if (out <= 0.5 || out > by) return false;
-      try { all = svg.getBBox(); } catch (error) { return false; }
-      return view.x - all.x <= by / at.a && all.x + all.width - view.x - view.width <= by / at.a && view.y - all.y <= by / at.d && all.y + all.height - view.y - view.height <= by / at.d;
+      if (out <= 0.5 || out > by) return 0;
+      try { all = svg.getBBox(); } catch (error) { return 0; }
+      return view.x - all.x <= by / at.a && all.x + all.width - view.x - view.width <= by / at.a && view.y - all.y <= by / at.d && all.y + all.height - view.y - view.height <= by / at.d ? Math.ceil(out) + 1 : 0;
+    }
+    function letOut(svg, by) {
+      var said = by ? by + 'px' : '';
+      if (svg.classList.contains('kv-spare') !== Boolean(by)) svg.classList.toggle('kv-spare', Boolean(by));
+      if (svg.style.getPropertyValue('--kv-spare') === said) return;
+      if (by) svg.style.setProperty('--kv-spare', said); else svg.style.removeProperty('--kv-spare');
     }
     function keep(svgs) {
       var z = zoom();
       svgs = svgs.filter(function (svg) { return svg.isConnected; });
       svgs.forEach(function (svg) { arr(svg.querySelectorAll('text')).forEach(function (t) { if (held.has(t)) free(t); }); });
-      svgs.forEach(function (svg) { svg.classList.remove('kv-spare'); });
       for (var pass = 0; pass < 4 && fitted(svgs, z); pass += 1);
-      svgs.filter(function (svg) { return (z > 1.01 || !svg.closest('.bx')) && spare(svg); }).forEach(function (svg) { svg.classList.add('kv-spare'); });
+      svgs.map(function (svg) { return z > 1.01 || !svg.closest('.bx') ? spare(svg) : 0; }).forEach(function (by, at) { letOut(svgs[at], by); });
     }
     function fitted(svgs, z) {
       var todo = [];
