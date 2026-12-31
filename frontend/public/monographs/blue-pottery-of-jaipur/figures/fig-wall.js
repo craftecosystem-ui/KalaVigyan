@@ -16,6 +16,24 @@ BP.figure('fig-wall', function (fig, kit) {
   function tally() { count.textContent = WORDS[tiles.filter(raw).length] + ' been through the kiln.'; }
   function set(tile, on) { tile.classList.toggle('wl-raw', on); name(tile, tiles.indexOf(tile)); tally(); }
   function halt() { timers.forEach(window.clearTimeout); timers = []; }
+  function arrive() {
+    if (kit.reduced() || !('IntersectionObserver' in window)) { fig.setAttribute('data-lit', ''); return; }
+    var last = tiles.filter(raw)[0];
+    tiles.forEach(function (tile) { set(tile, true); });
+    fig.setAttribute('data-lit', '');
+    var watch = new IntersectionObserver(function (seen) {
+      if (!seen.some(function (each) { return each.isIntersecting && each.intersectionRect.height > 110; })) return;
+      watch.disconnect();
+      if (timers.length || kit.reduced() || !tiles.every(raw)) return;
+      tiles.forEach(function (tile) {
+        if (tile === last) return;
+        timers.push(window.setTimeout(function () { set(tile, false); }, 700 + (tile.offsetLeft / wall.offsetWidth) * 2200 + (tile.offsetTop / wall.offsetHeight) * 500));
+      });
+      timers.push(window.setTimeout(function () { timers = []; }, 4400));
+    }, { threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5] });
+    watch.observe(wall);
+    kit.onMotion(function () { if (kit.reduced() && tiles.every(raw)) { halt(); watch.disconnect(); tiles.forEach(function (tile) { set(tile, tile === last); }); } });
+  }
   function mark() { before.setAttribute('aria-pressed', String(tiles.every(raw))); }
   function all(on) { tiles.forEach(function (tile) { set(tile, on); }); mark(); }
   function columns() {
@@ -64,5 +82,6 @@ BP.figure('fig-wall', function (fig, kit) {
   });
   kit.onMotion(function () { if (kit.reduced() && timers.length) { halt(); all(false); } });
   wall.classList.add('wl-near');
+  arrive();
   controls.hidden = false;
 });

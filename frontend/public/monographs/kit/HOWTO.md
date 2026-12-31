@@ -81,6 +81,55 @@ On a map drawn as one north-up SVG, one attribute is enough. Nothing in the draw
 - Not for a map that is not to scale, a plan of a building, or a map of the world.
 - Look at it at each step at 390 and 1440: marks and words keep their size, no word stands on another.
 
+## People at work
+
+Bodies, clothes and hands are drawn in one way on every page. `kit/people.svg` holds nine people and three hands:
+`stand`, `stand-reach`, `stand-bent`, `squat`, `sit-crossed`, `kneel`, `sit-stool`, `woman-stand`, `woman-sit`,
+`hand-fist`, `hand-grip`, `hand-open`. One unit is one centimetre, the ground is at y = 180, everybody looks to
+the right.
+
+```html
+<svg viewBox="0 0 140 185" role="img" aria-label="A worker squats at the tray" style="--pp-shirt:#A5301F;--pp-trousers-2:#4B4A50">
+<use href="/monographs/kit/people.svg#squat" width="140" height="185"/></svg>
+```
+
+- To look left: `<g transform="translate(140 0) scale(-1 1)">` round the `<use>`. The hand nearer to the reader is
+  then the left one, so turn a person only if the craft's grip allows it.
+- Colours are names with a value to fall back on, set on the `<svg>` or higher: `--pp-skin`, `--pp-hair`, `--pp-ink`,
+  `--pp-shirt`, `--pp-trousers` (standing), `--pp-trousers-2` (seated), `--pp-shirt-2` (sari), `--pp-blouse`,
+  `--pp-gold`, `--pp-bangle`, `--pp-wood`. Do not style the shapes by a rule with the figure's id: such rules do not
+  reach into a `<use>` copy, and the person turns black.
+- Give the figure a pale paper ground (`fill:#F3EFE4`) that stays pale in the dark theme. Straight on a dark page the
+  black hair, the outlines and the line of the floor disappear.
+- These people hold nothing. For a hand on a tool, draw the scene: `tools/people/` has the parts in Python (it needs
+  `shapely`). `pose.py` has the postures, `arm2(pen, shoulder, wrist, kind='fist'|'grip_in'|'open')`, `rod`, `hammer`,
+  vest, veil, glasses; `finish.py` writes the colours into each shape, with the page's own names if you give them
+  (`{'kn': '--pr-shirt|#E3E0D6'}`); `look.py` makes a picture. `bidri.py`, `blue.py`, `nizamabad.py`,
+  `agates.py` and `sanganeri.py` are worked examples, their results are in `tools/people/out/`.
+- Near the reader is the right hand of a person who looks right. Draw order: far arm, tool, upper body, head, near leg,
+  near arm. The rod goes in before the hand that closes round it.
+- Clothes, posture, grip and tool follow a photograph, a film still or a cited sentence of the same page, and the
+  caption names it. Where none exists, say so: "drawn; clothing not known". No likeness of a person in a photograph.
+- An old drawing that such a figure replaces keeps every label, number, title and control, and gets its line in
+  `tools/nothing_lost/corrections.json`.
+
+## What the kit does on a phone, by itself
+
+`kit/phone.js` works on the page as it stands, below 768 px; the markup is never changed for it. Wider windows and
+print show everything open, as written.
+
+| What | By itself | To say otherwise |
+|---|---|---|
+| Control and picture on one screen | In a figure with controls the largest drawing or photograph stays at the top while its controls pass, or a low control stays with a tall picture; where text stands between the two, the controls move up under the picture | `data-kv-hold` on the element that is to stay; `data-kv-hold="no"` on the figure for neither |
+| One step per screen, swiped | A list of four or more pictured items in columns under 190 px, without controls in them, gets Back, Next, "Step 3 of 8" and "All 8 steps"; an `ul` or `div` says "Picture 3 of 8" | `data-kv-swipe` on a list of any width; `data-kv-swipe="no"` on it or its figure |
+| Notes and sources closed | `.fig-notes`, each figure's `.src-line`, the groups of the source list and the picture credits | Text a reader must not miss does not belong in `.fig-notes` |
+| One credit line | Two or more pictures of a figure with the same author and licence | Nothing to write |
+
+At every width a quiz (`#fig-quiz .qz-list`, `.mk-quiz ol`) asks one question at a time and has "All 16 questions";
+`data-kv-turns="no"` on the figure leaves it whole. After its look the figure says in `data-kv-held` what was
+done: `held above`, `held below`, `fits`, or why nothing could be held: `too tall`, `in a row`, `cut`.
+Two that are too tall need a lower picture at 390, at most 430 px.
+
 ## Which files
 
 | Touch | Leave |
@@ -185,5 +234,8 @@ is always the second form. HTML entities and links are allowed inside.
   to open: `{ "kind": "open", "id": "...", "chapter": "...", "title": "...", "p": [[...]] }`; `plate` may
   hold a picture's markup.
 - `ask`: `{ "kind": "ask", "id": "ask-next", "craft": "CRAFT", "questions": ["..."] }` links to the answers.
+- `close`: the last picture and a maker's sentence before the appendix, both already on the page:
+  `{ "kind": "close", "id": "fig-close", "chapter": "...", "title": "...", "picture": { "src", "srcset", "width", "height", "alt", "credit" },
+  "quote": { "t": "“The words, exactly.”", "src": "FACT-ID" }, "by": "Who said it, where" }`; `credit` is the picture's name in `img/credits.json`.
 - Ids of `kin`, `ground` and `climate` begin with `fig-`; they are figures and get a number. The data sets
   they use are also named in `chapters/data-credits.html`.

@@ -27,7 +27,7 @@ BP.figure('fig-two-hundred', function (fig, kit) {
   }
 
   keys.forEach(function (key, at) {
-    key.addEventListener('click', function () { show(at); });
+    key.addEventListener('click', function () { besides(false); show(at); });
     key.addEventListener('keydown', function (event) {
       var last = keys.length - 1;
       var next = { ArrowRight: at === last ? 0 : at + 1, ArrowDown: at === last ? 0 : at + 1, ArrowLeft: at === 0 ? last : at - 1, ArrowUp: at === 0 ? last : at - 1, Home: 0, End: last }[event.key];
@@ -35,5 +35,18 @@ BP.figure('fig-two-hundred', function (fig, kit) {
       event.preventDefault();
       focusKey(next);
     });
+  });
+
+  var side = fig.querySelector('[data-side]');
+  side.hidden = false;
+  function besides(on) {
+    fig.classList.toggle('is-side', on);
+    side.setAttribute('aria-pressed', String(on));
+  }
+
+  side.addEventListener('click', function () {
+    var on = !fig.classList.contains('is-side');
+    besides(on);
+    kit.say(on ? 'All eight questions shown side by side.' : 'One question at a time.');
   });
 });
