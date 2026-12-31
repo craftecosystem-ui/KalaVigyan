@@ -16,6 +16,8 @@
 #history .fig-key button { min-height: 44px; padding-block: 6px; }
 #fig-hist-record .hr-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-bottom: var(--space-5); }
 #fig-hist-record .hr-cols > * { min-width: 0; }
+@media (max-width: 719px) { #fig-hist-record .fig-foot { grid-template-columns: minmax(0, 1fr); } }
+#fig-hist-record .fig-foot > * { min-width: 0; }
 #fig-hist-record .fig-body svg { max-width: 470px; }
 #fig-hist-record .hr-axis, #fig-hist-record .hr-tick { stroke: var(--chart-axis-line); stroke-width: 1; }
 #fig-hist-record .hr-brk { fill: none; stroke: var(--chart-axis-line); stroke-width: 1.2; }
