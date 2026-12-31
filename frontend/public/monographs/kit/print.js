@@ -3,6 +3,7 @@
   var root = document.documentElement;
   var PICTURES_MS = 20000;
   var STEP_MS = 60;
+  var STEPS_DEEP = 3;
   var LOOKS = { 'data-theme': 'light', 'data-reduced-motion': 'true' };
   var before = null;
 
@@ -25,7 +26,8 @@
       (!node.lang || node.lang === root.lang);
   }
 
-  function opened() {
+  function opened(depth) {
+    var found = before.steps.length;
     var rows = new Set();
     document.querySelectorAll('main figure *, main .kv-fig *, main [hidden]').forEach(function (node) {
       if (node.children.length && !node.hasAttribute('data-kv-step') && !seen(node) && node.parentElement.getClientRects().length && stepped(node)) rows.add(node.parentElement);
@@ -43,6 +45,7 @@
         [['display', way], ['position', 'static'], ['grid-area', 'auto']].forEach(function (rule) { step.style.setProperty(rule[0], rule[1], 'important'); });
       });
     });
+    if (before.steps.length > found && depth < STEPS_DEEP) opened(depth + 1);
   }
 
   function dressed() {
@@ -51,7 +54,7 @@
     Object.keys(LOOKS).forEach(function (name) { before.looks[name] = root.getAttribute(name); root.setAttribute(name, LOOKS[name]); });
     document.querySelectorAll('main details[name]').forEach(function (fold) { before.named.push([fold, fold.getAttribute('name')]); fold.removeAttribute('name'); });
     document.querySelectorAll('main details:not([open])').forEach(function (fold) { before.folded.push(fold); fold.open = true; });
-    opened();
+    opened(0);
     shaped();
     root.setAttribute('data-kv-printing', '');
   }
@@ -89,7 +92,7 @@
   function ready() {
     var x = window.scrollX, y = window.scrollY;
     dressed();
-    return drawn().then(function () { opened(); shaped(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
+    return drawn().then(function () { opened(0); shaped(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
   }
 
   window.addEventListener('beforeprint', dressed);

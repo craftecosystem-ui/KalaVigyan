@@ -1805,6 +1805,7 @@ main#kv-main:has(.fig-stage.bleed) {
 
   .kv-wide .fig-notes > *,
   .kv-wide .fig-drawing > *,
+  .kv-wide .kv-fig li,
   .kv-wide tr,
   .kv-wide dl > div {
     break-inside: avoid;
