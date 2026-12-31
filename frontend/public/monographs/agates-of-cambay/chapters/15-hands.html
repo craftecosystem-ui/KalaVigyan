@@ -99,6 +99,8 @@
 #fig-hands-pass .tool { width: 100%; max-width: 330px; overflow: visible; }
 #fig-hands-pass .tool.at-s, #fig-hands-pass .line.at-s { display: block; } #fig-hands-pass .tool.at-l, #fig-hands-pass .line.at-l { display: none; }
 #fig-hands-pass .tool .strong { font: 500 calc(var(--text-h3) * var(--k, 1)) var(--font-reading); }
+#fig-hands-pass .tool .lab:not(.strong) { font-size: calc(var(--text-ui) * var(--k, 1)); }
+#fig-hands-pass .crew > .dim { opacity: 1; } #fig-hands-pass .crew > .dim > * { opacity: 0.38; }
 #fig-hands-pass .nt { max-width: 34em; }
 #fig-hands-pass .nt h4, #fig-hands-pass .after h4 { margin: 0 0 4px; font: 600 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
 #fig-hands-pass .nt p, #fig-hands-pass .after p { margin: 0; font: 400 var(--text-body)/1.5 var(--font-reading); color: var(--ink-1); }
@@ -115,8 +117,9 @@
   #fig-hands-pass .scene { aspect-ratio: 238 / 118; border-bottom: 8px solid var(--dye-akik-red-line); } #fig-hands-pass .crew > li:nth-child(n+5) .scene { aspect-ratio: 158.67 / 118; }
   #fig-hands-pass .tx { padding: 0 var(--space-5) var(--space-6); }
   #fig-hands-pass .hop { position: absolute; z-index: 1; right: 0; top: 0; padding: 0; background: none; transform: translate(50%, var(--space-3)); }
-  #fig-hands-pass .hop img { width: clamp(84px, 8.6vw, 150px); } #fig-hands-pass .hop-strung img { width: clamp(110px, 11vw, 190px); } #fig-hands-pass .hop svg { width: clamp(60px, 6vw, 104px); margin: 0; transform: none; }
+  #fig-hands-pass .hop img { width: clamp(84px, 9.6vw, 170px); } #fig-hands-pass .hop-strung img { width: clamp(110px, 12.4vw, 214px); } #fig-hands-pass .hop svg { width: clamp(60px, 6vw, 104px); margin: 0; transform: none; }
   #fig-hands-pass .crew > li:nth-child(2) .hop, #fig-hands-pass .crew > li:nth-child(4) .hop { transform: translate(calc(-1 * var(--space-3)), var(--space-3)); } }
+@media (min-width: 768px) and (max-width: 1023px) { #fig-hands-pass .crew > li:nth-child(n+5) .tool .strong { font-size: calc(var(--text-body) * var(--k, 1)); } #fig-hands-pass .crew > li:nth-child(n+5) .tx { padding-inline: var(--space-3); } }
 @media (min-width: 1200px) { #fig-hands-pass .crew > li { grid-column: span 3; } #fig-hands-pass .scene { aspect-ratio: 166 / 118; } #fig-hands-pass .crew > li:nth-child(n+5) .scene { aspect-ratio: 221.33 / 118; }
   #fig-hands-pass .crew > li:nth-child(2) .hop { transform: translate(50%, var(--space-3)); } }
 @media print { #fig-hands-pass .ctl { display: none; } #fig-hands-pass .crew > li { break-inside: avoid; } }
