@@ -67,8 +67,46 @@ export function compareFigures(before, after) {
 }
 
 export function compareSeen(before, after) {
-  if (before.length !== after.length) return { counts: [before.length, after.length], hidden: compareItems(before.filter((one) => one.shown).map((one) => one.name), after.filter((one) => one.shown).map((one) => one.name)).missing };
+  if (before.length !== after.length) return { counts: [before.length, after.length], hidden: unseen(before, after) };
   return { counts: [before.length, after.length], hidden: before.filter((one, at) => one.shown && !after[at].shown).map((one) => one.name) };
+}
+
+const FEWEST_WORDS = 4;
+
+/** A piece that only gained words or sources is still seen; one that lost a word, a source or itself is not. */
+function unseen(before, after) {
+  const spare = after.filter((one) => one.shown);
+  const taken = (test) => {
+    const at = spare.findIndex(test);
+    return at >= 0 && spare.splice(at, 1).length > 0;
+  };
+  const wordsOf = (one) => (one.full ?? one.name).split(" ").filter(Boolean);
+  const grew = (old, now) => {
+    const [had, has] = [wordsOf(old), wordsOf(now)];
+    let at = 0;
+    for (const word of has) if (word === had[at]) at += 1;
+    return had[0] === has[0] && had.length > FEWEST_WORDS && at === had.length;
+  };
+  return before
+    .filter((one) => one.shown)
+    .filter((one) => !taken((other) => other.name === one.name))
+    .filter((one) => !taken((other) => grew(one, other)))
+    .map((one) => one.name);
+}
+
+/** The drawing that took another's place holds each of its pieces, or the words named for it. */
+export function replacedFaults(replaced, onMain, onPage) {
+  return replaced.flatMap((one, at) => {
+    if (!onMain[at] || !onPage[at]) return [`${one.replaced}: stands ${onMain[at] ? "on main" : "not on main"} and ${onPage[at] ? "on this page" : "not on this page"}`];
+    const now = new Set(onPage[at]);
+    const told = new Map(one.told);
+    const compared = [...new Set(onMain[at])].filter((item) => !/^(drawing|script) /.test(item));
+    return compared.filter((item) => {
+      if (now.has(item)) return false;
+      const [, kind, words] = /^([^|]*\| (?:[^|]*\| )?)(.*)$/s.exec(item);
+      return !told.has(words) || !now.has(`${kind}${told.get(words)}`);
+    }).map((item) => `${one.replaced}: ${item}`);
+  });
 }
 
 export function lacking(before, after) {

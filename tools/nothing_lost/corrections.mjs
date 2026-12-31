@@ -26,6 +26,27 @@ export function saidRight(uses, now, said) {
   return { uses: right, faults };
 }
 
+const REPLACED_FIELDS = ["page", "replaced", "by", "told", "reason"];
+
+export function replacedFor(list, name) {
+  const replaced = list.filter((one) => "replaced" in one);
+  for (const one of replaced) {
+    for (const field of REPLACED_FIELDS) if (field !== "told" && (typeof one[field] !== "string" || !one[field].trim())) throw new Error(`a replaced figure names no ${field}: ${JSON.stringify(one)}`);
+    if (!Array.isArray(one.told) || !one.told.every((pair) => Array.isArray(pair) && pair.length === 2 && pair.every((words) => typeof words === "string" && words.trim()))) throw new Error(`a replaced figure names no told: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== REPLACED_FIELDS.length) throw new Error(`a replaced figure names only ${REPLACED_FIELDS.join(", ")}: ${JSON.stringify(one)}`);
+    if (Math.min(one.replaced.length, one.by.length) < MOVED_WORDS) throw new Error(`a replaced figure is named by its first ${MOVED_WORDS} letters or more: ${JSON.stringify(one)}`);
+  }
+  return replaced.filter((one) => one.page === name);
+}
+
+export function replacedIn(root, replaced, side) {
+  const flat = (text) => text.replace(/\s+/g, " ").trim();
+  return replaced.map((one) => {
+    const found = [...root.querySelectorAll("figure")].filter((el) => flat(el.textContent).startsWith(one[side === "was" ? "replaced" : "by"]));
+    return found.length === 1 ? found[0] : null;
+  });
+}
+
 const FREED_FIELDS = ["page", "freed", "reason"];
 
 export function freedFor(list, name) {
@@ -84,8 +105,9 @@ export function shapeFaults(shapes, onMain, onPage) {
 }
 
 export function correctionsFor(every, name) {
-  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one));
+  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one || "replaced" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
+  for (const one of list) if ("among" in one && !(Number.isInteger(one.among) && one.among > 0)) throw new Error(`a correction says among how many its new words stand: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);
   return list.filter((one) => one.page === name);
 }
@@ -102,8 +124,9 @@ export function correctedIn(scope, list, side) {
     return { nodes, was: times(one.was), now: times(one.now), named: list.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length };
   });
   list.forEach((one, at) => {
-    if (!placed[at].nodes || placed[at][side] !== placed[at].named) return;
-    const node = placed[at].nodes.find((held) => held.data.includes(one[side]));
+    const { nodes, named } = placed[at];
+    if (!nodes || (placed[at][side] !== named && !(side === "now" && placed[at].now === one.among))) return;
+    const node = nodes.find((held) => held.data.includes(one[side]));
     if (node) node.data = node.data.replace(one[side], () => `[corrected: ${one.reason}]`);
   });
   return placed.map(({ was, now, named }) => ({ was, now, named }));
@@ -114,10 +137,10 @@ export function sortedCorrections(list, onMain, onPage) {
   list.forEach((one, at) => {
     const [main, page] = [onMain[at], onPage[at]];
     const named = `${one.figure}: "${one.was}" to "${one.now}"`;
-    if (main.was === main.named && page.now === page.named) made.push(one);
+    if (main.was === main.named && page.now === (one.among ?? page.named)) made.push(one);
     else if (main.was === main.named && page.was === page.named) idle.push(`${named}: not made on this page yet`);
     else if (main.now === main.named && page.now === page.named) idle.push(`${named}: main has it, take it out of the list`);
-    else faults.push(`${named}: the old text stands ${main.was} times in that figure on main and the new text ${page.now} times now, not ${main.named}`);
+    else faults.push(`${named}: the old text stands ${main.was} times in that figure on main and the new text ${page.now} times now, not ${one.among ?? main.named}`);
   });
   return { made, idle, faults };
 }
