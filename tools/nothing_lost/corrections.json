@@ -258,5 +258,38 @@
     "covered": "fig-quiz",
     "by": "All eleven at once",
     "reason": "One question is asked at a time; the button shows all eleven, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-scans",
+    "reason": "One turns a real piece before reading the five claims about it."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-scans",
+    "reason": "The scans stand over the full width, with three claims of the next figure beside them; the three pieces, their buttons and credits are kept."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-pot-range",
+    "reason": "The pictures are about twice as large, and the names without a picture stand in one line at the end."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-field-objects",
+    "reason": "One drawer at a time with one large picture; all 32 objects and all 52 photographs are kept, each shown close and, at a button, whole."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-field-objects",
+    "by": "All twelve drawers",
+    "reason": "One drawer is open at a time; the button shows all twelve, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-field-objects",
+    "was": "on 16 September 2026, and shown whole.",
+    "now": "on 16 September 2026, each shown close, and whole at a button.",
+    "reason": "The pictures are cut close to the piece; a button shows each photograph whole."
   }
 ]
