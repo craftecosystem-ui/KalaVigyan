@@ -284,9 +284,10 @@ BP.figure('fig-mk-try', function (fig, kit) {
       ctx.lineTo(one.b[0] + ux, one.b[1] + uy); ctx.stroke();
     });
   }
+  function thinnest() { return broken.length ? 'the thinnest bridge still standing keeps ' : 'the thinnest bridge keeps '; }
   function report(found, otherwise) {
     if (found.fresh) return kit.say('Too much wood is gone: a bridge has given way, and nothing can put it back.');
-    if (found.done === 9) return kit.say(found.least < 0.9 ? 'All nine are open, and the thinnest bridge keeps ' + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.' : 'All nine are open, and every bridge is as wide as on the traced spoon.');
+    if (found.done === 9) return kit.say(found.least < 0.9 ? 'All nine are open, and ' + thinnest() + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.' : 'All nine are open, and every bridge ' + (broken.length ? 'still standing ' : '') + 'is as wide as on the traced spoon.');
     kit.say(otherwise);
   }
 
@@ -366,12 +367,11 @@ BP.figure('fig-mk-try', function (fig, kit) {
       else quick -= step;
       press.at = [press.at[0] + dx * step, press.at[1] + dy * step];
       rub(press.at[0], press.at[1]);
-      if (!bite) press.hard = 0;
     }
     held = press.at;
-    var pull = Math.hypot(press.to[0] - press.at[0], press.to[1] - press.at[1]);
-    press.hard = pull > 7 && press.wood > 0.4 && !within(press.at) ? (press.hard || 0) + time : 0;
-    if (press.hard > 260 && shove(press.at)) { press = null; judge(); draw(); kit.say(SNAPPED); return; }
+    var px = press.to[0] - press.at[0], py = press.to[1] - press.at[1], pull = Math.hypot(px, py) || 1, edge = [press.at[0] + px / pull * FILE, press.at[1] + py / pull * FILE];
+    press.hard = pull > 7 && press.wood > 0.4 && !within(edge) ? (press.hard || 0) + time : 0;
+    if (press.hard > 260 && shove(edge)) { press = null; judge(); draw(); kit.say(SNAPPED); return; }
     if (now - counted > 140 && press.wood > press.seen + 0.3) { press.seen = press.wood; var found = judge(); if (found.fresh) report(found); }
     draw();
     frame = requestAnimationFrame(run);
@@ -449,7 +449,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     var rubbed = press.wood;
     cancelAnimationFrame(frame); press = null; read();
     var found = judge(); draw();
-    if (rubbed > 0.3) report(found, last && filed[last] ? 'Filed out to its line. ' + (found.least < 0.98 ? 'The thinnest bridge keeps ' + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.' : 'The bridges beside it are as wide as on the traced spoon.') : 'Wood still stands inside the outline. File on, and stop at the line.');
+    if (rubbed > 0.3) report(found, last && filed[last] ? 'Filed out to its line. ' + (found.least < 0.98 ? 'T' + thinnest().slice(1) + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.' : 'The bridges beside it are as wide as on the traced spoon.') : 'Wood still stands inside the outline. File on, and stop at the line.');
   }
   canvas.addEventListener('pointerup', lift);
   canvas.addEventListener('pointercancel', lift);
@@ -477,7 +477,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
       last = one; seats[one].over = (seats[one].over || 0) + 1.1;
       paint(function (ctx) { ctx.lineJoin = 'round'; ctx.lineWidth = seats[one].over; ctx.stroke(paths[one]); });
       var found = judge(); draw();
-      report(found, 'Filed past the line: the thinnest bridge keeps ' + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.');
+      report(found, 'Filed past the line: ' + thinnest() + Math.round(found.least * 100) + ' per cent of the traced spoon’s width.');
     });
   });
   fig.querySelector('[data-push]').addEventListener('click', function () {
