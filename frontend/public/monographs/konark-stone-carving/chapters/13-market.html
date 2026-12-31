@@ -75,6 +75,23 @@
 #market .vb-q { margin: 0; font: 400 clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem)/1.28 var(--font-reading); text-wrap: balance; color: var(--ink-1); }
 #market .vb-o { margin: var(--space-3) 0 0; font-size: var(--text-body); line-height: 1.7; color: var(--ink-2); }
 #market .vb-by { margin: var(--space-2) 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#market .ob { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3) var(--space-6); margin: 0 0 var(--space-6); padding: var(--space-4) 0; border-block: 1px solid var(--rule-strong); }
+#market .ob ol { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; margin: 0; padding: 0; list-style: none; }
+#market .ob a { display: flex; flex-direction: column; align-items: center; gap: 6px; min-height: 44px; padding: 6px 2px; border-bottom: 3px solid transparent; font: 500 var(--text-caption)/1.25 var(--font-ui); color: var(--ink-2); text-align: center; text-decoration: none; }
+#market .ob a:hover { color: var(--ink-1); text-decoration: underline; }
+#market .ob a[aria-current] { border-bottom-color: var(--madder); color: var(--ink-1); font-weight: 600; }
+#market .ob svg { display: block; width: auto; height: 64px; opacity: 0.45; }
+#market .ob a[aria-current] svg { opacity: 1; }
+#market .ob-s { fill: var(--dye-ksc-khadi); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
+#market .ob-m { fill: var(--dye-ksc-khadi); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
+#market .ob-l { fill: none; stroke: var(--ink-1); stroke-width: 9; stroke-linecap: round; }
+#market .ob-d { fill: none; stroke: var(--dye-lamp-black); stroke-width: 8; stroke-dasharray: 22 14; }
+#market .ob-w { fill: var(--ground); stroke: var(--ink-1); stroke-width: 14; }
+#market .ob-t { fill: var(--ground); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
+#market .ob-k { margin: 0; font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#market .ob-n { margin: 2px 0 0; font: 400 var(--text-h2)/1.15 var(--font-display, var(--font-reading)); }
+#market .ob-p { margin: 6px 0 0; max-width: 52ch; font: 400 var(--text-body)/1.5 var(--font-reading); }
+@media (min-width: 1024px) { #market .ob { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; } #market .ob svg { height: 92px; } }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -90,6 +107,7 @@
 <figcaption><p class="cap">Carved pieces laid out on the workshop’s display table; their makers are not named in the film.</p><p class="credit" data-credit="workshop-film-display-of-carved-pieces"></p></figcaption>
 </figure></aside>
 </div>
+<div class="ob"><nav aria-label="One kilo of stone, through six chapters"><ol><li><a href="#block"><svg viewBox="0 40 390 640" aria-hidden="true" focusable="false"><path class="ob-s" d="M52 96H328V672H52Z"/><path class="ob-l" d="M52 200L130 96M328 560L250 672M120 380l60 40 70-30"/></svg>The block</a></li><li><a href="#quarry"><svg viewBox="0 40 390 640" aria-hidden="true" focusable="false"><path class="ob-s" d="M72 180H308V560H72Z"/><path class="ob-l" d="M20 576H340"/><circle class="ob-w" cx="110" cy="624" r="46"/><circle class="ob-w" cx="270" cy="624" r="46"/></svg>The road</a></li><li><a href="#measure"><svg viewBox="0 40 390 640" aria-hidden="true" focusable="false"><path class="ob-s" d="M52 96H328V672H52Z"/><path class="ob-d" d="M124 474 C120 462 108 452 100 446 C92 449 84 444 82 432 L80 300 C79 287 74 279 72 268 C70 242 78 222 90 210 C98 202 106 197 114 194 C112 170 118 150 132 138 C150 125 210 123 228 135 C244 147 251 170 250 194 C262 200 272 214 278 228 C285 244 286 258 284 270 C282 280 279 290 279 300 L276 432 C276 443 268 449 262 446 C254 452 246 462 243 474 Z"/><path class="ob-d" d="M124 474V520H98V565L66 585V648L140 666H242L314 648V585L282 565V520H243V474Z"/></svg>The line</a></li><li><a href="#making"><svg viewBox="0 40 390 640" aria-hidden="true" focusable="false"><path class="ob-m" d="M124 474V520H98V565L66 585V648L140 666H242L314 648V585L282 565V520H243V474Z"/><path class="ob-m" d="M124 474 C120 462 108 452 100 446 C92 449 84 444 82 432 L80 300 C79 287 74 279 72 268 C70 242 78 222 90 210 C98 202 106 197 114 194 C112 170 118 150 132 138 C150 125 210 123 228 135 C244 147 251 170 250 194 C262 200 272 214 278 228 C285 244 286 258 284 270 C282 280 279 290 279 300 L276 432 C276 443 268 449 262 446 C254 452 246 462 243 474 Z"/><path class="ob-l" d="M80 244Q181 232 282 244M140 316q14 10 30 0M194 316q14 10 30 0M162 392q20 10 40 0"/></svg>The murti</a></li><li><a href="#market" aria-current="step"><svg viewBox="0 40 390 640" aria-hidden="true" focusable="false"><path class="ob-m" d="M124 474V520H98V565L66 585V648L140 666H242L314 648V585L282 565V520H243V474Z"/><path class="ob-m" d="M124 474 C120 462 108 452 100 446 C92 449 84 444 82 432 L80 300 C79 287 74 279 72 268 C70 242 78 222 90 210 C98 202 106 197 114 194 C112 170 118 150 132 138 C150 125 210 123 228 135 C244 147 251 170 250 194 C262 200 272 214 278 228 C285 244 286 258 284 270 C282 280 279 290 279 300 L276 432 C276 443 268 449 262 446 C254 452 246 462 243 474 Z"/><path class="ob-l" d="M80 244Q181 232 282 244M140 316q14 10 30 0M194 316q14 10 30 0M162 392q20 10 40 0"/><path class="ob-t" d="M250 60H372V190L311 236L250 190Z"/><path class="ob-l" d="M282 118H340M282 156H340"/></svg>The price</a></li><li><a href="#dust"><svg viewBox="0 40 390 640" aria-hidden="true" focusable="false"><path class="ob-s" d="M20 666L74 560L130 610L118 666ZM126 666L140 540L230 500L250 610L210 666ZM216 666L262 580L330 600L352 666ZM96 552L160 440L236 486L128 536Z"/></svg>The rest</a></li></ol></nav><div><p class="ob-k">One kilo of stone, so far</p><p class="ob-n">8 to 15 days</p><p class="ob-p"><span class="s" data-src="743671ab">That many days of labour go into the price of a piece, a carver said, at 500 to 1,000 rupees a day, with the stone at 60 rupees a kilo and 500 rupees for an intermediary.</span></p></div></div>
 
 <blockquote class="vb"><p class="vb-q"><span class="s" data-src="eac90adf">No, there is no gain in this work; it will not put food before us. Many now do other work, carpentry or aluminium work.</span></p><p class="vb-o" lang="hi"><span class="s" data-src="eac90adf">नहीं, नहीं जी, ये काम करने से कुछ फायदा नहीं है। इसको ये काम करने से तो आपका हमको खाना नहीं गिरेगी।</span></p><p class="vb-by">Hindi · the Centre’s field meeting, 15 November 2026 · all six voices: <a class="kv-figref inline" href="#fig-in-their-words" data-fig-ref></a></p></blockquote>
 <div class="spread"><figure class="kv-fig wide" id="fig-gi-69" data-facts="3a8c554a dbec8b8f d785b094 81a14b29 bbbc074c 1af62301" aria-labelledby="fig-gi-69-t">
@@ -119,7 +137,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-block-not-god-t">The law stops the block, not the god</h3>
-<p class="chart-dek"><span class="s" data-src="cc696686">Trucks of stone are not let through the checkpoint gate, a carver said, and are released if a bribe is taken.</span></p>
+<p class="chart-dek"><span class="s" data-src="cc696686">Trucks of stone are not let through the checkpoint gate, an Odisha stone carver at the Centre’s workshop said, and are released if a bribe is taken.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-key lt-keys" role="toolbar" aria-label="Show one load at the checkpoint" hidden><button type="button" aria-pressed="true" data-v="all" data-say="One load at one checkpoint, twice.">Both</button><button type="button" aria-pressed="false" data-v="raw" data-say="Raw stone in transport: the bar stays down, and the load is seized as stone theft.">Raw block</button><button type="button" aria-pressed="false" data-v="carved" data-say="The same stone carved: the bar is raised, and carved work is not intercepted.">Carved murti</button></div>
 <div class="fig-dn dn-side">
@@ -140,7 +158,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-murti-price-t">A murti’s price is mostly its days: ₹4,000 to ₹15,000 of labour, then ₹500</h3>
-<p class="chart-dek"><span class="s" data-src="743671ab">A piece costs stone at 60 rupees a kilo, a carver said, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500 rupees.</span></p>
+<p class="chart-dek"><span class="s" data-src="743671ab">A piece costs stone at 60 rupees a kilo, an Odisha stone carver at the Centre’s workshop said, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500 rupees.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn dn-side">
 <div class="fig-drawing">
@@ -206,7 +224,7 @@
 <details class="fig-table"><summary>All 4 rooms</summary><div class="fig-scroll" role="region" aria-label="The values, as a table" tabindex="0"><table><caption>The four places, and the pieces for them</caption><thead><tr><th scope="col">Place</th><th scope="col">Piece</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">a temple</th><td>presiding deities, parswadevatas; Radha-Krishna pieces; a piece above 12 inches</td><td>Odisha Tourism; carvers at the workshop</td></tr><tr><th scope="row">a home</th><td>carvings for puja, below 12 inches</td><td>a carver at the workshop</td></tr><tr><th scope="row">a hotel’s entrance</th><td>a Dola Vimana</td><td>a carver at the workshop</td></tr><tr><th scope="row">a procession</th><td>the Dola Vimana, at Dola Purnima</td><td>a carver at the workshop</td></tr></tbody></table></div></details>
 </div>
 </figure></div>
-<div class="spread"><div class="main"><p class="fig-cap">The vimana in <a class="kv-figref inline" href="#fig-who-buys" data-fig-ref>Fig. 67</a> is under the same licence as the photograph it is traced from, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>.</p></div></div>
+<div class="spread"><div class="main"><p class="fig-cap">The vimana in <a class="kv-figref inline" href="#fig-who-buys" data-fig-ref></a> is under the same licence as the photograph it is traced from, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>.</p></div></div>
 
 </div>
 </section>

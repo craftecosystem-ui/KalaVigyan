@@ -37,7 +37,6 @@ BP.figure('fig-wheel', function (fig, kit) {
       var n = button.getAttribute('data-h');
       fig.setAttribute('data-h', n);
       teams.forEach(function (other) { other.setAttribute('aria-pressed', String(other === button)); });
-      kit.say(n === '7' ? 'Seven horses, by the account of twelve pairs of wheels.' : 'Six horses, by UNESCO’s short description.');
     });
   });
   pick.hidden = false;
