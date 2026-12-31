@@ -371,7 +371,7 @@ BP.figure('fig-mk-try', function (fig, kit) {
     held = press.at;
     var px = press.to[0] - press.at[0], py = press.to[1] - press.at[1], pull = Math.hypot(px, py) || 1, edge = [press.at[0] + px / pull * FILE, press.at[1] + py / pull * FILE];
     press.hard = pull > 7 && press.wood > 0.4 && !within(edge) ? (press.hard || 0) + time : 0;
-    if (press.hard > 260 && shove(edge)) { press = null; judge(); draw(); kit.say(SNAPPED); return; }
+    if (press.hard > 160 && shove(edge)) { press = null; judge(); draw(); kit.say(SNAPPED); return; }
     if (now - counted > 140 && press.wood > press.seen + 0.3) { press.seen = press.wood; var found = judge(); if (found.fresh) report(found); }
     draw();
     frame = requestAnimationFrame(run);
