@@ -1699,6 +1699,13 @@ main#kv-main:has(.fig-stage.bleed) {
     top: calc(var(--kv-hold-top, 48px) - var(--kv-hold-cut, 0px));
   }
 
+  .kv-under {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding-block: var(--space-3);
+  }
+
   .kv-hold-low.kv-hold-low {
     bottom: 0;
     padding-block: 6px;

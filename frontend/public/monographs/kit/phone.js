@@ -204,8 +204,42 @@
     while (one.parentElement !== room) one = one.parentElement;
     return one;
   }
+  function restored(fig) {
+    (fig.kvMoved || []).forEach(function (one) { one.place.replaceWith(one.unit); });
+    if (fig.kvUnder) fig.kvUnder.remove();
+    fig.kvMoved = fig.kvUnder = null;
+  }
+  function under(fig, picture, controls, tall) {
+    if (fig.kvUnder || fig.kvUnderTried) return false;
+    fig.kvUnderTried = true;
+    var shown = picture.getBoundingClientRect(), piece = picture, units = [];
+    while (piece.parentElement !== fig && !controls.some(function (one) { return piece.parentElement.contains(one); }) && piece.parentElement.getBoundingClientRect().height <= shown.height * 1.2) piece = piece.parentElement;
+    if (piece.parentElement === fig || piece.getBoundingClientRect().width < piece.parentElement.clientWidth * 0.6) return false;
+    controls.forEach(function (one) {
+      var unit = one;
+      while (unit.parentElement !== fig && !unit.parentElement.matches('.fig-foot, .fig-body, form') && !unit.parentElement.contains(picture) && unit.parentElement.getBoundingClientRect().height <= tall * CONTROL_SHARE) unit = unit.parentElement;
+      if (!units.some(function (had) { return had.contains(unit); })) units.push(unit);
+    });
+    var high = units.reduce(function (sum, unit) { return sum + unit.getBoundingClientRect().height; }, 0);
+    var stood = piece.getBoundingClientRect().height;
+    if (units.some(function (unit) { return /^(li|td|th|tr|dt|dd)$/.test(unit.localName); }) || !(stood + high <= tall - 24 || stood <= tall * STAGE_SHARE || high <= tall * CONTROL_SHARE)) return false;
+    var room = el('div', 'kv-under');
+    piece.insertAdjacentElement('afterend', room);
+    fig.kvUnder = room;
+    fig.kvMoved = units.map(function (unit) {
+      var place = document.createComment('');
+      unit.replaceWith(place);
+      room.appendChild(unit);
+      return { unit: unit, place: place };
+    });
+    var a = piece.getBoundingClientRect(), b = room.getBoundingClientRect();
+    if (b.top >= a.bottom - 8 && b.top <= a.bottom + 64 && b.width >= a.width * 0.8) return true;
+    restored(fig);
+    return false;
+  }
   function held(fig) {
     released(fig);
+    if (fig.kvMoved && fig.kvMoved.some(function (one) { return !one.unit.isConnected; })) restored(fig);
     if (fig.matches('[data-kv-hold="no"]') || fig.closest('#fig-quiz') || fig.classList.contains('mk-quiz')) return 'none';
     var controls = all(CONTROLS, fig).filter(function (one) { return !one.closest(BAR) && seen(one); });
     if (!controls.length) return 'none';
@@ -233,7 +267,7 @@
     else if (before && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold'; }
     else if (before && a.height <= tall * STAGE_SHARE) { who = art; where = 'kv-hold-low'; }
     else if (after && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold-low'; }
-    if (!who) return 'too tall';
+    if (!who) return after && under(fig, picture, controls, tall) ? held(fig) : 'too tall';
     var style = getComputedStyle(room);
     if (/flex/.test(style.display) && !/column/.test(style.flexDirection)) return 'in a row';
     for (var up = who.parentElement; up && up !== main; up = up.parentElement) {
@@ -275,9 +309,20 @@
       return;
     }
     all('.kv-swipe').forEach(function (list) { if (list.kvTurn) list.kvTurn.end(); });
-    figures.forEach(released);
+    figures.forEach(function (fig) { released(fig); restored(fig); fig.kvUnderTried = false; });
     all('.kv-fold', main).forEach(function (one) { one.open = true; });
   }
+
+  document.addEventListener('focusin', function (event) {
+    var one = event.target, fig = phone.matches && one.closest && one.closest('figure[data-kv-held^="held"]');
+    var stays = fig && fig.querySelector('.kv-hold, .kv-hold-low');
+    if (!stays || stays.contains(one) || !one.matches(':focus-visible')) return;
+    requestAnimationFrame(function () {
+      var a = stays.getBoundingClientRect(), b = one.getBoundingClientRect(), low = stays.classList.contains('kv-hold-low');
+      if (b.top >= a.bottom || b.bottom <= a.top) return;
+      window.scrollBy({ top: low ? b.bottom - a.top + 12 : b.top - a.bottom - 12, behavior: 'auto' });
+    });
+  });
 
   document.addEventListener('click', function (event) {
     var link = event.target.closest('a[href^="#"]');
