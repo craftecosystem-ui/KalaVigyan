@@ -78,7 +78,7 @@ BP.figure('fig-cut-petal', function (fig) {
   function lay() {
     var over = outside(line, shape), gap = outside(shape, line);
     bed(over > 4 ? 'proud' : 'in');
-    tell(over > 4 ? 'It does not go in: stone still stands outside the line, and rides on the marble. Take it back to the wheel.' : gap > 4 ? 'It goes in, but the wheel took too much: light comes through the gaps, and no grinding puts stone back. The piece is lost. Take a new stone.' : 'It fits: the edge follows the groove all the way round, and only a hairline shows. That was one piece. The flower on this page has ten.');
+    tell(over > 4 && gap > 4 ? 'It does not go in, and beside it light comes through: this piece is lost on both counts. Take a new stone.' : over > 4 ? 'It does not go in: stone still stands outside the line, and rides on the marble. Take it back to the wheel.' : gap > 4 ? 'It goes in, but the wheel took too much: light comes through the gaps, and no grinding puts stone back. The piece is lost. Take a new stone.' : 'It fits: the edge follows the groove all the way round, and only a hairline shows. That was one piece. The flower on this page has ten.');
   }
   function finish() {
     for (var a = 0; a < 360; a += 5) {
