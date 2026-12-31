@@ -102,7 +102,9 @@ export function servedItems(given) {
   return { items, figures, quotes, tallies, corrected, shaped: shaped.map(Boolean) };
 }
 
-export function installEyes({ known: before, corrections = [], shapes = [], side = "was" } = {}) {
+export function installEyes({ known: before, corrections = [], shapes = [], freed = [], side = "was" } = {}) {
+  const free = side === "was" ? new Set(freed.map((one) => one.freed)) : new Set();
+  const markOf = (part, name) => (name === "hidden" && part.matches("button.kcite") && free.has(part.closest("figure[id]")?.id) ? null : part.getAttribute(name));
   const root = document.querySelector("main");
   (window.kvShapedIn ? window.kvShapedIn(root, shapes) : []).forEach((el, at) => el?.setAttribute(shapes[at].redrawn ? "data-kv-redrawn" : "data-kv-moved", ""));
   const known = before && new Set(before.ids);
@@ -173,7 +175,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
       .filter((part) => !added(part) && (room.closest("[data-kv-moved]") || !part.closest("[data-kv-moved]")))
       .map((part) => [listed(part) ?? "", part])
       .sort(([a], [b]) => byName(a, b))
-      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : asCorrected(part, flat(part.getAttribute("aria-label") || part.id || numbered(part))).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
+      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : asCorrected(part, flat(part.getAttribute("aria-label") || part.id || numbered(part))).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => markOf(part, name) ?? "-").join("")}${part.value ?? ""}`);
     return { words: words(room), lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks, overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
   };
   window.kvEyes = {

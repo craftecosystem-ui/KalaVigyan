@@ -9510,5 +9510,10 @@
     "was": "45 questions.",
     "now": "14 questions.",
     "reason": "The figure holds fourteen questions, as its title says; its script counted the source marks as questions too."
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "freed": "fig-differ",
+    "reason": "Its script hid every source mark as if it were a question when a chapter was pressed; the marks stay open now."
   }
 ]

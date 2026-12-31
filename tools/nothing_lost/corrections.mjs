@@ -26,6 +26,17 @@ export function saidRight(uses, now, said) {
   return { uses: right, faults };
 }
 
+const FREED_FIELDS = ["page", "freed", "reason"];
+
+export function freedFor(list, name) {
+  const freed = list.filter((one) => "freed" in one);
+  for (const one of freed) {
+    for (const field of FREED_FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`source marks that stay open name no ${field}: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== FREED_FIELDS.length) throw new Error(`source marks that stay open name only ${FREED_FIELDS.join(", ")}: ${JSON.stringify(one)}`);
+  }
+  return freed.filter((one) => one.page === name);
+}
+
 export function coversFor(list, name) {
   const covers = list.filter((one) => "covered" in one);
   for (const one of covers) {
@@ -73,7 +84,7 @@ export function shapeFaults(shapes, onMain, onPage) {
 }
 
 export function correctionsFor(every, name) {
-  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one));
+  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);
   return list.filter((one) => one.page === name);

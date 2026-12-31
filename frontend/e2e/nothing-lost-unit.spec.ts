@@ -88,6 +88,25 @@ test("a wrong number a button said is excused for that one button, that figure a
   expect(saidRight([used("44 questions.")], [used("14 questions.")], [entry]).faults).toHaveLength(1);
 });
 
+test("a source mark hidden on main may stay open in the one named figure, and an open one may not be hidden", async ({ page: browserPage }) => {
+  const { freedFor, installEyes, namesOf, correctedIn } = { ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as unknown as { freedFor: (list: unknown[], name: string) => unknown[]; installEyes: (given: unknown) => void; namesOf: unknown; correctedIn: unknown };
+  const entry = { page: "a-craft", freed: LOOK, reason: "a chapter's button hid them by a fault" };
+  expect(freedFor([entry], "a-craft")).toEqual([entry]);
+  expect(freedFor([entry], "another")).toEqual([]);
+  expect(() => freedFor([{ ...entry, reason: "" }], "a-craft")).toThrow("reason");
+  const marks = async (hidden: string, side: string, freed: unknown[], figure = LOOK) => {
+    await browserPage.setContent(`<main><figure id="${figure}"><button type="button">Mud</button><button type="button" class="kcite" aria-expanded="false" ${hidden}>1</button></figure></main>`);
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, { freed, side });
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { after: (at: number) => { marks: string[] } } }).kvEyes.after(0).marks);
+  };
+  const open = await marks("", "now", [entry]);
+  expect(await marks("hidden", "was", [])).not.toEqual(open);
+  expect(await marks("hidden", "was", [entry])).toEqual(open);
+  expect(await marks("hidden", "now", [entry])).not.toEqual(open);
+  expect(await marks("hidden", "was", [entry], "fig-other")).not.toEqual(open);
+});
+
 test("a figure that only gains words, facts and sources has lost nothing, one that loses any of them has", async ({ page: browserPage }) => {
   const richer = MAIN.replace(`data-facts="${LOOK}"`, `data-facts="${LOOK} fact-more"`).replace(`>${LOOK}</h3>`, `>${LOOK}</h3><p>One more thing is known.</p>`).replace("</b> The Gazetteer</p>", "</b> The Gazetteer; <b>2</b> The GI Journal</p>");
   expect(richer).toContain("fact-more");
