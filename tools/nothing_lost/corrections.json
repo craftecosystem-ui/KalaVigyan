@@ -188,5 +188,10 @@
     "page": "konark-stone-carving",
     "redrawn": "fig-unseen-dust",
     "reason": "Both labels of the 5 micron grain lay over the drawn grains on the phone: they stand above their frames now, the last two frames sit lower to make room and the bracket is longer; every frame, grain and word stays"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-ground-map",
+    "reason": "Three river names lay over a town or another river's name: Ghaghara, Krishna and Mahanadi stand further along their own rivers; every name, line and place stays"
   }
 ]

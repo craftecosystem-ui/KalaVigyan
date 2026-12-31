@@ -98,6 +98,7 @@
 #fig-where-it-hurts .du-keyl li { break-inside: avoid; }
 #fig-where-it-hurts .du-keyl li + li { margin-top: var(--space-2); }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #dust .du-fade { transition: opacity var(--dur-state) var(--ease-out); } }
+@media print { #fig-mask-hour g[data-m="30"] { transform: translateY(-45px); } #fig-mask-hour g[data-m="60"] { transform: translateY(10px); } #fig-two-clouds svg text[y="44"] { transform: translateY(-4px); } #fig-two-clouds svg text[y="475"] { transform: translateY(4px); } #fig-two-clouds svg text[x="10"][y="460"] { transform: translate(-8px, 34px); } #fig-two-clouds .du-lead[d="M24 424V446"] { transform: translateY(424px) scaleY(2.45) translateY(-424px); } }
 @media print { #dust .du-ctl { display: none; } #dust [data-on="false"] { display: inline; } }
 @media (min-width: 1200px) { #dust .fig-dn.dn-side { display: block; columns: 2; column-gap: var(--space-6); column-rule: 1px solid var(--rule); } #dust .fig-dn.dn-side > .fig-drawing { max-width: none; width: 100%; margin: 0 0 var(--space-5); break-inside: avoid; } #dust .fig-dn.dn-side > .fig-notes { display: contents; } }
 #dust .vb { max-width: 960px; margin: var(--space-6) 0; padding: var(--space-4) 0; border-block: 1px solid var(--ink-1); }
