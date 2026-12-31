@@ -111,7 +111,7 @@ BP.figure('fig-one-root', function (fig, kit) {
     event.preventDefault();
     go(n);
   });
-  wide.addEventListener('change', function () { draw(Math.round(at)); });
+  wide.addEventListener('change', function () { draw(at); });
   window.addEventListener('beforeprint', function () { fig.querySelectorAll('.or-steps img').forEach(function (img) { img.loading = 'eager'; }); });
   tell(0);
   put(under, 0);

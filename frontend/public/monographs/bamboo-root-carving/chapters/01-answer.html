@@ -19,17 +19,18 @@
 .kv-mast:has(+ #answer) .mast-act { margin: 20px 0 0; }
 .kv-mast:has(+ #answer) .mast-act [aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo-wash); color: var(--indigo-hover); }
 #fig-one-root .or-way { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; margin-top: var(--space-4); }
-#fig-one-root .or-way button { display: block; min-width: 0; padding: 0; border: 0; border-bottom: 3px solid var(--rule); background: none; color: var(--ink-2); font: 500 var(--text-caption)/1.25 var(--font-ui); text-align: start; cursor: pointer; }
+#fig-one-root .or-way button { display: flex; flex-direction: column; justify-content: flex-start; min-width: 0; padding: 0; border: 0; border-bottom: 3px solid var(--rule); background: none; color: var(--ink-2); font: 500 var(--text-caption)/1.25 var(--font-ui); text-align: start; cursor: pointer; }
 #fig-one-root .or-way img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; opacity: 0.62; }
 #fig-one-root .or-way button.past img, #fig-one-root .or-way button[aria-pressed="true"] img, #fig-one-root .or-way button:hover img { opacity: 1; }
 #fig-one-root .or-way button[aria-pressed="true"] { border-bottom-color: var(--indigo); color: var(--indigo-hover); }
 #fig-one-root .or-way button.past { border-bottom-color: var(--ink-3); }
+#fig-one-root .w-credit { font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
 #fig-one-root .or-way span { display: block; padding: 6px 2px 8px; }
 #fig-one-root .or-way b { font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
 #fig-one-root .or-stage { position: relative; aspect-ratio: 1; margin-top: var(--space-3); }
 #fig-one-root .or-stage img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 #fig-one-root .or-stage [hidden] { display: none; }
-#fig-one-root .or-line { position: absolute; inset-block: 0; width: 2px; background: var(--dye-lime); }
+#fig-one-root .or-line { position: absolute; inset-block: 0; width: 3px; margin-inline-start: -1px; background: var(--raised); box-shadow: 0 0 6px color-mix(in srgb, var(--dye-lamp-black) 60%, transparent); }
 #fig-one-root .or-hand { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-2) var(--space-4); margin-top: var(--space-3); }
 #fig-one-root .or-range { order: -1; flex: 1 1 100%; min-width: 0; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
 #fig-one-root .or-range input { display: block; width: 100%; min-height: 44px; margin: 0; accent-color: var(--indigo); }
@@ -46,7 +47,8 @@
 @media (min-width: 768px) { #fig-one-root .or-stage { aspect-ratio: 48 / 25; } #fig-one-root .or-hand { flex-wrap: nowrap; } #fig-one-root .or-range { order: 0; flex: 1 1 auto; } }
 @media (min-width: 1024px) { #fig-one-root .or-way { grid-template-columns: repeat(12, minmax(0, 1fr)); } }
 @media screen and (scripting: enabled) { #fig-one-root .or-steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; } #fig-one-root .or-steps > li { grid-area: 1 / 1; visibility: hidden; } #fig-one-root .or-steps > li.on { visibility: visible; } #fig-one-root .or-steps img { display: none; } #fig-one-root .or-text { max-width: 34em; } }
-@media screen and (scripting: enabled) and (min-width: 1200px) { #fig-one-root { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); } #fig-one-root > * { grid-column: 1; } #fig-one-root .or-stage { grid-row: 5; } #fig-one-root .or-steps { grid-row: 5; align-self: end; width: 300px; margin-block-end: var(--space-5); pointer-events: none; } #fig-one-root .or-steps > li { align-self: end; } #fig-one-root .or-steps > li.on { pointer-events: auto; } #fig-one-root .or-text { box-sizing: border-box; padding: var(--space-4); background: var(--raised); box-shadow: 0 2px 12px color-mix(in srgb, var(--dye-lamp-black) 28%, transparent); } }
+@media screen and (scripting: enabled) and (min-width: 1200px) { #fig-one-root { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); } #fig-one-root > * { grid-column: 1; } #fig-one-root .or-stage { grid-row: 5; } #fig-one-root .or-steps { grid-row: 5; position: relative; z-index: 1; align-self: end; width: 300px; margin-block-end: var(--space-5); pointer-events: none; } #fig-one-root .or-steps > li { align-self: end; } #fig-one-root .or-steps > li.on { pointer-events: auto; } #fig-one-root .or-text { box-sizing: border-box; padding: var(--space-4); background: var(--raised); box-shadow: 0 2px 12px color-mix(in srgb, var(--dye-lamp-black) 28%, transparent); } }
+@media (min-width: 1024px) { #fig-one-root .fig-foot { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-8); align-items: start; } #fig-one-root .fig-cap { grid-row: 1 / span 4; } #fig-one-root .fig-foot > :not(.fig-cap) { grid-column: 2; } }
 @media (scripting: none) { #fig-one-root .or-way { display: none; } #fig-one-root .or-stage { display: none; } #fig-one-root .or-hand { display: none; } }
 @media print { #fig-one-root .or-way { display: none; } #fig-one-root .or-stage { display: none; } #fig-one-root .or-hand { display: none; } #fig-one-root .or-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } #fig-one-root .or-steps > li { break-inside: avoid; } }
 #fig-answer .an-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
