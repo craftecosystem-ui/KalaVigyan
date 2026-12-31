@@ -81,6 +81,38 @@ On a map drawn as one north-up SVG, one attribute is enough. Nothing in the draw
 - Not for a map that is not to scale, a plan of a building, or a map of the world.
 - Look at it at each step at 390 and 1440: marks and words keep their size, no word stands on another.
 
+## People at work
+
+Bodies, clothes and hands are drawn in one way on every page. `kit/people.svg` holds nine people and three hands:
+`stand`, `stand-reach`, `stand-bent`, `squat`, `sit-crossed`, `kneel`, `sit-stool`, `woman-stand`, `woman-sit`,
+`hand-fist`, `hand-grip`, `hand-open`. One unit is one centimetre, the ground is at y = 180, everybody looks to
+the right.
+
+```html
+<svg viewBox="0 0 140 185" role="img" aria-label="A worker squats at the tray" style="--pp-shirt:#A5301F;--pp-trousers-2:#4B4A50">
+<use href="/monographs/kit/people.svg#squat" width="140" height="185"/></svg>
+```
+
+- To look left: `<g transform="translate(140 0) scale(-1 1)">` round the `<use>`. The hand nearer to the reader is
+  then the left one, so turn a person only if the craft's grip allows it.
+- Colours are names with a value to fall back on, set on the `<svg>` or higher: `--pp-skin`, `--pp-hair`, `--pp-ink`,
+  `--pp-shirt`, `--pp-trousers` (standing), `--pp-trousers-2` (seated), `--pp-shirt-2` (sari), `--pp-blouse`,
+  `--pp-gold`, `--pp-bangle`, `--pp-wood`. Do not style the shapes by a rule with the figure's id: such rules do not
+  reach into a `<use>` copy, and the person turns black.
+- Give the figure a pale paper ground (`fill:#F3EFE4`) that stays pale in the dark theme. Straight on a dark page the
+  black hair, the outlines and the line of the floor disappear.
+- These people hold nothing. For a hand on a tool, draw the scene: `tools/people/` has the parts in Python (it needs
+  `shapely`). `pose.py` has the postures, `arm2(pen, shoulder, wrist, kind='fist'|'grip_in'|'open')`, `rod`, `hammer`,
+  vest, veil, glasses; `finish.py` writes the colours into each shape, with the page's own names if you give them
+  (`{'kn': '--pr-shirt|#E3E0D6'}`); `look.py` makes a picture. `bidri.py`, `blue.py`, `nizamabad.py`,
+  `agates.py` and `sanganeri.py` are worked examples, their results are in `tools/people/out/`.
+- Near the reader is the right hand of a person who looks right. Draw order: far arm, tool, upper body, head, near leg,
+  near arm. The rod goes in before the hand that closes round it.
+- Clothes, posture, grip and tool follow a photograph, a film still or a cited sentence of the same page, and the
+  caption names it. Where none exists, say so: "drawn; clothing not known". No likeness of a person in a photograph.
+- An old drawing that such a figure replaces keeps every label, number, title and control, and gets its line in
+  `tools/nothing_lost/corrections.json`.
+
 ## Which files
 
 | Touch | Leave |
