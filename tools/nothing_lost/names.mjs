@@ -13,7 +13,7 @@ export function namesOf(page) {
   const text = (words) => words.split(/(“[^”]*”)/).map((part, at) => (at % 2 ? part : ownText(part))).join("");
   const ownText = (words) => {
     let said = words.replace(/\b(Figs?\.) ?(\d+)/g, (whole, mark, number, at) => (figures.size && !ofAPaper(words, at, at + whole.length) ? `${mark} #${figures.get(number) ?? `unknown ${number}`}` : whole));
-    if (known) said = said.replace(/\bSources? (\d+(?:, ?\d+)*)(?!\d)/g, (_, numbers) => `Source ${inOrder(numbers.split(/, ?/).map(source)).join(" + ")}`);
+    if (known) said = said.replace(/(?<![’'])\bSources? (\d+(?:, ?\d+)*)(?!\d)/g, (_, numbers) => `Source ${inOrder(numbers.split(/, ?/).map(source)).join(" + ")}`);
     return said
       .replace(/Supports \d+ (sentence|figure)s?( and \d+ figures?)? here/g, "Supports … here")
       .replace(/lights \d+ sentences?/g, "lights … sentences")
