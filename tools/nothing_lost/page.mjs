@@ -141,6 +141,11 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
     return flat(copy.textContent);
   };
+  const unnumbered = (el) => {
+    const copy = document.createElement("div");
+    copy.append(el.cloneNode(true));
+    return names.rewritten(copy).textContent;
+  };
   const called = (el) => {
     const copy = document.createElement("div");
     if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
@@ -162,7 +167,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
       .filter((part) => !added(part))
       .map((part) => [listed(part) ?? "", part])
       .sort(([a], [b]) => byName(a, b))
-      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : flat(part.getAttribute("aria-label") || part.id || part.textContent).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
+      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : flat(part.getAttribute("aria-label") || part.id || unnumbered(part)).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
     return { words: words(room), lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks, overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
   };
   window.kvEyes = {
