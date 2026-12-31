@@ -646,6 +646,11 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media print {
+  .kv-wide .kv-fig .fig-notes,
+  .fig-notes {
+    columns: auto;
+  }
+
   .kv-earlier,
   .kf-m,
   .kf-s,

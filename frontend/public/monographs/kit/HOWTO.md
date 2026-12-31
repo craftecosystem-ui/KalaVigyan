@@ -49,6 +49,9 @@ drawing (`.fig-stage`) goes to the edges; the words keep to the page's margins.
 
 ## The map of India on every map
 
+`kit/india.json` (India's outline after the Survey of India, its states and the land around it) is made from files the
+site already uses, beyond them Natural Earth 1:50m: `python tools/india_zoom/build.py`.
+
 Every map of a page has the button "On the map of India", named steps from India to the place, `+` and `−`,
 "Back to the start", drag, two fingers, the wheel once the map has been pressed, and the keyboard (arrows, `+`,
 `-`, `0`). `kit/map.js` does all of it; `kit/india.json` holds the outline and the states once for all pages.
