@@ -41,7 +41,14 @@ async function setText(page: Page, text: (typeof TEXTS)[number]): Promise<void> 
 async function cut(page: Page): Promise<Cut[]> {
   const { cutWords } = (await import(MEASURE)) as { cutWords: () => { over: number; cut: Cut[] } };
   const { over, cut: found } = await page.evaluate(cutWords);
-  return found.length > 0 || over <= 0 ? found : [{ by: over, in: "", part: "the page", words: "", where: "at the window's edge" }];
+  return found.length > 0 || over <= 0 ? found : [{ by: over, in: "", part: "the page", words: (await page.evaluate(pastTheEdge)).join(" ; "), where: "at the window's edge" }];
+}
+
+function pastTheEdge(): string[] {
+  const wide = document.documentElement.clientWidth;
+  const past = [...document.querySelectorAll<HTMLElement>("body *")].filter((el) => el.getBoundingClientRect().right > wide + 1 || el.scrollWidth > wide + 1);
+  const last = past.filter((el) => !past.some((other) => other !== el && el.contains(other)));
+  return last.slice(0, 4).map((el) => `${el.closest("[id]")?.id ?? ""} ${el.localName}.${el.getAttribute("class") ?? ""}`);
 }
 
 type Measured = { sizes: number[]; faults: string[] };
@@ -79,6 +86,8 @@ const PLANTED: readonly [string, string, string | null][] = [
   ["a control pushed over the edge", `${FULL}<button id="planted" type="button" style="position:relative;left:100vw">Dip again</button>`, "planted"],
   ["a word cut by the box around it", '<div id="planted" style="width:120px;overflow:hidden"><span style="white-space:nowrap">resist, mordant, indigo, madder</span></div>', "planted"],
   ["a label cut by its drawing", '<svg id="planted" viewBox="0 0 100 20" width="200" height="40"><text x="80" y="12" font-size="10">Dhamadka</text></svg>', "planted"],
+  ["a label whole in the spare edge of its drawing", '<svg id="planted" viewBox="0 0 100 20" width="200" height="40" style="overflow:clip;overflow-clip-margin:100px"><text x="80" y="12" font-size="10">Dhamadka</text></svg>', null],
+  ["a label past the spare edge of its drawing", '<svg id="planted" viewBox="0 0 100 20" width="200" height="40" style="overflow:clip;overflow-clip-margin:4px"><text x="80" y="12" font-size="10">Dhamadka</text></svg>', "planted"],
   ["a text that scrolls in its own box", `${FULL}<div id="planted" style="width:200px;overflow-x:auto"><p style="white-space:nowrap">${"indigo ".repeat(60)}</p></div>`, null]
 ];
 

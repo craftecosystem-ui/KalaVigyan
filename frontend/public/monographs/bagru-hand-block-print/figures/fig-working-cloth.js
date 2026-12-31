@@ -297,8 +297,20 @@ BP.figure('fig-working-cloth', function (fig, kit) {
       });
     });
 
+    var phone = window.matchMedia('(max-width: 767px)'), under = ['.bn-tray', '.bn-air', '.bn-said', '.bn-start', '.bn-under', '.bn-diary'].map(function (part) {
+      var box = fig.querySelector(part), home = document.createComment('');
+      box.before(home);
+      return { box: box, home: home };
+    });
+    function place() {
+      if (phone.matches) stage.after.apply(stage, under.map(function (one) { return one.box; }));
+      else under.forEach(function (one) { one.home.after(one.box); });
+    }
+    phone.addEventListener('change', place);
+
     cloth();
     cracks();
+    place();
     stage.appendChild(canvas);
     stage.appendChild(bath);
     stage.appendChild(ghost);

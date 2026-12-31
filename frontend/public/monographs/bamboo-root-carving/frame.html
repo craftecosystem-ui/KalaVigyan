@@ -1521,7 +1521,7 @@ sup { line-height: 0; }
 .prose p + p, .prose p + ul, .prose ul + p, .prose details + p, .prose p + details { margin-top: var(--space-stack); }
 .prose a, a.inline { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .prose a:hover, a.inline:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
-.t-lede + .prose, .prose + .t-lede { margin-top: var(--space-stack); }
+.t-lede + .t-lede, .t-lede + .prose, .prose + .t-lede { margin-top: var(--space-stack); }
 
 .s { border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .s.is-lit, .s.is-src, .is-src { background: linear-gradient(transparent 56%, var(--turmeric-wash) 56%, var(--turmeric-wash) 95%, transparent 95%); }
@@ -1609,6 +1609,7 @@ details.differs .differs-body { margin-top: 6px; padding-block: 4px 2px; padding
 .fig-body { margin-top: 18px; padding: 16px; background: var(--sunk); border-radius: var(--radius-plate); }
 .fig-body svg { width: 100%; height: auto; }
 .fig-foot { margin-top: 12px; display: grid; gap: 8px; }
+@media (max-width: 767px) { .fig-foot { grid-template-columns: minmax(0, 1fr); } .fig-foot > * { min-width: 0; } }
 .fig-cap { font: italic 400 var(--text-figcaption)/var(--lh-figcaption) var(--font-reading); color: var(--ink-2); }
 .fig-cap .kcite { font-style: normal; }
 .fig-status { min-height: 1.4em; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }

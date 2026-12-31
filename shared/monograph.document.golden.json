@@ -26296,7 +26296,7 @@
     "tag": "p",
     "field": "POLICY",
     "nodes": [
-     "Applied 31 January 2023, certificate 22 April 2024"
+     "Applied 31 January 2023, certificate 22 April 2024: 447 days, by our own count"
     ],
     "claimIds": []
    },
@@ -27816,7 +27816,7 @@
     "tag": "p",
     "field": "MATERIALS",
     "nodes": [
-     "Named in the cited sentences of 7 of the 23 monographs; in 18 of Kutch Ajrakh’s."
+     "Named in the cited sentences of 7 of the 23 monographs read in November 2026; in 18 of Kutch Ajrakh’s."
     ],
     "claimIds": []
    },
@@ -28093,7 +28093,7 @@
     "tag": "p",
     "field": "MATERIALS",
     "nodes": [
-     "Named in the cited sentences of 7 of the 23 monographs; in 12 of Kutch Ajrakh’s."
+     "Named in the cited sentences of 7 of the 23 monographs read in November 2026; in 12 of Kutch Ajrakh’s."
     ],
     "claimIds": []
    },
@@ -28337,7 +28337,7 @@
     "tag": "p",
     "field": "MATERIALS",
     "nodes": [
-     "Named in the cited sentences of 5 of the 23 monographs; in 12 of Kutch Ajrakh’s."
+     "Named in the cited sentences of 5 of the 23 monographs read in November 2026; in 12 of Kutch Ajrakh’s."
     ],
     "claimIds": []
    },
@@ -28517,7 +28517,7 @@
     "tag": "p",
     "field": "MATERIALS",
     "nodes": [
-     "Named in the cited sentences of 6 of the 23 monographs; in 5 of Kutch Ajrakh’s."
+     "Named in the cited sentences of 6 of the 23 monographs read in November 2026; in 5 of Kutch Ajrakh’s."
     ],
     "claimIds": []
    },
@@ -28699,7 +28699,7 @@
     "tag": "p",
     "field": "CHEMISTRY",
     "nodes": [
-     "Named in the cited sentences of 5 of the 23 monographs; in 5 of Kutch Ajrakh’s."
+     "Named in the cited sentences of 5 of the 23 monographs read in November 2026; in 5 of Kutch Ajrakh’s."
     ],
     "claimIds": []
    },
@@ -28846,7 +28846,7 @@
     "tag": "p",
     "field": "CHEMISTRY",
     "nodes": [
-     "Named in the cited sentences of 4 of the 23 monographs; in 2 of Kutch Ajrakh’s."
+     "Named in the cited sentences of 4 of the 23 monographs read in November 2026; in 2 of Kutch Ajrakh’s."
     ],
     "claimIds": []
    },
@@ -32923,7 +32923,7 @@
     "chapter": "market",
     "anchor": "[class=\"gi-ladder\"]",
     "kind": "timeline",
-    "title": "Applied 31 January 2023, certificate 22 April 2024",
+    "title": "Applied 31 January 2023, certificate 22 April 2024: 447 days, by our own count",
     "description": "Fig. 20: a three-point timeline of the Kutch Ajrakh GI: application on 31 January 2023, publication in the GI journal on 19 December 2023, and the certificate on 22 April 2024. Place it where a page needs the GI's dates on their own.",
     "field": "POLICY",
     "fields": [
@@ -86823,7 +86823,7 @@
    },
    "title": "u0848",
    "scale": {
-    "label": "Application on 31 January 2023, journal on 19 December 2023, certificate on 22 April 2024",
+    "label": "Application on 31 January 2023, journal on 19 December 2023 after 322 days, certificate on 22 April 2024 after 125 more days",
     "marks": [
      {
       "left": "0%",
@@ -86838,7 +86838,16 @@
       "final": true
      }
     ],
-    "spans": [],
+    "spans": [
+     {
+      "left": "36.0%",
+      "text": "322 days"
+     },
+     {
+      "left": "86.0%",
+      "text": "125 days"
+     }
+    ],
     "ticks": [
      {
       "left": "0",

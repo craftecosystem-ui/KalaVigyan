@@ -1,0 +1,14 @@
+[
+  {
+    "page": "Kutch-Ajrakh",
+    "gate": "accessibility",
+    "rules": { "aria-allowed-attr": 1, "label-content-name-mismatch": 19 },
+    "reason": "The page the owner approved was built before the gates and stands as approved. Two findings are known: one ARIA attribute on the district map (.rsgeo), and 19 controls whose spoken name words their visible text differently (first .kv-brand). Both are to be mended in the page's own source, not allowed on any other page."
+  },
+  {
+    "page": "Kutch-Ajrakh",
+    "gate": "weight",
+    "atMost": 4671767,
+    "reason": "The approved page is one file with its style, script and drawings inside, so it loads 4,671,767 bytes at first where the limit is 3,000,000 (measured on 31 December 2026). The limit holds for every other page."
+  }
+]

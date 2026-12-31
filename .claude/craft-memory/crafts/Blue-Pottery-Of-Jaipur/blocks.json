@@ -1,0 +1,1279 @@
+[
+ {
+  "kind": "more",
+  "id": "more-dough",
+  "chapter": "03-dough",
+  "title": "More the sources tell about clay, the gums and the flour",
+  "groups": [
+   {
+    "title": "Why clay can be shaped, and this dough cannot",
+    "p": [
+     [
+      {
+       "t": "Clay minerals occur as extremely small, flat, sheet-like particles with a large surface area.",
+       "src": "7fcbdb5f"
+      },
+      {
+       "t": "Thin films of water around these plates let them slide past one another, while cohesive forces keep them together.",
+       "src": "6fa4cd5d"
+      }
+     ],
+     [
+      {
+       "t": "When clay dries, most of the water leaves and the plates bond directly, so that it turns rigid but fragile; moistened again, it becomes plastic once more.",
+       "src": "47537b08"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Glass between the grains",
+    "p": [
+     [
+      {
+       "t": "In Iznik’s quartz-frit pottery, the microscope shows that the “frit” is glass lying between the quartz particles and joining them: it went in as frit and took this form in the firing.",
+       "src": "5cc01e35"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The gums and their names",
+    "p": [
+     [
+      {
+       "t": "<i>Goond</i> means glue or tree sap in Hindi, so <i>gond katira</i> means the tree sap of <i>kateera</i>.",
+       "src": "feb11e35"
+      },
+      {
+       "t": "Tragacanth, the dried sap of several Middle Eastern Astragalus species, is common in Indian cooking under that same name, <i>goond kateera</i> or <i>gond katira</i>.",
+       "src": "a2e4b991"
+      }
+     ],
+     [
+      {
+       "t": "It takes up water and becomes a gel that can be stirred into a paste, and it is the traditional binder of artists’ pastels.",
+       "src": "0368772a"
+      }
+     ],
+     [
+      {
+       "t": "<i>Babul</i> is Vachellia nilotica, also known as Acacia nilotica, a flowering tree of the family Fabaceae, native to Africa, the Middle East and the Indian subcontinent.",
+       "src": "d923668b 003511de"
+      },
+      {
+       "t": "Its fissured bark exudes a reddish gum of low quality, which in India is also called Amaravati gum.",
+       "src": "87e413cb"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "<i>Maida</i>, the flour of the coat and the glaze",
+    "p": [
+     [
+      {
+       "t": "<i>Maida</i> is milled from the endosperm, the starchy white part of the wheat grain, once the bran is separated.",
+       "src": "b3bc1938"
+      },
+      {
+       "t": "India’s food standard describes wheat as the dried mature grains of Triticum aestivum or other Triticum species.",
+       "src": "f9f8c941"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-colour",
+  "chapter": "05-colour",
+  "title": "More the sources tell about metals in glass, frit and the word sindoor",
+  "groups": [
+   {
+    "title": "How little metal colours a glass",
+    "p": [
+     [
+      {
+       "t": "In glass, 0.025 to 0.1 per cent of cobalt is enough for blue.",
+       "src": "5de05845"
+      },
+      {
+       "t": "Turquoise takes 2 to 3 per cent of copper oxide.",
+       "src": "de237492"
+      }
+     ],
+     [
+      {
+       "t": "Chromium is a very powerful colouring agent, dark green or, in higher concentrations, even black.",
+       "src": "3b17c8c7"
+      },
+      {
+       "t": "Manganese in higher concentrations gives an amethyst colour, and purple manganese glass has been in use since early Egyptian history.",
+       "src": "0f4da75d"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Two of the powders before the fire",
+    "p": [
+     [
+      {
+       "t": "Cobalt(II,III) oxide, Co<sub>3</sub>O<sub>4</sub>, is a black solid used as a blue colouring agent for pottery enamel and glass.",
+       "src": "99edc42b"
+      },
+      {
+       "t": "Chromium(III) oxide appears as light to dark green fine crystals; it is very stable, and a common pigment, the colourant in chrome green.",
+       "src": "0035a316"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Why a glaze is melted before it is used",
+    "p": [
+     [
+      {
+       "t": "A frit is a ceramic composition that has been fused, quenched and granulated; melting it beforehand makes soluble or toxic components insoluble, because they combine with silica and other oxides.",
+       "src": "0b4e6348"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "The word",
+    "p": [
+     [
+      {
+       "t": "<i>Sindoor</i> comes from the Sanskrit <i>siṃdūra</i>, a word for a bright red pigment such as red lead or vermilion.",
+       "src": "e7b476c2"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "fig-ground",
+  "chapter": "07-why-jaipur",
+  "title": "Mostly fields and hardly a tree: the craft’s district beside two that gave it potters and its blue",
+  "corner": "Measured",
+  "dek": [
+   "Every value belongs to the whole district or is measured from its middle, not from a workshop or a village.",
+   {
+    "t": "The School of Art’s head potter wrote that a family of potters from Biana in Bharatpur State followed the first potter, who came from Delhi.",
+    "src": "3da710ec"
+   }
+  ],
+  "places": [
+   {
+    "name": "Jaipur district",
+    "note": "Jaipur, Kot Jewar, Mahalan, Muhana and Neota"
+   },
+   {
+    "name": "Bharatpur district",
+    "note": "Biana, where a family of founding potters came from"
+   },
+   {
+    "name": "Bulandshahr district",
+    "note": [
+     "Khurja.",
+     {
+      "t": "Impart says Ram Singh II brought blue glaze pottery to Jaipur from Delhi and Khurja.",
+      "src": "75a15eb0"
+     }
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "name": "Height of the ground",
+    "values": [
+     "300 to 600 m",
+     "100 to 300 m",
+     "100 to 300 m"
+    ]
+   },
+   {
+    "name": "Nearest large river",
+    "unit": "km",
+    "places": 1,
+    "values": [
+     69.5,
+     56.2,
+     26.8
+    ]
+   },
+   {
+    "name": "Nearest large lake",
+    "unit": "km",
+    "places": 1,
+    "values": [
+     210.3,
+     290.0,
+     359.1
+    ]
+   },
+   {
+    "name": "Rain in a year",
+    "unit": "mm, mean of 1981 to 2025",
+    "places": 0,
+    "values": [
+     665,
+     791,
+     972
+    ]
+   },
+   {
+    "name": "Clay in the topsoil",
+    "unit": "per cent",
+    "places": 1,
+    "values": [
+     23.6,
+     27.1,
+     22.0
+    ]
+   },
+   {
+    "name": "Acidity of the topsoil",
+    "unit": "pH; 7 is neutral",
+    "places": 2,
+    "bar": false,
+    "values": [
+     7.45,
+     7.7,
+     8.01
+    ]
+   },
+   {
+    "name": "Under trees",
+    "unit": "per cent of the land, 2021",
+    "places": 1,
+    "values": [
+     2.3,
+     2.8,
+     10.6
+    ]
+   },
+   {
+    "name": "Under crops",
+    "unit": "per cent of the land, 2021",
+    "places": 1,
+    "values": [
+     65.8,
+     82.3,
+     80.7
+    ]
+   },
+   {
+    "name": "Recorded mineral deposits",
+    "unit": "within 50 km",
+    "values": [
+     "Iron, 1",
+     "Copper, 1",
+     "None recorded"
+    ]
+   }
+  ],
+  "data": "Heights: ETOPO1, NOAA. Rivers and lakes: Natural Earth. Rain: CHIRPS 3.0, UC Santa Barbara, CC BY 4.0. Soil: SoilGrids 2.0, ISRIC, modelled, release of 2020, the top 5 cm, CC BY 4.0. Cover: ESA WorldCover 2021 v200, CC BY 4.0. Minerals: Mineral Resources Data System, U.S. Geological Survey.",
+  "cap": "Minerals are the sites on record within 50 km of the middle of the district: near Jaipur one producer of iron, near Bharatpur the copper prospect Khankhera."
+ },
+ {
+  "kind": "climate",
+  "id": "fig-climate",
+  "chapter": "07-why-jaipur",
+  "title": "Jaipur has grown wetter and warmer since 1981, while its craft still waits for the sun",
+  "first": 1981,
+  "dek": [
+   "Rain and warmth of each year over two districts: Jaipur, where the craft is made, and Bharatpur, where Biana lies.",
+   {
+    "t": "Production halts during the monsoon, The Federal reports, because the work relies on sun-drying.",
+    "src": "a5174681"
+   }
+  ],
+  "cap": [
+   {
+    "t": "The GI application’s one statement on climate is that the quartz body suits the hot and dry climate of the area.",
+    "src": "460a469b"
+   },
+   "It gives no rainfall, no temperature and no season; these figures do."
+  ],
+  "places": [
+   {
+    "key": "jaipur",
+    "name": "Jaipur district",
+    "rain": {
+     "values": [
+      674.4,
+      544.3,
+      721.6,
+      397.8,
+      681.6,
+      514.5,
+      319.5,
+      713.6,
+      434.3,
+      664.0,
+      462.0,
+      654.1,
+      727.4,
+      761.8,
+      897.5,
+      1067.6,
+      754.3,
+      702.7,
+      476.5,
+      466.6,
+      600.3,
+      252.0,
+      636.1,
+      568.4,
+      557.1,
+      387.8,
+      593.0,
+      776.0,
+      416.8,
+      888.0,
+      684.2,
+      866.7,
+      906.9,
+      597.4,
+      484.8,
+      759.9,
+      490.9,
+      765.7,
+      878.0,
+      645.6,
+      812.4,
+      790.1,
+      727.7,
+      1153.5,
+      1066.5
+     ],
+     "mean": 665.4,
+     "change": 57.41,
+     "p": "0.011",
+     "trend": true
+    },
+    "warmth": {
+     "values": [
+      25.67,
+      25.11,
+      24.58,
+      25.24,
+      25.61,
+      25.05,
+      26.16,
+      25.89,
+      25.12,
+      25.2,
+      25.4,
+      25.2,
+      25.73,
+      25.38,
+      25.52,
+      25.39,
+      24.3,
+      25.66,
+      26.01,
+      25.9,
+      25.53,
+      26.49,
+      25.54,
+      26.23,
+      25.33,
+      26.14,
+      25.72,
+      25.47,
+      26.54,
+      26.46,
+      25.63,
+      25.42,
+      25.4,
+      25.57,
+      25.77,
+      26.32,
+      25.93,
+      25.98,
+      25.35,
+      25.38,
+      25.62,
+      25.81,
+      25.27,
+      25.84,
+      25.52
+     ],
+     "mean": 25.61,
+     "change": 0.1,
+     "p": "0.043",
+     "trend": true
+    }
+   },
+   {
+    "key": "bharatpur",
+    "name": "Bharatpur district",
+    "rain": {
+     "values": [
+      661.1,
+      766.0,
+      908.7,
+      551.1,
+      1041.5,
+      512.0,
+      434.5,
+      881.6,
+      569.8,
+      905.6,
+      652.1,
+      761.8,
+      838.8,
+      923.3,
+      998.3,
+      1198.7,
+      901.8,
+      1020.2,
+      729.7,
+      610.8,
+      621.2,
+      397.1,
+      763.9,
+      630.9,
+      680.0,
+      546.5,
+      715.7,
+      977.6,
+      487.7,
+      995.0,
+      831.8,
+      1008.1,
+      875.0,
+      624.4,
+      607.9,
+      923.8,
+      573.3,
+      1002.7,
+      796.2,
+      719.5,
+      951.4,
+      894.5,
+      757.8,
+      1219.3,
+      1128.1
+     ],
+     "mean": 791.0,
+     "change": 39.28,
+     "p": "0.180",
+     "trend": false
+    },
+    "warmth": {
+     "values": [
+      26.81,
+      26.27,
+      25.68,
+      26.38,
+      26.67,
+      26.09,
+      27.23,
+      26.93,
+      26.19,
+      26.29,
+      26.49,
+      26.41,
+      26.71,
+      26.52,
+      26.68,
+      26.61,
+      25.51,
+      26.67,
+      27.09,
+      27.03,
+      26.83,
+      27.62,
+      26.81,
+      27.41,
+      26.72,
+      27.52,
+      27.02,
+      26.79,
+      27.76,
+      27.75,
+      26.83,
+      26.76,
+      26.53,
+      26.9,
+      27.2,
+      27.77,
+      27.41,
+      27.21,
+      26.74,
+      26.71,
+      26.97,
+      27.21,
+      26.69,
+      27.21,
+      26.92
+     ],
+     "mean": 26.83,
+     "change": 0.18,
+     "p": "below 0.001",
+     "trend": true
+    }
+   }
+  ],
+  "data": "Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara, CC BY 4.0, on a grid of 0.05 degree. Warmth: GHCN_CAMS gridded 2 m temperature, NOAA PSL, Boulder, public domain, on a grid of 0.5 degree. Both 1981 to 2025, averaged over the district."
+ },
+ {
+  "kind": "open",
+  "id": "told-why-jaipur",
+  "chapter": "07-why-jaipur",
+  "title": "The record read twice: for the climate, and for the law and public support",
+  "p": [
+   [
+    {
+     "t": "For the climate, the one statement is the GI application’s: the quartz body of the ceramic suits the hot and dry climate of the area. It gives no rainfall, temperature or season.",
+     "src": "460a469b"
+    }
+   ],
+   [
+    {
+     "t": "For the law, the same application calls Blue Pottery primarily a ceramic body made of quartz.",
+     "src": "7ae94119"
+    },
+    {
+     "t": "For public support, CSIR reports that CGCRI passed its high-strength, eco-friendly blue pottery glaze to artisans in several clusters around Jaipur.",
+     "src": "5d109368"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-health",
+  "chapter": "11-health",
+  "title": "More the sources tell about zinc oxide",
+  "groups": [
+   {
+    "p": [
+     [
+      {
+       "t": "CAMEO, the materials encyclopedia of the Museum of Fine Arts in Boston, records zinc oxide as nonpoisonous, but warns that its fumes from firing may cause metal fume fever.",
+       "src": "a7e2c5e3"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "more",
+  "id": "more-what-if",
+  "chapter": "12-what-if",
+  "title": "More the sources tell about cracks: water, clay and quartz in the fire",
+  "groups": [
+   {
+    "title": "Steam",
+    "p": [
+     [
+      {
+       "t": "Water that turns to steam faster than it can escape through the pores builds up pressure.",
+       "src": "f90a3953"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "When the clay gives up its water: sources differ",
+    "p": [
+     [
+      {
+       "t": "One account has kaolinite begin to lose its hydroxyl water at 550 to 600 °C, turning into disordered metakaolin, with the loss going on up to 900 °C;",
+       "src": "7687cf86"
+      },
+      {
+       "t": "a study in Clays and Clay Minerals says it commonly happens between 400 and 700 °C.",
+       "src": "9ca5d20b"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Quartz at 573 °C",
+    "p": [
+     [
+      {
+       "t": "At ordinary pressure alpha quartz changes abruptly to beta quartz at 573 °C.",
+       "src": "984c0242"
+      },
+      {
+       "t": "The change stretches it by 0.45 per cent in length, and cooling too quickly through it can crack the ware, a fault called dunting.",
+       "src": "3f5a6fab"
+      }
+     ],
+     [
+      {
+       "t": "Potters avoid sudden draughts and fast cooling in this range.",
+       "src": "594c97c9"
+      },
+      {
+       "t": "Cooling by no more than 50 °C an hour has been recommended.",
+       "src": "7d61c66c"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "kin",
+  "id": "fig-kin-table",
+  "chapter": "14-kin",
+  "before": "<div class=\"spread\">\n<div class=\"wide kin-more\">",
+  "title": "Four potteries side by side: quartz dough, pond clay, river mud and an alluvial plain",
+  "corner": "Compared",
+  "dek": "Each cell is a cited sentence about that craft. Press a craft’s name for its own page.",
+  "cap": "A gap means that the sources read so far say nothing about it, not that the craft lacks it.",
+  "crafts": [
+   {
+    "name": "Blue pottery of Jaipur"
+   },
+   {
+    "name": "Nizamabad black pottery",
+    "href": "/crafts/Nizamabad-Black-Pottery"
+   },
+   {
+    "name": "Krishnanagar clay dolls",
+    "href": "/crafts/Krishnanagar-Terracotta"
+   },
+   {
+    "name": "Khurja pottery",
+    "href": "/crafts/Khurja-Pottery"
+   }
+  ],
+  "rows": [
+   {
+    "name": "What it is",
+    "cells": [
+     {
+      "t": "Completely hand painted, on a body based on ground quartz; its cobalt blue is so dominant that it is easily recognised.",
+      "src": "7ae94119 7ee1f502 f19bf9d1"
+     },
+     {
+      "t": "A clay ware with a dark lustrous body and a shiny black surface engraved with silver patterns, made at Nizamabad in Azamgarh district of Uttar Pradesh.",
+      "src": "d4266f7a f12eb825 f86b4b7c"
+     },
+     {
+      "t": "Clay dolls and terracotta from Ghurni, a neighbourhood of Krishnanagar in Nadia district of West Bengal.",
+      "src": "949cee34 c63cabd4"
+     },
+     null
+    ]
+   },
+   {
+    "name": "The body",
+    "cells": [
+     {
+      "t": "A dough of ground quartz, glass, <i>katira gond</i>, <i>multani mitti</i> (fuller’s earth) and <i>saaji</i>. Two sources call the <i>saaji</i> soda bicarbonate; the head potter’s notes list <i>sajjt</i>, borax.",
+      "src": "aa1baa13 fd9035ea"
+     },
+     {
+      "t": "Clay from the local ponds, rich in mica and very fine in texture, which shapes very well to different forms.",
+      "src": "4b914a89 8e3256e9"
+     },
+     {
+      "t": "Mainly soil or deltaic mud, collected from the river bed or bought from sellers.",
+      "src": "571a1dac"
+     },
+     {
+      "t": "A study of Khurja says synthetic and polymer clays offer greater consistency, durability and ease of use.",
+      "src": "da7743be"
+     }
+    ]
+   },
+   {
+    "name": "The steps",
+    "cells": [
+     {
+      "t": "Nine major steps in the statement of case. The GI application form says eleven but lists the same nine, and the CBSE manual counts twelve.",
+      "src": "9f669c93 bf3c2a14 db61a144"
+     },
+     {
+      "t": "Potters dig clay from ponds in the dry months of April and May and store it at home for use through the year.",
+      "src": "84bd0fe3"
+     },
+     {
+      "t": "Preparing the clay, then making the body of the doll, then decorating it.",
+      "src": "ffc9b339"
+     },
+     null
+    ]
+   },
+   {
+    "name": "Shaping, and what breaks",
+    "cells": [
+     {
+      "t": "The dough lacks plasticity and cannot be hard-pressed on the wheel to make large products, so many objects are made in plaster moulds.",
+      "src": "20f22ef7"
+     },
+     {
+      "t": "Of Gorakhpur’s terracotta potters, not Nizamabad’s, a 2024 study reports traditional kilns with no way to control the temperature and breakage of around 10% to 40%.",
+      "src": "29878510"
+     },
+     null,
+     {
+      "t": "A study notes that electric and gas kilns control the temperature precisely, which improves the consistency and quality of the pottery.",
+      "src": "89d02b10"
+     }
+    ]
+   },
+   {
+    "name": "The kiln",
+    "cells": [
+     [
+      {
+       "t": "Fired at 800 to 850 °C for six hours in a closed kiln fuelled with charcoal.",
+       "src": "58c49cfa"
+      },
+      {
+       "t": "It cools for about three days, because rapid changes of temperature easily crack the ware.",
+       "src": "c1a4d501"
+      }
+     ],
+     [
+      {
+       "t": "Cow dung fuels the firing, and in one account the oven, or <i>bhatti</i>, is fully covered with cow dung cakes.",
+       "src": "abb5d206"
+      },
+      {
+       "t": "At the Centre’s 2026 workshop a potter said the furnace falls short when more goods must be fired, or more often, and that the potters want a larger one that breaks nothing and does not raise the price too far.",
+       "src": "fb062f1c"
+      }
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Where the colour comes from",
+    "cells": [
+     {
+      "t": "In the fire the oxide of cobalt becomes deep blue, chromium turns green, cadmium gives bright yellow and iron oxide becomes red-brown.",
+      "src": "ab3382a7"
+     },
+     {
+      "t": "<i>Handmade in India</i> attributes the black to a clay slip and reduction firing, in which the bark and leaves of the slip carbonise.",
+      "src": "3d543291 f7b1a324"
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Motifs and forms",
+    "cells": [
+     {
+      "t": "Tessellating <i>jaali</i>, all-over motifs and stylised floral designs, which the GI application says reflect Persian origins.",
+      "src": "45442d48"
+     },
+     {
+      "t": "The GI journal lists vases, cups and saucers, dinner sets, water jugs, plates, jars and flower pots; Ram Prajapati said the potters had stopped making dinner sets and tea sets.",
+      "src": "907dbf28 f62b808f"
+     },
+     {
+      "t": "Statues of gods such as Durga, Kali, Radha Krishna and Shiba, and replicas of great persons such as Tagore, Vivekananda, Netaji and Gandhiji.",
+      "src": "9e1af466"
+     },
+     null
+    ]
+   },
+   {
+    "name": "The place",
+    "cells": [
+     {
+      "t": "Its geographical indication covers Rajasthan and stands in class 21, for handicraft goods.",
+      "src": "d65012c4"
+     },
+     {
+      "t": "In the same district, a 2010 study collected water chestnut from ponds of Sathiaon block, where it is grown commercially and harvested in October and November.",
+      "src": "8902f1b6"
+     },
+     {
+      "t": "Krishnanagar, the district headquarters of Nadia, lies on the right bank of the Jalangi River, and Ghurni in the south-eastern part of the city.",
+      "src": "6c0fbc50 da363969"
+     },
+     null
+    ]
+   },
+   {
+    "name": "The ground",
+    "cells": [
+     {
+      "t": "The blue came from <i>jeypoorite</i> and <i>seypoorite</i>, forms of cobalt oxide originally mined in the principality of Khetri in present-day Rajasthan.",
+      "src": "3f7ae37f"
+     },
+     {
+      "t": "The district gazetteer of 1989 and the groundwater brochure of 2012-13 both name <i>karail</i>, a black soil of Azamgarh’s low-lying ground; the gazetteer says organic matter makes it blackish.",
+      "src": "474404cf"
+     },
+     {
+      "t": "One study says most areas around Ghurni have alluvial, fertile soil, and calls the place a very good source for clay dolls and clay idols.",
+      "src": "2a49b807"
+     },
+     {
+      "t": "It lies in the Ganga-Yamuna Doab, an alluvial plain of clay, silt and sand, with sand, gravel and limestone listed among its minerals.",
+      "src": "a8cf9203"
+     }
+    ]
+   },
+   {
+    "name": "The weather",
+    "cells": [
+     {
+      "t": "The GI application says the quartz body is well suited to the hot and dry climate of the area.",
+      "src": "460a469b"
+     },
+     {
+      "t": "A potter at the Centre’s 2026 workshop said cow-dung cakes are bought from neighbouring villages in summer and stored, because in winter and the rains they cannot be dried in the sun.",
+      "src": "cfe83cc5"
+     },
+     {
+      "t": "A geography study says hot summers and dry winter months help the clay doll industry develop there.",
+      "src": "4dc227c6"
+     },
+     null
+    ]
+   },
+   {
+    "name": "The land around it",
+    "cells": [
+     {
+      "t": "A medico-topographical account of Jeypore describes a great deal of <i>khejra</i> jungle (Prosopis spicigera) on the sandy march to Jhunjhunu.",
+      "src": "804d7efc"
+     },
+     {
+      "t": "A potter at the same workshop said village ponds turned to fish farming stay full for one to three years, and clay can be dug only when the water dries up.",
+      "src": "56c5ab09"
+     },
+     {
+      "t": "One study reports that human interference is lowering the quality of river soil, and that its silt is a poorer material for idols.",
+      "src": "bbd832d7"
+     },
+     null
+    ]
+   },
+   {
+    "name": "A plant it depends on",
+    "cells": [
+     {
+      "t": "Gum <i>katira</i>, semi-transparent and pale, is only slightly soluble in water but swells in it to a transparent mass.",
+      "src": "c4b474d2"
+     },
+     {
+      "t": "Elsewhere, Meghalaya’s black potters do not blacken their ware in a kiln: they dip the fired pots in a milky solution of crushed Sohlia bark (Myrica nagi), which turns them a permanent black.",
+      "src": "4e61d596"
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Its history",
+    "cells": [
+     [
+      {
+       "t": "Mongol artisans first developed blue glaze on pottery, from Chinese glazing technology and Persian decorative arts.",
+       "src": "1e9406c3"
+      },
+      {
+       "t": "In its infancy it made tiles for mosques, tombs and palaces in Central Asia.",
+       "src": "abb2dee0"
+      }
+     ],
+     {
+      "t": "The GI application states that this kind of pottery originated in the Kutch region of Gujarat, and that early in the 19th century a feudal ruler of the town invited potters from Gujarat in exchange for land.",
+      "src": "7b44e898 ed82b61d"
+     },
+     {
+      "t": "Figure modellers were first brought to Krishnanagar to make stylised idols for worship; the introduction of <i>Barawari Puja</i>, community worship, encouraged a more naturalistic style.",
+      "src": "3e3b2324 faa41215"
+     },
+     null
+    ]
+   },
+   {
+    "name": "Geographical indication",
+    "cells": [
+     {
+      "t": "The Development Commissioner (Handicrafts) filed application 66 on 14 August 2006, and certificate 74 followed on 10 July 2008; NABARD and a feature by Urvashi Dev Rawal give 2006 as the year of registration.",
+      "src": "3c970169 3cb324eb 79981bb5 f0159f9d"
+     },
+     {
+      "t": "The Yuva Jagriti Pottery Shilp Samiti filed application 459 on 31 October 2013; a state awardee said the potters had the support of NABARD and the Human Welfare Association.",
+      "src": "3f73e0b7 432245d9"
+     },
+     {
+      "t": "The Ghurni Clay Doll &amp; Terracotta Artisans Cluster Co Operative Industrial Society Limited filed application 795, Clay Doll of Krishnanagar, on 15 November 2021.",
+      "src": "1591eca9 85b82b54"
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "07-why-jaipur",
+  "title": "Jaipur, Bharatpur and Bulandshahr: two deposits on record, one of iron and one of copper",
+  "beside": {
+   "Bulandshahr": "left"
+  },
+  "said": {
+   "Khurja": "the craft came from here"
+  },
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" data-facts=\"3da710ec 75a15eb0\" aria-labelledby=\"fig-ground-t\">"
+ },
+ {
+  "kind": "open",
+  "id": "clay-made-ready",
+  "chapter": "03-dough",
+  "title": "For comparison: how a clay body is made ready",
+  "p": [
+   [
+    "This is told of clay ware, whose body is clay.",
+    {
+     "t": "At one Jaipur family workshop only one part in fifty of the dough is clay.",
+     "src": "d17e84b4"
+    },
+    {
+     "t": "A clay potter starts from local clay, cleaned of stones and roots and sometimes blended.",
+     "src": "e7289197"
+    },
+    {
+     "t": "Water is worked in, and the mass is kneaded until it is even.",
+     "src": "c32c158d"
+    },
+    {
+     "t": "That water fills the spaces between the particles.",
+     "src": "3901e413"
+    },
+    {
+     "t": "Two glass slides with a thin film of water between them behave alike: they slide easily, yet are hard to pull apart.",
+     "src": "fcf8ac0a"
+    },
+    {
+     "t": "So the clay yields under the hands or on the wheel without cracking, and keeps its new shape when let go.",
+     "src": "a73bddee"
+    },
+    {
+     "t": "It can be thrown, coiled or moulded.",
+     "src": "a759e8e0"
+    }
+   ],
+   [
+    {
+     "t": "Clay potters often add temper, which is not plastic: sand, crushed fired pottery (grog) or chopped plant matter.",
+     "src": "ffde28e6"
+    },
+    {
+     "t": "A measured share of it is kneaded into the clay.",
+     "src": "533fc453"
+    },
+    {
+     "t": "Its coarse grains do not shrink with the clay, and so work against its shrinking.",
+     "src": "1c7d8db1"
+    },
+    {
+     "t": "A tempered body therefore shrinks less and is more open in texture.",
+     "src": "c25ea86a"
+    },
+    {
+     "t": "The grains hold the clay back as it shrinks and leave paths by which water escapes.",
+     "src": "cb78a956"
+    },
+    "<span data-facts=\"cb78a956\">The edges of the grains may also stop a crack from spreading <i>(from O. S. Rye’s book Pottery Technology; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "In concrete, sand and gravel hold back the shrinking cement paste in the same way.",
+     "src": "4ef9bdcd"
+    }
+   ],
+   [
+    {
+     "t": "Tempered ware cracks less in drying and firing, and cooking pots stand heating and cooling better, though Shepard adds that temper makes the body weaker.",
+     "src": "99240f46"
+    },
+    "<span data-facts=\"484d9e0a\">When and where a tempering recipe was first used in a region is not settled without dated finds and analyses <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>"
+   ]
+  ],
+  "before": "<div class=\"spread\">\n<figure class=\"kv-fig wide\" id=\"fig-grains-held\""
+ },
+ {
+  "kind": "open",
+  "id": "clay-dried-rubbed",
+  "chapter": "04-making",
+  "title": "For comparison: how a clay pot dries, and is rubbed to a shine",
+  "p": [
+   [
+    "This too is told of clay ware.",
+    {
+     "t": "A pot just formed still holds the water that made its clay plastic.",
+     "src": "c0ddeefd"
+    },
+    {
+     "t": "It is best dried slowly and evenly, in the shade, before the fire.",
+     "src": "f00fb976"
+    },
+    {
+     "t": "As the water between the particles leaves, they draw closer until they touch; then the shrinking largely stops.",
+     "src": "0ad30014"
+    },
+    {
+     "t": "The pot becomes visibly smaller, and can bend if one side dries faster.",
+     "src": "b9232e87"
+    },
+    {
+     "t": "Where the wall changes in thickness, or one part shrinks before another, the strain can warp or crack the pot.",
+     "src": "e05cdc7d"
+    },
+    "<span data-facts=\"e05cdc7d\">Rims, handles and joins are most at risk <i>(from O. S. Rye’s book Pottery Technology; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "A drying puddle of fine mud shows the same: its surface dries before the layer below, cracks into polygons and curls.",
+     "src": "9fcdafe7"
+    }
+   ],
+   [
+    {
+     "t": "Partly dried clay ware, called leather-hard, is firm but still slightly damp.",
+     "src": "450b4111"
+    },
+    {
+     "t": "In that state the potter rubs it with a smooth pebble or a bone.",
+     "src": "87766a51"
+    },
+    {
+     "t": "The rubbing lays the fine flat particles level with the surface and presses them close, so that it turns smooth and throws back the light.",
+     "src": "c55380a3"
+    },
+    {
+     "t": "That shine survives a low firing.",
+     "src": "bd146fb2"
+    },
+    {
+     "t": "The close surface lets less water through, and is the finer to look at.",
+     "src": "2ec853fd"
+    },
+    {
+     "t": "The Jaipur piece is evened in another way, on stone and then with sandpaper.",
+     "src": "edfe5ed5"
+    }
+   ]
+  ],
+  "before": "<div class=\"spread\">\n<figure class=\"kv-fig wide\" id=\"fig-fifteen-days\""
+ },
+ {
+  "kind": "open",
+  "id": "clay-in-fire",
+  "chapter": "06-fire",
+  "title": "For comparison: how fire turns clay into pottery",
+  "p": [
+   [
+    "This is told of clay ware.",
+    {
+     "t": "A clay pot that looks dry still holds some water.",
+     "src": "44dc903c"
+    },
+    {
+     "t": "If the fire is brought up fast from the start, that water turns to steam inside the wall.",
+     "src": "56e7aa75"
+    },
+    {
+     "t": "Whole pots can then burst early in the firing.",
+     "src": "6e79fcd3"
+    },
+    "<span data-facts=\"6e79fcd3\">Flakes may also blow off the surface <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>",
+    {
+     "t": "Popcorn bursts in a like way: its water boils inside the hull, and above a certain pressure the hull breaks.",
+     "src": "f5dc6057"
+    },
+    {
+     "t": "So potters warm the ware slowly at first, or dry it near the fire, until that water has gone.",
+     "src": "7b429270"
+    }
+   ],
+   [
+    {
+     "t": "The principal pottery clay is one that holds the mineral kaolinite.",
+     "src": "a5f47c9b"
+    },
+    {
+     "t": "Its layers carry hydroxyl groups: water bound into the mineral, not the water in the pores.",
+     "src": "6e4c2444"
+    },
+    {
+     "t": "Once the fire passes roughly 450 to 600 °C, this bound water goes too.",
+     "src": "029c2f0b"
+    },
+    {
+     "t": "Heating curves show kaolinite taking up much heat, and losing its bound water, in that range.",
+     "src": "dca434a3"
+    },
+    {
+     "t": "The hydroxyls leave as water vapour, and the crystal falls into disordered metakaolin, which does not turn back into plastic clay.",
+     "src": "8dc0edbe"
+    },
+    {
+     "t": "That change, which cannot be undone, marks the step from dried clay to ceramic.",
+     "src": "210ba4f9"
+    },
+    {
+     "t": "A sherd fired so stays hard in water, where dried clay slakes back to mud.",
+     "src": "d5a0b889"
+    },
+    "<span data-facts=\"49c9d8b6\">Archaeologists test sherds by soaking them: underfired ones soften, those fired higher stay hard <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>"
+   ],
+   [
+    {
+     "t": "Most clays, and the sand added to them, also contain quartz.",
+     "src": "d17fc894"
+    },
+    {
+     "t": "Trouble comes when the fire passes quickly through about 573 °C, above all in cooling; yet Shepard, who writes 572 °C, reports no quartz grain in a sherd whose break could be put down to the firing.",
+     "src": "e32375f1"
+    },
+    {
+     "t": "Sharp cracks can open when the kiln cools too fast.",
+     "src": "018e152b"
+    },
+    "<span data-facts=\"018e152b\">Such cracks are often heard as a pinging while the kiln cools <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>",
+    {
+     "t": "A dilatometer, which measures length during heating and cooling, shows a sudden step at that same temperature both ways.",
+     "src": "18419744"
+    }
+   ]
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "clay-red-black",
+  "chapter": "06-fire",
+  "title": "For comparison: why clay ware comes out red, grey or black",
+  "p": [
+   [
+    {
+     "t": "Jaipur’s ware is white.",
+     "src": "943280a2"
+    },
+    {
+     "t": "Hardly any clay is free of iron: Shepard cites two clays with 3.12 and 12.40 per cent of ferric oxide.",
+     "src": "9cb6d05c"
+    },
+    "<span data-facts=\"9cb6d05c\">Most terracotta clays hold several per cent of it <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "It lies through the clay as oxides and hydroxides.",
+     "src": "6786c00e"
+    },
+    {
+     "t": "These are red to brown when they hold all the oxygen they can, and grey when they hold less.",
+     "src": "9e185486"
+    },
+    {
+     "t": "With plenty of air the iron becomes red hematite; starved of air it becomes a lower oxide, magnetite, which greys the clay.",
+     "src": "15f7e5c5"
+    },
+    "<span data-facts=\"9e185486 15f7e5c5\">With more oxygen taken from them, these compounds can darken to black <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "So the potter opens the fire to the air, or smothers it with fuel, dung or sawdust.",
+     "src": "49f1e3a3"
+    },
+    {
+     "t": "Air gives red and orange ware, smothering gives grey and black.",
+     "src": "4fbe486b"
+    },
+    {
+     "t": "The choice is made above all at the end: black ware gets its smoky, air-starved fire in the final stages of the firing.",
+     "src": "48723e93"
+    }
+   ],
+   [
+    {
+     "t": "Clays and plant tempers also carry plant matter.",
+     "src": "c8194b96"
+    },
+    {
+     "t": "Sometimes the firing is short, or the fire is starved of air.",
+     "src": "dffeb387"
+    },
+    {
+     "t": "Carbon burns out from the surfaces inward and needs oxygen and time; where either is short, it stays in the core.",
+     "src": "8a9cc95d"
+    },
+    {
+     "t": "A broken sherd then shows a grey to black core between lighter surfaces.",
+     "src": "3d61759f"
+    },
+    {
+     "t": "That core, dark with carbon and with iron short of oxygen, is a record of the firing.",
+     "src": "f74770b4"
+    },
+    {
+     "t": "In burning balls of wood charcoal, the carbon core could be seen through the ash until the end.",
+     "src": "d7a62596"
+    },
+    "<span data-facts=\"d7a62596\">The inside of a thick lump of charcoal can stay black long after its surface glows, as carbon burns only where oxygen reaches it <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>"
+   ]
+  ]
+ },
+ {
+  "kind": "open",
+  "id": "clay-water-pot",
+  "chapter": "02-pot",
+  "title": "For comparison: the plain clay pot that keeps water cool",
+  "p": [
+   [
+    {
+     "t": "Jaipur’s ware wears a thick glaze.",
+     "src": "943280a2"
+    },
+    {
+     "t": "A plain clay water jar, such as the botijo of Spain, is porous and has no glaze.",
+     "src": "67ed62a8"
+    },
+    "<span data-facts=\"67ed62a8\">The water pot is fired at a low temperature <i>(from P. M. Rice’s book Pottery Analysis; we have not yet read the words in this book)</i>.</span>",
+    {
+     "t": "Low firing leaves its wall porous, with pores that join one another.",
+     "src": "c769be8d"
+    },
+    {
+     "t": "Once filled it does best in a shaded, airy place, as MIT D-Lab advises for coolers made of clay pots.",
+     "src": "a2b4bb98"
+    },
+    {
+     "t": "Water seeps through the pores and evaporates from the outside, which takes heat from the pot and from what is in it.",
+     "src": "bde4269c"
+    },
+    {
+     "t": "The outside of a filled pot stays slightly damp.",
+     "src": "972a9109"
+    },
+    {
+     "t": "Sweating cools the body in the same way: water turning to vapour takes heat from the skin.",
+     "src": "a1ebb0cf"
+    }
+   ],
+   [
+    {
+     "t": "The stored water stays cooler than the air around it, most so in dry weather with moving air.",
+     "src": "d5046b4b"
+    },
+    {
+     "t": "In South Asia such pots are used in summer; for Dhaka, one study works out up to 14 °C of cooling before the monsoon and less than 4 °C during it.",
+     "src": "7f4e2a5e"
+    },
+    "<span data-facts=\"7f4e2a5e\">Users in northern India say so of their own pots: best in the dry summer, less so in the monsoon <i>(from the programme’s own notes, not yet confirmed by a source)</i>.</span>"
+   ]
+  ],
+  "before": "<div class=\"spread\">\n<figure class=\"kv-fig wide\" id=\"fig-pot-motifs\""
+ }
+]

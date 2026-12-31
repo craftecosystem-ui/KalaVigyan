@@ -13,6 +13,10 @@ BP.figure('fig-what-if', function (fig, kit) {
   var tally = panel.querySelector('[data-tally]');
   var now = tiles[0];
   var covered = false;
+  var chosen = false;
+  var first = ask.textContent;
+  var same = fig.querySelector('[data-same]');
+  var row = fig.querySelector('.wi-r');
   var right = 0;
   var tried = 0;
   var timers = [];
@@ -30,6 +34,7 @@ BP.figure('fig-what-if', function (fig, kit) {
     wait(function () { mover.setAttribute('data-state', 'done'); }, 1750);
     wait(function () {
       tile.classList.remove('cov');
+      same.hidden = tile === tiles[0];
       ask.textContent = words(tile);
       kit.say((before || '') + name.textContent + ': ' + words(tile));
     }, 2350);
@@ -37,10 +42,13 @@ BP.figure('fig-what-if', function (fig, kit) {
   function hang(tile) {
     stop();
     now = tile;
+    chosen = true;
     tiles.forEach(function (one) { one.querySelector('.wi-t').setAttribute('aria-pressed', String(one === tile)); });
     slot.innerHTML = tile.querySelector('svg').innerHTML;
     name.textContent = tile.querySelector('b').textContent;
     mover.setAttribute('data-state', 'ready');
+    same.hidden = true;
+    if (row.scrollWidth > row.clientWidth) row.scrollTo({ left: tile.offsetLeft - (row.clientWidth - tile.offsetWidth) / 2, behavior: kit.reduced() ? 'auto' : 'smooth' });
     var hidden = tile.classList.contains('cov');
     guess.hidden = !hidden;
     again.hidden = hidden;
@@ -74,7 +82,7 @@ BP.figure('fig-what-if', function (fig, kit) {
     });
   });
   again.addEventListener('click', function () { dip(now); });
-  cover.addEventListener('click', function () {
+  function hide() {
     covered = !covered;
     right = 0;
     tried = 0;
@@ -84,7 +92,34 @@ BP.figure('fig-what-if', function (fig, kit) {
     score();
     if (covered) hang(tiles[1]);
     else hang(now);
-  });
+  }
+  cover.addEventListener('click', hide);
+  function start() {
+    var open = cover.cloneNode(false);
+    open.removeAttribute('aria-pressed');
+    open.removeAttribute('data-cover');
+    open.textContent = 'Show all the answers';
+    covered = true;
+    tiles.forEach(function (one) { one.classList.add('cov'); });
+    score();
+    ask.textContent = 'Change one thing: press a name. Then guess what comes out of the bath.';
+    cover.hidden = true;
+    cover.parentNode.insertBefore(open, cover);
+    open.addEventListener('click', function () {
+      open.remove();
+      cover.removeAttribute('hidden');
+      cover.focus({ preventScroll: true });
+      covered = false;
+      right = 0;
+      tried = 0;
+      tiles.forEach(function (one) { one.classList.remove('cov'); });
+      score();
+      tally.textContent = '';
+      if (chosen) hang(now); else ask.textContent = first;
+    });
+  }
+  same.querySelector('svg').innerHTML = tiles[0].querySelector('svg').innerHTML;
   panel.hidden = false;
   fig.classList.add('live');
+  start();
 });

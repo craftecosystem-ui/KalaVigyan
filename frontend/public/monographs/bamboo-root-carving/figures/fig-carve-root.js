@@ -4,11 +4,12 @@ BP.figure('fig-carve-root', function (fig, kit) {
   var still = fig.querySelector('.cr-still'), live = fig.querySelector('.cr-live'), turner = fig.querySelector('.cr-turn');
   var canvas = fig.querySelector('canvas'), pen = canvas.getContext('2d'), words = fig.querySelector('.cr-say'), chisel = fig.querySelector('[data-act="chisel"]');
   var pictures = Array.prototype.slice.call(still.querySelectorAll('img'));
-  var layers = [document.createElement('canvas'), document.createElement('canvas')];
-  layers.forEach(function (layer) { layer.width = W; layer.height = H; });
-  var before, cut, part, last, done, slipped, way, limit = 2, turned = fig.querySelector('[data-act="turn"]');
+  var layers = [document.createElement('canvas'), document.createElement('canvas'), document.createElement('canvas')], marks = document.createElement('canvas');
+  layers.concat(marks).forEach(function (layer) { layer.width = W; layer.height = H; });
+  var TOOLS = { plain: { level: 0, r: 44, step: 30 }, rock: { level: 1, r: 40, step: 34 }, khail: { level: 2, r: 32, step: 18 } }, rack = Array.prototype.slice.call(fig.querySelectorAll('[data-tool]')), tool = 'plain', right, wrong, since;
+  var before, cut, part, last, done, slipped, way, turned = fig.querySelector('[data-act="turn"]');
   var EDGE = [[300, 130], [360, 180], [440, 204], [600, 207], [650, 195], [710, 172], [763, 156], [831, 143], [960, 132], [990, 128]];
-  var SEEN = { hang: 'The dug root, lying, its roots hanging down', laid: 'The half carved root, lying', up: 'The root set on its cut end, its roots standing up', block: 'The root, partly cut to a rough block', deep: 'The block, with a face coming out of it', slow: 'The block, with a face coming out of it', neck: 'A laughing face on a neck that is still rough', done: 'A laughing face, the roots standing up as its hair', beard: 'The carved head upside down, its hair hanging as a beard' };
+  var SEEN = { hang: 'The dug root, lying, its roots hanging down', laid: 'The half carved root, lying', up: 'The root set on its cut end, its roots standing up', block: 'The root, partly cut to a rough block', deep: 'The block, with a face coming out of it', slow: 'The block, with a face coming out of it', neck: 'A laughing face on a neck that is still rough', fine: 'A roughed out face, its wrinkles, moustache and eyes still to be cut', plain: 'The root, with flat marks across it', rock: 'The root, with rough bites in it', khail: 'The root, with thin grooves in it', done: 'A laughing face, the roots standing up as its hair', beard: 'The carved head upside down, its hair hanging as a beard' };
   var PARTS = [[[340, 394, 134, 45]], [[340, 573, 108, 108]], [[340, 816, 160, 172]], [[206, 573, 76, 170], [474, 573, 76, 170]], [[340, 698, 116, 72]], [[279, 524, 45, 32], [401, 524, 45, 32]]];
   function edge(y) {
     for (var i = 1; i < EDGE.length; i += 1) if (y <= EDGE[i][0]) { var a = EDGE[i - 1], b = EDGE[i]; return a[1] + (b[1] - a[1]) * Math.max(0, y - a[0]) / (b[0] - a[0]); }
@@ -17,10 +18,14 @@ BP.figure('fig-carve-root', function (fig, kit) {
   function eye(x, y) { return y > 488 && y < 560 && Math.abs(Math.abs(x - W / 2) - 61) < 46; }
   function show() {
     pen.clearRect(0, 0, W, H);
-    pen.drawImage(pictures[2], 0, 0, W, H);
+    pen.drawImage(pictures[3], 0, 0, W, H);
     if (done) return;
+    pen.drawImage(layers[2], 0, 0);
     pen.drawImage(layers[1], 0, 0);
     pen.drawImage(layers[0], 0, 0);
+    pen.globalCompositeOperation = 'source-atop';
+    pen.drawImage(marks, 0, 0);
+    pen.globalCompositeOperation = 'source-over';
   }
   function say(key) {
     if (words.getAttribute('data-k') === key) return;
@@ -49,19 +54,61 @@ BP.figure('fig-carve-root', function (fig, kit) {
     if (y < 420 || Math.abs(x - W / 2) + R < out) return;
     c.clearRect(side < 0 ? 0 : W / 2 + out, y - R * 0.9, W / 2 - out, R * 1.8);
   }
-  function stamp(x, y, angle, speed) {
-    if (done) return;
-    var cx = Math.floor(x / CELL), cy = Math.floor(y / CELL), at = Math.min(limit - 1, before[cy * NX + cx] || 0);
-    if (at >= 1 && eye(x, y) && speed > 0.5) { slipped = true; return; }
-    if (at >= 1) gouge(layers[1], x, y, R, angle);
-    gouge(layers[0], x, y, R + 4, angle);
-    clear(x, y);
-    for (var j = -2; j <= 2; j += 1) for (var i = -2; i <= 2; i += 1) {
-      var X = cx + i, Y = cy + j, mx = (X + 0.5) * CELL, my = (Y + 0.5) * CELL;
-      if (X < 0 || Y < 0 || X >= NX || Y >= NY || Math.hypot(mx - x, my - y) > R * 0.95) continue;
-      if (speed > 0.5 && at >= 1 && eye(mx, my)) { slipped = true; continue; }
-      cut[Y * NX + X] = Math.max(cut[Y * NX + X], at + 1);
+  function mark(x, y, angle, name) {
+    if (y < 400 || Math.abs(x - W / 2) > edge(y) + 24) return;
+    var c = marks.getContext('2d'), light = 'rgba(255, 236, 190, ', dark = 'rgba(58, 32, 14, ', shade;
+    c.save();
+    c.translate(x, y);
+    c.rotate(angle);
+    if (name === 'plain') {
+      shade = c.createLinearGradient(-26, 0, 26, 0);
+      shade.addColorStop(0, light + '0.55)'); shade.addColorStop(0.75, light + '0.12)'); shade.addColorStop(1, dark + '0.5)');
+      c.fillStyle = shade;
+      c.fillRect(-26, -34, 52, 68);
+      c.strokeStyle = dark + '0.45)'; c.lineWidth = 2;
+      c.beginPath(); c.moveTo(-26, -34); c.lineTo(26, -34); c.moveTo(-26, 34); c.lineTo(26, 34); c.stroke();
+    } else if (name === 'rock') {
+      shade = c.createRadialGradient(-7, -8, 3, 0, 0, 27);
+      shade.addColorStop(0, dark + '0.5)'); shade.addColorStop(0.7, dark + '0.14)'); shade.addColorStop(1, light + '0.6)');
+      c.fillStyle = shade;
+      c.beginPath();
+      for (var i = 0; i < 8; i += 1) { var q = i / 8 * 6.283, k = 20 + 9 * Math.abs(Math.sin(i * 2.1 + x * 0.11 + y * 0.07)); c.lineTo(Math.cos(q) * k, Math.sin(q) * k); }
+      c.closePath(); c.fill();
+    } else {
+      c.lineCap = 'round';
+      c.lineWidth = 9; c.strokeStyle = dark + '0.5)';
+      c.beginPath(); c.moveTo(-15, 0); c.quadraticCurveTo(0, 4, 15, 0); c.stroke();
+      c.lineWidth = 2.5; c.strokeStyle = light + '0.75)';
+      c.beginPath(); c.moveTo(-15, 5.5); c.quadraticCurveTo(0, 9.5, 15, 5.5); c.stroke();
     }
+    c.restore();
+  }
+  function stamp(x, y, angle, speed, plainly) {
+    if (done) return;
+    var of = TOOLS[tool], level = of.level, r = of.r, cx = Math.floor(x / CELL), cy = Math.floor(y / CELL), at = before[cy * NX + cx] || 0, on = y > 330 && Math.abs(x - W / 2) < edge(y) + 40;
+    if (tool === 'khail' && at === 2 && eye(x, y) && speed > 0.5) {
+      if (!slipped) for (var s = -3; s <= 3; s += 1) mark(x + Math.cos(angle) * s * 16, y + Math.sin(angle) * s * 16, angle, 'khail');
+      slipped = true;
+      return;
+    }
+    if (at === level) {
+      right += 1;
+      for (var l = 0; l <= level; l += 1) gouge(layers[l], x, y, r + (level - l) * 4, angle);
+      if (level > 0) gouge(marks, x, y, r, angle);
+      if (!level) clear(x, y);
+      for (var j = -2; j <= 2; j += 1) for (var i = -2; i <= 2; i += 1) {
+        var X = cx + i, Y = cy + j, mx = (X + 0.5) * CELL, my = (Y + 0.5) * CELL;
+        if (X < 0 || Y < 0 || X >= NX || Y >= NY || Math.hypot(mx - x, my - y) > r * 0.95 || before[Y * NX + X] !== level) continue;
+        cut[Y * NX + X] = level + 1;
+      }
+    } else if (on) wrong += 1;
+    since += 1;
+    if (!plainly && (since * 16 >= of.step || since === 1) && !(level === 2 && at === 2 && eye(x, y))) { since = 0; mark(x, y, angle, tool); }
+  }
+  function take(name, speak) {
+    tool = name;
+    rack.forEach(function (button) { button.setAttribute('aria-pressed', String(button.getAttribute('data-tool') === name)); });
+    if (speak) kit.say(fig.querySelector('[data-tool="' + name + '"]').textContent.replace(/\s+/g, ' ').trim() + ' is in your hand.');
   }
   function tidy() {
     layers.forEach(function (layer, at) {
@@ -96,7 +143,7 @@ BP.figure('fig-carve-root', function (fig, kit) {
     return true;
   }
   function look() {
-    var all = 0, one = 0, two = 0, eyes = 0, open = 0, neck = 0, bare = 0;
+    var all = 0, one = 0, two = 0, three = 0, eyes = 0, open = 0, neck = 0, bare = 0;
     cut.forEach(function (v, n) {
       var x = (n % NX + 0.5) * CELL, y = (Math.floor(n / NX) + 0.5) * CELL;
       if (y > 745 && Math.abs(x - 340) < 105) { neck += 1; if (v > 0) bare += 1; }
@@ -104,16 +151,18 @@ BP.figure('fig-carve-root', function (fig, kit) {
       all += 1;
       if (v > 0) one += 1;
       if (v > 1) two += 1;
-      if (eye(x, y)) { eyes += 1; if (v > 1) open += 1; }
+      if (v > 2) three += 1;
+      if (eye(x, y)) { eyes += 1; if (v > 2) open += 1; }
     });
-    return { one: one / all, two: two / all, eyes: open / eyes, neck: bare / neck };
+    return { one: one / all, two: two / all, three: three / all, eyes: open / eyes, neck: bare / neck };
   }
   function tell() {
     var f = look();
-    var face = f.two > 0.8 && f.eyes > 0.75;
-    if (!done && face && f.neck > 0.7) { done = true; show(); }
+    var face = f.three > 0.74 && f.eyes > 0.7, off = wrong > 0 && right < wrong * 0.25;
+    if (!done && face && f.neck > 0.6) { done = true; show(); }
     set();
-    say(done ? 'done' : slipped ? 'slow' : face ? 'neck' : f.two > 0.12 ? 'deep' : f.one > 0.25 ? 'block' : 'up');
+    say(done ? 'done' : slipped ? 'slow' : off ? tool : face ? 'neck' : f.two > 0.62 ? 'fine' : f.two > 0.12 ? 'deep' : f.one > 0.25 ? 'block' : 'up');
+    right = 0; wrong = 0;
   }
   function set() {
     turner.classList.toggle('lying', way === 'lying');
@@ -128,8 +177,10 @@ BP.figure('fig-carve-root', function (fig, kit) {
   }
   function fresh() {
     cut = []; for (var i = 0; i < NX * NY; i += 1) cut.push(0);
-    before = cut.slice(); part = 0; last = null; done = false; slipped = false; way = 'lying';
+    before = cut.slice(); part = 0; right = 0; wrong = 0; since = 0; last = null; done = false; slipped = false; way = 'lying';
     layers.forEach(function (layer, at) { var c = layer.getContext('2d'); c.clearRect(0, 0, W, H); c.drawImage(pictures[at], 0, 0, W, H); });
+    marks.getContext('2d').clearRect(0, 0, W, H);
+    take('plain', false);
     set();
     show();
     say('hang');
@@ -137,19 +188,18 @@ BP.figure('fig-carve-root', function (fig, kit) {
   function next() {
     if (way !== 'up') { turn(); if (!done) return; }
     if (done) return;
-    var deep = part >= 5, zones = PARTS[deep ? Math.min(5, part - 5) : part], shut = part < 10 ? cut.slice() : null, kept = document.createElement('canvas');
-    kept.width = W; kept.height = H; kept.getContext('2d').drawImage(layers[1], 0, 0);
+    var level = Math.min(2, Math.floor(part / 3)), eyes = part >= 9, zones = eyes ? PARTS[5] : [[0, 1], [3], [2, 4]][part % 3].reduce(function (all, n) { return all.concat(PARTS[n]); }, []), name = ['plain', 'rock', 'khail'][level];
+    var shut = level === 2 && !eyes ? cut.slice() : null, kept = document.createElement('canvas');
+    kept.width = W; kept.height = H; kept.getContext('2d').drawImage(layers[2], 0, 0);
+    take(name, false);
     slipped = false;
-    limit = deep ? 2 : 1;
+    before = cut.slice();
     zones.forEach(function (z) {
-      for (var pass = 0; pass < (deep ? 2 : 1); pass += 1) {
-        before = cut.slice();
-        for (var y = z[1] - z[3]; y <= z[1] + z[3]; y += 24) for (var x = z[0] - z[2]; x <= z[0] + z[2]; x += 28) stamp(x + (y % 3) * 5, y, x * 0.1, 0);
-      }
+      var close = level === 2 ? 26 : 30, n = 0;
+      for (var y = z[1] - z[3]; y <= z[1] + z[3]; y += close) for (var x = z[0] - z[2]; x <= z[0] + z[2]; x += close) { stamp(x + (n % 3) * 4, y, (n % 5) * 0.12 - 0.24, 0, true); n += 1; if (n % (level === 2 ? 2 : 3) === 0 && !eyes) mark(x + (n % 4) * 5, y + (n % 7) * 3, (n % 5) * 0.2 - 0.4, name); }
     });
-    limit = 2;
-    if (shut && deep) {
-      var c = layers[1].getContext('2d');
+    if (shut) {
+      var c = layers[2].getContext('2d');
       c.save();
       c.beginPath();
       [279, 401].forEach(function (x) { c.moveTo(x + 52, 524); c.ellipse(x, 524, 52, 40, 0, 0, 6.2832); });
@@ -157,19 +207,23 @@ BP.figure('fig-carve-root', function (fig, kit) {
       c.clearRect(0, 0, W, H);
       c.drawImage(kept, 0, 0);
       c.restore();
-      cut = cut.map(function (v, n) { return eye((n % NX + 0.5) * CELL, (Math.floor(n / NX) + 0.5) * CELL) ? Math.max(shut[n], Math.min(1, v)) : v; });
+      cut = cut.map(function (v, n) { return eye((n % NX + 0.5) * CELL, (Math.floor(n / NX) + 0.5) * CELL) ? Math.min(2, shut[n]) : v; });
     }
     part += 1;
+    right = 1; wrong = 0;
     tidy();
-    if (part > 10) { done = true; set(); }
+    if (part > 9) { done = true; set(); }
     show();
     tell();
+    if (!done && part < 3) say('up');
+    if (!done && part === 3) say('block');
+    if (!done && part === 6) say('fine');
   }
   function spot(event) { var b = canvas.getBoundingClientRect(); return { x: (event.clientX - b.left) / b.width * W, y: (event.clientY - b.top) / b.height * H, t: event.timeStamp }; }
   canvas.addEventListener('pointerdown', function (event) {
     if (way !== 'up' || done || event.button || (event.pointerType === 'touch' && !live.classList.contains('cutting'))) return;
     canvas.setPointerCapture(event.pointerId);
-    before = cut.slice(); slipped = false; last = spot(event);
+    before = cut.slice(); slipped = false; right = 0; wrong = 0; since = 0; last = spot(event);
     stamp(last.x, last.y, 0, 0);
     show();
   });
@@ -188,6 +242,12 @@ BP.figure('fig-carve-root', function (fig, kit) {
   turned.addEventListener('click', turn);
   fig.querySelector('[data-act="cut"]').addEventListener('click', next);
   fig.querySelector('[data-act="fresh"]').addEventListener('click', fresh);
+  rack.forEach(function (button) {
+    button.addEventListener('click', function () {
+      take(button.getAttribute('data-tool'), true);
+      if (window.matchMedia('(pointer: coarse)').matches && !live.classList.contains('cutting')) chisel.click();
+    });
+  });
   chisel.addEventListener('click', function () {
     var on = live.classList.toggle('cutting');
     chisel.setAttribute('aria-pressed', String(on));

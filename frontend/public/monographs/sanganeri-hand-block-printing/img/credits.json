@@ -1293,6 +1293,21 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-03",
       "changes": null
+    },
+    "field-dyestuffs-e786aec4ffd7": {
+      "files": [
+        "field-dyestuffs-e786aec4ffd7-360.jpg",
+        "field-dyestuffs-e786aec4ffd7-500.jpg",
+        "field-dyestuffs-e786aec4ffd7-960.jpg"
+      ],
+      "shows": "Two ribbed brown fruits, one split, beside clear crystals, bark and amber resin on a green sheet",
+      "author": "Madan Mohan Choudhry",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/e786aec4-ffd7-5a31-a145-d4cf2a6901e7",
+      "via": "Field Repository",
+      "retrieved": "2026-12-31",
+      "changes": "resized"
     }
   }
 }

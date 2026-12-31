@@ -4798,5 +4798,25 @@
   "grade": "C",
   "group": "Press and web",
   "reason": "A geology website’s article that names its papers"
+ },
+ "https://whc.unesco.org/en/list/249": {
+  "kind": "UNESCO’s World Heritage listing",
+  "grade": "A",
+  "group": "Government records",
+  "reason": "UNESCO World Heritage Centre page of the listed monuments"
+ },
+ "https://archive.org/stream/dli.jZY9lup2kZl6TuXGlZQdjZM9k0Iy.TVA_BOK_0009006/TVA_BOK_0009006_Pallava_Architecture_djvu.txt": {
+  "kind": "Archaeological Survey of India memoir",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Longhurst’s memoir on Pallava architecture, in the 1998 reprint"
+ },
+ "https://kalavigyan.vercel.app/voices/447a689e-c08f-503d-b0a6-e03305c32ec3": {
+  "kind": "recording transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recording at the Centre's 2026 stone craft workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
  }
 }

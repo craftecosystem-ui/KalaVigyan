@@ -247,6 +247,7 @@ function worked(held) {
     if (kept.length) fact.citations = kept;
     else if (fact.citations.length) console.warn(`warning: a fact rests only on a source marked hide; it stays cited to it: ${fact.citations.map((citation) => held.sources[citation.sourceId]?.title).join("; ")}`);
   }
+  const bare = (href) => (href ?? "").split("?")[0];
   const groups = new Map();
   const grouped = (key, id) => groups.set(key, [...(groups.get(key) ?? []), id]);
   const byUrl = new Map();
@@ -269,6 +270,7 @@ function worked(held) {
     const best = ids.map((id) => held.sources[id].reliability).filter((grade) => GRADE_ORDER.includes(grade)).sort((a, b) => GRADE_ORDER.indexOf(a) - GRADE_ORDER.indexOf(b))[0];
     if (best && !held.sources[first].classed && !classed) held.sources[first].reliability = best;
     for (const id of ids) canonical.set(id, first);
+    if (ids.some((id) => listed.has(id))) held.sources[first].also = ids.filter((id) => held.sources[id].title !== held.sources[first].title && bare(held.sources[id].url) !== bare(held.sources[first].url)).map((id) => ({ title: held.sources[id].title, href: held.sources[id].href }));
   }
   for (const fact of Object.values(held.facts)) {
     for (const citation of fact.citations) citation.sourceId = canonical.get(citation.sourceId) ?? citation.sourceId;
@@ -642,7 +644,8 @@ function sourceList(held, numbers, counts, drawnCounts) {
       const supports = supportLine(counts.get(id) ?? 0, drawnCounts.get(id) ?? 0);
       const from = source.page !== ownPage ? `<span class="mg">From the ${escaped(names.get(source.page) ?? source.page)} monograph</span>` : "";
       const link = source.href ? `<a class="kv-src-link" href="${escaped(source.href)}" rel="noopener" target="_blank">Open the source<span class="vh">: ${escaped(shortTitle(source.title))}</span></a>` : "";
-      return `<li class="kv-src-li"><button type="button" class="src" data-g="g${n}" aria-pressed="false"><b>${n}</b><span class="src-main"><span class="src-t">${escaped(source.title)}</span><small>${by ? `<span>${escaped(by)}</span>` : ""}${grade}<span>${supports}</span></small>${from}</span></button>${link}</li>`;
+      const also = (source.also ?? []).map((one) => `<a class="kv-src-link also" href="${escaped(one.href)}" rel="noopener" target="_blank">Also cited: ${escaped(shortTitle(one.title))}</a>`).join("");
+      return `<li class="kv-src-li"><button type="button" class="src" data-g="g${n}" aria-pressed="false"><b>${n}</b><span class="src-main"><span class="src-t">${escaped(source.title)}</span><small>${by ? `<span>${escaped(by)}</span>` : ""}${grade}<span>${supports}</span></small>${from}</span></button>${link}${also}</li>`;
     });
     return rows.length ? `<div class="src-group"><h3>${title}</h3><ul>${rows.join("")}</ul></div>` : "";
   }).join("");

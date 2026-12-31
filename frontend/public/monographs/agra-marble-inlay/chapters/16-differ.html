@@ -32,6 +32,24 @@
 #fig-differ .dr-legend li { display: block; position: relative; padding-inline-start: 30px; }
 #fig-differ .dr-legend i { position: absolute; inset-inline-start: 0; top: 0.3em; width: 22px; height: 12px; background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); border: 1px solid var(--rule-strong); }
 @media print { #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: grid; column-count: auto; grid-template-columns: minmax(0, 1fr); } }
+#fig-close .fig-stage img { display: block; width: 100%; height: auto; max-height: 86vh; object-fit: cover; border-radius: var(--radius-plate); }
+#fig-close .mk-last { margin-block: 0; padding-block: 28px 16px; }
+#fig-close .mk-last p { margin: 0; max-width: 24em; font: 400 var(--text-h2)/1.3 var(--font-reading); color: var(--ink-1); text-wrap: balance; }
+#fig-close .mk-last footer { margin-top: 10px; font: 500 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1200px) { .spread > #fig-close { grid-column: 1 / -1; } }
+#take-along { margin-top: 24px; padding-top: 28px; border-top: 1px solid var(--rule-strong); }
+#take-along .tk-t { font: 480 var(--text-h2)/var(--lh-h2) var(--font-headline); color: var(--ink-1); }
+#take-along .tk-l { display: grid; gap: 18px 28px; margin: 18px 0 0; padding: 0; list-style: none; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
+#take-along .tk-l b { display: block; font-weight: 600; }
+#take-along .tk-next { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center; margin-top: 28px; border: 1px solid var(--rule-strong); border-radius: var(--radius-plate); overflow: hidden; color: var(--ink-1); text-decoration: none; background: var(--raised); }
+#take-along .tk-next:hover .tk-n { text-decoration: underline; }
+#take-along .tk-next img { display: block; width: 100%; height: 100%; min-height: 112px; object-fit: cover; }
+#take-along .tk-next > span { display: grid; gap: 4px; padding: 14px 16px 14px 0; }
+#take-along .tk-k { font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#take-along .tk-n { font: 480 var(--text-h3)/1.2 var(--font-headline); }
+#take-along .tk-w { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+@media (min-width: 768px) { #take-along .tk-l { grid-template-columns: repeat(2, minmax(0, 1fr)); } #take-along .tk-next { grid-template-columns: 180px minmax(0, 1fr); } }
+@media (min-width: 1200px) { #take-along .tk-l { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -39,8 +57,9 @@
 <div class="rail"><span class="numeral" data-ch-no></span></div>
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<p class="h-lead" data-drawing="more">Is marble hard? The sources disagree</p>
 <h2 class="t-h2" id="differ-h">Where the sources differ, each reading in its own words, beginning with whether marble is hard</h2>
-<p class="t-lede"><span class="s" data-src="0275c9d0 9b89970f">The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at 3.</span></p>
+<p class="t-lede"><span class="s" data-src="0275c9d0 9b89970f">Is marble hard? The Makrana GI calls its own harder than those of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only 3.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
@@ -57,7 +76,7 @@
 <div class="dr-board" id="fig-differ-board">
 <article class="dr-card" data-group="science" id="fig-differ-hard" aria-labelledby="fig-differ-hard-h">
 <h4 class="dr-q" id="fig-differ-hard-h">Is marble a hard stone?</h4>
-<p class="dr-s"><span class="s" data-src="8002a791 0275c9d0 9b89970f">The GI application for Agra’s inlay calls Indian marble one of the hardest materials to work, and the Makrana GI calls its marble harder than the marbles of Greece and Italy yet easy to work for having no free silica; on the scratch scale calcite, marble’s primary mineral, stands at 3 on its cleavage.</span></p>
+<p class="dr-s"><span class="s" data-src="8002a791 0275c9d0 9b89970f">The GI application for Agra’s inlay calls the work a combination of carving, inlaying, engraving and sculpture, and Indian marble one of the hardest materials to work, and the Makrana GI calls its marble harder than the marbles of Greece and Italy yet very easy to work with, for having no free silica; on the scratch scale calcite, the primary mineral in both marble and limestone, which occurs in almost all rock types, stands at 2.5 on {001} and at 3 on its cleavage.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">One of the hardest materials to work</p><blockquote class="dr-quote"><p>As the Indian marble is one of the hardest materials to work, it is not an easy process. This work on stone is a combination of carving, inlaying, engraving and sculpture.</p></blockquote><p class="dr-by">GI Journal 196, Agra Stone Inlay Work, 2024, Application 661, description, p. 8</p></li>
 </ol>
@@ -69,7 +88,7 @@
 </article>
 <article class="dr-card" data-group="science" id="fig-differ-steps" aria-labelledby="fig-differ-steps-h">
 <h4 class="dr-q" id="fig-differ-steps-h">Do the scale’s steps measure how hard a stone is?</h4>
-<p class="dr-s"><span class="s" data-src="2710cd05 65f6a085 b223ac42 08b64e02 c01aeb09">By indentation, calcite, 3 on the Mohs scale, gave 2.2 GPa and fluorite, 4 on it, gave 2.1; ground against quartz at 100, bloodstone gave 167 and red jasper, which contains only granular quartz, 54; and Hänni, Brunk and Franz attribute grinding hardness to a blend of Mohs hardness and fracture surface energy, the scale’s steps not being proportional.</span></p>
+<p class="dr-s"><span class="s" data-src="2710cd05 65f6a085 b223ac42 08b64e02 c01aeb09">By indentation, calcite, 3 on the Mohs scale, gave 2.2 GPa and fluorite, 4 on it, gave 2.1; ground against quartz at 100, bloodstone gave 167 and red jasper, which contains only granular quartz, 54; and to Hänni, Brunk and Franz grinding hardness seems attributable to a blend of Mohs hardness and fracture surface energy, the scale’s steps not being proportional.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Fluorite, a rank above calcite, measured just below it</p><blockquote class="dr-quote"><p>Mineral Mohs Where from?Single crystalline?Thickness m value (nJ) (nJ) Meyer hardness hardness scale (mm) at =0.1 mmat =1 mm (GPa)</p><p>Calcite 3 USA Single crystalline 1* 1.9 0.068 51 2.2 ± 0.15 #2</p><p>Fluorite 4 Spain Single crystalline 6 1.5 0.035 37 2.1 ± 0.07 #2</p></blockquote><p class="dr-by">Masuda, Loop energy: the hardness of minerals from depth-sensing indentation, Table 2, header (lines 852-853); Table 2, row Calcite (line 856); Table 2, row Fluorite (line 857)</p></li>
 </ol>
@@ -82,7 +101,7 @@
 </article>
 <article class="dr-card" data-group="science" id="fig-differ-lapis" aria-labelledby="fig-differ-lapis-h">
 <h4 class="dr-q" id="fig-differ-lapis-h">How hard is lapis lazuli?</h4>
-<p class="dr-s"><span class="s" data-src="62a90be1 9076989c">The U.S. Geological Survey gives lapis lazuli a hardness of 5 to 5.5 on the Mohs scale, and the GIA 5 to 6, depending on its mix of minerals.</span></p>
+<p class="dr-s"><span class="s" data-src="62a90be1 9076989c">The U.S. Geological Survey describes lapis lazuli as a rock composed mainly of the mineral lazurite, with variable amounts of pyrite and white calcite, and gives it a hardness of 5 to 5.5 on the Mohs scale, and the GIA 5 to 6, depending on its mix of minerals.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">5 to 5.5</p><blockquote class="dr-quote"><p>Lapis lazuli (hardness: 5-5.5 Mohs) A rock composed mainly of the mineral</p><p>lazurite with variable amounts of pyrite (brassy flecks) and white calcite</p></blockquote><p class="dr-by">U.S. Geological Survey, Gemstones, 2011, p. 2, lines 200-201; p. 2, lines 203-204</p></li>
 </ol>
@@ -159,7 +178,7 @@
 </article>
 <article class="dr-card" data-group="making" id="fig-differ-unchanged" aria-labelledby="fig-differ-unchanged-h">
 <h4 class="dr-q" id="fig-differ-unchanged-h">Unchanged since the seventeenth century?</h4>
-<p class="dr-s"><span class="s" data-src="4e30efea bae7a480 d246e660 d070511a c3cae0b4">The GI application says Agra’s stone inlays are made exactly as in 1633, applied now to souvenirs rather than mausoleums, and that the sequence perfected in the 17th century has remained largely unchanged for over 400 years, as Latif had found Agra’s workmen turning out inlay as minute and delicate as in the Mughal emperors’ days; but Seth and Bhatnagar write that the old techniques, tools and designs are the very reason the artisans cannot compete, and Rizwan Khan said a machine cuts a 3-inch stone in at least an hour, against 8 to 12 hours by hand.</span></p>
+<p class="dr-s"><span class="s" data-src="4e30efea bae7a480 d246e660 d070511a c3cae0b4">The GI application says Agra’s stone inlays are made exactly as in 1633, applied now to souvenirs rather than mausoleums, and that the sequence perfected in the 17th century has remained largely unchanged for over 400 years, as Latif had found Agra’s workmen turning out inlay and stone carving as minute and delicate as in the Mughal emperors’ days, and European visitors regarding Agra’s stone-work as its chief speciality; but Seth and Bhatnagar write that the old techniques, tools and designs are the very reason the artisans cannot compete, and Rizwan Khan said a machine cuts a 3-inch stone in at least an hour, against 8 to 12 hours by hand.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Made exactly as in 1633</p><blockquote class="dr-quote"><p>Agra stone inlays -pietra dura or parchin kari are made exactly the same way that they used to be done in 1633, except that the craft is applied to souvenirs rather than mausoleums these days.</p></blockquote><p class="dr-by">GI Journal 196, Agra Stone Inlay Work, 2024, Application 661, proof of origin, p. 9</p></li>
 </ol>
@@ -173,7 +192,7 @@
 </article>
 <article class="dr-card" data-group="stones" id="fig-differ-origins" aria-labelledby="fig-differ-origins-h">
 <h4 class="dr-q" id="fig-differ-origins-h">Where did the stones come from?</h4>
-<p class="dr-s"><span class="s" data-src="a09b9c9e 8b09b080 30a27cb5 a08964cc b9736c19 2b259cc4">Voysey had the agates and carnelians from the Sone, Nerbaddah and Godaveri rivers and the lapis lazuli said to come from Ceylon and Tibet; Latif’s summary of the Taj’s materials has lapis lazuli from Ceylon and turquoises from Tibet; Gems &amp; Gemology has lapis mined in Afghanistan and turquoise from Persia; the V&amp;A’s Agra panel of about 1640 has lapis from Afghanistan and carnelian and agate from the Indian subcontinent; and Deccan Herald lists lapis from Afghanistan, malachite from South Africa, turquoise from Iran and coral from Italy and Japan.</span></p>
+<p class="dr-s"><span class="s" data-src="a09b9c9e 8b09b080 30a27cb5 a08964cc b9736c19 2b259cc4">Voysey had the agates and carnelians from the Sone, Nerbaddah and Godaveri rivers and the lapis lazuli said to come from Ceylon and Tibet; Latif’s summary of the Taj’s materials has lapis lazuli from Ceylon, at Rs. 1,166 a square yard, turquoises from Tibet, and coral from Arabia and the Red Sea; Gems &amp; Gemology has lapis mined in Afghanistan and turquoise from Persia; the V&amp;A’s Agra panel of about 1640 has lapis from Afghanistan and carnelian and agate from the Indian subcontinent; and Deccan Herald lists lapis from Afghanistan, malachite from South Africa, turquoise from Iran and coral from Italy and Japan.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Agates from Indian rivers; lapis from Ceylon and Tibet</p><blockquote class="dr-quote"><p>The Sone, the Nerbaddah and Godaveri rivers are said to produce them in abundance. The great manufacture is at Cambay.</p><p>The Lapis Lazuli I am inclined to think is a foreign stone. I have not hitherto found it in India. It is said to come from Ceylon and from Thibet.</p></blockquote><p class="dr-by">Voysey, On the Building Stones and Mosaic of Akberabad or Agra, 1825, p. 432, lines 12442-12443; p. 432, lines 12429-12431</p></li>
 </ol>
@@ -187,7 +206,7 @@
 </article>
 <article class="dr-card" data-group="stones" id="fig-differ-kinds" aria-labelledby="fig-differ-kinds-h">
 <h4 class="dr-q" id="fig-differ-kinds-h">How many kinds of stone are in the Taj?</h4>
-<p class="dr-s"><span class="s" data-src="47836519 cdfceceb 210336e5">Voysey counted twelve kinds of stone in the mosaic of the Taj and Agra’s other buildings, Outlook Traveller says the Taj is ornamented with 28, and Gems &amp; Gemology that over 40 gem materials have been referenced in the literature.</span></p>
+<p class="dr-s"><span class="s" data-src="47836519 cdfceceb 210336e5">Voysey counted twelve kinds of stone in the mosaic of the Taj and Agra’s other buildings, including the species of calcedony, all but the shelly limestones being used in the Taj; Outlook Traveller says the Taj is ornamented with 28; and Gems &amp; Gemology that over 40 gem materials have been referenced in the literature.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Twelve kinds</p><blockquote class="dr-quote"><p>The stones used in the mosaic of the T[aj], and of the other buildings, are of twelve kinds, including the different species of Calcedony</p><p>The whole of these with the exception of the shelly limestones, are used in the Mosaic of the Taj.</p></blockquote><p class="dr-by">Voysey, On the Building Stones and Mosaic of Akberabad or Agra, 1825, p. 431, lines 12412-12413; p. 432, lines 12427-12428</p></li>
 </ol>
@@ -258,7 +277,7 @@
 </article>
 <article class="dr-card" data-group="makrana" id="fig-differ-bands" aria-labelledby="fig-differ-bands-h">
 <h4 class="dr-q" id="fig-differ-bands-h">How many bands, over what length?</h4>
-<p class="dr-s"><span class="s" data-src="7002c5bb 516d51c6 14e85d7e 12d9a03a">The Geological Survey of India delineates five prominent marble bands, with a cluster of mines about 13 km along the strike; the Makrana GI describes six bands over 20 km; and Gems &amp; Gemology has the quarries stretching more than 22 km.</span></p>
+<p class="dr-s"><span class="s" data-src="7002c5bb 516d51c6 14e85d7e 12d9a03a">The Geological Survey of India delineates five prominent marble bands, with a cluster of mines in 1997-98 about 13 km along the strike; the Makrana GI describes six bands over 20 km; and Gems &amp; Gemology has the quarries that supplied the Taj Mahal stretching more than 22 km.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Five bands; mines over about 13 km</p><blockquote class="dr-quote"><p>Five prominent marble bands have been delineated in the area from geocoded satellite imagery of February 1998.</p><p>During the study period (1997-98) cluster of 800 mines/quarry licenses were reported in the area (Verbal communication DMG, Makrana) extending from Matabhar in the north to Bilu-Mored in the south (approximately 13 km) along the strike</p></blockquote><p class="dr-by">Natani, Geological Survey of India, Makrana mining area, Geomorphological and geological set-up</p></li>
 </ol>
@@ -383,7 +402,7 @@
 </article>
 <article class="dr-card" data-group="history" id="fig-differ-brought" aria-labelledby="fig-differ-brought-h">
 <h4 class="dr-q" id="fig-differ-brought-h">Who brought the technique to India?</h4>
-<p class="dr-s"><span class="s" data-src="d3d10f8b 95ecb969 c9def5c9 48ad2e40 acb33fef b510545f">Gems &amp; Gemology says European artists brought it to work on the Taj, and the V&amp;A that it came from Italy under Jahangir; Outlook Traveller has Shah Jahan bring experts from Persia; Havell found no evidence for the belief that the French goldsmith Austin de Bordeaux designed the Taj’s pietra dura, which he held entirely of the Persian school; and Gems &amp; Gemology also says parchin kari developed independently in India, as Birdwood had held its inlaid work in all probability an indigenous art.</span></p>
+<p class="dr-s"><span class="s" data-src="d3d10f8b 95ecb969 c9def5c9 48ad2e40 acb33fef b510545f">Gems &amp; Gemology says European artists brought it to work on the Taj, and the V&amp;A that it came from Italy under Jahangir; Outlook Traveller has Shah Jahan bring experts from Persia; Havell found no evidence worth considering for the common Anglo-Indian belief that the French goldsmith Austin de Bordeaux designed or superintended the Taj’s pietra dura, which he held entirely of the Persian school; and Gems &amp; Gemology also says parchin kari developed independently in India, as Birdwood had held its inlaid work in all probability an indigenous art.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">European artists</p><blockquote class="dr-quote"><p>European artists brought the technique with them to India to work on the Taj Mahal.</p></blockquote><p class="dr-by">Dirlam, Rogers and Weldon, Gems &amp; Gemology, 2019, Expertise of the Craftsmen</p></li>
 </ol>
@@ -410,7 +429,7 @@
 </article>
 <article class="dr-card" data-group="history" id="fig-differ-india" aria-labelledby="fig-differ-india-h">
 <h4 class="dr-q" id="fig-differ-india-h">When did inlay reach India’s buildings?</h4>
-<p class="dr-s"><span class="s" data-src="aed940b5 df0caecf 2ecf0f1c afc6be1b">Live History India points to the Qila-i-Kuhna mosque of 1540 as one of India’s earliest inlays, credits Humayun with making inlay a feature of Mughal architecture and has the craft arrive in the 16th century, while the Agra gazetteer has inlay on sandstone long practised under the Pathans and Mughals.</span></p>
+<p class="dr-s"><span class="s" data-src="aed940b5 df0caecf 2ecf0f1c afc6be1b">Live History India points to the Qila-i-Kuhna mosque of 1540 as one of India’s earliest inlays, credits Humayun with making inlay a feature of Mughal architecture and has the craft arrive in the 16th century and be transformed under Mughal patronage into parchin kari, while the Agra gazetteer calls stone-inlaying a distinctive craft, often wrongly termed mosaic, that reached its zenith in Itimad-ud-daula, the fort and the Taj Mahal, inlay on sandstone long practised under the Pathans and Mughals.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Delhi, 1540, under Humayun</p><blockquote class="dr-quote"><p>The Qila-i-Kuhna Mosque in Delhi's Purana Qila (1540 CE) showcases one of the earliest examples of inlay work in India, with its mihrab adorned with gold and semi-precious stones.</p><p>Humayun, the second Mughal emperor, is credited with introducing inlay as a significant feature of Mughal architecture.</p><p>In the 16th century, this craft journeyed to India, where it underwent a remarkable transformation under Mughal patronage, becoming the uniquely Indian art of parchin kari.</p></blockquote><p class="dr-by">Live History India, Parchin Kari: A Legacy Carved in Stone, From Rome to the Mughal Courts</p></li>
 </ol>
@@ -435,7 +454,7 @@
 </article>
 <article class="dr-card" data-group="people" id="fig-differ-count" aria-labelledby="fig-differ-count-h">
 <h4 class="dr-q" id="fig-differ-count-h">How many inlay artisans work in Agra?</h4>
-<p class="dr-s"><span class="s" data-src="26c07a6c f49df01b 8a7f9bbe 53d7a8a7">An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 remain, in about 300 families of 5 to 6 artisans each.</span></p>
+<p class="dr-s"><span class="s" data-src="26c07a6c f49df01b 8a7f9bbe 53d7a8a7">An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 parchin kari artisans remain in Agra, in about 300 families of 5 to 6 artisans each.</span></p>
 <ol class="dr-reads">
 <li class="dr-read"><p class="dr-v">Hardly 2,000, from 10,000</p><blockquote class="dr-quote"><p>According to Syed Ikhtiyar Jafri, an activist from Mirza Ghalib Research Institute, Agra, &quot;Fifteen years ago there were around 10,000 marble inlay artists working in Agra but today there are hardly 2,000.&quot;</p></blockquote><p class="dr-by">Deccan Herald, Smooth marble leaves rough edges, paragraph 7</p></li>
 </ol>
@@ -494,6 +513,25 @@
 </div>
 </figure>
 </div>
+<div class="spread"><figure class="kv-fig full mk-close" id="fig-close" data-facts="5a46b4a0" aria-labelledby="fig-close-t">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-close-t">The flower, finished, with a lamp behind it</h3>
+<div class="fig-stage"><img src="/monographs/agra-marble-inlay/drawings/flower-11-1600.webp" srcset="/monographs/agra-marble-inlay/drawings/flower-11-phone-800.webp 800w, /monographs/agra-marble-inlay/drawings/flower-11-1600.webp 1600w" sizes="(min-width: 1200px) 1312px, 100vw" width="1600" height="1000" alt="The inlaid flower in the dark, lit through the slab: the marble glows, the cornelian petals burn orange and red, the turquoise and the black stem stay dark." loading="lazy" decoding="async"></div>
+<blockquote class="mk-last"><p><span class="s" data-src="5a46b4a0">“We are the 16th generation.”</span></p><footer>Asan Khan, inlay artisan of Taj Ganj, Agra, to The Federal, 2024</footer></blockquote>
+<div class="fig-foot"><p class="fig-cap">The flower of <a class="kv-figref inline" href="#fig-flower" data-fig-ref></a>, drawn for this page, not photographed.</p><p class="src-line" data-src-line></p></div>
+</figure></div>
+
+<div class="spread" data-drawing="more"><div class="wide tk" id="take-along">
+<h3 class="tk-t">What to take along</h3>
+<ol class="tk-l">
+<li><b>The bed is soft, the stones are hard.</b> <span><span class="s" data-src="f2b5ac95">In Outlook Traveller’s account the marble is chiselled with a diamond-tipped chisel, while the stones are cut and shaped with a hand-operated machine.</span></span></li>
+<li><b>Two hands and a rod turn the wheel.</b> <span><span class="s" data-src="99637fdd">Lapidaries shape the gemstones on a hand-driven tool called Saan &amp; Kamaani, holding tiny pieces in their fingertips against an emery wheel turned by a cane rod with a leather band.</span></span> <a class="kv-figref inline" href="#fig-cut-petal" data-fig-ref></a></li>
+<li><b>The join is the craft.</b> <span><span class="s" data-src="135aa2f9">Outlook Traveller says the mark of a fine piece of inlay work is that the precious stone seems to have grown out of the marble.</span></span> <a class="kv-figref inline" href="#fig-join-lens" data-fig-ref></a></li>
+<li><b>Marble lets light in.</b> <span><span class="s" data-src="e185d938">Its translucence, the GI journal says, gives Makrana marble a delicate softness that finer-grained marble could never have.</span></span> <a class="kv-figref inline" href="#fig-petal-lamp" data-fig-ref></a></li>
+<li><b>The hands behind it are paid little.</b> <span><span class="s" data-src="8a7f9bbe">Business Standard reported in September 2025 that there are over a thousand pachhikari artists in the Tajganj area alone, all highly skilled but earning a meagre sum.</span></span> <a class="kv-figref inline" href="#fig-mkt-chain" data-fig-ref></a></li>
+</ol>
+<a class="tk-next" href="/crafts/Agates-Of-Cambay"><img src="/monographs/agra-marble-inlay/drawings/cornelian-rough-520.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span><span class="tk-k">The next craft</span><span class="tk-n">Agates of Cambay</span><span class="tk-w">Follow the cornelian back: how a dull stone from Gujarat turns red in the fire, and is ground, bored and strung.</span></span></a>
+</div></div>
 
 </div>
 </section>
