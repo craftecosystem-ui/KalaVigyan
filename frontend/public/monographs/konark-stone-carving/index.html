@@ -1807,7 +1807,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media print { .kv-mast:has(+ #answer) .mast-wheel { margin-inline: 0; } .kv-mast:has(+ #answer) .mw-act, .kv-mast:has(+ #answer) .mw-light { display: none; } .kv-mast:has(+ #answer) .mw-stage { max-height: 90mm; } }
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: 4 / 5; }
 .kv-mast:has(+ #answer) .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-@media (min-width: 1024px) { .kv-mast:has(+ #answer) .plate .ph { width: 100%; aspect-ratio: auto; height: min(56vw, 860px); } .kv-mast:has(+ #answer) .plate .ph img { object-fit: contain; object-position: 50% 50%; } }
+@media (min-width: 1024px) { .kv-mast:has(+ #answer) .kv-mast-grid > .plate .ph { width: 100%; aspect-ratio: auto; height: min(56vw, 860px); } .kv-mast:has(+ #answer) .kv-mast-grid > .plate .ph img { display: block; width: 100%; height: min(56vw, 860px); max-height: none; aspect-ratio: auto; object-fit: contain; object-position: 50% 50%; } }
 @media (min-width: 1024px) {
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: auto; }
 .kv-mast:has(+ #answer) .plate .ph img { height: auto; }
