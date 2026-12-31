@@ -81,6 +81,23 @@ On a map drawn as one north-up SVG, one attribute is enough. Nothing in the draw
 - Not for a map that is not to scale, a plan of a building, or a map of the world.
 - Look at it at each step at 390 and 1440: marks and words keep their size, no word stands on another.
 
+## What the kit does on a phone, by itself
+
+`kit/phone.js` works on the page as it stands, below 768 px; the markup is never changed for it. Wider windows and
+print show everything open, as written.
+
+| What | By itself | To say otherwise |
+|---|---|---|
+| Control and picture on one screen | In a figure with controls the largest drawing or photograph stays at the top while its controls pass, or a low control stays with a tall picture | `data-kv-hold` on the element that is to stay; `data-kv-hold="no"` on the figure for neither |
+| One step per screen, swiped | A list of four or more pictured items in columns under 190 px, without controls in them, gets Back, Next, "Step 3 of 8" and "All 8 steps" | `data-kv-swipe` on a list of any width; `data-kv-swipe="no"` on it or its figure |
+| Notes and sources closed | `.fig-notes`, each figure's `.src-line`, the groups of the source list and the picture credits | Text a reader must not miss does not belong in `.fig-notes` |
+| One credit line | Two or more pictures of a figure with the same author and licence | Nothing to write |
+
+At every width a quiz (`#fig-quiz .qz-list`, `.mk-quiz ol`) asks one question at a time and has "All 16 questions";
+`data-kv-turns="no"` on the figure leaves it whole. After its look the figure says in `data-kv-held` what was
+done: `held above`, `held below`, `fits`, or why nothing could be held: `too tall`, `mixed`, `in a row`, `cut`.
+Two that are too tall need a lower picture at 390, at most 400 px.
+
 ## Which files
 
 | Touch | Leave |
@@ -179,5 +196,8 @@ is always the second form. HTML entities and links are allowed inside.
   to open: `{ "kind": "open", "id": "...", "chapter": "...", "title": "...", "p": [[...]] }`; `plate` may
   hold a picture's markup.
 - `ask`: `{ "kind": "ask", "id": "ask-next", "craft": "CRAFT", "questions": ["..."] }` links to the answers.
+- `close`: the last picture and a maker's sentence before the appendix, both already on the page:
+  `{ "kind": "close", "id": "fig-close", "chapter": "...", "title": "...", "picture": { "src", "srcset", "width", "height", "alt", "credit" },
+  "quote": { "t": "“The words, exactly.”", "src": "FACT-ID" }, "by": "Who said it, where" }`; `credit` is the picture's name in `img/credits.json`.
 - Ids of `kin`, `ground` and `climate` begin with `fig-`; they are figures and get a number. The data sets
   they use are also named in `chapters/data-credits.html`.

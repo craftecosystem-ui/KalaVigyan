@@ -1332,3 +1332,30 @@ main#kv-main:has(.fig-stage.bleed) {
     content-visibility: visible;
   }
 }
+
+.mk-close .fig-stage > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 86vh;
+  object-fit: cover;
+}
+
+.mk-last {
+  margin: 0;
+  padding-block: var(--space-5) var(--space-4);
+}
+
+.mk-last > p {
+  max-width: 24em;
+  margin: 0;
+  font: 400 var(--text-h2) / 1.3 var(--font-reading);
+  text-wrap: balance;
+  color: var(--ink-1);
+}
+
+.mk-last > footer {
+  margin-top: var(--space-3);
+  font: 500 var(--text-ui) / 1.4 var(--font-ui);
+  color: var(--ink-3);
+}

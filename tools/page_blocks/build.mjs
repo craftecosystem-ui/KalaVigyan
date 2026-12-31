@@ -138,6 +138,20 @@ ${block.plate ?? ""}</div>`;
 </div>`;
   },
 
+  close(block) {
+    const { src, srcset, width, height, alt, credit } = block.picture;
+    if (!block.quote?.src) fail(`${block.id}: the closing words need the fact that holds them, in "src"`);
+    if (!src || !width || !height || !alt || !credit) fail(`${block.id}: the picture needs src, width, height, alt and credit`);
+    const facts = block.quote.src.split(/\s+/).join(" ");
+    return `<figure class="kv-fig full kv-made mk-close" id="${block.id}" data-facts="${facts}" aria-labelledby="${block.id}-t">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="${block.id}-t">${block.title}</h3>
+<div class="fig-stage bleed"><img src="${src}"${srcset ? ` srcset="${srcset}"` : ""} sizes="100vw" width="${width}" height="${height}" alt="${attr(alt)}" loading="lazy" decoding="async"></div>
+<blockquote class="mk-last"><p>${said(block.quote)}</p><footer>${prose(block.by)}</footer></blockquote>
+<div class="fig-foot">${block.cap ? `<p class="fig-cap">${prose(block.cap)}</p>` : ""}<p class="credit" data-credit="${credit}"></p><p class="src-line" data-src-line></p></div>
+</figure>`;
+  },
+
   more(block) {
     const groups = block.groups.map((group) => `<div class="mk-group">${group.title ? `<h4>${group.title}</h4>` : ""}${list(group.p).map((one) => `<p>${prose(one)}</p>`).join("\n")}</div>`);
     return `<figure class="wide kv-made mk-more" id="${block.id}"><details><summary>${block.title}</summary>
