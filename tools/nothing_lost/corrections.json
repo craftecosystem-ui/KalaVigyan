@@ -722,7 +722,7 @@
     "page": "bidriware",
     "figure": "fig-cost",
     "was": "Where the rupees went, 1966",
-    "now": "In 1966 the cutting was the dearest step",
+    "now": "In three small pieces of 1966, cutting was the dearest step",
     "reason": "the heading says the finding that the figure's own cited line gives"
   },
   {
@@ -736,7 +736,7 @@
     "page": "bidriware",
     "figure": "fig-schools",
     "was": "Learning after the courts",
-    "now": "Three times, teaching left the family workshop",
+    "now": "Three times, bidri was taught outside the family workshop",
     "reason": "the heading says the finding that the figure's own cited line gives"
   },
   {
@@ -772,6 +772,13 @@
     "page": "bidriware",
     "redrawn": "fig-eighty",
     "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "Three times in the twentieth century teaching bidri was taken out of the family workshop and given a room of its own.",
+    "now": "Three times in the twentieth century bidri was taught outside the family workshop, in a room of its own.",
+    "reason": "the sources tell of schools opened beside the workshops, not that families stopped teaching"
   },
   {
     "page": "blue-pottery-of-jaipur",
