@@ -52,6 +52,7 @@ export function servedItems(given) {
     else visited(node);
   };
   const notes = new Set();
+  const drawnWords = new Map();
   const isRedrawn = (node) => [...redrawn].some((figure) => figure.contains(node));
   const visited = (node) => {
     if (node.nodeType === 3) {
@@ -83,7 +84,8 @@ export function servedItems(given) {
     if (node.hasAttribute("data-src") || node.hasAttribute("data-facts")) put(...(node.getAttribute("data-src") ?? node.getAttribute("data-facts")).split(/\s+/).filter(Boolean).map((fact) => `fact | ${fact}`));
     if (name === "svg" && isRedrawn(node)) {
       const words = [...node.querySelectorAll("text")].filter((text) => !text.parentElement.closest("text")).flatMap((text) => flat([...text.childNodes].map((part) => part.textContent).join(" ")).split(" "));
-      put(...words.filter(Boolean).sort().map((word) => `drawn word | ${word}`));
+      const figure = [...redrawn].find((held) => held.contains(node));
+      drawnWords.set(figure, [...(drawnWords.get(figure) ?? []), ...words.filter(Boolean)]);
       return;
     }
     if (name === "svg") {
@@ -95,6 +97,7 @@ export function servedItems(given) {
   };
   root.normalize();
   visit(root);
+  for (const figure of redrawn) if (figure) items.push(...(drawnWords.get(figure) ?? []).sort().map((word) => `drawn word | ${word}`));
   items.push(...[...moved.values()].flat(), ...[...notes].sort());
   return { items, figures, quotes, tallies, corrected, shaped: shaped.map(Boolean) };
 }
@@ -142,6 +145,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     return flat(copy.textContent);
   };
   const called = (el) => {
+    if (el.matches(".src-line")) return `the sources of ${place(el).id || flat(place(el).textContent).slice(0, 40)}`;
     const copy = document.createElement(el.parentElement?.closest("blockquote, q") ? "blockquote" : "div");
     if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
     copy.append(el.cloneNode(true));
@@ -156,13 +160,18 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
   const found = [...new Set(all(CONTROLS))];
   const controls = [...found.filter((el) => !listed(el)), ...found.filter(listed).sort((a, b) => byName(listed(a), listed(b)))];
   const place = (el) => el.closest("figure, [data-component], section, .bx") ?? root;
+  const numbered = (part) => {
+    const copy = document.createElement("div");
+    copy.append(part.cloneNode(true));
+    return names.rewritten(copy).textContent;
+  };
   const state = (el) => {
     const room = place(el);
     const marks = [...room.querySelectorAll("[aria-pressed], [aria-selected], [aria-expanded], [aria-current], [aria-checked], [aria-valuenow], [hidden], [open], input, select")]
       .filter((part) => !added(part))
       .map((part) => [listed(part) ?? "", part])
       .sort(([a], [b]) => byName(a, b))
-      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : flat(part.getAttribute("aria-label") || part.id || part.textContent).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
+      .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : flat(part.getAttribute("aria-label") || part.id || numbered(part)).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);
     return { words: words(room), lit: [...room.textContent.matchAll(/lights (\d+) sentence/g)].map((said) => Number(said[1])), marks, overlays: document.querySelectorAll("dialog[open], [role=dialog]:not([hidden])").length };
   };
   window.kvEyes = {
