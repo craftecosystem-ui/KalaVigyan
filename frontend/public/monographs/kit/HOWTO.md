@@ -96,6 +96,8 @@ the right.
   `--pp-shirt`, `--pp-trousers` (standing), `--pp-trousers-2` (seated), `--pp-shirt-2` (sari), `--pp-blouse`,
   `--pp-gold`, `--pp-bangle`, `--pp-wood`. Do not style the shapes by a rule with the figure's id: such rules do not
   reach into a `<use>` copy, and the person turns black.
+- Give the figure a pale paper ground (`fill:#F3EFE4`) that stays pale in the dark theme. Straight on a dark page the
+  black hair, the outlines and the line of the floor disappear.
 - These people hold nothing. For a hand on a tool, draw the scene: `tools/people/` has the parts in Python (it needs
   `shapely`). `pose.py` has the postures, `arm2(pen, shoulder, wrist, kind='fist'|'grip_in'|'open')`, `rod`, `hammer`,
   vest, veil, glasses; `finish.py` writes the colours into each shape, with the page's own names if you give them
