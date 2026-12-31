@@ -284,7 +284,7 @@
     "page": "agra-marble-inlay",
     "figure": "work",
     "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
-    "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "now": "At the cooperative in India that a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
     "reason": "A lost word, limit or name of the older page is back (0f5ef5be)."
   },
   {
@@ -361,7 +361,7 @@
     "page": "agra-marble-inlay",
     "figure": "marble",
     "was": "Malachite, as a mineral, has an adamantine lustre and is transparent to",
-    "now": "Malachite, as a mineral, has a hardness of 3.5 to 4 and an adamantine lustre, and is transparent to",
+    "now": "Malachite, as a mineral, 3.5 to 4 in hardness, has an adamantine lustre and is transparent to",
     "reason": "A lost word, limit or name of the older page is back (7cefaa30)."
   },
   {
@@ -375,7 +375,7 @@
     "page": "agra-marble-inlay",
     "figure": "marble",
     "was": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet easy to work, having no free",
-    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work with, having no free",
+    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work, having no free",
     "reason": "A lost word, limit or name of the older page is back (0275c9d0)."
   },
   {
@@ -790,13 +790,6 @@
     "was": "Sir George Birdwood, Watt wrote, upheld it from the nature of its designs as in all probability an indigenous",
     "now": "Sir George Birdwood, Watt reported, upheld the Taj’s inlaid work, from the nature of its designs, as in all probability an indigenous",
     "reason": "A lost word, limit or name of the older page is back (b510545f)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "fig-hist-parents",
-    "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
-    "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
-    "reason": "A lost word, limit or name of the older page is back (863778bb)."
   },
   {
     "page": "agra-marble-inlay",

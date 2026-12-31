@@ -30949,6 +30949,18 @@
         }
       ]
     },
+    "1f24e435-57b1-5c95-8cc9-a1915820771b": {
+      "text": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the 1550s.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "b83a323f-fb8c-5c33-a071-ada4d47a3fa0",
+          "quote": "The technique of creating inlays from coloured stones was practised by the ancient Romans and revived in the 1550s in Rome, where recent archaeological excavations meant that there were abundant supplies of antique marbles to be found.",
+          "locator": "summary"
+        }
+      ]
+    },
     "f076755c-9e3f-5fec-b788-4493df140b1b": {
       "text": "Wikipedia names carnelian, jasper, lapis lazuli, onyx and topaz among the semi-precious stones of the tomb of Itimad-ud-Daulah.",
       "field": "DESIGN",
