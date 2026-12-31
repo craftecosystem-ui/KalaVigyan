@@ -331,12 +331,16 @@ test("a figure that takes another's place tells each of its pieces, by the same 
   expect((await found(now.replace(entry.by, "Another map"), named)).join()).toContain("not on this page");
 });
 
-test("new words that stand elsewhere before them are named with how many stand there", async ({ page: browserPage }) => {
+test("new words that stand elsewhere before them are named or after them are named with how many stand there", async ({ page: browserPage }) => {
   const chapter = (words: string) => MAIN.replace("<main>", `<main><section id="steps">${words}</section>`);
   const was = chapter("<p><b>Plate 3</b> shows it</p><p><b>Plate 4</b>, step 1</p>");
   const now = chapter("<p><b>Plate 3</b> shows it</p><p><b>Plate 3</b>, step 1</p>");
-  const named = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", reason: "the step is of plate 3" };
+  const named = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", reason: "the step is of the third" };
   expect(await losses(browserPage, now, was, [named])).not.toEqual([]);
-  expect(await losses(browserPage, now, was, [{ ...named, after: 1 } as Correction])).toEqual([]);
-  expect(await losses(browserPage, now, was, [{ ...named, after: 2 } as Correction])).not.toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, others: [1, 0] } as Correction])).toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, others: [0, 1] } as Correction])).not.toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, others: [2, 0] } as Correction])).not.toEqual([]);
+  const twice = "<p><b>Plate 4</b>, step 1</p><p><b>Plate 4</b>, step 3</p><p><b>Plate 3</b> shows it</p>";
+  const both = { ...named, reason: "the steps are of the plate before", others: [0, 1] } as Correction;
+  expect(await losses(browserPage, chapter(twice.replaceAll("Plate 4", "Plate 3")), chapter(twice), [both, both])).toEqual([]);
 });

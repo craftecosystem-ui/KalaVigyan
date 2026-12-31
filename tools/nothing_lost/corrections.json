@@ -12028,16 +12028,16 @@
     "figure": "chemistry",
     "was": "Fig. 4",
     "now": "Fig. 3",
-    "after": 1,
-    "reason": "The step belongs to the player of the blue, which is Fig. 3; the live page named the figure after it."
+    "others": [0, 1],
+    "reason": "The step belongs to the player of the blue; the live page gave the number of the figure after it."
   },
   {
     "page": "/crafts/Kutch-Ajrakh/monograph",
     "figure": "chemistry",
     "was": "Fig. 4",
     "now": "Fig. 3",
-    "after": 1,
-    "reason": "The step belongs to the player of the blue, which is Fig. 3; the live page named the figure after it."
+    "others": [0, 1],
+    "reason": "The step belongs to the player of the blue; the live page gave the number of the figure after it."
   },
   {
     "page": "/crafts/Kutch-Ajrakh/monograph",

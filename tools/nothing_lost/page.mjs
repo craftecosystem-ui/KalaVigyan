@@ -142,8 +142,8 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
     const nodes = [];
     while (walker.nextNode()) for (let times = walker.currentNode.data.split(one[side]).length - 1; times > 0; times -= 1) nodes.push(walker.currentNode);
     const named = corrections.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length;
-    const before = side === "now" ? (one.after ?? 0) : 0;
-    return nodes.length === named + before && nodes.slice(before).every((node) => el.contains(node));
+    const [before, after] = side === "now" ? (one.others ?? [0, 0]) : [0, 0];
+    return nodes.length === named + before + after && nodes.slice(before, before + named).every((node) => el.contains(node));
   });
   const words = (el) => {
     const copy = document.createElement("div");
@@ -172,17 +172,17 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
     for (const part of copy.querySelectorAll("*")) part.after(" ");
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
     const said = flat(copy.textContent);
-    const split = fit.filter((one, at) => !one.after && Math.min(one.was.length, one.now.length) > WHOLE && placed[at][side] !== placed[at].named && (el.closest(`[id="${one.figure}"]`) || el.querySelector(`[id="${one.figure}"]`)));
+    const split = fit.filter((one, at) => !one.others && Math.min(one.was.length, one.now.length) > WHOLE && placed[at][side] !== placed[at].named && (el.closest(`[id="${one.figure}"]`) || el.querySelector(`[id="${one.figure}"]`)));
     return dayOfReading(split.reduce((text, one) => (text.split(flat(one[side])).length === 2 ? text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`) : text), said));
   };
   const holds = (el, one) => {
     const chapter = el.closest(`[id="${one.figure}"]`);
-    if (!chapter || !one.after || side === "was") return Boolean(chapter);
+    if (!chapter || !one.others || side === "was") return Boolean(chapter);
     const walker = document.createTreeWalker(chapter, 4);
     const nodes = [];
     while (walker.nextNode()) if (walker.currentNode.data.includes(one.now)) nodes.push(walker.currentNode);
     const named = corrections.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length;
-    return nodes.slice(one.after, one.after + named).some((node) => el.contains(node));
+    return nodes.slice(one.others[0], one.others[0] + named).some((node) => el.contains(node));
   };
   const asCorrected = (el, said) => corrections.filter((one) => holds(el, one)).reduce((text, one) => text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`), said);
   const called = (el) => {
