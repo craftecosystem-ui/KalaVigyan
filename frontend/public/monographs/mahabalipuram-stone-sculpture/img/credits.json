@@ -1123,6 +1123,62 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-23",
       "changes": "a detail of the photograph; resized"
+    },
+    "next-konark-alasa-kanya-natamandira": {
+      "files": [
+        "next-konark-alasa-kanya-natamandira-500.jpg",
+        "next-konark-alasa-kanya-natamandira-960.jpg"
+      ],
+      "shows": "An alasa kanya from the natamandira (dance hall) of the Sun Temple, Konark, circa 13th century CE",
+      "author": "SpeakingArch",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alasya_Kanya_from_the_Natyamandap_of_the_Sun_Temple,_Konark,_Orissa_,_circa_13th_century_CE.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "next-agra-fort-inlaid-flower-panel": {
+      "files": [
+        "next-agra-fort-inlaid-flower-panel-500.jpg",
+        "next-agra-fort-inlaid-flower-panel-960.jpg"
+      ],
+      "shows": "A flowering plant inlaid in stone in a panel inside Agra Fort",
+      "author": "Vijay Tiwari09",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:PRECIOUS_STONE_WORKS_INSIDE_AGRA_FORT_(13).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-03",
+      "changes": null
+    },
+    "next-beads-ur-cemetery": {
+      "files": [
+        "next-beads-ur-cemetery-500.jpg",
+        "next-beads-ur-cemetery-960.jpg"
+      ],
+      "shows": "Six long carnelian beads found in the royal cemetery at Ur, British Museum",
+      "author": "Zunkir",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Harappan_carnelian_beads_-_Ur_cemetery.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-23",
+      "changes": "resized"
+    },
+    "hammer-over-chisel": {
+      "files": [
+        "hammer-over-chisel-500.jpg",
+        "hammer-over-chisel-960.jpg"
+      ],
+      "shows": "A hammer lifted over a short chisel held upright in the other hand, on a small dark figure, close",
+      "author": "Sissssou",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/42150899@N02/4109446948",
+      "via": "Flickr",
+      "retrieved": "2026-12-31",
+      "changes": "a detail of a photograph shown on this page; resized; sharpened"
     }
   }
 }

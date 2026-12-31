@@ -49,6 +49,9 @@ drawing (`.fig-stage`) goes to the edges; the words keep to the page's margins.
 
 ## The map of India on every map
 
+`kit/india.json` (India's outline after the Survey of India, its states and the land around it) is made from files the
+site already uses, beyond them Natural Earth 1:50m: `python tools/india_zoom/build.py`.
+
 Every map of a page has the button "On the map of India", named steps from India to the place, `+` and `−`,
 "Back to the start", drag, two fingers, the wheel once the map has been pressed, and the keyboard (arrows, `+`,
 `-`, `0`). `kit/map.js` does all of it; `kit/india.json` holds the outline and the states once for all pages.
@@ -89,7 +92,8 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
 ## How to check
 
 1. The stitch passes, and its count of sentences, sources and figures is not lower than before.
-2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's stored page with yours. Every
+2. Nothing is lost: `node tools/nothing_lost/check.mjs SLUG` compares main's page, served by main's own
+   code, with yours. Every
    sentence, citation, credit, link, picture, drawing and figure of main must be there, unchanged and in its
    order; whatever is seen on main at 360, 1440 and 1920 must still be seen; every control of main is used on
    both pages at 1440 and must be free to press and end the same. It prints what is missing and fails. Every
@@ -101,6 +105,12 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    the page, the figure's id, the exact text on main, the exact text now and the reason, "Fig. 7" written
    as `Fig. #id-of-the-figure`; both texts must stand in that figure as often as they are named, or the
    check fails. One not made yet, or already on main, excuses nothing.
+   A figure drawn anew is named there as `{"page", "redrawn": "id-of-the-figure", "reason"}`: its drawing
+   may change, but every word and number in it, every line, link, picture, fact and control must still be
+   there. A block put elsewhere is `{"page", "moved": "its first 20 letters or more, or #its-id", "reason"}`:
+   its place may change, not what it holds. A sentence said differently is the exact text on main and now.
+   Answers that now begin covered are `{"page", "covered": "id-of-the-figure", "by": "words of the button that
+   opens them all", "reason"}`: the check presses that button first and then asks for all that main shows.
 3. Look at it at 360, 1440, 1920 and 2560, in light and dark, with larger text and with motion reduced: the
    workflow "Craft page", started by hand on your branch with the craft's slug, returns pictures at 1440
    and 360. No page scrolls sideways.
@@ -111,6 +121,8 @@ Then join the page: `node .claude/craft-memory/crafts/CRAFT/stitch.mjs`.
    (`tools/page_width/cutWords.mjs`), because the page's own width says nothing where the kit clips a full
    figure. A label in a drawing that has `data-fit` grows with the reader's text only as far as the
    drawing has room; at ordinary size it has to fit by itself.
+6. No paragraph beside a drawing begins below its own end, from 360 to 2560 px:
+   `npx playwright test --project=unit monograph-paragraphs-unit` in `frontend/`.
 
 # Blocks every page can have
 
@@ -154,6 +166,7 @@ is always the second form. HTML entities and links are allowed inside.
 ```
 
 - `kin`: one cell per craft in every row; `null` prints "Not told here". On a phone each row is a
+- `kin`: one cell per craft in every row; `null` prints "Nothing in our sources". On a phone each row is a
   small list with the craft's name over each cell.
 - `ground`: a number gets a bar, measured against the row's largest value or its `max`; `"bar": false`
   leaves it out (use it for pH and other scales that do not start at nothing). Say in `dek` when a value is
@@ -161,6 +174,12 @@ is always the second form. HTML entities and links are allowed inside.
 - `climate`: `trend` is true only when the record says the trend is significant; the sentence under each
   chart, its lowest and highest year and the table by year are written by the tool. Without `mean` the tool
   takes the average.
+- `groundmap`: the craft's districts over relief, large rivers and lakes and every recorded mineral deposit,
+  drawn from `ground.json` beside `blocks.json` (the answer of `/api/crafts/CRAFT/ground`). The block names
+  only `id`, `chapter` and `title`; `beside` moves a district's name (`left`, `above`, `below`, `under`),
+  `said` gives one place its own words where the usual ones for its role say more than the source, and
+  `readings: true` adds rain, soil and cover where the page has no `ground` table. It is a still in the page:
+  no request, no script, and in print every district's values are open.
 - `quiz`: one question is open at a time. Exactly one option has `right`; every option has its `why`.
 - `open`: a heading and one to three paragraphs in the page's own column, for what a reader should not have
   to open: `{ "kind": "open", "id": "...", "chapter": "...", "title": "...", "p": [[...]] }`; `plate` may

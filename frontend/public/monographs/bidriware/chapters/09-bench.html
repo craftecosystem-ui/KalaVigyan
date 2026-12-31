@@ -56,6 +56,9 @@
 #fig-vanish .vn-real { display: grid; gap: var(--space-5); }
 #fig-vanish .vn-real .plate { max-width: 300px; }
 #fig-bench .bn-2 { display: grid; gap: var(--space-5); }
+#fig-bench .bn-w { margin-bottom: var(--space-5); }
+#fig-bench .bn-w img { display: block; width: 100%; height: auto; border-radius: var(--radius-plate); background: var(--dye-bdr-card); }
+#fig-bench .bn-w .cap { margin-top: var(--space-2); }
 #fig-bench .bn-n { display: grid; gap: var(--space-4); align-content: start; }
 #fig-groove .gr-g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
 #fig-groove .gr-g svg { background: var(--dye-bdr-card); border: 1px solid var(--dye-bdr-card); }
@@ -198,6 +201,11 @@
 #fig-poppy-bath .vn-ctl > .vn-e { margin-top: var(--space-2); }
 @media print { #fig-poppy-bath .vn-grip { display: none; } }
 #fig-poppy-bath .fig-body { background: none; }
+#fig-vanish .sct { display: none; fill: none; stroke: var(--dye-bdr-cuprite); stroke-width: 5; stroke-linecap: round; paint-order: stroke; }
+#fig-vanish.live .sct { display: block; }
+#fig-vanish .vn-side { margin-top: var(--space-4); }
+#fig-vanish .vn-side canvas { display: block; width: 100%; aspect-ratio: 900 / 460; margin-block: var(--space-2) var(--space-3); border-radius: var(--radius-plate); background: var(--dye-bdr-card); }
+@media (max-width: 599px) { #fig-vanish .vn-side canvas { aspect-ratio: 640 / 460; } }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -258,8 +266,9 @@
 <g clip-path="url(#fig-vanish-c5)"><rect class="m-black" width="320" height="320"/><use class="w-sil" href="#fig-vanish-w"/><use class="hal-b" href="#fig-vanish-m"/><use class="sil" href="#fig-vanish-m"/></g>
 <g data-edge="v" class="edgeg off"><path class="ed-o" d="M0-3V323"/><path class="ed-i" d="M0-3V323"/></g>
 <g data-edge="h" class="edgeg"><path class="ed-b" d="M-3 160H323"/></g>
-<rect class="rimt" x="0" y="0" width="320" height="320"/></g></svg>
-<div class="vn-ctl" hidden><label class="ah" for="fig-vanish-r">Work on the tile</label><input id="fig-vanish-r" type="range" min="0" max="400" step="1" value="350"><p class="vn-e" aria-hidden="true"><span>bare metal</span><span>out of the bath</span></p>
+<rect class="rimt" x="0" y="0" width="320" height="320"/><path class="sct" d="M300 142V178"/></g></svg>
+<div class="vn-side" hidden><p class="ah">The same moment from the side, where the red mark is</p><canvas width="900" height="460" role="img" aria-label="A cut through one groove"></canvas><div class="kv-pick"><button class="kv-btn sm" type="button" data-a="hit">Strike the wire</button></div></div>
+<div class="vn-ctl" hidden><p class="fig-status" data-fig-status role="status" aria-live="polite"></p><label class="ah" for="fig-vanish-r">Work on the tile</label><input id="fig-vanish-r" type="range" min="0" max="400" step="1" value="350"><p class="vn-e" aria-hidden="true"><span>bare metal</span><span>out of the bath</span></p>
 <div class="kv-pick" data-acts><button class="kv-btn sm" type="button" data-a="play">Run the whole work</button><button class="kv-btn sm" type="button" data-a="find" aria-pressed="false">Find the silver</button><button class="kv-btn sm" type="button" data-a="dip">Dip it</button></div></div></div>
 <ol class="vn-s"><li data-stop="0"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="m-alloy" x="66" y="0" width="188" height="188"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="0" disabled>1. Bare metal</button></p><p class="an"><span class="s" data-src="2b90646f">The smoothed casting is greyish white.</span></p></div></li><li data-stop="1"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="tb" x="66" y="0" width="188" height="188"/><use class="w-cut" href="#fig-vanish-w"/><use class="hal-t" href="#fig-vanish-m"/><use class="cutl" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="100" disabled>2. A black that will not last</button></p><p class="an"><span class="s" data-src="2b90646f">Copper sulphate blackens it for a while, so that the maker can see the lines as they are cut, silvery grey.</span></p></div></li><li data-stop="2"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="tb" x="66" y="0" width="188" height="188"/><use class="w-sil" href="#fig-vanish-w"/><use class="hal-t" href="#fig-vanish-m"/><use class="sil" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="200" disabled>3. Silver in the cuts</button></p><p class="an">Wire in the grooves, sheet in the flowers. For the hammering, see <a class="kv-figref inline" href="#fig-groove" data-fig-ref></a>.</p></div></li><li data-stop="3"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="m-alloy" x="66" y="0" width="188" height="188"/><use class="w-pale" href="#fig-vanish-w"/><use class="hal-a" href="#fig-vanish-m"/><use class="pale" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="300" disabled>4. Filed level</button></p><p class="an"><span class="s" data-src="654d3cf4">In wire work and flush sheet work, file and sandpaper bring silver and alloy to one level; the passing black goes with the dust, and the face is left zinc-white.</span></p></div></li><li data-stop="4"><svg class="vn-t" viewBox="66 0 188 188" aria-hidden="true" focusable="false"><rect class="m-black" x="66" y="0" width="188" height="188"/><use class="w-sil" href="#fig-vanish-w"/><use class="hal-b" href="#fig-vanish-m"/><use class="sil" href="#fig-vanish-m"/></svg><div><p class="ah"><button class="vn-b" type="button" data-t="400" disabled>5. Out of the bath</button></p><p class="an">The drawing is back. For what the bath does, see <a class="kv-figref inline" href="#fig-bath" data-fig-ref></a>.</p></div></li></ol></div>
 <div class="vn-real"><figure class="plate " id="pic-test-disc-silver-wave-rolla">
@@ -268,8 +277,7 @@
 </figure>
 <div class="fig-notes"><div class="keep"><h4>The dangerous step</h4><p><span class="s" data-src="db7c6258">Smoothing needs great care, a Kannada account warns, for the silver can be wasted.</span> What the file takes is the metal the customer pays most for: <a class="kv-figref inline" href="#fig-cost" data-fig-ref></a>.</p></div><div class="keep"><h4>Why the black waits</h4><p>The last bath has to be last. The reason stands at the head of this chapter: a skin this thin (<a class="kv-figref inline" href="#fig-thin" data-fig-ref></a>) would not outlive the file.</p></div></div></div></div>
 <div class="fig-foot">
-<p class="fig-status" data-fig-status role="status" aria-live="polite"></p>
-<p class="fig-cap">The motif is traced from the photograph of a salver of about 1675 to 1700 in Los Angeles, one half mirrored to mend its losses; the wavy wire is redrawn evenly. The whole salver is in <a class="kv-figref inline" href="#fig-towns" data-fig-ref></a>. The surfaces are drawn, not photographed.</p>
+<p class="fig-cap">The motif is traced from the photograph of a salver of about 1675 to 1700 in Los Angeles, one half mirrored to mend its losses; the wavy wire is redrawn evenly. The whole salver is in <a class="kv-figref inline" href="#fig-towns" data-fig-ref></a>. The surfaces are drawn, not photographed.<span> The groove from the side is drawn from the described steps, and its depth is not measured. The hand there is the one credited in <a class="kv-figref inline" href="#fig-your-tile" data-fig-ref></a>.</span></p>
 <p class="src-line" data-src-line></p>
 
 </div>
@@ -277,10 +285,10 @@
 <div class="spread"><figure class="kv-fig wide" id="fig-bench" data-facts="a5f7b6dd 31b59f80 1bbc056a 301fd438" aria-labelledby="fig-bench-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-bench-t">What is on the bench</h3>
+<h3 class="chart-title" id="fig-bench-t">Chisel in the left hand, hammer in the right</h3>
 <p class="chart-dek"><span class="s" data-src="301fd438">The chisel is held in the left hand and the hammer in the right, and the chisel works from right to left.</span></p>
 </figcaption>
-<div class="fig-body"><figure class="plate " id="pic-hands-setting-wire-hyderabad">
+<div class="fig-body"><div class="bn-w"><img src="/monographs/bidriware/drawings/maker-with-chisel-and-hammer.svg" width="1200" height="640" alt="Drawing: a maker in a white vest and glasses sits cross-legged on the floor. The left hand holds a chisel upright on a piece set in dark wax on a wooden block; the right hand brings a small hammer down on it." loading="lazy" decoding="async"><p class="cap">Drawn, after a photograph of a maker at Bidar in <a class="kv-figref inline" href="#fig-words" data-fig-ref></a>; it is nobody’s portrait. Seen from this side, the chisel’s way from right to left leads away from you.</p></div><figure class="plate " id="pic-hands-setting-wire-hyderabad">
 <div class="ph"><img src="/monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg" srcset="/monographs/bidriware/img/hands-setting-wire-hyderabad-500.jpg 500w, /monographs/bidriware/img/hands-setting-wire-hyderabad-960.jpg 960w, /monographs/bidriware/img/hands-setting-wire-hyderabad-1600.jpg 1600w" sizes="(min-width: 1200px) 990px, 100vw" width="960" height="638" alt="Two hands at work over a small square tile set in a block of dark wax. One holds an iron chisel upright on the tile; the other holds a hammer and guides a thread of silver wire from a coil." loading="lazy" decoding="async"><svg viewBox="0 0 960 638" data-fit role="img" aria-labelledby="fig-bench-a-st fig-bench-a-sd"><title id="fig-bench-a-st">The bench, labelled</title><desc id="fig-bench-a-sd">Labels on the photograph: a flat chisel upright in the maker’s left hand, a hammer in the right, a coil of silver wire, the piece, and the bed of dark wax that holds it.</desc><path class="pd" d="M720 95L580 160"/><path class="pw" d="M720 95L580 160"/><text class="pl" x="729" y="95" dominant-baseline="central">flat chisel</text><path class="pd" d="M185 48L255 85"/><path class="pw" d="M185 48L255 85"/><text class="pl" x="176" y="48" dominant-baseline="central" text-anchor="end">hammer</text><path class="pd" d="M232 545L222 424"/><path class="pw" d="M232 545L222 424"/><text class="pl" x="223" y="545" dominant-baseline="central" text-anchor="end">silver wire</text><path class="pd" d="M520 590L506 392"/><path class="pw" d="M520 590L506 392"/><text class="pl" x="529" y="590" dominant-baseline="central">the piece</text><path class="pd" d="M722 470L742 380"/><path class="pw" d="M722 470L742 380"/><text class="pl" x="731" y="470" dominant-baseline="central">bed of wax</text></svg></div>
 <figcaption><p class="cap">Setting silver wire, Hyderabad.</p><p class="credit" data-credit="hands-setting-wire-hyderabad"></p></figcaption>
 </figure>

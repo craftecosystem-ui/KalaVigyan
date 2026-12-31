@@ -59,6 +59,53 @@ test("a mark or a quote that now belongs to another source is a loss", async ({ 
   expect(await losses(browserPage, wrongLine)).toContain("figure changed");
 });
 
+test("answers that begin covered are read after their button, and only the named button in the named figure opens them", async ({ page: browserPage }) => {
+  const { coversFor, uncoveredIn } = (await import(join(TOOL, "corrections.mjs"))) as { coversFor: (list: unknown[], name: string) => unknown[]; uncoveredIn: (root: Element, covers: unknown[]) => boolean[] };
+  const cover = { page: "a-craft", covered: LOOK, by: "Show all the answers", reason: "one guesses first" };
+  expect(coversFor([cover], "a-craft")).toEqual([cover]);
+  expect(coversFor([cover], "another")).toEqual([]);
+  expect(() => coversFor([{ ...cover, by: "" }], "a-craft")).toThrow("by");
+  await browserPage.setContent(`<main><figure id="${LOOK}"><button onclick="document.getElementById('answer').hidden = false">Show all  the answers</button><p id="answer" hidden>Oil</p></figure></main>`);
+  await browserPage.evaluate(`void (window.uncover = ${uncoveredIn})`);
+  const opened = (list: unknown[]) => browserPage.evaluate((covers) => (window as unknown as { uncover: typeof uncoveredIn }).uncover(document.querySelector("main") as Element, covers), list);
+  expect(await opened([{ ...cover, covered: "fig-other" }, { ...cover, by: "Show" }])).toEqual([false, false]);
+  await expect(browserPage.locator("#answer")).toBeHidden();
+  expect(await opened([cover])).toEqual([true]);
+  await expect(browserPage.locator("#answer")).toBeVisible();
+});
+
+test("a figure that only gains words, facts and sources has lost nothing, one that loses any of them has", async ({ page: browserPage }) => {
+  const richer = MAIN.replace(`data-facts="${LOOK}"`, `data-facts="${LOOK} fact-more"`).replace(`>${LOOK}</h3>`, `>${LOOK}</h3><p>One more thing is known.</p>`).replace("</b> The Gazetteer</p>", "</b> The Gazetteer; <b>2</b> The GI Journal</p>");
+  expect(richer).toContain("fact-more");
+  expect(richer).toContain("; <b>2</b> The GI Journal</p>");
+  expect(await losses(browserPage, richer)).toEqual([]);
+  const poorer = await losses(browserPage, MAIN, richer);
+  expect(poorer).toContain("figure changed");
+  expect(poorer.join("\n")).toContain("fact | fact-more");
+  expect(poorer.join("\n")).toContain("One more thing is known.");
+});
+
+test("a new control shifts no other, and a control that says or does less is a loss", async () => {
+  const { compareUses } = (await import(join(TOOL, "compare.mjs"))) as { compareUses: (before: unknown[], after: unknown[]) => string[] };
+  const used = (name: string, words: string, marks: string[] = []) => ({ name, reached: true, words, marks, lit: [], overlays: 0 });
+  const was = [used("fig-a: button Next", "stone cut", ["Next true"]), used("fig-a: button Next", "stone ground"), used("fig-b: button Next", "bowl")];
+  expect(compareUses(was, [used("fig-a: button New", "more"), used("fig-a: button Next", "stone cut by hand", ["Next true", "New false"]), used("fig-a: button Next", "stone ground"), used("fig-b: button Next", "bowl")])).toEqual([]);
+  expect(compareUses(was, was.slice(1)).join("\n")).toContain("not said now: cut");
+  expect(compareUses(was, was.slice(0, 2)).join("\n")).toContain("fig-b: button Next\" is gone");
+  expect(compareUses(was, [{ ...was[0], marks: ["Next false"] }, was[1], was[2]]).join("\n")).toContain("not so now: Next true");
+});
+
+test("a mark inside a quotation and the sources beside a passage are read as the sources they name", async ({ page: browserPage }) => {
+  const spoken = (html: string, twice = false) =>
+    html.replace(/<p>Stone is cut (<button[^>]*>(\d+)<\/button>)/, (_, mark: string, number: string) => {
+      const note = `<aside><ul data-notes><li data-g="g${number}"><b>${number}</b><span>The GI Journal</span></li></ul></aside>`;
+      return `<blockquote><p>We cut it by hand. ${mark}</p></blockquote>${note}${twice ? note : ""}<p>Stone is cut`;
+    });
+  expect(spoken(MAIN)).not.toBe(MAIN);
+  expect(await losses(browserPage, spoken(page(GROWN), true), spoken(MAIN))).toEqual([]);
+  expect((await losses(browserPage, spoken(page(GROWN)).replace("<span>The GI Journal</span>", ""), spoken(MAIN))).join("\n")).toContain("source beside a passage");
+});
+
 test("a figure's number that now names another figure, or a link that leads to one, is a loss", async ({ page: browserPage }) => {
   expect((await losses(browserPage, page({ ...GROWN, link: 1 }))).join("\n")).toContain(`Fig. #${LOOK}`);
   expect((await losses(browserPage, page(GROWN).replace(`href="#${LOOK}"`, 'href="#fig-new"'))).join("\n")).toContain(`link | #${LOOK}`);
@@ -111,6 +158,18 @@ test("a corrected paragraph is seen again under its correction, and only in the 
   expect(await seen(named[0].now, "now", "fig-other")).toBe("p The journal says a piece is made in six stages");
 });
 
+test("a figure a quoted source names is seen under the same words, whatever stands under that number here", async ({ page: browserPage }) => {
+  const { installEyes, namesOf, correctedIn } = { ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
+  const seen = async (html: string) => {
+    await browserPage.setContent(html.replace("<main>", "<main><blockquote><p>Rainfall is shown in Fig. 1 of the study.</p></blockquote>"));
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, {});
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => { name: string }[] } }).kvEyes.seen().map((one) => one.name).find((name) => name.includes("Rainfall")));
+  };
+  expect(await seen(MAIN)).toBe("p Rainfall is shown in Fig. 1 of the study.");
+  expect(await seen(page(GROWN))).toBe("p Rainfall is shown in Fig. 1 of the study.");
+});
+
 test("a correction names its page, its figure, both texts and its reason", async () => {
   const { correctionsFor } = (await import(join(TOOL, "corrections.mjs"))) as Tool;
   const whole = { page: "a-craft", figure: LOOK, was: "a", now: "b", reason: "c" };
@@ -133,4 +192,38 @@ test("a sentence, a figure or a tally that is smaller than on main is a loss", a
   expect(await losses(browserPage, page({ ...GROWN, supports: 2 }))).toHaveLength(2);
   expect(await losses(browserPage, page({ ...GROWN, figures: ["fig-new"] }))).toContain("figure missing");
   expect((await losses(browserPage, page(GROWN).replace("Stone is cut", "Stone is sawn"))).join("\n")).toContain("Stone is cut");
+});
+
+type Shape = { page: string; reason: string; redrawn?: string; moved?: string };
+
+async function shapeLosses(browserPage: Page, was: string, now: string, shapes: Shape[]): Promise<string[]> {
+  const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) };
+  await browserPage.evaluate(`void (window.kvNamesOf = ${tool.namesOf}, window.kvCorrectedIn = ${tool.correctedIn}, window.kvShapedIn = ${tool.shapedIn})`);
+  const read = (html: string, side: string) => browserPage.evaluate(tool.servedItems, { html, shapes: tool.shapesFor(shapes, "a"), side }) as Promise<{ shaped: boolean[] }>;
+  const [old, fresh] = [await read(was, "was"), await read(now, "now")];
+  const { items, figures, fallen } = tool.comparePages(old, fresh);
+  return [...items.missing, ...items.moved, ...figures.missing.map(() => "figure missing"), ...figures.changed.map(() => "figure changed"), ...fallen, ...tool.shapeFaults(shapes, old.shaped, fresh.shaped)];
+}
+
+const drawnPage = (drawing: string, after = "") => `<!DOCTYPE html><html><body><main><section id="a"><p>The first words of a long paragraph, with <a href="/x">a link</a>.</p><p>Another one.</p><figure id="${LOOK}"><h3>Look</h3><svg viewBox="0 0 9 9">${drawing}</svg><p>Below it.</p></figure></section>${after}</main></body></html>`;
+
+test("a figure named as redrawn may change its drawing, and loses none of its words, numbers or lines", async ({ page: browserPage }) => {
+  const was = drawnPage('<path d="M0 0"/><text>Deep pit, 13 m</text><text>Bank</text>');
+  const now = drawnPage('<circle r="4"/><text>Bank</text><text><tspan>Deep pit,</tspan><tspan>13 m</tspan></text><text>River</text>');
+  const named: Shape = { page: "a", redrawn: LOOK, reason: "drawn as a section" };
+  expect(await shapeLosses(browserPage, was, now, [])).toContain("figure changed");
+  expect(await shapeLosses(browserPage, was, now, [named])).toEqual([]);
+  expect(await shapeLosses(browserPage, was, now.replace("13 m", "12 m"), [named])).toEqual(["drawn word | 13"]);
+  expect(await shapeLosses(browserPage, was, now.replace("Below it.", ""), [named])).toEqual(["text | Below it."]);
+  expect((await shapeLosses(browserPage, was, now, [named, { ...named, redrawn: "fig-none" }])).join()).toContain("not on main");
+});
+
+test("a paragraph named as moved may stand elsewhere, whole", async ({ page: browserPage }) => {
+  const was = drawnPage("");
+  const block = '<p>The first words of a long paragraph, with <a href="/x">a link</a>.</p>';
+  const now = was.replace(block, "").replace("</main>", `<section id="b">${block}</section></main>`);
+  const named: Shape = { page: "a", moved: "The first words of a long", reason: "belongs to the next chapter" };
+  expect((await shapeLosses(browserPage, was, now, [])).length).toBeGreaterThan(0);
+  expect(await shapeLosses(browserPage, was, now, [named])).toEqual([]);
+  expect(await shapeLosses(browserPage, was, now.replace('href="/x"', 'href="/y"'), [named])).toEqual(["link | /x"]);
 });

@@ -169,7 +169,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
   const state = (el) => {
     const room = place(el);
     const marks = [...room.querySelectorAll("[aria-pressed], [aria-selected], [aria-expanded], [aria-current], [aria-checked], [aria-valuenow], [hidden], [open], input, select")]
-      .filter((part) => !added(part))
+      .filter((part) => !added(part) && (room.closest("[data-kv-moved]") || !part.closest("[data-kv-moved]")))
       .map((part) => [listed(part) ?? "", part])
       .sort(([a], [b]) => byName(a, b))
       .map(([row, part]) => `${row || (part.matches(".kcite") ? "mark" : flat(part.getAttribute("aria-label") || part.id || numbered(part)).slice(0, 40))} ${["aria-pressed", "aria-selected", "aria-expanded", "aria-current", "aria-checked", "aria-valuenow", "hidden", "open"].map((name) => part.getAttribute(name) ?? "-").join("")}${part.value ?? ""}`);

@@ -32,6 +32,24 @@
 #fig-differ .dr-legend li { display: block; position: relative; padding-inline-start: 30px; }
 #fig-differ .dr-legend i { position: absolute; inset-inline-start: 0; top: 0.3em; width: 22px; height: 12px; background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); border: 1px solid var(--rule-strong); }
 @media print { #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: grid; column-count: auto; grid-template-columns: minmax(0, 1fr); } }
+#fig-close .fig-stage img { display: block; width: 100%; height: auto; max-height: 86vh; object-fit: cover; border-radius: var(--radius-plate); }
+#fig-close .mk-last { margin: 0; padding-block: 28px 16px; }
+#fig-close .mk-last p { margin: 0; max-width: 24em; font: 400 var(--text-h2)/1.3 var(--font-reading); color: var(--ink-1); text-wrap: balance; }
+#fig-close .mk-last footer { margin-top: 10px; font: 500 var(--text-ui)/1.4 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1200px) { .spread > #fig-close { grid-column: 1 / -1; } }
+#take-along { margin-top: 24px; padding-top: 28px; border-top: 1px solid var(--rule-strong); }
+#take-along .tk-t { font: 480 var(--text-h2)/var(--lh-h2) var(--font-headline); color: var(--ink-1); }
+#take-along .tk-l { display: grid; gap: 18px 28px; margin: 18px 0 0; padding: 0; list-style: none; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
+#take-along .tk-l b { display: block; font-weight: 600; }
+#take-along .tk-next { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center; margin-top: 28px; border: 1px solid var(--rule-strong); border-radius: var(--radius-plate); overflow: hidden; color: var(--ink-1); text-decoration: none; background: var(--raised); }
+#take-along .tk-next:hover .tk-n { text-decoration: underline; }
+#take-along .tk-next img { display: block; width: 100%; height: 100%; min-height: 112px; object-fit: cover; }
+#take-along .tk-next > span { display: grid; gap: 4px; padding: 14px 16px 14px 0; }
+#take-along .tk-k { font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#take-along .tk-n { font: 480 var(--text-h3)/1.2 var(--font-headline); }
+#take-along .tk-w { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+@media (min-width: 768px) { #take-along .tk-l { grid-template-columns: repeat(2, minmax(0, 1fr)); } #take-along .tk-next { grid-template-columns: 180px minmax(0, 1fr); } }
+@media (min-width: 1200px) { #take-along .tk-l { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -39,8 +57,9 @@
 <div class="rail"><span class="numeral" data-ch-no></span></div>
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<p class="h-lead" data-drawing="more">Is marble hard? The sources disagree</p>
 <h2 class="t-h2" id="differ-h">Where the sources differ, each reading in its own words, beginning with whether marble is hard</h2>
-<p class="t-lede"><span class="s" data-src="0275c9d0 9b89970f">The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at 3.</span></p>
+<p class="t-lede"><span class="s" data-src="0275c9d0 9b89970f">Is marble hard? The Makrana GI calls its own harder than those of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only 3.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
@@ -494,6 +513,25 @@
 </div>
 </figure>
 </div>
+<div class="spread"><figure class="kv-fig full mk-close" id="fig-close" data-facts="5a46b4a0" aria-labelledby="fig-close-t">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-close-t">The flower, finished, with a lamp behind it</h3>
+<div class="fig-stage"><img src="/monographs/agra-marble-inlay/drawings/flower-11-1600.webp" srcset="/monographs/agra-marble-inlay/drawings/flower-11-phone-800.webp 800w, /monographs/agra-marble-inlay/drawings/flower-11-1600.webp 1600w" sizes="(min-width: 1200px) 1312px, 100vw" width="1600" height="1000" alt="The inlaid flower in the dark, lit through the slab: the marble glows, the cornelian petals burn orange and red, the turquoise and the black stem stay dark." loading="lazy" decoding="async"></div>
+<blockquote class="mk-last"><p><span class="s" data-src="5a46b4a0">“We are the 16th generation.”</span></p><footer>Asan Khan, inlay artisan of Taj Ganj, Agra, to The Federal, 2024</footer></blockquote>
+<div class="fig-foot"><p class="fig-cap">The flower of <a class="kv-figref inline" href="#fig-flower" data-fig-ref></a>, drawn for this page, not photographed.</p><p class="src-line" data-src-line></p></div>
+</figure></div>
+
+<div class="spread" data-drawing="more"><div class="wide tk" id="take-along">
+<h3 class="tk-t">What to take along</h3>
+<ol class="tk-l">
+<li><b>The bed is soft, the stones are hard.</b> <span><span class="s" data-src="f2b5ac95">In Outlook Traveller’s account the marble is chiselled with a diamond-tipped chisel, while the stones are cut and shaped with a hand-operated machine.</span></span></li>
+<li><b>Two hands and a rod turn the wheel.</b> <span><span class="s" data-src="99637fdd">Lapidaries shape the gemstones on a hand-driven tool called Saan &amp; Kamaani, holding tiny pieces in their fingertips against an emery wheel turned by a cane rod with a leather band.</span></span> <a class="kv-figref inline" href="#fig-cut-petal" data-fig-ref></a></li>
+<li><b>The join is the craft.</b> <span><span class="s" data-src="135aa2f9">Outlook Traveller says the mark of a fine piece of inlay work is that the precious stone seems to have grown out of the marble.</span></span> <a class="kv-figref inline" href="#fig-join-lens" data-fig-ref></a></li>
+<li><b>Marble lets light in.</b> <span><span class="s" data-src="e185d938">Its translucence, the GI journal says, gives Makrana marble a delicate softness that finer-grained marble could never have.</span></span> <a class="kv-figref inline" href="#fig-petal-lamp" data-fig-ref></a></li>
+<li><b>The hands behind it are paid little.</b> <span><span class="s" data-src="8a7f9bbe">Business Standard reported in September 2025 that there are over a thousand pachhikari artists in the Tajganj area alone, all highly skilled but earning a meagre sum.</span></span> <a class="kv-figref inline" href="#fig-mkt-chain" data-fig-ref></a></li>
+</ol>
+<a class="tk-next" href="/crafts/Agates-Of-Cambay"><img src="/monographs/agra-marble-inlay/drawings/cornelian-rough-520.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span><span class="tk-k">The next craft</span><span class="tk-n">Agates of Cambay</span><span class="tk-w">Follow the cornelian back: how a dull stone from Gujarat turns red in the fire, and is ground, bored and strung.</span></span></a>
+</div></div>
 
 </div>
 </section>

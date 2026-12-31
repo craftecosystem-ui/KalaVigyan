@@ -1,259 +1,5 @@
 [
   {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "A workable clay, Anna Shepard writes",
-    "reason": "The lede of chapter 1 opened with a definition of clay from 1956; it now stands whole, with its sources, directly before Fig. 9, the figure it explains."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-mould-ash",
-    "reason": "The section in thin line is a drawn mould, dough and ash one packs, turns out and joins; its words and moves stand as before."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-making-stages",
-    "reason": "The ten stages stand on one drawn bench over the full width, with two hands adapted from the photographs of the work; the reader presses the ash, turns the mould over and brushes. Every word stands."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-dome-kiln",
-    "reason": "The kiln in thin line is a brick kiln one loads and fires, its plates close together on three tiers held by small props, as in the photographs; its words and rules stand as before, and its table names the twenty pieces instead of ten."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-one-firing",
-    "reason": "The pots of the two tickets are drawn as clay, glaze and painted ware; every word stands."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-dough-parts",
-    "reason": "The fifty scoops are heaps of the materials themselves, still one to a part."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-dough-recipes",
-    "reason": "The patterns of the seven recipes are the materials themselves; every bar, number and word stands."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-grains-held",
-    "reason": "Quartz, glass and clay have their own surfaces; the grains stand where they stood."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-glaze-coat",
-    "reason": "The three coats are drawn as glaze on a porous body, pores where they were; every word stands."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "pot",
-    "was": "A light white pot under a thick glaze, known at a glance by its blue",
-    "now": "Known by its blue, but white underneath: a light pot under a thick glaze",
-    "reason": "The heading says the finding."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "pot",
-    "was": "The Journal of Indian Art describes Jaipur ware as fine white pottery with a thick semi-translucent glaze, the same as Ancient Egypt’s Ushabti",
-    "now": "Fine white pottery with a thick, semi-translucent glaze: the Journal of Indian Art calls Jaipur ware the same as Ancient Egypt’s Ushabti",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "pot",
-    "was": "The GI application form lists very little post-firing shrinkage among its",
-    "now": "It hardly shrinks once fired: the GI application form lists very little post-firing shrinkage among its",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "dough",
-    "was": "The School of Art head potter’s notes describe pulverising the materials and sieving them through wire gauze, then working them with water into a soft paste like bread",
-    "now": "Stone is made to behave like bread: the materials are crushed to powder, sieved through wire gauze and worked with water, the School of Art head potter’s notes say, into a soft paste like bread",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "dough",
-    "was": "Small grinding stones, found on river beds and sold in the local market, are used to grind the multani mitti, saaji, katira gond and",
-    "now": "Small stones, found on river beds and sold in the local market, grind the multani mitti, saaji, katira gond and",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "making",
-    "was": "Hendley’s Jeypore Museum handbook says the vessels are formed in moulds and, after their separate parts are joined, coated with powdered white felspar mixed with starch, then",
-    "now": "The vessels take shape in moulds, in separate parts, Hendley’s Jeypore Museum handbook says; the parts are joined, coated with powdered white felspar mixed with starch, then",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "colour",
-    "was": "Oxides that take their colour in the fire",
-    "now": "The colours go on dark: the oxides turn blue and turquoise only in the fire",
-    "reason": "The heading says the finding."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "colour",
-    "was": "The CBSE manual says the colouring oxides are bought in the market as small lumps, which are ground with edible gum into a",
-    "now": "The colouring oxides begin as small lumps bought in the market, the CBSE manual says, and are ground with edible gum into a",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "colour",
-    "was": "The oxides are mixed with edible gum, which binds them, and crushed on stone before they are brushed",
-    "now": "The gum binds them; mixed with it, they are crushed on stone and then brushed",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "fire",
-    "was": "The traditional kiln resembles a dome whose door, also its chimney, sits at the apex in the middle of the",
-    "now": "The door of the traditional kiln is also its chimney: it sits at the top, in the middle of the",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "fire",
-    "was": "The kiln is left to cool for about three days, avoiding rapid temperature changes that easily crack the",
-    "now": "After the fire the kiln is left alone for about three days to cool, since a rapid change of temperature easily cracks the",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "land",
-    "was": "Gaatha says the glass powder is made from green glass of the kind used for tea glasses, bought as broken pieces from the kabaadi, a waste material",
-    "now": "The glass powder has had another life: Gaatha says it is made from green glass of the kind used for tea glasses, bought as broken pieces from the kabaadi, a waste material",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "history",
-    "was": "Blue pottery is Turko-Persian in origin, but today is widely known as one of the distinctive crafts of",
-    "now": "The blue came from elsewhere: blue pottery is Turko-Persian in origin, but today is widely known as one of the distinctive crafts of",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "market",
-    "was": "The GI application says artisans are forced to keep low rates because the pottery competes with cheap factory-made",
-    "now": "Artisans are forced to keep their rates low, the GI application says, because the pottery competes with cheap factory-made",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "people",
-    "was": "A 2010 baseline study counted about 1000 people in its blue pottery study cluster employed in its manufacture and export, 370 of them directly in manufacturing and dependent on it for their",
-    "now": "Of about 1000 people employed in making and exporting blue pottery in the cluster a 2010 baseline study counted, 370 worked directly in manufacturing and depended on it for their",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "fig-cobalt-blue",
-    "was": "Spectroscopy shows that tetrahedral Co",
-    "now": "Cobalt colours best with four oxygens around it: spectroscopy shows that this tetrahedral Co",
-    "reason": "The same fact, told from what it means; the sentence keeps its source."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "fig-cobalt-blue",
-    "was": " is the efficient colouring form of cobalt, and that",
-    "now": " is its efficient colouring form, and that",
-    "reason": "The second half of the same sentence."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "market",
-    "was": "One artisan family says its manufacturing ratio is 50:50, so only half of the items remain fit for sale after",
-    "now": "One artisan family loses every second piece: its manufacturing ratio is 50:50, it says, so only half of the items remain fit for sale after",
-    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-voices",
-    "reason": "The six sentences stand along a drawn road from Kot Jewar to Jaipur, large, one at a time, with two more stops; every word is kept."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#fig-voices",
-    "reason": "The chapter opens with Ramnarayan Prajapati's own sentences."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "covered": "fig-voices",
-    "by": "Read all eight at once",
-    "reason": "One stop of the road is read at a time; the button shows all eight, and so does the page without script and in print."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#fig-teachers",
-    "reason": "His pupils follow his own story."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#pic-woman-grinding",
-    "reason": "The household work stands after the women, before the survey."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#pic-raw-material-sieved",
-    "reason": "The household work stands after the women, before the survey."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "Blue pottery is normally made in household units",
-    "reason": "The household work stands after the women, before the survey."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#fig-who-makes",
-    "reason": "The people come first, the counts last."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#fig-two-hundred",
-    "reason": "The people come first, the counts last."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-two-hundred",
-    "reason": "One question at a time on every screen, as on the phone before; all eight stand side by side at a button."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "covered": "fig-two-hundred",
-    "by": "All eight questions side by side",
-    "reason": "The eight small drawings stand behind this button; the large one answers the same eight questions one at a time."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-kite",
-    "reason": "The kite fight stands over the full width, and the reader draws the potter's string; the three tellings, the record, the dish and the table keep every word."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "covered": "fig-kite",
-    "by": "Read the three tellings",
-    "reason": "The tellings come one by one once the string is cut; the button shows them at once, and so does the page without script and in print."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "moved": "#fig-wall",
-    "reason": "The wall of tiles, the wonder of the page, stands on the first screen and is fired once on arrival."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-oxide-brush",
-    "reason": "The tile is traced truly from its field photograph: curling stem, flowing leaves, both flowers and both buds; every paste, button and word stands."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-oxide-lab",
-    "reason": "The tile is traced truly from its field photograph, as in the figure before it; every paste, button and word stands."
-  },
-  {
     "page": "agates-of-cambay",
     "moved": "#fig-lit-stone",
     "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
@@ -446,6 +192,91 @@
     "was": "The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at",
     "now": "Is marble hard? The Makrana GI calls its own harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only",
     "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "why-agra",
+    "was": "two lanes beside the Taj Mahal",
+    "now": "two quarters known for inlay",
+    "reason": "Of the two quarters only Taj Ganj lies beside the Taj Mahal; Nai Ki Mandi is in the old city (67c4eb1c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "now": "They also make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "reason": "The same facts (37398927) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "Lapis lazuli owes its colour to sulphur, held in the stone as the S",
+    "now": "The blue of lapis lazuli is sulphur, held in the stone as the S",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "radical anion; blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "now": "radical anion. Blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-glow",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Makrana’s and Sirohi’s are the only calcitic marbles in India; every other marble in the country is",
+    "now": "Only two marbles in India are calcitic, Makrana’s and Sirohi’s; every other marble in the country is",
+    "reason": "The same facts (2a54db1a) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "making",
+    "was": "Agra’s artisans use country-made machines for cutting, grinding, buffing and polishing stone, yet curvilinear designs still need skilful handling of chisel and",
+    "now": "Country-made machines cut, grind, buff and polish the stone, yet a curved line still needs a skilled hand on chisel and",
+    "reason": "The same facts (89af04fa) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
+    "now": "The Taj Mahal is yellowing. Gems & Gemology blames air pollution and the wear of eight million visitors a year; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
+    "reason": "The same facts (a929dc30) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "kin",
+    "was": "Crosthwaite judged that the best soapstone carving came from Agra, the soft and tenacious stone lending itself readily to the",
+    "now": "The best soapstone carving also came from Agra, Crosthwaite judged, the soft and tenacious stone lending itself readily to the",
+    "reason": "The same facts (b0334789) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "differ",
+    "was": "The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at",
+    "now": "Is marble hard? The Makrana GI calls its own harder than those of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only",
+    "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "moved": "#fig-glow",
+    "reason": "The chapter on the marble begins with the top that glows; its figure, whole, stands first."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "moved": "A geometric band of inlay around the foot of a wall",
+    "reason": "The list of pictures follows the order of the page."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "moved": "Carrara marble in thin section between crossed polarisers",
+    "reason": "The list of pictures follows the order of the page."
   },
   {
     "page": "bagru-hand-block-print",
@@ -788,7 +619,7 @@
   {
     "page": "bidriware",
     "redrawn": "fig-bath",
-    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+    "reason": "layout and script changed, not the drawing: the strips hang above the bath and are the buttons themselves; every word and choice is kept"
   },
   {
     "page": "bidriware",
@@ -798,12 +629,12 @@
   {
     "page": "bidriware",
     "redrawn": "fig-words",
-    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+    "reason": "layout and script changed, not the drawing: one sentence at a time stands large beside the photograph; all eight stay in the list below"
   },
   {
     "page": "bidriware",
     "redrawn": "fig-eighty",
-    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+    "reason": "layout and script changed, and the same teeth are larger and white, with a red line at the gum for those counted; every number is the same"
   },
   {
     "page": "bidriware",
@@ -872,6 +703,82 @@
     "covered": "fig-what-if",
     "by": "Show all the answers",
     "reason": "the figure begins as a guess, as the outside reader asked and main ordered; the button opens every answer"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hollow",
+    "was": "How to cast a hollow",
+    "now": "A long-necked vessel is cast in parts, then soldered",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bench",
+    "was": "What is on the bench",
+    "now": "Chisel in the left hand, hammer in the right",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "Where the rupees went, 1966",
+    "now": "In three small pieces of 1966, cutting was the dearest step",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-rust",
+    "was": "Under one drop of water",
+    "now": "In water, two pieces did not agree",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "Learning after the courts",
+    "now": "Three times, bidri was taught outside the family workshop",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-soil-lives",
+    "was": "Three or four lives",
+    "now": "The earth blackens three or four times, then no more",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-gi",
+    "was": "A name with a date on it",
+    "now": "The name is registered until January 2035",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "moved": "What is missing here: no openly licensed portrait",
+    "reason": "the note that the words are not those of the man in the photograph stands right under that photograph, because a large quotation now stands beside it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "Three times in the twentieth century teaching bidri was taken out of the family workshop and given a room of its own.",
+    "now": "Three times in the twentieth century bidri was taught outside the family workshop, in a room of its own.",
+    "reason": "the sources tell of schools opened beside the workshops, not that families stopped teaching"
   },
   {
     "page": "konark-stone-carving",
@@ -1325,7 +1232,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "opening",
     "was": "Lift our dark tint from the picture",
-    "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
+    "now": "Lift our dark tint: he turns pale where he was tooled",
     "reason": "The old label did not say what one would see"
   },
   {
@@ -1407,6 +1314,13 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-shanakal",
     "reason": "The skin of the stone stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "opening",
+    "was": "Lift our dark tint from the picture",
+    "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
+    "reason": "The old label did not say what one would see"
   },
   {
     "page": "nizamabad-black-pottery",
@@ -1731,7 +1645,7 @@
     "page": "sanganeri-hand-block-printing",
     "figure": "fig-body",
     "was": "The body is drawn standing at the table, as the study describes the work.",
-    "now": "The body is drawn standing at the table, as the study describes the work; the lean and the two hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.",
+    "now": "The body is drawn standing at the table, as the study describes the work; the lean and the place of the hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.",
     "reason": "says whose posture the new drawing follows"
   },
   {
@@ -1759,6 +1673,13 @@
     "was": ". CC BY 4.0. Used for monthly and yearly rain, through the district records.",
     "now": ". CC BY 4.0. Used for monthly and yearly rain, for the 45 years of rain and for the eleven districts, through the district records.",
     "reason": "the rain data now also draw two more figures"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-field-recipe",
+    "was": "so KalaVigyan names none of them and pictures none.",
+    "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
+    "reason": "the field picture that the earlier page showed is back"
   },
   {
     "page": "sanganeri-hand-block-printing",
@@ -2251,13 +2172,6 @@
     "reason": "a short heading; what it said stands in the line below it"
   },
   {
-    "page": "sanganeri-hand-block-printing",
-    "figure": "fig-field-recipe",
-    "was": "so KalaVigyan names none of them and pictures none.",
-    "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
-    "reason": "the field picture that the earlier page showed is back"
-  },
-  {
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
     "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
@@ -2276,6 +2190,265 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-stages",
     "reason": "Four stills of the film stand large beside the seven boards just above, and the same four moments, drawn from them, take their places here; every word kept"
+  },
+  {
+    "page": "udayagiri-wooden-cutlery",
+    "redrawn": "fig-ppl-body",
+    "reason": "The leader of \"loose cloth\" ended as a stub beside its dot; it now runs from the word to the dot. Nothing else in the drawing changed"
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "A workable clay, Anna Shepard writes",
+    "reason": "The lede of chapter 1 opened with a definition of clay from 1956; it now stands whole, with its sources, directly before Fig. 9, the figure it explains."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-mould-ash",
+    "reason": "The section in thin line is a drawn mould, dough and ash one packs, turns out and joins; its words and moves stand as before."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-making-stages",
+    "reason": "The ten stages stand on one drawn bench over the full width, with two hands adapted from the photographs of the work; the reader presses the ash, turns the mould over and brushes. Every word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-dome-kiln",
+    "reason": "The kiln in thin line is a brick kiln one loads and fires, its plates close together on three tiers held by small props, as in the photographs; its words and rules stand as before, and its table names the twenty pieces instead of ten."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-one-firing",
+    "reason": "The pots of the two tickets are drawn as clay, glaze and painted ware; every word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-dough-parts",
+    "reason": "The fifty scoops are heaps of the materials themselves, still one to a part."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-dough-recipes",
+    "reason": "The patterns of the seven recipes are the materials themselves; every bar, number and word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-grains-held",
+    "reason": "Quartz, glass and clay have their own surfaces; the grains stand where they stood."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-glaze-coat",
+    "reason": "The three coats are drawn as glaze on a porous body, pores where they were; every word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "pot",
+    "was": "A light white pot under a thick glaze, known at a glance by its blue",
+    "now": "Known by its blue, but white underneath: a light pot under a thick glaze",
+    "reason": "The heading says the finding."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "pot",
+    "was": "The Journal of Indian Art describes Jaipur ware as fine white pottery with a thick semi-translucent glaze, the same as Ancient Egypt’s Ushabti",
+    "now": "Fine white pottery with a thick, semi-translucent glaze: the Journal of Indian Art calls Jaipur ware the same as Ancient Egypt’s Ushabti",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "pot",
+    "was": "The GI application form lists very little post-firing shrinkage among its",
+    "now": "It hardly shrinks once fired: the GI application form lists very little post-firing shrinkage among its",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "dough",
+    "was": "The School of Art head potter’s notes describe pulverising the materials and sieving them through wire gauze, then working them with water into a soft paste like bread",
+    "now": "Stone is made to behave like bread: the materials are crushed to powder, sieved through wire gauze and worked with water, the School of Art head potter’s notes say, into a soft paste like bread",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "dough",
+    "was": "Small grinding stones, found on river beds and sold in the local market, are used to grind the multani mitti, saaji, katira gond and",
+    "now": "Small stones, found on river beds and sold in the local market, grind the multani mitti, saaji, katira gond and",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "making",
+    "was": "Hendley’s Jeypore Museum handbook says the vessels are formed in moulds and, after their separate parts are joined, coated with powdered white felspar mixed with starch, then",
+    "now": "The vessels take shape in moulds, in separate parts, Hendley’s Jeypore Museum handbook says; the parts are joined, coated with powdered white felspar mixed with starch, then",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "Oxides that take their colour in the fire",
+    "now": "The colours go on dark: the oxides turn blue and turquoise only in the fire",
+    "reason": "The heading says the finding."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "The CBSE manual says the colouring oxides are bought in the market as small lumps, which are ground with edible gum into a",
+    "now": "The colouring oxides begin as small lumps bought in the market, the CBSE manual says, and are ground with edible gum into a",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "colour",
+    "was": "The oxides are mixed with edible gum, which binds them, and crushed on stone before they are brushed",
+    "now": "The gum binds them; mixed with it, they are crushed on stone and then brushed",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fire",
+    "was": "The traditional kiln resembles a dome whose door, also its chimney, sits at the apex in the middle of the",
+    "now": "The door of the traditional kiln is also its chimney: it sits at the top, in the middle of the",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fire",
+    "was": "The kiln is left to cool for about three days, avoiding rapid temperature changes that easily crack the",
+    "now": "After the fire the kiln is left alone for about three days to cool, since a rapid change of temperature easily cracks the",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "land",
+    "was": "Gaatha says the glass powder is made from green glass of the kind used for tea glasses, bought as broken pieces from the kabaadi, a waste material",
+    "now": "The glass powder has had another life: Gaatha says it is made from green glass of the kind used for tea glasses, bought as broken pieces from the kabaadi, a waste material",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "history",
+    "was": "Blue pottery is Turko-Persian in origin, but today is widely known as one of the distinctive crafts of",
+    "now": "The blue came from elsewhere: blue pottery is Turko-Persian in origin, but today is widely known as one of the distinctive crafts of",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "market",
+    "was": "The GI application says artisans are forced to keep low rates because the pottery competes with cheap factory-made",
+    "now": "Artisans are forced to keep their rates low, the GI application says, because the pottery competes with cheap factory-made",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "people",
+    "was": "A 2010 baseline study counted about 1000 people in its blue pottery study cluster employed in its manufacture and export, 370 of them directly in manufacturing and dependent on it for their",
+    "now": "Of about 1000 people employed in making and exporting blue pottery in the cluster a 2010 baseline study counted, 370 worked directly in manufacturing and depended on it for their",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-cobalt-blue",
+    "was": "Spectroscopy shows that tetrahedral Co",
+    "now": "Cobalt colours best with four oxygens around it: spectroscopy shows that this tetrahedral Co",
+    "reason": "The same fact, told from what it means; the sentence keeps its source."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-cobalt-blue",
+    "was": " is the efficient colouring form of cobalt, and that",
+    "now": " is its efficient colouring form, and that",
+    "reason": "The second half of the same sentence."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "market",
+    "was": "One artisan family says its manufacturing ratio is 50:50, so only half of the items remain fit for sale after",
+    "now": "One artisan family loses every second piece: its manufacturing ratio is 50:50, it says, so only half of the items remain fit for sale after",
+    "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-voices",
+    "reason": "The six sentences stand along a drawn road from Kot Jewar to Jaipur, large, one at a time, with two more stops; every word is kept."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-voices",
+    "reason": "The chapter opens with Ramnarayan Prajapati's own sentences."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-voices",
+    "by": "Read all eight at once",
+    "reason": "One stop of the road is read at a time; the button shows all eight, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-teachers",
+    "reason": "His pupils follow his own story."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#pic-woman-grinding",
+    "reason": "The household work stands after the women, before the survey."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#pic-raw-material-sieved",
+    "reason": "The household work stands after the women, before the survey."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "Blue pottery is normally made in household units",
+    "reason": "The household work stands after the women, before the survey."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-who-makes",
+    "reason": "The people come first, the counts last."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-two-hundred",
+    "reason": "The people come first, the counts last."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-two-hundred",
+    "reason": "One question at a time on every screen, as on the phone before; all eight stand side by side at a button."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-two-hundred",
+    "by": "All eight questions side by side",
+    "reason": "The eight small drawings stand behind this button; the large one answers the same eight questions one at a time."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-kite",
+    "reason": "The kite fight stands over the full width, and the reader draws the potter's string; the three tellings, the record, the dish and the table keep every word."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-kite",
+    "by": "Read the three tellings",
+    "reason": "The tellings come one by one once the string is cut; the button shows them at once, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-wall",
+    "reason": "The wall of tiles, the wonder of the page, stands on the first screen and is fired once on arrival."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-oxide-brush",
+    "reason": "The tile is traced truly from its field photograph: curling stem, flowing leaves, both flowers and both buds; every paste, button and word stands."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-oxide-lab",
+    "reason": "The tile is traced truly from its field photograph, as in the figure before it; every paste, button and word stands."
   },
   {
     "page": "blue-pottery-of-jaipur",

@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
 
-import { BUILT_BODY, BUILT_HEAD_END, builtPageWide, WIDE_CLASS, wideSizes, wideStyles } from "@/lib/server/builtPageWide";
+import { BUILT_BODY, BUILT_HEAD_END, builtPageWide, WIDE_CLASS, wholeCrumb, wideSizes, wideStyles } from "@/lib/server/builtPageWide";
 
 import { builtMonographs } from "../next.config";
 
@@ -18,7 +18,7 @@ test("every handmade page is served with the wide layout after its own styles, a
     const served = builtPageWide(name, file, styles);
     const sheet = `<style id="${WIDE_CLASS}">\n${styles}\n</style>\n`;
     expect(served.includes(`${sheet}${BUILT_HEAD_END}`), name).toBe(true);
-    const plain = served.replace(sheet, "").replace(`<body class="${WIDE_CLASS}">`, BUILT_BODY).replace(/\(min-width: 2200px\) \d+px, \(min-width: 1536px\) \d+px, /g, "");
+    const plain = served.replace(sheet, "").replace(`<body class="${WIDE_CLASS}">`, BUILT_BODY).replace(" ·\u00a0", " · ").replace(/\(min-width: 2200px\) \d+px, \(min-width: 1536px\) \d+px, /g, "");
     expect(plain === file, name).toBe(true);
   }
 });
@@ -27,6 +27,11 @@ test("a wide window is told the wider place of each photograph, and a narrower o
   expect(wideSizes('<img sizes="(min-width: 1200px) 480px, 100vw">')).toBe('<img sizes="(min-width: 2200px) 768px, (min-width: 1536px) 648px, (min-width: 1200px) 480px, 100vw">');
   expect(wideSizes('<img sizes="200px">')).toBe('<img sizes="(min-width: 2200px) 320px, (min-width: 1536px) 270px, 200px">');
   expect(wideSizes('<img sizes="100vw">')).toBe('<img sizes="100vw">');
+});
+
+test("the header's second word goes with the dot before it, so it stands whole or not at all", () => {
+  expect(wholeCrumb('<p class="kv-crumb">Bidriware · Monograph</p><p>Iron · zinc</p>')).toBe('<p class="kv-crumb">Bidriware ·\u00a0Monograph</p><p>Iron · zinc</p>');
+  for (const name of builtMonographs()) expect(builtPageWide(name, pageOf(name), ""), name).toMatch(/<p class="kv-crumb">[^<]+ ·\u00a0Monograph<\/p>/);
 });
 
 test("a page without one place for the wide layout is refused", () => {

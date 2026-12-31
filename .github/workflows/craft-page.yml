@@ -132,6 +132,10 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Say the verdict, red when a gate fails
+        if: ${{ github.event_name == 'workflow_dispatch' && !cancelled() }}
+        run: node .claude/craft-memory/runner/held-gates.mjs "$RUNNER_TEMP/review/gates.json"
+
   bar:
     name: Kutch Ajrakh against the gates
     if: ${{ github.event_name == 'pull_request' && !startsWith(github.head_ref, 'craft/') }}
@@ -166,7 +170,7 @@ jobs:
           reviewed=$?
           set -e
           if [ "$reviewed" -gt 1 ]; then exit "$reviewed"; fi
-          node -e 'const gates = require(process.argv[1]).gates; const failing = Object.keys(gates).filter((name) => !gates[name].pass); console.log(`::notice::the approved Kutch Ajrakh file fails ${failing.join(", ") || "no gate"}`); process.exitCode = failing.some((name) => ["figures", "citations"].includes(name)) ? 1 : 0;' "$RUNNER_TEMP/review/gates.json"
+          node .claude/craft-memory/runner/held-gates.mjs "$RUNNER_TEMP/review/gates.json"
 
       - name: Test the review runner
         if: ${{ !cancelled() }}
@@ -179,5 +183,80 @@ jobs:
         with:
           name: kutch-ajrakh-gates
           path: ${{ runner.temp }}/review/gates.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+  touched:
+    name: The handmade pages this change touches
+    if: ${{ github.event_name == 'pull_request' && !(startsWith(github.head_ref, 'craft/') && github.event.pull_request.draft) }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    outputs:
+      lots: ${{ steps.touched.outputs.lots }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+
+      - name: Name the pages, all of them when their shared kit changes
+        id: touched
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          set -o pipefail
+          lots="$(git diff --name-only HEAD^1 HEAD | node .claude/craft-memory/runner/touched-pages.mjs)"
+          echo "$lots"
+          echo "lots=$lots" >> "$GITHUB_OUTPUT"
+
+  handmade:
+    name: Handmade pages against the gates (${{ matrix.pages }})
+    needs: touched
+    if: ${{ needs.touched.outputs.lots != '[]' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        pages: ${{ fromJSON(needs.touched.outputs.lots) }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: frontend/package.json
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install npm 12
+        run: npm install --global npm@12 && npm --version
+
+      - name: Install
+        working-directory: frontend
+        run: npm ci
+
+      - name: Install Chromium
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+
+      - name: Hold each page to the gates
+        env:
+          PAGES: ${{ matrix.pages }}
+        run: |
+          reports=()
+          for page in $PAGES; do
+            node .claude/craft-memory/runner/review.mjs "$page" --gates-only --out "$RUNNER_TEMP/review/$page" || true
+            reports+=("$RUNNER_TEMP/review/$page/gates.json")
+          done
+          node .claude/craft-memory/runner/held-gates.mjs "${reports[@]}"
+
+      - name: Keep the gates
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: handmade-gates-${{ strategy.job-index }}
+          path: ${{ runner.temp }}/review/*/gates.json
           if-no-files-found: ignore
           retention-days: 14

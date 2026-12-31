@@ -18,7 +18,7 @@ type Surface = { open: boolean; mode: CitationMode | null };
 
 export async function documentDrawn(page: Page): Promise<string[]> {
   const drawn = await page
-    .locator(".kv-monograph h1")
+    .locator(".kv-monograph h1, main#kv-main h1")
     .first()
     .waitFor({ state: "visible", timeout: DRAW_TIMEOUT_MS })
     .then(
@@ -137,6 +137,23 @@ export async function citationClusters(page: Page): Promise<string[]> {
   if (found[0]) problems.push(...(await citationProblems(page, found[0], "a sentence's citation")));
   if (found[1]) problems.push(...(await citationProblems(page, found[1], "a figure's citation")));
   return problems;
+}
+
+const FIGURE_CONTROL = 'main figure button[aria-pressed="false"]:visible';
+
+export async function figureControl(page: Page): Promise<string[]> {
+  const found = page.locator(FIGURE_CONTROL).first();
+  if ((await found.count()) === 0) return ["the handmade page's figures offer no control to press"];
+  const control = await found.elementHandle();
+  await control?.scrollIntoViewIfNeeded();
+  await control?.click();
+  const pressed = await reached(async () => (await control?.getAttribute("aria-pressed")) ?? "", "true", QUICK_MS);
+  return expectedProblems("a figure's control after it is pressed", "true", pressed);
+}
+
+export async function handmadeSession(watch: ControlWatch, page: Page): Promise<void> {
+  await documentSession(watch, page);
+  await watch.step("Handmade figure control", () => figureControl(page));
 }
 
 export async function documentSession(watch: ControlWatch, page: Page): Promise<void> {
