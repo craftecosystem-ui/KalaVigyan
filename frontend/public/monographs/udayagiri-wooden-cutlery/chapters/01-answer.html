@@ -84,7 +84,7 @@
 }
 .kv-mast:has(+ #answer) .mt-wonder { order: -1; flex: 1 1 100%; max-width: 22em; margin: 0 0 var(--space-4); font: 500 var(--text-h2)/1.2 var(--font-reading); color: var(--ink-1); }
 @media (max-width: 767px) { .kv-mast:has(+ #answer) .plate .ph img { width: auto; max-width: 100%; height: auto; max-height: max(340px, calc(100svh - 436px)); margin-inline: auto; } }
-main:has(#answer) .bd-strip { display: grid; gap: 10px; margin-bottom: var(--space-5); color: var(--ink-1); text-decoration: none; }
+main:has(#answer) .bd-strip { grid-column: 1 / -1; display: grid; gap: 10px; margin-bottom: var(--space-5); color: var(--ink-1); text-decoration: none; }
 main:has(#answer) .bd-strip .bd-pic { position: relative; display: block; }
 main:has(#answer) .bd-strip img { display: block; width: 100%; height: auto; opacity: 0.42; }
 main:has(#answer) .bd-strip:hover img { opacity: 0.6; }

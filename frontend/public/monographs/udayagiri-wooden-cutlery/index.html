@@ -1846,7 +1846,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 }
 .kv-mast:has(+ #answer) .mt-wonder { order: -1; flex: 1 1 100%; max-width: 22em; margin: 0 0 var(--space-4); font: 500 var(--text-h2)/1.2 var(--font-reading); color: var(--ink-1); }
 @media (max-width: 767px) { .kv-mast:has(+ #answer) .plate .ph img { width: auto; max-width: 100%; height: auto; max-height: max(340px, calc(100svh - 436px)); margin-inline: auto; } }
-main:has(#answer) .bd-strip { display: grid; gap: 10px; margin-bottom: var(--space-5); color: var(--ink-1); text-decoration: none; }
+main:has(#answer) .bd-strip { grid-column: 1 / -1; display: grid; gap: 10px; margin-bottom: var(--space-5); color: var(--ink-1); text-decoration: none; }
 main:has(#answer) .bd-strip .bd-pic { position: relative; display: block; }
 main:has(#answer) .bd-strip img { display: block; width: 100%; height: auto; opacity: 0.42; }
 main:has(#answer) .bd-strip:hover img { opacity: 0.6; }
@@ -3077,7 +3077,7 @@ main:has(#answer) .ch-on a::after { content: ""; flex: none; width: 9px; height:
 #fig-hist-line .hf-row { display: grid; gap: var(--space-6); }
 #fig-hist-line .hf p, #fig-hist-line .hf footer { max-width: none; margin: 0; }
 #fig-hist-line .hf .fig-stage p, #fig-hist-line .hf .fig-stage .s { color: var(--cream); }
-#fig-hist-line .hf .fig-stage sup, #fig-hist-line .hf .fig-stage a { color: var(--cream); }
+#fig-hist-line .hf .fig-stage .s * { color: var(--cream); }
 #fig-hist-line .hf-then { display: grid; gap: 12px; align-content: end; justify-items: start; font: 400 var(--text-body-sm)/1.45 var(--font-reading); }
 #fig-hist-line .hf-then svg { width: 168px; height: auto; }
 #fig-hist-line .hf-dash { fill: none; stroke: var(--cream); stroke-opacity: 0.6; stroke-width: 0.6; stroke-dasharray: 1.6 1.2; }

@@ -383,10 +383,10 @@ BP.figure('fig-mk-try', function (fig, kit) {
     var now = bridges(), best = null;
     Object.keys(now).forEach(function (key) {
       var one = now[key];
-      if (!one.a || !bases[key] || one.w > 4.5 || broken.some(function (old) { return old.key === key; })) return;
+      if (!one.a || !bases[key] || one.w > 6.5 || broken.some(function (old) { return old.key === key; })) return;
       if (own && key.split('-').indexOf(String(own)) < 0) return;
       var near = own ? one.w : Math.hypot((one.a[0] + one.b[0]) / 2 - at[0], (one.a[1] + one.b[1]) / 2 - at[1]);
-      if ((own || near < 4) && (!best || near < best.near)) best = { key: key, a: one.a, b: one.b, near: near };
+      if ((own || near < 5) && (!best || near < best.near)) best = { key: key, a: one.a, b: one.b, near: near };
     });
     if (!best) return false;
     broken.push(best); snap(best); held = [best.a[0], best.a[1]];
