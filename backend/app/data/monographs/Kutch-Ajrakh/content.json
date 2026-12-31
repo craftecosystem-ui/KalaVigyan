@@ -5316,6 +5316,18 @@
     "locator": "p. 148",
     "quote": "tested by holding the finished cloth up to the sun, thus revealing any mistakes, requires the utmost skill on the part of the artisan."
    }
+  ],
+  "chem:names": [
+   {
+    "source": "g35",
+    "locator": "IUPAC Name",
+    "quote": "1,2-dihydroxyanthracene-9,10-dione"
+   },
+   {
+    "source": "g36",
+    "locator": "IUPAC Name",
+    "quote": "1,2,4-trihydroxyanthracene-9,10-dione"
+   }
   ]
  },
  "citationClaims": {
@@ -18921,7 +18933,18 @@
     {
      "m": "s",
      "c": [
-      "By their full names alizarin is 1,2-dihydroxyanthracene-9,10-dione and purpurin 1,2,4-trihydroxyanthracene-9,10-dione."
+      "By their full names alizarin is 1,2-dihydroxyanthracene-9,10-dione and purpurin 1,2,4-trihydroxyanthracene-9,10-",
+      {
+       "m": "cite",
+       "key": "chem:names",
+       "g": [
+        "g35",
+        "g36"
+       ],
+       "c": [
+        "dione."
+       ]
+      }
      ]
     }
    ],
@@ -22765,7 +22788,7 @@
     "District means for Kachchh and the 26 districts around it in Gujarat and Rajasthan. The colour bands are set for these 27 districts, so each layer redraws the region.",
     " ",
     {
-     "m": "s",
+     "m": "span",
      "c": [
       "Kachchh reads 27.1 °C, the 16th warmest of these 27 districts, and pH 7.3, the 11th most alkaline; its rain rises by 70.8 mm a decade, the tenth fastest. Every district here is rising, at p below 0.06 on a Mann–Kendall test. The pH bands are the fixed agronomic classes, centred on neutral."
      ]
@@ -31330,7 +31353,7 @@
    "tag": "p",
    "field": null,
    "nodes": [
-    "24 sources that support only the sentences of other monographs quoted in chapter 9. They are counted apart from the 45 sources of this answer."
+    "24 sources that support only the sentences of other monographs quoted in chapter 9. They are counted apart from the 46 sources of this answer."
    ],
    "claimIds": []
   },

@@ -1,4 +1,3 @@
-# Patches of printed cloth for fig-three-orders: colours from engine/bench.js, flower from the page.
 import re, sys, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -33,7 +32,6 @@ def mask(d,spots,grow=0,slip=(0,0),seed=3,rough=.5):
         if grow: dr.line(pts+[pts[0]],fill=255,width=int(grow*q),joint='curve')
     m=np.asarray(im.resize((w,h),Image.LANCZOS).filter(ImageFilter.GaussianBlur(1.1)),float)/255
     return np.clip((m-.5+rough*.45*noise(4,seed)+rough*.3*noise(9,seed+1))*4+.5,0,1)
-# weave: threads about 5 px, each with its own thickness
 P=5
 yy,xx=np.mgrid[0:h,0:w]
 warp=np.repeat(R.normal(0,1,w//P+1),P)[:w]; weft=np.repeat(R.normal(0,1,h//P+1),P)[:h]
@@ -49,7 +47,6 @@ def over(a,b): return '#%02X%02X%02X'%tuple((rgb(a)*rgb(b)/255).astype(int))
 CLOTH,HARDA,CREAM,BLACK,PASTE,RED,MUD,GREEN='#F4F2EA','#E7D48D','#F0E7D0','#2C1E1D','#C07F58','#A5301F','#8F877B','#5B6A35'
 B2,B4='#6F95BB','#395A85'
 fl=mask(FL,SPOTS,0); rim=mask(FL,SPOTS,5,seed=4); wide=mask(FL,SPOTS,9,(.6,-.4),seed=5,rough=.8); leaf=mask(re.sub(r'-?[\d.]+',lambda m:'%.2f'%(float(m[0])*.92),LEAF),GAPS,.9,seed=6,rough=.7)
-# cracks: edges between scattered cells
 r=np.random.default_rng(77); pts=[]
 while len(pts)<125:
     q=r.random(2)*[h,w]
