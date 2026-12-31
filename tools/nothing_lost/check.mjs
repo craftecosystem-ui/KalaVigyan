@@ -9,7 +9,7 @@ import { parseArgs } from "node:util";
 
 import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
 import { comparePages, compareSeen, compareUses, lostTwice, replacedFaults } from "./compare.mjs";
-import { correctedIn, correctionsFor, coversFor, freedFor, replacedFor, replacedIn, saidFor, saidRight, shapedIn, shapeFaults, shapesFor, sortedCorrections, uncoveredIn } from "./corrections.mjs";
+import { correctedIn, correctionsFor, coversFor, filledFaults, filledFor, filledIn, freedFor, replacedFor, replacedIn, saidFor, saidRight, shapedIn, shapeFaults, shapesFor, sortedCorrections, uncoveredIn } from "./corrections.mjs";
 import { namesOf } from "./names.mjs";
 import { installEyes, openedByKit, servedItems } from "./page.mjs";
 
@@ -21,7 +21,7 @@ const local = !values.new;
 const WIDTHS = [360, 1440, 1920];
 const READINGS = 4;
 const PER_LIST = values.all ? Infinity : 25;
-const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn}, window.kvShapedIn = ${shapedIn}, window.kvReplacedIn = ${replacedIn}, window.kvUncoveredIn = ${uncoveredIn})`;
+const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn}, window.kvShapedIn = ${shapedIn}, window.kvReplacedIn = ${replacedIn}, window.kvUncoveredIn = ${uncoveredIn}, window.kvFilledIn = ${filledIn})`;
 const CORRECTIONS = JSON.parse(readFileSync(join(ROOT, "tools", "nothing_lost", "corrections.json"), "utf8"));
 const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
 
@@ -52,7 +52,7 @@ function serve(folder, page) {
   return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
 }
 
-async function opened(browser, url, width, { known, corrections = [], shapes = [], covers = [], replaced = [], freed = [], side = "was", still = false } = {}) {
+async function opened(browser, url, width, { known, corrections = [], shapes = [], covers = [], replaced = [], freed = [], filled = [], side = "was", still = false } = {}) {
   const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
   const page = await context.newPage();
   const errors = [];
@@ -70,12 +70,14 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
   });
   await page.goto(url, { waitUntil: "load", timeout: 90000 });
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  if (!still) await drawnOut(page);
   const height = await page.evaluate(() => document.documentElement.scrollHeight);
   for (let y = 0; y < height; y += 700) {
     await page.evaluate((to) => scrollTo(0, to), y);
     await page.waitForTimeout(40);
   }
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  await arrived(page, url);
   if (!still) await drawnOut(page);
   await page.clock.fastForward(6000);
   await page.evaluate(NAMES);
@@ -86,8 +88,18 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
     await page.clock.fastForward(5000);
     await drawnOut(page);
   }
-  await page.evaluate(installEyes, { known, corrections, shapes, replaced, freed, side });
+  await page.evaluate(installEyes, { known, corrections, shapes, replaced, freed, filled, side });
   return { context, page, errors };
+}
+
+async function arrived(page, url) {
+  for (let quiet = 0, tries = 0, before = -1; quiet < 5; tries += 1) {
+    if (tries === 600) throw new Error(`${url}: the rest of the page did not come, so nothing can be compared`);
+    await page.waitForTimeout(100);
+    const { waits, parts } = await page.evaluate(() => ({ waits: document.querySelector("[data-kv-deferred]") !== null, parts: document.querySelectorAll("main *").length }));
+    quiet = !waits && parts === before ? quiet + 1 : 0;
+    before = parts;
+  }
 }
 
 async function drawnOut(page) {
@@ -151,8 +163,20 @@ async function drawn(browser, url) {
   return html;
 }
 
-async function lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced) {
-  const old = await opened(browser, before, width, { corrections, shapes, replaced, freed, side: "was" });
+const figuresIn = (html) => html.split("<figure").length - 1;
+
+async function bothWhole(browser, before, now) {
+  for (let reading = 1; reading <= READINGS; reading += 1) {
+    const pages = await Promise.all([before, now].map((url) => drawn(browser, url)));
+    const [old, fresh] = pages.map(figuresIn);
+    if (old * 2 >= fresh) return pages;
+    console.log(`${before} was not whole: ${old} figures beside ${fresh}, reading ${reading} of ${READINGS}`);
+  }
+  throw new Error(`${before} was not whole in ${READINGS} readings, so nothing can be compared`);
+}
+
+async function lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced, filled) {
+  const old = await opened(browser, before, width, { corrections, shapes, replaced, freed, filled, side: "was" });
   const known = await old.page.evaluate(() => window.kvEyes.known());
   const fresh = await opened(browser, now, width, { known, corrections, shapes, covers, replaced, side: "now" });
   const found = { seen: compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen())), uses: [] };
@@ -169,24 +193,25 @@ async function lookedAt(browser, [before, now], width, corrections, shapes, cove
 }
 
 async function checked(browser, blank, name, before, now) {
-  const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
+  const [oldHtml, newHtml] = local ? await Promise.all([before, now].map(stored)) : await bothWhole(browser, before, now);
   const listed = correctionsFor(CORRECTIONS, name);
   const shapes = shapesFor(CORRECTIONS, name);
   const covers = coversFor(CORRECTIONS, name);
   const said = saidFor(CORRECTIONS, name);
   const freed = freedFor(CORRECTIONS, name);
   const replaced = replacedFor(CORRECTIONS, name);
-  const read = async (corrections) => [await blank.evaluate(servedItems, { html: oldHtml, corrections, shapes, replaced, side: "was" }), await blank.evaluate(servedItems, { html: newHtml, corrections, shapes, replaced, side: "now" })];
+  const filled = filledFor(CORRECTIONS, name);
+  const read = async (corrections) => [await blank.evaluate(servedItems, { html: oldHtml, corrections, shapes, replaced, filled, side: "was" }), await blank.evaluate(servedItems, { html: newHtml, corrections, shapes, replaced, filled, side: "now" })];
   const [mainText, pageText] = await read(listed);
   const { made: corrections, idle, faults } = listed.length ? sortedCorrections(listed, mainText.corrected, pageText.corrected) : { made: [], idle: [], faults: [] };
   const [was, is] = corrections.length === listed.length ? [mainText, pageText] : await read(corrections);
-  const uncorrected = [...faults, ...shapeFaults(shapes, was.shaped, is.shaped), ...replacedFaults(replaced, was.swapped, is.swapped)];
+  const uncorrected = [...faults, ...shapeFaults(shapes, was.shaped, is.shaped), ...replacedFaults(replaced, was.swapped, is.swapped), ...filledFaults(filled, was.cells, is.cells)];
   const { items, figures, fallen } = comparePages(was, is);
-  const report = { name, corrections, shapes, covers, said, freed, replaced, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
+  const report = { name, corrections, shapes, covers, said, freed, replaced, filled, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
   for (const width of WIDTHS) {
-    let found = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced);
+    let found = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced, filled);
     for (let reading = 1; reading < READINGS && found.seen.hidden.length + found.uses.length + found.errors.length; reading += 1) {
-      const again = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced);
+      const again = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced, filled);
       report.readAgain = [...(report.readAgain ?? []), { width, reading, left: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
       found = { ...again, seen: { ...again.seen, hidden: lostTwice(found.seen.hidden, again.seen.hidden) }, uses: lostTwice(found.uses, again.uses), errors: lostTwice(found.errors, again.errors) };
     }
@@ -201,6 +226,7 @@ async function checked(browser, blank, name, before, now) {
   told("redrawn or moved on purpose", shapes.map((one) => `${one.redrawn ? "redrawn" : "moved"} ${one.redrawn ?? one.moved}: ${one.reason}`));
   told("covered on purpose, read after its button is pressed", covers.map((one) => `${one.covered}, "${one.by}": ${one.reason}`));
   told("replaced on purpose, each of its pieces told in the new one", replaced.map((one) => `${one.replaced} by ${one.by}: ${one.reason}`));
+  told("empty cells filled with cited words", filled.map((one) => `${one.filled}, "${one.was}": ${one.reason}`));
   told("source marks that stay open now", freed.map((one) => `${one.freed}: ${one.reason}`));
   told("a button that says a right number now", said.map((one) => `${one.said}, "${one.by}": "${one.was}" is now "${one.now}": ${one.reason}`));
   told("corrections that excuse nothing here", idle);

@@ -1097,5 +1097,12 @@
   "reason": "Wikipedia article, continuously revised",
   "apart": false,
   "byline": "Wikipedia contributors"
+ },
+ "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/178": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "GI Registry's public record of application 178, Intellectual Property India",
+  "apart": false
  }
 }

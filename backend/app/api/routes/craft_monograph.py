@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+import json
+from dataclasses import dataclass, replace
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, status
@@ -26,11 +27,11 @@ from app.core.db import get_session
 from app.models import Craft, User
 from app.research.document_parts import compact_json
 from app.research.monograph_document import ENGLISH, LANGUAGE_MAX_CHARS, served_language
-from app.research.why_here import CraftGround
+from app.research.why_here import WHY_HERE_KIND, CraftGround
 from app.services import knowledge_view
 from app.services.answering import NOT_FOUND_DETAIL
 from app.services.monograph_document import CRAFT_SUBJECT, document_row
-from app.services.monograph_generated_why_here import ground_hash, with_why_here
+from app.services.monograph_generated_why_here import WHY_CHAPTER, ground_hash, with_why_here
 from app.services.open_work_subjects import is_family
 from app.services.page_text_index import stored_tag
 from app.services.page_translation_serving import ServedPage
@@ -42,6 +43,9 @@ router = APIRouter(prefix="/crafts", tags=["crafts"])
 FAMILY_SUBJECT = "family"
 NO_DOCUMENT_DETAIL = "This craft's page is not a monograph document yet."
 NO_VERSION_DETAIL = "This craft's monograph has no such version."
+GROUND_TAG_CHARS = 16
+WHY_CHAPTER_WRITTEN = f'"chapter":"{WHY_CHAPTER}"'
+WHY_HERE_WRITTEN = f'"kind":"{WHY_HERE_KIND}"'
 
 AskedLanguage = Annotated[str | None, Query(alias="lang", max_length=LANGUAGE_MAX_CHARS)]
 
@@ -108,7 +112,27 @@ async def served_document(
         body = with_why_here(shown.body, ground)
         return ServedDocument(shown.etag, shown.language, compact_json(body), row.version)
     read = await generated_fallback(session, craft)
-    return await generated_at(session, read, language=asked.language, version=asked.version, web=web)
+    found = await generated_at(session, read, language=asked.language, version=asked.version, web=web)
+    if found is None or found.withheld or not lacks_ground(found.text):
+        return found
+    return grounded(found, await measured_ground(session, craft))
+
+
+def lacks_ground(text: str) -> bool:
+    return WHY_CHAPTER_WRITTEN in text and WHY_HERE_WRITTEN not in text
+
+
+def grounded(served: ServedDocument, ground: CraftGround | None) -> ServedDocument:
+    body = json.loads(served.text)
+    placed = with_why_here(body, ground)
+    if placed is body:
+        return served
+    tag = f"{served.etag}-{ground_hash(served.etag, ground)[:GROUND_TAG_CHARS]}"
+    return replace(served, etag=tag, text=compact_json(placed))
+
+
+async def measured_ground(session: AsyncSession, craft: Craft) -> CraftGround | None:
+    return await subject_ground(session, craft.id)
 
 
 async def stored_ground(session: AsyncSession, craft: Craft) -> CraftGround | None:

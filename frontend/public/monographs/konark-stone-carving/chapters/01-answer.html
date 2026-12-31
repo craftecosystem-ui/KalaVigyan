@@ -39,9 +39,9 @@
 .kv-mast:has(+ #answer) .mw-cap > .mw-say { grid-row: 4; font-size: clamp(1.25rem, 1.95vw, var(--text-h3)); }
 .kv-mast:has(+ #answer) .mw-cap > .mw-act { grid-row: 5; }
 .kv-mast:has(+ #answer) .mw-cap > .mw-note { grid-row: 6; min-height: 2.8em; }
-.kv-mast:has(+ #answer) .mw-cap > .credit, .kv-mast:has(+ #answer) .mw-cap > .src-line { grid-column: 2; margin-left: calc(var(--mw-gap) / 2); margin-right: max(var(--mw-in), 32px); }
+.kv-mast:has(+ #answer) .mw-cap > .credit, .kv-mast:has(+ #answer) .mw-cap > .src-line, .kv-mast:has(+ #answer) .mw-cap > .kv-fold:has(> .src-line) { grid-column: 2; margin-left: calc(var(--mw-gap) / 2); margin-right: max(var(--mw-in), 32px); }
 .kv-mast:has(+ #answer) .mw-cap > .credit { grid-row: 7; margin-top: 10px; }
-.kv-mast:has(+ #answer) .mw-cap > .src-line { grid-row: 8; }
+.kv-mast:has(+ #answer) .mw-cap > .src-line, .kv-mast:has(+ #answer) .mw-cap > .kv-fold:has(> .src-line) { grid-row: 8; }
 .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { grid-column: 1; grid-row: 2 / span 2; }
 .kv-mast:has(+ #answer) .kv-mast-grid > .plate { grid-column: 2; grid-row: 2; }
 }

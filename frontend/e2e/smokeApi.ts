@@ -15,6 +15,7 @@ import { nativeDocumentPath } from "./monographNativeBrowser";
 import { PHONE_FIXTURE_CRAFT, phoneFixtureDocument } from "./phoneFixturePage";
 import { scansPages } from "./scansSmokeApi";
 import { scienceRoutes } from "./scienceSmokeApi";
+import { COUNTRY_CRAFT, STATE_CRAFTS, stateCraftPage } from "./stateMapFixture";
 import { soundsFixture, soundsPages, soundsRoutes } from "./soundsSmokeApi";
 import { templateDocument } from "./templateMonographFixture";
 import { realPages } from "./realSmokeApi";
@@ -57,6 +58,18 @@ export function smokeCraftPages(): ReturnType<typeof joinedPages> {
   return joinedPages([golden, momentPages(), trailsFixture().pages, soundsPages(), realPages(), scansPages()]);
 }
 
+function stateCraftRoutes(): [string, Route][] {
+  const register = JSON.parse(readFileSync(REGISTER_GOLDEN, "utf8"));
+  return [...STATE_CRAFTS, COUNTRY_CRAFT].flatMap((craft): [string, Route][] => {
+    const body = JSON.stringify(stateCraftPage(register, craft));
+    return [
+      [`/api${CRAFT_PAGE_PATH(craft.slug)}`, () => ({ status: 200, body })],
+      [`/api${MONOGRAPH_DOCUMENT_PATH(craft.slug)}`, NOT_FOUND],
+      [`/api${FIELD_VOICES_PATH(craft.slug, "quotes", null).split("?")[0]}`, NOT_FOUND]
+    ];
+  });
+}
+
 function answers(): Map<string, Route> {
   const native = goldenText();
   const fragments = fragmentDocumentText(FRAGMENT_VERSION);
@@ -74,6 +87,7 @@ function answers(): Map<string, Route> {
     ...soundsRoutes(),
     ...trailsRoutes(),
     ...crafts,
+    ...stateCraftRoutes(),
     [`/api${MAP_SPOTS_PATH}`, () => ({ status: 200, body: spots })],
     [nativeDocumentPath(), (query) => ({ status: 200, body: query.get("version") === String(FRAGMENT_VERSION) ? fragments : native })],
     [`/api${MONOGRAPH_DOCUMENT_PATH(LATER_BACKEND_CRAFT)}`, () => ({ status: 404, body: JSON.stringify({ detail: "No monograph" }) })],

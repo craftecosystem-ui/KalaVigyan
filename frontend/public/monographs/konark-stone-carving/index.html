@@ -1810,9 +1810,9 @@ body.kv-has-player #toasts { bottom: 112px; }
 .kv-mast:has(+ #answer) .mw-cap > .mw-say { grid-row: 4; font-size: clamp(1.25rem, 1.95vw, var(--text-h3)); }
 .kv-mast:has(+ #answer) .mw-cap > .mw-act { grid-row: 5; }
 .kv-mast:has(+ #answer) .mw-cap > .mw-note { grid-row: 6; min-height: 2.8em; }
-.kv-mast:has(+ #answer) .mw-cap > .credit, .kv-mast:has(+ #answer) .mw-cap > .src-line { grid-column: 2; margin-left: calc(var(--mw-gap) / 2); margin-right: max(var(--mw-in), 32px); }
+.kv-mast:has(+ #answer) .mw-cap > .credit, .kv-mast:has(+ #answer) .mw-cap > .src-line, .kv-mast:has(+ #answer) .mw-cap > .kv-fold:has(> .src-line) { grid-column: 2; margin-left: calc(var(--mw-gap) / 2); margin-right: max(var(--mw-in), 32px); }
 .kv-mast:has(+ #answer) .mw-cap > .credit { grid-row: 7; margin-top: 10px; }
-.kv-mast:has(+ #answer) .mw-cap > .src-line { grid-row: 8; }
+.kv-mast:has(+ #answer) .mw-cap > .src-line, .kv-mast:has(+ #answer) .mw-cap > .kv-fold:has(> .src-line) { grid-row: 8; }
 .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { grid-column: 1; grid-row: 2 / span 2; }
 .kv-mast:has(+ #answer) .kv-mast-grid > .plate { grid-column: 2; grid-row: 2; }
 }
@@ -2667,7 +2667,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #making .ms-strip .plate .ph img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: 50% 60%; }
 #making .ms-strip .xx-dim { opacity: 0.45; }
 #making .ms-none { margin: var(--space-2) 0 0; font: 400 var(--text-body-sm)/1.5 var(--font-ui); color: var(--ink-2); }
-@media print { #making .ms-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; } }
+@media print { #fig-murti-stages { display: block; } #making .ms-strip { display: block; columns: 2; column-gap: var(--space-4); overflow: visible; } #making .ms-strip > div { break-inside: avoid; } }
 #making .xx-dim { opacity: 0.35; }
 #making .xx-dim .plate, #making .xx-dim svg { filter: grayscale(0.6); }
 @media (min-width: 768px) { #making .rp-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

@@ -1605,6 +1605,11 @@ details.differs .differs-body { margin-top: 6px; padding-block: 4px 2px; padding
   .kv-mast-grid > .plate { grid-column: 2; grid-row: 1 / span 2; }
 }
 
+@media (max-width: 767px) {
+  .kv-mast-grid > #fig-wall { order: 1; }
+  .kv-mast-grid > .plate { order: 2; }
+  .kv-mast-grid > .kv-mast-lede { order: 3; }
+}
 #fig-wall { display: flex; flex-direction: column; min-width: 0; }
 #fig-wall > .fig-stage { width: 100%; }
 #fig-wall > .fig-stage { order: -1; margin: 0 0 var(--space-4); }
