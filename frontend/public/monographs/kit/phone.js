@@ -160,12 +160,20 @@
     });
   }
 
+  function shut(one) { return getComputedStyle(one).display === 'none'; }
+  function named(head, room) {
+    for (var up = head; up !== room; up = up.parentElement) if (shut(up)) return '';
+    var copy = head.cloneNode(true), inner = all('*', head);
+    all('*', copy).forEach(function (one, at) { if (shut(inner[at])) one.remove(); else if (one.localName === 'span') one.append(' '); });
+    return said(copy.textContent).replace(/ ([,.;:!?)])/g, '$1');
+  }
   function notes(fig) {
     var touched = 0;
     ['pointerdown', 'keydown', 'input'].forEach(function (name) { fig.addEventListener(name, function (event) { if (!event.target.closest('.kv-fold')) touched = Date.now(); }, true); });
     all('.fig-notes', fig).filter(function (one) { return !one.parentElement.closest('.fig-notes') && !one.querySelector(CONTROLS) && !one.matches('[aria-live], [role]') && said(one.textContent); }).forEach(function (one) {
-      var heads = all('h3, h4, h5', one).map(function (head) { return said(head.textContent); }).filter(Boolean);
-      var made = folded(one, 'Notes', heads.join(', '));
+      function heads() { return all('h3, h4, h5', one).map(function (head) { return named(head, one); }).filter(Boolean).join(', '); }
+      var made = folded(one, 'Notes', heads()), line = made.querySelector('.kv-fold-n');
+      if (line) fig.addEventListener('click', function () { setTimeout(function () { line.textContent = heads() || line.textContent; }, SETTLE_MS); });
       new MutationObserver(function () { if (Date.now() - touched < ANSWER_MS) made.open = true; }).observe(one, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'data-on', 'aria-hidden'] });
     });
     all('.src-line', fig).forEach(function (line) {
@@ -310,10 +318,24 @@
   var figures = all('figure.kv-fig, figure.kv-made', main).filter(function (fig) { return !fig.parentElement.closest('figure.kv-fig'); });
   var small = false;
 
+  var stood = null, resting = 0, printed = window.matchMedia('print');
+  function stand() {
+    if (printed.matches) return;
+    var held = document.activeElement, box = held.getBoundingClientRect();
+    var one = main.contains(held) && box.bottom > 0 && box.top < window.innerHeight ? held : [0.4, 0.55, 0.3, 0.7].map(function (part) { return document.elementFromPoint(window.innerWidth / 2, window.innerHeight * part); }).filter(function (spot) { return spot && main.contains(spot) && spot.getBoundingClientRect().height < window.innerHeight; })[0];
+    stood = one ? { el: one, top: one.getBoundingClientRect().top } : null;
+  }
+  function rest() { window.clearTimeout(resting); resting = window.setTimeout(stand, 150); }
+  function back(was) {
+    var box = was && !printed.matches && main.contains(was.el) && was.el.getBoundingClientRect(), to = box && Math.max(0, Math.min(was.top, window.innerHeight - box.height));
+    if (box && box.height && Math.abs(box.top - to) > 1) window.scrollBy({ top: box.top - to, behavior: 'instant' });
+  }
   function moved(way) {
-    var held = document.activeElement;
+    var held = document.activeElement, was = stood;
     folds.forEach(function (one) { one[way](); });
     if (held && held !== document.activeElement && main.contains(held)) held.focus({ preventScroll: true });
+    back(was);
+    requestAnimationFrame(function () { back(was); requestAnimationFrame(function () { back(was); }); });
   }
   function toPhone() {
     if (small) {
@@ -367,6 +389,8 @@
     target.scrollIntoView({ behavior: 'auto', block: 'start' });
   }
 
+  window.addEventListener('scroll', rest, { passive: true });
+  document.addEventListener('focusin', rest);
   quizzes();
   if (phone.matches) turned();
   phone.addEventListener('change', turned);

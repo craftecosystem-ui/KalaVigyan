@@ -1937,24 +1937,6 @@ body.kv-has-player #toasts { bottom: 112px; }
       try { navigator.clipboard.writeText(text.textContent).then(copied, refused); } catch (error) { refused(); }
     });
   }
-  if ('IntersectionObserver' in window) {
-    var asked = new WeakSet();
-    var line = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var img = entry.target, src = img.getAttribute('src'), srcset = img.getAttribute('srcset');
-        if (entry.isIntersecting) { asked.add(img); return; }
-        if (!asked.has(img) || !src || img.loading !== 'lazy' || (img.complete && img.naturalWidth)) return;
-        asked.delete(img);
-        img.removeAttribute('srcset');
-        img.removeAttribute('src');
-        setTimeout(function () {
-          if (srcset) img.setAttribute('srcset', srcset);
-          img.setAttribute('src', src);
-        }, 0);
-      });
-    }, { rootMargin: '3000px 0px' });
-    all('main img[loading="lazy"]').forEach(function (img) { line.observe(img); });
-  }
 })();
 </script>
 </body>

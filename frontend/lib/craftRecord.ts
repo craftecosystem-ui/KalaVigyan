@@ -84,6 +84,7 @@ export function craftRecordView(page: CraftPage): CraftRecordView {
   const { masthead, craft } = page;
   const family = masthead.kicker.family ?? craft.familyLabel;
   const kind = masthead.kicker.kind ?? craft.kindLabel;
+  const states = recordStates(page);
   return {
     slug: craft.slug,
     name: masthead.name,
@@ -92,10 +93,10 @@ export function craftRecordView(page: CraftPage): CraftRecordView {
     plateKicker: kind,
     material: plateMaterial(family, kind),
     gi: masthead.gi ? GI_WORDS[masthead.gi.status] : null,
-    place: masthead.place,
+    place: states.length > 1 ? states.join(LIST_SEPARATOR) : masthead.place,
     provenance: provenanceParts(masthead.nativeName),
     facts: recordFacts(page),
-    states: recordStates(page),
+    states,
     description: craft.registerDescription ?? null,
     start: `Start the research on ${masthead.name}`,
     questions: recordQuestions(page)

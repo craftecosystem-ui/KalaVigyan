@@ -93,6 +93,26 @@
     o.observe(el);
   };
 
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    var asked = new WeakSet();
+    var line = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var img = entry.target, src = img.getAttribute('src'), srcset = img.getAttribute('srcset');
+        if (entry.isIntersecting) { asked.add(img); return; }
+        if (!asked.has(img) || !src || img.loading !== 'lazy' || (img.complete && img.naturalWidth)) return;
+        asked.delete(img);
+        img.removeAttribute('srcset');
+        img.removeAttribute('src');
+        setTimeout(function () {
+          if (srcset) img.setAttribute('srcset', srcset);
+          img.setAttribute('src', src);
+        }, 0);
+      });
+    }, { rootMargin: '3000px 0px' });
+    $$('main img[loading="lazy"]').forEach(function (img) { line.observe(img); });
+  })();
+
   KV.ratchet = function (el) {
     if (!el) return;
     var h = el.offsetHeight, now = parseFloat(el.style.minHeight) || 0;
