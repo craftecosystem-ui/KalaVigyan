@@ -173,7 +173,7 @@
     "page": "agra-marble-inlay",
     "figure": "fig-glow",
     "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
-    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Marble is translucent, and light does not stop at its face: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
     "reason": "The same facts (b796b06f) in plainer words."
   },
   {
@@ -267,6 +267,797 @@
     "page": "agra-marble-inlay",
     "moved": "Carrara marble in thin section between crossed polarisers",
     "reason": "The list of pictures follows the order of the page."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hardness",
+    "was": "In depth-sensing indentation tests, talc gave a Meyer hardness of 0.5 GPa and gypsum 1.7, and single crystals of calcite, quartz and corundum gave 2.2, 14 and",
+    "now": "In depth-sensing indentation tests, polycrystalline talc (1 on the Mohs scale) gave a Meyer hardness of 0.5 GPa and a single crystal of gypsum (2) gave 1.7; single crystals of calcite (3), quartz (7) and corundum (9) gave 2.2, 14 and",
+    "reason": "A lost word, limit or name of the older page is back (2710cd05 72122f5f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "answer",
+    "was": "Synthetic diamond is made of small grains grown together; the smaller the grains, the harder the material, and some of it reaches a Vickers hardness of up to 200",
+    "now": "Synthetic diamond is polycrystalline, made of small grains grown together; the smaller the grains, the more grain boundaries and the harder the material, and some of it reaches a Vickers hardness of up to 200",
+    "reason": "A lost word, limit or name of the older page is back (95e7f6e8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "reason": "A lost word, limit or name of the older page is back (0f5ef5be)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Poppies and red lily-like flowers embellish the upper cenotaphs of Mumtaz Mahal and Shah Jahan, poppies being associated with the dead in Islamic",
+    "now": "Gems & Gemology says poppies and red lily-like flowers embellish the upper cenotaphs of Mumtaz Mahal and Shah Jahan, poppies being associated with the dead in Islamic",
+    "reason": "A lost word, limit or name of the older page is back (60e013a9)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Red and yellow were most likely chosen deliberately as the prevailing colours of the floral motif: red blossoms represent death and blood in Persian poetry, and yellow denotes",
+    "now": "It says red and yellow were most likely chosen deliberately as the prevailing colours of the Taj Mahal’s floral motif: red blossoms represent death and blood in Persian poetry, and yellow denotes",
+    "reason": "A lost word, limit or name of the older page is back (771e38d0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "He assigns flowers in the pietra dura of the mausoleum to",
+    "now": "He assigns flowers in the pietra dura of the Taj Mahal’s mausoleum to",
+    "reason": "A lost word, limit or name of the older page is back (c265ead8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-acid-drop",
+    "was": "Gem coral is formed mainly of calcite or of conchiolin, a horny organic",
+    "now": "Gem coral, 3.5 to 4 on the Mohs scale, is formed mainly of calcite or of conchiolin, a horny organic",
+    "reason": "A lost word, limit or name of the older page is back (0d34bbc1)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-colour",
+    "was": "ion that colours lapis lazuli absorbs light most strongly at about 619 nm, measured in solution in an ionic liquid, and at about 650 nm by",
+    "now": "radical anion that colours lapis lazuli absorbs light most strongly at about 619 nm, measured in solution in an ionic liquid, and at about 650 nm by",
+    "reason": "A lost word, limit or name of the older page is back (b6c7a83c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-colour",
+    "was": "Coarse crystals are rare: malachite is usually fine-grained and massive, often banded, and often grown together with other secondary copper",
+    "now": "Coarse crystals are rare: malachite is usually fine-grained and massive, frequently colloform or banded, and often grown together with other secondary copper",
+    "reason": "A lost word, limit or name of the older page is back (9c3df985)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-beds",
+    "was": "Soapstone, in the Indian Bureau of Mines’ words, is a massive talcose rock of variable talc, usually 50 per cent, soft and soapy; talc itself is a hydrous magnesium",
+    "now": "Soapstone, in the Indian Bureau of Mines’ words, is a massive talcose rock of variable talc, usually 50 per cent, soft and soapy; steatite is the massive, compact, cryptocrystalline high-grade variety of talc, and talc itself is a hydrous magnesium",
+    "reason": "A lost word, limit or name of the older page is back (62b935b3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "Writing of the gem materials the Mughal artisans used, Gems & Gemology says lapis lazuli was mined in Afghanistan, turquoise came from Persia, and rubies, sapphire and rock crystal were shipped in from Ceylon and",
+    "now": "Writing of the gem materials the Mughal artisans used, Gems & Gemology says lapis lazuli was mined in Afghanistan, turquoise came from Persia, and rubies, sapphire and rock crystal were shipped in from Ceylon (Sri Lanka) and",
+    "reason": "A lost word, limit or name of the older page is back (a08964cc)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-roads",
+    "was": "Nephrite, Gems & Gemology says, was imported from Khotan and Kashgar in Chinese Turkestan, while jadeite did not arrive from Burma until later in the nineteenth",
+    "now": "Nephrite, Gems & Gemology says, was imported from China, from Khotan and Kashgar in Chinese Turkestan, while jadeite did not arrive from Burma until later in the nineteenth",
+    "reason": "A lost word, limit or name of the older page is back (aeada6a9)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-stone-roads",
+    "was": "India itself was a source of rock crystal, and of agates recovered from the Deccan",
+    "now": "Gems & Gemology says India itself was a source of rock crystal, and of agates recovered from the Deccan",
+    "reason": "A lost word, limit or name of the older page is back (31d4a710)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "The Taj Mahal’s inlaid stones came from distant places, among them China, Tibet, Afghanistan and Sri",
+    "now": "The Taj Mahal’s inlaid stones came from distant places, among them China, Tibet, Afghanistan and Ceylon, today’s Sri",
+    "reason": "A lost word, limit or name of the older page is back (6aead77b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Malachite, as a mineral, has an adamantine lustre and is transparent to",
+    "now": "Malachite, as a mineral, has a hardness of 3.5 to 4 and an adamantine lustre, and is transparent to",
+    "reason": "A lost word, limit or name of the older page is back (7cefaa30)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-calcitic",
+    "was": "The streaks and bands of grey, green and pink in its other commercial varieties are put down to silicate",
+    "now": "The streaks and bands of grey, green and pink in its other commercial varieties are put down to impurities, silicate",
+    "reason": "A lost word, limit or name of the older page is back (f76541aa)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet easy to work, having no free",
+    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work with, having no free",
+    "reason": "A lost word, limit or name of the older page is back (0275c9d0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-year-grain",
+    "was": "Calcite’s crystal coefficients of thermal expansion are −6.0 and 26.0 millionths per degree Celsius, against dolomite’s 6.0 and",
+    "now": "Calcite’s crystal coefficients of thermal expansion are −6.0 (along a11) and 26.0 (along a33) millionths per degree Celsius, against dolomite’s 6.0 and",
+    "reason": "A lost word, limit or name of the older page is back (c6ebc8d9)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-year-grain",
+    "was": "In finite-element simulations of marble, every microstructure cracked more on cooling than on",
+    "now": "In finite-element simulations of marble, every microstructure showed more microcracking on cooling than on",
+    "reason": "A lost word, limit or name of the older page is back (1240700c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-year-grain",
+    "was": "This mismatch degrades calcitic marbles more than dolomitic ones, and worse where the grain boundaries are straight, the kind drawn in",
+    "now": "This uneven thermal expansion, or anisotropy, degrades calcitic marbles more than dolomitic ones, and worse where the grain boundaries are straight, the kind drawn in",
+    "reason": "A lost word, limit or name of the older page is back (4f302068)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Erskine’s account of 1908, as Kaur quotes it, put Makrana village in the Parbatsar district of Jodhpur State, on the Jodhpur–Bikaner",
+    "now": "Erskine’s account of 1908, as Kaur quotes it, put Makrana village in the Parbatsar district of Jodhpur State, Rajputana, on the Jodhpur–Bikaner",
+    "reason": "A lost word, limit or name of the older page is back (2f64b57a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The firman of 21 January 1632 asked for as many hired carts as possible to be sent to Makrana to carry marble to the capital,",
+    "now": "The firman of 21 January 1632, as Kaur gives it, asked for as many hired carts as possible to be sent to Makrana to carry marble to the capital,",
+    "reason": "A lost word, limit or name of the older page is back (eccdc194)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Gems & Gemology says the stone was cut into blocks and taken to Agra by",
+    "now": "Gems & Gemology too says the marble veneer came from the Makrana quarries, and that the stone was cut into blocks and taken to Agra by",
+    "reason": "A lost word, limit or name of the older page is back (72fef154)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-route",
+    "was": "Beyond the map, the marble is exported mostly to the Gulf, Europe, South East Asia, Russia and",
+    "now": "Beyond the map, the GI journal says, the marble is exported all over the world, mostly to the Gulf, European and South East Asian countries, Russia and",
+    "reason": "A lost word, limit or name of the older page is back (b4967aa0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The IUGS’s heritage-stone record puts the stone in the Proterozoic Delhi Supergroup, in the South Delhi Fold",
+    "now": "The IUGS’s heritage-stone record puts the stone, found around Makrana in Rajasthan, in the Proterozoic Delhi Supergroup, Kumbhalgarh Group, in the South Delhi Fold",
+    "reason": "A lost word, limit or name of the older page is back (6bc7e0e2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-bands",
+    "was": "The GI journal divides the range into 15 blocks by the physical character of their bands, and calls the chausera range the most sought",
+    "now": "The GI journal divides the range broadly into 15 blocks by the physical characteristics of their bands, and calls the chausera range the most sought",
+    "reason": "A lost word, limit or name of the older page is back (3f6a052a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-pit",
+    "was": "Erskine counted twenty-six quarries being worked, giving employment to about 100 labourers daily, mostly of the Silawat",
+    "now": "Erskine, as Kaur quotes him, counted twenty-six quarries being worked, giving employment to about 100 labourers daily, mostly Muhammadans of the Silawat",
+    "reason": "A lost word, limit or name of the older page is back (e016525b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The Makrana Marble GI journal entry states that 90% of India’s marble is from",
+    "now": "The 2014 Makrana Marble GI journal entry states that 90% of India’s marble is from",
+    "reason": "A lost word, limit or name of the older page is back (6f35e59c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "It gives Rajasthan about 95% of the country’s marble processing capacity, and names Makrana first among the state’s processing",
+    "now": "The Indian Minerals Yearbook 2014 gives Rajasthan about 95% of the country’s marble processing capacity, and names Makrana first among the state’s important processing",
+    "reason": "A lost word, limit or name of the older page is back (0f9d3887)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "A mine owner pays the Government of Rajasthan a royalty of Rs 300 for every ton of marble extracted, and Rs 20 crore was paid in the year before the GI journal’s",
+    "now": "A mine owner pays the Government of Rajasthan a royalty of Rs 300 for every ton of marble extracted, and Rs 20 crore was paid in the year before the GI journal’s 2014",
+    "reason": "A lost word, limit or name of the older page is back (2e4bea50)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Under the Marble Development and Conservation Rules of 2002, a marble lease runs twenty to thirty years and needs a mining plan approved by the state",
+    "now": "Under the Marble Development and Conservation Rules, 2002, notified on 15 May 2002, a marble lease runs twenty to thirty years and needs a mining plan approved by the state government, or by a person authorised by the state",
+    "reason": "A lost word, limit or name of the older page is back (c41d96fc)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Workers who lay and polish marble are paid Rs 10 to 15 a square foot, and the others a monthly",
+    "now": "The 2014 GI journal entry says workers who lay and polish marble are paid Rs 10 to 15 a square foot, while the others receive a monthly",
+    "reason": "A lost word, limit or name of the older page is back (a4a6643b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-reserve",
+    "was": "It gives the reserves of the existing mining area and of the areas the state government explored as 55 million",
+    "now": "It gives the estimated reserves of the existing mining area and of the areas the state government explored as 55 million",
+    "reason": "A lost word, limit or name of the older page is back (1d78f13c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-reserve",
+    "was": "The Indian Bureau of Mines put India’s whole marble resources at 1,945 million tonnes on 1 April 2015, of which only about 4.5 million tonnes fall in its Reserves",
+    "now": "The Indian Bureau of Mines estimated India’s total marble resources at 1,945 million tonnes on 1 April 2015, of which only about 4.5 million tonnes (0.23%) fall in its Reserves",
+    "reason": "A lost word, limit or name of the older page is back (2c2b39b3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The Makrana RIICO Area Marble Association applied for it, in Class 19, facilitated by the Indiabulls",
+    "now": "The Makrana RIICO Area Marble Association applied for it, as natural goods (marble) in Class 19, facilitated by the Indiabulls",
+    "reason": "A lost word, limit or name of the older page is back (ce6b5210)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Its inspection committee is to inspect quarry by quarry, by random sampling, checking the calcium carbonate, the other impurities, the colour and the",
+    "now": "The applicant has set up an inspection committee to inspect quarry by quarry, by random sampling, checking the calcium carbonate, the other impurities, the CaO where necessary, the colour and the",
+    "reason": "A lost word, limit or name of the older page is back (7f081066)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "The Geological Survey of India’s study of 1997-98 says the government received thirteen hundred million rupees a year from Makrana’s mining, yet roads, schools, drinking water and hospitals had not",
+    "now": "The Geological Survey of India’s study of 1997-98 says the government received thirteen hundred million rupees a year from Makrana’s mining, yet basic civic amenities such as roads, schools, drinking water and hospitals had not",
+    "reason": "A lost word, limit or name of the older page is back (51b238d5)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "The mining community calls the waste by its own names: pegmatite is Shaly, calc silicate rock Bhanwara, and dolomite",
+    "now": "The Geological Survey of India records the mining community’s own names for the waste: pegmatite is Shaly, calc silicate rock Bhanwara, and dolomite",
+    "reason": "A lost word, limit or name of the older page is back (31e9ae3a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "The chips and dust left when the blocks are hauled up are burnt into lime for the finer kinds of",
+    "now": "The GI journal says the chips and dust left after the blocks are hauled to the surface are burnt into lime and used for the finer kinds of",
+    "reason": "A lost word, limit or name of the older page is back (53f3119e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "Saxena’s study of the soil at Makrana’s marble works says the slurry powder mixes with the soil and slowly destroys its upper",
+    "now": "Saxena’s 2017 study of the soil at Makrana’s marble industries says the slurry powder from them mixes with the soil and slowly destroys its upper",
+    "reason": "A lost word, limit or name of the older page is back (1b46e54d)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mak-cost",
+    "was": "Washouts from the waste and slurry dumps contaminate the soil and groundwater close to the",
+    "now": "The Geological Survey of India’s study of 1997-98 found washouts from the waste and slurry dumps contaminating soil and groundwater in the immediate vicinity of the",
+    "reason": "A lost word, limit or name of the older page is back (c8b379c8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mk-template",
+    "was": "Dastkari Haat Samiti’s account of Agra stone inlay says each tiny piece is cut by hand on an electric turning wheel, with no pattern or guide for the individual",
+    "now": "Dastkari Haat Samiti’s 2018 account of Agra stone inlay says each tiny piece is cut by hand on an electric turning wheel, with no pattern or guide for the individual",
+    "reason": "A lost word, limit or name of the older page is back (094cf715)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "At the end of the 19th century the Austrian mineralogist August Rosiwal proposed a second scale: how well a stone resists being ground away, compared with",
+    "now": "At the end of the 19th century the Austrian mineralogist August Rosiwal proposed a second scale, of grinding hardness (GH): how well a stone resists being ground away, compared with",
+    "reason": "A lost word, limit or name of the older page is back (62ff7d51)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "Chalcedony, chrysoprase and heliotrope resist grinding most (GH 167 to 174), because chalcedony is made of twisted, interlocking fibres of",
+    "now": "Chalcedony, chrysoprase and heliotrope resist grinding most (GH 167 to 174): chalcedony has this outstanding grinding hardness from its intertwined microstructure, being made of twisted, interlocking microcrystalline fibres of alpha",
+    "reason": "A lost word, limit or name of the older page is back (1dea4c66)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "So the same mineral can be distinctly harder to grind as a mass of fine crystals than as one crystal: Rosiwal had found chert at 150 against 100 for a single crystal of",
+    "now": "So the same mineral can be distinctly harder to grind as a polycrystalline mass, one of many fine crystals, than as one crystal: Rosiwal had found chert at 150 against 100 for a single crystal of",
+    "reason": "A lost word, limit or name of the older page is back (d3de16fc)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "Beeswax makes a resin glue less brittle, and may have been used with resin as an adhesive about 40,000 years",
+    "now": "Beeswax acts as a plasticiser in a resin glue, making it less brittle, and may have been used with resin as an adhesive about 40,000 years",
+    "reason": "A lost word, limit or name of the older page is back (91be4bf2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "In bending and pulling tests beeswax was ductile, while candelilla and paraffin waxes were",
+    "now": "In flexural and tensile tests, that is bending and pulling, beeswax was ductile, while candelilla and paraffin waxes were",
+    "reason": "A lost word, limit or name of the older page is back (c5befbdc)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "Shellac is the hardened secretion of lac insects that feed on trees; in India",
+    "now": "Shellac is the hardened secretion of lac insects that feed on resin-bearing trees; in India",
+    "reason": "A lost word, limit or name of the older page is back (812c7116)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "In the twentieth century a shellac glue that withstood 130 °C bound grinding wheels to their metal",
+    "now": "In the twentieth century shellac mixtures included a glue, resistant to heat and water, that withstood 130 °C and served especially to bind grinding wheels on rotating shafts to their metal",
+    "reason": "A lost word, limit or name of the older page is back (338e5d8e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-wa-tajganj",
+    "was": "The ASI’s report for 1903-04 records that people of Tajganj picked up pieces of semi-precious stone that surfaced in the rains between the Taj garden’s west wall and the Khan-i-‘Alam Bagh, where, the story is, the inlay-workers’ sheds",
+    "now": "The ASI’s Annual Report 1903-04 records that people of Tajganj picked up pieces of semi-precious stone that surfaced in the rains between the Taj garden’s west wall and the Khan-i-‘Alam Bagh, where, the story is, the inlay-workers’ sheds",
+    "reason": "A lost word, limit or name of the older page is back (61ad2eaf)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-wa-tajganj",
+    "was": "In early April 2025 UNESCO began a project to conserve parchinkari, centred on the skills, livelihoods and market access of Taj Ganj’s stone inlay",
+    "now": "In early April 2025 UNESCO began a project, ‘World Heritage, Sustainable Development and Local Communities’, to conserve parchinkari, centred on the skills, livelihoods and market access of Taj Ganj’s stone inlay",
+    "reason": "A lost word, limit or name of the older page is back (1a7ae7ce)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-wa-tajganj",
+    "was": "It plans to link them to government welfare schemes and train them in English, design, social media marketing and customer",
+    "now": "It plans to link them to government welfare schemes and train them in English, design innovation, social media marketing and customer",
+    "reason": "A lost word, limit or name of the older page is back (3ea24300)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-agra-book",
+    "was": "Kaur describes the Taj Mahal’s main mausoleum as an octagonal edifice whose arched doorways, walls and floor are adorned with inlay in semi-precious natural stones and",
+    "now": "Kaur’s EGU 2020 presentation describes the Taj Mahal’s main mausoleum as an octagonal edifice whose arched doorways, walls and floor are adorned with inlaid work in semi-precious natural stones and",
+    "reason": "A lost word, limit or name of the older page is back (62d61347)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-wa-dado",
+    "was": "Giraldo-Cañas says the Taj Mahal’s floral panels render plants by three techniques: pietra dura, relief in marble and in red sandstone, and pierced work in",
+    "now": "Giraldo-Cañas says the Taj Mahal’s floral panels render plants by basically three techniques: pietra dura, relief in marble and in red sandstone, and pierced work in",
+    "reason": "A lost word, limit or name of the older page is back (b051e105)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-wa-screen",
+    "was": "The marble screen round the cenotaphs of Mumtaz Mahal and Shah Jahan is decorated with detailed inlay in semi-precious",
+    "now": "The marble screen round the cenotaphs of Mumtaz Mahal and Shah Jahan in the Taj Mahal is decorated with detailed inlay in semi-precious",
+    "reason": "A lost word, limit or name of the older page is back (dd6ea1de)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-wa-itmad-close",
+    "was": "The tomb is decorated with floral motifs inlaid with mother-of-pearl and with stones such as jasper and",
+    "now": "The tomb is decorated with floral motifs inlaid with mother-of-pearl and with semi-precious stones such as jasper and",
+    "reason": "A lost word, limit or name of the older page is back (7937ffed)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "By that order of 30 April 2003, S.O. 489(E), the Ministry of Environment and Forests reconstituted the zone’s pollution authority, superseding its order of 17 May",
+    "now": "By that order of 30 April 2003, S.O. 489(E), the Ministry of Environment and Forests reconstituted the Taj Trapezium Zone Pollution (Prevention and Control) Authority, superseding its order S.O. 350(E) of 17 May",
+    "reason": "A lost word, limit or name of the older page is back (4c6c8588)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "A Rajya Sabha committee reported that the Ministry of Environment declared the Agra-Mathura region an air pollution protected area, the Taj Trapezium Zone, in",
+    "now": "A Rajya Sabha committee reported in 2015 that the Ministry of Environment declared the Agra-Mathura region an air pollution protected area, the Taj Trapezium Zone, in",
+    "reason": "A lost word, limit or name of the older page is back (0f40cf11)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 5 May, after notices to 511 industries, the Supreme Court ordered, on the state pollution board’s report, that they install anti-pollution devices and effluent treatment",
+    "now": "On 5 May, after notices to 511 industries, the Supreme Court ordered, on the report of the Uttar Pradesh Pollution Control Board, that they install anti-pollution devices and effluent treatment",
+    "reason": "A lost word, limit or name of the older page is back (6ec9b078)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 18 May the Government of India appointed a committee under S. Varadharajan to survey the zone and report on its sources of",
+    "now": "On 18 May, on the Supreme Court’s directions, the Government of India appointed a committee under S. Varadharajan to survey the zone and report on its sources of",
+    "reason": "A lost word, limit or name of the older page is back (a305e44a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 5 August the court held natural gas the best fuel for the Mathura refinery’s fired heaters and",
+    "now": "On 5 August, following an Indian Oil Corporation report, the court held natural gas the best option for the Mathura refinery’s fired heaters and",
+    "reason": "A lost word, limit or name of the older page is back (ae53311c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "The Environment (Protection) Rules set sulphur in high-speed diesel at 0.50 per cent by mass from 1 April 1996 in the four metros and the Taj Trapezium, and 0.25 per cent there from 1 October",
+    "now": "The Environment (Protection) Rules set sulphur in high-speed diesel at 0.50 per cent by mass by 1 April 1996 in the four metros and the Taj Trapezium, and 0.25 per cent there by 1 October",
+    "reason": "A lost word, limit or name of the older page is back (8607c3f8)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "The state pollution board had identified 510 polluting industries in the zone; the court confined its order to the",
+    "now": "The state pollution board had identified 510 polluting industries in the zone; the court confined its order, to change over to natural gas or stop functioning, to the",
+    "reason": "A lost word, limit or name of the older page is back (c54c7af0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Industries that could not get a gas connection were to stop burning coke or coal in the zone, and might",
+    "now": "Industries that could not get a gas connection, for any reason, were to stop running on coke or coal in the zone, and might",
+    "reason": "A lost word, limit or name of the older page is back (11c7da53)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Those given gas need not move, the court said, since the whole purpose was to banish coke and coal from the",
+    "now": "Those given gas need not move, the court said, since the whole purpose was to stop air pollution by banishing coke and coal from the",
+    "reason": "A lost word, limit or name of the older page is back (f68b0a10)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "The court ordered a hydrocracker unit at the Mathura refinery and a 50-bed hospital for people affected in the",
+    "now": "To control air pollution in the zone, the court ordered a hydrocracker unit at the Mathura refinery and a 50-bed hospital to treat people affected in the",
+    "reason": "A lost word, limit or name of the older page is back (573e7a14)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "It ordered an Agra bypass road, to be finished by the end of December 1996, and a Gokul Barrage to bring life back to the",
+    "now": "It ordered an Agra bypass road to divert traffic from the city, to be finished by the end of December 1996, and a Gokul Barrage to bring life back to the",
+    "reason": "A lost word, limit or name of the older page is back (8e1ddbef)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "On 19 January 1998 the court ordered the ASI to set up a continuous air-quality station at the Taj; by 2015 the ASI, the CPCB and the state board each ran",
+    "now": "On 19 January 1998 the Supreme Court ordered the ASI to set up a continuous ambient air quality monitoring station at the Taj Mahal; by 2015 the ASI, the CPCB and the UPPCB, the state board, each ran",
+    "reason": "A lost word, limit or name of the older page is back (91adb03e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "A notification of 17 May 1999 created the zone’s pollution authority, chaired by the Commissioner of Agra",
+    "now": "A notification of 17 May 1999 created the Taj Trapezium Zone Pollution (Prevention and Control) Authority, chaired by the Commissioner of Agra",
+    "reason": "A lost word, limit or name of the older page is back (b06e4f03)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Against brown carbon, the zone’s authority reported in 2015 that it had sealed 66 petha units still burning coal and lodged 28 FIRs under a ban on burning cow dung cakes in",
+    "now": "Against brown carbon, the zone’s authority reported in 2015 that it had sealed 66 petha units still burning coal and lodged 28 FIRs under a ban on burning cow dung cakes within the city limits of",
+    "reason": "A lost word, limit or name of the older page is back (c34bf471)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Lal and colleagues add scrubbers on the foundries, the closing of over 200 enterprises and a buffer zone barring new polluting",
+    "now": "Lal and colleagues add scrubbers on the foundries, the closing of over 200 enterprises in Agra and a buffer zone barring new polluting",
+    "reason": "A lost word, limit or name of the older page is back (2dd3da3e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "It sent the state pollution board to examine the 60, reporting after every",
+    "now": "It told the state pollution board to send a team to examine the pollution of the 60, reporting after every",
+    "reason": "A lost word, limit or name of the older page is back (4facf4a1)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-ttz",
+    "was": "Firozabad city had only two continuous air-quality stations, and the court told the zone’s authority to add one in the industrial cluster at",
+    "now": "Firozabad city had only two continuous air-quality stations, and the court told the zone’s authority to add at least one more in the industrial cluster at",
+    "reason": "A lost word, limit or name of the older page is back (a4b8cf0e)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-crust",
+    "was": "Marble open to the rain slowly loses material, as the rain washes away the reaction products and lays fresh marble bare; the crusts are formed by sulphur",
+    "now": "Marble open to the rain slowly loses material, NEERI found, as the rain washes away the reaction products and lays fresh marble bare; the crusts are formed by sulphur",
+    "reason": "A lost word, limit or name of the older page is back (ec2f4066)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "By mass, open burning of rubbish deposits about 150 (±130) mg of PM2.5 a square metre a year on the Taj, dung cakes about 12",
+    "now": "By mass, Lal and colleagues estimate, open burning of municipal solid waste deposits about 150 (±130) mg of PM2.5 a square metre a year on the Taj, dung cakes about 12",
+    "reason": "A lost word, limit or name of the older page is back (c73a7fe3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "Electron microscopy found the carbon particles on its surface about 1 micrometre across on",
+    "now": "Scanning electron microscopy found the carbon particles on its surface about 1 micrometre across on",
+    "reason": "A lost word, limit or name of the older page is back (d35eb39c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "Particles washed down in rain were few beside those that settle",
+    "now": "Lal and colleagues found the wet deposition of these particles, the part washed down in rain, small beside the dry deposition, the particles that settle",
+    "reason": "A lost word, limit or name of the older page is back (0694d5a2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "To remove them, restorers have mostly used the salts of mild acids, citrate above all, but also oxalic and tartaric acid: they attack the stone less, and hold the iron",
+    "now": "To remove them, restorers have mostly used carboxylic acids, citrate above all, but also oxalic and tartaric acid: they attack the stone less, and they chelate the iron, that is, hold it",
+    "reason": "A lost word, limit or name of the older page is back (c5ac28e4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "The CPCB began its national monitoring of ambient air in 1984 with 7 stations, at Agra and",
+    "now": "The CPCB began its National Ambient Air Quality Monitoring programme in 1984 with 7 stations, at Agra and",
+    "reason": "A lost word, limit or name of the older page is back (bef98e3d)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Kushwaha and colleagues measured Agra’s PM10 in 2022 at a yearly mean of 198.5, ranging from 30.2 to 365.9, above the limit of 60 in every",
+    "now": "Kushwaha and colleagues measured Agra’s PM10 in 2022 at a yearly mean of 198.5 micrograms a cubic metre, ranging from 30.2 to 365.9, above the national (NAAQS) limit of 60 in every",
+    "reason": "A lost word, limit or name of the older page is back (45870ac4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "A Rajya Sabha committee was told in 2015 that monitoring at the Taj Mahal showed yearly sulphur dioxide and nitrogen dioxide within the",
+    "now": "A Rajya Sabha committee was told in 2015 that monitoring at the Taj Mahal showed annual average sulphur dioxide and nitrogen dioxide within the prescribed",
+    "reason": "A lost word, limit or name of the older page is back (4cc274a2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "In 2002 Nunhai recorded 234 µg/m³ PM10 and 675 suspended particulate",
+    "now": "In 2002 Nunhai, which has no PM2.5 value for that year, recorded yearly averages of 234 µg/m³ PM10 and 675 suspended particulate",
+    "reason": "A lost word, limit or name of the older page is back (8590ca1b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "Itmad-ud-daullah recorded 159 µg/m³ PM10 and 103",
+    "now": "In the same year Itmad-ud-daullah recorded 159 µg/m³ PM10 and 103",
+    "reason": "A lost word, limit or name of the older page is back (d234a569)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "Rambagh recorded 152 µg/m³ PM10 and 99",
+    "now": "Rambagh, also in 2024, recorded 152 µg/m³ PM10 and 99",
+    "reason": "A lost word, limit or name of the older page is back (e2992b5f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-coupons",
+    "was": "In 2002 the Taj Mahal station recorded yearly averages of 5 µg/m³ sulphur dioxide, 22 nitrogen dioxide, 147 PM10 and 376 suspended particulate",
+    "now": "In 2002 the Taj Mahal station, which has no PM2.5 value for that year, recorded yearly averages of 5 µg/m³ sulphur dioxide, 22 nitrogen dioxide, 147 PM10 and 376 suspended particulate",
+    "reason": "A lost word, limit or name of the older page is back (032d0b97)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-parents",
+    "was": "Sir George Birdwood, Watt wrote, upheld it from the nature of its designs as in all probability an indigenous",
+    "now": "Sir George Birdwood, Watt reported, upheld the Taj’s inlaid work, from the nature of its designs, as in all probability an indigenous",
+    "reason": "A lost word, limit or name of the older page is back (b510545f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-parents",
+    "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
+    "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
+    "reason": "A lost word, limit or name of the older page is back (863778bb)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "At the Taj Mahal, flowers inlaid in precious stones fill the spandrels, the triangles beside the arches, of the great portals and of the alcoves next to",
+    "now": "At the Taj Mahal, flowers inlaid in precious stones fill the spandrels, the triangles beside the arches, of the great pishtaq portals and of the alcoves next to",
+    "reason": "A lost word, limit or name of the older page is back (72be7ec3)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "Archnet dates the tomb of Itimad-ud-Daulah to",
+    "now": "Nur Jahan commissioned the tomb of Itimad-ud-Daulah on her father’s death in 1622, says Archnet, and Archnet and Wikipedia date it to",
+    "reason": "A lost word, limit or name of the older page is back (6eceb241)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-stones",
+    "was": "Voysey himself took plasma for a mixture of quartz and chlorite, and wrote that its principal use in the mosaic was to vary the shades of the flowers’",
+    "now": "Voysey himself took plasma for a mixture of quartz and chlorite, and wrote that its principal use in the Taj’s mosaic was to vary the shades of the flowers’",
+    "reason": "A lost word, limit or name of the older page is back (53823bcd)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-stones",
+    "was": "Among the agates of the mosaic, in shades of red, white and yellow, Voysey named the ribbon, fortification, tubular, moss or mocha stone, and star",
+    "now": "Among the agates of the Taj’s mosaic, in shades of red, white and yellow, Voysey named the ribbon, fortification, tubular, moss or mocha stone, and star",
+    "reason": "A lost word, limit or name of the older page is back (fb6508de)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-stones",
+    "was": "PBS describes the calligraphy as black marble, the portal frames inlaid in black marble with Koranic",
+    "now": "PBS describes the Taj Mahal’s Koranic calligraphy as black marble, the portal frames inlaid in black marble with Koranic",
+    "reason": "A lost word, limit or name of the older page is back (6fa8edd2)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "Gems & Gemology counts over 40 different gem materials referenced in the literature for the Taj Mahal’s",
+    "now": "Gems & Gemology counts over 40 different gem materials referenced in the literature for parchin kari, the Taj Mahal’s",
+    "reason": "A lost word, limit or name of the older page is back (210336e5)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-buyers",
+    "was": "Cindrić describes a major turn in Agra from the 1840s to the 1940s: the patterns of the Taj Mahal’s pacchikari adapted into new compositions on small objects that circulated in India and",
+    "now": "Cindrić describes a major turn in typology in Agra from the 1840s to the 1940s: the patterns of the Taj Mahal’s pacchikari adapted into new compositions on small objects that circulated in India and",
+    "reason": "A lost word, limit or name of the older page is back (8cc096b0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-buyers",
+    "was": "The V&A says the pattern is clearly inspired by the inlaid marble of the imperial monuments of Agra and Delhi built for Shah",
+    "now": "The V&A says the pattern is clearly inspired by the Mughal inlaid marble architectural elements of the imperial monuments of Agra and Delhi built for Shah",
+    "reason": "A lost word, limit or name of the older page is back (3dc336a1)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "pic-hist-frieze",
+    "was": "The V&A’s white marble panel inlaid with carnelian and other hardstones was probably made in Agra in about 1640, and was bought by the South Kensington Museum in",
+    "now": "The V&A’s horizontal white marble panel inlaid with carnelian and other hardstones, 742 by 830 mm, was probably made in Agra in about 1640, and was bought by the South Kensington Museum in",
+    "reason": "A lost word, limit or name of the older page is back (919b8dde)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mkt-gi",
+    "was": "The Textiles Committee of the Ministry of Textiles facilitated",
+    "now": "The Textiles Committee of the Ministry of Textiles, Government of India, facilitated",
+    "reason": "A lost word, limit or name of the older page is back (27363d59)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "The GI’s inspection body has a representative each of the Development Commissioner for Handicrafts, the Export Promotion Council for Handicrafts, the Textiles Committee, the Handicrafts Exporter’s Association and Kaila Devi Jankalyan Samiti, with an awardee and an",
+    "now": "The Agra Stone Inlay Work GI’s inspection body has a representative each of the Development Commissioner for Handicrafts, the Export Promotion Council for Handicrafts, the Textiles Committee, the Handicrafts Exporter’s Association and Kaila Devi Jankalyan Samiti, with an awardee and an",
+    "reason": "A lost word, limit or name of the older page is back (9b0c4d5d)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-mkt-chain",
+    "was": "The artisans claim that even government banks do not accept those",
+    "now": "The artisans claim that, though the government issued them the artisan cards, even government banks do not accept those",
+    "reason": "A lost word, limit or name of the older page is back (1917ffec)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "Business Standard reported a demand to restore entry through the Taj Mahal’s south gate, closed to entry in 2017, to raise tourist footfall for the shopkeepers and artists",
+    "now": "Business Standard reported in 2025 a demand to restore entry through the Taj Mahal’s south gate, closed to entry in 2017, to raise tourist footfall for the shopkeepers and artists",
+    "reason": "A lost word, limit or name of the older page is back (45d870eb)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The GI application for Agra’s inlay calls Indian marble one of the hardest materials to work, and the Makrana GI calls its marble harder than the marbles of Greece and Italy yet easy to work for having no free silica; on the scratch scale calcite, marble’s primary mineral, stands at 3 on its",
+    "now": "The GI application for Agra’s inlay calls the work a combination of carving, inlaying, engraving and sculpture, and Indian marble one of the hardest materials to work, and the Makrana GI calls its marble harder than the marbles of Greece and Italy yet very easy to work with, for having no free silica; on the scratch scale calcite, the primary mineral in both marble and limestone, which occurs in almost all rock types, stands at 2.5 on {001} and at 3 on its",
+    "reason": "A lost word, limit or name of the older page is back (8002a791 0275c9d0 9b89970f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "By indentation, calcite, 3 on the Mohs scale, gave 2.2 GPa and fluorite, 4 on it, gave 2.1; ground against quartz at 100, bloodstone gave 167 and red jasper, which contains only granular quartz, 54; and Hänni, Brunk and Franz attribute grinding hardness to a blend of Mohs hardness and fracture surface energy, the scale’s steps not being",
+    "now": "By indentation, calcite, 3 on the Mohs scale, gave 2.2 GPa and fluorite, 4 on it, gave 2.1; ground against quartz at 100, bloodstone gave 167 and red jasper, which contains only granular quartz, 54; and to Hänni, Brunk and Franz grinding hardness seems attributable to a blend of Mohs hardness and fracture surface energy, the scale’s steps not being",
+    "reason": "A lost word, limit or name of the older page is back (2710cd05 65f6a085 b223ac42 08b64e02 c01aeb09)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The U.S. Geological Survey gives lapis lazuli a hardness of 5 to 5.5 on the Mohs scale, and the GIA 5 to 6, depending on its mix of",
+    "now": "The U.S. Geological Survey describes lapis lazuli as a rock composed mainly of the mineral lazurite, with variable amounts of pyrite and white calcite, and gives it a hardness of 5 to 5.5 on the Mohs scale, and the GIA 5 to 6, depending on its mix of",
+    "reason": "A lost word, limit or name of the older page is back (62a90be1 9076989c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The GI application says Agra’s stone inlays are made exactly as in 1633, applied now to souvenirs rather than mausoleums, and that the sequence perfected in the 17th century has remained largely unchanged for over 400 years, as Latif had found Agra’s workmen turning out inlay as minute and delicate as in the Mughal emperors’ days; but Seth and Bhatnagar write that the old techniques, tools and designs are the very reason the artisans cannot compete, and Rizwan Khan said a machine cuts a 3-inch stone in at least an hour, against 8 to 12 hours by",
+    "now": "The GI application says Agra’s stone inlays are made exactly as in 1633, applied now to souvenirs rather than mausoleums, and that the sequence perfected in the 17th century has remained largely unchanged for over 400 years, as Latif had found Agra’s workmen turning out inlay and stone carving as minute and delicate as in the Mughal emperors’ days, and European visitors regarding Agra’s stone-work as its chief speciality; but Seth and Bhatnagar write that the old techniques, tools and designs are the very reason the artisans cannot compete, and Rizwan Khan said a machine cuts a 3-inch stone in at least an hour, against 8 to 12 hours by",
+    "reason": "A lost word, limit or name of the older page is back (4e30efea bae7a480 d246e660 d070511a c3cae0b4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Voysey had the agates and carnelians from the Sone, Nerbaddah and Godaveri rivers and the lapis lazuli said to come from Ceylon and Tibet; Latif’s summary of the Taj’s materials has lapis lazuli from Ceylon and turquoises from Tibet; Gems & Gemology has lapis mined in Afghanistan and turquoise from Persia; the V&A’s Agra panel of about 1640 has lapis from Afghanistan and carnelian and agate from the Indian subcontinent; and Deccan Herald lists lapis from Afghanistan, malachite from South Africa, turquoise from Iran and coral from Italy and",
+    "now": "Voysey had the agates and carnelians from the Sone, Nerbaddah and Godaveri rivers and the lapis lazuli said to come from Ceylon and Tibet; Latif’s summary of the Taj’s materials has lapis lazuli from Ceylon, at Rs. 1,166 a square yard, turquoises from Tibet, and coral from Arabia and the Red Sea; Gems & Gemology has lapis mined in Afghanistan and turquoise from Persia; the V&A’s Agra panel of about 1640 has lapis from Afghanistan and carnelian and agate from the Indian subcontinent; and Deccan Herald lists lapis from Afghanistan, malachite from South Africa, turquoise from Iran and coral from Italy and",
+    "reason": "A lost word, limit or name of the older page is back (a09b9c9e 8b09b080 30a27cb5 a08964cc b9736c19 2b259cc4)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Voysey counted twelve kinds of stone in the mosaic of the Taj and Agra’s other buildings, Outlook Traveller says the Taj is ornamented with 28, and Gems & Gemology that over 40 gem materials have been referenced in the",
+    "now": "Voysey counted twelve kinds of stone in the mosaic of the Taj and Agra’s other buildings, including the species of calcedony, all but the shelly limestones being used in the Taj; Outlook Traveller says the Taj is ornamented with 28; and Gems & Gemology that over 40 gem materials have been referenced in the",
+    "reason": "A lost word, limit or name of the older page is back (47836519 cdfceceb 210336e5)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "The Geological Survey of India delineates five prominent marble bands, with a cluster of mines about 13 km along the strike; the Makrana GI describes six bands over 20 km; and Gems & Gemology has the quarries stretching more than 22",
+    "now": "The Geological Survey of India delineates five prominent marble bands, with a cluster of mines in 1997-98 about 13 km along the strike; the Makrana GI describes six bands over 20 km; and Gems & Gemology has the quarries that supplied the Taj Mahal stretching more than 22",
+    "reason": "A lost word, limit or name of the older page is back (7002c5bb 516d51c6 14e85d7e 12d9a03a)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Gems & Gemology says European artists brought it to work on the Taj, and the V&A that it came from Italy under Jahangir; Outlook Traveller has Shah Jahan bring experts from Persia; Havell found no evidence for the belief that the French goldsmith Austin de Bordeaux designed the Taj’s pietra dura, which he held entirely of the Persian school; and Gems & Gemology also says parchin kari developed independently in India, as Birdwood had held its inlaid work in all probability an indigenous",
+    "now": "Gems & Gemology says European artists brought it to work on the Taj, and the V&A that it came from Italy under Jahangir; Outlook Traveller has Shah Jahan bring experts from Persia; Havell found no evidence worth considering for the common Anglo-Indian belief that the French goldsmith Austin de Bordeaux designed or superintended the Taj’s pietra dura, which he held entirely of the Persian school; and Gems & Gemology also says parchin kari developed independently in India, as Birdwood had held its inlaid work in all probability an indigenous",
+    "reason": "A lost word, limit or name of the older page is back (d3d10f8b 95ecb969 c9def5c9 48ad2e40 acb33fef b510545f)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "Live History India points to the Qila-i-Kuhna mosque of 1540 as one of India’s earliest inlays, credits Humayun with making inlay a feature of Mughal architecture and has the craft arrive in the 16th century, while the Agra gazetteer has inlay on sandstone long practised under the Pathans and",
+    "now": "Live History India points to the Qila-i-Kuhna mosque of 1540 as one of India’s earliest inlays, credits Humayun with making inlay a feature of Mughal architecture and has the craft arrive in the 16th century and be transformed under Mughal patronage into parchin kari, while the Agra gazetteer calls stone-inlaying a distinctive craft, often wrongly termed mosaic, that reached its zenith in Itimad-ud-daula, the fort and the Taj Mahal, inlay on sandstone long practised under the Pathans and",
+    "reason": "A lost word, limit or name of the older page is back (aed940b5 df0caecf 2ecf0f1c afc6be1b)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-differ",
+    "was": "An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 remain, in about 300 families of 5 to 6 artisans",
+    "now": "An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 parchin kari artisans remain in Agra, in about 300 families of 5 to 6 artisans",
+    "reason": "A lost word, limit or name of the older page is back (26c07a6c f49df01b 8a7f9bbe 53d7a8a7)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-climate",
+    "was": "Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara,",
+    "now": "Rain: CHIRPS 3.0, Climate Hazards Center InfraRed Precipitation with Stations, UC Santa Barbara,",
+    "reason": "A lost word, limit or name of the older page is back."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-ground",
+    "was": "Land cover: ESA WorldCover 2021, CC BY 4.0.",
+    "now": "Land cover: ESA WorldCover 10 m 2021 v200, CC BY 4.0.",
+    "reason": "A lost word, limit or name of the older page is back."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-climate",
+    "was": "Warmth: GHCN CAMS 2 m air temperature,",
+    "now": "Warmth: GHCN CAMS gridded monthly land surface air temperature, at 2 m,",
+    "reason": "A lost word, limit or name of the older page is back."
   },
   {
     "page": "bagru-hand-block-print",

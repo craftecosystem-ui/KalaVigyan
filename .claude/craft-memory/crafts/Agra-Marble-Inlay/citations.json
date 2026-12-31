@@ -30948,6 +30948,54 @@
           "locator": "paragraph 2"
         }
       ]
+    },
+    "f076755c-9e3f-5fec-b788-4493df140b1b": {
+      "text": "Wikipedia names carnelian, jasper, lapis lazuli, onyx and topaz among the semi-precious stones of the tomb of Itimad-ud-Daulah.",
+      "field": "DESIGN",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "b4175cc6-dd27-5307-a409-c0a5ac8bd6ea",
+          "quote": "decorated with semi-precious stones including carnelian, jasper, lapis lazuli, onyx and topaz.",
+          "locator": "Decoration"
+        }
+      ]
+    },
+    "4ab215cc-8fb5-5321-9a5e-e970fcd9919a": {
+      "text": "Floral and stylized arabesques, geometrical designs, opus sectile mosaic and pietra dura inlay are used throughout the exterior of the tomb of Itimad-ud-Daulah.",
+      "field": "DESIGN",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "b4175cc6-dd27-5307-a409-c0a5ac8bd6ea",
+          "quote": "Floral and stylized arabesques, geometrical designs, opus sectile mosaic and pietra dura inlay are used throughout the exterior.",
+          "locator": "Decoration"
+        }
+      ]
+    },
+    "297593ba-28eb-55aa-8d8f-c41f99cfbeee": {
+      "text": "The screen round the cenotaphs is made from eight marble panels, carved through with intricate pierced work.",
+      "field": "DESIGN",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "3283537c-6fbb-5b58-96d4-7c580271cb8e",
+          "quote": "Perforated marble jalis (mahjar-i mushabbak) border the cenotaphs and are made from eight marble panels carved through with intricate pierce work inlaid in delicate detail with semi-precious stones.",
+          "locator": "Interior decoration"
+        }
+      ]
+    },
+    "c4fb5e3e-f792-5a9b-b544-80d5b4d215df": {
+      "text": "Pietra dura reached its full maturity in Florence.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "264a31ce-5071-56a3-b2a6-e39e4128ba75",
+          "quote": "It first appeared in Rome in the 16th century, reaching its full maturity in Florence.",
+          "locator": "lead paragraph"
+        }
+      ]
     }
   },
   "sources": {

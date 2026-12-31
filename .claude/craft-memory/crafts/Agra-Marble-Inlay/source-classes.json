@@ -135,8 +135,7 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "byline": "Wikipedia contributors",
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://www.ch.ic.ac.uk/rzepa/blog/?p=3604": {
   "kind": "blog",
@@ -351,8 +350,7 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "byline": "Wikipedia contributors",
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://www.pbs.org/thestoryofindia/gallery/photos/20.html": {
   "kind": "broadcaster's web page",
@@ -380,10 +378,9 @@
   "kind": "encyclopedia article",
   "grade": "C",
   "group": "Museums and references",
-  "reason": "Wikipedia article, continuously revised; shown only where no stronger source states the fact",
+  "reason": "Wikipedia article, continuously revised",
   "byline": "Wikipedia contributors",
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://presentations.copernicus.org/EGU2020/EGU2020-12693_presentation.pdf": {
   "kind": "conference abstract",
@@ -602,8 +599,7 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "byline": "Wikipedia contributors",
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://collections.vam.ac.uk/item/O403922/": {
   "kind": "museum record",
