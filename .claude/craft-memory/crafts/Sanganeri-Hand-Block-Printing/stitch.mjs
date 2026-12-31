@@ -601,6 +601,8 @@ function supportLine(sentences, figures) {
   return `Supports ${[said, drawn].filter(Boolean).join(" and ")} here`;
 }
 
+const KIN_ORDER = ["Bagru Hand Block Print", "Kutch Ajrakh", "Bagh Prints of Madhya Pradesh", "Machilipatnam Kalamkari", "Block Printing of Akola"];
+
 function sourceList(held, numbers, counts, drawnCounts) {
   const ownPage = held.pages[0]?.slug;
   const names = new Map(held.pages.map((page) => [page.slug, page.name]));
@@ -611,7 +613,9 @@ function sourceList(held, numbers, counts, drawnCounts) {
     if (source.apart) return "From the kin monographs, counted apart";
     return kindGroup(source);
   };
-  const titles = [...GROUPS, ...[...new Set(ordered.map(([id]) => groupOf(id)))].filter((title) => !GROUPS.includes(title))];
+  const kinPlace = (title) => title === "From the kin monographs, counted apart" ? 0 : KIN_ORDER.findIndex((name) => title.includes(` ${name} monograph`)) + 1 || KIN_ORDER.length + 1;
+  const kinTitles = [...new Set(ordered.map(([id]) => groupOf(id)))].filter((title) => !GROUPS.includes(title)).sort((a, b) => kinPlace(a) - kinPlace(b));
+  const titles = [...GROUPS, ...kinTitles];
   return titles.map((title) => {
     const rows = ordered.filter(([id]) => groupOf(id) === title).map(([id, n]) => {
       const source = held.sources[id];

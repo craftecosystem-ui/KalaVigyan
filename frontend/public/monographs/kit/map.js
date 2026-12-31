@@ -139,7 +139,7 @@
     svg.insertBefore(under, holder && holder.parentNode === svg ? holder : null);
     svg.appendChild(over);
     over.style.pointerEvents = 'none';
-    make('rect', { 'class': 'kvm-sea', x: -1e6, y: -1e6, width: 2e6, height: 2e6 }, under);
+    var sea = make('rect', { 'class': 'kvm-sea' }, under);
     function drawing(rings) { return rings.map(function (ring) { return 'M' + ring.map(function (p) { var q = at(p[0], p[1]); return q[0].toFixed(2) + ' ' + q[1].toFixed(2); }).join('L') + 'Z'; }).join(''); }
     make('path', { d: drawing(doc.near), 'fill-rule': 'evenodd', 'class': 'kvm-around' }, under);
     var shapes = {};
@@ -177,6 +177,7 @@
     function draw(view) {
       now = view;
       var ratio = view[2] / home[2], k = view[2] / px(), far = o.fade || [1.6, 3];
+      sea.setAttribute('x', view[0] - view[2]); sea.setAttribute('y', view[1] - view[3]); sea.setAttribute('width', view[2] * 3); sea.setAttribute('height', view[3] * 3);
       if (camera) camera.set(view); else svg.setAttribute('viewBox', view.map(function (n) { return n.toFixed(3); }).join(' '));
       if (o.own !== false) {
         layers().forEach(function (layer) {
