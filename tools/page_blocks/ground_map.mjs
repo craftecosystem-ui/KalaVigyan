@@ -237,7 +237,7 @@ function districts(block, ground, held) {
       ...one.materials.map((match) => [match.material, `${match.count} recorded ${listed(match.commodities.map(metal))} ${match.count === 1 ? "deposit" : "deposits"} within ${ground.radiusKm} km, the nearest ${figures(match.nearestKm)} km away`]),
       ...(block.readings ? readings(one.ground) : []),
     ];
-    const places = one.places.map((place) => `<li><b>${escape(place.name)}</b>, ${block.said?.[place.name] ?? listed(place.roles.map((role) => ROLES[role]))}. <span class="mk-gm-by">Placed by ${source(place.sourceId)}</span></li>`).join("");
+    const places = one.places.map((place) => `<li><b>${escape(place.name)}</b>, ${block.said?.[place.name] ?? place.roles.map((role) => ROLES[role]).join("; ")}. <span class="mk-gm-by">Placed by ${source(place.sourceId)}</span></li>`).join("");
     const name = `${one.district} district<span class="mk-note">${one.state}</span>`;
     const head = many ? `<input type="radio" name="${block.id}" id="${block.id}-${at + 1}" value="${at + 1}"${at ? "" : " checked"}><label for="${block.id}-${at + 1}">${name}</label>` : `<h4>${name}</h4>`;
     return `<li>${head}<div class="mk-gm-body"><ul>${places}</ul><dl>${rows.map(([term, is]) => `<div><dt>${term}</dt><dd>${is}</dd></div>`).join("")}</dl></div></li>`;

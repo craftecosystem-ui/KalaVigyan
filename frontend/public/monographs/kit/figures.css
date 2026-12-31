@@ -898,6 +898,7 @@ main#kv-main:has(.fig-stage.bleed) {
 
 .mk-gm-cr {
   display: block;
+  break-inside: avoid;
   overflow-wrap: anywhere;
 }
 
@@ -988,6 +989,10 @@ main#kv-main:has(.fig-stage.bleed) {
   margin: 0;
   font: 400 var(--text-body-sm) / 1.5 var(--font-reading);
   color: var(--ink-1);
+}
+
+.mk-gm-list ul > li + li {
+  margin-top: var(--space-2);
 }
 
 .mk-gm-soil {
