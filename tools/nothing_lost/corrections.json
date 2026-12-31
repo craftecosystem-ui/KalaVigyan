@@ -68,6 +68,25 @@
     "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
   },
   {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "A 28",
+    "now": "A 30",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "sources",
+    "was": "They are counted apart from the 44 sources of this answer.",
+    "now": "They are counted apart from the 46 sources of this answer.",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "moved": "69The development of Terminalia chebula Retz.",
+    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
+  },
+  {
     "page": "agates-of-cambay",
     "moved": "#fig-lit-stone",
     "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
