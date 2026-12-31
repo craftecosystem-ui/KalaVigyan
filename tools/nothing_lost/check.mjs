@@ -70,6 +70,7 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
   });
   await page.goto(url, { waitUntil: "load", timeout: 90000 });
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  if (!still) await drawnOut(page);
   const height = await page.evaluate(() => document.documentElement.scrollHeight);
   for (let y = 0; y < height; y += 700) {
     await page.evaluate((to) => scrollTo(0, to), y);
