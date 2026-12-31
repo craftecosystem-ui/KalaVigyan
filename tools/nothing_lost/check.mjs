@@ -11,7 +11,7 @@ import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWi
 import { comparePages, compareSeen, compareUses } from "./compare.mjs";
 import { correctedIn, correctionsFor, coversFor, shapedIn, shapeFaults, shapesFor, sortedCorrections, uncoveredIn } from "./corrections.mjs";
 import { namesOf } from "./names.mjs";
-import { installEyes, servedItems } from "./page.mjs";
+import { installEyes, openedByKit, servedItems } from "./page.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const FRONTEND = join(ROOT, "frontend");
@@ -78,6 +78,7 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
   if (!still) await drawnOut(page);
   await page.clock.fastForward(6000);
   await page.evaluate(NAMES);
+  if (!still && (await page.evaluate(openedByKit))) await drawnOut(page);
   const uncovered = await page.evaluate((list) => window.kvUncoveredIn(document.querySelector("main"), list), covers);
   covers.forEach((one, at) => uncovered[at] || errors.push(`covered ${one.covered}: no button "${one.by}" is shown in it`));
   if (covers.length) {
@@ -105,6 +106,9 @@ async function settled(page) {
   }
 }
 
+const DAY = 86_400_000;
+const MORNING = Date.UTC(2027, 0, 1, 9);
+
 async function used(page) {
   const results = [];
   const count = await page.evaluate(() => window.kvEyes.count());
@@ -112,6 +116,7 @@ async function used(page) {
     await page.evaluate((index) => window.kvEyes.near(index), at);
     await page.waitForTimeout(60);
     await page.clock.runFor(60);
+    await page.clock.setSystemTime(MORNING + at * DAY);
     const one = await page.evaluate((index) => window.kvEyes.use(index), at);
     if (!one.skipped) {
       await page.clock.fastForward(5000);
