@@ -45,6 +45,22 @@
 @media (min-width: 1024px) { #fig-differ .dr-board { display: block; column-count: 2; column-gap: var(--space-5); } #fig-differ .dr-card { break-inside: avoid; margin-bottom: var(--space-5); } #fig-differ .dr-board.dr-mason { display: grid; column-count: auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-auto-rows: 1px; column-gap: var(--space-5); row-gap: 0; align-items: start; } #fig-differ .dr-mason .dr-card { margin-bottom: 0; } }
 @supports selector(::details-content) { @media (min-width: 1024px) { #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } } }
 @media print { #fig-differ .dr-board.dr-mason { display: block; } #fig-differ .dr-mason .dr-card { margin-bottom: var(--space-5); } #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: grid; column-count: auto; } }
+#fig-differ-more .dr-card { min-width: 0; padding: var(--space-5) var(--space-4) var(--space-4); border: 1px solid var(--rule); border-inline-start: 2px solid var(--madder); border-radius: var(--radius-card); background: var(--raised); }
+#fig-differ-more .dr-card:first-child { border-top: 2px solid var(--madder); }
+#fig-differ-more .dr-q { font: 500 var(--text-h4)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-differ-more .dr-s { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-differ-more .dr-reads { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#fig-differ-more .dr-read { min-width: 0; }
+#fig-differ-more .dr-read + .dr-read::before{ content: ""; display: block; height: 8px; margin-block: var(--space-3); background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); }
+#fig-differ-more .dr-v { font: 400 1.125rem/1.3 var(--font-headline); color: var(--ink-1); }
+#fig-differ-more .dr-quote { margin: 4px 0 0; font: italic 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); overflow-wrap: anywhere; }
+#fig-differ-more .dr-quote p + p { margin-top: 4px; }
+#fig-differ-more .dr-quote p::before { content: "\201C"; }
+#fig-differ-more .dr-quote p::after { content: "\201D"; }
+#fig-differ-more .dr-by { margin-top: 4px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); overflow-wrap: anywhere; }
+#fig-differ-more .dr-fig { margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--rule); font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-differ-more .dr-two { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+@media (min-width: 1024px) { #fig-differ-more .dr-two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 <div class="spread">
 <div class="main">
@@ -54,14 +70,14 @@
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-differ" data-script="/monographs/bamboo-root-carving/figures/fig-differ.js" data-facts="c84bf7c4 a133e8b1 fa743463 fecb77fe c32c3e1b edb24549 6369c0b1 21da047e 302a40b2 31fae4c3 5d978ef4 b1605a31 2a396b72 2d4f9fd6 647734d7 6fde458f 30046ff3 9d2f86a3 209dddfd 3a72c656 f351fe95 0a268a6a a9a1c7cd f9adbba2 a07aa38c ac858481 04f9eb17 6d26b340 9b927c37 49046b2e 061e16a9 699f326a 516e39a1 a6ecceb5 65f09b58 ea5c4ae8 8430d898 c1056024 cd7d7516 60855105 d8436eeb 234b6f97 63a3cb1e f61c1ab0 5dca8ddf 125008fb 3ea4eaa7 303163d4 afddb179 6c7d1194 57f18a9b 1c097bdd 48118722 a367e5b8 6fdc3f3f 0578cc48 ce7ce17d be9efd47 39fba173 f6067161 d6fef5df 03b2ca4e 9b06e749 c4950504 ca9576b7 249fb3da 9c25de4f 1f0fc0a4 5728ddd6 c9aa0c27 89d6f9e5 4d754200 18184945 843993fa a260d190 3fca25b4 cf6018ae 94119c7f 8877ec4a 8ef4134a 0e3d7ebb 943e11ed 53eb4e6c ec81f586 f39ab424 54d32f59 3ebad910 54758bf2 1a0c6ec6 40b42c70 f8e26923 456760eb cb6706d8 b3a46027 0dc097fd c21b5fbe 658a0375 02f19fd1 e9f609ee f2acd721 24c25af5 40a2cfe3 48812f05 61505ad0 ac0a343a" aria-labelledby="fig-differ-t">
+<figure class="kv-fig wide" id="fig-differ" data-script="/monographs/bamboo-root-carving/figures/fig-differ.js" data-facts="c84bf7c4 a133e8b1 fa743463 fecb77fe c32c3e1b edb24549 6369c0b1 21da047e 302a40b2 31fae4c3 5d978ef4 b1605a31 2a396b72 2d4f9fd6 647734d7 6fde458f 30046ff3 9d2f86a3 209dddfd 3a72c656 f351fe95 0a268a6a a9a1c7cd f9adbba2 a07aa38c ac858481 04f9eb17 6d26b340 9b927c37 49046b2e 061e16a9 699f326a 516e39a1 a6ecceb5 65f09b58 ea5c4ae8 8430d898 c1056024 cd7d7516 60855105 d8436eeb 234b6f97 63a3cb1e f61c1ab0 5dca8ddf 125008fb 3ea4eaa7 303163d4 afddb179 6c7d1194 57f18a9b 1c097bdd 48118722 a367e5b8 6fdc3f3f 0578cc48 ce7ce17d be9efd47 39fba173 f6067161 d6fef5df 03b2ca4e 9b06e749 c4950504 ca9576b7 249fb3da 9c25de4f 1f0fc0a4 5728ddd6 c9aa0c27 89d6f9e5 4d754200 18184945 843993fa a260d190 3fca25b4 cf6018ae 94119c7f 8877ec4a 8ef4134a 0e3d7ebb 943e11ed 53eb4e6c ec81f586 f39ab424 54d32f59 3ebad910 54758bf2 1a0c6ec6 40b42c70 f8e26923 456760eb cb6706d8 b3a46027 0dc097fd c21b5fbe 658a0375 02f19fd1 e9f609ee f2acd721 24c25af5" aria-labelledby="fig-differ-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-differ-t">39 questions on which the sources disagree, in four groups</h3>
+<h3 class="chart-title" id="fig-differ-t">37 questions on which the sources disagree, in four groups</h3>
 <p class="chart-dek">Choose a part of the page to see only its disagreements. The board opens on when to cut, the rule the carvers’ year turns on.</p>
 </figcaption>
 <div class="fig-body">
-<div class="fig-key" role="toolbar" aria-label="Show the disagreements of one part of the page" aria-controls="fig-differ-board"><button type="button" aria-pressed="true" data-group="all">All <b>39</b></button><button type="button" aria-pressed="false" data-group="age">Age and season <b>5</b></button><button type="button" aria-pressed="false" data-group="plant">The plant <b>17</b></button><button type="button" aria-pressed="false" data-group="making">Making and keeping <b>10</b></button><button type="button" aria-pressed="false" data-group="record">Land, people and record <b>7</b></button></div>
+<div class="fig-key" role="toolbar" aria-label="Show the disagreements of one part of the page" aria-controls="fig-differ-board"><button type="button" aria-pressed="true" data-group="all">All <b>37</b></button><button type="button" aria-pressed="false" data-group="age">Age and season <b>5</b></button><button type="button" aria-pressed="false" data-group="plant">The plant <b>17</b></button><button type="button" aria-pressed="false" data-group="making">Making and keeping <b>10</b></button><button type="button" aria-pressed="false" data-group="record">Land, people and record <b>5</b></button></div>
 <div class="dr-board" id="fig-differ-board">
 <article class="dr-card" data-group="age" id="fig-differ-season" aria-labelledby="fig-differ-season-h">
 <h4 class="dr-q" id="fig-differ-season-h">When should bamboo be cut?</h4>
@@ -449,28 +465,6 @@
 </ol>
 <p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-land-bamboo" data-fig-ref></a></p></details>
 </article>
-<article class="dr-card" data-group="record" id="fig-differ-forest" aria-labelledby="fig-differ-forest-h">
-<h4 class="dr-q" id="fig-differ-forest-h">How much of Tripura is forest?</h4>
-<p class="dr-s"><span class="s" data-src="40a2cfe3 48812f05">The Forest Survey, reading satellite pictures of October to December 2017, found forest on 73.68% of the state; the annexure to the GI application says 57.73%.</span></p>
-<ol class="dr-reads">
-<li class="dr-read"><p class="dr-v">73.68% of the state, late 2017</p><blockquote class="dr-quote"><p>Based on the interpretation of IRS Resourcesat-2 LISS III satellite data of the period Oct 2017 to Dec 2017, the Forest Cover in the State is 7,725.59 sq km which is 73.68 % of the State's geographical area.</p></blockquote><p class="dr-by">India State of Forest Report 2019, Volume II, section 11.27: Tripura, 11.27.2, lines 49-50</p></li>
-</ol>
-<details class="dr-more"><summary>1 more reading, and where it is told</summary><ol class="dr-reads dr-rest">
-<li class="dr-read"><p class="dr-v">57.73% of the state</p><blockquote class="dr-quote"><p>the forests covered 57.73% of the state.</p></blockquote><p class="dr-by">Tripura Bamboo Craft, GI Application 1197: Annexure-03, Geographical area…, p. 1, Forests</p></li>
-</ol>
-<p class="dr-fig">Told in <a href="#more-land">More the sources tell about Tripura’s forest, its bamboo and its rubber</a></p></details>
-</article>
-<article class="dr-card" data-group="record" id="fig-differ-trade" aria-labelledby="fig-differ-trade-h">
-<h4 class="dr-q" id="fig-differ-trade-h">How big is Tripura’s bamboo trade?</h4>
-<p class="dr-s"><span class="s" data-src="61505ad0 ac0a343a">Organiser puts a year’s turnover of bamboo handicrafts at around Rs 35.34 crore, from about 1.49 lakh artisans; Down To Earth, after a plan by INBAR, writes of 70,000 people and Rs 71.2 crore for bamboo products once value is added.</span></p>
-<ol class="dr-reads">
-<li class="dr-read"><p class="dr-v">Around Rs 35.34 crore a year, 1.49 lakh artisans</p><blockquote class="dr-quote"><p>The estimated yearly turnover for bamboo handicrafts in Tripura is around Rs 35.34 crore, based on the value of annual craft sales generated by about 1.49 lakh artisans.</p></blockquote><p class="dr-by">Bamboo of Tripura: Turning green into gold, paragraph 9</p></li>
-</ol>
-<details class="dr-more"><summary>1 more reading, and where it is told</summary><ol class="dr-reads dr-rest">
-<li class="dr-read"><p class="dr-v">Rs 71.2 crore after value-addition, 70,000 people</p><blockquote class="dr-quote"><p>Bamboo products -- though of low value addition -- do employ 70,000 people, according to the Tripura Development Mission, prepared by inbar. The industry after value-addition is estimated at Rs 71.2 crore.</p></blockquote><p class="dr-by">Mautak will flower, 2012, Tripura is luckier, paragraph 61</p></li>
-</ol>
-<p class="dr-fig">Told in <a href="#more-market">More the sources tell about the trade in Tripura’s bamboo</a></p></details>
-</article>
 <article class="dr-card" data-group="record" id="fig-differ-rain" aria-labelledby="fig-differ-rain-h">
 <h4 class="dr-q" id="fig-differ-rain-h">How much rain falls on Tripura?</h4>
 <p class="dr-s"><span class="s" data-src="ec81f586 f39ab424">The Forest Survey of India gives Tripura 2,250 to 2,500 mm of rain a year, while the craft’s GI application gives an average ranging from 1,979.6 to 2,745.9 mm.</span></p>
@@ -525,6 +519,38 @@
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread"><figure class="kv-fig wide" id="fig-differ-more" data-facts="40a2cfe3 48812f05 61505ad0 ac0a343a" aria-labelledby="fig-differ-more-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-differ-more-t">Two more: how much forest, and how big a trade</h3>
+</figcaption>
+<div class="fig-body">
+<div class="dr-two">
+<article class="dr-card" id="differ-forest" aria-labelledby="differ-forest-h">
+<h4 class="dr-q" id="differ-forest-h">How much of Tripura is forest?</h4>
+<p class="dr-s"><span class="s" data-src="40a2cfe3 48812f05">The Forest Survey, reading satellite pictures of October to December 2017, found forest on 73.68% of the state; the annexure to the GI application says 57.73%.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">73.68% of the state, late 2017</p><blockquote class="dr-quote"><p>Based on the interpretation of IRS Resourcesat-2 LISS III satellite data of the period Oct 2017 to Dec 2017, the Forest Cover in the State is 7,725.59 sq km which is 73.68 % of the State's geographical area.</p></blockquote><p class="dr-by">India State of Forest Report 2019, Volume II, section 11.27: Tripura, 11.27.2, lines 49-50</p></li>
+<li class="dr-read"><p class="dr-v">57.73% of the state</p><blockquote class="dr-quote"><p>the forests covered 57.73% of the state.</p></blockquote><p class="dr-by">Tripura Bamboo Craft, GI Application 1197: Annexure-03, Geographical area…, p. 1, Forests</p></li>
+</ol>
+<p class="dr-fig">Told in <a href="#more-land">More the sources tell about Tripura’s forest, its bamboo and its rubber</a></p>
+</article>
+<article class="dr-card" id="differ-trade" aria-labelledby="differ-trade-h">
+<h4 class="dr-q" id="differ-trade-h">How big is Tripura’s bamboo trade?</h4>
+<p class="dr-s"><span class="s" data-src="61505ad0 ac0a343a">Organiser puts a year’s turnover of bamboo handicrafts at around Rs 35.34 crore, from about 1.49 lakh artisans; Down To Earth, after a plan by INBAR, writes of 70,000 people and Rs 71.2 crore for bamboo products once value is added.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Around Rs 35.34 crore a year, 1.49 lakh artisans</p><blockquote class="dr-quote"><p>The estimated yearly turnover for bamboo handicrafts in Tripura is around Rs 35.34 crore, based on the value of annual craft sales generated by about 1.49 lakh artisans.</p></blockquote><p class="dr-by">Bamboo of Tripura: Turning green into gold, paragraph 9</p></li>
+<li class="dr-read"><p class="dr-v">Rs 71.2 crore after value-addition, 70,000 people</p><blockquote class="dr-quote"><p>Bamboo products -- though of low value addition -- do employ 70,000 people, according to the Tripura Development Mission, prepared by inbar. The industry after value-addition is estimated at Rs 71.2 crore.</p></blockquote><p class="dr-by">Mautak will flower, 2012, Tripura is luckier, paragraph 61</p></li>
+</ol>
+<p class="dr-fig">Told in <a href="#more-market">More the sources tell about the trade in Tripura’s bamboo</a></p>
+</article>
+</div>
+</div>
+<div class="fig-foot">
 <p class="src-line" data-src-line></p>
 </div>
 </figure>

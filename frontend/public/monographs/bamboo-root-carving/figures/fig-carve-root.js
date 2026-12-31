@@ -215,6 +215,7 @@ BP.figure('fig-carve-root', function (fig, kit) {
     if (part > 9) { done = true; set(); }
     show();
     tell();
+    if (!done && part < 3) say('up');
     if (!done && part === 3) say('block');
     if (!done && part === 6) say('fine');
   }
