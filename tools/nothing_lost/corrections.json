@@ -1019,6 +1019,41 @@
     "reason": "The older page’s own word is back."
   },
   {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
+    "reason": "A lost word, limit or name of the older page is back (0f5ef5be)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Malachite, as a mineral, has an adamantine lustre and is transparent to",
+    "now": "Malachite, as a mineral, has a hardness of 3.5 to 4 and an adamantine lustre, and is transparent to",
+    "reason": "A lost word, limit or name of the older page is back (7cefaa30)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet easy to work, having no free",
+    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work with, having no free",
+    "reason": "A lost word, limit or name of the older page is back (0275c9d0)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-hist-parents",
+    "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
+    "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
+    "reason": "A lost word, limit or name of the older page is back (863778bb)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-glow",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
+  },
+  {
     "page": "bagru-hand-block-print",
     "redrawn": "fig-travel",
     "reason": "The map goes out to the map of India, and the name Sawai Madhopur stands on the other side of its dot, where the scale bar does not run into it. Every place, road, stop and word is there."
