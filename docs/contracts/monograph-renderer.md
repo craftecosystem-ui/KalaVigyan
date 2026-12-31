@@ -463,5 +463,6 @@ when any of them changes (`kv-prefs`). The menu's display tools change the app's
 | The served page against the approved board | the Monograph parity run (`.github/workflows/monograph-parity.yml`), with the drawings added since the approval set aside (`frontend/e2e/parity/parityAdditions.ts`) |
 | No handmade page is wider than its window at 360, 768 and 1440 px, at three text sizes | `frontend/e2e/monograph-width-unit.spec.ts` |
 | Every piece of main's handmade pages, and of the live Kutch Ajrakh page, still stands and works | `node tools/nothing_lost/check.mjs`, run by `.github/workflows/nothing-lost.yml` |
+| Every sentence an older version of a craft's page told is told on today's page, openly or when a figure is pressed, or settled by hand with the page's own words | `python -m plain_check` in `tools`, run by `.github/workflows/plain-check.yml`; the old sentences are `tools/plain_check/old`, the settled ones `tools/plain_check/settled`, and after a release `--collect` adds what the page told that day |
 
 Re-read it when a route draws another subject, a native view replaces a fragment, or a page tool is added.
