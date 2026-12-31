@@ -103,7 +103,7 @@
 @media print { #fig-words .fig-key { display: none; } #fig-words .gl-e[hidden] { display: grid; } #fig-quiz .qz-ans > summary { display: none; } #fig-quiz .qz-ans::details-content { content-visibility: visible; display: block; } #fig-lang .tl-bar { display: none; } #fig-lang .tl-panel[hidden] { display: block; } #fig-lang[data-tl-on] .tl-lang { display: block; } }
 
 #fig-story .sp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
-#fig-story .sp { min-width: 0; }
+#fig-story .sp { position: relative; min-width: 0; }
 #fig-story .sp-d svg { display: block; width: 100%; max-width: 220px; height: auto; margin-inline: auto; }
 #fig-story .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #fig-story .sp-card { fill: #ECEAE3; }
@@ -182,7 +182,7 @@
 </figcaption>
 <div class="fig-body">
 <div class="tl-bar" role="toolbar" aria-label="Language of the passages" hidden><button type="button" data-tl="en" aria-pressed="false">English</button><button type="button" data-tl="hi" aria-pressed="true"><span class="ui" lang="hi">हिन्दी</span></button><button type="button" data-tl="ur" aria-pressed="false"><span class="ui" lang="ur" dir="rtl">اردو</span></button></div>
-<p class="tl-note">The Hindi and the Urdu here are machine translations of the English, sentence by sentence, made for this page. Neither has yet been checked by a reader of Hindi or Urdu. Hindi, because it is the language the potters spoke at the Centre’s workshop; Urdu, because the craft’s words, kumhar, bhatti and naqqashi among them, are shared with it. Numbers and citations stay as they are, and quotes stay in their sources’ words.</p>
+<p class="tl-note">The Hindi and the Urdu here are machine translations of the English, sentence by sentence, made for this page. Neither has yet been checked by a reader of Hindi or Urdu. Hindi, because it is the language the potters spoke at the Centre’s workshop; Urdu, because the craft’s words, kumhar, bhatti and naqqashi among them, are shared with it. <span class="s" data-src="13963b87">Bhatti, the kiln, is भट्ठी in Hindi and بھٹھی in Urdu, and Wiktionary traces it to Sanskrit भ्रष्ट्र (bhraṣṭra).</span> <span class="s" data-src="95c43285">Kumhar, which Wiktionary glosses as potter, is कुम्हार in Hindi and کمہار in Urdu, from Sanskrit कुम्भकार (kumbhakāra).</span> Numbers and citations stay as they are, and quotes stay in their sources’ words.</p>
 <div class="tl-panel" data-tl="en" lang="en" dir="ltr">
 <p class="tl-lang ui">English</p>
 <div class="tl-cols">

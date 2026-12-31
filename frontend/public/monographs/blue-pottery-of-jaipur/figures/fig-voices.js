@@ -16,6 +16,8 @@ BP.figure('fig-voices', function (fig, kit) {
   var LAST = stops.length - 1;
   var LEFT = 150;
   var RIGHT = 930;
+  var VIEW = 560;
+  var names = Array.prototype.map.call(fig.querySelectorAll('.rd-place'), function (name) { return { el: name, box: name.getBBox() }; });
   var heights = [];
   var at = 0;
 
@@ -34,7 +36,12 @@ BP.figure('fig-voices', function (fig, kit) {
     var x = LEFT + (RIGHT - LEFT) * part;
     cart.style.transform = 'translate(' + x.toFixed(1) + 'px, ' + (heightAt(x) + 12).toFixed(1) + 'px)';
     wheel.style.transform = 'rotate(' + ((x - LEFT) / 36 * 180 / Math.PI).toFixed(0) + 'deg)';
-    cam.style.transform = narrow.matches ? 'translateX(' + (-830 * part).toFixed(1) + 'px)' : 'none';
+    var shift = narrow.matches ? -830 * part : 0;
+    cam.style.transform = narrow.matches ? 'translateX(' + shift.toFixed(1) + 'px)' : 'none';
+    names.forEach(function (name) {
+      var inside = !narrow.matches || (name.box.x + shift >= 0 && name.box.x + name.box.width + shift <= VIEW);
+      name.el.style.visibility = inside ? '' : 'hidden';
+    });
   }
 
   function show(index, quiet) {
@@ -49,7 +56,7 @@ BP.figure('fig-voices', function (fig, kit) {
   }
 
   function frame() {
-    svg.setAttribute('viewBox', narrow.matches ? '0 60 560 520' : '0 60 1440 520');
+    svg.setAttribute('viewBox', narrow.matches ? '0 60 ' + VIEW + ' 520' : '0 60 1440 520');
     place(at / LAST);
   }
 
