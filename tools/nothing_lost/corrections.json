@@ -1,1 +1,145 @@
-[]
+[
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-shop-prices",
+    "reason": "The seven goods stand as modelled heaps, lumps and grains in place of outlines; every price, rule and table stays."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-squirrel-tail",
+    "reason": "The two brushes and the tail are modelled in place of outlines, at the same places and sizes; labels, line and road stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-back-to-ground",
+    "reason": "The kiln, the broken pieces and the soil are modelled in place of outlines; rain, arrows, names and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-named-plants",
+    "reason": "The botanical drawings are coloured; no line of them is changed."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-drying-roof",
+    "reason": "The 46 jars drying on the roof are modelled in place of outlines; months, numbers and tiles stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-jeypoorite",
+    "reason": "Rock and copper ore are modelled in place of outlines, and the name of the ore stands under the ore; ruler, assay and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-quartz-step",
+    "reason": "Grains, glass and walls carry the drawn quartz and glass of the page in place of blank outlines; sizes, ruler and control stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-dome-kiln",
+    "reason": "Two hands now hold the long iron rods that move the fuel under the kiln, as the text beside it says; kiln, pieces, controls and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-slow-start",
+    "reason": "The two walls carry the drawn body of the page, with dark pores and blue water, in place of outlines; gauges, arrows and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-pot-layers",
+    "reason": "The layers carry the drawn quartz and glass of the page in place of blank outlines; every layer, label and control stays."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-kiln-hundred",
+    "reason": "The hundred vases are modelled, whole or cracked, in place of outlines; count, rows, hatching and switch stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-look-alikes",
+    "reason": "The two bowls are modelled and the balance is brass in place of outlines; map, lenses and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-work-table",
+    "reason": "The table is modelled in place of three outlined bars, at the same measures; heights, platform and scores stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-lead-path",
+    "reason": "Bowl, kiln and plate are modelled in place of outlines; the marks for lead, their states and the words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-food-claims",
+    "reason": "The leaking piece, the sound piece and the bowl are modelled in place of outlines; drops, steam, glaze line and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-cobalt-forms",
+    "reason": "Cobalt metal and the grey and the black oxide are modelled in place of outlines; groups, signs and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-two-yellows",
+    "reason": "Lead, pewter, the melt and the jar are modelled in place of outlines; both ways, the swatches, signs and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-lead-out",
+    "reason": "The two tiles are modelled in place of outlines, the weights are iron and the supports wood; count, height and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-sindoor",
+    "reason": "The two powders are modelled heaps in place of flat shapes; signs, names and the hatched gap stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-split",
+    "reason": "The split vase is modelled, one half each craft, with its cut walls, in place of outlines; dividing line, leads and words stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-wheel-circle",
+    "reason": "Wheel, plate and brush are shaded and modelled in place of outlines; rings, controls and the turning stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-vase-parts",
+    "reason": "The parts of the vase are shaded round in place of flat shapes; every part, seam, name and way stays."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-making-stages",
+    "reason": "The hands cut out of photographs give way to modelled hands in the light of the bench, also where the parts are joined and the coat is laid on; the credit of the photographs stays."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-sindoor",
+    "was": "ATSDR’s profile of lead lists red lead and minium among the names of lead tetroxide, Pb3O4, a bright red heavy powder. Besides the powder, the profile names red tetrahedral crystals as a form of it.",
+    "now": "ATSDR’s profile of lead lists red lead and minium among the names of lead tetroxide, Pb3O4, and as its forms a bright red heavy powder and red tetrahedral crystals.",
+    "reason": "Two sentences on one fact are one; both forms and the source stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-sindoor",
+    "was": "and reports that animals fed inorganic mercury compounds showed nervous system effects or kidney damage. Those animals ate the compounds in their diets, say ATSDR’s ToxFAQs, from which this comes.",
+    "now": "and its ToxFAQs report that animals whose diets held inorganic mercury compounds showed nervous system effects or kidney damage.",
+    "reason": "Two sentences on one fact are one; diet, effects and the ToxFAQs stay."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-making-stages",
+    "was": "The hands are adapted from photographs of the work by",
+    "now": "The hands are modelled and drawn for this bench; those that stood here before were adapted from photographs of the work by",
+    "reason": "The hands on the bench are modelled now; the photographers keep their credit for the ones before."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-making-stages",
+    "was": ": cut out, smoothed and set on the drawn bench.",
+    "now": ", cut out and smoothed.",
+    "reason": "Those hands no longer stand on the bench."
+  }
+]
