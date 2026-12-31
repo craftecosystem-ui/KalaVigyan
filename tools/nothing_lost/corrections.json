@@ -133,6 +133,11 @@
   },
   {
     "page": "agra-marble-inlay",
+    "moved": "A year of burning, on the Taj’s marble: rubbish burnt in the",
+    "reason": "The old heading stands word for word in the same figure, now over the two squares it speaks of; the figure’s first heading names the piece of marble above them."
+  },
+  {
+    "page": "agra-marble-inlay",
     "redrawn": "fig-air-deposit",
     "reason": "The two flat grey squares are the same marble in drawn stone, their specks covering the same shares, 0.73 and 0.057; every label, the ruler, the ranges and both buttons stand. Above them stands one great piece of marble at five places."
   },
@@ -277,13 +282,6 @@
   },
   {
     "page": "agra-marble-inlay",
-    "figure": "answer",
-    "was": "Synthetic diamond is made of small grains grown together; the smaller the grains, the harder the material, and some of it reaches a Vickers hardness of up to 200",
-    "now": "Synthetic diamond is polycrystalline, made of small grains grown together; the smaller the grains, the more grain boundaries and the harder the material, and some of it reaches a Vickers hardness of up to 200",
-    "reason": "A lost word, limit or name of the older page is back (95e7f6e8)."
-  },
-  {
-    "page": "agra-marble-inlay",
     "figure": "work",
     "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
     "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
@@ -358,13 +356,6 @@
     "was": "India itself was a source of rock crystal, and of agates recovered from the Deccan",
     "now": "Gems & Gemology says India itself was a source of rock crystal, and of agates recovered from the Deccan",
     "reason": "A lost word, limit or name of the older page is back (31d4a710)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "stones",
-    "was": "The Taj Mahal’s inlaid stones came from distant places, among them China, Tibet, Afghanistan and Sri",
-    "now": "The Taj Mahal’s inlaid stones came from distant places, among them China, Tibet, Afghanistan and Ceylon, today’s Sri",
-    "reason": "A lost word, limit or name of the older page is back (6aead77b)."
   },
   {
     "page": "agra-marble-inlay",
@@ -509,20 +500,6 @@
   {
     "page": "agra-marble-inlay",
     "figure": "makrana",
-    "was": "The Makrana RIICO Area Marble Association applied for it, in Class 19, facilitated by the Indiabulls",
-    "now": "The Makrana RIICO Area Marble Association applied for it, as natural goods (marble) in Class 19, facilitated by the Indiabulls",
-    "reason": "A lost word, limit or name of the older page is back (ce6b5210)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "makrana",
-    "was": "Its inspection committee is to inspect quarry by quarry, by random sampling, checking the calcium carbonate, the other impurities, the colour and the",
-    "now": "The applicant has set up an inspection committee to inspect quarry by quarry, by random sampling, checking the calcium carbonate, the other impurities, the CaO where necessary, the colour and the",
-    "reason": "A lost word, limit or name of the older page is back (7f081066)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "makrana",
     "was": "The Geological Survey of India’s study of 1997-98 says the government received thirteen hundred million rupees a year from Makrana’s mining, yet roads, schools, drinking water and hospitals had not",
     "now": "The Geological Survey of India’s study of 1997-98 says the government received thirteen hundred million rupees a year from Makrana’s mining, yet basic civic amenities such as roads, schools, drinking water and hospitals had not",
     "reason": "A lost word, limit or name of the older page is back (51b238d5)."
@@ -561,55 +538,6 @@
     "was": "Dastkari Haat Samiti’s account of Agra stone inlay says each tiny piece is cut by hand on an electric turning wheel, with no pattern or guide for the individual",
     "now": "Dastkari Haat Samiti’s 2018 account of Agra stone inlay says each tiny piece is cut by hand on an electric turning wheel, with no pattern or guide for the individual",
     "reason": "A lost word, limit or name of the older page is back (094cf715)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "At the end of the 19th century the Austrian mineralogist August Rosiwal proposed a second scale: how well a stone resists being ground away, compared with",
-    "now": "At the end of the 19th century the Austrian mineralogist August Rosiwal proposed a second scale, of grinding hardness (GH): how well a stone resists being ground away, compared with",
-    "reason": "A lost word, limit or name of the older page is back (62ff7d51)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "Chalcedony, chrysoprase and heliotrope resist grinding most (GH 167 to 174), because chalcedony is made of twisted, interlocking fibres of",
-    "now": "Chalcedony, chrysoprase and heliotrope resist grinding most (GH 167 to 174): chalcedony has this outstanding grinding hardness from its intertwined microstructure, being made of twisted, interlocking microcrystalline fibres of alpha",
-    "reason": "A lost word, limit or name of the older page is back (1dea4c66)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "So the same mineral can be distinctly harder to grind as a mass of fine crystals than as one crystal: Rosiwal had found chert at 150 against 100 for a single crystal of",
-    "now": "So the same mineral can be distinctly harder to grind as a polycrystalline mass, one of many fine crystals, than as one crystal: Rosiwal had found chert at 150 against 100 for a single crystal of",
-    "reason": "A lost word, limit or name of the older page is back (d3de16fc)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "Beeswax makes a resin glue less brittle, and may have been used with resin as an adhesive about 40,000 years",
-    "now": "Beeswax acts as a plasticiser in a resin glue, making it less brittle, and may have been used with resin as an adhesive about 40,000 years",
-    "reason": "A lost word, limit or name of the older page is back (91be4bf2)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "In bending and pulling tests beeswax was ductile, while candelilla and paraffin waxes were",
-    "now": "In flexural and tensile tests, that is bending and pulling, beeswax was ductile, while candelilla and paraffin waxes were",
-    "reason": "A lost word, limit or name of the older page is back (c5befbdc)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "Shellac is the hardened secretion of lac insects that feed on trees; in India",
-    "now": "Shellac is the hardened secretion of lac insects that feed on resin-bearing trees; in India",
-    "reason": "A lost word, limit or name of the older page is back (812c7116)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "In the twentieth century a shellac glue that withstood 130 °C bound grinding wheels to their metal",
-    "now": "In the twentieth century shellac mixtures included a glue, resistant to heat and water, that withstood 130 °C and served especially to bind grinding wheels on rotating shafts to their metal",
-    "reason": "A lost word, limit or name of the older page is back (338e5d8e)."
   },
   {
     "page": "agra-marble-inlay",
@@ -810,13 +738,6 @@
   {
     "page": "agra-marble-inlay",
     "figure": "marble-air",
-    "was": "To remove them, restorers have mostly used the salts of mild acids, citrate above all, but also oxalic and tartaric acid: they attack the stone less, and hold the iron",
-    "now": "To remove them, restorers have mostly used carboxylic acids, citrate above all, but also oxalic and tartaric acid: they attack the stone less, and they chelate the iron, that is, hold it",
-    "reason": "A lost word, limit or name of the older page is back (c5ac28e4)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble-air",
     "was": "The CPCB began its national monitoring of ambient air in 1984 with 7 stations, at Agra and",
     "now": "The CPCB began its National Ambient Air Quality Monitoring programme in 1984 with 7 stations, at Agra and",
     "reason": "A lost word, limit or name of the older page is back (bef98e3d)."
@@ -876,13 +797,6 @@
     "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
     "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
     "reason": "A lost word, limit or name of the older page is back (863778bb)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "history",
-    "was": "At the Taj Mahal, flowers inlaid in precious stones fill the spandrels, the triangles beside the arches, of the great portals and of the alcoves next to",
-    "now": "At the Taj Mahal, flowers inlaid in precious stones fill the spandrels, the triangles beside the arches, of the great pishtaq portals and of the alcoves next to",
-    "reason": "A lost word, limit or name of the older page is back (72be7ec3)."
   },
   {
     "page": "agra-marble-inlay",
@@ -1037,27 +951,6 @@
     "was": "An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 remain, in about 300 families of 5 to 6 artisans",
     "now": "An activist told Deccan Herald that about 10,000 inlay artists worked in Agra fifteen years earlier and hardly 2,000 then; the Handicrafts Exporters Association counted 12,000 artisans in about 810 units in 2018; Business Standard reported over a thousand in the Tajganj area alone; and Rizwan Khan told The Federal in 2024 that a mere 12,000 parchin kari artisans remain in Agra, in about 300 families of 5 to 6 artisans",
     "reason": "A lost word, limit or name of the older page is back (26c07a6c f49df01b 8a7f9bbe 53d7a8a7)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "fig-climate",
-    "was": "Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara,",
-    "now": "Rain: CHIRPS 3.0, Climate Hazards Center InfraRed Precipitation with Stations, UC Santa Barbara,",
-    "reason": "A lost word, limit or name of the older page is back."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "fig-ground",
-    "was": "Land cover: ESA WorldCover 2021, CC BY 4.0.",
-    "now": "Land cover: ESA WorldCover 10 m 2021 v200, CC BY 4.0.",
-    "reason": "A lost word, limit or name of the older page is back."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "fig-climate",
-    "was": "Warmth: GHCN CAMS 2 m air temperature,",
-    "now": "Warmth: GHCN CAMS gridded monthly land surface air temperature, at 2 m,",
-    "reason": "A lost word, limit or name of the older page is back."
   },
   {
     "page": "bagru-hand-block-print",
