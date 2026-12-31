@@ -1,0 +1,23 @@
+{
+  "sanganeri-hand-block-printing": {
+    "units": { "kutch-ajrakh:chem:q76": "f9616dca", "kutch-ajrakh:chem:q77": "1bfffa58", "sanganeri-hand-block-printing/blocks/kin-compare": "fb309445" }
+  },
+  "bagru-hand-block-print": {
+    "units": { "kutch-ajrakh:chem:q76": "f9616dca", "kutch-ajrakh:chem:q77": "2373db17" },
+    "facts": { "990c0e7a-2b5a-57a1-984e-138223deec34": "f2da8e02", "0b6fedc6-2940-5aaa-9ce7-2bd6e96a2ca9": "2d979b12" },
+    "quotes": { "na2o4s2": "94ec92f4", "sodium hydroxide": "94ec92f4", "hnao": "94ec92f4" }
+  },
+  "blue-pottery-of-jaipur": {
+    "units": { "fact-history-d5e77abe19ae": "00b50992" },
+    "quotes": { "artisans develop molds in plaster of paris pop to caste the desired shape of the blue pottery products": "ae7df742", "physical state appearance red crystals or powder": "ba94899a" }
+  },
+  "nizamabad-black-pottery": {
+    "quotes": { "artisans develop molds in plaster of paris pop to caste the desired shape of the blue pottery products": "20f22ef7" }
+  },
+  "agra-marble-inlay": {
+    "facts": { "190e8751-c0aa-492e-9830-92c56cf59e82": "b223ac42" }
+  },
+  "bidriware": {
+    "facts": { "c5a838de-342a-54bc-a19e-119ffc5014af": "0529b3f2" }
+  }
+}

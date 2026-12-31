@@ -1,5 +1,6 @@
 BP.figure('fig-drying-roof', function (fig, kit) {
   'use strict';
+  fig.querySelector('.roof-row > svg').setAttribute('data-kv-hold', '');
   var keys = Array.prototype.slice.call(fig.querySelectorAll('.months button'));
   var tiles = Array.prototype.slice.call(fig.querySelectorAll('.tile'));
 

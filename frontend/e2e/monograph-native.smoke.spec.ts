@@ -110,7 +110,7 @@ async function allPages(browser: Browser, run: Run): Promise<Pages> {
   const errors: string[] = [];
   const native = await freshPage(browser, run, NATIVE, watched(NATIVE, errors));
   const fragments = await freshPage(browser, run, FRAGMENTS, watched(FRAGMENTS, errors));
-  await native.evaluate(() => document.querySelectorAll("[data-drawing]").forEach((added) => added.remove()));
+  for (const page of [native, fragments]) await page.evaluate(() => document.querySelectorAll("[data-drawing]").forEach((added) => added.remove()));
   const faces = await selfHostedFaces(native);
   const approved = await freshPage(browser, run, APPROVED, (page) => servedFaces(page, faces));
   return { approved, native, fragments, errors };

@@ -1,6 +1,8 @@
 import math
+from dataclasses import dataclass, replace
 
-from body import along, arm, big, foot, head, leg, limb, poly, soft
+from arms import arm
+from body import along, big, foot, head, leg, limb, poly, shift, soft
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 
@@ -17,95 +19,107 @@ def torso(hip, sh, r=(12, 12.5, 10.5)):
     return limb([hip, mid, along(hip, sh, 0.93)], list(r), 3)
 
 
-def man(pen, hip, sh, hd, hdeg, legs, arms, cloth="kn", hem="stand", legcloth="tr", bare=False, floor=None):
-    for i in (1,):
-        leg(pen, hip, legs[i][0], cloth=legcloth, **legs[i][1])
-        if arms[i]:
-            arm(pen, sh, arms[i][0], cloth=cloth, **arms[i][1])
-    kn, _ = leg(pen, hip, legs[0][0], cloth=legcloth, **legs[0][1])
-    t = torso(hip, sh)
+@dataclass(frozen=True)
+class Pose:
+    hip: tuple
+    shoulder: tuple
+    head: tuple
+    tilt: float
+
+    @property
+    def neck(self):
+        return (self.shoulder[0] + 0.5, self.shoulder[1] - 3)
+
+
+@dataclass(frozen=True)
+class Dress:
+    cloth: str = "kn"
+    hem: str = "stand"
+    legcloth: str = "tr"
+
+
+def shirt_shape(pose, kn, hem):
+    hip = pose.hip
+    t = torso(hip, pose.shoulder)
     if hem == "stand":
         a = along(hip, kn, 0.62)
         h = limb([hip, (hip[0] * 0.5 + a[0] * 0.5, a[1] + 20)], [12.6, 15], 1)
         h = cut(h, (a[0] - 20, a[1] + 3), (a[0] + 20, a[1] + 1))
-        s = big(soft(unary_union([t, h]), 0.9))
-    elif hem == "lap":
+        return big(soft(unary_union([t, h]), 0.9))
+    if hem == "lap":
         h = limb([hip, along(hip, kn, 0.55)], [13.5, 11.5], 1)
-        along(hip, kn, 0.6)
-        (kn[1] - hip[1], -(kn[0] - hip[0]))
-        s = big(soft(unary_union([t, h]), 1.2))
-    else:
-        s = big(t)
-    pen.solid(s, cloth)
+        return big(soft(unary_union([t, h]), 1.2))
+    return big(t)
+
+
+def shirt_folds(pen, hip, kn, hem):
     if hem == "stand":
         a = along(hip, kn, 0.62)
         pen.line([(hip[0] + 4, hip[1] + 2), (a[0] + 5, a[1] - 3)], "ln")
         pen.line([(hip[0] - 5, hip[1] + 6), (a[0] - 6, a[1] - 2)], "ln")
     if hem == "lap":
         pen.line([(hip[0] - 2, hip[1] - 9), (hip[0] + 6, hip[1] - 6), (hip[0] + 15, hip[1] - 9)], "ln")
-    head(pen, (sh[0] + 0.5, sh[1] - 3), hd, hdeg)
+
+
+def man(pen, pose, legs, arms, dress=Dress()):
+    hip, sh = pose.hip, pose.shoulder
+    leg(pen, hip, replace(legs[1], cloth=dress.legcloth))
+    if arms[1]:
+        arm(pen, sh, replace(arms[1], cloth=dress.cloth))
+    kn, _ = leg(pen, hip, replace(legs[0], cloth=dress.legcloth))
+    pen.solid(shirt_shape(pose, kn, dress.hem), dress.cloth)
+    shirt_folds(pen, hip, kn, dress.hem)
+    head(pen, pose.neck, pose.head, pose.tilt)
     if arms[0]:
-        arm(pen, sh, arms[0][0], cloth=cloth, **arms[0][1])
+        arm(pen, sh, replace(arms[0], cloth=dress.cloth))
 
 
-def woman_top(pen, hip, sh, hd, hdeg, arms, sari="kr"):
+SARI_BAND = [
+    (-6, 13),
+    (10, 13.5),
+    (24, 14),
+    (35, 11),
+    (44, 5.5),
+    (49, -1),
+    (47, -7),
+    (40, -9),
+    (31, -3),
+    (20, 1),
+    (8, -3),
+    (-4, -6),
+]
+SARI_BACK = [(49, -1), (47, -8), (36, -14), (16, -17), (-8, -19), (-10, -11), (14, -9), (34, -6), (44, -1)]
+
+
+def back_frame(hip, sh):
     ux, uy = (sh[0] - hip[0]), (sh[1] - hip[1])
     L = math.hypot(ux, uy)
     ux /= L
     uy /= L
     nx, ny = -uy, ux
 
-    def at(u, v):
-        return (hip[0] + ux * u + nx * v, hip[1] + uy * u + ny * v)
+    def place(pts):
+        return [(hip[0] + ux * u + nx * v, hip[1] + uy * u + ny * v) for u, v in pts]
 
-    T = torso(hip, sh, (12, 10.5, 9.8))
+    return place
+
+
+def woman_top(pen, pose, sari="kr"):
+    place = back_frame(pose.hip, pose.shoulder)
+    T = torso(pose.hip, pose.shoulder, (12, 10.5, 9.8))
 
     def half(u):
-        return poly([at(u, -60), at(u, 60), at(u + 90, 60), at(u + 90, -60)])
+        return poly(place([(u, -60), (u, 60), (u + 90, 60), (u + 90, -60)]))
 
     pen.solid(big(T), sari)
-    m = T.intersection(half(13))
-    pen.path(m, "sk ed")
+    pen.path(T.intersection(half(13)), "sk ed")
     pen.solid(big(T.intersection(half(25))), "bl")
-    band = poly(
-        spl(
-            [
-                at(-6, 13),
-                at(10, 13.5),
-                at(24, 14),
-                at(35, 11),
-                at(44, 5.5),
-                at(49, -1),
-                at(47, -7),
-                at(40, -9),
-                at(31, -3),
-                at(20, 1),
-                at(8, -3),
-                at(-4, -6),
-            ]
-        )
-    )
-    back = poly(
-        spl(
-            [
-                at(49, -1),
-                at(47, -8),
-                at(36, -14),
-                at(16, -17),
-                at(-8, -19),
-                at(-10, -11),
-                at(14, -9),
-                at(34, -6),
-                at(44, -1),
-            ]
-        )
-    )
-    pen.solid(big(back), sari)
-    head(pen, (sh[0] + 0.5, sh[1] - 3), hd, hdeg, woman=True)
-    pen.solid(big(band), sari)
-    pen.line([at(-2, 9), at(12, 9.6), at(26, 9), at(38, 3.5), at(46, -3)], "gdl")
-    pen.line([at(0, 6.5), at(12, 7.6), at(25, 6), at(37, -0.5)], "ln")
-    pen.line([at(44, -6), at(30, -10.6), at(10, -13), at(-7, -15)], "gdl")
+    pen.solid(big(poly(spl(place(SARI_BACK)))), sari)
+    head(pen, pose.neck, pose.head, pose.tilt, "bun")
+    pen.solid(big(poly(spl(place(SARI_BAND)))), sari)
+    pen.line(place([(-2, 9), (12, 9.6), (26, 9), (38, 3.5), (46, -3)]), "gdl")
+    pen.line(place([(0, 6.5), (12, 7.6), (25, 6), (37, -0.5)]), "ln")
+    pen.line(place([(44, -6), (30, -10.6), (10, -13), (-7, -15)]), "gdl")
 
 
 def turn(a, b, c, e, t):
@@ -121,46 +135,51 @@ def spl(pts):
     return out
 
 
-def woman_stand(pen, hip, sh, hd, hdeg, arms, G, sari="kr"):
+def sari_skirt(pen, hip, G, sari):
     x, y = hip
-    foot(pen, (x + 6, G - 6))
-    foot(pen, (x - 5, G - 6))
-    if arms[1]:
-        arm(pen, sh, arms[1][0], cloth="bl", **arms[1][1])
-    sk = poly(
-        spl(
-            [
-                (x - 12, y - 6),
-                (x - 13.5, y + 6),
-                (x - 14, y + 34),
-                (x - 15, G - 9),
-                (x - 13, G - 4.5),
-                (x + 2, G - 4),
-                (x + 15, G - 5),
-                (x + 14.5, y + 30),
-                (x + 13.5, y + 4),
-                (x + 11, y - 8),
-                (x, y - 10),
-            ]
-        )
-    )
-    pen.solid(big(sk), sari)
+    left = shift([(-12, -6), (-13.5, 6), (-14, 34)], x, y)
+    hem = shift([(-15, -9), (-13, -4.5), (2, -4), (15, -5)], x, G)
+    right = shift([(14.5, 30), (13.5, 4), (11, -8), (0, -10)], x, y)
+    pen.solid(big(poly(spl([*left, *hem, *right]))), sari)
     for a, b, c in ((11, 13, 12), (7.5, 8.5, 7), (4, 4.5, 2.5)):
         pen.line([(x + a - 1, y + 2), (x + b, y + 38), (x + c, G - 7)], "ln")
     pen.line([(x - 14, G - 9), (x, G - 7.6), (x + 14, G - 9)], "gdl")
-    woman_top(pen, hip, sh, hd, hdeg, arms, sari)
+
+
+def woman_stand(pen, pose, arms, G, sari="kr"):
+    x, sh = pose.hip[0], pose.shoulder
+    foot(pen, (x + 6, G - 6))
+    foot(pen, (x - 5, G - 6))
+    if arms[1]:
+        arm(pen, sh, replace(arms[1], cloth="bl"))
+    sari_skirt(pen, pose.hip, G, sari)
+    woman_top(pen, pose, sari)
     if arms[0]:
-        arm(pen, sh, arms[0][0], cloth="bl", **arms[0][1])
+        arm(pen, sh, replace(arms[0], cloth="bl"))
 
 
-def table(pen, x0, x1, top, G, cloth="cr", th=7, lw=8, inset=8):
-    for x in (x0 + inset, x1 - inset - lw):
-        pen.hard([(x, top + th), (x + lw, top + th), (x + lw, G), (x, G)], "wd ed")
-    pen.hard([(x0, top), (x1, top), (x1, top + th), (x0, top + th)], "wd ed")
-    pen.hard([(x0, top - 2.6), (x1, top - 2.6), (x1, top), (x0, top)], cloth + " ed")
+@dataclass(frozen=True)
+class Table:
+    x0: float
+    x1: float
+    top: float
+    floor: float
+    cloth: str = "cr"
+    thick: float = 7
+    leg: float = 8
+    inset: float = 8
 
 
-def block(pen, x, y, w=14, h=7, grip=5):
+def table(pen, t):
+    x0, x1, top, under = t.x0, t.x1, t.top, t.top + t.thick
+    for x in (x0 + t.inset, x1 - t.inset - t.leg):
+        pen.hard([(x, under), (x + t.leg, under), (x + t.leg, t.floor), (x, t.floor)], "wd ed")
+    pen.hard([(x0, top), (x1, top), (x1, under), (x0, under)], "wd ed")
+    pen.hard([(x0, top - 2.6), (x1, top - 2.6), (x1, top), (x0, top)], t.cloth + " ed")
+
+
+def block(pen, at, w=14, h=7, grip=5):
+    x, y = at
     pen.hard([(x - 3.4, y - h - grip), (x + 3.4, y - h - grip), (x + 4.4, y - h), (x - 4.4, y - h)], "wd ed")
     pen.hard([(x - w / 2, y - h), (x + w / 2, y - h), (x + w / 2, y), (x - w / 2, y)], "wd ed")
     pen.hard([(x - w / 2, y - 1.6), (x + w / 2, y - 1.6), (x + w / 2, y), (x - w / 2, y)], "dk")

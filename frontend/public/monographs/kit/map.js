@@ -60,7 +60,7 @@
     + '.kvm-names text{font-family:var(--font-ui);font-weight:500;fill:var(--map-label-minor);stroke:var(--map-label-halo);paint-order:stroke;stroke-linejoin:round;text-anchor:middle}.kvm-names text.is-own{font-weight:600;fill:var(--map-label)}.kvm-names text.is-place{font-weight:700;fill:var(--map-label)}'
     + '.kvm-over .kvm-dot{fill:var(--terracotta);stroke:var(--map-label-halo);stroke-width:2.4px;vector-effect:non-scaling-stroke}.kvm-over .kvm-dot.is-district{fill:none;stroke:var(--terracotta)}'
     + '.kvm-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:12px}.kvm-set{display:flex;flex-wrap:wrap;row-gap:4px;min-width:0}'
-    + '.kvm-key{min-height:44px;min-width:44px;margin:0 0 0 -1px;padding:4px 12px;border:1px solid var(--rule-strong);background:var(--raised);color:var(--ink-1);font:600 var(--text-label)/1.25 var(--font-ui);cursor:pointer;text-align:center}'
+    + '.kvm-key{min-height:44px;min-width:44px;margin:0 0 0 -1px;padding:4px 12px;border:1px solid var(--rule-strong);background:var(--raised);color:var(--ink-1);cursor:pointer;text-align:center}.kvm-bar .kvm-key{font:600 var(--text-label)/1.25 var(--font-ui)}'
     + '.kvm-key:hover{background:var(--indigo-wash)}.kvm-key:focus-visible{outline:3px solid var(--indigo);outline-offset:2px;position:relative;z-index:1}.kvm-key[aria-pressed="true"]{background:var(--indigo-wash);box-shadow:inset 0 0 0 2px var(--indigo)}'
     + '.kvm-key.is-main{margin:0;border-color:var(--indigo);background:var(--indigo);color:var(--ground)}.kvm-key.is-main[aria-pressed="true"]{background:var(--indigo-wash);color:var(--ink-1)}.kvm-key[disabled]{opacity:.45;cursor:default}'
     + '.kvm-said{margin:6px 0 0!important;max-width:none!important;font:400 var(--text-label)/1.45 var(--font-ui)!important;color:var(--ink-2)!important}.kvm-more{display:inline}.kvm-more summary{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;margin:-14px 0;list-style:none;cursor:pointer;font:italic 600 var(--text-body-sm)/1 var(--font-reading);color:var(--indigo)}.kvm-more summary::before{content:"";position:absolute;width:20px;height:20px;border:1.5px solid var(--indigo);border-radius:50%}.kvm-more summary::-webkit-details-marker{display:none}.kvm-more summary:focus-visible{outline:3px solid var(--indigo);outline-offset:-6px}.kvm-more p{margin:4px 0 0!important;max-width:60ch!important;font:inherit!important;color:inherit!important}.kvm-hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'
@@ -139,7 +139,7 @@
     svg.insertBefore(under, holder && holder.parentNode === svg ? holder : null);
     svg.appendChild(over);
     over.style.pointerEvents = 'none';
-    make('rect', { 'class': 'kvm-sea', x: -1e6, y: -1e6, width: 2e6, height: 2e6 }, under);
+    var sea = make('rect', { 'class': 'kvm-sea' }, under);
     function drawing(rings) { return rings.map(function (ring) { return 'M' + ring.map(function (p) { var q = at(p[0], p[1]); return q[0].toFixed(2) + ' ' + q[1].toFixed(2); }).join('L') + 'Z'; }).join(''); }
     make('path', { d: drawing(doc.near), 'fill-rule': 'evenodd', 'class': 'kvm-around' }, under);
     var shapes = {};
@@ -177,6 +177,7 @@
     function draw(view) {
       now = view;
       var ratio = view[2] / home[2], k = view[2] / px(), far = o.fade || [1.6, 3];
+      sea.setAttribute('x', view[0] - view[2]); sea.setAttribute('y', view[1] - view[3]); sea.setAttribute('width', view[2] * 3); sea.setAttribute('height', view[3] * 3);
       if (camera) camera.set(view); else svg.setAttribute('viewBox', view.map(function (n) { return n.toFixed(3); }).join(' '));
       if (o.own !== false) {
         layers().forEach(function (layer) {

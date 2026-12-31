@@ -67,8 +67,54 @@ export function compareFigures(before, after) {
 }
 
 export function compareSeen(before, after) {
-  if (before.length !== after.length) return { counts: [before.length, after.length], hidden: compareItems(before.filter((one) => one.shown).map((one) => one.name), after.filter((one) => one.shown).map((one) => one.name)).missing };
+  if (before.length !== after.length) return { counts: [before.length, after.length], hidden: unseen(before, after) };
   return { counts: [before.length, after.length], hidden: before.filter((one, at) => one.shown && !after[at].shown).map((one) => one.name) };
+}
+
+const FEWEST_WORDS = 4;
+
+function unseen(before, after) {
+  const spare = after.filter((one) => one.shown);
+  const taken = (test) => {
+    const at = spare.findIndex(test);
+    return at >= 0 && spare.splice(at, 1).length > 0;
+  };
+  const wordsOf = (one) => (one.full ?? one.name).split(" ").filter(Boolean);
+  const grew = (old, now) => {
+    const [had, has] = [wordsOf(old), wordsOf(now)];
+    let at = 0;
+    for (const word of has) if (word === had[at]) at += 1;
+    return had[0] === has[0] && had.length > FEWEST_WORDS && at === had.length;
+  };
+  const left = before.filter((one) => one.shown && !taken((other) => other.name === one.name)).map((one) => ({ ...one }));
+  const longest = [...left].sort((a, b) => wordsOf(b).length - wordsOf(a).length);
+  spare.sort((a, b) => wordsOf(a).length - wordsOf(b).length);
+  const gone = new Set(longest.filter((one) => !taken((other) => grew(one, other))));
+  return left.filter((one) => gone.has(one)).map((one) => one.name);
+}
+
+export function lostTwice(first, second) {
+  const again = new Map();
+  for (const one of first) again.set(one, (again.get(one) ?? 0) + 1);
+  return second.filter((one) => {
+    const left = again.get(one) ?? 0;
+    again.set(one, left - 1);
+    return left > 0;
+  });
+}
+
+export function replacedFaults(replaced, onMain, onPage) {
+  return replaced.flatMap((one, at) => {
+    if (!onMain[at] || !onPage[at]) return [`${one.replaced}: stands ${onMain[at] ? "on main" : "not on main"} and ${onPage[at] ? "on this page" : "not on this page"}`];
+    const now = new Set(onPage[at]);
+    const told = new Map(one.told);
+    const compared = [...new Set(onMain[at])].filter((item) => !/^(drawing|script) /.test(item));
+    return compared.filter((item) => {
+      if (now.has(item)) return false;
+      const [, kind, words] = /^([^|]*\| (?:[^|]*\| )?)(.*)$/s.exec(item);
+      return !told.has(words) || !now.has(`${kind}${told.get(words)}`);
+    }).map((item) => `${one.replaced}: ${item}`);
+  });
 }
 
 export function lacking(before, after) {
@@ -104,6 +150,7 @@ export function compareUses(before, after) {
     if (now.skipped) problems.push(`"${one.name}" can no longer be used`);
     else if (one.reached && !now.reached) problems.push(`"${one.name}" is covered`);
     else if (one.lit.some((count, place) => (now.lit[place] ?? 0) < count)) problems.push(`"${one.name}" lights ${now.lit.join(", ")} sentences, ${one.lit.join(", ")} before`);
+    else if ((one.heard ?? []).some((count, place) => (now.heard?.[place] ?? 0) < count)) problems.push(`"${one.name}" reads ${now.heard?.join(" and ") || "nothing"} aloud, ${one.heard.join(" and ")} before`);
     else if (unsaid.length || unmarked.length || one.overlays !== now.overlays) problems.push(`"${one.name}" ends differently: ${[unsaid.length ? `not said now: ${unsaid.slice(0, 20).join(" ")}` : "", unmarked.length ? `not so now: ${unmarked.slice(0, 5).join(", ")}` : "", one.overlays === now.overlays ? "" : `${now.overlays} windows open, ${one.overlays} before`].filter(Boolean).join("; ")}`);
   }
   return problems;

@@ -7,6 +7,7 @@ import { GroundCredits, GroundTables, groundValueCount, PlaceSource } from "@/co
 import { GroundFacts, type NotesFor } from "@/components/map/place-context/GroundFacts";
 import { GroundLegend } from "@/components/map/place-context/GroundLegend";
 import { GroundMap, type MapPin } from "@/components/map/place-context/GroundMap";
+import type { IndiaPlace } from "@/components/map/place-context/useIndiaZoom";
 import { useGroundRivers } from "@/components/map/place-context/useGroundRivers";
 import { TextLink } from "@/components/ui/TextLink";
 import type { CraftGround, DistrictOutline, GroundNote, GroundPin } from "@/lib/placeGround";
@@ -33,6 +34,10 @@ export function mapPins(entries: readonly GroundEntry[], outlines: readonly Dist
     latitude: entry.latitude,
     ...(entry.middle ? { district: { rings: outlineRings(entry, outlines) } } : {})
   }));
+}
+
+export function indiaPlaces(entries: readonly GroundEntry[]): IndiaPlace[] {
+  return entries.map((entry) => ({ name: entry.name, at: [entry.longitude, entry.latitude], state: entry.state ?? "", ...(entry.middle ? { district: true } : {}) }));
 }
 
 function notesWriter(notes: readonly GroundNote[], renderUnit: RenderUnit | undefined): NotesFor | undefined {
@@ -146,6 +151,7 @@ function Entries({ ground, entries, notes }: { ground: CraftGround; entries: rea
 export function GroundFigure({ ground, notes = [], outlines = NO_OUTLINES, renderUnit }: GroundFigureProps) {
   const entries = useMemo(() => groundEntries(ground.places), [ground.places]);
   const pins = useMemo(() => mapPins(entries, outlines), [entries, outlines]);
+  const places = useMemo(() => indiaPlaces(entries), [entries]);
   const mix = entryMix(entries);
   const title = groundTitle(ground.places, entries);
   const dek = groundDek(ground.radiusKm, entries);
@@ -162,7 +168,7 @@ export function GroundFigure({ ground, notes = [], outlines = NO_OUTLINES, rende
       </figcaption>
       <div className="kv-ground-body mt-5 grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
         <div className="grid min-w-0 gap-4">
-          <GroundMap frame={ground.frame} pins={pins} deposits={ground.deposits} radiusKm={ground.radiusKm} title={title} description={dek} marks={{ abroad, rivers }} />
+          <GroundMap frame={ground.frame} pins={pins} deposits={ground.deposits} radiusKm={ground.radiusKm} title={title} description={dek} marks={{ abroad, rivers }} places={places} />
           <GroundLegend frame={ground.frame} deposits={ground.deposits} classes={ground.classes} reach={reachText(ground.radiusKm, entries)} placed={mix === "districts" ? null : PLACED_LABEL} district={mix === "places" ? null : DISTRICT_LABEL} named={{ abroad: abroad.length > 0, rivers: rivers.length > 0 }} />
           {beyond.length > 0 ? <BeyondInset pins={beyond} home={entries} /> : null}
         </div>

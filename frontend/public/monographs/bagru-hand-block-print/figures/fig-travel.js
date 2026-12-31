@@ -126,6 +126,7 @@ BP.figure('fig-travel', function (fig, kit) {
       svg: map,
       own: false,
       before: ground,
+      after: fig.querySelector('.tv-keys'),
       fades: [ground],
       fade: [5.6, 9],
       geo: [75, 27, 0, 0, 76, 26, 891.8, 1000],
@@ -150,7 +151,14 @@ BP.figure('fig-travel', function (fig, kit) {
         layers();
         if (stop > 0) show(fig.querySelector('[data-stop-text="6"]')); else welcome();
       }
-    }).then(function (made) { chart = made; });
+    }).then(function (made) {
+      var bar = fig.querySelector('.kvm-bar'), sizes = fig.querySelector('.tv-zoom');
+      chart = made;
+      if (!bar || !sizes) return;
+      Array.prototype.forEach.call(bar.children, function (el) { el.setAttribute('data-drawing', 'map'); });
+      bar.removeAttribute('data-drawing');
+      bar.appendChild(sizes);
+    });
   }
   function welcome() {
     card.textContent = '';

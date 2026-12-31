@@ -1,4 +1,4 @@
-[data-drawing] {
+:where(.fig-stage, .wrap)[data-drawing] {
   display: none;
 }
 
