@@ -13,7 +13,7 @@ BP.figure('fig-thumb-work-drawn', function (fig, kit) {
     paste.setAttribute('d', spots || 'M0 0h0');
   }
   function put(x, y) {
-    thumb.setAttribute('transform', 'translate(' + (x + 34).toFixed(0) + ' ' + (y - 56).toFixed(0) + ') rotate(90) scale(0.62)');
+    thumb.setAttribute('transform', 'translate(' + x.toFixed(0) + ' ' + y.toFixed(0) + ') scale(0.9) translate(-262 -225)');
   }
   function rub(x, y) {
     put(x, y);
