@@ -9,6 +9,7 @@ The shared memory of the custom craft-page builds. It lives in the repository so
 | `queue.md` | The order crafts are taken in | The owner or the lead |
 | `crafts/<Slug>/state.md` | One craft's phase, progress, blockers and the usage of each run | The machine holding the craft's `craft/<Slug>` branch |
 | `crafts/<Slug>/storyboard.md`, `research-gaps.md`, `research.md`, `review.md` | One craft's design, research and review | The same machine |
+| `first-seed-unreviewed.md` | Unreviewed sentences of the first claim seed, as leads for later research, never as facts | Any run that has checked one against its source |
 | `runner/` | The nightly runner script and its setup | The lead |
 | `template/` | What a new page starts from besides the best live page's frame and stitch: the chapter contract `chapters/README.md`, and `frame-additions.css` for its frame | The lead |
 | `tools/` | Scripts the phases use: `chapter-counts.mjs` counts a stitched page's cited sentences, works and figures by chapter, for the storyboard's targets | The lead |
