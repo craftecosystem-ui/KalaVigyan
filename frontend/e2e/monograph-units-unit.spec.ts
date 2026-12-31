@@ -78,7 +78,7 @@ test("each source's count of supported sentences takes in the passages that beca
   const held = tally(Object.entries(STILL_HELD).flatMap(([key, count]) => Array.from({ length: count }, () => sourcesOf.get(key) ?? []).flat()));
   const counts = sentenceCounts(goldenDocument());
   for (const [source, count] of onPage) expect(counts.get(source) ?? 0, source).toBe(count - (held.get(source) ?? 0));
-  expect(counts.get("g1")).toBe(160);
+  expect(counts.get("g1")).toBe(169);
 });
 
 test("each structure's PubChem record carries the citation numeral the approved page gives it", () => {
