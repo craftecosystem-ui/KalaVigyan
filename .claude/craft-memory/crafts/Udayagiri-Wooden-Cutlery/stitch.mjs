@@ -561,9 +561,14 @@ function sourceLines(page, held, find, numbers) {
     const id = attribute(match[0], "id");
     if (!/\bdata-src-line\b/.test(body)) fail(`figure ${id} names its facts but has no <p class="src-line" data-src-line></p>`);
     const facts = new Set(tokens(match[1]).map((token) => find(token, `figure ${id}`)));
-    for (const tag of body.matchAll(SENTENCE)) for (const token of tokens(attribute(tag[0], "data-src"))) facts.add(find(token, `figure ${id}`));
-    const sourceIds = [...new Set([...facts].flatMap((fact) => held.facts[fact].citations.map((citation) => citation.sourceId)))].sort((a, b) => numbers.get(a) - numbers.get(b));
-    const named = sourceIds.map((sid) => `<b>${numbers.get(sid)}</b> ${escaped(shortTitle(held.sources[sid].title))}`).join("; ");
+    const more = new Set();
+    const blocks = [...body.matchAll(/<div\b[^>]*\bdata-drawing\b[^>]*>/g)].map((block) => [block.index, closeOf(body, block.index, "div")]).filter(([from, to]) => body.slice(from, to).includes("data-src-more"));
+    for (const tag of body.matchAll(SENTENCE)) for (const token of tokens(attribute(tag[0], "data-src"))) (blocks.some(([from, to]) => tag.index > from && tag.index < to) ? more : facts).add(find(token, `figure ${id}`));
+    const sourcesOf = (some) => [...new Set([...some].flatMap((fact) => held.facts[fact].citations.map((citation) => citation.sourceId)))].sort((a, b) => numbers.get(a) - numbers.get(b));
+    const namedOf = (some) => some.map((sid) => `<b>${numbers.get(sid)}</b> ${escaped(shortTitle(held.sources[sid].title))}`).join("; ");
+    const sourceIds = sourcesOf(facts);
+    const named = namedOf(sourceIds);
+    if (blocks.length) body = filled(body, "data-src-more", `${sourcesOf(more).length === 1 ? "Source" : "Sources"}: ${namedOf(sourcesOf(more))}`, false);
     body = filled(body, "data-src-line", `${sourceIds.length === 1 ? "Source" : "Sources"}: ${named}`, false);
     out = out.slice(0, match.index) + body + out.slice(end);
   }
