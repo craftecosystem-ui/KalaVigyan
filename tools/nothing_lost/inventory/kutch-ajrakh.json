@@ -481,7 +481,7 @@
 {"kind":"link","id":"https://www.isric.org/explore/soilgrids","last":"handmade 71f1ee85"},
 {"kind":"doing","id":"cite","was":"Cite this: the page and its passages, to copy","last":"handmade 71f1ee85","has":["Copy citation"]},
 {"kind":"doing","id":"listen","was":"Listen to the page read aloud","last":"handmade 71f1ee85","has":["Listen"]},
-{"kind":"doing","id":"download","has":["/monograph/pdf","/monograph/docx"],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated"},
+{"kind":"doing","id":"download","has":["<PageDownload"],"was":"The ready-made PDF and Word files of the page, to download (printing the page is not the same)","last":"generated","file":"frontend/components/monograph/MonographChapters.tsx"},
 {"kind":"doing","id":"vat-dip-player","was":"Green from the vat, blue in the air","last":"stored document v9","at":["fig1"]},
 {"kind":"doing","id":"stage-player","was":"The cloth after each stage","last":"stored document v9","at":["pt-cloth"]},
 {"kind":"doing","id":"blue-player","was":"The blue by steps","last":"stored document v9","at":["rp-blue"]},
@@ -492,5 +492,6 @@
 {"kind":"doing","id":"quiz","was":"The quiz","last":"stored document v9","at":["quiz-block"]},
 {"kind":"doing","id":"film","was":"The film of the page","last":"stored document v9","at":["film-block"]},
 {"kind":"doing","id":"structures-in-hindi","was":"The structures in Hindi","last":"stored document v9","at":["fig3-hi"]},
+{"kind":"doing","id":"ground-map","was":"The ground under the craft: its places over relief, rivers and mineral deposits, to press","last":"generated v9","has":["kv-why-here"]},
 {"kind":"doing","id":"gi-days","was":"From application to certificate took 447 days: 322 to the journal, 125 more","last":"handmade 401cdcdb","has":["447","322","125 days"]}
 ]}
