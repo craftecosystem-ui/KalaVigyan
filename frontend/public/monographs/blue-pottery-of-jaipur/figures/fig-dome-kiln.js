@@ -191,9 +191,9 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
   stage.appendChild(places);
 
   function lay() {
-    var view = broad.matches ? [-20, 8, 620, 342] : [-16, 8, 360, 492];
+    var view = broad.matches ? [-16, 12, 492, 314] : [-16, 8, 360, 492];
     svg.setAttribute('viewBox', view.join(' '));
-    svg.querySelector('.stills').setAttribute('transform', broad.matches ? 'translate(352 -190) scale(1.12)' : 'translate(0 42)');
+    svg.querySelector('.stills').setAttribute('transform', broad.matches ? 'translate(290 -190)' : 'translate(0 42)');
     PLACES.forEach(function (place, index) {
       var box = place.box;
       var style = placeButtons[index].style;
