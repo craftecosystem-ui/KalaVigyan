@@ -463,5 +463,6 @@ when any of them changes (`kv-prefs`). The menu's display tools change the app's
 | The served page against the approved board | the Monograph parity run (`.github/workflows/monograph-parity.yml`), with the drawings added since the approval set aside (`frontend/e2e/parity/parityAdditions.ts`) |
 | No handmade page is wider than its window at 360, 768 and 1440 px, at three text sizes | `frontend/e2e/monograph-width-unit.spec.ts` |
 | Every piece of main's handmade pages, and of the live Kutch Ajrakh page, still stands and works | `node tools/nothing_lost/check.mjs`, run by `.github/workflows/nothing-lost.yml` |
+| Every fact, source, figure, picture, link, measured value and doing a monograph ever held, its generated versions included, still stands, or `tools/nothing_lost/exceptions.json` says why not | `node tools/nothing_lost/inventory.mjs`, run by `.github/workflows/nothing-lost-inventory.yml`; its own planted losses in `tools/nothing_lost/inventory.test.mjs`; after a release `--take "handmade <commit>"` adds what is new to `tools/nothing_lost/inventory/<page>.json` |
 
 Re-read it when a route draws another subject, a native view replaces a fragment, or a page tool is added.
