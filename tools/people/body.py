@@ -63,11 +63,10 @@ def put(pts, at, deg, k=1):
     c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
     return [(at[0]+k*(x*c-y*s), at[1]+k*(x*s+y*c)) for x, y in pts]
 
-def head(pen, neck, at, deg, woman=False, turban=False):
+def head(pen, neck, at, deg, woman=False, bun=True):
     pen.solid(big(soft(unary_union([limb([neck, along(neck, at, .75)], [5.6, 5.0]), poly(put(HEAD, at, deg)).buffer(.01)]), .5)), 'sk')
-    if turban: pass
     hair = poly(put(HAIR, at, deg))
-    if woman:
+    if woman and bun:
         bun = Point(put([(-10.6, 3.6)], at, deg)[0]).buffer(5)
         hair = unary_union([hair, bun])
     pen.path(soft(hair, .4), 'hr')
