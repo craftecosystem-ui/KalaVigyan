@@ -196,7 +196,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
   stage.appendChild(places);
 
   var stills = svg.querySelector('.stills');
-  var words = Array.prototype.map.call(stills.querySelectorAll('text'), function (word, index) {
+  var stillWords = Array.prototype.map.call(stills.querySelectorAll('text'), function (word, index) {
     return { el: word, beside: [word.getAttribute('x'), word.getAttribute('y')], below: [20, [388, 404, 464, 480, 496, 512][index]] };
   });
 
@@ -205,7 +205,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     svg.setAttribute('viewBox', view.join(' '));
     stills.setAttribute('transform', broad.matches ? 'translate(290 -276)' : 'translate(0 42)');
     stills.querySelector('.still-two').setAttribute('transform', broad.matches ? 'translate(0 50)' : 'translate(0 0)');
-    words.forEach(function (word) {
+    stillWords.forEach(function (word) {
       var spot = broad.matches ? word.below : word.beside;
       word.el.setAttribute('x', spot[0]);
       word.el.setAttribute('y', spot[1]);
