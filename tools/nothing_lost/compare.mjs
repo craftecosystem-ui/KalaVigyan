@@ -85,10 +85,10 @@ function unseen(before, after) {
     let at = 0;
     const summary = had[0] === "summary";
     const bare = (word) => word.replace(/,$/, "");
-    const counted = (word) => /^(\D+)(\d+)$/.exec(word ?? "");
+    const counted = (word) => /^(\D*)(\d+)$/.exec(word ?? "");
     const rose = (word, last) => {
       const [low, high] = [counted(had[at]), counted(word)];
-      return last && at === had.length - 1 && low?.[1] === high?.[1] && Number(high?.[2]) >= Number(low?.[2]);
+      return last && at === had.length - 1 && !had[at - 1].endsWith(",") && low?.[1] === high?.[1] && Number(high?.[2]) >= Number(low?.[2]);
     };
     const same = (word, last) => word === had[at] || (summary && at < had.length && ((/^\d+,?$/.test(word) && bare(word) === bare(had[at])) || rose(word, last)));
     has.forEach((word, place) => {

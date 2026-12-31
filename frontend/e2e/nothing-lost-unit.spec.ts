@@ -282,6 +282,11 @@ test("a mark that still names every source main gave it is seen, one that lost a
   expect(lost(list, "summary Sources1, 2, 5, 7, 133, 192, 193")).toEqual([]);
   expect(lost(list, "summary Sources1, 2, 7, 133, 192, 193")).toEqual([list.name]);
   expect(lost(count, "summary From the Khurja Pottery monograph, counted apart6")).toEqual([]);
+  const spaced = seen("summary From the Khurja Pottery monograph, counted apart 2");
+  expect(lost(spaced, "summary From the Khurja Pottery monograph, counted apart 6")).toEqual([]);
+  expect(lost(spaced, "summary From the Khurja Pottery monograph, counted apart 1")).toEqual([spaced.name]);
+  expect(lost(seen("summary Sources 1, 2, 5, 192"), "summary Sources 1, 2, 5, 193")).toHaveLength(1);
+  expect(lost(seen("summary Sources 1, 2, 5, 192"), "summary Sources 1, 2, 5, 133, 192, 193")).toEqual([]);
   expect(lost(count, "summary From the Khurja Pottery monograph, counted apart1")).toEqual([count.name]);
   expect(lost(count, "summary From the Khurja Pottery monograph, counted alone6")).toEqual([count.name]);
   expect(lost(seen("p The kiln takes six hours, or apart2"), "p The kiln takes six hours, or apart6")).toHaveLength(1);
