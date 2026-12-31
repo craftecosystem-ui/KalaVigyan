@@ -21,7 +21,7 @@ BP.figure('fig-tray-strike', function (fig, kit) {
     for (var at = list.length; at < PLACES; at += 1) {
       var copy = pattern.cloneNode(true);
       copy.setAttribute(key, at);
-      copy.setAttribute('transform', 'translate(' + (31 + at * 112) + ' 278) scale(.5)');
+      copy.setAttribute('transform', 'translate(' + (31 + at * 112) + ' 260) scale(.5)');
       row.appendChild(copy);
       list.push(copy);
     }

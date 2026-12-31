@@ -124,6 +124,13 @@
  },
  {
   "page": "sanganeri-hand-block-printing",
+  "figure": "fig-field-recipe",
+  "was": "so KalaVigyan names none of them and pictures none.",
+  "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
+  "reason": "the field picture that the earlier page showed is back"
+ },
+ {
+  "page": "sanganeri-hand-block-printing",
   "figure": "fig-motif-sizes",
   "was": "A gauge to print: one Sanganer cloth’s buta and sprig in the frames the sources give",
   "now": "A gauge you can print",
