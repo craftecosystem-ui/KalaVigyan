@@ -49,7 +49,7 @@
 @media (min-width: 1536px) { .kv-mast:has(+ #answer) .kv-mast-grid > .mast-wheel { grid-template-rows: minmax(calc(390px / var(--z)), 1fr) repeat(5, auto); } .kv-mast:has(+ #answer) .mw-cap > .mw-say { font-size: calc(var(--text-h3) * 1.2 / var(--z)); } .kv-mast:has(+ #answer) .mw-cap > .mw-note { min-height: 1.4em; } }
 @media print { .kv-mast:has(+ #answer) .mast-wheel { margin-inline: 0; } .kv-mast:has(+ #answer) .mw-act, .kv-mast:has(+ #answer) .mw-light { display: none; } .kv-mast:has(+ #answer) .mw-stage { max-height: 90mm; } }
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: 4 / 5; }
-.kv-mast:has(+ #answer) .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.kv-mast:has(+ #answer) .plate .ph img { display: block; width: 100%; height: 100%; object-fit: contain; object-view-box: inset(14% 0 4% 0); object-position: 50% 50%; }
 @media (min-width: 1024px) { .kv-mast:has(+ #answer) .kv-mast-grid > .plate .ph { width: 100%; aspect-ratio: auto; height: min(70vw, 1000px); } .kv-mast:has(+ #answer) .kv-mast-grid > .plate .ph img { display: block; width: 100%; height: min(70vw, 1000px); max-height: none; aspect-ratio: auto; object-fit: contain; object-view-box: inset(14% 0 4% 0); object-position: 50% 50%; } }
 @media (min-width: 1024px) {
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: auto; }
