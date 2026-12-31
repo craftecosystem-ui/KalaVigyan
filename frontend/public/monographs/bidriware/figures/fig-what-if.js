@@ -13,6 +13,8 @@ BP.figure('fig-what-if', function (fig, kit) {
   var tally = panel.querySelector('[data-tally]');
   var now = tiles[0];
   var covered = false;
+  var chosen = false;
+  var first = ask.textContent;
   var same = fig.querySelector('[data-same]');
   var row = fig.querySelector('.wi-r');
   var right = 0;
@@ -40,6 +42,7 @@ BP.figure('fig-what-if', function (fig, kit) {
   function hang(tile) {
     stop();
     now = tile;
+    chosen = true;
     tiles.forEach(function (one) { one.querySelector('.wi-t').setAttribute('aria-pressed', String(one === tile)); });
     slot.innerHTML = tile.querySelector('svg').innerHTML;
     name.textContent = tile.querySelector('b').textContent;
@@ -79,7 +82,7 @@ BP.figure('fig-what-if', function (fig, kit) {
     });
   });
   again.addEventListener('click', function () { dip(now); });
-  function hide(first) {
+  function hide(start) {
     covered = !covered;
     right = 0;
     tried = 0;
@@ -87,7 +90,8 @@ BP.figure('fig-what-if', function (fig, kit) {
     cover.textContent = covered ? 'Show all the answers' : 'Cover the answers and guess';
     tiles.forEach(function (one) { one.classList.toggle('cov', covered); });
     score();
-    if (first) return;
+    if (start) return;
+    if (!chosen && !covered) { ask.textContent = first; kit.say('All the answers are open.'); return; }
     if (covered) hang(tiles[1]);
     else hang(now);
   }
