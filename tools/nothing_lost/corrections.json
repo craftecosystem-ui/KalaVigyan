@@ -147,7 +147,7 @@
   {
     "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-making-stages",
-    "reason": "The hands cut out of photographs give way to modelled hands in the light of the bench, also where the parts are joined and the coat is laid on; the credit of the photographs stays."
+    "reason": "Modelled hands in the light of the bench do the work on it, also where the parts are joined and the coat is laid on; the six hands cut out of the photographs stand in a row under it, each with its step and their credit."
   },
   {
     "page": "blue-pottery-of-jaipur",
@@ -167,14 +167,14 @@
     "page": "blue-pottery-of-jaipur",
     "figure": "fig-making-stages",
     "was": "The hands are adapted from photographs of the work by",
-    "now": "The hands are modelled and drawn for this bench; those that stood here before were adapted from photographs of the work by",
-    "reason": "The hands on the bench are modelled now; the photographers keep their credit for the ones before."
+    "now": "The hands on the bench are modelled; the six in the row are adapted from photographs of the work by",
+    "reason": "The bench has modelled hands now; the six adapted from photographs stand in a row under it, with their credit."
   },
   {
     "page": "blue-pottery-of-jaipur",
     "figure": "fig-making-stages",
     "was": ": cut out, smoothed and set on the drawn bench.",
-    "now": ", cut out and smoothed.",
-    "reason": "Those hands no longer stand on the bench."
+    "now": ": cut out and smoothed.",
+    "reason": "The six hands stand in a row under the bench, no longer on it."
   }
 ]
