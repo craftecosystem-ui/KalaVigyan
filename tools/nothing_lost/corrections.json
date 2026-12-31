@@ -3054,5 +3054,124 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-ppl-body",
     "reason": "The leader of \"loose cloth\" ended as a stub beside its dot; it now runs from the word to the dot. Nothing else in the drawing changed"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-treat",
+    "was": "The Tripura Bamboo Craft GI application’s reply says the craft’s durability is enhanced by traditional steeping in water or smoking, or by modern boric acid and borax or CCB treatments, and that well-made pieces last",
+    "now": "Well-made pieces last years, says the reply of the Tripura Bamboo Craft GI application: steeping in water or smoking, the traditional ways, make the craft more durable, as do the modern treatments with boric acid and borax or",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-treat",
+    "was": "years.",
+    "now": "CCB.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-mend",
+    "was": "sold.",
+    "now": "(Handicrafts).",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-rubmap",
+    "was": "enthusiasm.",
+    "now": "Tripura.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-counts",
+    "was": "products.",
+    "now": "application.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": ", its cut end and rings where the neck parted.",
+    "now": ", its cut end and rings where the neck parted. The forms of spade, hoe and axe are ours; no source draws them. Where the reader may dig, and what a hasty cut spoils, is this page’s telling.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The culm cut off at the ground and gone; below, the rhizome and its roots, joined at the neck to a neighbour that still stands.",
+    "now": "A cut through the ground under a bamboo clump: the culm, cut off just above the ground, lies felled beside its stump; below, the ringed rhizome and its hanging roots, joined at the neck to a neighbour that still stands.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The soil dug away round the rhizome, the earth heaped at the pit’s edge.",
+    "now": "The soil dug away round the rhizome, the earth heaped at both edges of the pit, a spade and a hoe standing in the heaps; the neck still joins the rhizome to its neighbour.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The rhizome’s neck cut through, parting it from its neighbour.",
+    "now": "An axe has cut through the rhizome’s neck, parting it from its neighbour; pale chips lie on the floor of the pit.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The root lifted half out of the pit, its roots trailing, the cut neck left on the neighbour.",
+    "now": "The root lifted half out of the pit, its roots trailing and earth falling from them, the pale cut stub of the neck left on the neighbour.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Selection: the root in the ground below its standing culm, as the dug root was photographed, roots hanging in the soil.",
+    "now": "Selection: the root in the ground beside its standing neighbours, its culm felled, lying as the dug root was photographed, roots hanging in the soil.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Cleaning and rough shaping: the root turned so its roots stand up as hair; the side swelling and the rhizome’s far end, dashed, are cut away, leaving the block for the head.",
+    "now": "Cleaning and rough shaping: the root turned so its roots stand up as hair; the swelling at its sides, dashed, is cut away, leaving the block for the head.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Marking: pencil lines for the forehead, eyes, mouth and neck on the cut block.",
+    "now": "Marking: pencil lines for the face and neck on the cut block.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Detail carving: the grooves of brow, nose, mouth, ear and moustache cut; the eyes not yet.",
+    "now": "Detail carving: the grooves of brow, nose, mouth, ear and moustache cut, with wrinkles; the eyes not yet.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Surface refinement: the eyes cut, the chisel marks and side-root stubs gone.",
+    "now": "Surface refinement: the eyes cut, the chisel marks gone.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Surface treatment: a milky coat of glue and water over the piece, drying in the sun.",
+    "now": "Surface treatment: a coat of glue and water over the piece, drying in the sun.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck.",
+    "now": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck, its roots standing up as hair.",
+    "reason": "The step is painted now, so its description says what is drawn."
   }
 ]
