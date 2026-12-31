@@ -892,6 +892,10 @@ main#kv-main:has(.fig-stage.bleed) {
   fill: var(--map-water-label);
 }
 
+.kv-made .mk-data:has(> .mk-gm-cr) {
+  padding-bottom: var(--space-5);
+}
+
 .mk-gm-cr {
   display: block;
   overflow-wrap: anywhere;

@@ -228,5 +228,12 @@
     ]
    }
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "08-why-agra",
+  "title": "Agra’s district: a large river close by, and no mineral deposit on record within 50 km",
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" aria-labelledby=\"fig-ground-t\">"
  }
 ]

@@ -1152,7 +1152,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "opening",
     "was": "Lift our dark tint from the picture",
-    "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
+    "now": "Lift our dark tint: he turns pale where he was tooled",
     "reason": "The old label did not say what one would see"
   },
   {
@@ -1234,6 +1234,13 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-shanakal",
     "reason": "The skin of the stone stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "opening",
+    "was": "Lift our dark tint from the picture",
+    "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
+    "reason": "The old label did not say what one would see"
   },
   {
     "page": "nizamabad-black-pottery",
