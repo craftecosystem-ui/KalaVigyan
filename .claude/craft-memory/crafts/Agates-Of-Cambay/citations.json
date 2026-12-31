@@ -586,6 +586,16 @@
           "sourceId": "21be9041-eb52-5612-b573-be81a0870260",
           "quote": "841 controls were selected from the villages Rohini and Pandad, 20 km from Khambhat.",
           "locator": "paragraph 27"
+        },
+        {
+          "sourceId": "21be9041-eb52-5612-b573-be81a0870260",
+          "quote": "| Others | 20 | 8 | 4 | | Controls | 4 | 0 | 0 |",
+          "locator": "Table 2, paragraph 33"
+        },
+        {
+          "sourceId": "21be9041-eb52-5612-b573-be81a0870260",
+          "quote": "| Grinders | 37 | 32 | 20 | | Others | 20 | 8 | 4 |",
+          "locator": "Table 2, paragraph 32"
         }
       ]
     },

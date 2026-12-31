@@ -322,8 +322,7 @@
   "grade": "B",
   "group": "Museums and references",
   "reason": "CAMEO materials database, Museum of Fine Arts, Boston (archived copy)",
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://en.wikipedia.org/wiki/Chromium(III)_oxide": {
   "kind": "encyclopedia article",
@@ -332,8 +331,7 @@
   "reason": "Wikipedia article, continuously revised",
   "byline": "Wikipedia contributors",
   "year": null,
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://web.archive.org/web/20260120064603/https://cameo.mfa.org/wiki/Iron_oxide_red": {
   "kind": "reference work",
@@ -348,8 +346,7 @@
   "grade": "B",
   "group": "Museums and references",
   "reason": "CAMEO materials database, Museum of Fine Arts, Boston (archived copy)",
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://web.archive.org/web/20260309153413/https://cameo.mfa.org/wiki/Vermilion": {
   "kind": "reference work",
@@ -707,8 +704,7 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "year": null,
-  "apart": false,
-  "hide": true
+  "apart": false
  },
  "https://dagworld.com/rajasthan-via-japan-on-kripal-singh-shekhawat.html": {
   "kind": "gallery publication",
