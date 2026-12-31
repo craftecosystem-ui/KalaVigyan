@@ -19,6 +19,7 @@
 .kv-mast:has(+ #answer) .mast-promise { flex: 1 1 100%; margin: 0 0 var(--space-3); max-width: 46ch; font: 600 var(--text-body)/1.5 var(--font-reading); }
 .kv-mast:has(+ #answer) .mast-more { flex: 1 1 100%; margin: var(--space-3) 0 0; max-width: 60ch; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); }
 @media (max-width: 1023px) { .kv-mast:has(+ #answer) .kv-mast-grid > .mast-label { order: 0; } .kv-mast:has(+ #answer) .kv-mast-grid > .mast-wheel { order: 1; } .kv-mast:has(+ #answer) .kv-mast-grid > .plate { order: 3; } .kv-mast:has(+ #answer) .kv-mast-grid > .kv-mast-lede { order: 2; } .kv-mast:has(+ #answer) { padding-top: 12px; } .kv-mast:has(+ #answer) .kv-mast-grid { gap: 14px; } }
+@media (max-width: 767px) { .kv-mast:has(+ #answer) .mw-cap { display: flex; flex-direction: column; align-items: flex-start; } .kv-mast:has(+ #answer) .mw-act { display: contents; } .kv-mast:has(+ #answer) .mw-act .kv-btn { margin-top: 10px; } .kv-mast:has(+ #answer) .mw-act [data-mw] { order: -2; margin: 0 0 4px; } .kv-mast:has(+ #answer) .mw-note { order: -1; margin: 0 0 12px; } }
 @media (min-width: 768px) {
 .kv-mast:has(+ #answer) .mw-stage { box-sizing: border-box; width: 100%; height: calc(min(66vh, 72vw) / var(--z)); }
 .kv-mast:has(+ #answer) .mw-art { position: absolute; inset: 0; width: 100%; min-width: 0; margin: 0; aspect-ratio: auto; }

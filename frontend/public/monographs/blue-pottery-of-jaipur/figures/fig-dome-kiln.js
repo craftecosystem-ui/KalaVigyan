@@ -13,22 +13,28 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
   var lidButton = fig.querySelector('[data-lid-toggle]');
   var fireButton = fig.querySelector('[data-fire]');
   var KINDS = {
-    vase: { name: 'vase', w: 26, h: 40 },
-    bowl: { name: 'bowl', w: 30, h: 16 },
-    plate: { name: 'plate', w: 36, h: 6 },
-    cup: { name: 'cup', w: 18, h: 20 },
-    tile: { name: 'tile', w: 14, h: 4 }
+    vase: { name: 'vase', w: 18.2, h: 28 },
+    bowl: { name: 'bowl', w: 21, h: 11.2 },
+    plate: { name: 'plate', w: 25.2, h: 4.2 },
+    cup: { name: 'cup', w: 12.6, h: 14 },
+    tile: { name: 'tile', w: 9.8, h: 2.8 }
   };
   var PLACES = [
-    { id: 'fl', name: 'the floor, left of the centre', x0: 70, x1: 144, y: 250, h: 46, box: [66, 204, 142, 256] },
-    { id: 'fr', name: 'the floor, right of the centre', x0: 184, x1: 258, y: 250, h: 46, box: [186, 204, 262, 256] },
-    { id: 'l1', name: 'the lower slab, left', x0: 86, x1: 140, y: 200, h: 44, box: [70, 154, 142, 204] },
-    { id: 'r1', name: 'the lower slab, right', x0: 188, x1: 242, y: 200, h: 44, box: [186, 154, 258, 204] },
-    { id: 'l2', name: 'the upper slab, left', x0: 108, x1: 140, y: 152, h: 40, box: [92, 104, 142, 154] },
-    { id: 'r2', name: 'the upper slab, right', x0: 188, x1: 220, y: 152, h: 40, box: [186, 104, 236, 154] },
-    { id: 'core', name: 'the open centre', x0: 146, x1: 182, y: 250, h: 150, box: [142, 100, 186, 256], core: true }
+    { id: 'fl', name: 'the floor, left of the centre', x0: 90, x1: 144, y: 250, h: 34, box: [90, 214, 148, 253] },
+    { id: 'fr', name: 'the floor, right of the centre', x0: 184, x1: 238, y: 250, h: 34, box: [180, 214, 238, 253] },
+    { id: 'l1', name: 'the lower slab, left', x0: 106, x1: 144, y: 210, h: 34, box: [105, 174, 148, 213] },
+    { id: 'r1', name: 'the lower slab, right', x0: 184, x1: 224, y: 210, h: 34, box: [180, 174, 224, 213] },
+    { id: 'l3', name: 'the upper slab, left', x0: 112, x1: 144, y: 132, h: 30, box: [108, 96, 148, 135] },
+    { id: 'r3', name: 'the upper slab, right', x0: 184, x1: 216, y: 132, h: 30, box: [180, 96, 220, 135] },
+    { id: 'core', name: 'the open centre', x0: 150, x1: 178, y: 250, h: 150, box: [149, 96, 179, 256], core: true },
+    { id: 'l2', name: 'the middle slab, left', x0: 90, x1: 144, y: 170, h: 32, box: [86, 134, 148, 173], added: true },
+    { id: 'r2', name: 'the middle slab, right', x0: 184, x1: 238, y: 170, h: 32, box: [180, 134, 242, 173], added: true },
+    { id: 'flw', name: 'the floor, by the left wall', x0: 72, x1: 90, y: 250, h: 34, box: [64, 214, 90, 253], added: true },
+    { id: 'frw', name: 'the floor, by the right wall', x0: 238, x1: 256, y: 250, h: 34, box: [238, 214, 264, 253], added: true },
+    { id: 'l1w', name: 'the lower slab, by the left wall', x0: 76, x1: 106, y: 210, h: 34, box: [72, 174, 105, 213], added: true },
+    { id: 'r1w', name: 'the lower slab, by the right wall', x0: 224, x1: 252, y: 210, h: 34, box: [224, 174, 256, 213], added: true }
   ];
-  var REST = { fl: ['vase', 'bowl'], fr: ['plate', 'cup'], l1: ['cup', 'cup'], r1: ['bowl', 'tile'], l2: ['vase'], r2: ['cup'], core: [] };
+  var REST = { fl: ['vase', 'bowl'], fr: ['plate', 'cup'], l1: ['cup', 'cup'], r1: ['bowl', 'tile'], l3: ['vase'], r3: ['cup'], core: [], l2: ['cup', 'cup', 'tile'], r2: ['plate', 'cup'], flw: ['cup'], frw: ['cup'], l1w: ['tile', 'cup'], r1w: ['bowl'] };
   var load = {};
   var lid = 'shut';
   var chosen = null;
@@ -57,7 +63,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     if (place.core) return { xs: [164], touch: touch };
     var edge = (room - sum) / (n + 1);
     var x = place.x0;
-    if (edge >= 3) {
+    if (edge >= 2) {
       x += edge;
       widths.forEach(function (w) { xs.push(x + w / 2); x += w + edge; });
       return { xs: xs, touch: touch };
@@ -65,7 +71,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     if (n === 1) return { xs: [(place.x0 + place.x1) / 2], touch: touch };
     var gap = (room - sum) / (n - 1);
     widths.forEach(function (w) { xs.push(x + w / 2); x += w + gap; });
-    if (gap < 3) for (var i = 0; i < n - 1; i += 1) touch.push(i);
+    if (gap < 2) for (var i = 0; i < n - 1; i += 1) touch.push(i);
     return { xs: xs, touch: touch };
   }
 
@@ -93,7 +99,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
       list.forEach(function (kind, i) {
         var group = make('g', { transform: 'translate(' + round(laid.xs[i]) + ' ' + place.y + ')' });
         ['dull', 'fired'].forEach(function (state) {
-          group.appendChild(make('image', { 'class': 'pc-' + state, href: FROM + kind + '-' + state + '.webp', x: -23, y: -45.2, width: 46, height: 50 }));
+          group.appendChild(make('image', { 'class': 'pc-' + state, href: FROM + kind + '-' + state + '.webp', x: -16.1, y: -31.64, width: 32.2, height: 35 }));
         });
         piecesLayer.appendChild(group);
       });
@@ -101,7 +107,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
         var a = KINDS[list[i]];
         var b = KINDS[list[i + 1]];
         var low = Math.min(a.h, b.h);
-        ringsLayer.appendChild(make('circle', { 'class': 'ring', cx: round(laid.xs[i] + a.w / 2), cy: round(place.y - low / 2), r: Math.max(7, Math.min(12, low / 2 + 4)) }));
+        ringsLayer.appendChild(make('circle', { 'class': 'ring', cx: round(laid.xs[i] + a.w / 2), cy: round(place.y - low / 2), r: Math.max(6, Math.min(10, low / 2 + 3)) }));
         touching.push({ place: place, a: a.name, b: b.name });
       });
       var label = placeButtons[index] && placeButtons[index].querySelector('.vh');
@@ -180,6 +186,7 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
     var button = document.createElement('button');
     button.type = 'button';
     button.className = 'dk-place';
+    if (place.added) button.setAttribute('data-drawing', '');
     var label = document.createElement('span');
     label.className = 'vh';
     button.appendChild(label);
@@ -189,9 +196,9 @@ BP.figure('fig-dome-kiln', function (fig, kit) {
   stage.appendChild(places);
 
   function lay() {
-    var view = broad.matches ? [-20, 8, 620, 342] : [-16, 8, 360, 492];
+    var view = broad.matches ? [-16, 12, 492, 314] : [-16, 8, 360, 492];
     svg.setAttribute('viewBox', view.join(' '));
-    svg.querySelector('.stills').setAttribute('transform', broad.matches ? 'translate(352 -190) scale(1.12)' : 'translate(0 42)');
+    svg.querySelector('.stills').setAttribute('transform', broad.matches ? 'translate(290 -190)' : 'translate(0 42)');
     PLACES.forEach(function (place, index) {
       var box = place.box;
       var style = placeButtons[index].style;
