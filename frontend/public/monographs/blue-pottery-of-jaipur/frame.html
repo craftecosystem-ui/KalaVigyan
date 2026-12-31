@@ -1363,6 +1363,8 @@
 </style>
 <style id="kv-page-tokens">
 :root {
+  --dye-cobalt: #17228C;
+  --dye-copper-turquoise: #17A4B7;
   --dye-chrome-green: #4E7A3A;
   --dye-cadmium-yellow: #EFC12A;
   --dye-iron-red-brown: #8B3E22;
@@ -1603,6 +1605,19 @@ details.differs .differs-body { margin-top: 6px; padding-block: 4px 2px; padding
   .kv-mast-grid > .plate { grid-column: 2; grid-row: 1 / span 2; }
 }
 
+#fig-wall { display: flex; flex-direction: column; min-width: 0; }
+#fig-wall > * { width: 100%; }
+#fig-wall > .fig-stage { order: -1; margin: 0 0 var(--space-4); }
+@media (min-width: 1024px) {
+  .kv-mast { padding-top: 24px; }
+  .kv-mast-grid { grid-template-rows: auto auto auto; row-gap: 20px; }
+  .kv-mast-grid > .plate { grid-row: 1; }
+  .kv-mast-grid > .plate img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .kv-mast-grid > #fig-wall { grid-column: 1 / -1; grid-row: 2; }
+  .kv-mast-grid > .kv-mast-lede { grid-column: 1 / -1; grid-row: 3; margin-top: var(--space-5); }
+  .kv-mast-lede .t-lede { max-width: 66ch; }
+}
+
 .plate { min-width: 0; margin: 0; }
 .plate .ph { position: relative; overflow: hidden; border-radius: var(--radius-plate); background: var(--sunk); }
 .plate img { width: 100%; height: auto; }
@@ -1766,6 +1781,73 @@ body.kv-has-player #toasts { bottom: 112px; }
   .kv-rail, .kv-menubar, .kv-appbar .kv-tools, .kv-player, .pop, .kv-scrim, #toasts, .kv-mast-lede .kv-actions, .kv-cite .kv-actions, .fig-key { display: none !important; }
   body { background: var(--ground); background-image: none; }
 }
+#fig-wall .dnc-key { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: var(--space-2); }
+#fig-wall .dnc-key li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-3); align-items: center; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-wall .dnc-key b { font-weight: 600; color: var(--ink-1); }
+#fig-wall .dnc-key svg { width: 64px; height: 22px; }
+#fig-wall .dnc-key rect { stroke: var(--ink-2); stroke-width: 1; }
+#fig-wall .dnc-key path { fill: none; stroke: var(--ink-3); stroke-width: 1.25; }
+#fig-wall .k-co-raw { fill: var(--dye-cobalt-oxide-black); }
+#fig-wall .k-co { fill: var(--dye-cobalt); }
+#fig-wall .k-cu-raw { fill: var(--dye-copper-oxide-black); }
+#fig-wall .k-cu { fill: var(--dye-copper-turquoise); }
+#fig-wall .k-body { fill: var(--dye-quartz-white); }
+#fig-wall .dnc-controls[hidden] { display: none; }
+#fig-wall .wl { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(0, 1fr)); }
+#fig-wall .wl-t { position: relative; z-index: 1; min-width: 0; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; cursor: pointer; }
+#fig-wall .wl-t::before { content: ""; position: absolute; inset: 0; opacity: 0; background-repeat: no-repeat; }
+#fig-wall .wl-raw::before { opacity: 1; }
+#fig-wall .wl-raw::before, #fig-wall .wl-near .wl-t::before { background-image: url(/monographs/blue-pottery-of-jaipur/drawings/wall-painted-phone-960.webp); }
+#fig-wall .wl-t:disabled { cursor: default; }
+#fig-wall .wl-t:focus-visible { z-index: 2; outline: 3px solid var(--indigo); outline-offset: -3px; box-shadow: inset 0 0 0 5px var(--photo-ink-1); }
+#fig-wall .wl-t:nth-of-type(1) { grid-area: 1 / 1; }
+#fig-wall .wl-t:nth-of-type(1)::before { background-size: 300% 500%; background-position: 0% 0%; }
+#fig-wall .wl-t:nth-of-type(2) { grid-area: 1 / 2; }
+#fig-wall .wl-t:nth-of-type(2)::before { background-size: 300% 500%; background-position: 50% 0%; }
+#fig-wall .wl-t:nth-of-type(3) { grid-area: 1 / 3; }
+#fig-wall .wl-t:nth-of-type(3)::before { background-size: 300% 500%; background-position: 100% 0%; }
+#fig-wall .wl-t:nth-of-type(4) { grid-area: 2 / 1; }
+#fig-wall .wl-t:nth-of-type(4)::before { background-size: 300% 500%; background-position: 0% 25%; }
+#fig-wall .wl-t:nth-of-type(5) { grid-area: 2 / 2; }
+#fig-wall .wl-t:nth-of-type(5)::before { background-size: 300% 500%; background-position: 50% 25%; }
+#fig-wall .wl-t:nth-of-type(6) { grid-area: 2 / 3; }
+#fig-wall .wl-t:nth-of-type(6)::before { background-size: 300% 500%; background-position: 100% 25%; }
+#fig-wall .wl-t:nth-of-type(7) { grid-area: 3 / 1; }
+#fig-wall .wl-t:nth-of-type(7)::before { background-size: 300% 500%; background-position: 0% 50%; }
+#fig-wall .wl-t:nth-of-type(8) { grid-area: 3 / 2; }
+#fig-wall .wl-t:nth-of-type(8)::before { background-size: 300% 500%; background-position: 50% 50%; }
+#fig-wall .wl-t:nth-of-type(9) { grid-area: 3 / 3; }
+#fig-wall .wl-t:nth-of-type(9)::before { background-size: 300% 500%; background-position: 100% 50%; }
+#fig-wall .wl-t:nth-of-type(10) { grid-area: 4 / 1; }
+#fig-wall .wl-t:nth-of-type(10)::before { background-size: 300% 500%; background-position: 0% 75%; }
+#fig-wall .wl-t:nth-of-type(11) { grid-area: 4 / 2; }
+#fig-wall .wl-t:nth-of-type(11)::before { background-size: 300% 500%; background-position: 50% 75%; }
+#fig-wall .wl-t:nth-of-type(12) { grid-area: 4 / 3; }
+#fig-wall .wl-t:nth-of-type(12)::before { background-size: 300% 500%; background-position: 100% 75%; }
+#fig-wall .wl-t:nth-of-type(13) { grid-area: 5 / 1; }
+#fig-wall .wl-t:nth-of-type(13)::before { background-size: 300% 500%; background-position: 0% 100%; }
+#fig-wall .wl-t:nth-of-type(14) { grid-area: 5 / 2; }
+#fig-wall .wl-t:nth-of-type(14)::before { background-size: 300% 500%; background-position: 50% 100%; }
+#fig-wall .wl-t:nth-of-type(15) { grid-area: 5 / 3; }
+#fig-wall .wl-t:nth-of-type(15)::before { background-size: 300% 500%; background-position: 100% 100%; }
+#fig-wall .wl-bar { display: grid; gap: var(--space-3) var(--space-6); margin: 0 0 var(--space-5); }
+#fig-wall .wl-say { max-width: 62ch; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-wall .wl-say b { font-weight: 600; }
+#fig-wall .k-co { fill: var(--dye-cobalt-glazed); }
+#fig-wall .k-cu { fill: var(--dye-copper-glazed); }
+#fig-wall .dnc-controls { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+#fig-wall .dnc-controls[hidden] { display: none; }
+#fig-wall .dnc-key { margin: 0 0 var(--space-6); }
+@media (min-width: 768px) { #fig-wall .wl { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: 3fr 3fr 1fr; } #fig-wall .wl-raw::before, #fig-wall .wl-near .wl-t::before { background-image: url(/monographs/blue-pottery-of-jaipur/drawings/wall-painted-1920.webp); } #fig-wall .wl-t:nth-of-type(1) { grid-area: 1 / 1; } #fig-wall .wl-t:nth-of-type(1)::before { background-size: 500% 233.34%; background-position: 0% 0%; } #fig-wall .wl-t:nth-of-type(2) { grid-area: 1 / 2; } #fig-wall .wl-t:nth-of-type(2)::before { background-size: 500% 233.34%; background-position: 25% 0%; } #fig-wall .wl-t:nth-of-type(3) { grid-area: 1 / 3; } #fig-wall .wl-t:nth-of-type(3)::before { background-size: 500% 233.34%; background-position: 50% 0%; } #fig-wall .wl-t:nth-of-type(4) { grid-area: 1 / 4; } #fig-wall .wl-t:nth-of-type(4)::before { background-size: 500% 233.34%; background-position: 75% 0%; } #fig-wall .wl-t:nth-of-type(5) { grid-area: 1 / 5; } #fig-wall .wl-t:nth-of-type(5)::before { background-size: 500% 233.34%; background-position: 100% 0%; } #fig-wall .wl-t:nth-of-type(6) { grid-area: 2 / 1; } #fig-wall .wl-t:nth-of-type(6)::before { background-size: 500% 233.34%; background-position: 0% 75%; } #fig-wall .wl-t:nth-of-type(7) { grid-area: 2 / 2; } #fig-wall .wl-t:nth-of-type(7)::before { background-size: 500% 233.34%; background-position: 25% 75%; } #fig-wall .wl-t:nth-of-type(8) { grid-area: 2 / 3; } #fig-wall .wl-t:nth-of-type(8)::before { background-size: 500% 233.34%; background-position: 50% 75%; } #fig-wall .wl-t:nth-of-type(9) { grid-area: 2 / 4; } #fig-wall .wl-t:nth-of-type(9)::before { background-size: 500% 233.34%; background-position: 75% 75%; } #fig-wall .wl-t:nth-of-type(10) { grid-area: 2 / 5; } #fig-wall .wl-t:nth-of-type(10)::before { background-size: 500% 233.34%; background-position: 100% 75%; } #fig-wall .wl-t:nth-of-type(11) { grid-area: 3 / 1; } #fig-wall .wl-t:nth-of-type(11)::before { background-size: 500% 700%; background-position: 0% 100%; } #fig-wall .wl-t:nth-of-type(12) { grid-area: 3 / 2; } #fig-wall .wl-t:nth-of-type(12)::before { background-size: 500% 700%; background-position: 25% 100%; } #fig-wall .wl-t:nth-of-type(13) { grid-area: 3 / 3; } #fig-wall .wl-t:nth-of-type(13)::before { background-size: 500% 700%; background-position: 50% 100%; } #fig-wall .wl-t:nth-of-type(14) { grid-area: 3 / 4; } #fig-wall .wl-t:nth-of-type(14)::before { background-size: 500% 700%; background-position: 75% 100%; } #fig-wall .wl-t:nth-of-type(15) { grid-area: 3 / 5; } #fig-wall .wl-t:nth-of-type(15)::before { background-size: 500% 700%; background-position: 100% 100%; } }
+@media (min-width: 1536px) { #fig-wall .wl-raw::before, #fig-wall .wl-near .wl-t::before { background-image: url(/monographs/blue-pottery-of-jaipur/drawings/wall-painted-2560.webp); } }
+@media (min-width: 1024px) { #fig-wall .wl-bar { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } #fig-wall .dnc-key { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); } }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-wall .wl-t::before { transition: opacity 900ms var(--ease-inout); } }
+@media print { #fig-wall .dnc-controls { display: none; } }
+@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-wall:not([data-lit]) .wl-t::before { opacity: 1; transition: none; } }
+#fig-wall .fig-status { min-height: 1.4em; margin: 0 0 var(--space-3); }
+#fig-wall .fig-body { background: none; }
+#fig-wall .k-coat-raw { fill: var(--dye-coat-dull); }
+#fig-wall .k-coat { fill: var(--dye-coat-glazed); }
 </style>
 <style id="kv-chapter-styles"></style>
 </head>
@@ -1785,6 +1867,26 @@ body.kv-has-player #toasts { bottom: 112px; }
 <p class="lc-prov" id="kv-provenance"></p>
 </div>
 <kv-slot part="masthead-picture"></kv-slot>
+<figure class="kv-fig full" id="fig-wall" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-wall.js" data-facts="f4cf5943 399af8a9 8a3b9ebd ab3382a7 38f34785 a994d92a 3fe08915 60036253" aria-labelledby="fig-wall-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-wall-t">The name of the craft, painted in two dark oxides and turned blue by the fire</h3>
+<p class="chart-dek">Fifteen tiles. The blue and the turquoise on them were put on as black and brownish-black pastes, dipped in glaze, then fired.</p>
+</figcaption>
+<div class="fig-stage"><div class="fig-art" style="--art-w: 1440; --art-h: 672; --art-phone-w: 390; --art-phone-h: 650"><picture><source media="(max-width: 767px)" srcset="/monographs/blue-pottery-of-jaipur/drawings/wall-fired-phone-960.webp" width="960" height="1600"><img src="/monographs/blue-pottery-of-jaipur/drawings/wall-fired-1920.webp" srcset="/monographs/blue-pottery-of-jaipur/drawings/wall-fired-1920.webp 1920w, /monographs/blue-pottery-of-jaipur/drawings/wall-fired-2560.webp 2560w" sizes="100vw" width="1920" height="896" alt="A wall of glazed tiles with the words Blue Pottery of Jaipur painted across it: Blue in deep cobalt on white, the rest white on a band of turquoise." loading="lazy" decoding="async"></picture><div class="wl" role="toolbar" aria-label="The wall, fifteen tiles. Press a tile to see it before or after the fire"><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 1" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 2" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 3" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 4" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 5" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 6" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 7" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 8" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 9" disabled></button><button type="button" class="wl-t wl-raw" data-tile aria-pressed="true" aria-label="Tile 10" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 11" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 12" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 13" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 14" disabled></button><button type="button" class="wl-t" data-tile aria-pressed="false" aria-label="Tile 15" disabled></button></div></div></div>
+<div class="fig-body"><p class="fig-status" data-fig-status role="status" aria-live="polite"></p>
+<div class="wl-bar"><p class="wl-say"><b data-count>One tile has not been through the kiln.</b> In one artisan family’s kiln: 750 to 850 °C, about five hours. Press any tile to see it before the fire, and after.</p><div class="dnc-controls" hidden><button class="kv-btn sm" type="button" data-before aria-pressed="false">Before the fire</button><button class="kv-btn sm" type="button" data-play>Fire the wall</button></div></div>
+<ul class="dnc-key">
+<li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-co-raw" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-co" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>Cobalt oxide</b>: black as painted, deep blue fired</span></li>
+<li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-cu-raw" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-cu" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>Copper oxide</b>: brownish-black as painted, turquoise fired</span></li>
+<li><svg viewBox="0 0 64 22" aria-hidden="true" focusable="false"><rect class="k-coat-raw" x="0.5" y="0.5" width="24" height="21"/><path d="M28 11 H36 M33 8 L36 11 L33 14"/><rect class="k-coat" x="39.5" y="0.5" width="24" height="21"/></svg><span><b>The white coat</b>, where no oxide is painted: dull white, then white under the glaze</span></li>
+</ul>
+</div>
+<div class="fig-foot">
+<p class="fig-cap">Drawn, not photographed. The wall is ours: its colours as painted are the powders as ATSDR’s toxicological profiles give them, cobalt tetraoxide a black solid and copper(II) oxide a black to brownish-black powder, and its fired colours are those the statement of case and Ceramics Monthly give. What the body is made of is in <a class="kv-figref inline" href="#fig-dough-not-clay" data-fig-ref></a>.</p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
 <div class="kv-mast-lede">
 <kv-slot part="masthead-lede"></kv-slot>
 <div class="kv-actions"><button class="kv-btn" type="button" data-listen-open aria-controls="kv-player"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 6 H5 L8.5 3 V13 L5 10 H2.5 Z" fill="currentColor"/><path d="M10.5 5.5 Q12.3 8 10.5 10.5 M12.3 3.8 Q15.4 8 12.3 12.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>Listen · <span data-listen-min>1</span> min</span></button></div>
