@@ -7,6 +7,7 @@ BP.figure('fig-cut-petal', function (fig) {
   var wheel = q('[data-pt-wheel]'), dust = q('[data-pt-dust]');
   var turn = q('[data-pt-turn]'), said = q('[data-pt-said]'), count = q('[data-pt-count]');
   var bedClip = q('[data-pt-bed-clip]'), bedEdge = q('[data-pt-bed-edge]'), laid = q('[data-pt-laid]');
+  var under = q('[data-pt-bed-under]'), out = q('[data-pt-bed-out]'), rodway = q('[data-pt-rod]'), bedcap = q('[data-pt-bedcap]');
   var line = JSON.parse(box.getAttribute('data-line'));
   var blank = JSON.parse(box.getAttribute('data-blank'));
   var RIM = 262, Y = 200;
@@ -45,13 +46,19 @@ BP.figure('fig-cut-petal', function (fig) {
     turn.value = String(Math.round(angle));
     turn.setAttribute('aria-valuetext', 'turned by ' + Math.round(angle) + ' degrees');
     count.textContent = String(strokes);
-    laid.setAttribute('data-laid', 'no');
+    bed('no');
+    box.setAttribute('data-lost', outside(shape, line) > 4 ? 'yes' : 'no');
+  }
+  function bed(state) {
+    [bedClip, bedEdge, under, out].forEach(function (el) { el.setAttribute('d', path(shape)); });
+    laid.setAttribute('data-laid', state);
+    bedcap.textContent = state === 'no' ? 'The brass template lies on your stone, a lamp behind. Dashed: stone still to grind. Bright: ground away too far.' : state === 'proud' ? 'The template is off. Your stone rides on the marble.' : 'The template is off and the stone lies in its bed. Where light comes through, stone is missing.';
   }
   function tell(text) { said.textContent = text; }
   function room() { var d = dir(); return reach(line, d) - reach(shape, d); }
   function hint() {
     var r = room();
-    tell(r > 14 ? 'Much stone still stands outside the line here. Draw the rod.' : r > 2.5 ? 'Close to the line. One or two more strokes here.' : r > -1 ? 'The line is reached here. Turn the stone to a side that still stands out.' : 'Here the wheel has gone past the line. That place will show as a gap.');
+    tell(r > 14 ? 'Much stone still stands outside the line here. Draw the rod.' : r > 2.5 ? 'Close to the line. One or two more strokes here.' : r > -1 ? 'The line is reached here. Turn the stone to a side that still stands out.' : r > -4 ? 'A hair past the line. Turn the stone; not one stroke more here.' : 'Here the wheel has gone past the line, and light comes through beside the stone. No grinding puts stone back: this piece is lost. Take a new stone.');
   }
   function stroke() {
     var d = dir(), r = room(), bite = r > 14 ? 8 : r > 2.5 ? Math.max(2, r * 0.6) : 2.4;
@@ -60,6 +67,7 @@ BP.figure('fig-cut-petal', function (fig) {
     spin += strokes % 2 ? 80 : -80;
     if (!still()) {
       wheel.style.transform = 'rotate(' + spin + 'deg)';
+      rodway.style.transform = strokes % 2 ? 'translate(-9px, 70px)' : 'none';
       dust.classList.remove('on');
       void dust.getBoundingClientRect();
       dust.classList.add('on');
@@ -69,10 +77,8 @@ BP.figure('fig-cut-petal', function (fig) {
   }
   function lay() {
     var over = outside(line, shape), gap = outside(shape, line);
-    bedClip.setAttribute('d', path(shape));
-    bedEdge.setAttribute('d', path(shape));
-    laid.setAttribute('data-laid', over > 4 ? 'proud' : 'in');
-    tell(over > 4 ? 'It does not go in: stone still stands outside the line, and rides on the marble. Take it back to the wheel.' : gap > 4 ? 'It goes in, but the wheel took too much: the dark places are gaps, and no grinding puts stone back. Take a new blank.' : 'It fits: the edge follows the groove all the way round, and only a hairline shows. That was one piece. The flower on this page has ten.');
+    bed(over > 4 ? 'proud' : 'in');
+    tell(over > 4 && gap > 4 ? 'It does not go in, and beside it light comes through: this piece is lost on both counts. Take a new stone.' : over > 4 ? 'It does not go in: stone still stands outside the line, and rides on the marble. Take it back to the wheel.' : gap > 4 ? 'It goes in, but the wheel took too much: light comes through the gaps, and no grinding puts stone back. The piece is lost. Take a new stone.' : 'It fits: the edge follows the groove all the way round, and only a hairline shows. That was one piece. The flower on this page has ten.');
   }
   function finish() {
     for (var a = 0; a < 360; a += 5) {

@@ -194,6 +194,91 @@
     "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
   },
   {
+    "page": "agra-marble-inlay",
+    "figure": "why-agra",
+    "was": "two lanes beside the Taj Mahal",
+    "now": "two quarters known for inlay",
+    "reason": "Of the two quarters only Taj Ganj lies beside the Taj Mahal; Nai Ki Mandi is in the old city (67c4eb1c)."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "work",
+    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "now": "They also make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
+    "reason": "The same facts (37398927) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "Lapis lazuli owes its colour to sulphur, held in the stone as the S",
+    "now": "The blue of lapis lazuli is sulphur, held in the stone as the S",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "stones",
+    "was": "radical anion; blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "now": "radical anion. Blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
+    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-glow",
+    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
+    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
+    "reason": "The same facts (b796b06f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble",
+    "was": "Makrana’s and Sirohi’s are the only calcitic marbles in India; every other marble in the country is",
+    "now": "Only two marbles in India are calcitic, Makrana’s and Sirohi’s; every other marble in the country is",
+    "reason": "The same facts (2a54db1a) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "making",
+    "was": "Agra’s artisans use country-made machines for cutting, grinding, buffing and polishing stone, yet curvilinear designs still need skilful handling of chisel and",
+    "now": "Country-made machines cut, grind, buff and polish the stone, yet a curved line still needs a skilled hand on chisel and",
+    "reason": "The same facts (89af04fa) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "marble-air",
+    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
+    "now": "The Taj Mahal is yellowing. Gems & Gemology blames air pollution and the wear of eight million visitors a year; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
+    "reason": "The same facts (a929dc30) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "kin",
+    "was": "Crosthwaite judged that the best soapstone carving came from Agra, the soft and tenacious stone lending itself readily to the",
+    "now": "The best soapstone carving also came from Agra, Crosthwaite judged, the soft and tenacious stone lending itself readily to the",
+    "reason": "The same facts (b0334789) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "differ",
+    "was": "The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at",
+    "now": "Is marble hard? The Makrana GI calls its own harder than those of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only",
+    "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "moved": "#fig-glow",
+    "reason": "The chapter on the marble begins with the top that glows; its figure, whole, stands first."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "moved": "A geometric band of inlay around the foot of a wall",
+    "reason": "The list of pictures follows the order of the page."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "moved": "Carrara marble in thin section between crossed polarisers",
+    "reason": "The list of pictures follows the order of the page."
+  },
+  {
     "page": "bagru-hand-block-print",
     "figure": "fig-travel",
     "was": "Whole",
