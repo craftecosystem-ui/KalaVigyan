@@ -1,0 +1,295 @@
+(function () {
+  'use strict';
+  var KV = window.KV;
+  if (!KV || KV.turns || !document.querySelector('main figure.kv-fig[data-script]')) return;
+  var main = document.querySelector('main');
+  var phone = window.matchMedia('(max-width: 767px)');
+  var STEP_LEAST = 4, NARROW_PX = 190, PICTURE_PX = 48, STAGE_W = 180, STAGE_H = 110, STAGE_SHARE = 0.56, CONTROL_SHARE = 0.34, SETTLE_MS = 700, ANSWER_MS = 1200;
+  var CONTROLS = 'button:not(.kcite), select, input:not([type=hidden]), [role=button]:not(.kcite), [role=slider], [role=tab]';
+  var BAR = '.kv-turn, .kv-fold, .kvm-bar, .kvm-more, .fig-table, details, .plate .credit';
+
+  function arr(list) { return Array.prototype.slice.call(list || []); }
+  function all(selector, room) { return arr((room || document).querySelectorAll(selector)); }
+  function el(name, className, text) {
+    var made = document.createElement(name);
+    if (className) made.className = className;
+    if (text) made.textContent = text;
+    return made;
+  }
+  function button(text, name) {
+    var made = el('button', 'kv-btn sm', text);
+    made.type = 'button';
+    if (name) made.setAttribute('aria-label', name);
+    return made;
+  }
+  function added(made) { made.setAttribute('data-drawing', ''); return made; }
+  function seen(one) { var box = one.getBoundingClientRect(); return box.width > 0 && box.height > 0; }
+  function said(text) { return text.replace(/\s+/g, ' ').trim(); }
+
+  KV.turns = function (list, options) {
+    var items = arr(list.children), at = 0, whole = false, swipe = options.swipe, quiet = false;
+    var bar = added(el('div', 'kv-turn')), count = el('p', 'kv-turn-n');
+    var back = button('Back', options.one + ' before'), next = button('Next', options.one + ' after'), every = button('');
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', options.one + ' by ' + options.one.toLowerCase());
+    count.setAttribute('role', 'status');
+    every.setAttribute('data-kv-all', '');
+    [back, count, next, every].forEach(function (part) { bar.appendChild(part); });
+    list.insertAdjacentElement('afterend', bar);
+
+    function shown() {
+      list.classList.toggle('kv-swipe', swipe && !whole);
+      items.forEach(function (item, n) { item.classList.toggle('kv-off', !swipe && !whole && n !== at); });
+      count.textContent = options.one + ' ' + (at + 1) + ' of ' + items.length;
+      back.setAttribute('aria-disabled', String(at === 0));
+      next.setAttribute('aria-disabled', String(at === items.length - 1));
+      back.hidden = next.hidden = count.hidden = whole;
+      every.textContent = whole ? 'One at a time' : 'All ' + items.length + ' ' + options.many;
+      if (swipe) { if (whole) list.removeAttribute('tabindex'); else list.tabIndex = 0; }
+    }
+    function go(to, still) {
+      at = Math.max(0, Math.min(items.length - 1, to));
+      shown();
+      if (whole) return;
+      var held = items[at].querySelector(':scope > details');
+      if (options.opens && held) held.open = true;
+      if (swipe) {
+        quiet = true;
+        list.scrollTo({ left: items[at].offsetLeft - items[0].offsetLeft, behavior: still || KV.reduced() ? 'auto' : 'smooth' });
+        setTimeout(function () { quiet = false; }, SETTLE_MS);
+      }
+    }
+    back.addEventListener('click', function () { if (at > 0) go(at - 1); });
+    next.addEventListener('click', function () { if (at < items.length - 1) go(at + 1); });
+    every.addEventListener('click', function () {
+      whole = !whole;
+      go(at, true);
+      if (!whole) list.scrollIntoView({ block: 'nearest', behavior: 'auto' });
+    });
+    if (swipe) list.addEventListener('scroll', function () {
+      if (quiet || whole) return;
+      var middle = list.scrollLeft + list.clientWidth / 2;
+      var near = items.findIndex(function (item) { var left = item.offsetLeft - items[0].offsetLeft; return left <= middle && left + item.offsetWidth + 24 > middle; });
+      if (near >= 0 && near !== at) { at = near; shown(); }
+    }, { passive: true });
+    list.kvTurn = { show: function (item) { var n = items.indexOf(item); if (n >= 0 && !whole) go(n, true); }, end: function () { bar.remove(); list.classList.remove('kv-swipe'); items.forEach(function (item) { item.classList.remove('kv-off'); }); if (swipe) list.removeAttribute('tabindex'); list.kvTurn = null; } };
+    go(0, true);
+  };
+
+  KV.reveal = function (target) {
+    for (var up = target; up && up !== document.body; up = up.parentElement) {
+      if (up.localName === 'details' && up.matches('.kv-fold')) up.open = true;
+      if (up.parentElement && up.parentElement.kvTurn) up.parentElement.kvTurn.show(up);
+    }
+  };
+
+  function quizzes() {
+    all('#fig-quiz .qz-list, .mk-quiz ol').forEach(function (list) {
+      if (list.children.length > 1 && !list.closest('[data-kv-turns="no"]')) KV.turns(list, { one: 'Question', many: 'questions', opens: Boolean(list.closest('.mk-quiz')) });
+    });
+  }
+
+  function stepped(list) {
+    var asked = list.getAttribute('data-kv-swipe');
+    if (list.kvTurn || asked === 'no' || list.closest('[data-kv-swipe="no"]')) return false;
+    var items = arr(list.children).filter(function (one) { return !one.matches('style, script'); });
+    if (items.length < 2 || items.length !== list.children.length || !seen(list)) return false;
+    if (asked !== null) return true;
+    if (items.length < STEP_LEAST || list.matches('[class*="legend"], [class*="key"], [role]') || list.closest('.kv-fold, details, .kv-swipe, .kv-turn') || list.querySelector(CONTROLS)) return false;
+    var boxes = items.map(function (one) { return one.getBoundingClientRect(); });
+    if (boxes.some(function (box) { return !box.width || box.width > NARROW_PX || box.width < 90; })) return false;
+    if (Math.abs(boxes[0].top - boxes[1].top) > 4 || boxes[boxes.length - 1].top < boxes[0].bottom - 4) return false;
+    return items.every(function (one) { return said(one.textContent) && all('svg, img, canvas', one).some(function (drawn) { return drawn.getBoundingClientRect().width > PICTURE_PX; }); });
+  }
+
+  function swiped(fig) {
+    all('[data-kv-swipe], ol, ul, .fig-body div', fig).filter(stepped).forEach(function (list) {
+      if (!list.kvTurn) KV.turns(list, { one: 'Step', many: 'steps', swipe: true });
+    });
+  }
+
+  function fold(title, note) {
+    var made = el('details', 'kv-fold'), head = el('summary');
+    head.appendChild(typeof title === 'string' ? added(el('span', 'kv-fold-t', title)) : title);
+    if (note) head.appendChild(added(el('span', 'kv-fold-n', note)));
+    made.appendChild(head);
+    return made;
+  }
+  function folded(node, title, note) {
+    var made = fold(title, note);
+    node.parentNode.insertBefore(made, node);
+    made.appendChild(node);
+    return made;
+  }
+
+  function credits(fig) {
+    var by = {};
+    all('.credit', fig).forEach(function (line) {
+      var links = all('a', line);
+      if (links.length < 2 || !seen(line)) return;
+      var key = said(links[0].textContent) + ', ' + said(links[1].textContent);
+      (by[key] = by[key] || []).push(line);
+    });
+    Object.keys(by).filter(function (key) { return by[key].length > 1; }).forEach(function (key) {
+      var made = fold(by[key].length + ' pictures: ' + key), foot = fig.querySelector(':scope > .fig-foot') || fig;
+      by[key].forEach(function (line) {
+        var copy = line.cloneNode(true), cap = line.parentNode.querySelector('.cap');
+        copy.removeAttribute('id');
+        if (cap && said(cap.textContent)) made.appendChild(added(el('p', 'kv-fold-c', said(cap.textContent))));
+        made.appendChild(copy);
+        line.classList.add('kv-cr-off');
+        new MutationObserver(function () { copy.innerHTML = line.innerHTML; }).observe(line, { childList: true, characterData: true, subtree: true });
+      });
+      foot.appendChild(made);
+    });
+  }
+
+  function notes(fig) {
+    var touched = 0;
+    ['pointerdown', 'keydown', 'input'].forEach(function (name) { fig.addEventListener(name, function (event) { if (!event.target.closest('.kv-fold')) touched = Date.now(); }, true); });
+    all('.fig-notes', fig).filter(function (one) { return !one.parentElement.closest('.fig-notes') && !one.querySelector(CONTROLS) && !one.matches('[aria-live], [role]') && said(one.textContent); }).forEach(function (one) {
+      var heads = all('h3, h4, h5', one).map(function (head) { return said(head.textContent); }).filter(Boolean);
+      var made = folded(one, 'Notes', heads.join(', '));
+      new MutationObserver(function () { if (Date.now() - touched < ANSWER_MS) made.open = true; }).observe(one, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'data-on', 'aria-hidden'] });
+    });
+    all('.src-line', fig).forEach(function (line) {
+      var text = said(line.textContent);
+      if (!text || line.closest('.kv-fold, details')) return;
+      var held = all('b', line).map(function (number) { return said(number.textContent); });
+      folded(line, held.length === 1 ? 'Source' : 'Sources', held.join(', '));
+    });
+  }
+
+  function lists() {
+    all('.kv-sources .src-group').forEach(function (group) {
+      var head = group.querySelector('h3'), rows = group.querySelector('ul');
+      if (!head || !rows) return;
+      var made = fold(head, String(rows.children.length));
+      group.insertBefore(made, rows);
+      made.appendChild(rows);
+    });
+    var pictures = document.getElementById('kv-credit-list');
+    if (!pictures) return;
+    var title = pictures.previousElementSibling, made = fold(title && /^h\d$/.test(title.localName) ? title : 'Pictures', String(pictures.children.length));
+    pictures.parentNode.insertBefore(made, pictures);
+    made.appendChild(pictures);
+  }
+
+  function ground(one) {
+    for (var up = one; up; up = up.parentElement) {
+      var colour = getComputedStyle(up).backgroundColor;
+      if (colour && !/^(transparent|rgba\(.*, 0\))$/.test(colour)) return colour;
+    }
+    return '';
+  }
+  function released(fig) {
+    all('.kv-hold-room, .kv-hold, .kv-hold-low, .kv-hold-clip', fig).forEach(function (one) {
+      one.classList.remove('kv-hold-room', 'kv-hold', 'kv-hold-low', 'kv-hold-clip');
+      one.style.removeProperty('--kv-hold-ground');
+    });
+  }
+  function stage(fig, controls) {
+    var asked = fig.querySelector('[data-kv-hold]:not([data-kv-hold="no"])');
+    if (asked) return asked;
+    var best = null, most = 0;
+    all('svg, canvas, img, .fig-stage', fig).forEach(function (one) {
+      if (one.closest('button, label, summary, .kv-swipe, .kv-fold, .qz-list, .mk-quiz') || one.parentElement.closest('svg')) return;
+      var box = one.getBoundingClientRect(), size = box.width * box.height;
+      if (box.width >= STAGE_W && box.height >= STAGE_H && size > most && controls.some(function (control) { return !one.contains(control); })) { best = one; most = size; }
+    });
+    return best;
+  }
+  function branch(room, one) {
+    while (one.parentElement !== room) one = one.parentElement;
+    return one;
+  }
+  function held(fig) {
+    released(fig);
+    if (fig.matches('[data-kv-hold="no"]') || fig.closest('#fig-quiz') || fig.classList.contains('mk-quiz')) return 'none';
+    var controls = all(CONTROLS, fig).filter(function (one) { return !one.closest(BAR) && seen(one); });
+    if (!controls.length) return 'none';
+    var picture = stage(fig, controls);
+    if (!picture) return 'no picture';
+    controls = controls.filter(function (one) { return !picture.contains(one); });
+    if (!controls.length) return 'inside';
+    var room = fig;
+    for (var deeper = branch(room, picture); deeper !== picture && controls.every(function (one) { return deeper.contains(one); }); deeper = branch(room, picture)) room = deeper;
+    var art = branch(room, picture), sides = [];
+    controls.forEach(function (one) { var side = branch(room, one); if (side !== art && sides.indexOf(side) < 0) sides.push(side); });
+    if (!sides.length) return 'inside';
+    var above = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    var menu = document.querySelector('.kv-menubar');
+    if (menu && seen(menu)) above = menu.offsetHeight;
+    var tall = window.innerHeight - above, a = art.getBoundingClientRect(), boxes = sides.map(function (one) { return one.getBoundingClientRect(); });
+    var top = Math.min.apply(null, boxes.map(function (box) { return box.top; })), low = Math.max.apply(null, boxes.map(function (box) { return box.bottom; }));
+    if (Math.max(low, a.bottom) - Math.min(top, a.top) <= tall) return 'fits';
+    var after = top >= a.bottom - 8, before = low <= a.top + 8;
+    if (!after && !before) return 'mixed';
+    var who = null, where = '';
+    if (after && a.height <= tall * STAGE_SHARE) { who = art; where = 'kv-hold'; }
+    else if (before && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold'; }
+    else if (before && a.height <= tall * STAGE_SHARE) { who = art; where = 'kv-hold-low'; }
+    else if (after && sides.length === 1 && boxes[0].height <= tall * CONTROL_SHARE) { who = sides[0]; where = 'kv-hold-low'; }
+    if (!who) return 'too tall';
+    var style = getComputedStyle(room);
+    if (/flex/.test(style.display) && !/column/.test(style.flexDirection)) return 'in a row';
+    for (var up = who.parentElement; up && up !== main; up = up.parentElement) {
+      var flow = getComputedStyle(up).overflowY;
+      if (flow === 'auto' || flow === 'scroll') return 'in a scroller';
+      if (flow === 'hidden') { if (!fig.contains(up)) return 'cut'; up.classList.add('kv-hold-clip'); }
+    }
+    if (/grid/.test(style.display)) room.classList.add('kv-hold-room');
+    who.style.setProperty('--kv-hold-ground', ground(who));
+    who.classList.add(where);
+    document.documentElement.style.setProperty('--kv-hold-top', above + 'px');
+    return where === 'kv-hold' ? 'held above' : 'held below';
+  }
+  function hold(fig) { fig.setAttribute('data-kv-held', held(fig)); }
+
+  var figures = all('figure.kv-fig, figure.kv-made', main).filter(function (fig) { return !fig.parentElement.closest('figure.kv-fig'); });
+  var small = false;
+
+  function toPhone() {
+    if (small) { all('.kv-fold', main).forEach(function (one) { one.open = false; }); return; }
+    small = true;
+    figures.forEach(function (fig) { notes(fig); credits(fig); });
+    lists();
+    document.documentElement.setAttribute('data-kv-folds', '');
+  }
+  function watched(fig) {
+    if (fig.kvWatched) { swiped(fig); hold(fig); return; }
+    fig.kvWatched = true;
+    KV.near(fig, function () {
+      setTimeout(function () { if (phone.matches) { swiped(fig); hold(fig); } }, SETTLE_MS);
+      fig.addEventListener('click', function () { if (phone.matches) setTimeout(function () { swiped(fig); hold(fig); }, SETTLE_MS); });
+    }, 900);
+  }
+  function turned() {
+    if (phone.matches) {
+      toPhone();
+      figures.forEach(watched);
+      return;
+    }
+    all('.kv-swipe').forEach(function (list) { if (list.kvTurn) list.kvTurn.end(); });
+    figures.forEach(released);
+    all('.kv-fold', main).forEach(function (one) { one.open = true; });
+  }
+
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href^="#"]');
+    var target = link && link.hash.length > 1 && document.getElementById(decodeURIComponent(link.hash.slice(1)));
+    if (target) KV.reveal(target);
+  }, true);
+  function landed() {
+    var target = window.location.hash.length > 1 && document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (!target) return;
+    KV.reveal(target);
+    target.scrollIntoView({ behavior: 'auto', block: 'start' });
+  }
+
+  quizzes();
+  if (phone.matches) turned();
+  phone.addEventListener('change', turned);
+  if (window.location.hash) landed();
+  document.documentElement.setAttribute('data-kv-phone', 'ready');
+})();
