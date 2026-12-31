@@ -154,10 +154,9 @@ BP.figure('fig-travel', function (fig, kit) {
       var bar = fig.querySelector('.kvm-bar'), sizes = fig.querySelector('.tv-zoom');
       chart = made;
       if (!bar || !sizes) return;
-      var row = document.createElement('div');
-      row.className = 'tv-row';
-      bar.before(row);
-      row.append(bar, sizes);
+      Array.prototype.forEach.call(bar.children, function (el) { el.setAttribute('data-drawing', 'map'); });
+      bar.removeAttribute('data-drawing');
+      bar.appendChild(sizes);
     });
   }
   function welcome() {
