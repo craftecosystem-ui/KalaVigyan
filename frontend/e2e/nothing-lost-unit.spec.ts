@@ -125,6 +125,8 @@ test("a new control shifts no other, and a control that says or does less is a l
   expect(compareUses(was, [used("fig-a: button New", "more"), used("fig-a: button Next", "stone cut by hand", ["Next true", "New false"]), used("fig-a: button Next", "stone ground"), used("fig-b: button Next", "bowl")])).toEqual([]);
   expect(compareUses(was, was.slice(1)).join("\n")).toContain("not said now: cut");
   expect(compareUses(was, was.slice(0, 2)).join("\n")).toContain("fig-b: button Next\" is gone");
+  expect(compareUses([{ ...was[0], heard: [13, 128] }], [{ ...was[0], heard: [14, 137] }])).toEqual([]);
+  expect(compareUses([{ ...was[0], heard: [13, 128] }], [{ ...was[0], heard: [14, 120] }]).join("\n")).toContain("reads 14 and 120 aloud, 13 and 128 before");
   expect(compareUses(was, [{ ...was[0], marks: ["Next false"] }, was[1], was[2]]).join("\n")).toContain("not so now: Next true");
 });
 
@@ -271,7 +273,35 @@ test("a mark that still names every source main gave it is seen, one that lost a
   expect(compareSeen([two], [{ ...three, shown: false }, more]).hidden).toEqual([two.name]);
   expect(compareSeen([two, two], [three, more, more]).hidden).toEqual([two.name]);
   expect(compareSeen([seen("p Alizarin is a red dye of madder.")], [seen("p Alizarin is a dye of madder."), more]).hidden).toHaveLength(1);
+  const [one, both] = [seen("button Source The Gazetteer of 1884"), seen("button Source The GI Journal + The Gazetteer of 1884")];
+  const [oneMore, bothMore] = [seen("button Source A Census + The Gazetteer of 1884"), seen("button Source A Census + The GI Journal + The Gazetteer of 1884")];
+  expect(compareSeen([one, both], [bothMore, oneMore, more]).hidden).toEqual([]);
   expect(compareSeen([seen("li Next")], [seen("li Next to it"), more]).hidden).toEqual(["li Next"]);
+});
+
+test("a chapter's short correction is not made in a drawing whose own words merely sound alike", async ({ page: browserPage }) => {
+  const { installEyes, namesOf, correctedIn } = { ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
+  const short = { page: "a-craft", figure: "shops", was: "idols.", now: "gods.", reason: "the source's word" };
+  const long = { page: "a-craft", figure: "shops", was: "They sell ready-made idols in the street", now: "They sell idols that are ready in the street", reason: "the source's words" };
+  const said = async (words: string, drawn: string, side: string, corrections: Correction[]) => {
+    await browserPage.setContent(`<main><section id="shops"><p>${words}</p><figure id="${LOOK}"><button type="button">Next</button><p>${drawn}</p></figure></section></main>`);
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, { corrections, side });
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { after: (at: number) => { words: string } } }).kvEyes.after(0).words);
+  };
+  expect(await said("All buy idols.", "Even temples ask for idols.", "was", [short])).toContain("ask for idols.");
+  expect(await said("All buy gods.", "Even temples ask for idols.", "now", [short])).toContain("ask for idols.");
+  expect(await said("All buy stone.", "Even temples ask for idols.", "was", [short])).toContain("[corrected: the source's word]");
+  const was = await said("Stone.", long.was, "was", [long]);
+  expect(was).toContain("[corrected: the source's words]");
+  expect(await said("Stone.", long.now.replace("idols", "<i>idols</i>"), "now", [long])).toBe(was);
+});
+
+test("what is not seen in one reading but seen in the other is no loss", async () => {
+  const { lostTwice } = (await import(join(TOOL, "compare.mjs"))) as { lostTwice: (first: string[], second: string[]) => string[] };
+  expect(lostTwice(["p Dip 1 of 4", "p Clay"], ["p Clay", "p Dip 2 of 4"])).toEqual(["p Clay"]);
+  expect(lostTwice(["p Clay"], ["p Clay", "p Clay"])).toEqual(["p Clay"]);
+  expect(lostTwice([], ["p Clay"])).toEqual([]);
 });
 
 test("a figure that takes another's place tells each of its pieces, by the same words or by the ones named", async ({ page: browserPage }) => {
@@ -301,12 +331,34 @@ test("a figure that takes another's place tells each of its pieces, by the same 
   expect((await found(now.replace(entry.by, "Another map"), named)).join()).toContain("not on this page");
 });
 
-test("new words that stand elsewhere too are named among how many they stand", async ({ page: browserPage }) => {
+test("new words that stand elsewhere before them are named or after them are named with how many stand there", async ({ page: browserPage }) => {
   const chapter = (words: string) => MAIN.replace("<main>", `<main><section id="steps">${words}</section>`);
-  const was = chapter("<p><b>Plate 4</b>, step 1</p><p><b>Plate 3</b> shows it</p>");
-  const now = chapter("<p><b>Plate 3</b>, step 1</p><p><b>Plate 3</b> shows it</p>");
-  const named = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", reason: "the step is of plate 3" };
+  const was = chapter("<p><b>Plate 3</b> shows it</p><p><b>Plate 4</b>, step 1</p>");
+  const now = chapter("<p><b>Plate 3</b> shows it</p><p><b>Plate 3</b>, step 1</p>");
+  const named = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", reason: "the step is of the third" };
   expect(await losses(browserPage, now, was, [named])).not.toEqual([]);
-  expect(await losses(browserPage, now, was, [{ ...named, among: 2 } as Correction])).toEqual([]);
-  expect(await losses(browserPage, now, was, [{ ...named, among: 3 } as Correction])).not.toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, others: [1, 0] } as Correction])).toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, others: [0, 1] } as Correction])).not.toEqual([]);
+  expect(await losses(browserPage, now, was, [{ ...named, others: [2, 0] } as Correction])).not.toEqual([]);
+  const twice = "<p><b>Plate 4</b>, step 1</p><p><b>Plate 4</b>, step 3</p><p><b>Plate 3</b> shows it</p>";
+  const both = { ...named, reason: "the steps are of the plate before", others: [0, 1] } as Correction;
+  expect(await losses(browserPage, chapter(twice.replaceAll("Plate 4", "Plate 3")), chapter(twice), [both, both])).toEqual([]);
+});
+
+test("the plate whose own number is written in two parts keeps it when the steps before it are corrected", async ({ page: browserPage }) => {
+  const { namesOf } = (await import(join(TOOL, "names.mjs"))) as { namesOf: unknown };
+  const { correctedIn } = (await import(join(TOOL, "corrections.mjs"))) as { correctedIn: unknown };
+  const { installEyes } = (await import(join(TOOL, "page.mjs"))) as { installEyes: (given: object) => void };
+  const { compareSeen } = (await import(join(TOOL, "compare.mjs"))) as { compareSeen: (before: unknown[], after: unknown[]) => { hidden: string[] } };
+  const both = { page: "a-craft", figure: "steps", was: "Plate 4", now: "Plate 3", others: [0, 1], reason: "the steps are of the plate before" };
+  const drawn = (step: string, own: string) => `<main><section id="steps"><p><b>${step}</b>, step 1</p><p><b>${step}</b>, step 3</p><p><b>Plate 3</b> shows it</p><figure><p>Plate <span>${own}</span></p><h3>Three molecules</h3></figure></section></main>`;
+  const seen = async (html: string, side: string) => {
+    await browserPage.setContent(html);
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, { corrections: [both, both], side });
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => unknown[] } }).kvEyes.seen());
+  };
+  const was = await seen(drawn("Plate 4", "4"), "was");
+  expect(compareSeen(was, [...(await seen(drawn("Plate 3", "4"), "now")), { name: "p More", shown: true }]).hidden).toEqual([]);
+  expect(compareSeen(was, [...(await seen(drawn("Plate 3", "5"), "now")), { name: "p More", shown: true }]).hidden).toHaveLength(2);
 });

@@ -73,7 +73,6 @@ export function compareSeen(before, after) {
 
 const FEWEST_WORDS = 4;
 
-/** A piece that only gained words or sources is still seen; one that lost a word, a source or itself is not. */
 function unseen(before, after) {
   const spare = after.filter((one) => one.shown);
   const taken = (test) => {
@@ -87,14 +86,23 @@ function unseen(before, after) {
     for (const word of has) if (word === had[at]) at += 1;
     return had[0] === has[0] && had.length > FEWEST_WORDS && at === had.length;
   };
-  return before
-    .filter((one) => one.shown)
-    .filter((one) => !taken((other) => other.name === one.name))
-    .filter((one) => !taken((other) => grew(one, other)))
-    .map((one) => one.name);
+  const left = before.filter((one) => one.shown && !taken((other) => other.name === one.name)).map((one) => ({ ...one }));
+  const longest = [...left].sort((a, b) => wordsOf(b).length - wordsOf(a).length);
+  spare.sort((a, b) => wordsOf(a).length - wordsOf(b).length);
+  const gone = new Set(longest.filter((one) => !taken((other) => grew(one, other))));
+  return left.filter((one) => gone.has(one)).map((one) => one.name);
 }
 
-/** The drawing that took another's place holds each of its pieces, or the words named for it. */
+export function lostTwice(first, second) {
+  const again = new Map();
+  for (const one of first) again.set(one, (again.get(one) ?? 0) + 1);
+  return second.filter((one) => {
+    const left = again.get(one) ?? 0;
+    again.set(one, left - 1);
+    return left > 0;
+  });
+}
+
 export function replacedFaults(replaced, onMain, onPage) {
   return replaced.flatMap((one, at) => {
     if (!onMain[at] || !onPage[at]) return [`${one.replaced}: stands ${onMain[at] ? "on main" : "not on main"} and ${onPage[at] ? "on this page" : "not on this page"}`];
@@ -142,6 +150,7 @@ export function compareUses(before, after) {
     if (now.skipped) problems.push(`"${one.name}" can no longer be used`);
     else if (one.reached && !now.reached) problems.push(`"${one.name}" is covered`);
     else if (one.lit.some((count, place) => (now.lit[place] ?? 0) < count)) problems.push(`"${one.name}" lights ${now.lit.join(", ")} sentences, ${one.lit.join(", ")} before`);
+    else if ((one.heard ?? []).some((count, place) => (now.heard?.[place] ?? 0) < count)) problems.push(`"${one.name}" reads ${now.heard?.join(" and ") || "nothing"} aloud, ${one.heard.join(" and ")} before`);
     else if (unsaid.length || unmarked.length || one.overlays !== now.overlays) problems.push(`"${one.name}" ends differently: ${[unsaid.length ? `not said now: ${unsaid.slice(0, 20).join(" ")}` : "", unmarked.length ? `not so now: ${unmarked.slice(0, 5).join(", ")}` : "", one.overlays === now.overlays ? "" : `${now.overlays} windows open, ${one.overlays} before`].filter(Boolean).join("; ")}`);
   }
   return problems;
