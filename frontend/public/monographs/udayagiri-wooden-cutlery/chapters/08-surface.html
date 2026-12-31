@@ -52,7 +52,7 @@
 #surface svg .s-plastic, #surface .fig-legend .s-plastic { fill: var(--us-plastic); stroke: var(--us-ink); stroke-width: 1; }
 #surface [data-stage][data-on] [data-k] { opacity: 0.22; }
 #surface [data-stage][data-on="files"] [data-k="files"], #surface [data-stage][data-on="paper"] [data-k="paper"], #surface [data-stage][data-on="r1"] [data-k="r1"], #surface [data-stage][data-on="r2"] [data-k="r2"], #surface [data-stage][data-on="r3"] [data-k="r3"], #surface [data-stage][data-on="bare"] [data-k="bare"], #surface [data-stage][data-on="coco"] [data-k="coco"], #surface [data-stage][data-on="veg"] [data-k="veg"], #surface [data-stage][data-on="dry"] [data-k="dry"], #surface [data-stage][data-on="wax"] [data-k="wax"], #surface [data-stage][data-on="film"] [data-k="film"], #surface [data-stage][data-on="wood"] [data-k="wood"], #surface [data-stage][data-on="plastic"] [data-k="plastic"] { opacity: 1; }
-#surface .u-draw { margin-inline: calc(-1 * var(--space-4)); width: auto; max-width: none; }
+#surface .u-draw { margin-inline: calc(-1 * var(--gutter)) calc(-1 * var(--gutter-r)); width: auto; max-width: none; }
 @media (min-width: 640px) { #surface .u-draw { margin-inline: auto; width: 100%; max-width: 560px; } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #surface [data-k] { transition: opacity var(--dur-state) var(--ease-out); } }
 </style>
