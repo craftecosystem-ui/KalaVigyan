@@ -85527,6 +85527,7 @@
     "tag": "svg",
     "attrs": {
      "class": "geo tlgeo",
+     "style": "--k:.09",
      "viewBox": "710.91 294.79 61.82 65.39",
      "preserveAspectRatio": "xMidYMid slice",
      "data-zoom": "corridor",
