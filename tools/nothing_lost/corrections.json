@@ -619,7 +619,7 @@
   {
     "page": "bidriware",
     "redrawn": "fig-bath",
-    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+    "reason": "layout and script changed, not the drawing: the strips hang above the bath and are the buttons themselves; every word and choice is kept"
   },
   {
     "page": "bidriware",
@@ -629,12 +629,12 @@
   {
     "page": "bidriware",
     "redrawn": "fig-words",
-    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+    "reason": "layout and script changed, not the drawing: one sentence at a time stands large beside the photograph; all eight stay in the list below"
   },
   {
     "page": "bidriware",
     "redrawn": "fig-eighty",
-    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
+    "reason": "layout and script changed, and the same teeth are larger and white, with a red line at the gum for those counted; every number is the same"
   },
   {
     "page": "bidriware",
@@ -703,6 +703,75 @@
     "covered": "fig-what-if",
     "by": "Show all the answers",
     "reason": "the figure begins as a guess, as the outside reader asked and main ordered; the button opens every answer"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hollow",
+    "was": "How to cast a hollow",
+    "now": "A long-necked vessel is cast in parts, then soldered",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bench",
+    "was": "What is on the bench",
+    "now": "Chisel in the left hand, hammer in the right",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "Where the rupees went, 1966",
+    "now": "In 1966 the cutting was the dearest step",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-rust",
+    "was": "Under one drop of water",
+    "now": "In water, two pieces did not agree",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "Learning after the courts",
+    "now": "Three times, teaching left the family workshop",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-soil-lives",
+    "was": "Three or four lives",
+    "now": "The earth blackens three or four times, then no more",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-gi",
+    "was": "A name with a date on it",
+    "now": "The name is registered until January 2035",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "moved": "What is missing here: no openly licensed portrait",
+    "reason": "the note that the words are not those of the man in the photograph stands right under that photograph, because a large quotation now stands beside it"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-bath",
+    "reason": "the strips hang above the bath and are the buttons themselves; every word and choice is kept"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-words",
+    "reason": "one sentence at a time stands large beside the photograph; all eight stay in the list below"
+  },
+  {
+    "page": "bidriware",
+    "redrawn": "fig-eighty",
+    "reason": "the teeth are larger and white, with a red line at the gum for those counted"
   },
   {
     "page": "blue-pottery-of-jaipur",
