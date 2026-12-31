@@ -106,9 +106,16 @@
         var dx = Math.max(spot.left - mark.x, 0, mark.x - spot.right), dy = Math.max(spot.top - mark.y, 0, mark.y - spot.bottom), gap = Math.sqrt(dx * dx + dy * dy) / perPx;
         if (gap < far) { far = gap; best = mark; }
       });
+      spot.far = best ? far : Infinity;
       spot.x = best ? best.x : (spot.left + spot.right) / 2;
       spot.y = best ? best.y : (spot.top + spot.bottom) / 2;
     });
+    words.forEach(function (spot) {
+      if (!spot.el.kvRun) return;
+      var label = words.filter(function (one) { return one.el.kvRun === spot.el.kvRun; }), host = label.reduce(function (near, one) { return one.far < near.far ? one : near; });
+      label.forEach(function (one) { one.shared = [host.x, host.y]; });
+    });
+    words.forEach(function (spot) { if (spot.shared) { spot.x = spot.shared[0]; spot.y = spot.shared[1]; } });
     return marks.concat(words).map(function (spot) {
       var back = into.multiply(spot.el.parentNode.getCTM()).inverse();
       return { el: spot.el, base: spot.el.kvmBase === undefined ? (spot.el.kvmBase = spot.el.getAttribute('transform') || '') : spot.el.kvmBase, x: back.a * spot.x + back.c * spot.y + back.e, y: back.b * spot.x + back.d * spot.y + back.f };
@@ -430,6 +437,7 @@
     if ('ResizeObserver' in window) new ResizeObserver(function () { draw(now); }).observe(svg);
     if (o.own !== false) {
       layers().forEach(function (layer) { layer.style.setProperty('--k', (home[2] / px()).toFixed(4)); });
+      if (window.KV && window.KV.lines && svg.hasAttribute('data-fit')) window.KV.lines(svg);
       measured();
       if (o.loose && 'MutationObserver' in window) new MutationObserver(function () { stale = true; draw(now); }).observe(svg, { childList: true });
     }
