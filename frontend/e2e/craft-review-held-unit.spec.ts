@@ -8,7 +8,7 @@ import { expect, test } from "@playwright/test";
 const RUNNER = join(__dirname, "..", "..", ".claude", "craft-memory", "runner");
 const WORKFLOW = join(__dirname, "..", "..", ".github", "workflows", "craft-page.yml");
 const PASSING = { figures: { pass: true }, citations: { pass: true }, console: { pass: true }, overflow: { pass: true }, accessibility: { pass: true, failing: [] }, weight: { pass: true, firstLoad: 1 } };
-const RELAXED = JSON.parse(readFileSync(join(RUNNER, "relaxed-gates.json"), "utf8")) as { page: string; gate: string; reason: string; rules?: string[]; atMost?: number }[];
+const RELAXED = JSON.parse(readFileSync(join(RUNNER, "relaxed-gates.json"), "utf8")) as { page: string; gate: string; reason: string; rules?: Record<string, number>; atMost?: number }[];
 
 function held(craft: string, gates: Record<string, unknown> = {}, passed = Object.keys(gates).length === 0) {
   const folder = mkdtempSync(join(tmpdir(), "held-gates-"));
@@ -38,10 +38,12 @@ test("a page whose report says a gate fails ends red, and one that was not measu
 test("a gate is relaxed only by its written reason, and only as far as that reason goes", () => {
   for (const { page, gate, reason, rules, atMost } of RELAXED) {
     expect(reason.split(" ").length, `${page} ${gate}`).toBeGreaterThan(8);
-    const within = rules ? { pass: false, failing: rules.map((id) => ({ id })) } : { pass: false, firstLoad: atMost };
-    const beyond = rules ? { pass: false, failing: [{ id: rules[0] }, { id: "image-alt" }] } : { pass: false, firstLoad: (atMost ?? 0) + 1 };
-    expect(held(page, { [gate]: within }), `${page} ${gate}`).toMatchObject({ status: 0 });
-    expect(held(page, { [gate]: beyond }), `${page} ${gate}`).toMatchObject({ status: 1 });
+    const within = rules ? { pass: false, failing: Object.entries(rules).map(([id, nodes]) => ({ id, nodes })) } : { pass: false, firstLoad: atMost };
+    const beyond = rules ? [{ pass: false, failing: [{ id: Object.keys(rules)[0], nodes: 1 }, { id: "image-alt", nodes: 1 }] }, ...Object.entries(rules).map(([id, nodes]) => ({ pass: false, failing: [{ id, nodes: nodes + 1 }] }))] : [{ pass: false, firstLoad: (atMost ?? 0) + 1 }];
+    const passed = held(page, { [gate]: within });
+    expect(passed.status, `${page} ${gate}`).toBe(0);
+    expect(passed.said).toContain(`pass  ${page}  passed with written exceptions`);
+    for (const more of beyond) expect(held(page, { [gate]: more }), `${page} ${gate}`).toMatchObject({ status: 1 });
     expect(held("Some-Other-Craft", { [gate]: within }), `${page} ${gate}`).toMatchObject({ status: 1 });
   }
 });
