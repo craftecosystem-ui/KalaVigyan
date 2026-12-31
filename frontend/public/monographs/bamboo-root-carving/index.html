@@ -1524,7 +1524,7 @@ sup { line-height: 0; }
 .prose p + p, .prose p + ul, .prose ul + p, .prose details + p, .prose p + details { margin-top: var(--space-stack); }
 .prose a, a.inline { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .prose a:hover, a.inline:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
-.t-lede + .prose, .prose + .t-lede { margin-top: var(--space-stack); }
+.t-lede + .t-lede, .t-lede + .prose, .prose + .t-lede { margin-top: var(--space-stack); }
 
 .s { border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .s.is-lit, .s.is-src, .is-src { background: linear-gradient(transparent 56%, var(--turmeric-wash) 56%, var(--turmeric-wash) 95%, transparent 95%); }
@@ -1919,7 +1919,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-work-pieces .wp-group { min-width: 0; max-width: 100%; }
 #fig-work-pieces .wp-gh { margin-bottom: var(--space-2); padding-bottom: var(--space-1); border-bottom: 1px solid var(--ink-1); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
 #fig-work-pieces .wp-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-3); }
-#fig-work-pieces .wp-row > li { display: grid; justify-items: center; gap: 4px; width: min-content; min-width: 72px; text-align: center; }
+#fig-work-pieces .wp-row > li { position: relative; display: grid; justify-items: center; gap: 4px; width: min-content; min-width: 72px; text-align: center; }
 #fig-work-pieces .wp-svg { display: block; flex: none; width: auto; max-width: none; height: 120px; }
 #fig-work-pieces .wp-n { font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
 #fig-work-pieces .wp-m { font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
@@ -2384,6 +2384,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-harvest-wait[data-on] .hv-lane { opacity: 0.25; }
 #fig-harvest-wait[data-on="now"] .hv-lane[data-k="now"], #fig-harvest-wait[data-on="store"] .hv-lane[data-k="store"] { opacity: 1; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-harvest-wait .hv-lane { transition: opacity var(--dur-state) var(--ease-out); } }
+#fig-harvest-dig .dg-steps > li { position: relative; }
 #form { --brc-root: var(--dye-brc-root); --brc-hair: var(--dye-brc-root-dry); --brc-cut: var(--dye-brc-cut); --brc-pencil: var(--dye-brc-cut); --brc-sheet: var(--dye-brc-root); --brc-sheet-edge: var(--dye-brc-root-dry); }
 #form .rt-mass, #form .rt-b { fill: var(--brc-root); stroke: var(--brc-cut); stroke-width: 1.2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #form .rt-hair, #form .rt-feat { fill: none; stroke: var(--brc-cut); stroke-width: 0.8px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
@@ -2578,7 +2579,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-mk-steps .sr-ray { fill: none; stroke: var(--ink-2); stroke-width: 2.4; stroke-linecap: round; }
 #fig-mk-steps .sr-gloss { fill: none; stroke: var(--dye-brc-root-young); stroke-width: 4; stroke-linecap: round; }
 #fig-mk-steps .st-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
-#fig-mk-steps .st-cards > li { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule); }
+#fig-mk-steps .st-cards > li { position: relative; min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule); }
 #fig-mk-steps .st-cards img { display: block; width: 100%; height: auto; }
 #fig-mk-steps .st-cards > li.st-key { grid-column: 1 / -1; border-top-color: var(--ink-1); }
 #fig-mk-steps .st-cards > li.st-key img { aspect-ratio: 1; object-fit: cover; }
@@ -3122,6 +3123,8 @@ body.kv-has-player #toasts { bottom: 112px; }
 #history .fig-key button { min-height: 44px; padding-block: 6px; }
 #fig-hist-record .hr-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-bottom: var(--space-5); }
 #fig-hist-record .hr-cols > * { min-width: 0; }
+@media (max-width: 719px) { #fig-hist-record .fig-foot { grid-template-columns: minmax(0, 1fr); } }
+#fig-hist-record .fig-foot > * { min-width: 0; }
 #fig-hist-record .fig-body svg { max-width: 470px; }
 #fig-hist-record .hr-axis, #fig-hist-record .hr-tick { stroke: var(--chart-axis-line); stroke-width: 1; }
 #fig-hist-record .hr-brk { fill: none; stroke: var(--chart-axis-line); stroke-width: 1.2; }
@@ -3907,7 +3910,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-work-pieces" data-facts="9204ca72 c50c93d4 a82ade5f a0b97ef5 fc59bf5d" data-script="/monographs/bamboo-root-carving/figures/fig-work-pieces.js" aria-labelledby="fig-work-pieces-t">
+<figure class="kv-fig wide" id="fig-work-pieces" data-kv-swipe="no" data-facts="9204ca72 c50c93d4 a82ade5f a0b97ef5 fc59bf5d" data-script="/monographs/bamboo-root-carving/figures/fig-work-pieces.js" aria-labelledby="fig-work-pieces-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no>3</b></p>
 <h3 class="chart-title" id="fig-work-pieces-t">Ten pieces, two carvers: hair, halo, fringe, hood, or none</h3>
@@ -5110,7 +5113,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no>32</b></p>
 <h3 class="chart-title" id="fig-mk-steps-t">One root through the toolkit’s eleven steps, to the sealed head</h3>
-<p class="chart-dek"><span class="s" data-src="2977f468">In a carver’s words, the rough shape, such as a neck, is cut with a khail chisel and flattened with a plain chisel, and the details are then carved switching between small chisels every minute or <span class="nw">two.<button class="kcite" type="button" data-c="f:2977f468-0e6f-4fcb-ab41-c057b4b2e8a0" data-g="g4" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 4" aria-description="Interview notes: Tripura bamboo root carving, materials and how a root…">4</button></span></span> The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the root of <a class="kv-figref inline" href="#fig-one-root" data-fig-ref>Fig. 1</a> goes through all eleven.</p>
+<p class="chart-dek"><span class="s" data-src="2977f468">In a carver’s words, the rough shape, such as a neck, is cut with a khail chisel and flattened with a plain chisel, and the details are then carved switching between small chisels every minute or <span class="nw">two.<button class="kcite" type="button" data-c="f:2977f468-0e6f-4fcb-ab41-c057b4b2e8a0" data-g="g4" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 4" aria-description="Interview notes: Tripura bamboo root carving, materials and how a root…">4</button></span></span> The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, a root turned as in <a class="kv-figref inline" href="#fig-answer" data-fig-ref>Fig. 2</a> goes through all eleven. It is the root of <a class="kv-figref inline" href="#fig-one-root" data-fig-ref>Fig. 1</a>.</p>
 </figcaption>
 <div class="fig-body">
 <ol class="st-cards">
