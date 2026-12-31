@@ -105,7 +105,7 @@
 #fig-one-stone .on .gr-tx { grid-area: 3 / 1; visibility: hidden; }
 #fig-one-stone .on .at .gr-tx { visibility: visible; }
 @media (min-width: 640px) { #fig-one-stone .gr-tx dl { grid-template-columns: repeat(3, minmax(0, 1fr)); } #fig-one-stone .grow:not(.on) .gr-all { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1024px) { #fig-one-stone .gr-btns { grid-template-columns: repeat(8, minmax(0, 1fr)); } #fig-one-stone .gr-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-4); align-items: center; padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2); } #fig-one-stone .gr-line[hidden] { display: none; } #fig-one-stone .gr-next { margin-top: 0; min-width: 11em; } #fig-one-stone .on .gr-tx { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2); } #fig-one-stone .on .gr-one > img { aspect-ratio: 2.6; } }
+@media (min-width: 1024px) { #fig-one-stone .gr-btns { grid-template-columns: repeat(8, minmax(0, 1fr)); } #fig-one-stone .gr-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-4); align-items: center; padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2); } #fig-one-stone .gr-line[hidden] { display: none; } #fig-one-stone .gr-next { margin-top: 0; min-width: 11em; } #fig-one-stone .on .gr-tx { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); padding-inline: max(var(--fig-side), (100vw - var(--content-max)) / 2); } #fig-one-stone .on .gr-one > img { aspect-ratio: 2.4; object-position: 50% 38%; } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-one-stone .on .gr-one > img { transition: opacity 600ms ease; } }
 @media print { #fig-one-stone .grow .gr-line { display: none; } #fig-one-stone .grow .gr-all { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } #fig-one-stone .grow .gr-one { display: block; break-inside: avoid; } #fig-one-stone .grow .gr-one > img { opacity: 1; aspect-ratio: 2; } #fig-one-stone .grow .gr-tx { visibility: visible; } }
 #fire .thread { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin: var(--space-5) 0 0; padding: 0; list-style: none; max-width: 640px; }
@@ -119,7 +119,8 @@
 #fire .thread .th-on .th-l { stroke: var(--dye-akik-ink); }
 #fire .thread .th-w { fill: none; stroke: var(--dye-akik-white); stroke-width: 2.4; stroke-linecap: round; }
 #fire .thread .th-to .th-w { stroke: none; }
-@media (max-width: 639px) { #fire .thread li:not(.th-on) span { display: none; } #fire .thread li span { display: block; margin-inline: -14px; } }
+@media (max-width: 639px) { #fire .thread li:not(.th-on) span { display: none; } #fire .thread li span { display: block; margin-inline: -16px; } #fire .thread .th-on:has(+ .th-on) span { translate: -6px 0; } #fire .thread .th-on + .th-on span { translate: 6px 0; } }
+#fig-one-stone .grow .kv-btn:not([aria-pressed]), #fig-one-stone .grow .kv-btn:not([aria-pressed]):hover { background: var(--dye-akik-white); border-color: var(--dye-akik-white); color: var(--dye-akik-ink); }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
