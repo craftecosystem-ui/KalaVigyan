@@ -3380,7 +3380,7 @@ body.kv-has-player #toasts { bottom: 112px; }
   #fig-ppl-words .wd-gh { break-after: avoid; }
 }
 @media print { #fig-ppl-words .wd-keys { display: none; } }
-#fig-ppl-rides .rd-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+#fig-ppl-rides .rd-grid { display: grid; padding: var(--space-4); grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
 #fig-ppl-rides .rd-words p { margin: 0 0 var(--space-4); font: 400 var(--text-h3)/1.35 var(--font-reading); color: var(--ink-1); }
 #fig-ppl-rides .rd-road text { font: 400 13px/1 var(--font-ui); fill: var(--ink-1); }
 #fig-ppl-rides .rd-road .strong { font-weight: 600; }
@@ -3395,7 +3395,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-ppl-rides .rd-head { position: relative; width: 100%; max-width: 420px; margin-inline: auto; aspect-ratio: 680 / 990; }
 #fig-ppl-rides .rd-head img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
 #fig-ppl-rides .rd-head:not([data-s]) [data-s="face"], #fig-ppl-rides .rd-head[data-s="dug"] [data-s="dug"], #fig-ppl-rides .rd-head[data-s="planes"] [data-s="planes"], #fig-ppl-rides .rd-head[data-s="rough"] [data-s="rough"], #fig-ppl-rides .rd-head[data-s="face"] [data-s="face"] { opacity: 1; }
-@media (min-width: 1024px) { #fig-ppl-rides .rd-grid { padding-inline: var(--space-5); grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--space-8); align-items: center; } #fig-ppl-rides .rd-head { grid-column: 2; grid-row: 1 / span 2; max-width: 520px; } #fig-ppl-rides .rd-words { align-self: end; } #fig-ppl-rides .rd-road { align-self: start; } }
+@media (min-width: 1024px) { #fig-ppl-rides .rd-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--space-8); align-items: center; } #fig-ppl-rides .rd-head { grid-column: 2; grid-row: 1 / span 2; max-width: 520px; } #fig-ppl-rides .rd-words { align-self: end; } #fig-ppl-rides .rd-road { align-self: start; } }
 #what-if .src-line, #what-if .credit, #what-if .plate .credit { font-size: var(--text-label); }
 #what-if .fig-no { font-size: var(--text-label); }
 #what-if svg[data-fit] .lab, #what-if svg[data-fit] .ax { font-size: calc(var(--text-label) * var(--k, 1)); }
