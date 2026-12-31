@@ -15,6 +15,12 @@ OLD = HERE / "old"
 SETTLED = HERE / "settled"
 TELLING_WORDS_LEAST = 3
 SHOWN_MOST = 40
+SENTENCE, WORD_FOR_WORD, LABEL = 0, 1, 2
+LIKE_WORDS = {
+    SENTENCE: Page.says_the_same,
+    WORD_FOR_WORD: lambda page, old: False,
+    LABEL: Page.holds_the_words,
+}
 OPENED_OR_CLOSED = re.compile(
     r"</?(?:p|li|h\d|figcaption|td|th|div|section|dt|dd|blockquote|button|text|figure|ol|ul|tr|summary|label)\b[^>]*>"
 )
@@ -51,8 +57,8 @@ def collected(slug: str, source: str, version: str) -> int:
 def unsettled(slug: str, page: Page) -> list[str]:
     known = settled_in(SETTLED / f"{slug}.tsv")
     left = []
-    for sentence, version, *by_hand in old_sentences(slug):
-        if page.tells(sentence) or (not by_hand and page.says_the_same(sentence)):
+    for sentence, version, *asked in old_sentences(slug):
+        if page.tells(sentence) or LIKE_WORDS[asked[0] if asked else SENTENCE](page, sentence):
             continue
         one = known.get(" ".join(sentence.split()))
         if one is None:

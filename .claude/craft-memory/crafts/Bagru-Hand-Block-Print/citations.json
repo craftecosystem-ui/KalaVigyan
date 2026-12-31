@@ -24801,6 +24801,28 @@
           "locator": "§ \"Origin & History\""
         }
       ]
+    },
+    "ab86f72f-d989-55a2-ac29-316096bcd8a5": {
+      "text": "Leaves are soaked and churned until they froth blue; the blue paste is filtered, pressed into cakes and dried.",
+      "field": "CHEMISTRY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "e4fac28f-de6d-535f-91a2-d4934f333e0f",
+          "quote": "Leaves are harvested before the flowers of the plant bloom and then soaked in water and churned until they release a navy blue froth.",
+          "locator": "para 8"
+        },
+        {
+          "sourceId": "e4fac28f-de6d-535f-91a2-d4934f333e0f",
+          "quote": "The water and fine sediment at the bottom of the tank are allowed to settle for a day, after which the liquid is separated from the sediment.",
+          "locator": "para 8"
+        },
+        {
+          "sourceId": "e4fac28f-de6d-535f-91a2-d4934f333e0f",
+          "quote": "This deep blue paste is filtered for dirt and other impurities, pressed into cakes and dried for a few days, after which the indigo is ready to be used as a dye.",
+          "locator": "para 8"
+        }
+      ]
     }
   },
   "sources": {

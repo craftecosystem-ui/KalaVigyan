@@ -29,7 +29,8 @@ export function shapesFor(list, name) {
   for (const one of shapes) {
     const fields = SHAPE_FIELDS["redrawn" in one ? "redrawn" : "moved"];
     for (const field of fields) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a changed shape names no ${field}: ${JSON.stringify(one)}`);
-    if (Object.keys(one).length !== fields.length) throw new Error(`a changed shape names only ${fields.join(", ")}: ${JSON.stringify(one)}`);
+    if ("pictures" in one && !(one.redrawn && Array.isArray(one.pictures) && one.pictures.length && one.pictures.every((file) => typeof file === "string" && /^\/monographs\/[^/]+\/drawings\/[^/ ]+$/.test(file)))) throw new Error(`only a redrawn figure names replaced pictures, each a file of its page's drawings: ${JSON.stringify(one)}`);
+    if (Object.keys(one).filter((field) => field !== "pictures").length !== fields.length) throw new Error(`a changed shape names only ${fields.join(", ")}: ${JSON.stringify(one)}`);
     if (one.moved && !one.moved.startsWith("#") && one.moved.length < MOVED_WORDS) throw new Error(`a moved block is named by its #id or by its first ${MOVED_WORDS} letters or more: ${JSON.stringify(one)}`);
   }
   return shapes.filter((one) => one.page === name);
