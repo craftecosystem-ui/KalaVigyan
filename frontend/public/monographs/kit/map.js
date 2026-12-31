@@ -55,7 +55,7 @@
 
   var CSS = '.kvm-stage{touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}.kvm-stage.is-held{cursor:grabbing}.kvm-stage:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}'
     + '.kvm-stage.is-taken{box-shadow:0 0 0 2px var(--indigo)}'
-    + '.kvm-land path{fill:var(--map-land);stroke:var(--map-border-state);stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}.kvm-land path.is-own{fill:color-mix(in srgb,var(--terracotta) 16%,var(--map-land));stroke:var(--terracotta);stroke-width:1.6}'
+    + '.kvm-land path{fill:var(--map-land);stroke:var(--map-border-state);stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}.kvm-land path.is-own{fill:color-mix(in srgb,var(--terracotta) 16%,var(--map-land));stroke:var(--terracotta);stroke-width:1.6}.kvm-land path.is-whole{fill:color-mix(in srgb,var(--terracotta) 34%,var(--map-land));stroke-width:2.2}'
     + '.kvm-land .kvm-around{fill:var(--map-land-foreign);stroke:var(--map-border-intl);stroke-width:.6}.kvm-sea{fill:var(--map-water)}.kvm-frame{fill:none;stroke:var(--terracotta);stroke-width:1.6;vector-effect:non-scaling-stroke}'
     + '.kvm-names text{font-family:var(--font-ui);font-weight:500;fill:var(--map-label-minor);stroke:var(--map-label-halo);paint-order:stroke;stroke-linejoin:round;text-anchor:middle}.kvm-names text.is-own{font-weight:600;fill:var(--map-label)}.kvm-names text.is-place{font-weight:700;fill:var(--map-label)}'
     + '.kvm-over .kvm-dot{fill:var(--terracotta);stroke:var(--map-label-halo);stroke-width:2.4px;vector-effect:non-scaling-stroke}.kvm-over .kvm-dot.is-district{fill:none;stroke:var(--terracotta)}'
@@ -124,7 +124,7 @@
   function drawn(stage, o, doc) {
     dressed();
     count += 1;
-    var svg = o.svg || (stage.tagName.toLowerCase() === 'svg' ? stage : stage.querySelector('svg')), camera = o.camera || null, places = [].concat(o.place), place = places[0], within = places.map(function (one) { return one.state; }).filter(function (name, index, all) { return all.indexOf(name) === index; });
+    var svg = o.svg || (stage.tagName.toLowerCase() === 'svg' ? stage : stage.querySelector('svg')), camera = o.camera || null, places = [].concat(o.place || []), place = places[0], within = (o.states || places.map(function (one) { return one.state; })).filter(function (name, index, all) { return all.indexOf(name) === index; });
     var first = camera ? camera.get() : svg.getAttribute('viewBox').split(/[\s,]+/).map(Number);
     var home = (o.home || first).slice(), aspect = home[3] / home[2], at = placing(o.geo, o.projection), spots = places.map(function (one) { return at(one.at[0], one.at[1]); });
     var now = first.slice(), run = 0, here = -1, held = null, fingers = {}, spread = 0, taken = false, settle = 0;
@@ -144,7 +144,7 @@
     make('path', { d: drawing(doc.near), 'fill-rule': 'evenodd', 'class': 'kvm-around' }, under);
     var shapes = {};
     doc.states.forEach(function (state) {
-      shapes[state.name] = make('path', { d: drawing(state.points), 'fill-rule': 'evenodd', 'class': within.indexOf(state.name) > -1 ? 'is-own' : '' }, under);
+      shapes[state.name] = make('path', { d: drawing(state.points), 'fill-rule': 'evenodd', 'class': within.indexOf(state.name) > -1 ? (o.states ? 'is-own is-whole' : 'is-own') : '' }, under);
     });
     var frame = make('rect', { 'class': 'kvm-frame', x: home[0], y: home[1], width: home[2], height: home[3] }, over);
     var dots = places.map(function (one, index) { return make('circle', { 'class': 'kvm-dot' + (one.district ? ' is-district' : ''), cx: spots[index][0], cy: spots[index][1] }, over); }), names = make('g', { 'class': 'kvm-names' }, over);
@@ -159,7 +159,7 @@
       var state = step.state && doc.states.filter(function (one) { return one.name === step.state; })[0], box = step.box || (state && state.box) || doc.box;
       return boxed(box[0], box[1], box[2], box[3], 1.08);
     }
-    var steps = [{ name: o.button || 'On the map of India', said: 'India' }].concat(o.steps || within.slice(0, 3).map(function (name) { return { name: name, state: name }; }).concat([{ name: o.homeName || 'This map', start: true }]));
+    var one = o.states && within.length === 1, steps = [{ name: o.button || 'On the map of India', said: 'India', start: !!o.states && !one }].concat(o.steps || (o.states ? within.map(function (name) { return { name: name, state: name, start: one }; }) : within.slice(0, 3).map(function (name) { return { name: name, state: name }; }).concat([{ name: o.homeName || 'This map', start: true }])));
     var views = steps.map(whole), widest = views[0][2] * 1.15, nearest = Math.min(home[2] / (o.nearest || NEAREST), Math.min.apply(0, views.map(function (view) { return view[2]; })));
     var limits = [Math.min(views[0][0], home[0]), Math.min(views[0][1], home[1]), Math.max(views[0][0] + views[0][2], home[0] + home[2]), Math.max(views[0][1] + views[0][3], home[1] + home[3])];
     var items = [];
@@ -193,8 +193,8 @@
         });
         if (stale && Math.abs(ratio - 1) < 0.001) measured();
       } else (o.fades || []).forEach(function (el) { el.style.opacity = clamp(0, (far[1] - ratio) / (far[1] - far[0]), 1); });
-      var out = o.quiet ? !o.quiet(view) : ratio > 1.35;
-      frame.style.display = out && home[2] / k > 26 ? '' : 'none';
+      var out = o.states ? true : o.quiet ? !o.quiet(view) : ratio > 1.35;
+      frame.style.display = out && !o.states && home[2] / k > 26 ? '' : 'none';
       dots.forEach(function (dot, index) {
         dot.style.display = out ? '' : 'none';
         dot.setAttribute('r', (places[index].district ? 9 : 6) * k);

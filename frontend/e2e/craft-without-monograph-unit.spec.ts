@@ -68,10 +68,11 @@ test("the page is the plate at the masthead, the label as h1, what the list reco
   expect(html.match(/data-testid="typographic-plate"/g)).toHaveLength(2);
   expect(html).toContain('data-size="masthead"');
   expect(html.match(/<dt/g)).toHaveLength(4);
+  expect(html.match(/<figure/g)).toHaveLength(1);
   expect(html).toMatch(/<h2[^>]*>Start the research on Farrukhabad Prints<\/h2>/);
   expect(html.match(/href="\/ask\?q=/g)).toHaveLength(3);
   expect(html).toContain("From the KalaVigyan craft list");
-  for (const absent of ['data-testid="chapter-rail"', 'data-testid="cite-this"', "<figure"]) expect(html).not.toContain(absent);
+  for (const absent of ['data-testid="chapter-rail"', 'data-testid="cite-this"']) expect(html).not.toContain(absent);
   expect(html.replace(/<[^>]+>/g, " ")).not.toMatch(GAP_WORDS);
 });
 

@@ -1,6 +1,7 @@
 import { FieldVoicesPart } from "@/components/craft/FieldVoicesPart";
 import { FactGrid } from "@/components/editorial/FactGrid";
 import { Masthead } from "@/components/editorial/Masthead";
+import { StateMap } from "@/components/map/state-map/StateMap";
 import { TypographicPlate } from "@/components/editorial/TypographicPlate";
 import { EmptyState } from "@/components/EmptyState";
 import { buttonLook } from "@/components/ui/button";
@@ -33,6 +34,7 @@ export function CraftWithoutMonograph({ record, voices = null }: { record: Craft
                 <figcaption className="font-ui text-label text-ink-3">{REGISTER_DESCRIPTION_CREDIT}</figcaption>
               </figure>
             ) : null}
+            <StateMap craft={record.name} states={record.states} />
           </section>
         ) : null}
         <FieldVoicesPart first={voices} />

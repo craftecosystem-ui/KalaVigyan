@@ -29,6 +29,7 @@ export type CraftRecordView = {
   place: string | null;
   provenance: string[];
   facts: RecordFact[];
+  states: string[];
   description: string | null;
   start: string;
   questions: RecordQuestion[];
@@ -70,6 +71,10 @@ export function recordFacts(page: CraftPage): RecordFact[] {
   return facts.flatMap(([label, value]) => (value && value.trim() ? [{ label, value }] : []));
 }
 
+export function recordStates(page: CraftPage): string[] {
+  return page.places.some((place) => place.district) ? [] : [...new Set(page.craft.stateOfPractice)];
+}
+
 export function recordQuestions(page: CraftPage): RecordQuestion[] {
   const slug = page.craft.slug;
   return page.suggestedQuestions.slice(0, QUESTIONS_SHOWN).map((question) => ({ question, href: askPagePath({ craft: slug, question }) }));
@@ -90,6 +95,7 @@ export function craftRecordView(page: CraftPage): CraftRecordView {
     place: masthead.place,
     provenance: provenanceParts(masthead.nativeName),
     facts: recordFacts(page),
+    states: recordStates(page),
     description: craft.registerDescription ?? null,
     start: `Start the research on ${masthead.name}`,
     questions: recordQuestions(page)

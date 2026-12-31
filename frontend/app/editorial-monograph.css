@@ -223,6 +223,32 @@
     margin-bottom: 0.875rem;
   }
 
+  .kv-state-map {
+    width: 100%;
+    max-width: 640px;
+    margin-top: 2rem;
+  }
+
+  .kv-state-map > svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--rule);
+    background: var(--map-water);
+  }
+
+  @media print {
+    .kv-state-map:not(:has(> .kvm-stage)) {
+      display: none;
+    }
+  }
+
+  @media (scripting: none) {
+    .kv-state-map {
+      display: none;
+    }
+  }
+
   .kv-unc-start {
     width: 100%;
     max-width: 860px;
