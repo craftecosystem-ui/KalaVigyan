@@ -50,3 +50,23 @@ test("nothing is closed on a wide window, and print shows what the phone closes"
   const hidden = await page.locator("#fig-quiz .qz-list > li, .kv-fold .src-line").evaluateAll((all) => all.filter((el) => !el.getBoundingClientRect().height).length);
   expect(hidden).toBe(0);
 });
+
+test("a window that was narrow and is wide again stands as one opened wide", async ({ page }) => {
+  const stands = () =>
+    page.evaluate(() => ({
+      feet: [...document.querySelectorAll("main .fig-foot")].map((foot) => `${foot.closest("figure")?.id}: ${[...foot.children].map((el) => `${el.localName}.${el.classList[0] ?? ""}`).join(" ")}`),
+      sources: [...document.querySelectorAll("main .kv-sources *")].filter((el) => !el.closest("li")).map((el) => el.localName),
+      off: document.querySelectorAll(".kv-cr-off").length
+    }));
+  await opened(page, DESK);
+  const wide = await stands();
+  expect(wide.feet.length).toBeGreaterThan(10);
+  await opened(page, PHONE);
+  const folds = await page.locator(".kv-fold").count();
+  expect(folds).toBeGreaterThan(10);
+  await page.setViewportSize({ width: DESK, height: 900 });
+  await expect(page.locator(".kv-fold")).toHaveCount(0);
+  expect(await stands()).toEqual(wide);
+  await page.setViewportSize({ width: PHONE, height: 844 });
+  await expect(page.locator(".kv-fold")).toHaveCount(folds);
+});

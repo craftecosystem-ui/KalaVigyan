@@ -117,7 +117,8 @@ the right.
 ## What the kit does on a phone, by itself
 
 `kit/phone.js` works on the page as it stands, below 768 px; the markup is never changed for it. Wider windows and
-print show everything open, as written.
+print show everything open, as written. A window that becomes wide again, or comes back
+from printing, gets its page back as written: the folds are taken out, and put in again when it is narrow.
 
 | What | By itself | To say otherwise |
 |---|---|---|

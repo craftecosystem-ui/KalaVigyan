@@ -252,7 +252,6 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 
   .kv-wide .kv-fig .fig-foot > .src-line,
-  .kv-wide .kv-fig .fig-foot > .kv-fold > .src-line,
   .kv-wide .plate .credit {
     max-width: 30em;
   }
@@ -340,30 +339,15 @@ main#kv-main:has(.fig-stage.bleed) {
     margin: 0;
   }
 
-  body.kv-wide .kv-fig > .fig-foot > .src-line,
-  body.kv-wide .kv-fig > .fig-foot > .kv-fold:has(> .src-line) {
+  body.kv-wide .kv-fig > .fig-foot > .src-line {
     flex: 1 1 24em;
     max-width: 37em;
     margin: 0;
   }
 
-  body.kv-wide .kv-fig > .fig-foot > .src-line:has(> b:nth-of-type(4)),
-  body.kv-wide .kv-fig > .fig-foot > .kv-fold:has(> .src-line > b:nth-of-type(4)) {
+  body.kv-wide .kv-fig > .fig-foot > .src-line:has(> b:nth-of-type(4)) {
     flex-basis: 40em;
     max-width: 64em;
-  }
-
-  body.kv-wide .kv-fig > .fig-foot > .kv-fold:has(> .src-line) {
-    font-size: var(--text-caption);
-  }
-
-  body.kv-wide .kv-fig > .fig-foot > .kv-fold > .src-line {
-    max-width: none;
-    margin: 0;
-  }
-
-  body.kv-wide .kv-fig > .fig-foot > .src-line:has(> b:nth-of-type(4)),
-  body.kv-wide .kv-fig > .fig-foot > .kv-fold > .src-line:has(> b:nth-of-type(4)) {
     columns: 2 20em;
     column-gap: var(--space-6);
   }
@@ -1507,12 +1491,7 @@ main#kv-main:has(.fig-stage.bleed) {
     grid-column: 1 / -1;
   }
 
-  .kv-wide .kv-fig.kv-made .fig-foot > .kv-fold:has(> .src-line) {
-    max-width: none;
-  }
-
-  .kv-wide .kv-fig.kv-made .fig-foot > :is(.src-line, .mk-data),
-  .kv-wide .kv-fig.kv-made .fig-foot > .kv-fold > .src-line {
+  .kv-wide .kv-fig.kv-made .fig-foot > :is(.src-line, .mk-data) {
     max-width: none;
     columns: 3 18rem;
     column-gap: var(--space-6);
