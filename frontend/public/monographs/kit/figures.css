@@ -1516,3 +1516,50 @@ main#kv-main:has(.fig-stage.bleed) {
 .mk-more .mk-body p {
   break-inside: avoid;
 }
+
+@media print {
+  body.kv-wide {
+    zoom: 0.8;
+  }
+
+  .kv-wide .kv-fig,
+  .kv-wide .kv-fig.full,
+  .kv-wide .kv-fig .fig-body {
+    break-inside: auto;
+  }
+
+  .kv-wide .kv-fig .fig-notes {
+    columns: 2;
+    column-gap: 10mm;
+  }
+
+  .kv-wide .fig-notes > *,
+  .kv-wide .fig-drawing > *,
+  .kv-wide tr,
+  .kv-wide dl > div {
+    break-inside: avoid;
+  }
+
+  .kv-wide .plate .ph[style*="--kv-shape"] {
+    max-inline-size: calc(135mm * var(--kv-shape));
+  }
+
+  .kv-wide .kv-fig .fig-drawing > svg {
+    max-height: 190mm;
+  }
+
+  .chapter-no,
+  .kicker {
+    break-after: avoid;
+  }
+
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .kv-wide .kv-btn,
+  .kv-wide input[type="range"] {
+    display: none;
+  }
+}

@@ -8,11 +8,19 @@
 
   function wait(ms) { return new Promise(function (done) { setTimeout(done, ms); }); }
 
+  function shaped() {
+    document.querySelectorAll('.plate .ph').forEach(function (frame) {
+      var box = frame.getBoundingClientRect();
+      if (box.width > 40 && box.height > 40) frame.style.setProperty('--kv-shape', (box.width / box.height).toFixed(3));
+    });
+  }
+
   function dressed() {
     if (before) return;
     before = { looks: {}, folded: [] };
     Object.keys(LOOKS).forEach(function (name) { before.looks[name] = root.getAttribute(name); root.setAttribute(name, LOOKS[name]); });
     document.querySelectorAll('main details:not([open])').forEach(function (fold) { before.folded.push(fold); fold.open = true; });
+    shaped();
     root.setAttribute('data-kv-printing', '');
   }
 
