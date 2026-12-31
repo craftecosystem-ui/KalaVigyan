@@ -5,6 +5,7 @@ import { TextLink } from "@/components/ui/TextLink";
 import type { FieldTranscript, TranscriptLine, TranscriptSpeaker } from "@/lib/fieldVoicesContract";
 import { MACHINE_TRANSLATION, voiceScript } from "@/lib/fieldVoicesView";
 import { formatClock, formatDate } from "@/lib/format";
+import { shownWords } from "@/lib/heldWriting";
 
 const UNKNOWN_SPEAKER = "Speaker";
 const ROLE_LABEL: Record<NonNullable<TranscriptSpeaker["role"]>, string> = { ARTISAN: "artisan", DESIGNER: "designer", RESEARCHER: "researcher", OTHER: "speaker" };
@@ -56,17 +57,21 @@ function Part({ id, title, children }: { id: string; title: string; children: Re
 }
 
 function TranscriptRow({ line, speaker }: { line: TranscriptLine; speaker: string }) {
+  const words = shownWords(line.text);
+  const english = line.english === line.text ? null : shownWords(line.english);
   return (
     <li className="kv-two-tongues grid min-w-0 gap-1.5 border-b border-rule py-4">
       <p className="font-ui text-label text-ink-3">
         <span className="font-semibold text-ink-2">{speaker}</span> · <span className="lining-nums tabular-nums">{line.locator}</span>
       </p>
-      <p lang={line.language} dir="auto" data-script={voiceScript(line.text, line.language)} className="max-w-measure font-reading text-body text-ink-1">
-        {line.text}
-      </p>
-      {line.english && line.english !== line.text ? (
+      {words ? (
+        <p lang={line.language} dir="auto" data-script={voiceScript(words, line.language)} className="max-w-measure font-reading text-body text-ink-1">
+          {words}
+        </p>
+      ) : null}
+      {english ? (
         <p lang="en" className="max-w-measure font-reading text-body-sm text-ink-2">
-          {line.english}
+          {english}
           {line.englishSource === "MACHINE" ? <span className="ms-2 font-ui text-caption text-ink-3">{MACHINE_TRANSLATION}</span> : null}
         </p>
       ) : null}
@@ -75,6 +80,7 @@ function TranscriptRow({ line, speaker }: { line: TranscriptLine; speaker: strin
 }
 
 export function FieldTranscriptView({ transcript }: { transcript: FieldTranscript }) {
+  const english = shownWords(transcript.english);
   const speakers = new Map(transcript.speakers.map((speaker) => [speaker.key, speaker]));
   return (
     <article className="grid min-w-0 gap-10">
@@ -99,10 +105,10 @@ export function FieldTranscriptView({ transcript }: { transcript: FieldTranscrip
           ))}
         </ol>
       </Part>
-      {transcript.english ? (
+      {english ? (
         <Part id="english-heading" title="In English">
           <p lang="en" className="max-w-measure whitespace-pre-line font-reading text-body text-ink-1">
-            {transcript.english}
+            {english}
           </p>
           {transcript.englishSource === "MACHINE" ? <p className="font-ui text-label text-ink-3">{MACHINE_TRANSLATION}</p> : null}
         </Part>

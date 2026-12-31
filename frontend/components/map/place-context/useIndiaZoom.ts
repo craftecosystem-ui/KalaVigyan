@@ -3,14 +3,11 @@
 import { useEffect, type RefObject } from "react";
 
 export type IndiaPlace = { name: string; at: readonly [number, number]; state: string; district?: boolean };
-export type IndiaZoom = {
-  geo: readonly [number, number, number, number, number, number, number, number];
-  place: readonly IndiaPlace[];
-  homeName: string;
-  loose: true;
-};
+type Geo = readonly [number, number, number, number, number, number, number, number];
+export type IndiaZoom = { geo: Geo; place: readonly IndiaPlace[]; homeName: string; loose: true };
+export type StateZoom = { geo: Geo; states: readonly string[]; least: number; loose: true };
 
-type KitMap = { attach: (stage: Element, options: IndiaZoom) => Promise<unknown> };
+type KitMap = { attach: (stage: Element, options: IndiaZoom | StateZoom) => Promise<unknown> };
 
 declare global {
   interface Window {
@@ -40,7 +37,7 @@ function kitMap(): Promise<KitMap> {
   return asked;
 }
 
-export function zoomWhenNear(map: Element, zoom: IndiaZoom): () => void {
+export function zoomWhenNear(map: Element, zoom: IndiaZoom | StateZoom, margin = NEAR): () => void {
   if (typeof IntersectionObserver === "undefined") return () => {};
   const near = new IntersectionObserver(
     (entries) => {
@@ -50,7 +47,7 @@ export function zoomWhenNear(map: Element, zoom: IndiaZoom): () => void {
         .then((kit) => (map.isConnected ? kit.attach(map, zoom) : null))
         .catch((cause: unknown) => console.error("The map of India did not load", cause));
     },
-    { rootMargin: NEAR }
+    { rootMargin: margin }
   );
   near.observe(map);
   return () => near.disconnect();
