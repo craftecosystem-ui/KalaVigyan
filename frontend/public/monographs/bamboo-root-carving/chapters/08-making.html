@@ -220,7 +220,7 @@
 @media (min-width: 1200px) {
   #fig-mk-inch .fig-foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); align-items: start; }
   #fig-mk-inch .fig-foot > .fig-cap { grid-column: 1; grid-row: 1; }
-  #fig-mk-inch .fig-foot > .src-line { grid-column: 2; grid-row: 1; margin-top: 0; }
+  #fig-mk-inch .fig-foot > .src-line, #fig-mk-inch .fig-foot > .kv-fold:has(> .src-line) { grid-column: 2; grid-row: 1; margin-top: 0; }
   #fig-mk-inch .fig-foot > .fig-status { grid-column: 1 / -1; grid-row: 3; }
   #fig-mk-inch .fig-foot > .fig-table { grid-column: 2; grid-row: 2; margin-top: var(--space-3); }
   #making .mk-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); }
