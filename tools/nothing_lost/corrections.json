@@ -133,6 +133,18 @@
   },
   {
     "page": "agra-marble-inlay",
+    "redrawn": "fig-air-deposit",
+    "reason": "The two flat grey squares are the same marble in drawn stone, their specks covering the same shares, 0.73 and 0.057; every label, the ruler, the ranges and both buttons stand. Above them stands one great piece of marble at five places."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "fig-air-deposit",
+    "was": "A year of burning, on the Taj’s marble: rubbish burnt in the open covers 0.73 of a surface, dung cakes 0.057",
+    "now": "From white to black crust: what the air can do to one piece of marble, and a year of burning on the Taj’s own: rubbish burnt in the open covers 0.73 of a surface, dung cakes 0.057",
+    "reason": "The old heading stands word for word in its second half but for “A year of burning, on the Taj’s marble”, now “a year of burning on the Taj’s own”; the first half names the new piece above."
+  },
+  {
+    "page": "agra-marble-inlay",
     "redrawn": "fig-mak-pit",
     "reason": "Fig. 25: the two pits are drawn anew as cut stone with benches, blocks, light and people at scale; every label, both scales, the four depths, the crane, the rope and bucket and the three years stand."
   },
