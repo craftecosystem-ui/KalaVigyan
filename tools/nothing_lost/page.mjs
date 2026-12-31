@@ -7,7 +7,6 @@ export function servedItems(given) {
   const [quotes, tallies] = [names.quotes(), names.tallies()];
   const shaped = window.kvShapedIn ? window.kvShapedIn(root, shapes) : [];
   const redrawn = new Set(shaped.filter((el, at) => el && shapes[at].redrawn));
-  const replaced = new Set(shaped.flatMap((el, at) => (el && shapes[at].pictures ? [...el.querySelectorAll("img, source")].filter((node) => shapes[at].pictures.includes(node.getAttribute("src") ?? node.getAttribute("srcset"))) : [])));
   const moved = new Map(shaped.flatMap((el, at) => (el && shapes[at].moved ? [[el, []]] : [])));
   names.rewritten(root);
   const corrected = corrections.length ? window.kvCorrectedIn(root, corrections, side) : [];
@@ -61,7 +60,7 @@ export function servedItems(given) {
       if (text) put(`text | ${text}`);
       return;
     }
-    if (node.nodeType !== 1 || replaced.has(node) || node.matches("style, template, [data-drawing]")) return;
+    if (node.nodeType !== 1 || node.matches("style, template, [data-drawing]")) return;
     if (node.hasAttribute("data-notes")) {
       for (const note of node.children) notes.add(`source beside a passage | ${flat(note.textContent)}`);
       return;
@@ -105,10 +104,7 @@ export function servedItems(given) {
 
 export function installEyes({ known: before, corrections = [], shapes = [], side = "was" } = {}) {
   const root = document.querySelector("main");
-  (window.kvShapedIn ? window.kvShapedIn(root, shapes) : []).forEach((el, at) => {
-    el?.setAttribute(shapes[at].redrawn ? "data-kv-redrawn" : "data-kv-moved", "");
-    if (el && shapes[at].pictures) for (const img of el.querySelectorAll("img")) if (shapes[at].pictures.includes(img.getAttribute("src"))) img.setAttribute("data-kv-replaced", "");
-  });
+  (window.kvShapedIn ? window.kvShapedIn(root, shapes) : []).forEach((el, at) => el?.setAttribute(shapes[at].redrawn ? "data-kv-redrawn" : "data-kv-moved", ""));
   const known = before && new Set(before.ids);
   const knownSources = before && new Set(before.sources);
   const knownCredits = before && new Set(before.credits);
@@ -128,7 +124,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     return box.width > 0 && box.height > 0 && el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
   };
   const all = (selector) => {
-    const found = [...root.querySelectorAll(selector)].filter((el) => !added(el) && !el.closest("[data-kv-uncovers], [data-kv-replaced]") && !el.closest("[data-kv-redrawn] svg:not([role=button], [role=slider])"));
+    const found = [...root.querySelectorAll(selector)].filter((el) => !added(el) && !el.closest("[data-kv-uncovers]") && !el.closest("[data-kv-redrawn] svg:not([role=button], [role=slider])"));
     return [...found.filter((el) => !el.closest("[data-kv-moved]")), ...found.filter((el) => el.closest("[data-kv-moved]"))];
   };
   const dayOfReading = (said) => said.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");

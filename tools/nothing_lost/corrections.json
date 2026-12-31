@@ -14,6 +14,60 @@
     "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
   },
   {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "combining hand block printing with resist",
+    "now": "a unique combination of hand block printing and resist",
+    "reason": "The source’s own word, unique, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "A 28",
+    "now": "A 29",
+    "reason": "One source more, [70], for the pale yellow of the vat."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "fig1",
+    "was": "There the dye is leucoindigo, soluble and pale yellow, and it soaks into the",
+    "now": "and it soaks into the",
+    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "rp-blue",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
+    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "model",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "and soluble, with an affinity for the",
+    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "blue",
+    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
+    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
+    "reason": "The count of source [8], only three, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "sources",
+    "was": "They are counted apart from the 44 sources of this answer.",
+    "now": "They are counted apart from the 45 sources of this answer.",
+    "reason": "One source more, [70], for the pale yellow of the vat."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "redrawn": "c-tl",
+    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
+  },
+  {
     "page": "agates-of-cambay",
     "moved": "#fig-lit-stone",
     "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
@@ -2313,6 +2367,13 @@
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is",
+    "now": "In drying films generally, a layer that is thin enough does not crack at all. Above that thickness the cracks stand about as far apart as the layer is",
+    "reason": "Said anew: the finding first, every number kept"
+  },
+  {
     "page": "bamboo-root-carving",
     "redrawn": "fig-mkt-roads",
     "reason": "The twenty roads run out from the carver on the floor over painted land, each with its words at its end; every word, dot and ring of the old line stays."
@@ -3058,6 +3119,18 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-vine",
+    "reason": "The vine runs the full width with ten flowers, one for each stage, instead of five; the five stages it had keep their words and stand in their places, and the bowl is the same photograph."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-vine",
+    "was": "in its first four flowers are drawn",
+    "now": "in its first nine flowers are drawn",
+    "reason": "The vine has ten flowers now, and only the last holds a photograph."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-making-stages",
     "reason": "The ten stages stand on one drawn bench over the full width, with two hands adapted from the photographs of the work; the reader presses the ash, turns the mould over and brushes. Every word stands."
   },
@@ -3439,13 +3512,6 @@
   },
   {
     "page": "konark-stone-carving",
-    "figure": "fig-scale-stair",
-    "was": "An Odisha stone carver at the Centre’s workshop said people carve Durga on lentils, on masoor dal, and even on",
-    "now": "People carve Durga on lentils, a carver said, on masoor dal, and even on",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
     "figure": "fig-stone-names",
     "was": "An Odisha stone carver at the Centre’s workshop said muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, and soft stone from",
     "now": "Muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, an Odisha stone carver at the Centre’s workshop said, and soft stone from",
@@ -3491,34 +3557,6 @@
     "figure": "fig-which-mountain",
     "was": "An Odisha stone carver at the Centre’s workshop said stone differs with the mountain it comes out of, and that since stone from one mountain once turned out bad, carvers ask those who bring stone which mountain it came",
     "now": "Stone differs with the mountain it comes out of. Stone from one mountain once turned out bad, an Odisha stone carver at the Centre’s workshop said, and since then carvers ask those who bring stone which mountain it came",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "quarry",
-    "was": "An Odisha stone carver at the Centre's workshop said the soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, and is extracted at Dhaukota from mountain",
-    "now": "The soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, a carver said, and is extracted at Dhaukota from mountain",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-quarry-year",
-    "was": "An Odisha stone carver at the Centre's workshop said that for at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, so carvers keep stone in stock at",
-    "now": "For at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, a carver said, so carvers keep stone in stock at",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-quarry-year",
-    "was": "An Odisha stone carver at the Centre's workshop said in the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, and stone emerges from deep inside once the topsoil is dug",
-    "now": "In the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, a carver said, and stone emerges from deep inside once the topsoil is dug",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-quarry-year",
-    "was": "An Odisha stone carver at the Centre's workshop said peak demand comes in the winter months, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer",
-    "now": "Demand peaks in the winter months, a carver said, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -3593,13 +3631,6 @@
   },
   {
     "page": "konark-stone-carving",
-    "figure": "fig-pencil-line",
-    "was": "An Odisha stone carver at the Centre’s workshop said the pencil sketch on the stone is scored over with a tool, because the pencil rubs off as the work goes",
-    "now": "The pencil sketch on the stone is scored over with a tool, a carver said, because the pencil rubs off as the work goes",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
     "figure": "fig-pointing",
     "was": "An Odisha stone carver at the Centre’s workshop said a large commission is first modelled in clay, then cast in fibre once the clay model is approved, and only then carved in stone, enlarged accurately with a three-dimensional pointing",
     "now": "A large commission is first modelled in clay, then cast in fibre once the clay model is approved, an Odisha stone carver at the Centre’s workshop said. Only then is it carved in stone, enlarged accurately with a three-dimensional pointing",
@@ -3649,13 +3680,6 @@
   },
   {
     "page": "konark-stone-carving",
-    "figure": "fig-tagi-gunati",
-    "was": "An Odisha stone carver at the Centre’s workshop said that if the guna is not struck properly, its sharpness will be",
-    "now": "Strike the guna wrongly, a carver said, and its sharpness will be",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
     "figure": "fig-mallet-hammer",
     "was": "An Odisha stone carver at the Centre’s workshop said a wooden mallet is used on soft stone and a different hammer on hard",
     "now": "Soft stone takes a wooden mallet, an Odisha stone carver at the Centre’s workshop said, and a different hammer goes to hard",
@@ -3666,13 +3690,6 @@
     "figure": "fig-blacksmith",
     "was": "Odisha stone carvers at the Centre’s workshop said a specialised chisel reaches the workshop only when a blacksmith makes and supplies it, and that in Puri the blacksmith is one family of five",
     "now": "A specialised chisel reaches the workshop only when a blacksmith makes and supplies it, Odisha stone carvers at the Centre’s workshop said, and in Puri the blacksmith is one family of five",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-ghasa",
-    "was": "An Odisha stone carver at the Centre’s workshop said that when a chisel’s sharpness is lost, it goes back to the sharpening stone, the",
-    "now": "When a chisel’s sharpness is lost, a carver said, it goes back to the sharpening stone, the",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -3708,13 +3725,6 @@
     "figure": "fig-murti-price",
     "was": "An Odisha stone carver at the Centre’s workshop said a piece costs stone at 60 rupees a kilo, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
     "now": "A piece costs stone at 60 rupees a kilo, an Odisha stone carver at the Centre’s workshop said, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-seven-hundred-grams",
-    "was": "An Odisha stone carver at the Centre’s workshop said the waste stone is thrown away, or spread over pits and potholes on unpaved roads to level",
-    "now": "The waste stone is thrown away, a carver said, or spread over pits and potholes on unpaved roads to level",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -3821,20 +3831,6 @@
   },
   {
     "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, and then the piece is rubbed down, which means cleaning it",
-    "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, a carver said, and then the piece is rubbed down, which means cleaning it",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "fig-murti-stages",
-    "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece the carvers can reproduce",
-    "now": "By keeping one finished piece, a carver said, the carvers can reproduce",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
     "moved": "A carved stone Buddha head on a stepped base, outdoors",
     "reason": "The credits stand in the order of the page, where the wheel now comes first."
   },
@@ -3842,6 +3838,1824 @@
     "page": "konark-stone-carving",
     "redrawn": "fig-how-many",
     "reason": "Each count is tied to its own source line, so that on a wide window it stands at the end of its own leader; every line, number and word is there."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-murti-stages",
+    "reason": "The seven small heads are one large murti in which the seven states meet; the seven tracings stand in the table under it, and every word is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "One source puts the Jataka Tales at Dhauli and a panel on the Buddha’s life at Milton Keynes; Paramparik",
+    "now": "The Indian Express puts Sudarshan Sahoo’s Jataka Tales at the Dhauli Peace Pagoda and a stone panel on the Buddha’s life at Milton Keynes; Paramparik",
+    "reason": "The line names the newspaper it rests on and the sculptor it speaks of."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "answer",
+    "was": "stone policy sorts",
+    "now": "Artisan Grade Stone Policy of 2021 sorts",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-one-blow",
+    "was": "rock of fine flattened",
+    "now": "sedimentary rock of fine flattened sands and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-one-blow",
+    "was": "A carver",
+    "now": "An Odisha stone carver",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-one-blow",
+    "was": "carver said,",
+    "now": "Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "Its panels",
+    "now": "Konark’s panels",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "Odisha’s temples of the 8th to 13th centuries, but has been most discussed at",
+    "now": "most of Odisha’s medieval temples, of the 8th to 13th centuries CE, but has been an especially prominent subject in discussions of Konark’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "Konark.",
+    "now": "sculpture.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "temple,",
+    "now": "Surya Temple at Konarak,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "the union",
+    "now": "symbolising the union",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "Eastern Ganga relief of a loving couple, in ferruginous stone, stands 182.9 cm",
+    "now": "relief of a loving couple, a mithuna, of the Eastern Ganga dynasty, in ferruginous stone, stands 182.9 cm high and graced a Hindu",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "high.",
+    "now": "temple.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replicas",
+    "was": "a vine-stem scroll with",
+    "now": "in relief a continuous vine-stem scroll with, from left to right,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-dance-poses",
+    "was": "postures found in",
+    "now": "typical postures found in female",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-dance-poses",
+    "was": "figure had evolved over 700 years, each century giving her a distinctive dress and",
+    "now": "figure, so prolific at Konark, had evolved over 700 years, each century giving her a distinctive dress and ornament that testified to changing medieval",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-dance-poses",
+    "was": "ornament.",
+    "now": "fashions.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-dance-poses",
+    "was": "was built in",
+    "now": "is a modern construction, engineered during",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-dance-poses",
+    "was": "because the Abhinaya Darpana’s positions could not describe those",
+    "now": "for Odissi because the Abhinaya Darpana’s positions could not describe the permutations actually",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-scale-stair",
+    "was": "An Odisha stone carver at the Centre’s workshop said people carve Durga on lentils,",
+    "now": "People carve Durga on lentils, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-scale-stair",
+    "was": "Carvers at the",
+    "now": "Odisha stone carvers at the Centre’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-wheel",
+    "was": "decorated wheels but a team of six horses, and World History Encyclopedia’s introduction a chariot of",
+    "now": "wheels decorated with symbolic designs but a team of six horses, and World History Encyclopedia’s introduction describes the temple as conceived as a giant stone chariot with",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-wheel",
+    "was": "wheel as a sundial of 8 major spokes dividing the day,",
+    "now": "large wheel, with identical sundials on the east and west, as a sundial of 8 major spokes dividing the day into 8 equal parts,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-wheel",
+    "was": "shows the seated Surya",
+    "now": "of Konarak’s Black Pagoda shows the seated Sun God, Surya,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "for detailed delicate carvings are generally khondalites and",
+    "now": "are generally khondalites and granites, for detailed delicate",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "granites.",
+    "now": "carvings.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "India’s Minerals Yearbook defines soapstone as a massive talcose rock of variable talc, usually 50%, soft and soapy, and counts Odisha among the states holding India’s talc, steatite and",
+    "now": "IBM’s Indian Minerals Yearbook defines soapstone as a massive talcose rock of variable talc, usually 50%, soft and soapy, and counts Odisha among the states holding India’s talc, steatite and soapstone",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "soapstone.",
+    "now": "resources.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "The Yearbook says commercial",
+    "now": "India’s Minerals Yearbook says commercial",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-names",
+    "was": "The Yearbook says soapstone,",
+    "now": "India’s Minerals Yearbook says soapstone,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-temple-stones",
+    "was": "sized",
+    "now": "sized, the review says, in thickness and width",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-temple-stones",
+    "was": "Chlorite was",
+    "now": "A review of Konark’s construction says chlorite was",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-temple-stones",
+    "was": "rafted",
+    "now": "carried long distances by rafts",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-lost-stones",
+    "was": "carver said the",
+    "now": "Odisha stone carver at the Centre’s workshop said the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-lost-stones",
+    "was": "carver said, because carvers were told",
+    "now": "Odisha stone carver at the Centre’s workshop said, because, the carver was told,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-uses",
+    "was": "Mayurbhanj,",
+    "now": "Moyurbanj (Mayurbhanj),",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-water-vein",
+    "was": "The carver",
+    "now": "An Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-grain",
+    "was": "district’s Eastern Ghat rocks, khondalite among them, are foliated north-east to south-west, their joint planes aligned the same",
+    "now": "district’s Eastern Ghat Supergroup rocks, khondalite among them, are foliated north-east to south-west, their joint planes aligned the same",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-four-tests",
+    "was": "a carver at the workshop said, and",
+    "now": "an Odisha stone carver at the Centre’s workshop said, and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-slice-block",
+    "was": "a sculptor",
+    "now": "the sculptor Arun Yogiraj",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-flaw-price",
+    "was": "carver said flawed",
+    "now": "Odisha stone carver at the Centre’s workshop said flawed",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "quarry",
+    "was": "An Odisha stone carver at the Centre's workshop said the soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri,",
+    "now": "The soft stone they carve is found in Keonjhar district, 300 to 350 kilometres beyond Puri, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said that for at least 4 months, between June and September, stone is not available because the quarries fill with rainwater,",
+    "now": "For at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "Centre's field meeting another",
+    "now": "Centre’s field meeting another Odisha stone carver",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said in the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face,",
+    "now": "In the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-quarry-year",
+    "was": "An Odisha stone carver at the Centre's workshop said peak demand comes in the winter months,",
+    "now": "Demand peaks in the winter months, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-moving-block",
+    "was": "said rather",
+    "now": "Odisha stone carver said that rather",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-truing-base",
+    "was": "says",
+    "now": "of Bhubaneswar’s stone carving cluster says",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-truing-base",
+    "was": "carver said,",
+    "now": "Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-truing-base",
+    "was": "Carvers at the",
+    "now": "Odisha stone carvers at the Centre’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-centre-line",
+    "was": "the carver said, and a",
+    "now": "an Odisha stone carver at the Centre’s workshop said, and a",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-centre-line",
+    "was": "carver draws",
+    "now": "Odisha stone carver at the Centre’s workshop draws",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-centre-line",
+    "was": "carver said measurements",
+    "now": "Odisha stone carver at the Centre’s workshop said measurements",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-centre-line",
+    "was": "a carver said, so",
+    "now": "an Odisha stone carver at the Centre’s workshop said, so",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pencil-line",
+    "was": "An Odisha stone carver at the Centre’s workshop said the pencil sketch on the stone is scored over with a tool,",
+    "now": "The pencil sketch on the stone is scored over with a tool, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pointing",
+    "was": "carver said a",
+    "now": "Odisha stone carver at the Centre’s workshop said a",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pointing",
+    "was": "describes",
+    "now": "on the Bhubaneswar project describes",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped,",
+    "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "Another carver",
+    "now": "A Puri carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "carver said a",
+    "now": "Odisha stone carver at the Centre’s workshop said a",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece",
+    "now": "By keeping one finished piece, a Baleswar carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "carver who leads a team on large works said",
+    "now": "Balasore carver who leads a team on large works said in the Centre’s expert–artisan session",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-orders",
+    "was": "carver at",
+    "now": "Odisha stone carver at",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-kilo-balance",
+    "was": "a carver gave",
+    "now": "an Odisha stone carver gave",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-kilo-balance",
+    "was": "a carver said,",
+    "now": "an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "carver said, because",
+    "now": "Odisha stone carver at the Centre’s workshop said, because",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "a carver said diamond",
+    "now": "an Odisha stone carver said diamond",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "carver said, and",
+    "now": "Odisha stone carver at the Centre’s workshop said, and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "a carver said,",
+    "now": "an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "a carver said a carved piece within one and a half feet took",
+    "now": "an Odisha stone carver said a carved piece within one and a half feet took at least",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-time-map",
+    "was": "said a group",
+    "now": "Odisha stone carver there said a group",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-machine-hand",
+    "was": "a carver said, has",
+    "now": "an Odisha stone carver at the Centre’s workshop said, has",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-machine-hand",
+    "was": "a carver said:",
+    "now": "an Odisha stone carver at the Centre’s workshop said:",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-machine-hand",
+    "was": "feet, a carver",
+    "now": "feet, an Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-machine-hand",
+    "was": "a carver said, the",
+    "now": "an Odisha stone carver at the Centre’s workshop said, the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-finish",
+    "was": "polished, a carver",
+    "now": "polished, an Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-finish",
+    "was": "a carver said, because thick paper would pit all of the surface,",
+    "now": "an Odisha stone carver at the Centre’s workshop said, because if the paper is thick all of the surface will become pitted,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-finish",
+    "was": "a carver said polishing",
+    "now": "an Odisha stone carver said polishing",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-finish",
+    "was": "carver said the",
+    "now": "Puri carver said the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-raking-sun",
+    "was": "a carver",
+    "now": "an Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-repairs",
+    "was": "a carver said, since",
+    "now": "an Odisha stone carver at the Centre’s workshop said, since",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-repairs",
+    "was": "a carver said, because",
+    "now": "an Odisha stone carver at the Centre’s workshop said, because",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-repairs",
+    "was": "carver said that",
+    "now": "Odisha stone carver at the Centre’s workshop said that",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-repairs",
+    "was": "at the Centre’s workshop named",
+    "now": "from Baleswar, at the Centre’s workshop, named",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-repairs",
+    "was": "a carver said a",
+    "now": "an Odisha stone carver said a",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-blow-too-many",
+    "was": "a carver at the Centre’s workshop said:",
+    "now": "an Odisha stone carver at the Centre’s workshop said:",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "a carver said",
+    "now": "an Odisha stone carver said",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "carver who",
+    "now": "Puri carver who",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "and the modern",
+    "now": "the study says, and the modern",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-kits",
+    "was": "Odisha’s",
+    "now": "Wikipedia’s article on Odisha’s stone carving says, Odisha’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-tagi-gunati",
+    "was": "a carver said",
+    "now": "an Odisha stone carver said",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-blacksmith",
+    "was": "A carver said the guna tikki and tagi are not sold in the market but",
+    "now": "An Odisha stone carver from Puri at the Centre’s workshop said the guna tikki and tagi are not available in the market but are",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-ghasa",
+    "was": "a carver said",
+    "now": "an Odisha stone carver from Puri said",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-ghasa",
+    "was": "An Odisha stone carver at the Centre’s workshop said that when a chisel’s sharpness is lost,",
+    "now": "When a chisel’s sharpness is lost, an Odisha stone carver from Puri at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-ghasa",
+    "was": "expert–artisan session’s transcription of the same carver’s words says the sand coming out of the soft stone destroys the tool’s sharpness completely, before it is",
+    "now": "transcription of the Centre’s expert–artisan session gives the same Puri carver’s line on the sandstone used for sharpening differently: the sand coming out of the soft stone destroys the tool’s sharpness completely, and it is then",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-diamond-brass",
+    "was": "carver said in",
+    "now": "Puri carver said in",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-diamond-brass",
+    "was": "carver said using",
+    "now": "Odisha stone carver at the Centre’s workshop said using",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "upper",
+    "now": "upper part, and that the ASI was seriously considering removing",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "part.",
+    "now": "it.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "through over",
+    "now": "the Jagamohan’s western wall, through over",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-sand-hall",
+    "was": "was moist",
+    "now": "drilled from the Jagamohan was moist",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replica-original",
+    "was": "About 40 per cent of the jagamohana’s northern and southern walls",
+    "now": "Around 40 per cent of the northern and southern walls of the Konark Sun Temple’s jagamohana",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replica-original",
+    "was": "only plain",
+    "now": "only plain slabs for damaged",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-replica-original",
+    "was": "slabs.",
+    "now": "portions.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "land",
+    "was": "says Orissa's",
+    "now": "of the Bhubaneswar cluster says Orissa's",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-map",
+    "was": "The GI journal names",
+    "now": "For the registered goods, the GI journal names",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-map",
+    "was": "Odisha's stone carving is practised by artisans mainly at Puri, Bhubaneswar and Lalitgiri in Cuttack district,",
+    "now": "Odisha’s stone carving is practised by artisans mainly at Puri, Bhubaneswar and Lalitgiri in Cuttack district, Odisha Tourism says,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-map",
+    "was": "carver named",
+    "now": "Odisha stone carver at the Centre’s workshop named",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-stone-map",
+    "was": "said",
+    "now": "Odisha stone carver at the Centre’s workshop said",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-pathuria-sahi",
+    "was": "Centre's field meeting an Odisha stone carver said Pathuria Sahi lies near the Jagannath temple, and its families",
+    "now": "Centre’s field meeting an Odisha stone carver from Puri said the Jagannath temple, near Pathuria Sahi, can be seen completely from the top of the carver’s house there, and that the families of Pathuria Sahi",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "are found in the caves",
+    "now": "in Odisha are found in the cave temples",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "when the Kalinga School",
+    "now": "when the Kalinga School flourished, and says families have since passed the tradition on from generation to",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "flourished.",
+    "now": "generation.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "architecture and sculpture, to the third quarter of the 11th century, under the",
+    "now": "architectural and sculptural embellishments, to the third quarter of the 11th century AD, under the Somavamsi rule in",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Somavamsis.",
+    "now": "Orissa.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "It records sandstone for the temple, laterite for its compound wall, chlorite for its door jambs and",
+    "now": "IGNCA records sandstone for the Lingaraja temple, laterite for its compound wall, chlorite, which it spells ‘Chlotite’, for its door jambs and the images of its",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Bhubaneswar of",
+    "now": "Bhubaneswar, spelt Bhuvaneshwar there, of",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Narasimhadeva built the temple to celebrate his victory against a long-threatened Islamic",
+    "now": "the Ganga king Narasimhadeva built the temple to celebrate his victory against the threat of an Islamic invasion that had loomed over his empire for some",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "invasion.",
+    "now": "time.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "When Khiching’s ruined temples were renovated in 1924, some of the families of stone carvers living round Khiching",
+    "now": "Several families of stone carvers live in and around Khiching, and when Khiching’s ruined temples were renovated in 1924 some of them",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "Gateway,",
+    "now": "Gateway of Konarak’s Black Pagoda,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "sanctuary, the vimana, once carried a high tower with a shikhara,",
+    "now": "vimana, its principal sanctuary, was surmounted by a high tower with a shikhara, which was",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-record",
+    "was": "It says the temple’s spirit lives today in",
+    "now": "UNESCO says the temple’s spirit lives today in living",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-built-carved",
+    "was": "legend, the son born to Bisu",
+    "now": "UNESCO legend, the son born to the architect Bisu Moharana",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "He was chosen for the Padma Vibhushan",
+    "now": "Sudarshan Sahoo was chosen for the Padma Vibhushan award",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "He carved the Jataka Tales at the Dhauli Peace Pagoda in 1971, and his",
+    "now": "The Indian Express writes that Sahoo carved the Jataka Tales at the Dhauli Peace Pagoda in 1971, and that his stone",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "he carved the Jataka Tales at the Milton Keynes pagoda",
+    "now": "Sudarshan Sahoo carved the Jataka Tales in the Buddhist pagoda at Milton Keynes",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "museum, supported by the Government of Odisha, and the village aim to keep Odisha’s sculpting alive and train",
+    "now": "Sudarshan Crafts Museum, supported by the Government of Odisha, and the Sudarshan Arts and Crafts Village aim to keep Odisha’s traditional craft of sculpting alive and train future",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "he won the National Award in 1968 for an 18-inch Konark Horse in",
+    "now": "Raghunath Mohapatra won the National Award in 1968 for an 18-inch Konark Horse carved from",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "his Padma Shri as 1974, for a six-foot",
+    "now": "Mohapatra’s Padma Shri as 1974, for a six-foot-tall",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "He carved a Krishna",
+    "now": "Mohapatra carved a Krishna statue",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "his works",
+    "now": "Mohapatra’s works",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "he announced an Aditya Narayan temple near Puri, billed as another",
+    "now": "Mohapatra announced a plan to build an Aditya Narayan temple near Puri, billed as another Konark, and bought 100 acres for it; he said it would take 600 sculptors eight years, where Konark had taken 1,200 sculptors",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "Konark.",
+    "now": "twelve.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "him for 40 years recalled that he had two sthapathis working for him when they met and went on to train 2,000, and The Hindu calls him guru to more than 2,000 sculptors over 50",
+    "now": "Raghunath Mohapatra for 40 years recalled that he had two sthapathis working for him when they met and went on to train 2,000 sthapathis, and The Hindu says he spent more than 50 years of his career as a guru to more than 2,000 sculptors in",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "years.",
+    "now": "Odisha.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-masters",
+    "was": "artisans including",
+    "now": "eminent artisans including",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "that year, 10",
+    "now": "in 2019-20, 10",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "The year before, 13 had finished there,",
+    "now": "In 2018-19, the year before, 13 had finished stone carving at the state-level centre run by SIDAC,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "Forty",
+    "now": "In 2019-20 forty",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "field meeting a carver said the",
+    "now": "Centre’s field meeting an Odisha stone carver said the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "The state’s training by",
+    "now": "As programmed for 2019-20, the state’s training by empanelled",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "such courses ran at",
+    "now": "the state’s one-year stone carving courses under master craft persons, for 15 artisans each, ran at places including",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "at Chhatia, at",
+    "now": "in 2019-20 at Chhatia and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "state’s craft",
+    "now": "state’s handicraft training",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "officials of the State Handicrafts Department offered Raghunath Mohapatra",
+    "now": "Raghunath Mohapatra was 16 when officials of the State Handicrafts Department spotted his talent and offered him",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "A carver at the",
+    "now": "An Odisha stone carver at the Centre’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-training",
+    "was": "the One District One Product initiative, Jajpur’s stone carving is promoted for",
+    "now": "Odisha’s One District One Product initiative, Jajpur’s stone carving is promoted to lift the local economy through",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-gi-69",
+    "was": "Carving holds",
+    "now": "Carving, registered under application 87, holds",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-gi-69",
+    "was": "goods of stone and building materials, since its products are monuments, statues or",
+    "now": "which covers goods related with stone and building materials, since its end products are monuments, statues or interior",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-gi-69",
+    "was": "published in Supplementary",
+    "now": "published, and made available to the public the same day, in Supplementary",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-gi-69",
+    "was": "corporation’s Managing Director, handicrafts officials at Bhubaneswar, SIDAC and one national awardee, master craftsman or local designer, while the application as filed",
+    "now": "Managing Director of the corporation (Utkalika), handicrafts officials at Bhubaneswar, the State Institute for Development of Arts & Crafts (SIDAC) and one national awardee, master craftsman or local designer, while the application as filed, in Form GI-1,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-gi-69",
+    "was": "corporation, Utkalika, was set up in 1959 mainly to help artisans sell,",
+    "now": "Odisha State Co-operative Handicraft Corporation, Utkalika, was set up in 1959 mainly to give handicraft artisans marketing support,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "Another said their stone comes from Khiching, where loads are also stopped,",
+    "now": "An Odisha stone carver at the Centre’s workshop said their stone comes from Khiching, where loads are also intercepted,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "a carver said stone",
+    "now": "an Odisha stone carver said stone",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "a carver at the workshop said, that",
+    "now": "an Odisha stone carver at the Centre’s workshop said, that",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "a carver said, because one machine cannot finish a piece, but it is done in",
+    "now": "an Odisha stone carver at the Centre’s workshop said, because a single piece cannot be finished with just one machine, but it is done within",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "seller said customers balk at the price of hand-carved pieces, so sellers offer plaster-of-paris copies at half the price, and buyers take",
+    "now": "handicraft seller said customers balk at the high prices of local hand-carved pieces, so sellers offer plaster-of-paris replicas at half the price, and buyers choose",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-price",
+    "was": "began to get good prices after the society formed, but that the great problem is the shortage of",
+    "now": "started getting good prices after the society formed, but that the major problem is the shortage of raw material, the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "workshop said work is delivered to customers, or they come and collect it, and some",
+    "now": "Centre’s workshop said work is delivered to customers, or they come and collect it, and customers",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "said that interested patrons do not easily reach a carver who lives in the",
+    "now": "Odisha stone carver at the Centre’s workshop said that because they live in the mofussil, the remote outskirts, interested patrons do not reach them very",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "mofussil.",
+    "now": "easily.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "said that when there is no order, pieces are made in soft stone and kept at home, and",
+    "now": "Odisha stone carver at the Centre’s workshop said that when there is no order, pieces are made in soft stone and kept at home, and are",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "urban haats at Bhubaneswar, Konark and Puri were being renovated to give artisans a sales place the year",
+    "now": "government had begun renovating the urban haats at Bhubaneswar, Konark and Puri, to give artisans a year-round sales platform for domestic and international",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "round.",
+    "now": "customers.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "shops on the road to Konark’s temple, OrissaPOST found hardly three or four stone Konark wheels, the rest plastic or plaster",
+    "now": "handicraft shops lining the road to Konark’s Sun Temple, OrissaPOST found hardly three or four original stone Konark Wheel souvenirs on display, the rest plastic or plaster-of-paris",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "copies.",
+    "now": "replicas.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "Society makes stone utensils, caskets and images, sold at its show room at Khiching",
+    "now": "Society, organised to employ stone carvers’ families, makes stone utensils, caskets and images, sold at its show room at Khiching and valued",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "in 1955, when the craft was at its peak, for stone and marketing; over 150 artisans of five panchayats",
+    "now": "society in 1955, when stone carving was at its peak, for raw material and marketing; over 150 artisans from five panchayats are",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "belong.",
+    "now": "members.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "At Sukhuapada Crafts Village visitors watch artisans work local stone and can",
+    "now": "Sukhuapada Crafts Village in Odisha is renowned for crafts made on local stone, and visitors can watch its artisans at work and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "in 2026, at Bharat Mandapam in New Delhi, Odisha’s pavilion showed stone carvings and held live",
+    "now": "(IITF) in 2026, at Bharat Mandapam in New Delhi, Odisha’s pavilion showed stone and wood carvings and held live demonstrations of stone",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "of Nilagiri have worked",
+    "now": "from Nilagiri in Balasore have displayed their skills",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "Nilagiri’s cottage industry carved utensils and idols and sent stone products across",
+    "now": "Stone carving was a cottage industry in the Nilagiri area of Balasore district, whose artisans carved utensils and idols and supplied stone products to various parts of",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "About 200 sculptors of Sukhuapada, Kuakhia and Konark were reported carving idols at Swaroopganj in Rajasthan for Rs 10,000 to Rs 25,000 a",
+    "now": "Around 200 sculptors from Sukhuapada and Kuakhia in Jajpur district and from Konark in Puri district were reported carving stone idols at Swaroopganj in Rajasthan for a monthly salary of Rs 10,000 to Rs",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "month.",
+    "now": "25,000.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "Those idols went to the US, for a Swami Narayan temple being built",
+    "now": "The idols that Odisha’s migrant sculptors carved at Swaroopganj, OrissaPOST reported, were exported to the US, to be installed at the Swami Narayan temple under construction",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "Soro sent 12 stone sculptures to Australia, its first export, for",
+    "now": "Soro, in Balasore district, exported 12 stone sculptures to Australia for the first time, to be installed at",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "state’s export",
+    "now": "export oriented crafts of the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "crafts.",
+    "now": "state.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-sold",
+    "was": "carve khondalite, sculptures made generation after generation and sought",
+    "now": "use khondalite for stone carving, whose sculptures, made generation after generation, are sought after",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "workshop said their",
+    "now": "Centre’s workshop said their",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "A carver at the workshop said they",
+    "now": "An Odisha stone carver at the Centre’s workshop said they",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "said a Buddha’s head was being made for Buddha Purnima, and named the gods carved:",
+    "now": "Odisha stone carver at the Centre’s workshop said a Buddha’s head was being made for Buddha Purnima, and that the idols of deities carved include",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "idols and dancing girls, and an artisan said the lockdown made buyers, tourists above all, put off their",
+    "now": "stone idols and dancing girls, and an artisan said the lockdown made many buyers, especially tourists, postpone their visits to the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "visits.",
+    "now": "state.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "souvenirs of Dhakotha’s soapstone carvers at the pilgrim markets of",
+    "now": "pilgrim souvenirs made by Dhakotha’s soapstone carvers at Odisha’s large religious tourism markets in",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "contractor said about 30 artisans in nearby villages make white marble statues, from Rajasthan stone, for",
+    "now": "handicraft contractor said around 30 artisans in neighbouring villages make white marble statues, from raw material from Rajasthan, for the peak season in",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "come.",
+    "now": "visit.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "Dhakotha’s sculptors also go out of the state to give a traditional touch to hotels, temples and bungalows being",
+    "now": "The sculptors of Dhakotha village in Keonjhar also go outside the state to give a traditional touch to hotels, temples and bungalows under",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-who-buys",
+    "was": "built.",
+    "now": "construction.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "dust",
+    "was": "was once",
+    "now": "in the ancient period was",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-seven-hundred-grams",
+    "was": "An Odisha stone carver at the Centre’s workshop said the waste stone is thrown away,",
+    "now": "The waste stone is thrown away, an Odisha stone carver at the Centre’s workshop said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-seven-hundred-grams",
+    "was": "says carvers",
+    "now": "of Bhubaneswar’s stone carvers says they",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-seven-hundred-grams",
+    "was": "a carver said",
+    "now": "an Odisha stone carver said",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-unseen-dust",
+    "was": "such workers, 94 had abnormal spirometry, 74 of them",
+    "now": "stone carving workers with silicosis, 94, 82.4 per cent, had abnormal spirometry, 74 of them, 64.9 per cent of the 114,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-unseen-dust",
+    "was": "33 were breathless, 25 coughed and 17",
+    "now": "33, 26.4 per cent, were breathless, 25, 20 per cent, coughed and 17, 13.6 per cent,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-unseen-dust",
+    "was": "rural Jaipur,",
+    "now": "a study of 121 workers from 19 stone carving units in rural Jaipur, the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "a carver said dust",
+    "now": "an Odisha stone carver said dust",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "carver said that when big",
+    "now": "Odisha stone carver at the Centre’s field meeting said that when big",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "A carver said they",
+    "now": "An Odisha stone carver at the Centre’s field meeting said they",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "A carver said people",
+    "now": "An Odisha stone carver at the Centre’s field meeting said that when they were young, people",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "Twenty-seven of them,",
+    "now": "Of the 114 stone carvers and sculptors with silicosis, 27,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-two-clouds",
+    "was": "It",
+    "now": "The study of silicosis in stone carvers",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "a carver said a",
+    "now": "an Odisha stone carver said a",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "carver at the Centre’s workshop",
+    "now": "Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "field meeting a carver said they",
+    "now": "Centre’s field meeting an Odisha stone carver said they",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "a carver said,",
+    "now": "an Odisha stone carver at the Centre’s field meeting said,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "They wear gloves, another said,",
+    "now": "Carvers wear gloves on their hands, another Odisha stone carver said at the Centre’s workshop,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "Jaipur, 38 of the carvers",
+    "now": "the Jaipur study 38 of the carvers, 45.7 per cent,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "sculptors had worked 22.4 years on average, 1 to 43, and 56 of them used",
+    "now": "stone sculptors had worked 22.4 years on average, from 1 to 43, and about 56 of them, 44.8 per cent, used personal",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-mask-hour",
+    "was": "says, but",
+    "now": "of stone carvers says, but",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "keep falling into the eyes and damage them, a carver at the",
+    "now": "constantly fall into the eyes and damage them, an Odisha stone carver at the Centre’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "a carver said, and nothing",
+    "now": "an Odisha stone carver at the Centre’s workshop said, and nothing",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "a carver said, which",
+    "now": "an Odisha stone carver at the Centre’s workshop said, which",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "blood, a carver",
+    "now": "blood, an Odisha stone carver at the Centre’s workshop",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "A carver at the",
+    "now": "An Odisha stone carver at the Centre’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "a carver said, and when",
+    "now": "an Odisha stone carver at the Centre’s workshop said, and when",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-where-it-hurts",
+    "was": "a carver said, because",
+    "now": "an Odisha stone carver at the Centre’s field meeting said, because",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-forty-five-families",
+    "was": "said Pathuria Sahi,",
+    "now": "from Puri said that Pathuria Sahi, the carver’s own settlement",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-forty-five-families",
+    "was": "carver said the",
+    "now": "Odisha stone carver at the Centre’s field meeting said the",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-forty-five-families",
+    "was": "and hired him, and that he was made a master",
+    "now": "in Pathuria Sahi and hired him, and that he was made a master craftsman at",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-forty-five-families",
+    "was": "craftsman.",
+    "now": "20.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-forty-five-families",
+    "was": "need",
+    "now": "definitely need",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "A carver at the Centre’s workshop puts Odisha’s stone artists at 30,000 to 40,000,",
+    "now": "An Odisha stone carver at the Centre’s workshop puts Odisha’s stone artists at 30,000 to 40,000 at the least,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "units employ about",
+    "now": "study estimates that the cluster’s production units employ about",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "It sorts the",
+    "now": "The diagnostic study sorts the cluster’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "unit is",
+    "now": "production unit in the diagnostic study is",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "Bhubaneswar come from Konark and Puri and pass large orders to units and households",
+    "now": "Bhubaneswar, the diagnostic study says, come from Konark and Puri and pass large orders on sub-contract to units and households there, chosen on personal relationship and",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "there.",
+    "now": "capability.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "units came up in the study’s last 5 years, most of them set up by young men",
+    "now": "cluster’s production units came up in the diagnostic study’s last 5 years, most of them set up by young entrepreneurs",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "study counts 9 artisan cooperative societies at Puri and Konark, yet to solve their business problems, and 7 self-help groups of",
+    "now": "diagnostic study counts 9 artisan cooperative societies at Puri and Konark, yet to solve their business problems, and 7 self-help groups of stone carvers, promoted by the cluster’s",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "carvers.",
+    "now": "NGOs.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "working with Konark’s artisan groups since 1987, had 125 artisans linked to it, had formed 7 self-help groups and held yearly fairs at",
+    "now": "a Konark organisation working with artisan groups since 1987, had 125 artisans of the area linked to it, had formed 7 self-help groups and held yearly fairs at Konark, the diagnostic study",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "Konark.",
+    "now": "says.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "It counts about",
+    "now": "The diagnostic study counts about",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "at statues,",
+    "now": "trained in statues,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "reported about 500 workmen from Uttar Pradesh, Rajasthan and Odisha in training at Raghunath Mohapatra’s",
+    "now": "quoted Raghunath Mohapatra as training about 500 workmen from Uttar Pradesh, Rajasthan and Odisha in traditional sculpting and temple designing at his workshop, and wrote that his workers rarely use",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-how-many",
+    "was": "workshop.",
+    "now": "machines.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "mines leased to them and no cheap stone, most of Jajpur’s sculptors were leaving Odisha and many had",
+    "now": "stone mines leased to them and no cheap stone, most of Jajpur’s sculptors were migrating out of Odisha and many had stopped",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "stopped.",
+    "now": "working.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "get free board and lodging for their work, newcomers no wage until they contribute,",
+    "now": "in the cluster’s gurukul get free board and lodging for their work, newcomers no wage until they contribute significantly,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "a carver at the Centre’s field",
+    "now": "an Odisha stone carver at the Centre’s field",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "a carver at the Centre’s meeting",
+    "now": "an Odisha stone carver at the Centre’s meeting",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "SIDAC ran 21",
+    "now": "SIDAC, the diagnostic study says, ran 21 field-level",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "trade, not",
+    "now": "vocation, are not specifically",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "Household units in Puri and Konark carve for the",
+    "now": "The diagnostic study says household units in Puri and Konark carve for the local",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "60 families carve stone",
+    "now": "the diagnostic study says, 60 artisan families work as stone carvers",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-young-leave",
+    "was": "women’s,",
+    "now": "women’s household enterprises,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "kin",
+    "was": "When the state banned the mining of rocks, OrissaPOST reported, Konark’s handicraft trade had to bring its stone",
+    "now": "Konark’s handicraft market was further hit when the state government banned the mining of rocks, OrissaPOST reported, and its stone had to be brought",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-lang",
+    "was": "A stone bought by its surface can hide pebbles and black spots that",
+    "now": "An Odisha stone carver at the Centre’s workshop said a stone bought by its surface can hide pebbles and black spots inside, which",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "are pink and green khondalite; the V&A gives carboniferous shale for its own panel of",
+    "now": "in various roles are pink and green khondalite; the V&A gives carboniferous shale for its own Konark relief of him, King Narasimha I, with his spiritual",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "him.",
+    "now": "advisor.",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "World History Encyclopedia gives",
+    "now": "its statement of value and World History Encyclopedia give",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "carvers self-dependent on the",
+    "now": "carvers, in Kendujhar district, self-dependent for a continuous supply of raw material, from the several",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "carvers at the workshop say they must be taught the new machines, one so that better work and more of it comes out, the other with a master to",
+    "now": "Odisha stone carvers at the Centre’s workshop say they must be taught the new machines, one because everyone now works with machines and better work and more of it would come out as work declines, the other because carving by hand has formed a habit, so that a master guru must",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "a carver at the field",
+    "now": "an Odisha stone carver at the Centre’s field",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "30,000 to 40,000,",
+    "now": "at least 30,000 to 40,000,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "him wrote 2013; OdishaTV",
+    "now": "Raghunath Mohapatra wrote 2013; OdishaTV, naming it among numerous recognitions conferred on him,",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-differ",
+    "was": "a carver says the young",
+    "now": "an Odisha stone carver at the Centre’s workshop says that those who do learn give up because of the stone dust they inhale and the crises in getting stone, and that the young",
+    "reason": "The sentence carries the fuller words of the earlier pages again, with who said it and where; every number, name and condition stays."
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -5481,6 +7295,11 @@
     "was": "Where the sources differ, every reading stands in its own words, beginning with the white",
     "now": "Where the sources differ",
     "reason": "a short heading; what it said stands in the line below it"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "redrawn": "fig-story",
+    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); the eight panels are drawn anew in large part, with whole people at the work and hands traced from photographs in place of the simpler figures. Each panel still shows the same step, and the drawing's words and its controls stay."
   },
   {
     "page": "udayagiri-wooden-cutlery",
