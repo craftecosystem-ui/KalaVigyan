@@ -194,7 +194,7 @@ test("a sentence, a figure or a tally that is smaller than on main is a loss", a
   expect((await losses(browserPage, page(GROWN).replace("Stone is cut", "Stone is sawn"))).join("\n")).toContain("Stone is cut");
 });
 
-type Shape = { page: string; reason: string; redrawn?: string; moved?: string };
+type Shape = { page: string; reason: string; redrawn?: string; moved?: string; pictures?: string[] };
 
 async function shapeLosses(browserPage: Page, was: string, now: string, shapes: Shape[]): Promise<string[]> {
   const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) };
@@ -216,6 +216,21 @@ test("a figure named as redrawn may change its drawing, and loses none of its wo
   expect(await shapeLosses(browserPage, was, now.replace("13 m", "12 m"), [named])).toEqual(["drawn word | 13"]);
   expect(await shapeLosses(browserPage, was, now.replace("Below it.", ""), [named])).toEqual(["text | Below it."]);
   expect((await shapeLosses(browserPage, was, now, [named, { ...named, redrawn: "fig-none" }])).join()).toContain("not on main");
+});
+
+test("a redrawn figure may replace the drawn pictures it names, no other picture and no photograph", async ({ page: browserPage }) => {
+  const file = (name: string) => `/monographs/a/drawings/${name}.webp`;
+  const picture = (name: string) => `<img src="${file(name)}" alt="${name}">`;
+  const was = drawnPage("").replace("</figure>", `${picture("vine")}${picture("leaf")}</figure>`);
+  const named: Shape = { page: "a", redrawn: LOOK, pictures: [file("vine")], reason: "redrawn larger" };
+  const { pictures, ...bare } = named;
+  expect(await shapeLosses(browserPage, was, was.replace(picture("vine"), picture("vine-ten")), [bare])).toEqual([`img | ${file("vine")}  | vine`]);
+  expect(await shapeLosses(browserPage, was, was.replace(picture("vine"), picture("vine-ten")), [named])).toEqual([]);
+  expect(await shapeLosses(browserPage, was, was.replace(picture("leaf"), ""), [named])).toEqual([`img | ${file("leaf")}  | leaf`]);
+  const { shapesFor } = (await import(join(TOOL, "corrections.mjs"))) as { shapesFor: (list: Shape[], name: string) => Shape[] };
+  expect(shapesFor([named], "a")).toEqual([{ ...bare, pictures }]);
+  expect(() => shapesFor([{ ...named, pictures: ["/monographs/a/img/bowl.jpg"] }], "a")).toThrow("a file of its page's drawings");
+  expect(() => shapesFor([{ page: "a", moved: "#fig-look", pictures, reason: "moved" }], "a")).toThrow("only a redrawn figure");
 });
 
 test("a paragraph named as moved may stand elsewhere, whole", async ({ page: browserPage }) => {

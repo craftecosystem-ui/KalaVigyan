@@ -8,11 +8,13 @@ BP.figure('fig-your-tile', function (fig, kit) {
   var panel = fig.querySelector('[data-acts]');
   var tabs = Array.prototype.slice.call(fig.querySelectorAll('[data-step]'));
   var rows = Array.prototype.slice.call(fig.querySelectorAll('[data-row]'));
+  var bands = Array.prototype.slice.call(fig.querySelectorAll('[data-band]')), bench = fig.querySelector('.fig-body');
   var whole = fig.querySelector('[data-a="whole"]'), next = fig.querySelector('[data-a="next"]'), all = fig.querySelector('[data-a="all"]');
   var paper = getComputedStyle(fig);
   var DARK = paper.getPropertyValue('--dye-bidri-black').trim();
-  var LIGHT = paper.getPropertyValue('--photo-ink-1').trim(), CARD = paper.getPropertyValue('--dye-bdr-card').trim();
-  var EDGE = 68, W = 1720, H = 800, TW = 1584, TH = 664, SPOTS = [[330, 332, 0.76], [792, 332, 0.76], [1254, 332, 0.76]];
+  var LIGHT = paper.getPropertyValue('--photo-ink-1').trim(), CARD = paper.getPropertyValue('--dye-bdr-card').trim(), LEAD = paper.getPropertyValue('--dye-bdr-lead').trim();
+  var EDGE = 68, W = 1720, H = 800, TW = 1584, TH = 664, SPOTS = [0, 1, 2, 3, 4].map(function (n) { return [84 + 283.2 * (n + 0.5), 92, 0.2268]; });
+  var PLANT = document.getElementById('fig-poppy-bath-p').getAttribute('d'), MID = 600, HEAD = 76, SIZE = 'wide-1584';
   var CUT = 4, WIRE = 5, FILE = 6, DIP = 7, LAST = 9;
   var DO = ['Pour again', 'Open the mould again', 'Smooth it again', 'Blacken it again', 'Cut the flowers for me', 'Hammer it all in', 'File it all level', 'Lower it into the bath', 'Dry it again', 'Oil it again'];
   var SPAN = [3400, 2200, 2600, 2400, 0, 0, 0, 0, 2200, 2600];
@@ -30,13 +32,13 @@ BP.figure('fig-your-tile', function (fig, kit) {
   ];
   var view = canvas.getContext('2d');
   var art = {};
-  var marks = [], step = LAST, part = 1, busy = 0, drawn = false, line = 0, down = null, spot = { x: 860, y: 460 }, level = 800, bathed = false, blow = 0, awake = false, queued = 0;
+  var marks = [], step = LAST, part = 1, busy = 0, drawn = false, line = 0, down = null, spot = { x: 860, y: 460 }, level = 800, bathed = false, blow = 0, awake = false, queued = 0, swipe = null;
   function sheet() { var one = document.createElement('canvas'); one.width = TW; one.height = TH; return one; }
-  var cut = sheet(), driven = sheet(), filed = sheet(), work = sheet(), face = sheet();
-  var cutPen = cut.getContext('2d'), drivenPen = driven.getContext('2d'), filedPen = filed.getContext('2d'), workPen = work.getContext('2d'), facePen = face.getContext('2d');
+  var cut = sheet(), driven = sheet(), filed = sheet(), work = sheet(), face = sheet(), own = sheet(), lit = sheet();
+  var cutPen = cut.getContext('2d'), drivenPen = driven.getContext('2d'), filedPen = filed.getContext('2d'), workPen = work.getContext('2d'), facePen = face.getContext('2d'), ownPen = own.getContext('2d'), litPen = lit.getContext('2d');
   var cells = [];
   function clean() {
-    [cutPen, drivenPen, filedPen].forEach(function (pen) { pen.clearRect(0, 0, TW, TH); });
+    [cutPen, drivenPen, filedPen, ownPen].forEach(function (pen) { pen.clearRect(0, 0, TW, TH); });
     marks = []; cells = []; level = H; bathed = false; drawn = false;
     for (var i = 0; i < 196; i += 1) cells.push(0);
     border();
@@ -54,7 +56,8 @@ BP.figure('fig-your-tile', function (fig, kit) {
     }
     if (mine) marks.push({ x: (ax + bx) / 2, y: (ay + by) / 2, in: false });
   }
-  function path(points, width, mine) { for (var i = 1; i < points.length; i += 1) nick(points[i - 1][0], points[i - 1][1], points[i][0], points[i][1], width, mine); }
+  function trace(ax, ay, bx, by) { ownPen.strokeStyle = LIGHT; ownPen.lineCap = 'round'; ownPen.lineWidth = 11; ownPen.beginPath(); ownPen.moveTo(ax, ay); ownPen.lineTo(bx, by); ownPen.stroke(); }
+  function path(points, width, mine) { for (var i = 1; i < points.length; i += 1) { nick(points[i - 1][0], points[i - 1][1], points[i][0], points[i][1], width, mine); trace(points[i - 1][0], points[i - 1][1], points[i][0], points[i][1]); } }
   function border() {
     var a = 26, b = 84, m = 55;
     [a, b].forEach(function (d) { path([[d, d], [TW - d, d], [TW - d, TH - d], [d, TH - d], [d, d]], 5, true); });
@@ -63,33 +66,32 @@ BP.figure('fig-your-tile', function (fig, kit) {
     teeth(TH, function (p, q, r) { path([[a + 9, p], [b - 9, q], [a + 9, r]], 6, true); path([[TW - a - 9, p], [TW - b + 9, q], [TW - a - 9, r]], 6, true); });
     [[m, m], [TW - m, m], [m, TH - m], [TW - m, TH - m]].forEach(function (c) { path([[c[0] - 13, c[1]], [c[0], c[1] - 13], [c[0] + 13, c[1]], [c[0], c[1] + 13], [c[0] - 13, c[1]]], 6, true); });
   }
-  function flowers() {
-    var every = [];
-    SPOTS.forEach(function (spot) { flower().forEach(function (one) { every.push(one.map(function (p) { return [(p[0] - 432) * spot[2] + spot[0], (p[1] - 432) * spot[2] + spot[1]]; })); }); });
-    return every;
-  }
-  function flower() {
-    var lines = [], i, t, line, cx = 432, cy = 318;
-    function around(way, far) { return [cx + Math.cos(way) * far, cy + Math.sin(way) * far]; }
-    for (i = 0; i < 8; i += 1) {
-      var way = (i / 8) * Math.PI * 2 - Math.PI / 2;
-      line = [];
-      for (t = 0; t <= 24; t += 1) line.push(around(way + (t / 24 - 0.5) * 0.76, 58 + 134 * Math.pow(Math.sin(Math.PI * t / 24), 0.5)));
-      lines.push(line);
-      [[-0.15, 88, 148], [0, 74, 172], [0.15, 88, 148]].forEach(function (v) { lines.push([around(way + v[0], v[1]), around(way + v[0] * 0.8, v[2])]); });
-    }
-    [48, 34, 14].forEach(function (r) { line = []; for (t = 0; t <= 24; t += 1) line.push(around(t / 12 * Math.PI, r)); lines.push(line); });
-    line = []; for (t = 0; t <= 20; t += 1) line.push([cx + Math.sin(t / 20 * Math.PI * 1.3) * 14, 514 + t * 11.6]); lines.push(line);
-    [-1, 1].forEach(function (side) {
-      var rootY = side < 0 ? 712 : 652, up = [], low = [];
-      function on(u) { return [cx + 8 + side * u * 262, rootY - u * 96 - Math.sin(u * Math.PI) * 16]; }
-      for (t = 0; t <= 16; t += 1) { var p = on(t / 16), swell = Math.sin(Math.PI * t / 16) * 42; up.push([p[0], p[1] - swell]); low.push([p[0], p[1] + swell]); }
-      line = []; for (t = 0; t <= 14; t += 1) line.push(on(t / 16));
-      lines.push(up, low, line);
-      for (t = 4; t <= 12; t += 2) { var q = on(t / 16), rise = Math.sin(Math.PI * t / 16) * 30, lean = side * 16; lines.push([[q[0] + lean, q[1] - rise], q, [q[0] + lean, q[1] + rise]]); }
+  function contours() {
+    var all = [], line = [], x = 0, y = 0;
+    PLANT.replace(/([Mlz])([^Mlz]*)/g, function (whole, letter, rest) {
+      var n = (rest.match(/-?\d*\.?\d+/g) || []).map(Number), i = 0;
+      if (letter === 'M') { line = [[n[0], n[1]]]; x = n[0]; y = n[1]; all.push(line); i = 2; }
+      for (; i < n.length; i += 2) { x += n[i]; y += n[i + 1]; line.push([x, y]); }
+      if (letter === 'z') { line.push(line[0]); x = line[0][0]; y = line[0][1]; }
     });
-    return lines;
+    return all;
   }
+  function placed(p, spot) { return [(p[0] - MID) * spot[2] + spot[0], (p[1] - HEAD) * spot[2] + spot[1]]; }
+  function flowers() {
+    var lines = contours();
+    return SPOTS.map(function (spot) {
+      return lines.map(function (one) {
+        var kept = [], last = null;
+        one.forEach(function (p, i) { var q = placed(p, spot); if (!last || i === one.length - 1 || Math.hypot(q[0] - last[0], q[1] - last[1]) > 4) { kept.push(q); last = q; } });
+        return kept;
+      });
+    });
+  }
+  function dig(spot) {
+    var shape = new Path2D(PLANT);
+    [cutPen, ownPen].forEach(function (pen) { pen.save(); pen.translate(spot[0], spot[1]); pen.scale(spot[2], spot[2]); pen.translate(-MID, -HEAD); pen.fillStyle = LIGHT; pen.fill(shape, 'evenodd'); pen.restore(); });
+  }
+  function plants() { flowers().forEach(function (plant, i) { plant.forEach(function (one) { path(one, 2.4, true); }); dig(SPOTS[i]); }); drawn = true; }
   function tint(mask, fill, x, y) {
     workPen.globalCompositeOperation = 'source-over'; workPen.clearRect(0, 0, TW, TH); workPen.drawImage(mask, x || 0, y || 0);
     workPen.globalCompositeOperation = 'source-in';
@@ -98,6 +100,13 @@ BP.figure('fig-your-tile', function (fig, kit) {
     return work;
   }
   function lay(mask, fill, x, y, strength) { facePen.globalAlpha = strength === undefined ? 1 : strength; facePen.drawImage(tint(mask, fill, x, y), 0, 0); facePen.globalAlpha = 1; }
+  function shine(name, region) {
+    litPen.globalCompositeOperation = 'source-over'; litPen.clearRect(0, 0, TW, TH); litPen.drawImage(own, 0, 0);
+    litPen.globalCompositeOperation = 'source-in';
+    if (region) litPen.drawImage(region, 0, 0);
+    litPen.drawImage(art[name], 0, 0, TW, TH);
+    facePen.drawImage(lit, 0, 0);
+  }
   var part2 = sheet(), partPen = part2.getContext('2d');
   function only(region, without) {
     partPen.globalCompositeOperation = 'source-over'; partPen.clearRect(0, 0, TW, TH);
@@ -119,15 +128,15 @@ BP.figure('fig-your-tile', function (fig, kit) {
       var radius = Math.hypot(TW, TH) * 1.02 * part;
       facePen.save(); facePen.beginPath();
       for (var turn = 0; turn <= 72; turn += 1) { var way = turn / 72 * Math.PI * 2, far = radius * (1 + 0.05 * Math.sin(way * 5 + part * 6) + 0.03 * Math.sin(way * 9)); facePen.lineTo(TW - 90 + Math.cos(way) * far, 80 + Math.sin(way) * far); }
-      facePen.closePath(); facePen.shadowColor = LIGHT; facePen.shadowBlur = 10; facePen.fillStyle = LIGHT; facePen.fill(); facePen.clip(); facePen.shadowColor = 'transparent'; facePen.drawImage(art.polished, 0, 0); facePen.restore();
+      facePen.closePath(); facePen.shadowColor = LIGHT; facePen.shadowBlur = 10; facePen.fillStyle = LIGHT; facePen.fill(); facePen.clip(); facePen.shadowColor = 'transparent'; facePen.drawImage(art.molten, 0, 0); facePen.restore();
       return;
     }
-    if (step === 1) { facePen.drawImage(art.polished, 0, 0); facePen.globalAlpha = Math.min(1, part * 1.8); facePen.drawImage(art.cast, 0, 0); facePen.globalAlpha = 1; return; }
+    if (step === 1) { facePen.drawImage(art.molten, 0, 0); facePen.globalAlpha = Math.min(1, part * 1.8); facePen.drawImage(art.cast, 0, 0); facePen.globalAlpha = 1; return; }
     if (step === 2) { facePen.drawImage(art.cast, 0, 0); sweep(art.smoothed, part); return; }
     if (step === 3) { facePen.drawImage(art.smoothed, 0, 0); sweep(art.passing, part, true); return; }
     if (bathed) {
       facePen.drawImage(art.black, 0, 0);
-      lines(); lay(part2, DARK, 1.5, 2); lay(part2, art.polished);
+      lines(); lay(part2, DARK, 1.5, 2); lay(part2, art.polished); shine('oiled');
       var film = step === DIP ? 0.34 : step === 8 ? 0.34 * (1 - part) : 0, dust = step === 8 ? 0.13 * part : step === LAST ? 0.13 * (1 - part) : 0;
       if (film) { facePen.globalAlpha = film; facePen.drawImage(art.mud, 0, 0); }
       if (dust) { facePen.globalAlpha = dust; facePen.fillStyle = LIGHT; facePen.fillRect(0, 0, TW, TH); }
@@ -136,18 +145,18 @@ BP.figure('fig-your-tile', function (fig, kit) {
       return;
     }
     facePen.drawImage(art.passing, 0, 0);
-    if (step === CUT) { lay(cut, DARK, -2.4, -2.4, 0.9); lay(cut, art.smoothed); }
+    if (step === CUT) { lay(cut, DARK, -2.4, -2.4, 0.9); lay(cut, art.smoothed); shine('sunk'); }
     else {
       var loose = only(driven, true);
       lay(loose, DARK, 5, 6, 0.55); lay(loose, art.polished); lay(loose, LIGHT, -1.5, -1.5, 0.35);
       var home = only(driven, false);
-      lay(home, DARK, 1.4, 1.6, 0.8); lay(home, art.hammered);
+      lay(home, DARK, 1.4, 1.6, 0.8); lay(home, art.hammered); shine('raised', driven);
     }
     if (step >= FILE) {
       lay(filed, art.smoothed);
       partPen.globalCompositeOperation = 'source-over'; partPen.clearRect(0, 0, TW, TH); partPen.drawImage(cut, 0, 0);
       partPen.globalCompositeOperation = 'destination-in'; partPen.drawImage(filed, 0, 0);
-      lay(part2, art.polished, 0, 0, 0.34);
+      lay(part2, art.polished, 0, 0, 0.34); shine('faint', filed);
     }
   }
   function bed() {
@@ -156,6 +165,12 @@ BP.figure('fig-your-tile', function (fig, kit) {
     if (wax) view.drawImage(art.wax, 0, 0);
     if (clay) { view.globalAlpha = clay; view.drawImage(art.clay, 0, 0); view.globalAlpha = 1; }
     view.save(); view.shadowColor = DARK; view.shadowBlur = 34; view.shadowOffsetY = wax || clay === 1 ? 0 : 12; view.fillStyle = DARK; view.fillRect(EDGE, EDGE, TW, TH); view.restore();
+  }
+  function pour(x, low) {
+    var shade = view.createLinearGradient(x - 15, 0, x + 15, 0);
+    [[0, DARK], [0.25, LIGHT], [0.5, LEAD], [0.75, LIGHT], [1, DARK]].forEach(function (stop) { shade.addColorStop(stop[0], stop[1]); });
+    view.save(); view.shadowColor = DARK; view.shadowBlur = 16; view.shadowOffsetX = 9; view.fillStyle = shade;
+    view.beginPath(); view.moveTo(x - 15, -10); view.quadraticCurveTo(x - 9, low / 2, x - 15, low); view.ellipse(x, low, 15, 7, 0, Math.PI, 0, true); view.quadraticCurveTo(x + 9, low / 2, x + 15, -10); view.closePath(); view.fill(); view.restore();
   }
   function render() {
     queued = 0;
@@ -166,7 +181,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
     view.drawImage(face, EDGE, EDGE);
     if (step === 0) {
       view.save(); view.lineWidth = 26; view.strokeStyle = DARK; view.globalAlpha = 0.35; view.beginPath(); view.rect(EDGE, EDGE, TW, TH); view.clip(); view.strokeRect(EDGE, EDGE, TW, TH); view.restore();
-      if (part < 1) { view.strokeStyle = LIGHT; view.lineWidth = 26; view.beginPath(); view.moveTo(EDGE + TW - 90, -10); view.lineTo(EDGE + TW - 90, EDGE + 84); view.stroke(); }
+      if (part < 1) { pour(EDGE + TW - 90, EDGE + 84); }
     } else { view.strokeStyle = LIGHT; view.globalAlpha = 0.35; view.lineWidth = 2; view.strokeRect(EDGE, EDGE, TW, TH); view.globalAlpha = 1; }
     if (level < H) {
       view.save(); view.beginPath(); view.moveTo(0, H); view.lineTo(0, level);
@@ -203,6 +218,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
   function paintTabs() {
     tabs.forEach(function (tab, i) { tab.setAttribute('aria-pressed', String(i === step)); });
     rows.forEach(function (row, i) { row.classList.toggle('on', i === step); });
+    stage.classList.toggle('at-work', works());
     whole.textContent = DO[step]; whole.disabled = step === DIP && bathed && level >= H;
     next.disabled = step === LAST;
   }
@@ -213,7 +229,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
   function go(to, then) {
     if (busy) { cancelAnimationFrame(busy); busy = 0; }
     level = H; part = 1;
-    if (to > CUT && !drawn) { flowers().forEach(function (one) { path(one, 5.6, true); }); drawn = true; }
+    if (to > CUT && !drawn) { plants(); }
     if (to < DIP) bathed = false;
     if (to < FILE || (to === FILE && step >= FILE)) { empty(filedPen); cells = cells.map(function () { return 0; }); }
     if (to <= WIRE) { empty(drivenPen); marks.forEach(function (mark) { mark.in = false; }); }
@@ -248,11 +264,17 @@ BP.figure('fig-your-tile', function (fig, kit) {
     if (busy) return;
     if (SPAN[step]) { go(step); return; }
     if (step === CUT) {
-      var strokes = flowers(), flat = [], done = 0;
-      strokes.forEach(function (one) { for (var i = 1; i < one.length; i += 1) flat.push([one[i - 1], one[i]]); });
+      var flat = [], done = 0;
+      flowers().forEach(function (plant, n) { plant.forEach(function (one) { for (var i = 1; i < one.length; i += 1) flat.push([one[i - 1], one[i]]); }); flat.push([n]); });
       told('Cutting the flowers.');
       drawn = true;
-      run(4200, function (at) { var to = Math.round(at * flat.length); for (; done < to; done += 1) nick(flat[done][0][0], flat[done][0][1], flat[done][1][0], flat[done][1][1], 5.6, true); if (done) spot = { x: flat[done - 1][1][0] + EDGE, y: flat[done - 1][1][1] + EDGE }; }, function () { told('The flowers are cut. Add to them, or go on to the wire.'); if (then) then(); });
+      run(5200, function (at) {
+        var to = Math.round(at * flat.length);
+        for (; done < to; done += 1) {
+          var one = flat[done];
+          if (one.length === 1) dig(SPOTS[one[0]]); else { path(one, 2.4, true); spot = { x: one[1][0] + EDGE, y: one[1][1] + EDGE }; }
+        }
+      }, function () { told('The flowers are cut. Add to them, or go on to the wire.'); if (then) then(); });
     } else if (step === WIRE) {
       var next = 0;
       run(3000, function (at) { var to = Math.round(at * marks.length); for (; next < to; next += 1) strike(marks[next].x, marks[next].y); if (next) spot = { x: marks[next - 1].x + EDGE, y: marks[next - 1].y + EDGE }; blow = Math.abs(Math.sin(at * 60)); }, function () { blow = 0; finished(); if (then) then(); });
@@ -275,6 +297,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
     return true;
   }
   canvas.addEventListener('pointerdown', function (event) {
+    if (event.pointerType === 'touch' && !works()) { swipe = { x: event.clientX, y: event.clientY }; return; }
     if (!take.hidden || busy || line || !awake || event.button || step < CUT || step > DIP) return;
     event.preventDefault(); canvas.setPointerCapture(event.pointerId);
     var p = at(event); down = { x: p.x, y: p.y, from: p.y }; spot = p; touch(p, true); draw();
@@ -295,12 +318,31 @@ BP.figure('fig-your-tile', function (fig, kit) {
     else told(Math.round(share() * 100) + (step === WIRE ? ' per cent of the wire is in. Go on, or let the button finish it.' : ' per cent of the tile is level. Go on, or let the button finish it.'));
     draw();
   }
+  function works() { return !take.hidden ? false : step >= CUT && step <= DIP; }
+  canvas.addEventListener('pointerup', function (event) {
+    if (!swipe) return;
+    var far = event.clientX - swipe.x, high = event.clientY - swipe.y;
+    swipe = null;
+    if (Math.abs(far) < 50 || Math.abs(far) < Math.abs(high) * 1.5 || !take.hidden) return;
+    if (far < 0) next.click(); else if (step > 0) tabs[step - 1].click();
+  });
+  canvas.addEventListener('pointercancel', function () { swipe = null; });
   canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
   function undone() { return step >= CUT && step <= DIP && !(step === DIP ? bathed : step === CUT ? drawn : share() > 0.94); }
   function chain() {
     line = setTimeout(function () { if (step === LAST) { halt(); return; } go(step + 1, chain); }, kit.reduced() ? 1500 : 700);
   }
   tabs.forEach(function (tab, i) { tab.addEventListener('click', function () { halt(); open(); go(i); }); });
+  bands.forEach(function (band, i) {
+    band.addEventListener('click', function (event) {
+      if (!awake) return;
+      event.preventDefault(); halt(); open(); fig.classList.add('at-bench');
+      if (i <= CUT) clean();
+      go(i); if (!SPAN[i]) doWhole();
+      bench.scrollIntoView({ behavior: kit.reduced() ? 'auto' : 'smooth', block: 'start' });
+      tabs[i].focus({ preventScroll: true });
+    });
+  });
   whole.addEventListener('click', function () { halt(); open(); doWhole(); });
   next.addEventListener('click', function () { halt(); open(); if (undone()) doWhole(function () { line = setTimeout(function () { line = 0; go(step + 1); }, 500); }); else go(Math.min(LAST, step + 1)); });
   all.addEventListener('click', function () { var on = Boolean(line || all.textContent === 'Stop'); halt(); open(); if (on) return; all.textContent = 'Stop'; clean(); go(0, chain); });
@@ -309,7 +351,7 @@ BP.figure('fig-your-tile', function (fig, kit) {
     paintFace();
     face.toBlob(function (blob) { var link = document.createElement('a'); link.href = URL.createObjectURL(blob); link.download = 'my-bidri-tile.png'; link.click(); setTimeout(function () { URL.revokeObjectURL(link.href); }, 4000); kit.say('Your tile is saved as a picture, my-bidri-tile.png.'); }, 'image/png');
   });
-  function open() { if (take.hidden) return; take.hidden = true; stage.classList.add('at-work'); }
+  function open() { if (take.hidden) return; take.hidden = true; stage.classList.toggle('at-work', works()); }
   function wait(then, pause) { line = setTimeout(then, kit.reduced() ? 1500 : pause); }
   take.addEventListener('click', function () {
     var pauses = [500, 700, 500, 700];
@@ -323,13 +365,13 @@ BP.figure('fig-your-tile', function (fig, kit) {
   }
   function picture(name, file) { return new Promise(function (done, failed) { var one = new Image(); one.onload = function () { art[name] = one; done(); }; one.onerror = failed; one.src = PATH + file; }); }
   hand.loading = 'eager';
-  if (window.matchMedia('(max-width: 767px)').matches) { W = 1000; H = 1000; TW = 864; TH = 864; SPOTS = [[432, 432, 1]]; DO[CUT] = 'Cut a flower for me'; }
-  [cut, driven, filed, work, face, part2].forEach(function (one) { one.width = TW; one.height = TH; });
+  if (window.matchMedia('(max-width: 767px)').matches) { W = 1000; H = 1000; TW = 864; TH = 864; SPOTS = [[258, 114.5, 0.3], [606, 114.5, 0.3]]; SIZE = 'phone-864'; }
+  [cut, driven, filed, work, face, part2, own, lit].forEach(function (one) { one.width = TW; one.height = TH; });
   canvas.width = W; canvas.height = H; level = H;
-  Promise.all([picture('floor', 'mould-floor-900.webp'), picture('cast', 'tile-as-cast-900.webp'), picture('smoothed', 'tile-smoothed-900.webp'), picture('passing', 'tile-passing-black-900.webp'), picture('black', 'tile-black-900.webp'), picture('hammered', 'silver-hammered-900.webp'), picture('polished', 'silver-polished-900.webp'), picture('wax', 'bed-of-wax-1000.webp'), picture('clay', 'clay-bed-1000.webp'), picture('mud', 'soil-bath-1100.webp'), picture('hammer', 'hammer-560.webp'), picture('file', 'flat-file-760.webp'), hand.decode()]).then(function () {
-    ['floor', 'cast', 'smoothed', 'passing', 'black', 'hammered', 'polished', 'mud'].forEach(function (name) { spread(name, TW, TH); });
+  Promise.all([picture('floor', 'mould-floor-900.webp'), picture('cast', 'tile-as-cast-900.webp'), picture('smoothed', 'tile-smoothed-900.webp'), picture('passing', 'tile-passing-black-900.webp'), picture('black', 'tile-black-900.webp'), picture('hammered', 'silver-hammered-900.webp'), picture('polished', 'silver-polished-900.webp'), picture('wax', 'bed-of-wax-1000.webp'), picture('clay', 'clay-bed-1000.webp'), picture('mud', 'soil-bath-1100.webp'), picture('molten', 'metal-molten-900.webp'), picture('hammer', 'hammer-560.webp'), picture('file', 'flat-file-760.webp'), picture('sunk', 'tile-cut-' + SIZE + '.webp'), picture('raised', 'tile-silver-' + SIZE + '.webp'), picture('faint', 'tile-filed-' + SIZE + '.webp'), picture('oiled', 'tile-oil-' + SIZE + '.webp'), hand.decode()]).then(function () {
+    ['floor', 'cast', 'smoothed', 'passing', 'black', 'hammered', 'polished', 'mud', 'molten'].forEach(function (name) { spread(name, TW, TH); });
     ['wax', 'clay'].forEach(function (name) { spread(name, W, H); });
-    clean(); flowers().forEach(function (one) { path(one, 5.6, true); }); drawn = true; full(drivenPen); full(filedPen); bathed = true; step = LAST; part = 1;
+    clean(); plants(); full(drivenPen); full(filedPen); bathed = true; step = LAST; part = 1;
     awake = true; panel.hidden = false; take.hidden = false; stage.classList.add('awake'); paintTabs(); render();
   }).catch(function (error) { console.error('KalaVigyan figure fig-your-tile', error); });
 });
