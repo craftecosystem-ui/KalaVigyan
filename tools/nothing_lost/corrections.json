@@ -46,5 +46,17 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-one-slip",
     "reason": "The poet, whole and broken, stands beside the slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-shanakal",
+    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
+    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
+    "reason": "The skin of the stone now stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-wet-cut",
+    "reason": "The brown block and the plain wheel are now drawn stone and the diamond blade of the photograph on this page"
   }
 ]
