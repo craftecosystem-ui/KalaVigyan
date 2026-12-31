@@ -169,5 +169,94 @@
     "was": "One artisan family says its manufacturing ratio is 50:50, so only half of the items remain fit for sale after",
     "now": "One artisan family loses every second piece: its manufacturing ratio is 50:50, it says, so only half of the items remain fit for sale after",
     "reason": "The same fact, the finding first; the sentence keeps its source and its strength."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-voices",
+    "reason": "The six sentences stand along a drawn road from Kot Jewar to Jaipur, large, one at a time, with two more stops; every word is kept."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-voices",
+    "reason": "The chapter opens with Ramnarayan Prajapati's own sentences."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-voices",
+    "by": "Read all eight at once",
+    "reason": "One stop of the road is read at a time; the button shows all eight, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#people-kot",
+    "reason": "His pupils follow his own story."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "Ramnarayan Prajapati offered trainees a small stipend",
+    "reason": "His pupils follow his own story."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-teachers",
+    "reason": "His pupils follow his own story."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#pic-woman-grinding",
+    "reason": "The household work stands after the women, before the survey."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#pic-raw-material-sieved",
+    "reason": "The household work stands after the women, before the survey."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "Blue pottery is normally made in household units",
+    "reason": "The household work stands after the women, before the survey."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-who-makes",
+    "reason": "The people come first, the counts last."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "moved": "#fig-two-hundred",
+    "reason": "The people come first, the counts last."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-two-hundred",
+    "reason": "One question at a time on every screen, as on the phone before; all eight stand side by side at a button."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-two-hundred",
+    "by": "All eight questions side by side",
+    "reason": "The eight small drawings stand behind this button; the large one answers the same eight questions one at a time."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-kite",
+    "reason": "The kite fight stands over the full width, and the reader draws the potter's string; the three tellings, the record, the dish and the table keep every word."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-kite",
+    "by": "Read the three tellings",
+    "reason": "The tellings come one by one once the string is cut; the button shows them at once, and so does the page without script and in print."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-quiz",
+    "reason": "One large question at a time; all eleven, their answers and their sources are kept."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "covered": "fig-quiz",
+    "by": "All eleven at once",
+    "reason": "One question is asked at a time; the button shows all eleven, and so does the page without script and in print."
   }
 ]

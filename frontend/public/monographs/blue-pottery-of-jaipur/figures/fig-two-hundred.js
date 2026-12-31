@@ -36,4 +36,12 @@ BP.figure('fig-two-hundred', function (fig, kit) {
       focusKey(next);
     });
   });
+
+  var side = fig.querySelector('[data-side]');
+  side.hidden = false;
+  side.addEventListener('click', function () {
+    var on = fig.classList.toggle('is-side');
+    side.setAttribute('aria-pressed', String(on));
+    kit.say(on ? 'All eight questions shown side by side.' : 'One question at a time.');
+  });
 });

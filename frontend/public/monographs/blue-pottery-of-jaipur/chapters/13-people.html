@@ -56,14 +56,102 @@
 #fig-women .key { margin-top: var(--space-3); }
 #fig-voices .vo-wall { display: grid; gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
 @media (min-width: 768px) { #fig-voices .vo-wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-#fig-voices .vo { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-5) var(--space-5) var(--space-4); border: 1px solid var(--rule); border-top: 2px solid var(--ink-1); border-radius: var(--radius-card); background: var(--raised); }
-#fig-voices .vo blockquote { margin: 0; font: italic 400 var(--text-quote)/1.5 var(--font-reading); color: var(--ink-1); }
+#fig-voices .vo { display: grid; align-content: start; gap: var(--space-3); padding-top: var(--space-4); border-top: 2px solid var(--ink-1); }
+#fig-voices .vo > * { min-width: 0; }
+#fig-voices .vo-q { margin: 0; max-width: 24em; font: italic 400 var(--text-h3)/1.3 var(--font-reading); color: var(--ink-1); text-wrap: pretty; }
+#fig-voices .vo-big { font-style: normal; }
+#fig-voices .vo blockquote p { max-width: none; }
 #fig-voices .vo blockquote p::before { content: "\201C"; }
 #fig-voices .vo blockquote p::after { content: "\201D"; }
 #fig-voices .vo .k { font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
-#fig-voices .vo .say { margin-top: auto; padding-top: var(--space-3); border-top: 1px solid var(--rule); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
-#fig-voices .vo-who { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: var(--space-4); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-voices .vo .say { max-width: 34em; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-voices .vo-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: var(--space-2) 0 0; }
+#fig-voices .vo-two dt { font-weight: 600; color: var(--ink-1); }
+#fig-voices .vo-two dd { margin: 0; }
+#fig-voices .vo-who { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-block: var(--space-4) var(--space-5); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 #fig-voices .vo-who b { font-weight: 600; color: var(--ink-1); }
+#fig-voices .rd-go { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-top: var(--space-4); }
+#fig-voices .rd-go[hidden] { display: none; }
+#fig-voices .rd-go input { flex: 1 1 12rem; min-width: 0; height: var(--control-h-sm); accent-color: var(--indigo); }
+@media (pointer: coarse) { #fig-voices .rd-go input { height: var(--control-h-sm-touch); } }
+@media (max-width: 767px) { #fig-voices .rd-go input { order: -1; flex-basis: 100%; } }
+#fig-voices .rd-cart { transform: translate(560px, 476px); }
+#fig-voices .rd-place { font: 400 34px/1 var(--font-headline); fill: var(--dye-lamp-black); }
+#fig-voices .rd-way { font: 500 19px/1 var(--font-ui); fill: var(--dye-lamp-black); }
+#fig-voices.is-road .fig-stage { cursor: grab; touch-action: pan-y; }
+#fig-voices.is-road .fig-stage.is-held { cursor: grabbing; user-select: none; }
+@media screen {
+#fig-voices.is-road:not(.is-all) .vo-wall { grid-template-columns: minmax(0, 1fr); }
+#fig-voices.is-road:not(.is-all) .vo { grid-area: 1 / 1; visibility: hidden; }
+#fig-voices.is-road:not(.is-all) .vo.is-on { visibility: visible; }
+#fig-voices.is-road:not(.is-all) .vo-q { font-size: clamp(1.45rem, calc(1.05rem + 1.7vw * var(--text-zoom)), 2.6rem); line-height: 1.22; }
+}
+@media screen and (min-width: 1024px) { #fig-voices.is-road:not(.is-all) .vo { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: var(--space-8); } #fig-voices.is-road:not(.is-all) .vo .k { grid-column: 1 / -1; } }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-voices .fig-stage:not(.is-held) .rd-mv { transition: transform 1100ms var(--ease-inout); } }
+@media print { #fig-voices .rd-go { display: none; } }
+#fig-voices .rc0 { stop-color: color-mix(in srgb, var(--dye-cobalt) 22%, var(--dye-cloth)); }
+#fig-voices .rc1 { stop-color: color-mix(in srgb, var(--dye-harda) 16%, var(--dye-cloth)); }
+#fig-voices .rc2 { stop-color: color-mix(in srgb, var(--dye-harda) 44%, var(--dye-cloth)); }
+#fig-voices .rc3 { stop-color: color-mix(in srgb, var(--dye-karauli-sandstone) 56%, var(--dye-cloth)); }
+#fig-voices .rc4 { stop-color: color-mix(in srgb, var(--dye-mud) 52%, var(--dye-karauli-sandstone)); }
+#fig-voices .rc5 { fill: color-mix(in srgb, var(--dye-mud) 34%, var(--dye-cloth)); }
+#fig-voices .rc6 { fill: color-mix(in srgb, var(--dye-cobalt) 24%, var(--dye-cloth)); }
+#fig-voices .rc7 { stroke: var(--dye-cloth); }
+#fig-voices .rc8 { fill: color-mix(in srgb, var(--dye-sem-green) 60%, var(--dye-mud)); }
+#fig-voices .rc9 { fill: color-mix(in srgb, var(--dye-red-ochre) 30%, var(--dye-cloth)); }
+#fig-voices .rc10 { fill: color-mix(in srgb, var(--dye-red-ochre) 60%, var(--dye-cloth)); }
+#fig-voices .rc11 { fill: var(--dye-cloth); }
+#fig-voices .rc12 { fill: color-mix(in srgb, var(--dye-red-ochre) 38%, var(--dye-cloth)); }
+#fig-voices .rc13 { stroke: color-mix(in srgb, var(--dye-red-ochre) 56%, var(--dye-cloth)); }
+#fig-voices .rc14 { fill: color-mix(in srgb, var(--dye-red-ochre) 42%, var(--dye-cloth)); }
+#fig-voices .rc15 { fill: color-mix(in srgb, var(--dye-red-ochre) 56%, var(--dye-cloth)); }
+#fig-voices .rc16 { fill: var(--dye-field-soil); }
+#fig-voices .rc17 { fill: color-mix(in srgb, var(--dye-red-ochre) 80%, var(--dye-cloth)); }
+#fig-voices .rc18 { fill: color-mix(in srgb, var(--dye-red-ochre) 82%, var(--dye-cloth)); }
+#fig-voices .rc19 { fill: color-mix(in srgb, var(--dye-mud) 62%, var(--dye-cloth)); }
+#fig-voices .rc20 { fill: var(--dye-mud); }
+#fig-voices .rc21 { stroke: var(--dye-mud-wet); }
+#fig-voices .rc22 { fill: color-mix(in srgb, var(--dye-mud) 30%, var(--dye-cloth)); }
+#fig-voices .rc23 { fill: color-mix(in srgb, var(--dye-sem-green) 72%, var(--dye-field-soil)); }
+#fig-voices .rc24 { fill: color-mix(in srgb, var(--dye-sem-green) 84%, var(--dye-harda)); }
+#fig-voices .rc25 { fill: color-mix(in srgb, var(--dye-sem-green) 62%, var(--dye-field-soil)); }
+#fig-voices .rc26 { fill: color-mix(in srgb, var(--dye-sem-green) 84%, var(--dye-field-soil)); }
+#fig-voices .rc27 { fill: color-mix(in srgb, var(--dye-sem-green) 62%, var(--dye-harda)); }
+#fig-voices .rc28 { fill: color-mix(in srgb, var(--dye-sem-green) 72%, var(--dye-harda)); }
+#fig-voices .rc29 { stroke: var(--dye-field-soil); }
+#fig-voices .rc30 { fill: color-mix(in srgb, var(--dye-sem-green) 70%, var(--dye-field-soil)); }
+#fig-voices .rc31 { fill: color-mix(in srgb, var(--dye-sem-green) 82%, var(--dye-field-soil)); }
+#fig-voices .rc32 { fill: color-mix(in srgb, var(--dye-sem-green) 82%, var(--dye-harda)); }
+#fig-voices .rc33 { fill: color-mix(in srgb, var(--dye-sem-green) 58%, var(--dye-field-soil)); }
+#fig-voices .rc34 { fill: color-mix(in srgb, var(--dye-sem-green) 58%, var(--dye-harda)); }
+#fig-voices .rc35 { fill: color-mix(in srgb, var(--dye-sem-green) 70%, var(--dye-harda)); }
+#fig-voices .rc36 { fill: color-mix(in srgb, var(--dye-river-soil) 70%, var(--dye-cloth)); }
+#fig-voices .rc37 { fill: color-mix(in srgb, var(--dye-copper-turquoise) 26%, var(--dye-cloth)); }
+#fig-voices .rc38 { stroke: color-mix(in srgb, var(--dye-harda) 24%, var(--dye-cloth)); }
+#fig-voices .rc39 { stroke: color-mix(in srgb, var(--dye-mud) 34%, var(--dye-cloth)); }
+#fig-voices .rc40 { fill: color-mix(in srgb, var(--dye-mud-wet) 80%, var(--dye-cloth)); }
+#fig-voices .rc41 { stroke: color-mix(in srgb, var(--dye-mud-wet) 80%, var(--dye-cloth)); }
+#fig-voices .rc42 { fill: color-mix(in srgb, var(--dye-cloth) 58%, var(--dye-mud-wet)); }
+#fig-voices .rc43 { fill: color-mix(in srgb, var(--dye-field-soil) 60%, var(--dye-mud)); }
+#fig-voices .rc44 { stroke: var(--dye-red-ochre); }
+#fig-voices .rc45 { fill: color-mix(in srgb, var(--dye-harda) 78%, var(--dye-mud)); }
+#fig-voices .rc46 { fill: var(--dye-cobalt); }
+#fig-voices .rc47 { fill: var(--dye-quartz-white); }
+#fig-voices .rc48 { fill: var(--dye-copper-turquoise); }
+#fig-voices .rc49 { stroke: var(--dye-quartz-white); }
+#fig-voices .rc50 { stroke: var(--dye-cobalt); }
+#fig-voices .rc51 { stroke: var(--dye-harda); }
+#fig-voices .rc52 { stroke: color-mix(in srgb, var(--dye-mud) 60%, var(--dye-harda)); }
+#fig-voices .rc53 { fill: var(--dye-mud-wet); }
+#fig-voices .rc54 { stroke: var(--dye-mud); }
+#fig-voices .rc55 { fill: color-mix(in srgb, var(--dye-mud) 40%, var(--dye-cloth)); }
+#fig-voices .rc56 { fill: color-mix(in srgb, var(--dye-cloth) 82%, var(--dye-mud)); }
+#fig-voices .rc57 { fill: var(--dye-river-soil); }
+#fig-voices .rc58 { fill: var(--dye-red-ochre); }
+#fig-voices .rc59 { stroke: color-mix(in srgb, var(--dye-red-ochre) 60%, var(--dye-cloth)); }
+#fig-voices .rc60 { stroke: color-mix(in srgb, var(--dye-mud) 62%, var(--dye-cloth)); }
+#fig-voices .rc61 { fill: color-mix(in srgb, var(--dye-cloth) 86%, var(--dye-mud)); }
+#fig-voices .rc62 { stroke: color-mix(in srgb, var(--dye-mud-wet) 60%, var(--dye-harda)); }
 @media print { #fig-who-makes .fig-key { display: none; } #fig-who-makes .wm-row.is-dim, #fig-who-makes .col.is-dim, #fig-who-makes .dot.is-dim { opacity: 1; } }
 #fig-teachers .tr, #fig-teachers .tr ul { margin: 0; padding: 0; list-style: none; }
 #fig-teachers .tr { display: grid; gap: var(--space-6); }
@@ -86,7 +174,11 @@
 #fig-two-hundred .th-mh { margin-bottom: var(--space-1); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
 #fig-two-hundred .th-m .d.em { fill: var(--chart-emph); }
 #fig-two-hundred .th-m .d.hol { fill: none; stroke: var(--ink-2); stroke-width: 1.2; stroke-dasharray: 2 1.5; }
-@media (min-width: 1200px) { #fig-two-hundred .th-multi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); } #fig-two-hundred .fig-body > svg[data-view], #fig-two-hundred .fig-key { display: none; } }
+#fig-two-hundred.is-side .th-multi { display: grid; gap: var(--space-5); }
+#fig-two-hundred.is-side .fig-body > svg[data-view], #fig-two-hundred.is-side .fig-key { display: none; }
+@media (min-width: 640px) { #fig-two-hundred.is-side .th-multi { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#fig-two-hundred .th-side { margin-bottom: var(--space-3); }
+@media print { #fig-two-hundred .th-side { display: none; } }
 #fig-two-hundred .d { fill: var(--chart-series); stroke: var(--ink-1); stroke-width: 0.5; }
 #fig-two-hundred svg[data-view="0"] .d.e0, #fig-two-hundred svg[data-view="1"] .d.e1, #fig-two-hundred svg[data-view="2"] .d.e2, #fig-two-hundred svg[data-view="3"] .d.e3, #fig-two-hundred svg[data-view="4"] .d.e4, #fig-two-hundred svg[data-view="5"] .d.e5, #fig-two-hundred svg[data-view="6"] .d.e6, #fig-two-hundred svg[data-view="7"] .d.e7 { fill: var(--chart-emph); }
 #fig-two-hundred svg[data-view="0"] .d.h0, #fig-two-hundred svg[data-view="1"] .d.h1, #fig-two-hundred svg[data-view="2"] .d.h2, #fig-two-hundred svg[data-view="3"] .d.h3, #fig-two-hundred svg[data-view="4"] .d.h4, #fig-two-hundred svg[data-view="5"] .d.h5, #fig-two-hundred svg[data-view="6"] .d.h6, #fig-two-hundred svg[data-view="7"] .d.h7, #fig-two-hundred .d.hx { fill: none; stroke: var(--ink-2); stroke-width: 1.2; stroke-dasharray: 2 1.5; }
@@ -113,6 +205,232 @@
 <p class="t-lede"><span class="s" data-src="dc013dff">Of about 1000 people employed in making and exporting blue pottery in the cluster a 2010 baseline study counted, 370 worked directly in manufacturing and depended on it for their livelihood.</span> <span class="s" data-src="7f4bb5fb">For most artisans the craft has passed down through generations since its 1960s revival; children start with low-skill work like filling paint and later take over the family business.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig full" id="fig-voices" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-voices.js" data-facts="39cbd33e 47b8da4a 0c2c0fd0 53a476ff 2db47f2e 2b9e623f 5d47f104 015a3b1e c7e39e6f 8f5a0f77" aria-labelledby="fig-voices-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-voices-t">In the potters’ words: saline land, a long apprenticeship, and units that closed</h3>
+<p class="chart-dek"><span class="s" data-src="2db47f2e">Ramnarayan Prajapati turned to pottery to make ends meet; his father farmed their 6 bighas in Kot Jewar.</span></p>
+</figcaption>
+<div class="fig-stage"><div class="fig-art" style="--art-w: 1440; --art-h: 520; --art-phone-w: 390; --art-phone-h: 362"><svg class="rd-svg" viewBox="0 60 1440 520" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="fig-voices-st fig-voices-sd"><title id="fig-voices-st">A loaded bullock cart on the road from Kot Jewar to Jaipur</title><desc id="fig-voices-sd">Flat-roofed village houses with pots on a roof, a pond and hills stand at the left, a rose-coloured city gate at the right. Between them a driver takes a cart with vases and bowls packed in straw along a sand road, drawn by two bullocks.</desc><g class="rd-cam rd-mv">
+<defs><linearGradient id="fig-voices-sky" x1="0" y1="0" x2="0" y2="1"><stop class="rc0" offset="0"/><stop class="rc1" offset=".62"/><stop class="rc2" offset="1"/></linearGradient>
+<linearGradient id="fig-voices-sand" x1="0" y1="0" x2="0" y2="1"><stop class="rc3" offset="0"/><stop class="rc4" offset="1"/></linearGradient>
+</defs><rect width="1440" height="600" fill="url(#fig-voices-sky)"/><path class="rc5" d="M0 330 C60 322 90 326 140 316 L190 288 L222 276 L250 284 L276 270 L306 286 L342 312 C440 324 520 320 600 322 C760 316 820 326 900 312 L950 292 L985 300 L1020 288 L1064 312 C1150 322 1300 318 1440 322V372H0Z"/><path d="M0 346 C200 338 420 350 640 342 C880 336 1160 350 1440 344V600H0Z" fill="url(#fig-voices-sand)"/><path class="rc6" d="M330 360 C420 352 560 354 640 362 C600 372 420 374 330 360Z"/><path class="rc7" d="M360 361 C440 357 520 358 590 362" stroke-width="2" fill="none"/><ellipse class="rc8" cx="325" cy="348" rx="11" ry="2"/><ellipse class="rc8" cx="365" cy="350" rx="6" ry="4"/><ellipse class="rc8" cx="385" cy="350" rx="6" ry="2"/><ellipse class="rc8" cx="430" cy="354" rx="6" ry="3"/><ellipse class="rc8" cx="470" cy="355" rx="10" ry="3"/><ellipse class="rc8" cx="513" cy="346" rx="13" ry="3"/><ellipse class="rc8" cx="524" cy="347" rx="8" ry="4"/><ellipse class="rc8" cx="559" cy="352" rx="11" ry="3"/><ellipse class="rc8" cx="603" cy="347" rx="6" ry="3"/><ellipse class="rc8" cx="641" cy="350" rx="8" ry="4"/><ellipse class="rc8" cx="669" cy="349" rx="12" ry="4"/><ellipse class="rc8" cx="697" cy="352" rx="10" ry="5"/><ellipse class="rc8" cx="744" cy="349" rx="14" ry="2"/><ellipse class="rc8" cx="770" cy="354" rx="6" ry="3"/><ellipse class="rc8" cx="793" cy="353" rx="12" ry="4"/><ellipse class="rc8" cx="851" cy="349" rx="11" ry="4"/><ellipse class="rc8" cx="876" cy="351" rx="13" ry="5"/><ellipse class="rc8" cx="907" cy="353" rx="6" ry="4"/><ellipse class="rc8" cx="946" cy="356" rx="12" ry="3"/><ellipse class="rc8" cx="973" cy="353" rx="5" ry="3"/><ellipse class="rc8" cx="1001" cy="347" rx="6" ry="4"/><ellipse class="rc8" cx="1034" cy="348" rx="9" ry="5"/><ellipse class="rc8" cx="1066" cy="350" rx="10" ry="5"/><path class="rc9" d="M1130 372V276H1200V372Z"/><path class="rc10" d="M1138 310v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1138 340v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1154 310v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1154 340v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1170 310v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1170 340v-10q0 -6 4.0 -6q4.0 0 4.0 6v10z"/><path class="rc11" d="M1127 276h76v-6h-76z"/><path class="rc9" d="M1196 372V242H1256V372Z"/><path class="rc10" d="M1204 276v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1204 306v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1204 336v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1220 276v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1220 306v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1220 336v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1236 276v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1236 306v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1236 336v-10q0 -6 4.0 -6q4.0 0 4.0 6v10z"/><path class="rc11" d="M1193 242h66v-6h-66z"/><path class="rc9" d="M1254 372V268H1340V372Z"/><path class="rc10" d="M1262 302v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1262 332v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1278 302v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1278 332v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1294 302v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1294 332v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1310 302v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1310 332v-10q0 -6 4.0 -6q4.0 0 4.0 6v10z"/><path class="rc11" d="M1251 268h92v-6h-92z"/><path class="rc9" d="M1338 372V232H1402V372Z"/><path class="rc10" d="M1346 266v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1346 296v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1346 326v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1362 266v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1362 296v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1362 326v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1378 266v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1378 296v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1378 326v-10q0 -6 4.0 -6q4.0 0 4.0 6v10z"/><path class="rc11" d="M1335 232h70v-6h-70z"/><path class="rc9" d="M1398 372V262H1458V372Z"/><path class="rc10" d="M1406 296v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1406 326v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1422 296v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1422 326v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1438 296v-10q0 -6 4.0 -6q4.0 0 4.0 6v10zM1438 326v-10q0 -6 4.0 -6q4.0 0 4.0 6v10z"/><path class="rc11" d="M1395 262h66v-6h-66z"/><path class="rc12" d="M1208 242v-14h36v14zM1210 228q2 -20 16 -22q14 2 16 22z"/><path class="rc13" d="M1226 206v-9" stroke-width="2.4"/><path class="rc12" d="M1352 232v-14h36v14zM1354 218q2 -20 16 -22q14 2 16 22z"/><path class="rc13" d="M1370 196v-9" stroke-width="2.4"/><path class="rc14" d="M1176 404V262H1352V404Z"/><path class="rc15" d="M1166 408V246H1196V408ZM1332 408V246H1362V408Z"/><path class="rc7" d="M1166 246h30M1332 246h30M1196 262h136" stroke-width="6"/><path class="rc15" d="M1167 243v-16h28v16zM1166 227q3 -19 15 -21q12 2 15 21z"/><path class="rc7" d="M1165 227h32" stroke-width="3"/><path class="rc7" d="M1181 206v-9" stroke-width="2.4"/><path class="rc15" d="M1333 243v-16h28v16zM1332 227q3 -19 15 -21q12 2 15 21z"/><path class="rc7" d="M1331 227h32" stroke-width="3"/><path class="rc7" d="M1347 206v-9" stroke-width="2.4"/><path class="rc16" d="M1228 404v-67q0 -45 36.0 -45q36.0 0 36.0 45v67z"/><path class="rc7" d="M1222 404v-70q2 -48 42 -52q40 4 42 52v70" fill="none" stroke-width="4"/><path class="rc17" d="M1204 286v-8q0 -6 5.5 -6q5.5 0 5.5 6v8zM1225 286v-8q0 -6 5.5 -6q5.5 0 5.5 6v8zM1246 286v-8q0 -6 5.5 -6q5.5 0 5.5 6v8zM1267 286v-8q0 -6 5.5 -6q5.5 0 5.5 6v8zM1288 286v-8q0 -6 5.5 -6q5.5 0 5.5 6v8zM1309 286v-8q0 -6 5.5 -6q5.5 0 5.5 6v8z"/><path class="rc15" d="M1200 262v-10h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v5h6v-5h5v10z"/><path class="rc18" d="M1175 330v-16q0 -10 6.0 -10q6.0 0 6.0 10v16zM1175 384v-16q0 -10 6.0 -10q6.0 0 6.0 10v16z"/><path class="rc18" d="M1341 330v-16q0 -10 6.0 -10q6.0 0 6.0 10v16zM1341 384v-16q0 -10 6.0 -10q6.0 0 6.0 10v16z"/><path class="rc14" d="M1362 408V316H1440V408Z"/><path class="rc7" d="M1362 316h78" stroke-width="5"/><path class="rc16" d="M1376 408v-26q0 -18 10.0 -18q10.0 0 10.0 18v26zM1408 408v-26q0 -18 10.0 -18q10.0 0 10.0 18v26z" opacity=".8"/><path class="rc14" d="M1094 408V330H1166V408Z"/><path class="rc7" d="M1094 330h72" stroke-width="5"/><path class="rc16" d="M1106 408v-24q0 -16 9.0 -16q9.0 0 9.0 16v24zM1136 408v-24q0 -16 9.0 -16q9.0 0 9.0 16v24z" opacity=".8"/><path class="rc19" d="M18 388V332H92V388Z"/><path class="rc20" d="M92 388V332l16 -7V380Z"/><path class="rc20" d="M15 332h77l16 -7v-9l-16 7h-77z"/><path class="rc21" d="M15 323h77l16 -7" stroke-width="2" fill="none"/><path class="rc16" d="M27 388v-31h13v31z"/><path class="rc16" d="M49 349h10v15h-10z" opacity=".85"/><path class="rc16" d="M68 349h10v15h-10z" opacity=".85"/><path class="rc22" d="M250 384V338H332V384Z"/><path class="rc19" d="M332 384V338l18 -6V378Z"/><path class="rc20" d="M247 338h85l18 -6v-9l-18 6h-85z"/><path class="rc21" d="M247 329h85l18 -6" stroke-width="2" fill="none"/><path class="rc16" d="M260 384v-25h14v25z"/><path class="rc16" d="M284 352h11v12h-11z" opacity=".85"/><path class="rc22" d="M118 396V326H222V396Z"/><path class="rc19" d="M222 396V326l23 -8V386Z"/><path class="rc20" d="M115 326h107l23 -8v-9l-23 8h-107z"/><path class="rc21" d="M115 317h107l23 -8" stroke-width="2" fill="none"/><path class="rc16" d="M130 396v-38h18v38z"/><path class="rc16" d="M162 347h14v18h-14z" opacity=".85"/><path class="rc16" d="M189 347h14v18h-14z" opacity=".85"/><ellipse class="rc23" cx="213" cy="390" rx="12" ry="8"/><ellipse class="rc24" cx="218" cy="385" rx="12" ry="8"/><ellipse class="rc25" cx="209" cy="392" rx="12" ry="8"/><ellipse class="rc24" cx="245" cy="397" rx="12" ry="8"/><ellipse class="rc26" cx="249" cy="392" rx="12" ry="8"/><ellipse class="rc27" cx="247" cy="394" rx="12" ry="8"/><ellipse class="rc26" cx="240" cy="390" rx="12" ry="8"/><ellipse class="rc24" cx="241" cy="394" rx="12" ry="8"/><ellipse class="rc26" cx="215" cy="396" rx="12" ry="8"/><ellipse class="rc26" cx="374" cy="394" rx="10" ry="7"/><ellipse class="rc28" cx="342" cy="392" rx="10" ry="7"/><ellipse class="rc23" cx="357" cy="389" rx="10" ry="7"/><ellipse class="rc27" cx="358" cy="395" rx="10" ry="7"/><ellipse class="rc26" cx="353" cy="392" rx="10" ry="7"/><ellipse class="rc27" cx="357" cy="396" rx="10" ry="7"/><ellipse class="rc26" cx="349" cy="384" rx="10" ry="7"/><ellipse class="rc24" cx="374" cy="395" rx="10" ry="7"/><ellipse class="rc23" cx="358" cy="388" rx="10" ry="7"/><path class="rc29" d="M369 404C370 379 366 366 359 349M372 376C376 362 385 355 389 343" stroke-width="4.2" fill="none" stroke-linecap="round"/><ellipse class="rc30" cx="355" cy="329" rx="9" ry="6"/><ellipse class="rc30" cx="365" cy="336" rx="9" ry="6"/><ellipse class="rc31" cx="377" cy="331" rx="9" ry="7"/><ellipse class="rc32" cx="386" cy="345" rx="9" ry="6"/><ellipse class="rc33" cx="367" cy="328" rx="10" ry="5"/><ellipse class="rc34" cx="351" cy="333" rx="12" ry="6"/><ellipse class="rc30" cx="383" cy="323" rx="10" ry="6"/><ellipse class="rc31" cx="376" cy="336" rx="10" ry="5"/><ellipse class="rc35" cx="391" cy="333" rx="13" ry="8"/><ellipse class="rc31" cx="374" cy="343" rx="9" ry="5"/><ellipse class="rc33" cx="383" cy="326" rx="12" ry="7"/><ellipse class="rc33" cx="385" cy="342" rx="12" ry="5"/><ellipse class="rc30" cx="376" cy="327" rx="12" ry="8"/><ellipse class="rc34" cx="347" cy="345" rx="12" ry="5"/><ellipse class="rc31" cx="390" cy="349" rx="12" ry="5"/><ellipse class="rc33" cx="363" cy="328" rx="11" ry="5"/><ellipse class="rc34" cx="359" cy="326" rx="13" ry="6"/><ellipse class="rc30" cx="385" cy="337" rx="11" ry="7"/><ellipse class="rc30" cx="344" cy="331" rx="9" ry="7"/><ellipse class="rc32" cx="346" cy="328" rx="11" ry="7"/><path class="rc22" d="M8 446V364H158V446Z"/><path class="rc19" d="M158 446V364l33 -10V435Z"/><path class="rc20" d="M5 364h153l33 -10v-9l-33 10h-153z"/><path class="rc21" d="M5 355h153l33 -10" stroke-width="2" fill="none"/><path class="rc16" d="M26 446v-45h26v45z"/><path class="rc16" d="M71 389h20v21h-20z" opacity=".85"/><path class="rc16" d="M110 389h20v21h-20z" opacity=".85"/><ellipse class="rc36" cx="38" cy="351" rx="9" ry="7.5"/><ellipse class="rc36" cx="59" cy="351" rx="9" ry="7.5"/><ellipse class="rc36" cx="48" cy="342" rx="9" ry="7.5"/><path class="rc37" d="M200 438V378H318V438Z"/><path class="rc19" d="M318 438V378l26 -7V430Z"/><path class="rc20" d="M197 378h121l26 -7v-9l-26 7h-121z"/><path class="rc21" d="M197 369h121l26 -7" stroke-width="2" fill="none"/><path class="rc16" d="M214 438v-33h20v33z"/><path class="rc16" d="M250 396h15v16h-15z" opacity=".85"/><path class="rc16" d="M280 396h15v16h-15z" opacity=".85"/><ellipse class="rc25" cx="178" cy="443" rx="11" ry="8"/><ellipse class="rc24" cx="160" cy="447" rx="11" ry="8"/><ellipse class="rc25" cx="203" cy="452" rx="11" ry="8"/><ellipse class="rc27" cx="197" cy="448" rx="11" ry="8"/><ellipse class="rc26" cx="178" cy="445" rx="11" ry="8"/><ellipse class="rc27" cx="178" cy="444" rx="11" ry="8"/><ellipse class="rc25" cx="174" cy="451" rx="11" ry="8"/><ellipse class="rc24" cx="194" cy="443" rx="11" ry="8"/><ellipse class="rc25" cx="181" cy="449" rx="11" ry="8"/><ellipse class="rc26" cx="343" cy="432" rx="8" ry="6"/><ellipse class="rc28" cx="338" cy="436" rx="8" ry="6"/><ellipse class="rc23" cx="342" cy="433" rx="8" ry="6"/><ellipse class="rc24" cx="340" cy="436" rx="8" ry="6"/><ellipse class="rc23" cx="321" cy="436" rx="8" ry="6"/><ellipse class="rc27" cx="321" cy="438" rx="8" ry="6"/><ellipse class="rc25" cx="334" cy="438" rx="8" ry="6"/><ellipse class="rc24" cx="343" cy="435" rx="8" ry="6"/><ellipse class="rc26" cx="344" cy="438" rx="8" ry="6"/><path class="rc38" id="fig-voices-road" d="M120 470 C300 500 420 448 590 446 C770 444 860 486 1010 470 C1110 458 1180 432 1262 412" fill="none" stroke-width="46" stroke-linecap="round"/><path class="rc39" d="M120 470 C300 500 420 448 590 446 C770 444 860 486 1010 470 C1110 458 1180 432 1262 412" fill="none" stroke-width="3" transform="translate(0 -9)" opacity=".8"/><path class="rc39" d="M120 470 C300 500 420 448 590 446 C770 444 860 486 1010 470 C1110 458 1180 432 1262 412" fill="none" stroke-width="3" transform="translate(0 11)" opacity=".8"/><path class="rc29" d="M637 418C638 391 634 376 625 357M640 386C644 372 655 363 659 351" stroke-width="4.6" fill="none" stroke-linecap="round"/><ellipse class="rc31" cx="637" cy="347" rx="14" ry="8"/><ellipse class="rc32" cx="630" cy="349" rx="10" ry="7"/><ellipse class="rc33" cx="621" cy="350" rx="15" ry="8"/><ellipse class="rc35" cx="618" cy="348" rx="11" ry="6"/><ellipse class="rc33" cx="639" cy="341" rx="12" ry="7"/><ellipse class="rc34" cx="627" cy="355" rx="12" ry="5"/><ellipse class="rc33" cx="654" cy="347" rx="14" ry="6"/><ellipse class="rc31" cx="657" cy="330" rx="14" ry="7"/><ellipse class="rc32" cx="614" cy="336" rx="10" ry="5"/><ellipse class="rc35" cx="633" cy="344" rx="14" ry="7"/><ellipse class="rc33" cx="629" cy="338" rx="11" ry="6"/><ellipse class="rc33" cx="661" cy="342" rx="14" ry="7"/><ellipse class="rc34" cx="631" cy="325" rx="15" ry="6"/><ellipse class="rc30" cx="665" cy="336" rx="12" ry="6"/><ellipse class="rc34" cx="632" cy="335" rx="14" ry="8"/><ellipse class="rc33" cx="664" cy="344" rx="15" ry="7"/><ellipse class="rc30" cx="665" cy="353" rx="12" ry="7"/><ellipse class="rc31" cx="635" cy="349" rx="11" ry="6"/><ellipse class="rc34" cx="626" cy="334" rx="11" ry="5"/><ellipse class="rc33" cx="667" cy="349" rx="11" ry="6"/><path class="rc29" d="M882 436C882 415 879 404 873 390M884 412C887 401 895 394 898 385" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse class="rc33" cx="898" cy="367" rx="10" ry="5"/><ellipse class="rc30" cx="879" cy="387" rx="8" ry="5"/><ellipse class="rc35" cx="910" cy="375" rx="9" ry="5"/><ellipse class="rc31" cx="884" cy="379" rx="9" ry="5"/><ellipse class="rc34" cx="889" cy="388" rx="7" ry="5"/><ellipse class="rc34" cx="881" cy="380" rx="7" ry="5"/><ellipse class="rc31" cx="868" cy="373" rx="10" ry="6"/><ellipse class="rc31" cx="873" cy="383" rx="11" ry="4"/><ellipse class="rc31" cx="881" cy="377" rx="11" ry="6"/><ellipse class="rc31" cx="882" cy="366" rx="8" ry="5"/><ellipse class="rc31" cx="896" cy="368" rx="11" ry="5"/><ellipse class="rc31" cx="904" cy="375" rx="8" ry="4"/><ellipse class="rc33" cx="899" cy="376" rx="9" ry="4"/><ellipse class="rc33" cx="873" cy="377" rx="8" ry="5"/><ellipse class="rc31" cx="907" cy="373" rx="8" ry="5"/><ellipse class="rc34" cx="860" cy="380" rx="11" ry="5"/><ellipse class="rc30" cx="882" cy="364" rx="9" ry="5"/><ellipse class="rc32" cx="883" cy="381" rx="10" ry="4"/><ellipse class="rc34" cx="874" cy="388" rx="10" ry="5"/><ellipse class="rc33" cx="866" cy="379" rx="11" ry="4"/><ellipse class="rc23" cx="760" cy="416" rx="8" ry="5"/><ellipse class="rc27" cx="761" cy="418" rx="8" ry="5"/><ellipse class="rc23" cx="748" cy="424" rx="8" ry="5"/><ellipse class="rc27" cx="742" cy="423" rx="8" ry="5"/><ellipse class="rc26" cx="763" cy="422" rx="8" ry="5"/><ellipse class="rc28" cx="749" cy="423" rx="8" ry="5"/><ellipse class="rc25" cx="766" cy="415" rx="8" ry="5"/><ellipse class="rc24" cx="765" cy="423" rx="8" ry="5"/><ellipse class="rc25" cx="759" cy="414" rx="8" ry="5"/><ellipse class="rc23" cx="1005" cy="423" rx="8" ry="6"/><ellipse class="rc27" cx="995" cy="427" rx="8" ry="6"/><ellipse class="rc23" cx="1010" cy="420" rx="8" ry="6"/><ellipse class="rc28" cx="1014" cy="430" rx="8" ry="6"/><ellipse class="rc26" cx="1004" cy="425" rx="8" ry="6"/><ellipse class="rc28" cx="1019" cy="428" rx="8" ry="6"/><ellipse class="rc23" cx="1019" cy="428" rx="8" ry="6"/><ellipse class="rc27" cx="997" cy="423" rx="8" ry="6"/><ellipse class="rc25" cx="1003" cy="429" rx="8" ry="6"/><g class="rd-cart rd-mv"><g class="rd-size"><g class="rd-ox"><g transform="translate(158 -7)"><g opacity="1"><path class="rc40" d="M23 -44 C26 -30 33 -26 32 -16 L38 -1 L31 -1 L26 -15 C22 -24 14 -30 13 -42Z"/><path class="rc40" d="M84 -40 C82 -28 78 -22 77 -14 L70 -1 L77 -1 L83 -13 C88 -22 94 -30 95 -40Z"/></g><path class="rc41" d="M4 -58 C-4 -52 -3 -36 -5 -24" fill="none" stroke-width="2.6"/><path class="rc16" d="M-7 -26 C-8 -18 -7 -14 -4 -10 C-2 -16 -2 -20 -3 -26Z"/><path class="rc42" d="M2 -56 C6 -66 18 -67 30 -65 C46 -62 60 -63 72 -66 C74 -78 83 -86 92 -84 C97 -82 97 -73 104 -72 C110 -76 116 -81 121 -80 C128 -80 131 -76 134 -70 L143 -55 C146 -50 143 -46 138 -46 C131 -46 126 -49 121 -53 C117 -47 114 -42 110 -36 C107 -29 103 -26 98 -29 C92 -26 86 -30 78 -30 C62 -27 44 -28 30 -34 C22 -32 10 -36 5 -42 C1 -46 0 -51 2 -56Z"/><path class="rc40" d="M5 -42 C10 -36 22 -32 30 -34 C44 -28 62 -27 78 -30 C86 -30 92 -26 98 -29 C103 -26 107 -29 110 -36 C100 -36 92 -40 78 -39 C58 -37 40 -40 26 -43 C16 -44 9 -46 5 -42Z" opacity=".75"/><path class="rc41" d="M72 -66 C76 -60 84 -58 92 -60" fill="none" stroke-width="1.6"/><path class="rc42" d="M4 -50 C2 -36 10 -30 7 -18 L2 -1 L10 -1 L14 -17 C20 -28 28 -32 30 -46Z"/><path class="rc42" d="M86 -44 C87 -32 92 -25 92 -15 L96 -1 L104 -1 L99 -16 C100 -26 104 -34 104 -44Z"/><path class="rc16" d="M31 -4h6l1 4h-8z"/><path class="rc16" d="M71 -4h6l1 4h-8z"/><path class="rc16" d="M2.5 -4h7l1 4h-9z"/><path class="rc16" d="M96 -4h7l1 4h-9z"/><path class="rc16" d="M116 -79 C114 -90 119 -99 128 -101 C122 -95 121 -88 123 -80Z"/><path class="rc40" d="M110 -75 C103 -75 99 -71 99 -67 C105 -65 111 -67 115 -71Z"/><circle class="rc16" cx="127" cy="-68" r="2"/><path class="rc43" d="M143 -55 C146 -50 143 -46 138 -46 C135 -46 133 -47 131 -48 C134 -52 138 -56 143 -55Z"/><path class="rc44" d="M125 -78 L137 -51 M119 -58 L134 -56" stroke-width="1.6" fill="none"/></g></g><path class="rc29" d="M36 -66 L268 -76" stroke-width="6" stroke-linecap="round"/><path class="rc45" d="M-92 -68 C-80 -92 -48 -100 -14 -98 C24 -98 56 -90 66 -68Z"/><g transform="translate(-66 -84) rotate(-14) scale(0.95)"><path class="rc46" d="M-6 -44H6L4 -36C5 -31 15 -28 15 -16C15 -6 8 0 6 0H-6C-8 0 -15 -6 -15 -16C-15 -28 -5 -31 -4 -36Z"/><path class="rc47" d="M-14.6 -20C-6 -15 6 -15 14.6 -20L15 -14C6 -9 -6 -9 -15 -14Z"/><circle class="rc48" cx="-6" cy="-14.5" r="2.2"/><circle class="rc48" cx="1" cy="-13.6" r="2.2"/><circle class="rc48" cx="8" cy="-14.8" r="2.2"/><path class="rc49" d="M-11 -22C-12 -17 -11 -8 -8 -4" stroke-width="1.4" opacity=".6" fill="none"/></g><g transform="translate(-34 -92) rotate(4) scale(1.0)"><path class="rc48" d="M-18 -16H18C17 -6 9 0 6 0H-6C-9 0 -17 -6 -18 -16Z"/><path class="rc47" d="M-17.4 -12H17.4L16 -8H-16Z"/><path class="rc50" d="M-15 -10q2.5 -3 5 0t5 0t5 0t5 0t5 0t5 0" fill="none" stroke-width="1.5"/></g><g transform="translate(-4 -93) rotate(5) scale(1.05)"><path class="rc46" d="M-6 -44H6L4 -36C5 -31 15 -28 15 -16C15 -6 8 0 6 0H-6C-8 0 -15 -6 -15 -16C-15 -28 -5 -31 -4 -36Z"/><path class="rc47" d="M-14.6 -20C-6 -15 6 -15 14.6 -20L15 -14C6 -9 -6 -9 -15 -14Z"/><circle class="rc48" cx="-6" cy="-14.5" r="2.2"/><circle class="rc48" cx="1" cy="-13.6" r="2.2"/><circle class="rc48" cx="8" cy="-14.8" r="2.2"/><path class="rc49" d="M-11 -22C-12 -17 -11 -8 -8 -4" stroke-width="1.4" opacity=".6" fill="none"/></g><g transform="translate(30 -88) rotate(10) scale(0.95)"><path class="rc47" d="M-9 -30H9L7 -26C15 -23 17 -16 16 -11C15 -4 8 0 6 0H-6C-8 0 -15 -4 -16 -11C-17 -16 -15 -23 -7 -26Z"/><path class="rc46" d="M-15.6 -16H15.6L16 -11H-16Z"/></g><path class="rc51" d="M-14 -80l11 5M52 -75l16 -6M-13 -75l10 2M29 -85l15 5M-34 -81l19 -2M-73 -84l9 -6M-48 -91l13 0M43 -75l15 -1M24 -87l13 2M-38 -75l15 7M22 -75l17 -1M-1 -75l19 -1M-51 -76l16 -4M37 -75l11 -5M-38 -84l12 -5M-58 -90l10 3M55 -73l20 -3M30 -85l11 -1M7 -74l12 -5M-81 -76l16 6M-13 -87l11 -0M2 -81l18 5M-23 -86l13 4M-53 -86l16 8M16 -90l16 3M-20 -79l10 2M-25 -91l15 4M-49 -81l16 -1M-26 -88l10 5M10 -89l14 -2M56 -72l11 1M28 -90l10 0M-2 -85l14 4M7 -91l14 0M52 -74l13 3M25 -74l11 7M-78 -75l9 -1M-25 -82l13 3M-47 -77l19 6M-9 -77l12 5M-55 -74l17 6M7 -83l11 1M55 -76l18 3M33 -80l15 -4M-68 -85l18 -3M-47 -80l13 -4M-59 -72l12 3M-50 -78l14 -0M7 -87l19 -3M39 -73l18 7M28 -75l15 6M-84 -72l14 8M-49 -74l11 -5M27 -79l17 -8M30 -75l14 7M28 -85l16 8M36 -75l14 3M22 -81l14 7M-47 -77l13 -6M-77 -78l13 -6M-13 -85l8 4M37 -80l16 1M37 -78l19 -2M-75 -80l9 2M3 -88l11 6M57 -77l19 -0M-81 -80l13 2M40 -78l15 -0M27 -76l14 -1M-5 -92l18 -4M-27 -84l14 -4M56 -78l12 4M-40 -79l16 2M28 -73l18 5M-6 -73l9 -2M-58 -89l16 2M29 -89l16 2M6 -88l16 2M-55 -85l17 -1M-71 -75l15 -9M47 -80l18 -3M29 -82l12 -4M-24 -80l16 -1M50 -73l9 1M-69 -84l19 2M-21 -72l15 -2M51 -83l14 -0M-71 -81l10 -4M-84 -72l10 2M55 -73l9 4M-83 -79l16 -5M-59 -73l16 5M39 -83l14 -8M18 -82l10 6M55 -79l8 -5M9 -90l11 -6M20 -75l13 6M-77 -76l14 1M13 -75l12 5M8 -86l13 -1M29 -90l14 5M-43 -73l14 9M35 -78l20 3M35 -82l13 -3M44 -77l15 3M45 -83l9 -2M-48 -81l18 2M44 -73l17 7M41 -81l18 -5M32 -84l11 6" stroke-width="1.7" fill="none"/><path class="rc52" d="M-14 -80l11 5M-73 -84l9 -6M22 -75l17 -1M-58 -90l10 3M-13 -87l11 -0M-20 -79l10 2M56 -72l11 1M25 -74l11 7M-55 -74l17 6M-47 -80l13 -4M28 -75l15 6M28 -85l16 8M-13 -85l8 4M57 -77l19 -0M-27 -84l14 -4M-58 -89l16 2M47 -80l18 -3M-21 -72l15 -2M-83 -79l16 -5M9 -90l11 -6M29 -90l14 5M45 -83l9 -2" stroke-width="1.5" fill="none"/><path class="rc53" d="M-100 -70H110V-60H-100Z"/><path class="rc54" d="M-100 -70H110" stroke-width="2.4"/><path class="rc29" d="M-94 -90V-60" stroke-width="4" stroke-linecap="round"/><path class="rc29" d="M-52 -90V-60" stroke-width="4" stroke-linecap="round"/><path class="rc29" d="M-10 -90V-60" stroke-width="4" stroke-linecap="round"/><path class="rc29" d="M32 -90V-60" stroke-width="4" stroke-linecap="round"/><path class="rc29" d="M74 -90V-60" stroke-width="4" stroke-linecap="round"/><path class="rc21" d="M-97 -84H77" stroke-width="3.4"/><g transform="translate(98 -70)"><path class="rc11" d="M-17 2 C-20 -20 -14 -36 0 -38 C13 -36 18 -22 17 0Z"/><path class="rc55" d="M-17 2 C-19 -10 -17 -22 -12 -30 C-10 -18 -8 -8 -8 2Z"/><path class="rc22" d="M8 0 C20 -3 30 0 34 9 L38 24 L31 26 L25 13 C18 8 6 8 0 4Z"/><path class="rc16" d="M31 25 l8 -2 l6 4 l-13 3z"/><path class="rc56" d="M8 -26 C18 -22 26 -17 34 -18 L34 -14 C24 -12 14 -15 6 -18Z"/><circle class="rc57" cx="36" cy="-16" r="3.4"/><path class="rc29" d="M36 -16 C70 -24 110 -22 150 -8" fill="none" stroke-width="1.3"/><path class="rc57" d="M-5 -40h9l1 6h-10z"/><path class="rc57" d="M-8 -45 C-8 -55 8 -57 9 -46 C9 -40 -6 -38 -8 -45Z"/><path class="rc58" d="M-11 -48 C-13 -60 -2 -65 5 -62 C13 -61 14 -52 10 -48 C4 -52 -5 -51 -11 -48Z"/><path class="rc59" d="M-10 -51 C-3 -57 6 -58 12 -54 M-9 -56 C-3 -61 4 -62 9 -59" stroke-width="1.4" fill="none"/><path class="rc58" d="M-10 -49 C-15 -44 -14 -36 -17 -30 L-11 -31 C-9 -38 -9 -44 -7 -48Z"/></g><g class="rd-wheel rd-mv" style="transform-origin:-14px -38px"><circle class="rc29" cx="-14" cy="-38" r="36" fill="none" stroke-width="7"/><circle class="rc21" cx="-14" cy="-38" r="34.5" fill="none" stroke-width="2.4"/><path class="rc29" d="M-7.0 -38.0L19.0 -38.0" stroke-width="3"/><path class="rc29" d="M-7.9 -34.5L14.6 -21.5" stroke-width="3"/><path class="rc29" d="M-10.5 -31.9L2.5 -9.4" stroke-width="3"/><path class="rc29" d="M-14.0 -31.0L-14.0 -5.0" stroke-width="3"/><path class="rc29" d="M-17.5 -31.9L-30.5 -9.4" stroke-width="3"/><path class="rc29" d="M-20.1 -34.5L-42.6 -21.5" stroke-width="3"/><path class="rc29" d="M-21.0 -38.0L-47.0 -38.0" stroke-width="3"/><path class="rc29" d="M-20.1 -41.5L-42.6 -54.5" stroke-width="3"/><path class="rc29" d="M-17.5 -44.1L-30.5 -66.6" stroke-width="3"/><path class="rc29" d="M-14.0 -45.0L-14.0 -71.0" stroke-width="3"/><path class="rc29" d="M-10.5 -44.1L2.5 -66.6" stroke-width="3"/><path class="rc29" d="M-7.9 -41.5L14.6 -54.5" stroke-width="3"/><circle class="rc53 rc29" cx="-14" cy="-38" r="8.5" stroke-width="2.5"/><circle class="rc16" cx="-14" cy="-38" r="2.6"/></g><g class="rd-ox2"><g transform="translate(146 0)"><g opacity="1"><path class="rc19" d="M23 -44 C26 -30 33 -26 32 -16 L38 -1 L31 -1 L26 -15 C22 -24 14 -30 13 -42Z"/><path class="rc19" d="M84 -40 C82 -28 78 -22 77 -14 L70 -1 L77 -1 L83 -13 C88 -22 94 -30 95 -40Z"/></g><path class="rc60" d="M4 -58 C-4 -52 -3 -36 -5 -24" fill="none" stroke-width="2.6"/><path class="rc16" d="M-7 -26 C-8 -18 -7 -14 -4 -10 C-2 -16 -2 -20 -3 -26Z"/><path class="rc61" d="M2 -56 C6 -66 18 -67 30 -65 C46 -62 60 -63 72 -66 C74 -78 83 -86 92 -84 C97 -82 97 -73 104 -72 C110 -76 116 -81 121 -80 C128 -80 131 -76 134 -70 L143 -55 C146 -50 143 -46 138 -46 C131 -46 126 -49 121 -53 C117 -47 114 -42 110 -36 C107 -29 103 -26 98 -29 C92 -26 86 -30 78 -30 C62 -27 44 -28 30 -34 C22 -32 10 -36 5 -42 C1 -46 0 -51 2 -56Z"/><path class="rc19" d="M5 -42 C10 -36 22 -32 30 -34 C44 -28 62 -27 78 -30 C86 -30 92 -26 98 -29 C103 -26 107 -29 110 -36 C100 -36 92 -40 78 -39 C58 -37 40 -40 26 -43 C16 -44 9 -46 5 -42Z" opacity=".75"/><path class="rc60" d="M72 -66 C76 -60 84 -58 92 -60" fill="none" stroke-width="1.6"/><path class="rc61" d="M4 -50 C2 -36 10 -30 7 -18 L2 -1 L10 -1 L14 -17 C20 -28 28 -32 30 -46Z"/><path class="rc61" d="M86 -44 C87 -32 92 -25 92 -15 L96 -1 L104 -1 L99 -16 C100 -26 104 -34 104 -44Z"/><path class="rc16" d="M31 -4h6l1 4h-8z"/><path class="rc16" d="M71 -4h6l1 4h-8z"/><path class="rc16" d="M2.5 -4h7l1 4h-9z"/><path class="rc16" d="M96 -4h7l1 4h-9z"/><path class="rc16" d="M116 -79 C114 -90 119 -99 128 -101 C122 -95 121 -88 123 -80Z"/><path class="rc19" d="M110 -75 C103 -75 99 -71 99 -67 C105 -65 111 -67 115 -71Z"/><circle class="rc16" cx="127" cy="-68" r="2"/><path class="rc43" d="M143 -55 C146 -50 143 -46 138 -46 C135 -46 133 -47 131 -48 C134 -52 138 -56 143 -55Z"/><path class="rc44" d="M125 -78 L137 -51 M119 -58 L134 -56" stroke-width="1.6" fill="none"/></g></g><path class="rc29" d="M226 -92 C232 -84 236 -74 236 -58" stroke-width="5" fill="none" stroke-linecap="round"/><path class="rc21" d="M212 -86 L250 -91" stroke-width="6" stroke-linecap="round"/></g></g><ellipse class="rc23" cx="21" cy="557" rx="18" ry="13"/><ellipse class="rc24" cx="63" cy="558" rx="18" ry="13"/><ellipse class="rc23" cx="81" cy="555" rx="18" ry="13"/><ellipse class="rc27" cx="23" cy="555" rx="18" ry="13"/><ellipse class="rc25" cx="23" cy="555" rx="18" ry="13"/><ellipse class="rc24" cx="53" cy="553" rx="18" ry="13"/><ellipse class="rc23" cx="60" cy="544" rx="18" ry="13"/><ellipse class="rc24" cx="4" cy="553" rx="18" ry="13"/><ellipse class="rc26" cx="53" cy="539" rx="18" ry="13"/><ellipse class="rc25" cx="516" cy="553" rx="13" ry="9"/><ellipse class="rc24" cx="503" cy="564" rx="13" ry="9"/><ellipse class="rc23" cx="503" cy="557" rx="13" ry="9"/><ellipse class="rc24" cx="521" cy="550" rx="13" ry="9"/><ellipse class="rc23" cx="538" cy="562" rx="13" ry="9"/><ellipse class="rc24" cx="528" cy="560" rx="13" ry="9"/><ellipse class="rc26" cx="507" cy="565" rx="13" ry="9"/><ellipse class="rc24" cx="534" cy="559" rx="13" ry="9"/><ellipse class="rc25" cx="524" cy="560" rx="13" ry="9"/><ellipse class="rc23" cx="1183" cy="557" rx="16" ry="11"/><ellipse class="rc28" cx="1157" cy="548" rx="16" ry="11"/><ellipse class="rc25" cx="1138" cy="560" rx="16" ry="11"/><ellipse class="rc27" cx="1158" cy="552" rx="16" ry="11"/><ellipse class="rc25" cx="1165" cy="555" rx="16" ry="11"/><ellipse class="rc27" cx="1173" cy="544" rx="16" ry="11"/><ellipse class="rc23" cx="1131" cy="554" rx="16" ry="11"/><ellipse class="rc27" cx="1171" cy="545" rx="16" ry="11"/><ellipse class="rc25" cx="1167" cy="551" rx="16" ry="11"/><ellipse class="rc23" cx="1400" cy="550" rx="18" ry="13"/><ellipse class="rc24" cx="1425" cy="560" rx="18" ry="13"/><ellipse class="rc25" cx="1369" cy="553" rx="18" ry="13"/><ellipse class="rc28" cx="1412" cy="559" rx="18" ry="13"/><ellipse class="rc23" cx="1389" cy="554" rx="18" ry="13"/><ellipse class="rc27" cx="1364" cy="556" rx="18" ry="13"/><ellipse class="rc23" cx="1422" cy="561" rx="18" ry="13"/><ellipse class="rc27" cx="1373" cy="565" rx="18" ry="13"/><ellipse class="rc26" cx="1414" cy="545" rx="18" ry="13"/><path class="rc62" d="M1232 594l-3 -9M222 556l2 -17M1039 566l3 -13M794 515l3 -10M1325 566l-2 -9M363 565l2 -9M101 556l1 -12M322 562l-6 -11M663 593l2 -17M684 532l-3 -18M1015 538l-6 -13M971 547l-3 -15M1332 531l-6 -11M606 569l-4 -16M1064 554l-4 -18M449 581l-3 -10M1095 537l5 -13M270 531l-1 -15M1366 524l-1 -10M1403 524l-5 -9M566 587l5 -15M1436 590l-2 -10M1348 575l-6 -15M545 543l-2 -10M4 536l-2 -18M178 593l-4 -12M1183 581l-1 -8M682 543l5 -10M525 587l-6 -12M1169 576l-6 -8M90 589l-3 -15M1294 540l-3 -18M888 534l3 -11M397 512l3 -17M913 591l-6 -10M684 592l5 -12M362 548l-0 -17M263 579l3 -16M1113 563l-2 -11M521 578l-5 -10M1084 533l-5 -8M796 539l6 -17M1422 534l-5 -9M718 572l-1 -10M600 564l2 -15M1220 568l-5 -16M423 560l-2 -15M287 533l-3 -10M1273 561l-2 -12M1429 555l-3 -16M941 595l-5 -13M1180 583l5 -8M423 522l-4 -18M840 590l-2 -17M647 534l3 -17M152 562l1 -10M531 524l-4 -11M863 567l-4 -8M471 569l-4 -11M293 579l1 -9M146 545l1 -14M131 526l2 -12M408 538l5 -11M816 542l-1 -17M1435 543l-4 -15M293 512l5 -12M1181 546l5 -13M234 513l1 -14M1310 519l1 -12M726 524l-3 -13M1333 521l-0 -16M1392 529l-4 -17M1405 553l-5 -17M559 588l1 -16M231 578l-3 -12M1219 582l-4 -10M576 556l-1 -9M356 573l5 -8M810 576l-6 -16M170 562l1 -14M441 547l1 -12M949 550l-1 -8M891 553l-3 -16M1123 550l-4 -13M154 523l-1 -9M636 555l-6 -14M118 574l3 -13M78 554l-1 -18M196 584l6 -15M1174 528l6 -13M1378 589l-4 -16M1340 518l-2 -16M229 587l-3 -16M207 554l5 -10M379 555l-2 -8M262 526l5 -15M1289 526l3 -9M764 565l-2 -17M799 561l5 -9M1430 565l-1 -16M381 595l1 -12M1101 549l-4 -15M70 581l-3 -14M1417 561l2 -11M3 515l-4 -14M622 555l5 -9M327 567l-6 -8M511 521l-2 -10M840 561l-4 -14M684 523l5 -10M215 520l2 -17M1126 546l-3 -8M929 559l-2 -14M639 591l3 -10M1301 516l0 -12M342 517l3 -8M793 591l-4 -10M876 555l2 -16M251 538l-2 -8M1281 578l3 -8M1216 575l-0 -15M652 531l-5 -10M56 540l3 -15M1217 572l-3 -14M628 578l0 -11M924 593l-3 -17M22 534l-3 -15M1360 575l-2 -17M473 532l5 -14M998 568l6 -13M1209 571l4 -12M1043 560l-2 -10M897 519l5 -9M39 521l5 -11M204 514l-6 -15M913 571l3 -9M850 543l4 -16M1283 518l4 -17M1360 521l-4 -9M50 583l4 -14M1188 565l-3 -9M141 576l-4 -11M610 514l-3 -11M1031 543l-2 -18M725 584l1 -8M595 549l3 -11M1015 557l-3 -17M131 581l-4 -8M291 576l6 -8M707 553l4 -10" stroke-width="1.8"/>
+<text class="rd-place" x="40" y="232">Kot Jewar</text><text class="rd-place" x="1264" y="162" text-anchor="middle">Jaipur</text><text class="rd-way" x="690" y="232" text-anchor="middle">about 40 km, by bullock cart and bus</text>
+</g></svg></div></div>
+<div class="fig-body">
+<div class="rd-go" hidden><button class="kv-btn sm" type="button" data-back>Back</button><input type="range" min="1" max="8" step="1" value="1" aria-label="Move the cart along the road"><button class="kv-btn sm" type="button" data-on>Next stop</button><button class="kv-btn sm" type="button" data-all aria-pressed="false">Read all eight at once</button></div>
+<p class="vo-who"><span><b>Ramnarayan Prajapati</b>, Kot Jewar, to Urvashi Dev Rawal (2023) and Veidehi Gite (2025)</span><span><b>Ganesh Sapera</b>, who works with him</span><span><b>Vimal</b>, his son</span></p>
+<ol class="vo-wall">
+<li class="vo" id="fig-voices-1"><p class="k">Why pottery</p><blockquote class="vo-q"><p><span class="s" data-src="2db47f2e">The water in our area was saline. We could do farming only in the monsoon.</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
+<li class="vo" id="fig-voices-2"><p class="k">Leaving home</p><blockquote class="vo-q"><p><span class="s" data-src="2b9e623f">…I, an eighth-grade dropout, left home at 15 to learn blue pottery in Jaipur and Jodhpur.</span></p></blockquote><div class="say"><p>Two dates for his beginning, side by side; the sources differ.</p><dl class="vo-two"><div><dt>The Federal, 2025</dt><dd><span class="s" data-src="2b9e623f">He founded Ramnarayan Blue Art Potteries on 20 August 1980, The Federal reports.</span></dd></div><div><dt>Urvashi Dev Rawal, 2023</dt><dd><span class="s" data-src="39cbd33e">He began making blue pottery in the mid-1980s</span>, <span class="s" data-src="47b8da4a">and formed his company, RN Blue Art Pottery, in 1990.</span></dd></div></dl></div></li>
+<li class="vo" id="fig-voices-3"><p class="k">The road to Jaipur</p><p class="vo-q vo-big"><span class="s" data-src="39cbd33e">He carried his pieces by bullock cart and bus from Kot Jewar to Jaipur, about 40 km.</span></p><p class="say"><span class="s" data-src="39cbd33e">He worked in different units, and learnt from Kripal Singh Shekhawat.</span></p></li>
+<li class="vo" id="fig-voices-4"><p class="k">A skill that keeps a family home</p><blockquote class="vo-q"><p><span class="s" data-src="c7e39e6f">My father learnt from Ramnarayan ji and he taught my mother and me too. He gave us a skill and made us self-reliant so we don't have to migrate to the city in search of work or beg.</span></p></blockquote><p class="say"><span class="s" data-src="0c2c0fd0">Ramnarayan Prajapati has taught blue pottery to around 300 people from Kot Jewar.</span> Ganesh Sapera, who works with Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
+<li class="vo" id="fig-voices-5"><p class="k">Learning at home</p><blockquote class="vo-q"><p><span class="s" data-src="8f5a0f77">We would see him work every day and learnt the skill. But our father would teach us systematically during the holidays.</span></p></blockquote><p class="say"><span class="s" data-src="8f5a0f77">Vimal, his son, joined the family business in 2019.</span></p></li>
+<li class="vo" id="fig-voices-6"><p class="k">The largest order</p><blockquote class="vo-q"><p><span class="s" data-src="53a476ff">Our entire team of artisans in Kot Jewar worked day and night to finish the order</span></p></blockquote><p class="say"><span class="s" data-src="53a476ff">Vimal, on the order of 2021: 45,000 pieces for a Jaipur export house, worth Rs35 lakh, finished in four and a half months.</span></p></li>
+<li class="vo" id="fig-voices-7"><p class="k">The hours</p><blockquote class="vo-q"><p><span class="s" data-src="015a3b1e">Pottery requires hard work. You have to work for 10-12 hours daily to sustain yourself.</span></p></blockquote><p class="say"><span class="s" data-src="015a3b1e">He says the new generation is not coming forward to learn blue pottery.</span></p></li>
+<li class="vo" id="fig-voices-8"><p class="k">Units that closed</p><blockquote class="vo-q"><p><span class="s" data-src="5d47f104">When the boom in land prices came, many people sold their land and closed their businesses in these areas. Kot Jewar once had 11 units producing Blue Pottery. But today there are just three</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
+</ol>
+</div>
+<div class="fig-foot">
+<p class="fig-cap">The road is the thread of the story: the stops follow the life the reports tell, not places along the way. The scene is drawn, not sourced; the flat roofs, the pots on the roof, the pond and the hills follow a photograph of Kot Jewar by Bibhudutta Baral, Anisha Crasto and Anushree Kumar, NID Bengaluru, <a href="https://www.dsource.in/resource/blue-pottery-jaipur/people-and-place">D’source</a>, CC BY-NC-SA 4.0. The driver is no portrait.</p>
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<div class="main prose">
+<h3 class="t-h3" id="people-kot">Trained on a stipend at Kot Jewar</h3>
+<p><span class="s" data-src="3be43791">Ramnarayan Prajapati offered trainees a small stipend and over the next few years trained several people in the craft; in the heyday, 300 artisans were engaged in blue pottery in Kot Jewar.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-teachers" data-facts="39cbd33e a68311d2 2e2a6ea2 36ef4c93 2b9e623f 8f5a0f77 0c2c0fd0 c7e39e6f f55a9c6f a8b78dc2 2239248c 82f52f67" aria-labelledby="fig-teachers-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-teachers-t">Two lines of teachers, Kripal Singh Shekhawat’s and Jamna Prasad and Sawan Singh’s, meeting in Leela Bordia’s Neerja International</h3>
+<p class="chart-dek"><span class="s" data-src="39cbd33e a68311d2">Ramnarayan Prajapati of Kot Jewar learnt from Kripal Singh Shekhawat, and Gopal Saini founded Ram Gopal Blue Pottery in 1993 after training with him.</span></p>
+</figcaption>
+<div class="fig-body">
+<ul class="tr" aria-label="Who learnt from whom, as a tree">
+<li class="tr-root"><span class="who">Kripal Singh Shekhawat</span>
+<ul>
+<li><span class="who">Young School of Art graduates, kashigars and kumbhars</span><span class="what">Trained in the basics of production at his home workshop.</span><span class="by">India Ceramics Art Foundation</span></li>
+<li><span class="who">Gopal Saini</span><span class="what">Trained with him, then founded Ram Gopal Blue Pottery in 1993; the studio employs 60 artisans. National Award 2009, Shilpguru 2016, 37 years of practice.</span><span class="by">Homo Faber; NIFT documentation</span></li>
+<li><span class="who">Ramnarayan Prajapati</span><span class="what">Learnt from him, and began making blue pottery in the mid-1980s, carrying it about 40 km by bullock cart and bus from Kot Jewar to Jaipur.</span><span class="by">Urvashi Dev Rawal</span><span class="also"><b>Also</b> learnt from his father, Nand Kishore, as the NIFT documentation records it.</span>
+<ul>
+<li><span class="who">Vimal and his brother</span><span class="what">His sons, taught at home; Vimal joined the business in 2019.</span><span class="by">Urvashi Dev Rawal</span></li>
+<li><span class="who">About 300 people of Kot Jewar</span><span class="what">Taught by him; at the height 300 artisans worked in the business there, and about 100 still work with his family.</span><span class="by">Urvashi Dev Rawal</span></li>
+<li><span class="who">Ganesh Sapera’s father</span><span class="what">Learnt from him.</span><span class="by">Urvashi Dev Rawal</span>
+<ul>
+<li><span class="who">Ganesh Sapera and his mother</span><span class="what">Taught by Ganesh’s father.</span><span class="by">Urvashi Dev Rawal</span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<span class="also"><b>Inspired</b> Leela Bordia, whose Neerja International, with the craftsman Giriraj Singh, took the traditional products into new markets.</span><span class="by">India Ceramics Art Foundation</span>
+</li>
+<li class="tr-root"><span class="who">Jamna Prasad and Sawan Singh</span><span class="what">The CBSE manual adds: “son of the famous potter Kalu Ram of U.P.”, and names Kalu Ram’s grandson Dhan Singh among the legendary craftsmen.</span>
+<ul>
+<li><span class="who">Giriraj Singh</span><span class="what">A master craftsman they trained; he worked with Leela Bordia at Neerja International.</span><span class="by">CBSE manual; India Ceramics Art Foundation</span></li>
+<li><span class="who">Natni Bai</span><span class="what">Apprenticed with them; later worked for Satya Narya Nahta, who opened one of Jaipur’s earliest small-scale blue pottery units.</span><span class="by">CBSE manual</span></li>
+</ul>
+</li>
+</ul>
+<ul class="fig-legend tr-key"><li><svg viewBox="0 0 28 12" width="28" height="12" aria-hidden="true" focusable="false"><path class="ln" d="M2 1 V7 H26"/></svg>learnt from, as the source says</li><li><svg viewBox="0 0 28 12" width="28" height="12" aria-hidden="true" focusable="false"><rect class="dl" x="1" y="1" width="26" height="10" rx="2"/></svg>a second teacher, a second account, or a link the source calls inspiration</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 10 links</summary><div class="fig-scroll" role="region" aria-label="Who learnt from whom, as a table" tabindex="0"><table><caption>Teachers and those they taught</caption><thead><tr><th scope="col">Teacher</th><th scope="col">Learnt from them</th><th scope="col">Source</th></tr></thead><tbody>
+<tr><th scope="row">Kripal Singh Shekhawat</th><td>Young School of Art graduates, kashigars and kumbhars, at his home workshop</td><td>India Ceramics Art Foundation</td></tr>
+<tr><th scope="row">Kripal Singh Shekhawat</th><td>Gopal Saini, who founded Ram Gopal Blue Pottery in 1993</td><td>Homo Faber</td></tr>
+<tr><th scope="row">Kripal Singh Shekhawat</th><td>Ramnarayan Prajapati, from the mid-1980s</td><td>Urvashi Dev Rawal</td></tr>
+<tr><th scope="row">Nand Kishore</th><td>His son, Ramnarayan Prajapati</td><td>NIFT documentation</td></tr>
+<tr><th scope="row">Ramnarayan Prajapati</th><td>His sons, Vimal and his brother</td><td>Urvashi Dev Rawal</td></tr>
+<tr><th scope="row">Ramnarayan Prajapati</th><td>About 300 people of Kot Jewar</td><td>Urvashi Dev Rawal</td></tr>
+<tr><th scope="row">Ramnarayan Prajapati</th><td>Ganesh Sapera’s father</td><td>Urvashi Dev Rawal</td></tr>
+<tr><th scope="row">Ganesh Sapera’s father</th><td>Ganesh Sapera and his mother</td><td>Urvashi Dev Rawal</td></tr>
+<tr><th scope="row">Jamna Prasad and Sawan Singh</th><td>Giriraj Singh, master craftsman</td><td>CBSE manual</td></tr>
+<tr><th scope="row">Sawan Singh and Jamna Prasad</th><td>Natni Bai, as an apprentice</td><td>CBSE manual</td></tr>
+</tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<div class="main prose">
+<p><span class="s" data-src="fbe594c3">Renowned blue pottery artisans also hold workshops or classes for students and enthusiasts to propagate the craft and ensure it lives on.</span> <span class="s" data-src="7edf2d87">Blue pottery artisan Sanjay Prajapati took over his grandfather’s business, the 2024 NIFT documentation records.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-shekhawat" data-facts="12ac7cb5 88a2c8b6 758222f6 1646a778 f55a9c6f 967edcd7 13e88898 e7894867 1a65cef5 5c64be52 04d78add" aria-labelledby="fig-shekhawat-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-shekhawat-t">Kripal Singh Shekhawat, 1922 to 2008: a painter trained in Santiniketan and Tokyo, who learnt blue pottery in 1960</h3>
+<p class="chart-dek"><span class="s" data-src="758222f6">Kripal Singh Shekhawat, from Sikar in Rajasthan, trained in painting at Shantiniketan and Tokyo, and learnt blue pottery after being persuaded in 1960 to head a craft-revival school sponsored by Rajmata Gayatri Devi, the Deccan Herald reports.</span></p>
+</figcaption>
+<div class="fig-body">
+<svg class="ll" viewBox="0 0 328 190" data-fit role="img" aria-labelledby="fig-shekhawat-st fig-shekhawat-sd"><title id="fig-shekhawat-st">Kripal Singh Shekhawat’s life on a scale of years, 1920 to 2010</title><desc id="fig-shekhawat-sd">A bar runs from his birth in 1922 to his death in 2008. Marked on it: two years in Tokyo from 1951; the 1950s, hatched, when Kamaladevi Chattopadhyay assigned him to develop the technique; 1960, when he was persuaded to head a craft-revival school and learnt blue pottery; 1963, when he became first director of the Sawai Ram Singh Shilp Kala Mandir; the Padma Shri in 1974; the title Shilp Guru in 2002; his chairmanship of the Rajasthan Lalit Kala Akademy, 1997 to 1999; and his death in 2008.</desc><defs><pattern id="fig-shekhawat-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hatch-l" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
+<rect class="decade" x="114.7" y="94" width="32.9" height="8"/>
+<rect class="life" x="22.6" y="82" width="282.8" height="10" rx="1"/>
+<rect class="stay" x="118" y="76" width="6.6" height="6"/>
+<line class="lead" x1="22.6" y1="63" x2="22.6" y2="80"/><text class="lab strong" x="22.6" y="58">born, 1922</text>
+<line class="lead" x1="121.3" y1="45" x2="121.3" y2="75"/><text class="lab" x="121.3" y="40" text-anchor="middle">Tokyo, from 1951</text>
+<line class="lead" x1="193.6" y1="63" x2="193.6" y2="80"/><text class="lab" x="193.6" y="58" text-anchor="middle">Padma Shri, 1974</text>
+<line class="lead" x1="285.7" y1="45" x2="285.7" y2="80"/><text class="lab" x="285.7" y="40" text-anchor="end">Shilp Guru, 2002</text>
+<line class="lead" x1="305.4" y1="27" x2="305.4" y2="80"/><text class="lab strong" x="305.4" y="22" text-anchor="end">died, 2008</text>
+<text class="lab" x="110" y="102" text-anchor="end">assigned, 1950s</text>
+<line class="lead" x1="147.6" y1="104" x2="147.6" y2="110"/><text class="lab strong" x="147.6" y="122" text-anchor="end">heads a school, 1960</text>
+<line class="lead" x1="157.4" y1="94" x2="157.4" y2="110"/><text class="lab" x="157.4" y="122">first director, 1963</text>
+<rect class="stay" x="269.3" y="94" width="6.6" height="6"/><line class="lead" x1="272.6" y1="100" x2="272.6" y2="146"/><text class="lab" x="275.9" y="158" text-anchor="end">Lalit Kala Akademy, 1997 to 1999</text>
+<circle class="ev" cx="147.6" cy="87" r="4"/><circle class="ev" cx="157.4" cy="87" r="4"/><circle class="ev" cx="193.6" cy="87" r="4"/><circle class="ev" cx="285.7" cy="87" r="4"/>
+<line class="ax-line" x1="16" y1="174" x2="312" y2="174"/>
+<line class="ax-line" x1="16" y1="174" x2="16" y2="178"/><text class="ax" x="16" y="188" text-anchor="start">1920</text>
+<line class="ax-line" x1="81.8" y1="174" x2="81.8" y2="178"/><text class="ax" x="81.8" y="188" text-anchor="middle">1940</text>
+<line class="ax-line" x1="147.6" y1="174" x2="147.6" y2="178"/><text class="ax" x="147.6" y="188" text-anchor="middle">1960</text>
+<line class="ax-line" x1="213.3" y1="174" x2="213.3" y2="178"/><text class="ax" x="213.3" y="188" text-anchor="middle">1980</text>
+<line class="ax-line" x1="279.1" y1="174" x2="279.1" y2="178"/><text class="ax" x="279.1" y="188" text-anchor="middle">2000</text>
+</svg>
+<ul class="fig-legend key"><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="life" width="22" height="12"/></svg>his life, to scale</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="decade" width="22" height="12"/></svg>a whole decade</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="stay" y="3" width="22" height="6"/></svg>his time in Japan, from 1951, for a two-year training</li></ul>
+<ul class="ev-list" aria-label="Kripal Singh Shekhawat’s life, as the sources date it">
+<li><span class="yr">1922</span><span><span class="what">Born in Mau; the Deccan Herald says he hailed from Sikar.</span><span class="by">India Ceramics Art Foundation; DAG; Deccan Herald</span></span></li>
+<li><span class="yr none">Undated</span><span><span class="what">Studied at Santiniketan under Nandalal Bose.</span><span class="by">DAG</span></span></li>
+<li><span class="yr">1951</span><span><span class="what">Went to Japan, for a two-year training in traditional oriental painting and decoration at the Tokyo National University of Fine Arts.</span><span class="by">DAG</span></span></li>
+<li><span class="yr">1950s on</span><span><span class="what">Assigned by Kamaladevi Chattopadhyay to research and develop the technique.</span><span class="by">Khushboo Bharti; Impart</span></span></li>
+<li><span class="yr">1960</span><span><span class="what">Persuaded to head a craft-revival school sponsored by Rajmata Gayatri Devi, and then learnt blue pottery.</span><span class="by">Deccan Herald</span></span></li>
+<li><span class="yr">1963</span><span><span class="what">First director of the Sawai Ram Singh Shilp Kala Mandir, a training school set up that year.</span><span class="by">CBSE manual</span></span></li>
+<li><span class="yr none">Undated</span><span><span class="what">Principal of the Jaipur School of Art, as Impart describes him; trained School of Art graduates, kashigars and kumbhars at his home workshop.</span><span class="by">Impart; India Ceramics Art Foundation</span></span></li>
+<li><span class="yr">1974</span><span><span class="what">Padma Shri.</span><span class="by">Padma Awards Directory; Deccan Herald</span></span></li>
+<li><span class="yr none">Undated</span><span><span class="what">Began, besides reviving and training many younger pottery students and painters, a new modernisation of the techniques and glaze palette.</span><span class="by">India Ceramics Art Foundation</span></span></li>
+<li><span class="yr">1997 to 1999</span><span><span class="what">Chairman of the Rajasthan Lalit Kala Akademy; he went on painting and making pottery till his death.</span><span class="by">India Ceramics Art Foundation</span></span></li>
+<li><span class="yr">2002</span><span><span class="what">The title Shilp Guru, a “treasured maestro”.</span><span class="by">Deccan Herald</span></span></li>
+<li><span class="yr">2008</span><span><span class="what">Died, still painting and making pottery.</span><span class="by">India Ceramics Art Foundation; DAG; Deccan Herald</span></span></li>
+</ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-women" data-facts="81104186 a46af6c1 31652888 467f4c63 82f52f67 d3c646e5 5ff79f46 44224c56 66c166f5 01807f19 d49e530d" aria-labelledby="fig-women-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-women-t">Women in the record: patrons of one revival, the founder of another, one named craftswoman, and the hands that crush the glass</h3>
+<p class="chart-dek"><span class="s" data-src="81104186">Khushboo Bharti writes that the post-Independence revival of the 1950s and after succeeded through two women, Kamaladevi Chattopadhyay and Gayatri Devi.</span></p>
+</figcaption>
+<div class="fig-body">
+<svg class="wo-scale" viewBox="0 0 328 96" data-fit role="img" aria-labelledby="fig-women-st fig-women-sd"><title id="fig-women-st">The dated entries on a scale of years, 1950 to 2025</title><desc id="fig-women-sd">A scale from 1950 to 2025. A hatched band covers the 1950s, the decade of the revival Khushboo Bharti credits to Kamaladevi Chattopadhyay and Gayatri Devi. A tick at 1978 marks Leela Bordia beginning to revive blue pottery in the villages around Jaipur. A tick at 2016 marks Garima joining her father Gopal Saini’s atelier. Four women are undated in their sources: Natni Bai, Meenakshi Rathore, Chetna Arora and Khushboo Bharti.</desc><defs><pattern id="fig-women-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hatch-l" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
+<line class="ax-line" x1="12" y1="70" x2="252" y2="70"/>
+<text class="ax" x="12" y="88" text-anchor="start">1950</text><line class="ax-line" x1="12" y1="66" x2="12" y2="74"/>
+<text class="ax" x="76" y="88" text-anchor="middle">1970</text><line class="ax-line" x1="76" y1="66" x2="76" y2="74"/>
+<text class="ax" x="140" y="88" text-anchor="middle">1990</text><line class="ax-line" x1="140" y1="66" x2="140" y2="74"/>
+<text class="ax" x="204" y="88" text-anchor="middle">2010</text><line class="ax-line" x1="204" y1="66" x2="204" y2="74"/>
+<rect class="decade" x="12" y="52" width="32" height="14"/>
+<text class="lab strong" x="12" y="22">1950s</text><text class="lab" x="12" y="38">two women</text>
+<line class="tick" x1="101.6" y1="50" x2="101.6" y2="70"/><circle class="pin" cx="101.6" cy="50" r="3.5"/>
+<text class="lab strong" x="97" y="22">1978</text><text class="lab" x="97" y="38">Bordia</text>
+<line class="tick" x1="223" y1="50" x2="223" y2="70"/><circle class="pin" cx="223" cy="50" r="3.5"/>
+<text class="lab strong" x="223" y="22" text-anchor="middle">2016</text><text class="lab" x="223" y="38" text-anchor="middle">Garima</text>
+<rect class="und" x="264" y="40" width="58" height="40" rx="2"/>
+<text class="lab" x="293" y="56" text-anchor="middle">4 undated</text><text class="lab" x="293" y="72" text-anchor="middle">in sources</text>
+</svg>
+<ul class="wo-list" aria-label="The women the sources name, in time order">
+<li><span class="yr">1950s</span><span><span class="who">Kamaladevi Chattopadhyay and Gayatri Devi</span><span class="what">The two women through whom the post-Independence revival succeeded.</span><span class="by">Khushboo Bharti</span></span></li>
+<li><span class="yr">1978</span><span><span class="who">Leela Bordia</span><span class="what">Began reviving blue pottery while doing social welfare work in villages around Jaipur; turned from big, heavy vases to small utility items; one craftsman made her design in hand-painted beads; she formed Neerja International to sell the village craftsmen’s pottery as Jaipur Blue Pottery.</span><span class="by">Passion Vista; CBSE manual</span></span></li>
+<li><span class="yr">2016</span><span><span class="who">Garima</span><span class="what">Joined her father Gopal Saini’s atelier.</span><span class="by">Homo Faber</span></span></li>
+<li><span class="yr none">Undated</span><span><span class="who">Natni Bai</span><span class="what">The only well-known craftswoman, in the CBSE manual’s words; she apprenticed with Sawan Singh and Jamna Prasad.</span><span class="by">CBSE manual</span></span></li>
+<li><span class="yr none">Undated</span><span><span class="who">Meenakshi Rathore</span><span class="what">A daughter of Kripal Singh Shekhawat; practising since she was in 7th grade, when her father went to North America.</span><span class="by">NIFT documentation</span></span></li>
+<li><span class="yr none">Undated</span><span><span class="who">Chetna Arora and Khushboo Bharti</span><span class="what">Two women artists who use the craft’s traditional techniques as a medium of self-expression.</span><span class="by">Khushboo Bharti</span></span></li>
+</ul>
+<p class="wo-h">Who does which work, as two sources tell it</p>
+<ul class="steps" aria-label="The work, and who does it">
+<li><span class="st">Dough</span><span class="wh">men, historically</span></li>
+<li><span class="st">Shaping</span><span class="wh">men, historically</span></li>
+<li><span class="st">Kiln firing</span><span class="wh">men, historically</span></li>
+<li class="w"><span class="st">Crushing glass</span><span class="wh">usually women, in 2010</span></li>
+<li class="w"><span class="st">Painting, decorating</span><span class="wh">women, more and more</span></li>
+</ul>
+<p class="wo-h">One Kot Jewar business before the pandemic</p>
+<svg class="count" viewBox="0 0 328 92" data-fit role="img" aria-labelledby="fig-women-ct fig-women-cd"><title id="fig-women-ct">300 to 400 artisans, 50 to 70 of them women</title><desc id="fig-women-cd">On a scale from 0 to 400 artisans: a bar to 300 with a hatched end from 300 to 400, the range of rural artisans Ramnarayan Prajapati’s business worked with before the pandemic; and a bar to 50 with a hatched end from 50 to 70, the women among them.</desc><defs><pattern id="fig-women-range" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" class="bar-all" opacity="0.35"/><line class="rng-l" x1="0" y1="0" x2="0" y2="5"/></pattern></defs>
+<text class="lab" x="12" y="14">All artisans</text>
+<rect class="bar-all" x="12" y="20" width="219" height="16"/><rect class="rng" x="231" y="20" width="73" height="16"/>
+<text class="lab" x="12" y="52">Women</text>
+<rect class="bar-w" x="12" y="58" width="36.5" height="16"/><rect class="rng" x="48.5" y="58" width="14.6" height="16"/>
+<text class="ax" x="12" y="90" text-anchor="middle">0</text><text class="ax" x="158" y="90" text-anchor="middle">200</text><text class="ax" x="304" y="90" text-anchor="middle">400</text>
+</svg>
+<ul class="fig-legend key"><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="rng" width="22" height="12"/></svg>the range the source gives</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="decade" width="22" height="12"/></svg>a whole decade</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 11 entries</summary><div class="fig-scroll" role="region" aria-label="The entries, as a table" tabindex="0"><table><caption>Women in the record, and the work by who does it</caption><thead><tr><th scope="col">When</th><th scope="col">Who or what</th><th scope="col">What the source says</th><th scope="col">Source</th></tr></thead><tbody>
+<tr><th scope="row">1950s</th><td>Kamaladevi Chattopadhyay, Gayatri Devi</td><td>The revival succeeded through these two women</td><td>Khushboo Bharti</td></tr>
+<tr><th scope="row">1978</th><td>Leela Bordia</td><td>Began reviving it; small utility items; beads; Neerja International</td><td>Passion Vista; CBSE manual</td></tr>
+<tr><th scope="row">2016</th><td>Garima</td><td>Joined her father’s atelier</td><td>Homo Faber</td></tr>
+<tr><th scope="row">Undated</th><td>Natni Bai</td><td>The only well-known craftswoman; apprenticed with Sawan Singh and Jamna Prasad</td><td>CBSE manual</td></tr>
+<tr><th scope="row">Undated</th><td>Meenakshi Rathore</td><td>Practising since 7th grade</td><td>NIFT documentation</td></tr>
+<tr><th scope="row">Undated</th><td>Chetna Arora, Khushboo Bharti</td><td>The techniques as self-expression</td><td>Khushboo Bharti</td></tr>
+<tr><th scope="row">Historically</th><td>Dough, shaping, kiln firing</td><td>Done by men</td><td>NIFT documentation</td></tr>
+<tr><th scope="row">Now</th><td>Painting and decorating</td><td>Women more involved</td><td>NIFT documentation</td></tr>
+<tr><th scope="row">2010</th><td>Crushing and grinding glass</td><td>Usually done by women</td><td>2010 baseline study</td></tr>
+<tr><th scope="row">Before the pandemic</th><td>All artisans</td><td>300 to 400</td><td>The Federal</td></tr>
+<tr><th scope="row">Before the pandemic</th><td>Women among them</td><td>50 to 70</td><td>The Federal</td></tr>
+</tbody></table></div></details>
+</div>
+</figure>
 </div>
 
 <div class="spread">
@@ -212,6 +530,7 @@
 <div class="th-m"><p class="th-mh">Home</p><svg viewBox="0 0 328 119" data-fit role="img" aria-labelledby="fig-two-hundred-m7-t fig-two-hundred-m7-d"><title id="fig-two-hundred-m7-t">Home</title><desc id="fig-two-hundred-m7-d">Lived in rented homes, 64.0%; owned their houses, 36.0%.</desc><text class="lab strong" x="4" y="12">rented</text><text class="lab" x="4" y="26">64.0%</text><text class="lab strong" x="113.33333333333333" y="12">owned</text><text class="lab" x="113.33333333333333" y="26">36.0%</text><circle class="d" cx="6.5" cy="32.5" r="2.5"/><circle class="d" cx="13.1" cy="32.5" r="2.5"/><circle class="d" cx="19.7" cy="32.5" r="2.5"/><circle class="d" cx="26.3" cy="32.5" r="2.5"/><circle class="d" cx="32.9" cy="32.5" r="2.5"/><circle class="d" cx="39.5" cy="32.5" r="2.5"/><circle class="d" cx="46.1" cy="32.5" r="2.5"/><circle class="d" cx="52.7" cy="32.5" r="2.5"/><circle class="d" cx="59.3" cy="32.5" r="2.5"/><circle class="d" cx="65.9" cy="32.5" r="2.5"/><circle class="d" cx="6.5" cy="39.1" r="2.5"/><circle class="d" cx="13.1" cy="39.1" r="2.5"/><circle class="d" cx="19.7" cy="39.1" r="2.5"/><circle class="d" cx="26.3" cy="39.1" r="2.5"/><circle class="d" cx="32.9" cy="39.1" r="2.5"/><circle class="d" cx="39.5" cy="39.1" r="2.5"/><circle class="d" cx="46.1" cy="39.1" r="2.5"/><circle class="d" cx="52.7" cy="39.1" r="2.5"/><circle class="d" cx="59.3" cy="39.1" r="2.5"/><circle class="d" cx="65.9" cy="39.1" r="2.5"/><circle class="d" cx="6.5" cy="45.7" r="2.5"/><circle class="d" cx="13.1" cy="45.7" r="2.5"/><circle class="d" cx="19.7" cy="45.7" r="2.5"/><circle class="d" cx="26.3" cy="45.7" r="2.5"/><circle class="d" cx="32.9" cy="45.7" r="2.5"/><circle class="d" cx="39.5" cy="45.7" r="2.5"/><circle class="d" cx="46.1" cy="45.7" r="2.5"/><circle class="d" cx="52.7" cy="45.7" r="2.5"/><circle class="d" cx="59.3" cy="45.7" r="2.5"/><circle class="d" cx="65.9" cy="45.7" r="2.5"/><circle class="d" cx="6.5" cy="52.3" r="2.5"/><circle class="d" cx="13.1" cy="52.3" r="2.5"/><circle class="d" cx="19.7" cy="52.3" r="2.5"/><circle class="d" cx="26.3" cy="52.3" r="2.5"/><circle class="d" cx="32.9" cy="52.3" r="2.5"/><circle class="d" cx="39.5" cy="52.3" r="2.5"/><circle class="d" cx="46.1" cy="52.3" r="2.5"/><circle class="d" cx="52.7" cy="52.3" r="2.5"/><circle class="d" cx="59.3" cy="52.3" r="2.5"/><circle class="d" cx="65.9" cy="52.3" r="2.5"/><circle class="d" cx="6.5" cy="58.9" r="2.5"/><circle class="d" cx="13.1" cy="58.9" r="2.5"/><circle class="d" cx="19.7" cy="58.9" r="2.5"/><circle class="d" cx="26.3" cy="58.9" r="2.5"/><circle class="d" cx="32.9" cy="58.9" r="2.5"/><circle class="d" cx="39.5" cy="58.9" r="2.5"/><circle class="d" cx="46.1" cy="58.9" r="2.5"/><circle class="d" cx="52.7" cy="58.9" r="2.5"/><circle class="d" cx="59.3" cy="58.9" r="2.5"/><circle class="d" cx="65.9" cy="58.9" r="2.5"/><circle class="d" cx="6.5" cy="65.5" r="2.5"/><circle class="d" cx="13.1" cy="65.5" r="2.5"/><circle class="d" cx="19.7" cy="65.5" r="2.5"/><circle class="d" cx="26.3" cy="65.5" r="2.5"/><circle class="d" cx="32.9" cy="65.5" r="2.5"/><circle class="d" cx="39.5" cy="65.5" r="2.5"/><circle class="d" cx="46.1" cy="65.5" r="2.5"/><circle class="d" cx="52.7" cy="65.5" r="2.5"/><circle class="d" cx="59.3" cy="65.5" r="2.5"/><circle class="d" cx="65.9" cy="65.5" r="2.5"/><circle class="d" cx="6.5" cy="72.1" r="2.5"/><circle class="d" cx="13.1" cy="72.1" r="2.5"/><circle class="d" cx="19.7" cy="72.1" r="2.5"/><circle class="d" cx="26.3" cy="72.1" r="2.5"/><circle class="d" cx="32.9" cy="72.1" r="2.5"/><circle class="d" cx="39.5" cy="72.1" r="2.5"/><circle class="d" cx="46.1" cy="72.1" r="2.5"/><circle class="d" cx="52.7" cy="72.1" r="2.5"/><circle class="d" cx="59.3" cy="72.1" r="2.5"/><circle class="d" cx="65.9" cy="72.1" r="2.5"/><circle class="d" cx="6.5" cy="78.7" r="2.5"/><circle class="d" cx="13.1" cy="78.7" r="2.5"/><circle class="d" cx="19.7" cy="78.7" r="2.5"/><circle class="d" cx="26.3" cy="78.7" r="2.5"/><circle class="d" cx="32.9" cy="78.7" r="2.5"/><circle class="d" cx="39.5" cy="78.7" r="2.5"/><circle class="d" cx="46.1" cy="78.7" r="2.5"/><circle class="d" cx="52.7" cy="78.7" r="2.5"/><circle class="d" cx="59.3" cy="78.7" r="2.5"/><circle class="d" cx="65.9" cy="78.7" r="2.5"/><circle class="d" cx="6.5" cy="85.3" r="2.5"/><circle class="d" cx="13.1" cy="85.3" r="2.5"/><circle class="d" cx="19.7" cy="85.3" r="2.5"/><circle class="d" cx="26.3" cy="85.3" r="2.5"/><circle class="d" cx="32.9" cy="85.3" r="2.5"/><circle class="d" cx="39.5" cy="85.3" r="2.5"/><circle class="d" cx="46.1" cy="85.3" r="2.5"/><circle class="d" cx="52.7" cy="85.3" r="2.5"/><circle class="d" cx="59.3" cy="85.3" r="2.5"/><circle class="d" cx="65.9" cy="85.3" r="2.5"/><circle class="d" cx="6.5" cy="91.9" r="2.5"/><circle class="d" cx="13.1" cy="91.9" r="2.5"/><circle class="d" cx="19.7" cy="91.9" r="2.5"/><circle class="d" cx="26.3" cy="91.9" r="2.5"/><circle class="d" cx="32.9" cy="91.9" r="2.5"/><circle class="d" cx="39.5" cy="91.9" r="2.5"/><circle class="d" cx="46.1" cy="91.9" r="2.5"/><circle class="d" cx="52.7" cy="91.9" r="2.5"/><circle class="d" cx="59.3" cy="91.9" r="2.5"/><circle class="d" cx="65.9" cy="91.9" r="2.5"/><circle class="d" cx="6.5" cy="98.5" r="2.5"/><circle class="d" cx="13.1" cy="98.5" r="2.5"/><circle class="d" cx="19.7" cy="98.5" r="2.5"/><circle class="d" cx="26.3" cy="98.5" r="2.5"/><circle class="d" cx="32.9" cy="98.5" r="2.5"/><circle class="d" cx="39.5" cy="98.5" r="2.5"/><circle class="d" cx="46.1" cy="98.5" r="2.5"/><circle class="d" cx="52.7" cy="98.5" r="2.5"/><circle class="d" cx="59.3" cy="98.5" r="2.5"/><circle class="d" cx="65.9" cy="98.5" r="2.5"/><circle class="d" cx="6.5" cy="105.1" r="2.5"/><circle class="d" cx="13.1" cy="105.1" r="2.5"/><circle class="d" cx="19.7" cy="105.1" r="2.5"/><circle class="d" cx="26.3" cy="105.1" r="2.5"/><circle class="d" cx="32.9" cy="105.1" r="2.5"/><circle class="d" cx="39.5" cy="105.1" r="2.5"/><circle class="d" cx="46.1" cy="105.1" r="2.5"/><circle class="d" cx="52.7" cy="105.1" r="2.5"/><circle class="d" cx="59.3" cy="105.1" r="2.5"/><circle class="d" cx="65.9" cy="105.1" r="2.5"/><circle class="d" cx="6.5" cy="111.7" r="2.5"/><circle class="d" cx="13.1" cy="111.7" r="2.5"/><circle class="d" cx="19.7" cy="111.7" r="2.5"/><circle class="d" cx="26.3" cy="111.7" r="2.5"/><circle class="d" cx="32.9" cy="111.7" r="2.5"/><circle class="d" cx="39.5" cy="111.7" r="2.5"/><circle class="d" cx="46.1" cy="111.7" r="2.5"/><circle class="d" cx="52.7" cy="111.7" r="2.5"/><circle class="d" cx="115.8" cy="32.5" r="2.5"/><circle class="d" cx="122.4" cy="32.5" r="2.5"/><circle class="d" cx="129.0" cy="32.5" r="2.5"/><circle class="d" cx="135.6" cy="32.5" r="2.5"/><circle class="d" cx="142.2" cy="32.5" r="2.5"/><circle class="d" cx="148.8" cy="32.5" r="2.5"/><circle class="d" cx="155.4" cy="32.5" r="2.5"/><circle class="d" cx="162.0" cy="32.5" r="2.5"/><circle class="d" cx="168.6" cy="32.5" r="2.5"/><circle class="d" cx="175.2" cy="32.5" r="2.5"/><circle class="d" cx="115.8" cy="39.1" r="2.5"/><circle class="d" cx="122.4" cy="39.1" r="2.5"/><circle class="d" cx="129.0" cy="39.1" r="2.5"/><circle class="d" cx="135.6" cy="39.1" r="2.5"/><circle class="d" cx="142.2" cy="39.1" r="2.5"/><circle class="d" cx="148.8" cy="39.1" r="2.5"/><circle class="d" cx="155.4" cy="39.1" r="2.5"/><circle class="d" cx="162.0" cy="39.1" r="2.5"/><circle class="d" cx="168.6" cy="39.1" r="2.5"/><circle class="d" cx="175.2" cy="39.1" r="2.5"/><circle class="d" cx="115.8" cy="45.7" r="2.5"/><circle class="d" cx="122.4" cy="45.7" r="2.5"/><circle class="d" cx="129.0" cy="45.7" r="2.5"/><circle class="d" cx="135.6" cy="45.7" r="2.5"/><circle class="d" cx="142.2" cy="45.7" r="2.5"/><circle class="d" cx="148.8" cy="45.7" r="2.5"/><circle class="d" cx="155.4" cy="45.7" r="2.5"/><circle class="d" cx="162.0" cy="45.7" r="2.5"/><circle class="d" cx="168.6" cy="45.7" r="2.5"/><circle class="d" cx="175.2" cy="45.7" r="2.5"/><circle class="d" cx="115.8" cy="52.3" r="2.5"/><circle class="d" cx="122.4" cy="52.3" r="2.5"/><circle class="d" cx="129.0" cy="52.3" r="2.5"/><circle class="d" cx="135.6" cy="52.3" r="2.5"/><circle class="d" cx="142.2" cy="52.3" r="2.5"/><circle class="d" cx="148.8" cy="52.3" r="2.5"/><circle class="d" cx="155.4" cy="52.3" r="2.5"/><circle class="d" cx="162.0" cy="52.3" r="2.5"/><circle class="d" cx="168.6" cy="52.3" r="2.5"/><circle class="d" cx="175.2" cy="52.3" r="2.5"/><circle class="d" cx="115.8" cy="58.9" r="2.5"/><circle class="d" cx="122.4" cy="58.9" r="2.5"/><circle class="d" cx="129.0" cy="58.9" r="2.5"/><circle class="d" cx="135.6" cy="58.9" r="2.5"/><circle class="d" cx="142.2" cy="58.9" r="2.5"/><circle class="d" cx="148.8" cy="58.9" r="2.5"/><circle class="d" cx="155.4" cy="58.9" r="2.5"/><circle class="d" cx="162.0" cy="58.9" r="2.5"/><circle class="d" cx="168.6" cy="58.9" r="2.5"/><circle class="d" cx="175.2" cy="58.9" r="2.5"/><circle class="d" cx="115.8" cy="65.5" r="2.5"/><circle class="d" cx="122.4" cy="65.5" r="2.5"/><circle class="d" cx="129.0" cy="65.5" r="2.5"/><circle class="d" cx="135.6" cy="65.5" r="2.5"/><circle class="d" cx="142.2" cy="65.5" r="2.5"/><circle class="d" cx="148.8" cy="65.5" r="2.5"/><circle class="d" cx="155.4" cy="65.5" r="2.5"/><circle class="d" cx="162.0" cy="65.5" r="2.5"/><circle class="d" cx="168.6" cy="65.5" r="2.5"/><circle class="d" cx="175.2" cy="65.5" r="2.5"/><circle class="d" cx="115.8" cy="72.1" r="2.5"/><circle class="d" cx="122.4" cy="72.1" r="2.5"/><circle class="d" cx="129.0" cy="72.1" r="2.5"/><circle class="d" cx="135.6" cy="72.1" r="2.5"/><circle class="d" cx="142.2" cy="72.1" r="2.5"/><circle class="d" cx="148.8" cy="72.1" r="2.5"/><circle class="d" cx="155.4" cy="72.1" r="2.5"/><circle class="d" cx="162.0" cy="72.1" r="2.5"/><circle class="d" cx="168.6" cy="72.1" r="2.5"/><circle class="d" cx="175.2" cy="72.1" r="2.5"/><circle class="d" cx="115.8" cy="78.7" r="2.5"/><circle class="d" cx="122.4" cy="78.7" r="2.5"/></svg></div>
 </div></div>
 <div class="fig-foot">
+<button class="kv-btn sm th-side" type="button" data-side aria-pressed="false" hidden>All eight questions side by side</button>
 <div class="fig-key" role="toolbar" aria-label="Group the 200 by one question"><button type="button" aria-pressed="false" data-v="0" tabindex="-1" data-say="Four clusters, 50 artisans each: Kot Jewar, Neota, Sanganer and Amer.">Clusters</button><button type="button" aria-pressed="true" data-v="1" data-say="152 men, 76.0%, and 48 women, 24.0%; women were 30.0% at Kot Jewar and 20.0% at Neota.">Men and women</button><button type="button" aria-pressed="false" data-v="2" tabindex="-1" data-say="Aged below 20, 1.5%; 20 to 30, 37.5%; 30 to 40, 31.5%; 40 to 50, 19.5%; above 50, 10.0%.">Age</button><button type="button" aria-pressed="false" data-v="3" tabindex="-1" data-say="Illiterate 5.0%; secondary 30.0%; higher secondary 26.5%; undergraduate 16.0%; postgraduate 3.0%; the rest the study does not divide here.">Schooling</button><button type="button" aria-pressed="false" data-v="4" tabindex="-1" data-say="Learnt the craft through family tradition, 72.5%; exhibitions, 15.0%; other sources, 10.0%; social media, 2.5%.">Learnt from</button><button type="button" aria-pressed="false" data-v="5" tabindex="-1" data-say="Began the craft below age 15, 5.0%; between 15 and 18, 11.0%; after 18, 84.0%; Kot Jewar and Neota each 8.0% below 15.">Began at</button><button type="button" aria-pressed="false" data-v="6" tabindex="-1" data-say="Households with one earning member, 11.5%; two, 70.5%; three, 17.5%.">Earners at home</button><button type="button" aria-pressed="false" data-v="7" tabindex="-1" data-say="Lived in rented homes, 64.0%; owned their houses, 36.0%.">Home</button></div>
 <ul class="fig-legend"><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><circle class="d" cx="11" cy="6" r="4"/></svg>One artisan</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><circle class="d hx" cx="11" cy="6" r="4"/></svg>An answer the study does not give</li></ul>
 <p class="fig-status" data-fig-status role="status"></p>
@@ -220,222 +539,6 @@
 </div>
 </figure>
 </div>
-</div>
-
-<div class="spread">
-<div class="main prose">
-<p><span class="s" data-src="fbe594c3">Renowned blue pottery artisans also hold workshops or classes for students and enthusiasts to propagate the craft and ensure it lives on.</span> <span class="s" data-src="7edf2d87">Blue pottery artisan Sanjay Prajapati took over his grandfather’s business, the 2024 NIFT documentation records.</span></p>
-</div>
-<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
-</div>
-
-<div class="spread">
-<figure class="kv-fig wide" id="fig-shekhawat" data-facts="12ac7cb5 88a2c8b6 758222f6 1646a778 f55a9c6f 967edcd7 13e88898 e7894867 1a65cef5 5c64be52 04d78add" aria-labelledby="fig-shekhawat-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-shekhawat-t">Kripal Singh Shekhawat, 1922 to 2008: a painter trained in Santiniketan and Tokyo, who learnt blue pottery in 1960</h3>
-<p class="chart-dek"><span class="s" data-src="758222f6">Kripal Singh Shekhawat, from Sikar in Rajasthan, trained in painting at Shantiniketan and Tokyo, and learnt blue pottery after being persuaded in 1960 to head a craft-revival school sponsored by Rajmata Gayatri Devi, the Deccan Herald reports.</span></p>
-</figcaption>
-<div class="fig-body">
-<svg class="ll" viewBox="0 0 328 190" data-fit role="img" aria-labelledby="fig-shekhawat-st fig-shekhawat-sd"><title id="fig-shekhawat-st">Kripal Singh Shekhawat’s life on a scale of years, 1920 to 2010</title><desc id="fig-shekhawat-sd">A bar runs from his birth in 1922 to his death in 2008. Marked on it: two years in Tokyo from 1951; the 1950s, hatched, when Kamaladevi Chattopadhyay assigned him to develop the technique; 1960, when he was persuaded to head a craft-revival school and learnt blue pottery; 1963, when he became first director of the Sawai Ram Singh Shilp Kala Mandir; the Padma Shri in 1974; the title Shilp Guru in 2002; his chairmanship of the Rajasthan Lalit Kala Akademy, 1997 to 1999; and his death in 2008.</desc><defs><pattern id="fig-shekhawat-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hatch-l" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
-<rect class="decade" x="114.7" y="94" width="32.9" height="8"/>
-<rect class="life" x="22.6" y="82" width="282.8" height="10" rx="1"/>
-<rect class="stay" x="118" y="76" width="6.6" height="6"/>
-<line class="lead" x1="22.6" y1="63" x2="22.6" y2="80"/><text class="lab strong" x="22.6" y="58">born, 1922</text>
-<line class="lead" x1="121.3" y1="45" x2="121.3" y2="75"/><text class="lab" x="121.3" y="40" text-anchor="middle">Tokyo, from 1951</text>
-<line class="lead" x1="193.6" y1="63" x2="193.6" y2="80"/><text class="lab" x="193.6" y="58" text-anchor="middle">Padma Shri, 1974</text>
-<line class="lead" x1="285.7" y1="45" x2="285.7" y2="80"/><text class="lab" x="285.7" y="40" text-anchor="end">Shilp Guru, 2002</text>
-<line class="lead" x1="305.4" y1="27" x2="305.4" y2="80"/><text class="lab strong" x="305.4" y="22" text-anchor="end">died, 2008</text>
-<text class="lab" x="110" y="102" text-anchor="end">assigned, 1950s</text>
-<line class="lead" x1="147.6" y1="104" x2="147.6" y2="110"/><text class="lab strong" x="147.6" y="122" text-anchor="end">heads a school, 1960</text>
-<line class="lead" x1="157.4" y1="94" x2="157.4" y2="110"/><text class="lab" x="157.4" y="122">first director, 1963</text>
-<rect class="stay" x="269.3" y="94" width="6.6" height="6"/><line class="lead" x1="272.6" y1="100" x2="272.6" y2="146"/><text class="lab" x="275.9" y="158" text-anchor="end">Lalit Kala Akademy, 1997 to 1999</text>
-<circle class="ev" cx="147.6" cy="87" r="4"/><circle class="ev" cx="157.4" cy="87" r="4"/><circle class="ev" cx="193.6" cy="87" r="4"/><circle class="ev" cx="285.7" cy="87" r="4"/>
-<line class="ax-line" x1="16" y1="174" x2="312" y2="174"/>
-<line class="ax-line" x1="16" y1="174" x2="16" y2="178"/><text class="ax" x="16" y="188" text-anchor="start">1920</text>
-<line class="ax-line" x1="81.8" y1="174" x2="81.8" y2="178"/><text class="ax" x="81.8" y="188" text-anchor="middle">1940</text>
-<line class="ax-line" x1="147.6" y1="174" x2="147.6" y2="178"/><text class="ax" x="147.6" y="188" text-anchor="middle">1960</text>
-<line class="ax-line" x1="213.3" y1="174" x2="213.3" y2="178"/><text class="ax" x="213.3" y="188" text-anchor="middle">1980</text>
-<line class="ax-line" x1="279.1" y1="174" x2="279.1" y2="178"/><text class="ax" x="279.1" y="188" text-anchor="middle">2000</text>
-</svg>
-<ul class="fig-legend key"><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="life" width="22" height="12"/></svg>his life, to scale</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="decade" width="22" height="12"/></svg>a whole decade</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="stay" y="3" width="22" height="6"/></svg>his time in Japan, from 1951, for a two-year training</li></ul>
-<ul class="ev-list" aria-label="Kripal Singh Shekhawat’s life, as the sources date it">
-<li><span class="yr">1922</span><span><span class="what">Born in Mau; the Deccan Herald says he hailed from Sikar.</span><span class="by">India Ceramics Art Foundation; DAG; Deccan Herald</span></span></li>
-<li><span class="yr none">Undated</span><span><span class="what">Studied at Santiniketan under Nandalal Bose.</span><span class="by">DAG</span></span></li>
-<li><span class="yr">1951</span><span><span class="what">Went to Japan, for a two-year training in traditional oriental painting and decoration at the Tokyo National University of Fine Arts.</span><span class="by">DAG</span></span></li>
-<li><span class="yr">1950s on</span><span><span class="what">Assigned by Kamaladevi Chattopadhyay to research and develop the technique.</span><span class="by">Khushboo Bharti; Impart</span></span></li>
-<li><span class="yr">1960</span><span><span class="what">Persuaded to head a craft-revival school sponsored by Rajmata Gayatri Devi, and then learnt blue pottery.</span><span class="by">Deccan Herald</span></span></li>
-<li><span class="yr">1963</span><span><span class="what">First director of the Sawai Ram Singh Shilp Kala Mandir, a training school set up that year.</span><span class="by">CBSE manual</span></span></li>
-<li><span class="yr none">Undated</span><span><span class="what">Principal of the Jaipur School of Art, as Impart describes him; trained School of Art graduates, kashigars and kumbhars at his home workshop.</span><span class="by">Impart; India Ceramics Art Foundation</span></span></li>
-<li><span class="yr">1974</span><span><span class="what">Padma Shri.</span><span class="by">Padma Awards Directory; Deccan Herald</span></span></li>
-<li><span class="yr none">Undated</span><span><span class="what">Began, besides reviving and training many younger pottery students and painters, a new modernisation of the techniques and glaze palette.</span><span class="by">India Ceramics Art Foundation</span></span></li>
-<li><span class="yr">1997 to 1999</span><span><span class="what">Chairman of the Rajasthan Lalit Kala Akademy; he went on painting and making pottery till his death.</span><span class="by">India Ceramics Art Foundation</span></span></li>
-<li><span class="yr">2002</span><span><span class="what">The title Shilp Guru, a “treasured maestro”.</span><span class="by">Deccan Herald</span></span></li>
-<li><span class="yr">2008</span><span><span class="what">Died, still painting and making pottery.</span><span class="by">India Ceramics Art Foundation; DAG; Deccan Herald</span></span></li>
-</ul>
-</div>
-<div class="fig-foot">
-<p class="fig-status" data-fig-status role="status"></p>
-<p class="src-line" data-src-line></p>
-</div>
-</figure>
-</div>
-
-<div class="spread">
-<div class="main prose">
-<h3 class="t-h3" id="people-kot">Trained on a stipend at Kot Jewar</h3>
-<p><span class="s" data-src="3be43791">Ramnarayan Prajapati offered trainees a small stipend and over the next few years trained several people in the craft; in the heyday, 300 artisans were engaged in blue pottery in Kot Jewar.</span></p>
-</div>
-<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
-</div>
-
-<div class="spread">
-<figure class="kv-fig wide" id="fig-teachers" data-facts="39cbd33e a68311d2 2e2a6ea2 36ef4c93 2b9e623f 8f5a0f77 0c2c0fd0 c7e39e6f f55a9c6f a8b78dc2 2239248c 82f52f67" aria-labelledby="fig-teachers-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-teachers-t">Two lines of teachers, Kripal Singh Shekhawat’s and Jamna Prasad and Sawan Singh’s, meeting in Leela Bordia’s Neerja International</h3>
-<p class="chart-dek"><span class="s" data-src="39cbd33e a68311d2">Ramnarayan Prajapati of Kot Jewar learnt from Kripal Singh Shekhawat, and Gopal Saini founded Ram Gopal Blue Pottery in 1993 after training with him.</span></p>
-</figcaption>
-<div class="fig-body">
-<ul class="tr" aria-label="Who learnt from whom, as a tree">
-<li class="tr-root"><span class="who">Kripal Singh Shekhawat</span>
-<ul>
-<li><span class="who">Young School of Art graduates, kashigars and kumbhars</span><span class="what">Trained in the basics of production at his home workshop.</span><span class="by">India Ceramics Art Foundation</span></li>
-<li><span class="who">Gopal Saini</span><span class="what">Trained with him, then founded Ram Gopal Blue Pottery in 1993; the studio employs 60 artisans. National Award 2009, Shilpguru 2016, 37 years of practice.</span><span class="by">Homo Faber; NIFT documentation</span></li>
-<li><span class="who">Ramnarayan Prajapati</span><span class="what">Learnt from him, and began making blue pottery in the mid-1980s, carrying it about 40 km by bullock cart and bus from Kot Jewar to Jaipur.</span><span class="by">Urvashi Dev Rawal</span><span class="also"><b>Also</b> learnt from his father, Nand Kishore, as the NIFT documentation records it.</span>
-<ul>
-<li><span class="who">Vimal and his brother</span><span class="what">His sons, taught at home; Vimal joined the business in 2019.</span><span class="by">Urvashi Dev Rawal</span></li>
-<li><span class="who">About 300 people of Kot Jewar</span><span class="what">Taught by him; at the height 300 artisans worked in the business there, and about 100 still work with his family.</span><span class="by">Urvashi Dev Rawal</span></li>
-<li><span class="who">Ganesh Sapera’s father</span><span class="what">Learnt from him.</span><span class="by">Urvashi Dev Rawal</span>
-<ul>
-<li><span class="who">Ganesh Sapera and his mother</span><span class="what">Taught by Ganesh’s father.</span><span class="by">Urvashi Dev Rawal</span></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<span class="also"><b>Inspired</b> Leela Bordia, whose Neerja International, with the craftsman Giriraj Singh, took the traditional products into new markets.</span><span class="by">India Ceramics Art Foundation</span>
-</li>
-<li class="tr-root"><span class="who">Jamna Prasad and Sawan Singh</span><span class="what">The CBSE manual adds: “son of the famous potter Kalu Ram of U.P.”, and names Kalu Ram’s grandson Dhan Singh among the legendary craftsmen.</span>
-<ul>
-<li><span class="who">Giriraj Singh</span><span class="what">A master craftsman they trained; he worked with Leela Bordia at Neerja International.</span><span class="by">CBSE manual; India Ceramics Art Foundation</span></li>
-<li><span class="who">Natni Bai</span><span class="what">Apprenticed with them; later worked for Satya Narya Nahta, who opened one of Jaipur’s earliest small-scale blue pottery units.</span><span class="by">CBSE manual</span></li>
-</ul>
-</li>
-</ul>
-<ul class="fig-legend tr-key"><li><svg viewBox="0 0 28 12" width="28" height="12" aria-hidden="true" focusable="false"><path class="ln" d="M2 1 V7 H26"/></svg>learnt from, as the source says</li><li><svg viewBox="0 0 28 12" width="28" height="12" aria-hidden="true" focusable="false"><rect class="dl" x="1" y="1" width="26" height="10" rx="2"/></svg>a second teacher, a second account, or a link the source calls inspiration</li></ul>
-</div>
-<div class="fig-foot">
-<p class="fig-status" data-fig-status role="status"></p>
-<p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 10 links</summary><div class="fig-scroll" role="region" aria-label="Who learnt from whom, as a table" tabindex="0"><table><caption>Teachers and those they taught</caption><thead><tr><th scope="col">Teacher</th><th scope="col">Learnt from them</th><th scope="col">Source</th></tr></thead><tbody>
-<tr><th scope="row">Kripal Singh Shekhawat</th><td>Young School of Art graduates, kashigars and kumbhars, at his home workshop</td><td>India Ceramics Art Foundation</td></tr>
-<tr><th scope="row">Kripal Singh Shekhawat</th><td>Gopal Saini, who founded Ram Gopal Blue Pottery in 1993</td><td>Homo Faber</td></tr>
-<tr><th scope="row">Kripal Singh Shekhawat</th><td>Ramnarayan Prajapati, from the mid-1980s</td><td>Urvashi Dev Rawal</td></tr>
-<tr><th scope="row">Nand Kishore</th><td>His son, Ramnarayan Prajapati</td><td>NIFT documentation</td></tr>
-<tr><th scope="row">Ramnarayan Prajapati</th><td>His sons, Vimal and his brother</td><td>Urvashi Dev Rawal</td></tr>
-<tr><th scope="row">Ramnarayan Prajapati</th><td>About 300 people of Kot Jewar</td><td>Urvashi Dev Rawal</td></tr>
-<tr><th scope="row">Ramnarayan Prajapati</th><td>Ganesh Sapera’s father</td><td>Urvashi Dev Rawal</td></tr>
-<tr><th scope="row">Ganesh Sapera’s father</th><td>Ganesh Sapera and his mother</td><td>Urvashi Dev Rawal</td></tr>
-<tr><th scope="row">Jamna Prasad and Sawan Singh</th><td>Giriraj Singh, master craftsman</td><td>CBSE manual</td></tr>
-<tr><th scope="row">Sawan Singh and Jamna Prasad</th><td>Natni Bai, as an apprentice</td><td>CBSE manual</td></tr>
-</tbody></table></div></details>
-</div>
-</figure>
-</div>
-
-<div class="spread">
-<figure class="kv-fig wide" id="fig-women" data-facts="81104186 a46af6c1 31652888 467f4c63 82f52f67 d3c646e5 5ff79f46 44224c56 66c166f5 01807f19 d49e530d" aria-labelledby="fig-women-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-women-t">Women in the record: patrons of one revival, the founder of another, one named craftswoman, and the hands that crush the glass</h3>
-<p class="chart-dek"><span class="s" data-src="81104186">Khushboo Bharti writes that the post-Independence revival of the 1950s and after succeeded through two women, Kamaladevi Chattopadhyay and Gayatri Devi.</span></p>
-</figcaption>
-<div class="fig-body">
-<svg class="wo-scale" viewBox="0 0 328 96" data-fit role="img" aria-labelledby="fig-women-st fig-women-sd"><title id="fig-women-st">The dated entries on a scale of years, 1950 to 2025</title><desc id="fig-women-sd">A scale from 1950 to 2025. A hatched band covers the 1950s, the decade of the revival Khushboo Bharti credits to Kamaladevi Chattopadhyay and Gayatri Devi. A tick at 1978 marks Leela Bordia beginning to revive blue pottery in the villages around Jaipur. A tick at 2016 marks Garima joining her father Gopal Saini’s atelier. Four women are undated in their sources: Natni Bai, Meenakshi Rathore, Chetna Arora and Khushboo Bharti.</desc><defs><pattern id="fig-women-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hatch-l" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
-<line class="ax-line" x1="12" y1="70" x2="252" y2="70"/>
-<text class="ax" x="12" y="88" text-anchor="start">1950</text><line class="ax-line" x1="12" y1="66" x2="12" y2="74"/>
-<text class="ax" x="76" y="88" text-anchor="middle">1970</text><line class="ax-line" x1="76" y1="66" x2="76" y2="74"/>
-<text class="ax" x="140" y="88" text-anchor="middle">1990</text><line class="ax-line" x1="140" y1="66" x2="140" y2="74"/>
-<text class="ax" x="204" y="88" text-anchor="middle">2010</text><line class="ax-line" x1="204" y1="66" x2="204" y2="74"/>
-<rect class="decade" x="12" y="52" width="32" height="14"/>
-<text class="lab strong" x="12" y="22">1950s</text><text class="lab" x="12" y="38">two women</text>
-<line class="tick" x1="101.6" y1="50" x2="101.6" y2="70"/><circle class="pin" cx="101.6" cy="50" r="3.5"/>
-<text class="lab strong" x="97" y="22">1978</text><text class="lab" x="97" y="38">Bordia</text>
-<line class="tick" x1="223" y1="50" x2="223" y2="70"/><circle class="pin" cx="223" cy="50" r="3.5"/>
-<text class="lab strong" x="223" y="22" text-anchor="middle">2016</text><text class="lab" x="223" y="38" text-anchor="middle">Garima</text>
-<rect class="und" x="264" y="40" width="58" height="40" rx="2"/>
-<text class="lab" x="293" y="56" text-anchor="middle">4 undated</text><text class="lab" x="293" y="72" text-anchor="middle">in sources</text>
-</svg>
-<ul class="wo-list" aria-label="The women the sources name, in time order">
-<li><span class="yr">1950s</span><span><span class="who">Kamaladevi Chattopadhyay and Gayatri Devi</span><span class="what">The two women through whom the post-Independence revival succeeded.</span><span class="by">Khushboo Bharti</span></span></li>
-<li><span class="yr">1978</span><span><span class="who">Leela Bordia</span><span class="what">Began reviving blue pottery while doing social welfare work in villages around Jaipur; turned from big, heavy vases to small utility items; one craftsman made her design in hand-painted beads; she formed Neerja International to sell the village craftsmen’s pottery as Jaipur Blue Pottery.</span><span class="by">Passion Vista; CBSE manual</span></span></li>
-<li><span class="yr">2016</span><span><span class="who">Garima</span><span class="what">Joined her father Gopal Saini’s atelier.</span><span class="by">Homo Faber</span></span></li>
-<li><span class="yr none">Undated</span><span><span class="who">Natni Bai</span><span class="what">The only well-known craftswoman, in the CBSE manual’s words; she apprenticed with Sawan Singh and Jamna Prasad.</span><span class="by">CBSE manual</span></span></li>
-<li><span class="yr none">Undated</span><span><span class="who">Meenakshi Rathore</span><span class="what">A daughter of Kripal Singh Shekhawat; practising since she was in 7th grade, when her father went to North America.</span><span class="by">NIFT documentation</span></span></li>
-<li><span class="yr none">Undated</span><span><span class="who">Chetna Arora and Khushboo Bharti</span><span class="what">Two women artists who use the craft’s traditional techniques as a medium of self-expression.</span><span class="by">Khushboo Bharti</span></span></li>
-</ul>
-<p class="wo-h">Who does which work, as two sources tell it</p>
-<ul class="steps" aria-label="The work, and who does it">
-<li><span class="st">Dough</span><span class="wh">men, historically</span></li>
-<li><span class="st">Shaping</span><span class="wh">men, historically</span></li>
-<li><span class="st">Kiln firing</span><span class="wh">men, historically</span></li>
-<li class="w"><span class="st">Crushing glass</span><span class="wh">usually women, in 2010</span></li>
-<li class="w"><span class="st">Painting, decorating</span><span class="wh">women, more and more</span></li>
-</ul>
-<p class="wo-h">One Kot Jewar business before the pandemic</p>
-<svg class="count" viewBox="0 0 328 92" data-fit role="img" aria-labelledby="fig-women-ct fig-women-cd"><title id="fig-women-ct">300 to 400 artisans, 50 to 70 of them women</title><desc id="fig-women-cd">On a scale from 0 to 400 artisans: a bar to 300 with a hatched end from 300 to 400, the range of rural artisans Ramnarayan Prajapati’s business worked with before the pandemic; and a bar to 50 with a hatched end from 50 to 70, the women among them.</desc><defs><pattern id="fig-women-range" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" class="bar-all" opacity="0.35"/><line class="rng-l" x1="0" y1="0" x2="0" y2="5"/></pattern></defs>
-<text class="lab" x="12" y="14">All artisans</text>
-<rect class="bar-all" x="12" y="20" width="219" height="16"/><rect class="rng" x="231" y="20" width="73" height="16"/>
-<text class="lab" x="12" y="52">Women</text>
-<rect class="bar-w" x="12" y="58" width="36.5" height="16"/><rect class="rng" x="48.5" y="58" width="14.6" height="16"/>
-<text class="ax" x="12" y="90" text-anchor="middle">0</text><text class="ax" x="158" y="90" text-anchor="middle">200</text><text class="ax" x="304" y="90" text-anchor="middle">400</text>
-</svg>
-<ul class="fig-legend key"><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="rng" width="22" height="12"/></svg>the range the source gives</li><li><svg viewBox="0 0 22 12" width="22" height="12" aria-hidden="true" focusable="false"><rect class="decade" width="22" height="12"/></svg>a whole decade</li></ul>
-</div>
-<div class="fig-foot">
-<p class="fig-status" data-fig-status role="status"></p>
-<p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 11 entries</summary><div class="fig-scroll" role="region" aria-label="The entries, as a table" tabindex="0"><table><caption>Women in the record, and the work by who does it</caption><thead><tr><th scope="col">When</th><th scope="col">Who or what</th><th scope="col">What the source says</th><th scope="col">Source</th></tr></thead><tbody>
-<tr><th scope="row">1950s</th><td>Kamaladevi Chattopadhyay, Gayatri Devi</td><td>The revival succeeded through these two women</td><td>Khushboo Bharti</td></tr>
-<tr><th scope="row">1978</th><td>Leela Bordia</td><td>Began reviving it; small utility items; beads; Neerja International</td><td>Passion Vista; CBSE manual</td></tr>
-<tr><th scope="row">2016</th><td>Garima</td><td>Joined her father’s atelier</td><td>Homo Faber</td></tr>
-<tr><th scope="row">Undated</th><td>Natni Bai</td><td>The only well-known craftswoman; apprenticed with Sawan Singh and Jamna Prasad</td><td>CBSE manual</td></tr>
-<tr><th scope="row">Undated</th><td>Meenakshi Rathore</td><td>Practising since 7th grade</td><td>NIFT documentation</td></tr>
-<tr><th scope="row">Undated</th><td>Chetna Arora, Khushboo Bharti</td><td>The techniques as self-expression</td><td>Khushboo Bharti</td></tr>
-<tr><th scope="row">Historically</th><td>Dough, shaping, kiln firing</td><td>Done by men</td><td>NIFT documentation</td></tr>
-<tr><th scope="row">Now</th><td>Painting and decorating</td><td>Women more involved</td><td>NIFT documentation</td></tr>
-<tr><th scope="row">2010</th><td>Crushing and grinding glass</td><td>Usually done by women</td><td>2010 baseline study</td></tr>
-<tr><th scope="row">Before the pandemic</th><td>All artisans</td><td>300 to 400</td><td>The Federal</td></tr>
-<tr><th scope="row">Before the pandemic</th><td>Women among them</td><td>50 to 70</td><td>The Federal</td></tr>
-</tbody></table></div></details>
-</div>
-</figure>
-</div>
-
-<div class="spread">
-<figure class="kv-fig wide" id="fig-voices" data-facts="2db47f2e 2b9e623f 5d47f104 015a3b1e c7e39e6f 8f5a0f77" aria-labelledby="fig-voices-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-voices-t">In the potters’ words: saline land, a long apprenticeship, and units that closed</h3>
-<p class="chart-dek"><span class="s" data-src="2db47f2e">Ramnarayan Prajapati turned to pottery to make ends meet; his father farmed their 6 bighas in Kot Jewar.</span></p>
-</figcaption>
-<div class="fig-body">
-<p class="vo-who"><span><b>Ramnarayan Prajapati</b>, Kot Jewar, to Urvashi Dev Rawal (2023) and Veidehi Gite (2025)</span><span><b>Ganesh Sapera</b>, who works with him</span><span><b>Vimal</b>, his son</span></p>
-<ol class="vo-wall">
-<li class="vo"><p class="k">Why pottery</p><blockquote><p><span class="s" data-src="2db47f2e">The water in our area was saline. We could do farming only in the monsoon.</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
-<li class="vo"><p class="k">Leaving home</p><blockquote><p><span class="s" data-src="2b9e623f">…I, an eighth-grade dropout, left home at 15 to learn blue pottery in Jaipur and Jodhpur.</span></p></blockquote><p class="say"><span class="s" data-src="2b9e623f">He founded Ramnarayan Blue Art Potteries on 20 August 1980, The Federal reports.</span></p></li>
-<li class="vo"><p class="k">Learning at home</p><blockquote><p><span class="s" data-src="8f5a0f77">We would see him work every day and learnt the skill. But our father would teach us systematically during the holidays.</span></p></blockquote><p class="say"><span class="s" data-src="8f5a0f77">Vimal, his son, joined the family business in 2019.</span></p></li>
-<li class="vo"><p class="k">A skill that keeps a family home</p><blockquote><p><span class="s" data-src="c7e39e6f">My father learnt from Ramnarayan ji and he taught my mother and me too. He gave us a skill and made us self-reliant so we don't have to migrate to the city in search of work or beg.</span></p></blockquote><p class="say">Ganesh Sapera, who works with Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
-<li class="vo"><p class="k">The hours</p><blockquote><p><span class="s" data-src="015a3b1e">Pottery requires hard work. You have to work for 10-12 hours daily to sustain yourself.</span></p></blockquote><p class="say"><span class="s" data-src="015a3b1e">He says the new generation is not coming forward to learn blue pottery.</span></p></li>
-<li class="vo"><p class="k">Units that closed</p><blockquote><p><span class="s" data-src="5d47f104">When the boom in land prices came, many people sold their land and closed their businesses in these areas. Kot Jewar once had 11 units producing Blue Pottery. But today there are just three</span></p></blockquote><p class="say">Ramnarayan Prajapati, to Urvashi Dev Rawal.</p></li>
-</ol>
-</div>
-<div class="fig-foot">
-<p class="fig-status" data-fig-status role="status"></p>
-<p class="src-line" data-src-line></p>
-</div>
-</figure>
 </div>
 
 </div>
