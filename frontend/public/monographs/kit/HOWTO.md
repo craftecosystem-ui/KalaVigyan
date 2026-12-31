@@ -176,7 +176,8 @@ is always the second form. HTML entities and links are allowed inside.
   takes the average.
 - `groundmap`: the craft's districts over relief, large rivers and lakes and every recorded mineral deposit,
   drawn from `ground.json` beside `blocks.json` (the answer of `/api/crafts/CRAFT/ground`). The block names
-  only `id`, `chapter` and `title`; `beside` moves a district's name (`left`, `above`, `below`, `under`), and
+  only `id`, `chapter` and `title`; `beside` moves a district's name (`left`, `above`, `below`, `under`),
+  `said` gives one place its own words where the usual ones for its role say more than the source, and
   `readings: true` adds rain, soil and cover where the page has no `ground` table. It is a still in the page:
   no request, no script, and in print every district's values are open.
 - `quiz`: one question is open at a time. Exactly one option has `right`; every option has its `why`.
