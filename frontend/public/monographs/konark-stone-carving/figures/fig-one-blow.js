@@ -166,7 +166,7 @@ BP.figure('fig-one-blow', function (fig, kit) {
       if (!start) start = now;
       var t = Math.min(1, (now - start) / 1300), hit = way === 'scrape' ? 0.15 : 0.34;
       if (way === 'scrape') {
-        lean.setAttribute('transform', 'rotate(52 320 424)');
+        lean.setAttribute('transform', 'rotate(32 320 424)');
         swing.style.opacity = '0';
         var along = Math.max(0, Math.min(1, (t - 0.15) / 0.5));
         place(x + 46 - 92 * along, y);

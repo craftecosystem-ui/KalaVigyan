@@ -10,6 +10,12 @@ BP.figure('fig-time-place', function (fig, kit) {
     else node.removeAttribute(name);
   }
 
+  function said(row) {
+    var words = row.querySelector('.s').cloneNode(true);
+    words.querySelectorAll('.kcite').forEach(function (cite) { cite.remove(); });
+    return words.textContent.replace(/\s+/g, ' ').trim();
+  }
+
   function show(speak) {
     var at = Number(slide.value);
     var now = rows[at] || null;
@@ -27,7 +33,7 @@ BP.figure('fig-time-place', function (fig, kit) {
     var words = now ? now.querySelector('b').textContent + ', ' + now.getAttribute('data-p') : 'all years';
     out.textContent = words;
     slide.setAttribute('aria-valuetext', words);
-    if (speak) kit.say(now ? words + '. ' + now.querySelector('.s').firstChild.textContent : 'All years shown.');
+    if (speak) kit.say(now ? words + '. ' + said(now) : 'All years shown.');
   }
 
   slide.addEventListener('input', function () { show(true); });

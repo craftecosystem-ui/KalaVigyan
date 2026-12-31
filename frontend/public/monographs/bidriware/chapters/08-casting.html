@@ -35,6 +35,11 @@
 #fig-flask .gas { fill: none; stroke: var(--dye-bdr-ink-2); stroke-width: 2; stroke-linecap: round; }
 #fig-flask .load { fill: var(--dye-bdr-ink); }
 #fig-furnace { --fig-drawing-max: 620px; }
+@media screen and (min-width: 1200px) {
+#fig-furnace .fig-body .fig-dn { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--space-6); align-items: center; }
+#fig-furnace .fig-body .fig-dn .fig-drawing { max-width: none; width: 100%; margin: 0; }
+#fig-furnace .fig-body .fig-dn .fig-notes { display: grid; margin: 0; gap: var(--space-5); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 #fig-furnace .axis { fill: none; stroke: var(--dye-bdr-line); stroke-width: 2; }
 #fig-furnace .hot { fill: none; stroke: var(--dye-bdr-cuprite); stroke-width: 6; }
 #fig-furnace .mz { stroke: var(--dye-bdr-line); stroke-width: 2; stroke-dasharray: 5 4; }

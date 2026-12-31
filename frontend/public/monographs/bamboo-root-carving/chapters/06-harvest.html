@@ -47,6 +47,19 @@
 #fig-harvest-year .yr-ring { fill: none; stroke: var(--rule-strong); stroke-width: 1px; }
 #fig-harvest-year .yr-sec { fill: none; stroke: none; }
 #fig-harvest-year[data-m="1"] .yr-sec[data-b="1"], #fig-harvest-year[data-m="2"] .yr-sec[data-b="2"], #fig-harvest-year[data-m="3"] .yr-sec[data-b="3"], #fig-harvest-year[data-m="4"] .yr-sec[data-b="4"], #fig-harvest-year[data-m="5"] .yr-sec[data-b="5"], #fig-harvest-year[data-m="6"] .yr-sec[data-b="6"], #fig-harvest-year[data-m="7"] .yr-sec[data-b="7"], #fig-harvest-year[data-m="8"] .yr-sec[data-b="8"], #fig-harvest-year[data-m="9"] .yr-sec[data-b="9"], #fig-harvest-year[data-m="10"] .yr-sec[data-b="10"], #fig-harvest-year[data-m="11"] .yr-sec[data-b="11"], #fig-harvest-year[data-m="12"] .yr-sec[data-b="12"] { fill: var(--turmeric-wash); fill-opacity: 0.6; stroke: var(--ink-1); stroke-width: 2px; }
+#fig-harvest-dig .dg-live { margin-bottom: var(--space-8); }
+#fig-harvest-dig .dg-live[hidden] { display: none; }
+#fig-harvest-dig .dg-live canvas { display: block; width: 100%; height: auto; cursor: crosshair; touch-action: pan-y pinch-zoom; }
+#fig-harvest-dig .dg-under { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); margin-top: var(--space-4); }
+#fig-harvest-dig .dg-say { min-height: 4.2em; font: 500 var(--text-h3)/1.4 var(--font-reading); color: var(--ink-1); }
+#fig-harvest-dig .dg-say p { display: none; }
+#fig-harvest-dig .dg-say[data-k="start"] [data-c="start"], #fig-harvest-dig .dg-say[data-k="hoe"] [data-c="hoe"], #fig-harvest-dig .dg-say[data-k="close"] [data-c="close"], #fig-harvest-dig .dg-say[data-k="early"] [data-c="early"], #fig-harvest-dig .dg-say[data-k="axe"] [data-c="axe"], #fig-harvest-dig .dg-say[data-k="neck"] [data-c="neck"], #fig-harvest-dig .dg-say[data-k="miss"] [data-c="miss"], #fig-harvest-dig .dg-say[data-k="cut"] [data-c="cut"], #fig-harvest-dig .dg-say[data-k="up"] [data-c="up"] { display: block; }
+#fig-harvest-dig .dg-do { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+#fig-harvest-dig .dg-do button { min-height: var(--target); }
+#fig-harvest-dig .dg-tools button { min-height: 44px; }
+#fig-harvest-dig .fig-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (min-width: 1024px) { #fig-harvest-dig .dg-under { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-6); align-items: start; } #fig-harvest-dig .dg-say { grid-row: 1 / span 2; } }
+@media print { #fig-harvest-dig .dg-live { display: none; } }
 #fig-harvest-dig .dg-steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6) var(--space-5); }
 #fig-harvest-dig .dg-steps > li { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule); }
 #fig-harvest-dig .dg-steps img { display: block; width: 100%; height: auto; }
@@ -122,13 +135,14 @@
 </div>
 </figure></div>
 
-<div class="spread"><figure class="kv-fig wide" id="fig-harvest-dig" data-facts="f6067161 0f138b87 6fb56279 ddf24673" aria-labelledby="fig-harvest-dig-t">
+<div class="spread"><figure class="kv-fig wide" id="fig-harvest-dig" data-script="/monographs/bamboo-root-carving/figures/fig-harvest-dig.js" data-facts="f6067161 0f138b87 6fb56279 ddf24673" aria-labelledby="fig-harvest-dig-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-harvest-dig-t">The dig: the culm sold, the soil opened, the neck cut, the root lifted</h3>
 <p class="chart-dek"><span class="s" data-src="ddf24673">There are no exact measurements when a root is harvested, the Centre’s notes of a carver’s interview record.</span> <span class="s" data-src="f6067161">Once the culm above has been cut and sold, the carvers dig the root out of the soil with spades, hoes and axes, a labour-intensive and time-consuming stage.</span></p>
 </figcaption>
 <div class="fig-body">
+<div class="dg-live" hidden><div class="dg-ground"><canvas width="1280" height="667" role="img" aria-label="The ground over the root, still closed"></canvas></div><div class="dg-under"><div class="dg-say" data-k="start"><p data-c="start">Dig it out yourself. The spade first: draw it through the earth at the sides, not over the root.</p><p data-c="hoe">The sides are open. Now the hoe, close round the root and under it.</p><p data-c="close">Too close for the spade: the hanging roots tear, and they are to be the hair. Take the hoe here.</p><p data-c="early">Too early for the axe. The neck does not show yet.</p><p data-c="axe">The spade has done its work. The axe now, at the right, where the neck joins the older rhizome.</p><p data-c="neck">The neck shows, at the right. One stroke of the axe there parts the root from its neighbour.</p><p data-c="miss">Not there: that is the wood a head is cut from. The neck is at the right.</p><p data-c="cut">Parted, and the root is still whole. Lift it out.</p><p data-c="up"><span class="s" data-src="0f138b87">The carvers begin with it raw and wet.</span> The pit stays empty; the neighbour keeps the stub of the neck.</p></div><div class="fig-key dg-tools" role="group" aria-label="Choose the tool"><button type="button" data-tool="spade" aria-pressed="true">Spade</button><button type="button" data-tool="hoe" aria-pressed="false">Hoe</button><button type="button" data-tool="axe" aria-pressed="false">Axe</button></div><div class="dg-do"><button type="button" class="kv-btn sm" data-act="next">Dig for me</button><button type="button" class="kv-btn sm" data-act="fresh">Close the ground again</button></div></div></div>
 <ol class="dg-steps">
 <li><img src="/monographs/bamboo-root-carving/drawings/dig-1-1280.webp" srcset="/monographs/bamboo-root-carving/drawings/dig-1-720.webp 720w, /monographs/bamboo-root-carving/drawings/dig-1-1280.webp 1280w" sizes="(min-width: 1024px) 50vw, 100vw" width="1280" height="667" alt="A cut through the ground under a bamboo clump: the culm, cut off just above the ground, lies felled beside its stump; below, the ringed rhizome and its hanging roots, joined at the neck to a neighbour that still stands." loading="lazy" decoding="async"><p class="dg-n"><b>1</b>The culm cut and sold</p><p class="dg-t">The culm lies felled beside its stump; the rhizome and its roots stay below, joined to a neighbour by the rhizome’s neck.</p></li>
 <li><img src="/monographs/bamboo-root-carving/drawings/dig-2-1280.webp" srcset="/monographs/bamboo-root-carving/drawings/dig-2-720.webp 720w, /monographs/bamboo-root-carving/drawings/dig-2-1280.webp 1280w" sizes="(min-width: 1024px) 50vw, 100vw" width="1280" height="667" alt="The soil dug away round the rhizome, the earth heaped at both edges of the pit, a spade and a hoe standing in the heaps; the neck still joins the rhizome to its neighbour." loading="lazy" decoding="async"><p class="dg-n"><b>2</b>The soil opened</p><p class="dg-t">A spade and a hoe take the earth from round the rhizome and heap it at the edge.</p></li>
@@ -141,7 +155,7 @@
 </div>
 </div>
 <div class="fig-foot">
-<p class="fig-cap">Drawn from the carvers’ accounts, in section, not to scale. The root is the one that becomes a head in <a class="kv-figref inline" href="#fig-one-root" data-fig-ref></a>, drawn after the photograph of a dug rhizome in <a class="kv-figref inline" href="#fig-answer" data-fig-ref></a>, its cut end and rings where the neck parted. The forms of spade, hoe and axe are ours; no source draws them.</p>
+<p class="fig-cap">Drawn from the carvers’ accounts, in section, not to scale. The root is the one that becomes a head in <a class="kv-figref inline" href="#fig-one-root" data-fig-ref></a>, drawn after the photograph of a dug rhizome in <a class="kv-figref inline" href="#fig-answer" data-fig-ref></a>, its cut end and rings where the neck parted. The forms of spade, hoe and axe are ours; no source draws them. Where the reader may dig, and what a hasty cut spoils, is this page’s telling.</p>
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
 </div>
