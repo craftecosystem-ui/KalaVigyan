@@ -2731,7 +2731,18 @@
       "text": "Differential drying makes some parts shrink before others; the resulting stresses cause warping or cracking, especially at rims, handles and joins.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "changes in wall thickness produce lines of weakness because the sections will differ in rate of drying and contraction and will set up strains",
+          "locator": "Accidents of firing, p. 91"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Strains are also caused by uneven or too rapid drying.",
+          "locator": "Accidents of firing, p. 91"
+        }
+      ]
     },
     "594c97c9-d61b-551d-998e-755d4c8ed2b8": {
       "text": "Potters avoid sudden draughts and fast cooling in this range.",
@@ -2764,55 +2775,159 @@
       "text": "Potters choose red or black ware by managing the atmosphere, especially at the end of firing.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "reducing or smoky condition of the fire during the final stages of firing",
+          "locator": "p. 73, Pottery industry"
+        }
+      ]
     },
     "7b429270-6ca8-511c-b25e-bcfe3c2686dd": {
       "text": "Potters warm the ware slowly at first, or pre-dry it near the fire, until the residual water has gone.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "pottery is sometimes warmed before the firing, which effects at least a partial water smoking",
+          "locator": "Water smoking, p. 81"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "The Yuma place their jars around a brush fire for about 15 minutes",
+          "locator": "Water smoking, p. 81"
+        }
+      ]
     },
     "d5046b4b-62db-597e-917a-465fe3a9873e": {
       "text": "Stored water stays noticeably cooler than the surroundings, most so in dry, breezy weather.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "ddd807fe-c422-5ac8-8784-b7dcef50f712",
+          "quote": "the ability of clay vessels to store and retain water below ambient temperature",
+          "locator": "Abstract, p. 1"
+        },
+        {
+          "sourceId": "7fcce57c-ed89-542f-a376-2ade0d594db1",
+          "quote": "The effectiveness of evaporative cooling varies with the temperature, humidity and airflow.",
+          "locator": "Effectiveness"
+        },
+        {
+          "sourceId": "b59de88e-6975-5439-b716-8fc599c51ac9",
+          "quote": "If it's already very humid, then there can't be such a steep drop, because the potential for evaporation is less",
+          "locator": "paragraph on wet bulb temperatures"
+        }
+      ]
     },
     "99240f46-2050-5b65-95e2-9557b335f2bf": {
       "text": "Tempered ware cracks less in drying and firing, and cooking pots tolerate heating and cooling better.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "thus reducing strain and lessening the risk of cracking",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "the plastic clay is the binder and nonplastics weaken the body",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The temper counteracts excessive shrinkage, warping or splitting that may occur in sun drying and firing.",
+          "locator": "p. 44, Mixing, paragraphs 1607-1610"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "Mineral tempers enhanced heat resistance, allowing pots to withstand temperature fluctuations during use.",
+          "locator": "p. 597"
+        }
+      ]
     },
     "a759e8e0-6f1c-5928-9140-cf27da65c6f2": {
       "text": "The body can be thrown, coiled or moulded into vessels.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "Vessels were shaped by hand through coiling and slow rotation until the fast wheel emerged",
+          "locator": "p. 592"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "A pair of mould-pan is required for making a surahi.",
+          "locator": "on moulding ornamental surahis, lines 2363-2364"
+        }
+      ]
     },
     "2ec853fd-a31a-591e-b872-345e05752d24": {
       "text": "The compacted surface is less permeable and more decorative.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "It is an effective means of improving surface color and texture, and it also renders pottery less permeable, particularly when well polished",
+          "locator": "Slipped surfaces, p. 191"
+        }
+      ]
     },
     "210ba4f9-bcd3-5541-b0c5-0e6f3252b987": {
       "text": "The irreversible change marks the transition from dried clay to ceramic.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "the clay becomes permanently non-recyclable",
+          "locator": "6. Chemistry of Pottery Technology, p. 600"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Plasticity is generally lost during dehydration",
+          "locator": "Ceramic Materials, Effects of heat on clay, p. 21"
+        }
+      ]
     },
     "f74770b4-1241-5669-9a32-1301b11ce229": {
       "text": "The retained carbon (and reduced iron) forms a black core, recording the firing conditions.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "the cores merely indicate incomplete oxidation resulting from one or more conditions",
+          "locator": "Ceramic Materials, Oxidation, p. 21"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "If oxidation is incomplete, a gray core usually marks a carbonaceous clay",
+          "locator": "Effects of firing on color, p. 105"
+        }
+      ]
     },
     "7f4e2a5e-12ba-5f5e-a351-9430af24f127": {
       "text": "Unglazed water pots are most widely used in hot, dry northern Indian summers, and users say they cool less well during humid monsoon weather.",
       "field": "OVERVIEW",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "76adddc7-22a1-5f45-b8d5-bedbb6e28108",
+          "quote": "Hence it is used only during summer and not in winter.",
+          "locator": "paragraph 8"
+        },
+        {
+          "sourceId": "775e45e2-2acb-531a-b5f1-3235f4613029",
+          "quote": "Analysis using NASA POWER data for Dhaka shows up to 14 °C cooling in the pre-monsoon and less than 4 °C during the monsoon.",
+          "locator": "Introduction"
+        }
+      ]
     },
     "8a9d86ab-39bb-5651-9605-1139cbd10440": {
       "text": "A Kot Jewar artisan family told The Federal that a piece of blue pottery takes around 15 days to complete, whether a single plate or a batch of one hundred.",
@@ -3532,19 +3647,52 @@
       "text": "A broken sherd shows a grey-black core between lighter surfaces.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "the core of the vessel wall remaining dark gray",
+          "locator": "Effects of firing on color, p. 104"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "COLORS CLEAR ON SURFACE, GRAY IN WALL INTERIOR",
+          "locator": "Effects of firing on color, p. 106"
+        }
+      ]
     },
     "d5a0b889-da81-5e8f-8f1e-e4eeef86c6b7": {
       "text": "After such firing a sherd placed in water stays hard instead of slaking back to mud.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "24398cd1-2cc5-5705-ba2a-caf2b8fe138c",
+          "quote": "the clay turns into a hard material which cannot disintegrate in water",
+          "locator": "Firing of clay tablets in the field, p. 4"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "The rate at which clay disintegrates when immersed in water is referred to as slaking.",
+          "locator": "Ceramic Materials, Slaking, p. 17"
+        }
+      ]
     },
     "4fbe486b-605c-5c57-87b9-760c16214fe3": {
       "text": "Air-rich firings give red-orange ware; smothered firings give grey to black ware.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Full oxidation produces clear colors; reduction results in grays.",
+          "locator": "Effects of firing on color, p. 103"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "oxygen supply is restricted to create smoky, carbon-rich conditions that turn pots black",
+          "locator": "p. 600"
+        }
+      ]
     },
     "49c9d8b6-efcb-5948-86df-7d47c5162244": {
       "text": "Archaeologists test sherds by soaking them: underfired fragments soften, while those fired higher stay hard.",
@@ -3556,109 +3704,272 @@
       "text": "Firing is brief or the fuel-rich fire is starved of air.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "short firing, low temperature, or insufficient oxygen in the firing atmosphere",
+          "locator": "Ceramic Materials, Oxidation, p. 21"
+        }
+      ]
     },
     "6e79fcd3-d84a-5698-b881-2c62de782db7": {
       "text": "Flakes blow off surfaces or whole pots burst early in the firing.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "expansion of steam on firing will shatter a vessel",
+          "locator": "Accidents of firing, p. 91"
+        }
+      ]
     },
     "450b4111-83ea-54a7-8168-615fb40a7606": {
       "text": "Partly dried ware, firm but still slightly damp.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "The condition of a clay body or paste when it has become firm but not dry.",
+          "locator": "Glossary, Leather-hard, p. 370"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "it still retains considerable moisture",
+          "locator": "Glossary, Leather-hard, p. 370"
+        }
+      ]
     },
     "018e152b-9243-50b1-9470-3a48582758b7": {
       "text": "Sharp cracks open, often heard as pinging while the kiln cools.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "e8756402-5557-55a8-b43d-f1033aad9a67",
+          "quote": "Dunting is cracking associated with too rapid a cool-down of the kiln.",
+          "locator": "paragraph 3"
+        }
+      ]
     },
     "c25ea86a-b0cf-5f1f-b7b7-26872806107e": {
       "text": "Tempered bodies shrink less and are more open-textured.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "opens the texture and allows water to escape more readily",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "it counteracts shrinkage and facilitates uniform drying",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        }
+      ]
     },
     "a73bddee-af9b-55e7-b41b-6e9098ac5fc4": {
       "text": "The clay yields smoothly under the hands or on the wheel without cracking and keeps the new shape when released.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "allows it to be pressed into a shape without returning to its original form when pressure is released",
+          "locator": "Ceramic Materials, Plasticity, p. 14"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "a large enough extensibility to allow for forming without cracking",
+          "locator": "Ceramic Materials, Plasticity, p. 15"
+        }
+      ]
     },
     "56e7aa75-62d0-5759-96af-aee563feb1a6": {
       "text": "The fire is brought up fast from the start.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Shattering of pottery from steam trapped by too rapid firing",
+          "locator": "Water smoking, p. 81"
+        }
+      ]
     },
     "029c2f0b-e45a-5106-9d75-49ef68e1dfc0": {
       "text": "The firing reaches temperatures above roughly 450–600 °C.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Kaolins begin to lose combined water at about 450°C.",
+          "locator": "Ceramic Materials, Effects of heat on clay, p. 20"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "the peak of the curve is at about 600°C",
+          "locator": "Ceramic Materials, Effects of heat on clay, p. 20"
+        }
+      ]
     },
     "972a9109-2d42-59fe-8080-e8c00bb6fa29": {
       "text": "The outside of a filled pot stays slightly damp.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "261af136-5abd-5900-a0cd-57a324bcef66",
+          "quote": "That is why a filled earthen pot is a little damp to touch.",
+          "locator": "paragraph on the pores of the pot"
+        }
+      ]
     },
     "533fc453-ed0a-5317-9090-41eaf83dfce8": {
       "text": "The potter kneads a proportion of temper into the clay body.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "tempers such as ash, sand or cattle dung added to reduce shrinkage and cracking, though proportions must be carefully controlled",
+          "locator": "5. Pottery Technology, p. 598"
+        }
+      ]
     },
     "49f1e3a3-108b-55bc-8f64-8efa70881ac8": {
       "text": "The potter opens the fire to air, or smothers it with fuel, dung or sawdust to cut off oxygen.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "This is achieved by sealing the fuelled pile with clay and closing all vents, sometimes adding dung or husk to increase smoke.",
+          "locator": "p. 600"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "two washtubs of manure dust, used to smother the fire, were thrown on all at once",
+          "locator": "Ceramic Processes, Firing, p. 90"
+        },
+        {
+          "sourceId": "caa6c22b-46ba-5908-846f-6f07f1c7b6c8",
+          "quote": "filled with wooden pieces, cow dung and saw dust in the empty spaces",
+          "locator": "Process of making, line 14"
+        }
+      ]
     },
     "87766a51-3e24-5b82-b3fc-e419caab4094": {
       "text": "The potter rubs the leather-hard surface with a smooth pebble or bone.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Smooth pebbles, bone tools made of rib or shank, or pieces of hard wood are used for polishing.",
+          "locator": "Ceramic Processes, p. 67"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "rubbing a leather-hard surface with a hard, extremely smooth tool",
+          "locator": "Glossary, Smooth, p. 372"
+        }
+      ]
     },
     "bd146fb2-f4d2-534f-92be-c0bbd77c4d52": {
       "text": "The rubbed surface takes on a sheen that survives low firing.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "The ware was intentionally fired at low temperature to avoid the risk of impairing high luster.",
+          "locator": "Ceramic Processes, Firing, p. 90"
+        }
+      ]
     },
     "e32375f1-0915-5879-b321-5a4827c24a13": {
       "text": "The temperature passes quickly through the region around 573 °C, on heating or especially on cooling.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "8d1c002b-1b22-5e6e-beb1-a5b9821e6f81",
+          "quote": "This inversion can lead to cracking of ceramic ware if cooling occurs too quickly through the inversion temperature.",
+          "locator": "paragraph 1"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "I have never observed fractured quartz grains that I could attribute to the effect of firing",
+          "locator": "Ceramic Materials, Effects of heat on temper, p. 29"
+        }
+      ]
     },
     "a2b4bb98-2557-51ca-a9d9-d384a0c7820c": {
       "text": "The vessel is filled and kept in a shaded, airy place.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "99ec7fd3-25d1-5fb4-aabf-ee838d932c28",
+          "quote": "Keep the cooler in a cool, shaded location, out of direct sunlight.",
+          "locator": "Best practices, Shade"
+        },
+        {
+          "sourceId": "99ec7fd3-25d1-5fb4-aabf-ee838d932c28",
+          "quote": "DO NOT store in poorly ventilated areas.",
+          "locator": "Don’ts"
+        }
+      ]
     },
     "f00fb976-29ea-5525-bfb9-5d7fd313bb55": {
       "text": "The ware is dried, ideally slowly and evenly in shade, before firing.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "strains result from too rapid drying and there is danger of cracking",
+          "locator": "Ceramic Processes, Drying, p. 72"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "But pots can safely be hardened in the shade.",
+          "locator": "pp. 55-56, North-western technique, paragraphs 2025-2028"
+        }
+      ]
     },
     "b9232e87-6c02-5a61-bc45-0dd0f33e6350": {
       "text": "Vessels become visibly smaller and can distort if one side dries faster.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "SHRINKAGE: During the process of drying, clays vary in their contraction.",
+          "locator": "Appendix I, Technical terms used, paragraphs 6601-6604"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "WARPING: of pots both whilst drying and firing takes place from approximately the same cause, namely, unequal heating and consequent shrinkage.",
+          "locator": "Appendix I, Technical terms used, paragraphs 6637-6640"
+        }
+      ]
     },
     "c32c158d-47aa-5e84-8ee8-bcd790512891": {
       "text": "Water is worked into the clay and the mass is kneaded until uniform.",
       "field": "PROCESS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "the clay mass is thoroughly kneaded by hand and foot, much like dough, to achieve a uniform consistency",
+          "locator": "5. Pottery Technology, p. 598"
+        }
+      ]
     },
     "8f17c0cc-9ff8-47ad-a212-3d5a5c163646": {
       "text": "A dunting crack comes from stresses as parts of a piece change temperature, and so dimensions, at different rates; around the 570 °C quartz inversion one area can change volume while another does not.",
@@ -4627,19 +4938,52 @@
       "text": "A drying puddle of fine mud curls and cracks into polygons as its surface dries before the layer below.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "2d4379dd-fd05-5940-bca8-8e02ac5a1d0f",
+          "quote": "A strain is developed because the top layer shrinks while the material below stays the same size.",
+          "locator": "Formation of mudcrack"
+        },
+        {
+          "sourceId": "2d4379dd-fd05-5940-bca8-8e02ac5a1d0f",
+          "quote": "If the strain continues to build, the polygons start to curl upwards.",
+          "locator": "Formation of mudcrack"
+        }
+      ]
     },
     "f5dc6057-9972-5d4f-b90b-910757323bb8": {
       "text": "A kernel of popcorn bursts when its internal moisture is heated faster than the vapour can escape through the hull.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "de507953-2f78-50b6-a4ae-2755c0f8cc67",
+          "quote": "When the popcorn temperature exceeds 100°C, its water content (moisture) boils",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "de507953-2f78-50b6-a4ae-2755c0f8cc67",
+          "quote": "Above a critical vapour pressure, the hull breaks.",
+          "locator": "1. Introduction"
+        }
+      ]
     },
     "0ad30014-7e0c-567d-b794-76d14336ffbc": {
       "text": "As water between particles evaporates, particles move closer until they touch; shrinkage then largely stops.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "water lost comes from between the particles which are gradually drawn together until they touch",
+          "locator": "Ceramic Processes, Drying, fig. 3, p. 73"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "There is then no further change in bulk volume",
+          "locator": "Ceramic Processes, Drying, fig. 3, p. 73"
+        }
+      ]
     },
     "7a6778e6-06c6-5706-b6d9-879f633986c0": {
       "text": "At 573 °C quartz changes reversibly and suddenly between its alpha and beta forms with an abrupt volume change, straining the surrounding body.",
@@ -4677,67 +5021,173 @@
       "text": "Carbon burns only where oxygen reaches it, so the interior of a thick charcoal lump can stay black long after its surface glows.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "0d988362-fb44-549b-9ef7-6ac35703069f",
+          "quote": "the carbon core was visible through the ash layer till the end of the burn time",
+          "locator": "p. 570"
+        }
+      ]
     },
     "8a9cc95d-a573-5bcc-92b1-a136054a1a91": {
       "text": "Carbon burns out from the surfaces inward and needs oxygen and time; where either is lacking, carbon remains in the core.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "When draft is poor, firing time short, or temperature low, carbon may be burned only from the surface of pottery, the core of the vessel wall remaining dark gray.",
+          "locator": "Effects of firing on color, p. 104"
+        }
+      ]
     },
     "cb78a956-5afc-50c6-8910-59ec3e0fbf0a": {
       "text": "Coarse grains form a rigid skeleton that restrains shrinkage and leaves pore paths through which water vapour escapes, while grain boundaries can stop cracks from spreading.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "opens the texture and allows water to escape more readily",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "it counteracts shrinkage and facilitates uniform drying",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        }
+      ]
     },
     "4ef9bdcd-0107-5406-b72a-5335f0f0d50c": {
       "text": "Concrete mixes use sand and gravel so that the cement paste, which shrinks on setting, is held within a rigid aggregate framework.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "93decab7-4567-50c9-b3fe-5575356f84eb",
+          "quote": "shrinkage might be restrained by aggregates within the composite",
+          "locator": "1 Introduction, p. 1"
+        }
+      ]
     },
     "18419744-efaf-5da4-8474-a33e92f7efea": {
       "text": "Dilatometer traces of quartz-bearing bodies show an abrupt step in length at the same temperature on both heating and cooling.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "f16c27e5-9196-50d5-8b13-ba5e0a013ad7",
+          "quote": "Around the temperature of 573 °C, quartz undergoes a reversible structural modification which is connected with ∼0.7% volume expansion when heated or contraction when cooled",
+          "locator": "Introduction, paragraph 10"
+        },
+        {
+          "sourceId": "f16c27e5-9196-50d5-8b13-ba5e0a013ad7",
+          "quote": "a step contraction caused by the β → α transition of quartz was visible in the TDA curves",
+          "locator": "Results, cooling stage"
+        }
+      ]
     },
     "8dc0edbe-a767-5dfc-aa3e-034dcf4fd895": {
       "text": "Hydroxyls leave as water vapour and kaolinite's structure collapses irreversibly to disordered metakaolin, which cannot rehydrate into plastic clay.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "chemically bound water is expelled, kaolinite transforms into amorphous metakaolinite, and the clay becomes permanently non-recyclable",
+          "locator": "6. Chemistry of Pottery Technology, p. 600"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "the crystalline structure is destroyed",
+          "locator": "Ceramic Materials, Effects of heat on clay, p. 20"
+        }
+      ]
     },
     "15f7e5c5-ddd4-5c72-872b-b15228f8afbd": {
       "text": "In oxidising conditions iron forms red hematite (Fe2O3); in reducing conditions lower oxides such as magnetite or FeO form, grey to black.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Ferric oxide is therefore the normal form of iron in fully oxidized, low-fired pottery.",
+          "locator": "Effects of firing on color, p. 104"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "ferric oxide will be reduced to ferro-ferric oxide, coloring the clay gray",
+          "locator": "Effects of firing on color, p. 104"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "The more common minerals of this class occurring in clay are magnetite (ferro-ferric oxide)",
+          "locator": "Ceramic Materials, Color, p. 16"
+        }
+      ]
     },
     "9e185486-5bf5-501d-908e-5d3a19207829": {
       "text": "Iron compounds are red-brown when fully oxidised and darken to grey or black when oxygen is removed from them.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Hematite and the hydrated forms of ferric oxide, goethite and limonite, produce reds, browns, buffs, and yellows.",
+          "locator": "Ceramic Materials, Color, p. 16"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Compounds in which the iron is not fully oxidized impart a gray color.",
+          "locator": "Ceramic Materials, Color, p. 16"
+        }
+      ]
     },
     "c55380a3-f2dd-5ff7-9c71-e338389468c3": {
       "text": "Pressure and rubbing align fine platy particles parallel to the surface and compact it, making it smooth and reflective.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "smoothing and rubbing align the platy clay particles of the slip parallel to the surface",
+          "locator": "Slipped surfaces, p. 192"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "a polish comparable in compactness and luster to a stone polish",
+          "locator": "Ceramic Processes, p. 67"
+        }
+      ]
     },
     "a1ebb0cf-fe47-5208-addd-e23fbb775bc7": {
       "text": "The human body cools by sweating because the change of water from liquid to vapour takes up heat from the skin.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "5dec3732-9fd0-5910-8550-9aa033143588",
+          "quote": "This evaporation process allows the body to dump thermal energy even when the environment is too warm",
+          "locator": "90, Sweating"
+        }
+      ]
     },
     "dca434a3-a5e4-5d88-8d75-55a815b67c00": {
       "text": "Thermal analysis curves of kaolinite show a strong endothermic peak with mass loss in the range of roughly 450–600 °C.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "dehydration takes place over a considerable range, but the peak of the curve is at about 600°C",
+          "locator": "Ceramic Materials, Effects of heat on clay, p. 20"
+        },
+        {
+          "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
+          "quote": "The endothermic peaks at 553-557°C in all samples correspond to kaolinite dehydroxylation",
+          "locator": "3.3 Medium-Temperature Transformation, lines 97-98"
+        }
+      ]
     },
     "6fa4cd5d-96f3-5bce-ab13-ea8da0ae3848": {
       "text": "Thin water films around the platy particles let them slide past one another while cohesive forces keep them together.",
@@ -4775,13 +5225,35 @@
       "text": "Two flat glass slides with a thin film of water between them slide easily over each other yet are hard to pull apart.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "This effect can be tested by pressing two plates of wet glass tightly together.",
+          "locator": "Ceramic Materials, Plasticity, p. 15"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "They will slide across one another although considerable force is required to pull them apart.",
+          "locator": "Ceramic Materials, Plasticity, p. 15"
+        }
+      ]
     },
     "bde4269c-091b-5c1a-a4a3-bab1192bfc05": {
       "text": "Water seeping through the pores evaporates from the outer surface, absorbing latent heat and cooling the pot and its contents.",
       "field": "CHEMISTRY",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "water is kept cool by seepage and evaporation",
+          "locator": "Porosity, p. 126"
+        },
+        {
+          "sourceId": "b59de88e-6975-5439-b716-8fc599c51ac9",
+          "quote": "As the water trapped inside these pores evaporates, the process slowly draws out the latent heat from the water within.",
+          "locator": "paragraph on the matka"
+        }
+      ]
     },
     "f90a3953-bac7-5fe0-b5c0-3a53dd227c6b": {
       "text": "Water turning to steam faster than it can escape through the pores builds pressure.",
@@ -6371,13 +6843,25 @@
       "text": "A clay whose minerals include kaolinite.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "Kaolinite, the principal pottery clay",
+          "locator": "6. Chemistry of Pottery Technology, p. 600"
+        }
+      ]
     },
     "67ed62a8-31c9-588c-a375-c416d82e02b9": {
       "text": "A water pot fired at low temperature without glaze.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "79603bd9-6c42-5d07-9a1e-fa30cc7b04b2",
+          "quote": "because of the porous nature of the clay jar, which is unglazed, the water within will slowly seep out through the pores",
+          "locator": "Operation"
+        }
+      ]
     },
     "7fcbdb5f-38f2-5187-a91c-c1049992bb39": {
       "text": "Clay minerals occur as extremely small, flat, sheet-like particles with large surface area.",
@@ -6400,73 +6884,190 @@
       "text": "Clays and organic tempers contain plant and humic material.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Most clays contain some organic matter",
+          "locator": "Ceramic Materials, Organic matter, p. 19"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "burning bark, plant fibers, and feathers",
+          "locator": "Ceramic Materials, p. 26"
+        }
+      ]
     },
     "6e4c2444-3a9e-5102-9658-257793ccb26d": {
       "text": "Kaolinite's layered structure contains hydroxyl groups — 'chemically combined water' distinct from pore water.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "forming a common layer with the hydroxyls on the inner plane",
+          "locator": "Structure of the clay minerals, p. 375"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "such water goes off at a lower temperature than water of crystallization",
+          "locator": "Water smoking, p. 81"
+        }
+      ]
     },
     "e7289197-4440-5251-8742-10ea6f5a8604": {
       "text": "Local clay cleaned of stones and roots, sometimes blended, ready to be worked.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "Cleaning involves removing pebbles, roots and other debris from dried, pulverised clay. In mixing, different clays may be blended",
+          "locator": "5. Pottery Technology, p. 598"
+        }
+      ]
     },
     "c769be8d-480a-5de9-ab07-a59b58b22980": {
       "text": "Low firing leaves the body porous with connected pores.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "there is little difference in the two values in low-fired pottery that lacks sealed pores",
+          "locator": "Porosity, p. 126"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "connecting channel pores and capillaries that extend from one surface to the",
+          "locator": "Porosity, p. 125"
+        }
+      ]
     },
     "d17fc894-d059-580b-9576-86f5f086af1d": {
       "text": "Most clays and sand tempers contain quartz.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Quartz and other forms of silica are among the commonest impurities of clay.",
+          "locator": "Ceramic Materials, Impurities, p. 18"
+        }
+      ]
     },
     "9cb6d05c-3230-5cbf-bd5b-d1ee598cfeba": {
       "text": "Most terracotta clays contain several percent iron compounds.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "a clay completely free of them is exceptional",
+          "locator": "Ceramic Materials, Color, p. 16"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Ries (1927, p. 260) mentions a clay containing 3.12 per cent ferric oxide which has nearly the same color as one with 12.40 per cent.",
+          "locator": "Ceramic Materials, Color, p. 16"
+        }
+      ]
     },
     "ffde28e6-3bcd-545f-a889-8d2d282abd05": {
       "text": "Non-plastic materials such as sand, crushed fired pottery (grog) or chopped plant matter added to the clay.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "there is also the equivalent of grog in ground potsherd",
+          "locator": "Ceramic Materials, p. 26"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Sand seems the most obvious material for them to choose",
+          "locator": "Ceramic Materials, p. 26"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "diverse things as shell, diatomaceous earth, sponge spicules, silica obtained by burning bark, plant fibers, and feathers",
+          "locator": "Ceramic Materials, p. 26"
+        }
+      ]
     },
     "1c7d8db1-ec71-54df-988d-4d7c674b69f3": {
       "text": "Temper particles are coarse and do not shrink with the clay.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "it counteracts shrinkage and facilitates uniform drying",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The temper counteracts excessive shrinkage, warping or splitting that may occur in sun drying and firing.",
+          "locator": "p. 44, Mixing, paragraphs 1607-1610"
+        }
+      ]
     },
     "6786c00e-ce4f-52f6-be07-f8afb9ec3050": {
       "text": "The iron occurs as oxides and hydroxides dispersed through the clay.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "the oxides and hydroxides are so common that a clay completely free of them is exceptional",
+          "locator": "Ceramic Materials, Color, p. 16"
+        }
+      ]
     },
     "3901e413-2832-5e5a-8b02-0951d8ce9c4a": {
       "text": "The water added to make the clay plastic occupies the spaces between particles.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "Each of the fine particles of a plastic clay is surrounded by a water film.",
+          "locator": "Ceramic Materials, Function of nonplastics, p. 25"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "water lost comes from between the particles",
+          "locator": "Ceramic Processes, Drying, fig. 3, p. 73"
+        }
+      ]
     },
     "c0ddeefd-9108-5202-8053-9d8d64c8d7cd": {
       "text": "Vessels just formed, still containing their water of plasticity.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The unfinished pot which has been thrown on the wheel is left for a little hardening.",
+          "locator": "pp. 55-56, North-western technique, paragraphs 2020-2023"
+        },
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "in a plastic clay the particles are surrounded by water",
+          "locator": "Ceramic Processes, Drying, p. 72"
+        }
+      ]
     },
     "44dc903c-8e93-5c37-a5e8-d0ed3572c18e": {
       "text": "Ware appearing dry still holds some residual moisture.",
       "field": "MATERIALS",
       "page": "Blue-Pottery-Of-Jaipur",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "68bea796-7b07-59eb-8a3d-c4ff38922d1c",
+          "quote": "held too tenaciously to be lost in air drying",
+          "locator": "Water smoking, p. 81"
+        }
+      ]
     },
     "33983326-d96a-4d5c-aee3-e4ae749bee1a": {
       "text": "A CBSE blue pottery manual says production units are concentrated in Jaipur and its surroundings: Jaipur City, Kota Jewer in Dudu tehsil, Mahala, Neota, Muhana, Sanganer, Ramgarh in Amer tehsil and Jamdoli.",
@@ -84625,6 +85226,163 @@
       "kind": "GOVERNMENT_REPORT",
       "reliability": "A",
       "page": "Orissa-Pattachitra"
+    },
+    "b59de88e-6975-5439-b716-8fc599c51ac9": {
+      "title": "As temperatures in India break records, ancient terracotta air coolers are helping fight extreme heat",
+      "authors": [],
+      "publisher": "BBC Future",
+      "year": 2024,
+      "url": "https://www.bbc.com/future/article/20240530-how-ancient-knowledge-of-terracotta-is-cooling-modern-indian-buildings",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "79603bd9-6c42-5d07-9a1e-fa30cc7b04b2": {
+      "title": "Botijo - Wikipedia",
+      "authors": [],
+      "publisher": "en.wikipedia.org",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Botijo",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "0d988362-fb44-549b-9ef7-6ac35703069f": {
+      "title": "On the combustion of wood-char spheres in O2/N2 mixtures: experiments and analysis",
+      "authors": [
+        "S. Dasappa",
+        "H. V. Sridhar",
+        "P. J. Paul",
+        "H. S. Mukunda",
+        "U. Shrinivasa"
+      ],
+      "publisher": "Twenty-Fifth Symposium (International) on Combustion, The Combustion Institute",
+      "year": 1994,
+      "url": "https://cgpl.iisc.ac.in/dasappa/img/pdf/journals/On%20the%20combustion%20of%20wood%20char%20spheres%20in%20O2%20N2%20mixtures%20%20Experiments%20and%20Analysis.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "93decab7-4567-50c9-b3fe-5575356f84eb": {
+      "title": "Influence of aggregate size and volume fraction on shrinkage induced micro-cracking of concrete and mortar",
+      "authors": [
+        "Peter Grassl",
+        "Hong S. Wong",
+        "Nick R. Buenfeld"
+      ],
+      "publisher": "arXiv",
+      "year": 2008,
+      "url": "https://arxiv.org/pdf/0811.0019",
+      "kind": "PAPER",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "775e45e2-2acb-531a-b5f1-3235f4613029": {
+      "title": "Sustainable development of passive pot in pot cooling systems using locally available packing materials",
+      "authors": [
+        "C. S. Thamme Gowda",
+        "G. B. Krishnappa",
+        "M. Monisha"
+      ],
+      "publisher": "Discover Materials",
+      "year": 2025,
+      "url": "https://link.springer.com/article/10.1007/s43939-025-00516-z",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "99ec7fd3-25d1-5fb4-aabf-ee838d932c28": {
+      "title": "Clay Pot Cooler: best practices and assembly guide",
+      "authors": [],
+      "publisher": "MIT D-Lab",
+      "year": 2021,
+      "url": "https://d-lab.mit.edu/sites/default/files/inline-files/Clay%20pot%20cooler%20guide_English_booklet_March_2021.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "ddd807fe-c422-5ac8-8784-b7dcef50f712": {
+      "title": "Experimental Analysis of Evaporative Cooling Water in Porous Clay Vessels Under Varying Ambient Conditions",
+      "authors": [
+        "S. O. Oyedepo",
+        "O. S. I. Fayomi",
+        "J. O. Dirisu",
+        "U. K. Efemwenkiekiea",
+        "A. Arhagba"
+      ],
+      "publisher": "IOP Conference Series: Materials Science and Engineering 1107",
+      "year": 2021,
+      "url": "https://doi.org/10.1088/1757-899X/1107/1/012103",
+      "kind": "PAPER",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "2d4379dd-fd05-5940-bca8-8e02ac5a1d0f": {
+      "title": "Mudcrack - Wikipedia",
+      "authors": [],
+      "publisher": "en.wikipedia.org",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Mudcrack",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "de507953-2f78-50b6-a4ae-2755c0f8cc67": {
+      "title": "Popcorn: critical temperature, jump and sound",
+      "authors": [
+        "Emmanuel Virot",
+        "Alexandre Ponomarenko"
+      ],
+      "publisher": "Journal of the Royal Society Interface",
+      "year": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "261af136-5abd-5900-a0cd-57a324bcef66": {
+      "title": "Earthen Pots, SciQs",
+      "authors": [
+        "Lokahith Agasthya"
+      ],
+      "publisher": "Research Matters",
+      "year": 2017,
+      "url": "https://researchmatters.in/sciqs/earthen-pots",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "24398cd1-2cc5-5705-ba2a-caf2b8fe138c": {
+      "title": "Firing of clay tablets in the field, Newsletter of the Department of Pottery Technology IV, University of Leiden",
+      "authors": [
+        "L. Jacobs"
+      ],
+      "publisher": "University of Leiden",
+      "year": 1986,
+      "url": "https://www.sidestone.com/openaccess/1574175304.pdf",
+      "kind": "PAPER",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "5dec3732-9fd0-5910-8550-9aa033143588": {
+      "title": "Body Physics 2.0, chapter 90: Preventing Hyperthermia",
+      "authors": [],
+      "publisher": "Open Oregon Educational Resources",
+      "year": null,
+      "url": "https://openoregon.pressbooks.pub/bodyphysics2ed/chapter/1083/",
+      "kind": "BOOK",
+      "reliability": "B",
+      "page": "Blue-Pottery-Of-Jaipur"
+    },
+    "7fcce57c-ed89-542f-a376-2ade0d594db1": {
+      "title": "Pot-in-pot refrigerator - Wikipedia",
+      "authors": [],
+      "publisher": "en.wikipedia.org",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Blue-Pottery-Of-Jaipur"
     }
   }
 }
