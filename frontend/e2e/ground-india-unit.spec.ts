@@ -92,6 +92,17 @@ for (const width of WIDTHS) {
   }
 }
 
+test("on paper the map keeps the credit of its open data and leaves its keys away", async ({ page }) => {
+  await opened(page, WIDTHS[0], SCHEMES[0]);
+  await expect(page.locator(".kvm-said")).toBeVisible();
+  await expect(page.locator(".kvm-credit")).toBeHidden();
+  await page.emulateMedia({ media: "print" });
+  await expect(page.locator(".kvm-credit")).toBeVisible();
+  await expect(page.locator(".kvm-credit")).toContainText("Survey of India");
+  await expect(page.locator(".kvm-said")).toBeHidden();
+  await expect(page.locator(".kvm-bar")).toBeHidden();
+});
+
 test("the site's sheets hide only the stages of a drawing that waits for its page", async ({ page }) => {
   await opened(page, WIDTHS[0], SCHEMES[0]);
   await expect(page.locator("#drawing")).toBeVisible();
