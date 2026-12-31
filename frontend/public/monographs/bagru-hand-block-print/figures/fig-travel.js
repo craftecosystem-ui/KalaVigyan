@@ -150,7 +150,11 @@ BP.figure('fig-travel', function (fig, kit) {
         layers();
         if (stop > 0) show(fig.querySelector('[data-stop-text="6"]')); else welcome();
       }
-    }).then(function (made) { chart = made; });
+    }).then(function (made) {
+      var bar = fig.querySelector('.kvm-bar'), sizes = fig.querySelector('.tv-zoom');
+      chart = made;
+      if (bar && sizes) bar.appendChild(sizes);
+    });
   }
   function welcome() {
     card.textContent = '';

@@ -102,7 +102,7 @@ the right.
 - Give the figure a pale paper ground (`fill:#F3EFE4`) that stays pale in the dark theme. Straight on a dark page the
   black hair, the outlines and the line of the floor disappear.
 - These people hold nothing. For a hand on a tool, draw the scene: `tools/people/` has the parts in Python (it needs
-  `shapely`). `pose.py` has the postures, `arm2(pen, shoulder, wrist, kind='fist'|'grip_in'|'open')`, `rod`, `hammer`,
+  `shapely`). `pose.py` has the postures, `arm2(pen, shoulder, Arm(wrist, kind='fist'|'grip_in'|'open'))` (`Arm` is in `arms.py`), `rod`, `hammer`,
   vest, veil, glasses; `finish.py` writes the colours into each shape, with the page's own names if you give them
   (`{'kn': '--pr-shirt|#E3E0D6'}`); `python tools/people/look.py a.svg out.png 1200`
   makes a picture (needs node and sharp; `RAS` names the script); `python tools/people/kit.py` writes `people.svg`. `bidri.py`, `blue.py`, `nizamabad.py`,
