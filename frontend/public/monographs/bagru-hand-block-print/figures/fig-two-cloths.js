@@ -23,7 +23,7 @@ BP.figure('fig-two-cloths', function (fig, kit) {
     shut(cards[n], false);
     box.style.setProperty('--at', '0%');
     clearTimeout(back);
-    back = setTimeout(function () { box.style.setProperty('--at', range.value + '%'); }, 3500);
+    back = setTimeout(put, 3500);
     kit.say(cards[n].querySelector('h4').textContent + '. ' + ['It stays black.', 'Red.', 'Cream.', 'Blue, of two dips.', 'Pale blue, of one dip.'][n]);
   }
   cards.forEach(function (card, n) {
