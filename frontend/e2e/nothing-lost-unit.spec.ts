@@ -158,6 +158,18 @@ test("a corrected paragraph is seen again under its correction, and only in the 
   expect(await seen(named[0].now, "now", "fig-other")).toBe("p The journal says a piece is made in six stages");
 });
 
+test("a figure a quoted source names is seen under the same words, whatever stands under that number here", async ({ page: browserPage }) => {
+  const { installEyes, namesOf, correctedIn } = { ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
+  const seen = async (html: string) => {
+    await browserPage.setContent(html.replace("<main>", "<main><blockquote><p>Rainfall is shown in Fig. 1 of the study.</p></blockquote>"));
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, {});
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { seen: () => { name: string }[] } }).kvEyes.seen().map((one) => one.name).find((name) => name.includes("Rainfall")));
+  };
+  expect(await seen(MAIN)).toBe("p Rainfall is shown in Fig. 1 of the study.");
+  expect(await seen(page(GROWN))).toBe("p Rainfall is shown in Fig. 1 of the study.");
+});
+
 test("a correction names its page, its figure, both texts and its reason", async () => {
   const { correctionsFor } = (await import(join(TOOL, "corrections.mjs"))) as Tool;
   const whole = { page: "a-craft", figure: LOOK, was: "a", now: "b", reason: "c" };

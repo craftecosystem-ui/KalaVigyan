@@ -146,7 +146,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
   };
   const called = (el) => {
     if (el.matches(".src-line")) return `the sources of ${place(el).id || flat(place(el).textContent).slice(0, 40)}`;
-    const copy = document.createElement("div");
+    const copy = document.createElement(el.parentElement?.closest("blockquote, q") ? "blockquote" : "div");
     if (el.parentElement?.hasAttribute("data-notes")) copy.setAttribute("data-notes", "");
     copy.append(el.cloneNode(true));
     const named = names.rewritten(copy).firstElementChild;
