@@ -23,13 +23,16 @@ def noise(size,seed):
     return np.asarray(g,float)[:h,:w]/255-.5
 SPOTS=[(x*80+25,y*80+20) for x in range(-1,3) for y in range(-1,4)]+[(x*80+65,y*80+60) for x in range(-1,3) for y in range(-1,4)]
 GAPS=[(x*80+69,y*80+20) for x in range(-1,3) for y in range(-1,4)]+[(x*80+29,y*80+60) for x in range(-1,3) for y in range(-1,4)]
-def mask(d,spots,grow=0,slip=(0,0),seed=3,rough=.5):
+def placed(p,spot,slip,shake,q):
+    (sx,sy),(jx,jy)=spot,shake
+    return [((x+sx+slip[0]+jx-X0)*q,(y+sy+slip[1]+jy-Y0)*q) for x,y in p]
+def stamped(dr,pts,line):
+    dr.polygon(pts,fill=255)
+    if line: dr.line(pts+[pts[0]],fill=255,width=line,joint='curve')
+def mask(d,spots,grow=0,slip=(0,0),grain=(3,.5)):
+    seed,rough=grain
     k=3; im=Image.new('L',(w*k,h*k)); dr=ImageDraw.Draw(im); p=poly(d); q=S*k
-    for i,(sx,sy) in enumerate(spots):
-        jx,jy=np.random.default_rng(seed*97+i).normal(0,.35,2)
-        pts=[((x+sx+slip[0]+jx-X0)*q,(y+sy+slip[1]+jy-Y0)*q) for x,y in p]
-        dr.polygon(pts,fill=255)
-        if grow: dr.line(pts+[pts[0]],fill=255,width=int(grow*q),joint='curve')
+    for i,spot in enumerate(spots): stamped(dr,placed(p,spot,slip,np.random.default_rng(seed*97+i).normal(0,.35,2),q),int(grow*q))
     m=np.asarray(im.resize((w,h),Image.LANCZOS).filter(ImageFilter.GaussianBlur(1.1)),float)/255
     return np.clip((m-.5+rough*.45*noise(4,seed)+rough*.3*noise(9,seed+1))*4+.5,0,1)
 P=5
@@ -46,7 +49,7 @@ def rgb(c): return np.array([int(c[i:i+2],16) for i in(1,3,5)],float)
 def over(a,b): return '#%02X%02X%02X'%tuple((rgb(a)*rgb(b)/255).astype(int))
 CLOTH,HARDA,CREAM,BLACK,PASTE,RED,MUD,GREEN='#F4F2EA','#E7D48D','#F0E7D0','#2C1E1D','#C07F58','#A5301F','#8F877B','#5B6A35'
 B2,B4='#6F95BB','#395A85'
-fl=mask(FL,SPOTS,0); rim=mask(FL,SPOTS,5,seed=4); wide=mask(FL,SPOTS,9,(.6,-.4),seed=5,rough=.8); leaf=mask(re.sub(r'-?[\d.]+',lambda m:'%.2f'%(float(m[0])*.92),LEAF),GAPS,.9,seed=6,rough=.7)
+fl=mask(FL,SPOTS,0); rim=mask(FL,SPOTS,5,grain=(4,.5)); wide=mask(FL,SPOTS,9,(.6,-.4),(5,.8)); leaf=mask(re.sub(r'-?[\d.]+',lambda m:'%.2f'%(float(m[0])*.92),LEAF),GAPS,.9,grain=(6,.7))
 r=np.random.default_rng(77); pts=[]
 while len(pts)<125:
     q=r.random(2)*[h,w]
@@ -55,20 +58,20 @@ d=np.stack([np.hypot(yy-a+7*noise(22,31),xx-b+7*noise(22,32)) for a,b in pts]); 
 CR=np.clip(1.5-(d[1]-d[0]),0,1)*(noise(60,33)>-.10)
 def lay(img,m,c,deep=.0):
     a=(m*(1-deep*HOLLOW))[...,None]; return img*(1-a)+rgb(c)*a
-def build(ground,flower=None,edge=None,leafc=None,mud=(),wash=False,wet=False):
-    img=np.ones((h,w,3))*rgb(ground)
-    if edge: img=lay(img,rim,edge,.18)
-    if flower: img=lay(img,fl,flower,.10)
-    if leafc: img=lay(img,leaf,leafc,.05)
-    if wash and flower: img=lay(img,CR*fl*.5,'#3A1C22')
-    img*= (WEAVE*FOLD*(1+.05*noise(12,12)))[...,None]
-    for m in mud:
-        thick=m*(1+.25*noise(6,21)+.3*noise(20,22)); t=np.asarray(Image.fromarray((np.clip(thick,0,1.3)/1.3*255).astype('uint8')).filter(ImageFilter.GaussianBlur(1.6)),float)/255
-        gy,gx=np.gradient(t); light=1+2.6*(gx*-.7+gy*-.7)*-1+.10*noise(3,23)+.08*noise(14,24)
-        sh=np.roll(np.roll(m,3,0),2,1); img*=(1-.28*np.clip(sh-m,0,1))[...,None]
-        c=rgb(MUD)*np.clip(light,.55,1.35)[...,None]*FOLD[...,None]
-        c*=(1-.5*CR)[...,None]
-        img=img*(1-m[...,None])+c*m[...,None]
+def printed(img,flower,edge,leafc,wash):
+    layers=[(rim,edge,.18),(fl,flower,.10),(leaf,leafc,.05),(CR*fl*.5,'#3A1C22' if wash and flower else None,.0)]
+    for m,c,deep in layers: img=lay(img,m,c,deep) if c else img
+    return img
+def muddied(img,m):
+    thick=m*(1+.25*noise(6,21)+.3*noise(20,22)); t=np.asarray(Image.fromarray((np.clip(thick,0,1.3)/1.3*255).astype('uint8')).filter(ImageFilter.GaussianBlur(1.6)),float)/255
+    gy,gx=np.gradient(t); light=1+2.6*(gx*-.7+gy*-.7)*-1+.10*noise(3,23)+.08*noise(14,24)
+    sh=np.roll(np.roll(m,3,0),2,1); img=img*(1-.28*np.clip(sh-m,0,1))[...,None]
+    c=rgb(MUD)*np.clip(light,.55,1.35)[...,None]*FOLD[...,None]
+    c*=(1-.5*CR)[...,None]
+    return img*(1-m[...,None])+c*m[...,None]
+def build(look):
+    img=printed(np.ones((h,w,3))*rgb(look['ground']),*(look.get(k) for k in('flower','edge','leafc','wash')))*(WEAVE*FOLD*(1+.05*noise(12,12)))[...,None]
+    for m in look.get('mud',()): img=muddied(img,m)
     return Image.fromarray(np.clip(img,0,255).astype('uint8'))
 dark=over(RED,B2); P_={
  'white':dict(ground=CLOTH),'harda':dict(ground=HARDA),
@@ -85,5 +88,5 @@ dark=over(RED,B2); P_={
 os.makedirs(OUT,exist_ok=True); tot=0
 
 for i,(n,k) in enumerate(P_.items()):
-    im=build(**k); f=f'{OUT}/order-{n}.webp'; im.save(f,quality=80,method=6); tot+=os.path.getsize(f)
+    im=build(k); f=f'{OUT}/order-{n}.webp'; im.save(f,quality=80,method=6); tot+=os.path.getsize(f)
 

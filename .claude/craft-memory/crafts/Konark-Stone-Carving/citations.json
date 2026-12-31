@@ -2487,6 +2487,11 @@
           "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
           "quote": "Product Code : HSSC-22 Size : 35\"X19\"X19\" Type of stone used : sand stone",
           "locator": "lines 781-784"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Type of stone used : Granite stone Product Code Price (INR)",
+          "locator": "price list, line 808"
         }
       ]
     },
@@ -4267,6 +4272,11 @@
         {
           "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
           "quote": "He must be careful to",
+          "locator": "line 502"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "He must be careful to strike the end of the tool accurately;",
           "locator": "line 502"
         }
       ]

@@ -23575,6 +23575,13 @@
     "field": "CHEMISTRY",
     "nodes": [
      {
+      "m": "span",
+      "c": [
+       "Two myrobalan-yellow swatches: one with a black printed star, one with small black spots."
+      ]
+     },
+     " ",
+     {
       "m": "s",
       "c": [
        "On purpose, iron prints the black: in stage 5 the iron in the ",
@@ -24734,6 +24741,13 @@
        }
       ],
       "src": "S10 S07 S14"
+     },
+     " ",
+     {
+      "m": "span",
+      "c": [
+       "The stone bust is of a bearded man with a headband, photographed on a black ground."
+      ]
      }
     ],
     "claimIds": [

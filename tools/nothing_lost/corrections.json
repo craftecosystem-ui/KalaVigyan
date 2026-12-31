@@ -1,106 +1,5 @@
 [
   {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 12 sources",
-    "now": "Rajasthan · 115 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 18 sources",
-    "now": "Rajasthan · 138 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "combining hand block printing with resist",
-    "now": "a unique combination of hand block printing and resist",
-    "reason": "The source’s own word, unique, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "fig1",
-    "was": "There the dye is leucoindigo, soluble and pale yellow, and it soaks into the",
-    "now": "and it soaks into the",
-    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "rp-blue",
-    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
-    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
-    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "model",
-    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
-    "now": "and soluble, with an affinity for the",
-    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "blue",
-    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
-    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
-    "reason": "The count of source [8], only three, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "redrawn": "c-tl",
-    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "A 28",
-    "now": "A 30",
-    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "sources",
-    "was": "They are counted apart from the 44 sources of this answer.",
-    "now": "They are counted apart from the 46 sources of this answer.",
-    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "moved": "69The development of Terminalia chebula Retz.",
-    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 12 sources",
-    "now": "Rajasthan · 102 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 18 sources",
-    "now": "Rajasthan · 126 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "A 28",
-    "now": "A 29",
-    "reason": "One source more, [70], for the pale yellow of the vat."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "sources",
-    "was": "They are counted apart from the 44 sources of this answer.",
-    "now": "They are counted apart from the 45 sources of this answer.",
-    "reason": "One source more, [70], for the pale yellow of the vat."
-  },
-  {
     "page": "agates-of-cambay",
     "moved": "#fig-lit-stone",
     "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
@@ -1050,55 +949,6 @@
     "was": "He described its jasper as blood-red, of the kind found in the basaltic trap of Hindustan, and its heliotrope, or bloodstone, as used in great",
     "now": "He described its jasper as blood-red, of the kind found in the basaltic trap of Hindusthan, and its heliotrope, or bloodstone, as used in great",
     "reason": "The older page’s own word is back."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "work",
-    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
-    "now": "They also make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
-    "reason": "The same facts (37398927) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble-air",
-    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
-    "now": "The Taj Mahal is yellowing. Gems & Gemology blames air pollution and the wear of eight million visitors a year; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
-    "reason": "The same facts (a929dc30) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "work",
-    "was": "At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
-    "now": "At the cooperative a design magazine’s writer visited in India, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered",
-    "reason": "A lost word, limit or name of the older page is back (0f5ef5be)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble",
-    "was": "Malachite, as a mineral, has an adamantine lustre and is transparent to",
-    "now": "Malachite, as a mineral, has a hardness of 3.5 to 4 and an adamantine lustre, and is transparent to",
-    "reason": "A lost word, limit or name of the older page is back (7cefaa30)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble",
-    "was": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet easy to work, having no free",
-    "now": "The GI application calls Makrana marble harder and more resistant to abrasion than marbles imported from Greece and Italy, yet very easy to work with, having no free",
-    "reason": "A lost word, limit or name of the older page is back (0275c9d0)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "fig-hist-parents",
-    "was": "The V&A says the ancient Roman technique of inlaying coloured stones was revived in Rome in the",
-    "now": "Pietra dura first appeared in Rome in the 16th century, where the V&A says the ancient Roman technique of inlaying coloured stones was revived in the",
-    "reason": "A lost word, limit or name of the older page is back (863778bb)."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "fig-glow",
-    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
-    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
-    "reason": "The same facts (b796b06f) in plainer words."
   },
   {
     "page": "bagru-hand-block-print",
@@ -2345,251 +2195,6 @@
   },
   {
     "page": "bagru-hand-block-print",
-    "figure": "fig-crackle",
-    "was": "In drying films generally, there is a thickness below which no crack forms, and above it the cracks stand about as far apart as the layer is",
-    "now": "In drying films generally, a layer that is thin enough does not crack at all. Above that thickness the cracks stand about as far apart as the layer is",
-    "reason": "Said anew: the finding first, every number kept"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "cloth",
-    "was": "by.",
-    "now": "2015.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "The work is to be done cold, or the mud may leach out or bleed and spoil the",
-    "now": "The work is to be done cold and less vigorously, or the shapes printed in mud may leach out or bleed and spoil the whole",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "The yellow is mopped on gently, so that the mud does not come",
-    "now": "The yellow is mopped on as one mops a floor, but gently, so that the mud, the dhabu, does not come",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "A bath of alum in a copper vessel makes the yellow",
-    "now": "The yellow of turmeric and pomegranate is very fugitive. A bath of diluted alum, fitkari, in a big copper vessel makes the yellow fast; it is a mordant that comes after the",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "fast.",
-    "now": "twill.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-hari-sarana",
-    "was": "weaving.",
-    "now": "out.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-hari-sarana",
-    "was": "off.",
-    "now": "finished.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-crackle",
-    "was": "like.",
-    "now": "See the whole cloth",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "place",
-    "was": "All four are in Jaipur district, in three different",
-    "now": "All four are in Jaipur district of Rajasthan, in three different tehsils: the journal has Bagru in Sanganer tehsil, Kaladera in Chomu, and Jahota and Jairampura in",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "place",
-    "was": "tehsils.",
-    "now": "hardship.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "place",
-    "was": "Once armies met here. A battle was fought at Bagru from 1 to 7 August 1748, and Ishwari Singh, his road to Jaipur cut off, took refuge in its",
-    "now": "Once armies met here. In the battle of Bagru, from 1 to 7 August 1748, Ishwari Singh himself faced a confederacy of seven",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "place",
-    "was": "fort.",
-    "now": "tribute.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-travel",
-    "was": "In 2011 the Chhipa community still worked together in Chhippa Mohalla, by the Sanjaria",
-    "now": "In 2011, wrote Raj and Choudhuri, the Chhipa community still worked together in Chhippa Mohalla, the printers’ quarters, by the Sanjaria",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-two-families",
-    "was": "town.",
-    "now": "Bagru.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-two-families",
-    "was": "bed.",
-    "now": "printing.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-two-families",
-    "was": "dyeing.",
-    "now": "ago.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "In the hot, dry months workers fill the courtyards with",
-    "now": "The seasons drive the work. In the hot, dry months, until the monsoon brings the work to a halt, workers fill the courtyards with",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "Wide drying fields, shared by all, join up the printers’",
-    "now": "Wide drying fields, shared by all, join up the printers’ quarter, the Chhipa",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "quarter.",
-    "now": "Mohalla.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "Mud on damp ground lets the colours spill, so in the rainy season dabu is not done, says",
-    "now": "The cloth must be properly dry before more dabu goes on. Mud on damp ground lets the colours spill, so in the rainy season dabu is not done, says",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "Most of the work was done in the open, and stopped with the",
-    "now": "Most of the work was done in the open, and stopped with the monsoon. Poor infrastructure made it a seasonal business in all three printing towns, Sanganer, Bagru and",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "monsoon.",
-    "now": "Barmer.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-ages-told",
-    "was": "2004: “last five",
-    "now": "2004, in a book the Registry’s journal quotes: a flourishing industry for the “last five",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-learned",
-    "was": "Pradesh.",
-    "now": "developed.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-learned",
-    "was": "name.",
-    "now": "day.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-learned",
-    "was": "Vijendra.",
-    "now": "printers.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-makers",
-    "was": "world.",
-    "now": "reports.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-museum",
-    "was": "Here are old blocks said to go back 300 years, and samples of print kept from 1974",
-    "now": "The museum’s special attractions are the family’s ancestral blocks, said to go back 300 years, and samples of print that Titanwala has kept from 1974",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-safer-table",
-    "was": "The same survey asks for four things: regular rests, better grips, guides for placing the block, and a table of the height that lets the push go straight",
-    "now": "For block and screen printing the same survey asks for four things: regular rests, better grips for blocks and screens, placers and registration guides for placing the block, and a table of the height that lets the push go straight down on the",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-safer-table",
-    "was": "down.",
-    "now": "block.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-fourteen",
-    "was": "air.",
-    "now": "workers.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "market",
-    "was": "25.",
-    "now": "jazam.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "market",
-    "was": "dhoti.",
-    "now": "2,000.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-same-science",
-    "was": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron on cloth that had myrobalan’s tannin in it, and there the fibres are",
-    "now": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron acetate on cloth that had myrobalan’s tannin in it. Together they ate the cloth, and there the fibres are",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
     "said": "fig-differ",
     "by": "All",
     "was": "45 questions.",
@@ -2600,376 +2205,6 @@
     "page": "bagru-hand-block-print",
     "freed": "fig-differ",
     "reason": "Its script hid every source mark as if it were a question when a chapter was pressed; the marks stay open now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-mkt-roads",
-    "reason": "The twenty roads run out from the carver on the floor over painted land, each with its words at its end; every word, dot and ring of the old line stays."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-harvest-dig",
-    "reason": "The four line drawings of the dig are painted scenes of soil, clump, root and tools; every step, sentence and number stays."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-barak-clump",
-    "reason": "The clump in section is painted: soil, rings, buds and roots in their own colours, on the same outline and the same markers."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-mk-stuck",
-    "reason": "Arm and body are painted as wood on the same traced outline, and the chisel is the carvers’ own, cut out of the photograph of their kit."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-mk-mend",
-    "reason": "The bitten root, the dust, the glue and the filled pit are painted as material instead of outlines."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-keep-treat",
-    "reason": "Water, fire and borer are painted as material on the same places; all labels stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-keep-finish",
-    "reason": "The four strips of surface are painted: torn, sanded, sealed, varnished, on the same outline."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-land-map",
-    "was": "A map about 146 km across",
-    "now": "A map about 163 km across",
-    "reason": "the map’s own scale bar makes it 163 km"
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-answer",
-    "reason": "The traced head and the dug root are painted as wood and roots on the same outlines; numbers, labels and the turn stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-age-signs",
-    "reason": "The young and the ready root are painted on the same outline: pale and streaked, brown and smooth; the four numbered signs stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-form-place",
-    "reason": "The root under the pencil marks is painted on the same outline; marks, tests and moves stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-mk-steps",
-    "reason": "The eleven steps show the painted root of the first figure instead of outlines, one root through all of them; every step, tool and sentence stays."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-mkt-wish",
-    "reason": "The traced head is painted on the same outline."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-what-if",
-    "reason": "The traced head is painted on the same outline in all its drawings; every mark of a choice stays."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-work-pieces",
-    "reason": "The ten tracings are painted as wood and roots on the same outlines, at up to twice their size; names, groups and buttons stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-work-sizes",
-    "reason": "The two traced pieces on the ruler are painted on the same outlines; ruler, ranges and labels stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-form-waste",
-    "reason": "The dug root at the top is painted on the same outline; the five things it becomes stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-land-map",
-    "reason": "The map now opens out to the map of India; the frame and all it shows stay."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "redrawn": "fig-ppl-counts",
-    "reason": "The strips have more room at the top, so that the numbers over the dots are not cut on a phone."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-work-pieces",
-    "was": "Each piece is traced from the Centre’s photograph of it, every tracing at about one height, not to one scale. Roots kept on a piece are drawn as short strokes, carved surfaces plain. The groups are this page’s reading of the photographs.",
-    "now": "Each piece is traced from the Centre’s photograph of it, every tracing at about one height, not to one scale. Roots kept on a piece are drawn as short strokes, carved surfaces plain; the wood and its colour are painted, not taken from the photographs. The groups are this page’s reading of the photographs.",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-work-halo",
-    "was": "The Centre’s toolkit documentation says the carving balances functional technique and aesthetic judgment, the artisan’s experience playing a crucial role in determining the final",
-    "now": "The carving balances functional technique and aesthetic judgment, says the Centre’s toolkit documentation, and the artisan’s experience plays a crucial role in the final",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-work-masks",
-    "was": "A carver at the Centre’s workshop says he began making the bamboo masks in Tripura and has made them since 2015, and that no one else makes",
-    "now": "He began making the bamboo masks in Tripura, a carver at the Centre’s workshop says, and has made them since 2015; no one else makes",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-work-sizes",
-    "was": "A carver at the Centre’s workshop says his root pieces run to 14 to 16 inches, and that the smaller a piece can be made, the higher its value, because small work is difficult and",
-    "now": "The smaller a piece can be made, the higher its value, a carver at the Centre’s workshop says, because small work is difficult and intricate; his root pieces run to 14 to 16",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-work-sizes",
-    "was": "intricate.",
-    "now": "inches.",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-barak-clump",
-    "was": "A bamboo training manual says a bamboo has as much of itself below the ground as above, and that in a mature plantation its rhizomes can weigh as much as 100 tonnes a",
-    "now": "A bamboo has as much of itself below the ground as above, says a bamboo training manual, and in a mature plantation its rhizomes can weigh as much as 100 tonnes a",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-barak-flower",
-    "was": "A study of barak for building says it has to be propagated vegetatively, because of its sterility and its flowering cycles of 35 to 45",
-    "now": "Barak has to be propagated vegetatively, says a study of it for building, because of its sterility and its flowering cycles of 35 to 45",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-harvest-dig",
-    "was": "Drawn from the carvers’ accounts, in section, not to scale. The root is the dug rhizome traced from its photograph for",
-    "now": "Drawn from the carvers’ accounts, in section, not to scale. The root is drawn after the photograph of a dug rhizome in",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the dug root of",
-    "now": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, a root turned as in",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "goes through all eleven.",
-    "now": "goes through all eleven. It is the root of",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. Steps 1 to 5 draw the dug root traced for",
-    "now": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. The root is turned in step 3 as the dug root of",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": ", turned in step 3 as that figure turns it onto the head; from step 6 the head is the tribal elder’s traced there. A dashed line is what the step before had and this one took away. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
-    "now": ", made up for this page. A dashed line is what the step before had and this one took away. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-carve-root",
-    "was": "Coarse cuts first, fine ones after, the eyes last and slowly.",
-    "now": "Coarse cuts first, fine ones after, the eyes last and slowly. Choose the chisel yourself: each leaves its own mark, and so does the wrong one.",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-carve-root",
-    "was": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel. The quarter turn is this page’s reading of two photographs, as in",
-    "now": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel: what a wrong chisel does here is this page’s guess. The quarter turn is this page’s reading of two photographs, as in",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-stuck",
-    "was": ", the chisel from its sheet; the crack and the break follow the carver’s words.",
-    "now": ", the chisel is the carvers’ own, cut out of the photograph of their kit; the crack and the break follow the carver’s words.",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-mend",
-    "was": "A bamboo craft manual of the NMBA and DC (Handicrafts) says a small or superficial split in a finished bamboo product can be filled with a mixture of bamboo dust and glue, then refinished and",
-    "now": "A small or superficial split in a finished bamboo product can be filled with a mixture of bamboo dust and glue, then refinished and sold, says a bamboo craft manual of the NMBA and DC",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-keep-finish",
-    "was": "An NMBA and DC (Handicrafts) bamboo craft manual says varnished bamboo must dry in a dust-free room, because dust and dirt stick to a freshly varnished surface and ruin the",
-    "now": "Varnished bamboo must dry in a dust-free room, says the NMBA and DC (Handicrafts) bamboo craft manual, because dust and dirt stick to a freshly varnished surface and ruin the",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-land-bamboo",
-    "was": "A Down To Earth report says bamboo occupies over 2,397 km² of the state’s 5,447.84 km² of forest, much of the forest in the interior being",
-    "now": "Bamboo occupies over 2,397 km² of the state’s 5,447.84 km² of forest, says a Down To Earth report, and much of the forest in the interior is",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-land-rubmap",
-    "was": "A study puts the large rubber areas of West Tripura, Sepahijala and South Tripura down to land suitable for rubber, better access and the people’s",
-    "now": "Land suitable for rubber, better access and the people’s enthusiasm: to these a study puts down the large rubber areas of West Tripura, Sepahijala and South",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "history",
-    "was": "The historical background filed with Tripura’s GI application says the state’s ancient rulers were great patrons of the bamboo and cane craft, and that the craft suffered a setback with the downfall of royal",
-    "now": "The state’s ancient rulers were great patrons of the bamboo and cane craft, says the history filed with Tripura’s GI application, and the craft suffered a setback with the downfall of royal",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-hist-record",
-    "was": "A carver at the Centre’s workshop says he started the flower vase he now makes around 2018 or 19, or, after Corona, around the end of 21, and that it still",
-    "now": "The flower vase he now makes, a carver at the Centre’s workshop says, he started around 2018 or 19, or, after Corona, around the end of 21, and it still",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-hist-learn",
-    "was": "A carver at the Centre’s workshop says this craft is not a traditional family profession: he is the first in his lineage, learned by observing, took three months of training from a teacher, and built his own",
-    "now": "This craft is not a traditional family profession, a carver at the Centre’s workshop says: he is the first in his lineage, learned by observing, took three months of training from a teacher, and built his own",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-ppl-start",
-    "was": "A Tripura bamboo root carver at the Centre’s workshop says his interest in the craft began at a very young age, five to seven years",
-    "now": "His interest in the craft began at a very young age, a Tripura bamboo root carver at the Centre’s workshop says: five to seven years",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-ppl-counts",
-    "was": "The Tripura Bamboo Craft GI application says that about 10,000 skilled artisans are now engaged in producing handicrafts in the state, across more than 200",
-    "now": "About 10,000 skilled artisans are now engaged in producing handicrafts in the state, across more than 200 products, says the Tripura Bamboo Craft GI",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-keep-treat",
-    "was": "The Tripura Bamboo Craft GI application’s reply says the craft’s durability is enhanced by traditional steeping in water or smoking, or by modern boric acid and borax or CCB treatments, and that well-made pieces last",
-    "now": "Well-made pieces last years, says the reply of the Tripura Bamboo Craft GI application: steeping in water or smoking, the traditional ways, make the craft more durable, as do the modern treatments with boric acid and borax or",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-keep-treat",
-    "was": "years.",
-    "now": "CCB.",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-mend",
-    "was": "sold.",
-    "now": "(Handicrafts).",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-land-rubmap",
-    "was": "enthusiasm.",
-    "now": "Tripura.",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-ppl-counts",
-    "was": "products.",
-    "now": "application.",
-    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-harvest-dig",
-    "was": ", its cut end and rings where the neck parted.",
-    "now": ", its cut end and rings where the neck parted. The forms of spade, hoe and axe are ours; no source draws them. Where the reader may dig, and what a hasty cut spoils, is this page’s telling.",
-    "reason": "The figure is redrawn, so the sentence says what is drawn now."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-harvest-dig",
-    "was": "The culm cut off at the ground and gone; below, the rhizome and its roots, joined at the neck to a neighbour that still stands.",
-    "now": "A cut through the ground under a bamboo clump: the culm, cut off just above the ground, lies felled beside its stump; below, the ringed rhizome and its hanging roots, joined at the neck to a neighbour that still stands.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-harvest-dig",
-    "was": "The soil dug away round the rhizome, the earth heaped at the pit’s edge.",
-    "now": "The soil dug away round the rhizome, the earth heaped at both edges of the pit, a spade and a hoe standing in the heaps; the neck still joins the rhizome to its neighbour.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-harvest-dig",
-    "was": "The rhizome’s neck cut through, parting it from its neighbour.",
-    "now": "An axe has cut through the rhizome’s neck, parting it from its neighbour; pale chips lie on the floor of the pit.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-harvest-dig",
-    "was": "The root lifted half out of the pit, its roots trailing, the cut neck left on the neighbour.",
-    "now": "The root lifted half out of the pit, its roots trailing and earth falling from them, the pale cut stub of the neck left on the neighbour.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "Selection: the root in the ground below its standing culm, as the dug root was photographed, roots hanging in the soil.",
-    "now": "Selection: the root in the ground beside its standing neighbours, its culm felled, lying as the dug root was photographed, roots hanging in the soil.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "Cleaning and rough shaping: the root turned so its roots stand up as hair; the side swelling and the rhizome’s far end, dashed, are cut away, leaving the block for the head.",
-    "now": "Cleaning and rough shaping: the root turned so its roots stand up as hair; the side swelling, dashed, and the rhizome’s far end are cut away, leaving the block for the head.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "Detail carving: the grooves of brow, nose, mouth, ear and moustache cut; the eyes not yet.",
-    "now": "Detail carving: the grooves of brow, nose, mouth, ear and moustache cut, with wrinkles; the eyes not yet.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "Surface refinement: the eyes cut, the chisel marks and side-root stubs gone.",
-    "now": "Surface refinement: the eyes cut, the chisel marks gone.",
-    "reason": "The step is painted now, so its description says what is drawn."
-  },
-  {
-    "page": "bamboo-root-carving",
-    "figure": "fig-mk-steps",
-    "was": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck.",
-    "now": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck, its roots standing up as hair.",
-    "reason": "The step is painted now, so its description says what is drawn."
   },
   {
     "page": "bidriware",
@@ -3514,14 +2749,7 @@
     "page": "bidriware",
     "figure": "fig-ruler",
     "was": "60 g of copper to each kilo of zinc, for the perfect",
-    "now": "60 g of copper to every kilogram of zinc, for the perfect black hue, as a bidri artisan told The News",
-    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
-  },
-  {
-    "page": "bidriware",
-    "figure": "fig-ruler",
-    "was": "black.",
-    "now": "Minute.",
+    "now": "As a bidri artisan told The News Minute, 60 g of copper to every kilogram of zinc, for the perfect hue of",
     "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
   },
   {
@@ -4270,14 +3498,7 @@
     "page": "bidriware",
     "figure": "fig-road",
     "was": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and trained local",
-    "now": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and trained local artisans in the metal",
-    "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
-  },
-  {
-    "page": "bidriware",
-    "figure": "fig-road",
-    "was": "artisans.",
-    "now": "craft.",
+    "now": "Elders say people from Iran came to Bidar 500 to 600 years ago to build tombs, and in the metal craft they trained local",
     "reason": "the words, names, numbers and limits of the older sentence are back, with the same source"
   },
   {
@@ -8090,20 +7311,6 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "answer",
-    "was": "We read him by eye.",
-    "now": "First carve him, stage by stage. Then we read him by eye.",
-    "reason": "The carving of the poet now stands before the reading"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-one-slice",
-    "was": "No body is drawn: this is a plain torso with two arms, and its shape is ours.",
-    "now": "The slab is a plain torso with two arms, and its shape is ours.",
-    "reason": "The body now stands beside every slab, with a line where it is cut"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-upright-blow",
     "reason": "The grey triangle is now a real point chisel on a drawn stone, and a photograph of the two hands stands beside it"
   },
@@ -8111,13 +7318,6 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-forge",
     "reason": "The five steps, before only words, are now five pictures of one chisel on its way round"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-what-if",
-    "was": "Change one thing, and see how we drew the same slab.",
-    "now": "Change one thing, and see how we drew the poet and the same slab.",
-    "reason": "The poet now stands beside each slab"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -8131,22 +7331,8 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-shanakal",
-    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
-    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
-    "reason": "The skin of the stone now stands over each section"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-wet-cut",
     "reason": "The brown block and the plain wheel are now drawn stone and the diamond blade of the photograph on this page"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-deeper-pit",
-    "was": "Shapes and benches are ours.",
-    "now": "Shapes, benches, people and cranes are ours.",
-    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -8170,10 +7356,73 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-deeper-pit",
+    "was": "Shapes and benches are ours.",
+    "now": "Shapes, benches, people and cranes are ours.",
+    "reason": "People and machines now stand on the benches, as the sentence over the figure says"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "answer",
+    "was": "We read him by eye.",
+    "now": "First carve him, stage by stage. Then we read him by eye.",
+    "reason": "The carving of the poet now stands before the reading"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-one-slice",
+    "was": "No body is drawn: this is a plain torso with two arms, and its shape is ours.",
+    "now": "The slab is a plain torso with two arms, and its shape is ours.",
+    "reason": "The body now stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-what-if",
+    "was": "Change one thing, and see how we drew the same slab.",
+    "now": "Change one thing, and see how we drew the poet and the same slab.",
+    "reason": "The poet now stands beside each slab"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-shanakal",
+    "was": "What is done to the skin after the pointed chisel, in four steps. The sections are ours.",
+    "now": "What is done to the skin after the pointed chisel, in four steps: from the front, and cut across. The faces and the sections are ours.",
+    "reason": "The skin of the stone now stands over each section"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
     "figure": "opening",
     "was": "Lift our dark tint from the picture",
     "now": "Lift our dark tint from the picture and he turns pale where he was tooled",
     "reason": "The old label did not say what one would see"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-six-stages",
+    "was": "Here one standing rock holds them all, and a step for the turning.",
+    "now": "Here one seated figure holds them all, still raw rock behind the head and finished at the foot, and there is a step for the turning. Press a stage to see all of him at that stage.",
+    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-six-stages",
+    "was": "The rock and its numerals are drawn. The rings round the 1 stand for the drawing made again:",
+    "now": "The rock and its numerals are drawn by us. The rings round the 1 stand for the drawing made again.",
+    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-differ-board",
+    "was": "Nine, says the",
+    "now": "Nine, cut in the rocks, says the administration of Chengalpattu",
+    "reason": "The answer says more: what is counted, and who says it in full"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "figure": "fig-differ-board",
+    "was": "Thirteen, says the GI",
+    "now": "Thirteen mandapas, the Varaha and Mahishasuramardini mandapas the notable ones, says the GI",
+    "reason": "The answer says more: what is counted, and who says it in full"
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -8221,7 +7470,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "work",
     "was": "Next to tourism, says one of the town’s sthapathis, stone is its main work, and many of its idols stand in temples or in",
-    "now": "Next to tourism, one of the town’s sthapathis told the Deccan Chronicle, stone is its main work, and many of its idols stand in temples or in connoisseurs’",
+    "now": "Next to tourism, a town sthapathi told the Deccan Chronicle, stone is its main work, and many of its idols stand in temples or in connoisseurs’",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -8655,7 +7904,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "hill",
     "was": "Mahabalipuram is known for its rathas, temples in the shape of chariots, for its cave sanctuaries, and for giant reliefs in the open",
-    "now": "Mahabalipuram is known especially for its rathas, temples in the shape of chariots, for its mandapas, or cave sanctuaries, and for giant reliefs in the open air, such as the Descent of the",
+    "now": "Mahabalipuram is known especially for its rathas, temples in the shape of chariots, its cave sanctuaries, mandapas, and giant reliefs in the open air, like the Descent of the",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -9059,20 +8308,6 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-six-stages",
-    "was": "Here one standing rock holds them all, and a step for the turning.",
-    "now": "Here one seated figure holds them all, still raw rock behind the head and finished at the foot, and there is a step for the turning. Press a stage to see all of him at that stage.",
-    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-six-stages",
-    "was": "The rock and its numerals are drawn. The rings round the 1 stand for the drawing made again:",
-    "now": "The rock and its numerals are drawn by us. The rings round the 1 stand for the drawing made again.",
-    "reason": "The poet now holds the six stages; the earlier rock stands under him with its own words"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-draw-again",
     "was": "One carver starts each drawing out at the face, and goes on down the figure only once the face has been checked and is",
     "now": "One carver is reported as saying the work starts at the face, and goes on down the figure only once the face has been checked and is",
@@ -9341,7 +8576,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-honeycomb",
     "was": "The salt wind strikes from the north as well, and from the east and",
-    "now": "The salt wind from the sea strikes the walls from the north as well, and from the east and south, and it is a major threat to the keeping of the",
+    "now": "The salt wind from the sea, a major threat to the keeping of the temple, strikes the walls from the north as well, and from the east and",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -9398,13 +8633,6 @@
     "figure": "fig-honeycomb",
     "was": "spray.",
     "now": "sea-water.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-honeycomb",
-    "was": "south.",
-    "now": "temple.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -9782,7 +9010,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-guarding-the-shore",
     "was": "Benjamin Heyne in 1814 denied that the great town of the stories had ever existed, or been",
-    "now": "Benjamin Heyne in 1814 denied that the great town of the stories, Mahavellyporam, had ever existed as it was described, or been swallowed up by the",
+    "now": "Benjamin Heyne in 1814 denied that the great town of the stories, Mahavellyporam, had ever existed as it was described, or that it was a town the sea had",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -9801,16 +9029,9 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-guarding-the-shore",
-    "was": "swallowed.",
-    "now": "sea.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "figure": "history",
     "was": "The researcher Sanni Sivonen argues that the industry you see grew out of a college founded in 1957, and out of",
-    "now": "The researcher Sanni Sivonen argues that the stone carving industry you see grew out of a sculpture college founded in 1957, and out of the growth of",
+    "now": "Sanni Sivonen argues that the stone carving industry you see grew out of a sculpture college founded in 1957, and out of the growth of",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -9866,7 +9087,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-five-names",
     "was": "The city of Mamalla: that was a title of the Pallava ruler Narasimhavarman",
-    "now": "The city of Mamalla: that was a title of the Pallava ruler Narasimhavarman I, who ruled from 630 to 668",
+    "now": "The city of Mamalla: that was a title of the Pallava ruler of 630 to 668 CE, Narasimhavarman",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -9881,13 +9102,6 @@
     "figure": "fig-five-names",
     "was": "Early Europeans meant the Shore Temple and others a little inland, whose spires they could see from the",
     "now": "The name came from early Europeans. They first meant the Shore Temple and others a little inland, whose spires they could see from the",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-five-names",
-    "was": "I.",
-    "now": "CE.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -10041,7 +9255,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-three-eyes",
     "was": "After two national leaders met here in 2019, a free look at boulder and relief became a Rs 40",
-    "now": "After two national leaders, Modi and Xi, met here in 2019, the authorities decided to charge Rs 40 for a look at boulder and relief, Krishna’s Butter Ball and Arjuna’s Penance, which had been",
+    "now": "After two national leaders, Modi and Xi, met here in 2019, the authorities decided that the look at boulder and relief, Krishna’s Butter Ball and Arjuna’s Penance, free until then, would be a Rs 40",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -10056,13 +9270,6 @@
     "figure": "fig-three-eyes",
     "was": "sculptures.",
     "now": "figures.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-three-eyes",
-    "was": "one.",
-    "now": "free.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -10489,7 +9696,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-where-gods-went",
     "was": "The GI application lists the United States, Sri Lanka, Burma and the",
-    "now": "The GI application lists the United States of America, Sri Lanka, Burma and the Maldives among the foreign nations the sculptures are exported",
+    "now": "Among the foreign nations the sculptures are exported to, the GI application lists the United States of America, Sri Lanka, Burma and the",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -10497,13 +9704,6 @@
     "figure": "fig-where-gods-went",
     "was": "A tourist ordered a statue so heavy that five sculptors loaded it on a truck for the port at",
     "now": "A tourist from Europe ordered a granite statue from five sculptors, and it was so heavy that all five loaded it on a truck for the port at Chennai, to be shipped to",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-where-gods-went",
-    "was": "Maldives.",
-    "now": "to.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -10704,20 +9904,6 @@
   },
   {
     "page": "mahabalipuram-stone-sculpture",
-    "figure": "kin",
-    "was": "Two Victorian writers even turned one stone against another: they thought the builders here failed because they did not know granite, while those at Elura had long practice with their own rock and",
-    "now": "Two Victorian writers, Fergusson and Burgess, even turned one stone against another: they thought the builders here, at Mahavallipur in their spelling, failed because they did not know granite, while those at Elura had long practice with their own rock and, as a matter of mechanics, succeeded",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "kin",
-    "was": "succeeded.",
-    "now": "perfectly.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
     "figure": "fig-added-or-removed",
     "was": "Mostly copper and brass, with a little lead, gold and silver, says Rajendra, who teaches bronze at the college in",
     "now": "Typically copper and brass above all, with a little lead, gold and silver, says Rajendra, who teaches bronze at the college in Mamallapuram, where over half of the town’s sculptors were",
@@ -10749,20 +9935,6 @@
     "figure": "fig-differ-board",
     "was": "An earthquake, or something like",
     "now": "Some natural calamity, says Phillips: an earthquake, or something like",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-differ-board",
-    "was": "Nine, says the",
-    "now": "Nine, cut in the rocks, says the administration of Chengalpattu",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "mahabalipuram-stone-sculpture",
-    "figure": "fig-differ-board",
-    "was": "Thirteen, says the GI",
-    "now": "Thirteen mandapas, the Varaha and Mahishasuramardini mandapas the notable ones, says the GI",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -11774,11 +10946,6 @@
   },
   {
     "page": "sanganeri-hand-block-printing",
-    "redrawn": "fig-story",
-    "reason": "The sprig is traced anew, finely, from the same V&A cloth 4497(IS); everything else in the drawing, its words and its controls stay."
-  },
-  {
-    "page": "sanganeri-hand-block-printing",
     "redrawn": "fig-five-yellow",
     "reason": "The five ovals are drawn as five people seen from above; the numbers, the cloth, the path and the controls stay."
   },
@@ -12351,5 +11518,455 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
     "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 12 sources",
+    "now": "Rajasthan · 115 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 18 sources",
+    "now": "Rajasthan · 138 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "combining hand block printing with resist",
+    "now": "a unique combination of hand block printing and resist",
+    "reason": "The source’s own word, unique, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "fig1",
+    "was": "There the dye is leucoindigo, soluble and pale yellow, and it soaks into the",
+    "now": "and it soaks into the",
+    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "rp-blue",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
+    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "model",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "and soluble, with an affinity for the",
+    "reason": "The pale yellow of the vat now has its own source mark, [70], on the word."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "blue",
+    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
+    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
+    "reason": "The count of source [8], only three, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "redrawn": "c-tl",
+    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "A 28",
+    "now": "A 30",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "sources",
+    "was": "They are counted apart from the 44 sources of this answer.",
+    "now": "They are counted apart from the 46 sources of this answer.",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "moved": "69The development of Terminalia chebula Retz.",
+    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mkt-roads",
+    "reason": "The twenty roads run out from the carver on the floor over painted land, each with its words at its end; every word, dot and ring of the old line stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-harvest-dig",
+    "reason": "The four line drawings of the dig are painted scenes of soil, clump, root and tools; every step, sentence and number stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-barak-clump",
+    "reason": "The clump in section is painted: soil, rings, buds and roots in their own colours, on the same outline and the same markers."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-stuck",
+    "reason": "Arm and body are painted as wood on the same traced outline, and the chisel is the carvers’ own, cut out of the photograph of their kit."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-mend",
+    "reason": "The bitten root, the dust, the glue and the filled pit are painted as material instead of outlines."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-treat",
+    "reason": "Water, fire and borer are painted as material on the same places; all labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-keep-finish",
+    "reason": "The four strips of surface are painted: torn, sanded, sealed, varnished, on the same outline."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-map",
+    "was": "A map about 146 km across",
+    "now": "A map about 163 km across",
+    "reason": "the map’s own scale bar makes it 163 km"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-answer",
+    "reason": "The traced head and the dug root are painted as wood and roots on the same outlines; numbers, labels and the turn stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-age-signs",
+    "reason": "The young and the ready root are painted on the same outline: pale and streaked, brown and smooth; the four numbered signs stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-form-place",
+    "reason": "The root under the pencil marks is painted on the same outline; marks, tests and moves stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-steps",
+    "reason": "The eleven steps show the painted root of the first figure instead of outlines, one root through all of them; every step, tool and sentence stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mkt-wish",
+    "reason": "The traced head is painted on the same outline."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-what-if",
+    "reason": "The traced head is painted on the same outline in all its drawings; every mark of a choice stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-work-pieces",
+    "reason": "The ten tracings are painted as wood and roots on the same outlines, at up to twice their size; names, groups and buttons stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-work-sizes",
+    "reason": "The two traced pieces on the ruler are painted on the same outlines; ruler, ranges and labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-form-waste",
+    "reason": "The dug root at the top is painted on the same outline; the five things it becomes stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-land-map",
+    "reason": "The map now opens out to the map of India; the frame and all it shows stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-ppl-counts",
+    "reason": "The strips have more room at the top, so that the numbers over the dots are not cut on a phone."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-pieces",
+    "was": "Each piece is traced from the Centre’s photograph of it, every tracing at about one height, not to one scale. Roots kept on a piece are drawn as short strokes, carved surfaces plain. The groups are this page’s reading of the photographs.",
+    "now": "Each piece is traced from the Centre’s photograph of it, every tracing at about one height, not to one scale. Roots kept on a piece are drawn as short strokes, carved surfaces plain; the wood and its colour are painted, not taken from the photographs. The groups are this page’s reading of the photographs.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-halo",
+    "was": "The Centre’s toolkit documentation says the carving balances functional technique and aesthetic judgment, the artisan’s experience playing a crucial role in determining the final",
+    "now": "The carving balances functional technique and aesthetic judgment, says the Centre’s toolkit documentation, and the artisan’s experience plays a crucial role in the final",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-masks",
+    "was": "A carver at the Centre’s workshop says he began making the bamboo masks in Tripura and has made them since 2015, and that no one else makes",
+    "now": "He began making the bamboo masks in Tripura, a carver at the Centre’s workshop says, and has made them since 2015; no one else makes",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-sizes",
+    "was": "A carver at the Centre’s workshop says his root pieces run to 14 to 16 inches, and that the smaller a piece can be made, the higher its value, because small work is difficult and",
+    "now": "The smaller a piece can be made, the higher its value, a carver at the Centre’s workshop says, because small work is difficult and intricate; his root pieces run to 14 to 16",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-sizes",
+    "was": "intricate.",
+    "now": "inches.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-barak-clump",
+    "was": "A bamboo training manual says a bamboo has as much of itself below the ground as above, and that in a mature plantation its rhizomes can weigh as much as 100 tonnes a",
+    "now": "A bamboo has as much of itself below the ground as above, says a bamboo training manual, and in a mature plantation its rhizomes can weigh as much as 100 tonnes a",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-barak-flower",
+    "was": "A study of barak for building says it has to be propagated vegetatively, because of its sterility and its flowering cycles of 35 to 45",
+    "now": "Barak has to be propagated vegetatively, says a study of it for building, because of its sterility and its flowering cycles of 35 to 45",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "Drawn from the carvers’ accounts, in section, not to scale. The root is the dug rhizome traced from its photograph for",
+    "now": "Drawn from the carvers’ accounts, in section, not to scale. The root is drawn after the photograph of a dug rhizome in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the dug root of",
+    "now": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, a root turned as in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "goes through all eleven.",
+    "now": "goes through all eleven. It is the root of",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. Steps 1 to 5 draw the dug root traced for",
+    "now": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. The root is turned in step 3 as the dug root of",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": ", turned in step 3 as that figure turns it onto the head; from step 6 the head is the tribal elder’s traced there. A dashed line is what the step before had and this one took away. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
+    "now": ", made up for this page. A dashed line is what the step before had and this one took away. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-carve-root",
+    "was": "Coarse cuts first, fine ones after, the eyes last and slowly.",
+    "now": "Coarse cuts first, fine ones after, the eyes last and slowly. Choose the chisel yourself: each leaves its own mark, and so does the wrong one.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-carve-root",
+    "was": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel. The quarter turn is this page’s reading of two photographs, as in",
+    "now": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel: what a wrong chisel does here is this page’s guess. The quarter turn is this page’s reading of two photographs, as in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-stuck",
+    "was": ", the chisel from its sheet; the crack and the break follow the carver’s words.",
+    "now": ", the chisel is the carvers’ own, cut out of the photograph of their kit; the crack and the break follow the carver’s words.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-mend",
+    "was": "A bamboo craft manual of the NMBA and DC (Handicrafts) says a small or superficial split in a finished bamboo product can be filled with a mixture of bamboo dust and glue, then refinished and",
+    "now": "A small or superficial split in a finished bamboo product can be filled with a mixture of bamboo dust and glue, then refinished and sold, says a bamboo craft manual of the NMBA and DC",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-finish",
+    "was": "An NMBA and DC (Handicrafts) bamboo craft manual says varnished bamboo must dry in a dust-free room, because dust and dirt stick to a freshly varnished surface and ruin the",
+    "now": "Varnished bamboo must dry in a dust-free room, says the NMBA and DC (Handicrafts) bamboo craft manual, because dust and dirt stick to a freshly varnished surface and ruin the",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-bamboo",
+    "was": "A Down To Earth report says bamboo occupies over 2,397 km² of the state’s 5,447.84 km² of forest, much of the forest in the interior being",
+    "now": "Bamboo occupies over 2,397 km² of the state’s 5,447.84 km² of forest, says a Down To Earth report, and much of the forest in the interior is",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-rubmap",
+    "was": "A study puts the large rubber areas of West Tripura, Sepahijala and South Tripura down to land suitable for rubber, better access and the people’s",
+    "now": "Land suitable for rubber, better access and the people’s enthusiasm: to these a study puts down the large rubber areas of West Tripura, Sepahijala and South",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "history",
+    "was": "The historical background filed with Tripura’s GI application says the state’s ancient rulers were great patrons of the bamboo and cane craft, and that the craft suffered a setback with the downfall of royal",
+    "now": "The state’s ancient rulers were great patrons of the bamboo and cane craft, says the history filed with Tripura’s GI application, and the craft suffered a setback with the downfall of royal",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-hist-record",
+    "was": "A carver at the Centre’s workshop says he started the flower vase he now makes around 2018 or 19, or, after Corona, around the end of 21, and that it still",
+    "now": "The flower vase he now makes, a carver at the Centre’s workshop says, he started around 2018 or 19, or, after Corona, around the end of 21, and it still",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-hist-learn",
+    "was": "A carver at the Centre’s workshop says this craft is not a traditional family profession: he is the first in his lineage, learned by observing, took three months of training from a teacher, and built his own",
+    "now": "This craft is not a traditional family profession, a carver at the Centre’s workshop says: he is the first in his lineage, learned by observing, took three months of training from a teacher, and built his own",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-start",
+    "was": "A Tripura bamboo root carver at the Centre’s workshop says his interest in the craft began at a very young age, five to seven years",
+    "now": "His interest in the craft began at a very young age, a Tripura bamboo root carver at the Centre’s workshop says: five to seven years",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-counts",
+    "was": "The Tripura Bamboo Craft GI application says that about 10,000 skilled artisans are now engaged in producing handicrafts in the state, across more than 200",
+    "now": "About 10,000 skilled artisans are now engaged in producing handicrafts in the state, across more than 200 products, says the Tripura Bamboo Craft GI",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-treat",
+    "was": "The Tripura Bamboo Craft GI application’s reply says the craft’s durability is enhanced by traditional steeping in water or smoking, or by modern boric acid and borax or CCB treatments, and that well-made pieces last",
+    "now": "Well-made pieces last years, says the reply of the Tripura Bamboo Craft GI application: steeping in water or smoking, the traditional ways, make the craft more durable, as do the modern treatments with boric acid and borax or",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-treat",
+    "was": "years.",
+    "now": "CCB.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-mend",
+    "was": "sold.",
+    "now": "(Handicrafts).",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-rubmap",
+    "was": "enthusiasm.",
+    "now": "Tripura.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-counts",
+    "was": "products.",
+    "now": "application.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": ", its cut end and rings where the neck parted.",
+    "now": ", its cut end and rings where the neck parted. The forms of spade, hoe and axe are ours; no source draws them. Where the reader may dig, and what a hasty cut spoils, is this page’s telling.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The culm cut off at the ground and gone; below, the rhizome and its roots, joined at the neck to a neighbour that still stands.",
+    "now": "A cut through the ground under a bamboo clump: the culm, cut off just above the ground, lies felled beside its stump; below, the ringed rhizome and its hanging roots, joined at the neck to a neighbour that still stands.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The soil dug away round the rhizome, the earth heaped at the pit’s edge.",
+    "now": "The soil dug away round the rhizome, the earth heaped at both edges of the pit, a spade and a hoe standing in the heaps; the neck still joins the rhizome to its neighbour.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The rhizome’s neck cut through, parting it from its neighbour.",
+    "now": "An axe has cut through the rhizome’s neck, parting it from its neighbour; pale chips lie on the floor of the pit.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "The root lifted half out of the pit, its roots trailing, the cut neck left on the neighbour.",
+    "now": "The root lifted half out of the pit, its roots trailing and earth falling from them, the pale cut stub of the neck left on the neighbour.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Selection: the root in the ground below its standing culm, as the dug root was photographed, roots hanging in the soil.",
+    "now": "Selection: the root in the ground beside its standing neighbours, its culm felled, lying as the dug root was photographed, roots hanging in the soil.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Cleaning and rough shaping: the root turned so its roots stand up as hair; the side swelling and the rhizome’s far end, dashed, are cut away, leaving the block for the head.",
+    "now": "Cleaning and rough shaping: the root turned so its roots stand up as hair; the side swelling, dashed, and the rhizome’s far end are cut away, leaving the block for the head.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Detail carving: the grooves of brow, nose, mouth, ear and moustache cut; the eyes not yet.",
+    "now": "Detail carving: the grooves of brow, nose, mouth, ear and moustache cut, with wrinkles; the eyes not yet.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Extraction: the same root lifted out whole, raw and wet, soil still on it.",
+    "now": "Extraction: the same root lying whole in the opened pit, its neck cut through and an axe at the cut, ready to be lifted out, raw and wet, soil still on it.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Surface refinement: the eyes cut, the chisel marks and side-root stubs gone.",
+    "now": "Surface refinement: the eyes cut; chisel marks still stand on the face and neck, and go in the sanding of step 9.",
+    "reason": "The step is painted now, so its description says what is drawn."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck.",
+    "now": "Final finishing: the sealed head, yellowed by the sun, with a sheen on brow, nose, cheek and neck, its roots standing up as hair.",
+    "reason": "The step is painted now, so its description says what is drawn."
   }
 ]
