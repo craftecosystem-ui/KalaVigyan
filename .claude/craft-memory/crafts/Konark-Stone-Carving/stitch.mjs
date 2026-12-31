@@ -203,7 +203,7 @@ function decoded(text) {
 }
 
 function workKey(source) {
-  return `${plain(source.title).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()}|${source.year ?? ""}`;
+  return `${plain(source.title).toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim()}|${source.year ?? ""}`;
 }
 
 function worked(held) {
