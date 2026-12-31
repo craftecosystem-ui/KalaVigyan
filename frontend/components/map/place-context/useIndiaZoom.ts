@@ -40,21 +40,22 @@ function kitMap(): Promise<KitMap> {
   return asked;
 }
 
+export function zoomWhenNear(map: Element, zoom: IndiaZoom): () => void {
+  if (typeof IntersectionObserver === "undefined") return () => {};
+  const near = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      near.disconnect();
+      kitMap()
+        .then((kit) => (map.isConnected ? kit.attach(map, zoom) : null))
+        .catch((cause: unknown) => console.error("The map of India did not load", cause));
+    },
+    { rootMargin: NEAR }
+  );
+  near.observe(map);
+  return () => near.disconnect();
+}
+
 export function useIndiaZoom(target: RefObject<SVGSVGElement | null>, zoom: IndiaZoom | null): void {
-  useEffect(() => {
-    const map = target.current;
-    if (!map || !zoom || typeof IntersectionObserver === "undefined") return;
-    const near = new IntersectionObserver(
-      (entries) => {
-        if (!entries.some((entry) => entry.isIntersecting)) return;
-        near.disconnect();
-        kitMap()
-          .then((kit) => (map.isConnected ? kit.attach(map, zoom) : null))
-          .catch((cause: unknown) => console.error("The map of India did not load", cause));
-      },
-      { rootMargin: NEAR }
-    );
-    near.observe(map);
-    return () => near.disconnect();
-  }, [target, zoom]);
+  useEffect(() => (target.current && zoom ? zoomWhenNear(target.current, zoom) : undefined), [target, zoom]);
 }

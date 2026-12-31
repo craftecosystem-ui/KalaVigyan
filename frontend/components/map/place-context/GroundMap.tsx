@@ -10,10 +10,11 @@ import { RotatedLabel } from "@/components/map/physical/RotatedLabel";
 import { PlaceHatch } from "@/components/map/PlaceHatch";
 import { AbroadPins, NamedRivers } from "@/components/map/place-context/GroundBeyond";
 import type { DrawnRiver } from "@/components/map/place-context/useGroundRivers";
-import { useIndiaZoom, type IndiaPlace, type IndiaZoom } from "@/components/map/place-context/useIndiaZoom";
+import { useIndiaZoom, type IndiaPlace } from "@/components/map/place-context/useIndiaZoom";
 import { NEIGHBOUR_RINGS } from "@/components/map/place-context/neighbourLand";
 import { RANN_RINGS } from "@/components/map/rannGeometry";
 import { frameView, kmUnits, linePath, placed, ringsIn, ringsPath, type FrameView } from "@/lib/groundFrame";
+import { indiaZoom } from "@/lib/indiaZoom";
 import { riverWidth } from "@/lib/mapPhysical";
 import type { GroundDeposit, GroundFrame, GroundPin, Point } from "@/lib/placeGround";
 import { elevationStep, km } from "@/lib/placeGroundView";
@@ -21,8 +22,6 @@ import { elevationStep, km } from "@/lib/placeGroundView";
 export type MapPin = { key: string; label: string; longitude: number; latitude: number; district?: { rings: readonly Point[][] } };
 export type GroundMarks = { abroad: readonly GroundPin[]; rivers: readonly DrawnRiver[] };
 export type GroundMapProps = { frame: GroundFrame; pins: readonly MapPin[]; deposits: readonly GroundDeposit[]; radiusKm: number; title: string; description: string; marks?: GroundMarks; places?: readonly IndiaPlace[] };
-
-export const HOME_NAME = "The ground around";
 
 const NO_MARKS: GroundMarks = { abroad: [], rivers: [] };
 const NO_PLACES: readonly IndiaPlace[] = [];
@@ -199,11 +198,6 @@ function SaltPattern({ id }: { id: string }) {
 
 export function groundScale(view: FrameView): number {
   return fitScale(view.width, 0);
-}
-
-export function indiaZoom(frame: GroundFrame, view: FrameView, places: readonly IndiaPlace[]): IndiaZoom | null {
-  if (!places.length) return null;
-  return { geo: [frame.west, frame.north, 0, 0, frame.east, frame.south, view.width, view.height], place: places, homeName: HOME_NAME, loose: true };
 }
 
 export function GroundMap({ frame, pins, deposits, radiusKm, title, description, marks = NO_MARKS, places = NO_PLACES }: GroundMapProps) {

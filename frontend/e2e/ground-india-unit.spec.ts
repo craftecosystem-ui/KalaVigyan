@@ -5,11 +5,15 @@ import { expect, test, type Page } from "@playwright/test";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
-import { GroundMap, indiaZoom } from "@/components/map/place-context/GroundMap";
+import { GroundMap } from "@/components/map/place-context/GroundMap";
 import type { IndiaPlace } from "@/components/map/place-context/useIndiaZoom";
-import { frameView } from "@/lib/groundFrame";
+import { frameView, placed } from "@/lib/groundFrame";
+import { indiaZoom } from "@/lib/indiaZoom";
 import { craftGroundShape } from "@/lib/placeGround";
 import { parseShape } from "@/lib/shape";
+import { storedGround, storedViewBox } from "@/lib/storedGrounds";
+
+import { goldenDocument } from "./monographNative";
 
 const FRONTEND = process.cwd();
 const APP = join(FRONTEND, "app");
@@ -92,4 +96,18 @@ test("the site's sheets hide only the stages of a drawing that waits for its pag
   await opened(page, WIDTHS[0], SCHEMES[0]);
   await expect(page.locator("#drawing")).toBeVisible();
   await expect(page.locator("#stage")).toBeHidden();
+});
+
+test("the stored ground of Kutch Ajrakh is placed where its drawing has the middles of its districts", () => {
+  const ground = storedGround("Kutch-Ajrakh");
+  if (!ground) throw new Error("Kutch Ajrakh holds no stored ground");
+  const [, drawing] = (goldenDocument().shell ?? "").split(/(<svg[^>]*data-testid="ground-map"[\s\S]*?<\/svg>)/);
+  expect(drawing).toContain(`viewBox="${storedViewBox(ground)}"`);
+  const middles = [...drawing.matchAll(/<path d="M[\d.]+ ([\d.]+)H[\d.]+M([\d.]+) [^>]*data-testid="ground-middle"/g)].map((found) => ({ x: Number(found[2]), y: Number(found[1]) }));
+  expect(middles).toHaveLength(ground.places.length);
+  ground.places.forEach(({ at }, index) => {
+    const { x, y } = placed(frameView(ground.frame), at);
+    expect(x).toBeCloseTo(middles[index].x, 3);
+    expect(y).toBeCloseTo(middles[index].y, 3);
+  });
 });
