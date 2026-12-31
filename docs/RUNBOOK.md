@@ -509,6 +509,8 @@ flowchart TD
 
 Automatic: a push to `main` that touches `backend/**`, `shared/**`, `infra/deploy/**`, `.claude/skills/**`, `frontend/public/skills/**`, `frontend/public/monographs/kit/**`, `backend-checks.yml` or `deploy-backend.yml` → **Backend checks** → **Deploy backend**. The web app follows the API (Frontend, below).
 
+Before every push to `main` that touches `frontend/public/monographs/**`, `frontend/app/monographs/**` or `frontend/components/monograph/**`, all of these are read on the very commit that goes up: Hygiene, Frontend checks, **Nothing lost** (every page), the page gates of the twelve handmade crafts, their prints, and **Monograph parity** (`gh workflow run monograph-parity.yml --ref <branch> -f check=all`). Parity compares production unless `base_url` names a preview, so a change of the page itself is read again after the deploy. A drawing added to Kutch Ajrakh is named with its reason in `frontend/e2e/parity/monograph-parity.spec.ts`; until it is, the check stops there and compares no word and no picture. Read the verdicts in the logs, not only the colour of the run.
+
 On that push Backend checks first runs `.github/scripts/checked_tree.sh checked <sha>`: every pull request run records, as its `checked-tree` artifact, a hash of the files its path filter covers as the merge holds them, and when a passing run of the pull request that brought the commit to `main` recorded the same hash, the lint, unit and database jobs are skipped and the run passes, since they would check the same files again. A direct push, a `main` that moved after the pull request was checked, or any lookup that fails runs them all.
 
 Deploy backend (`.github/workflows/deploy-backend.yml`):
