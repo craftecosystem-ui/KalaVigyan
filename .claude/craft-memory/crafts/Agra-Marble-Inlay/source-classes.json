@@ -34,9 +34,8 @@
   "kind": "encyclopedia article",
   "grade": "C",
   "group": "Museums and references",
-  "reason": "Unsigned entry in Global InCH, an online encyclopedia of intangible heritage; shown only where no stronger source states the fact",
-  "apart": false,
-  "hide": true
+  "reason": "Unsigned entry in Global InCH, an online encyclopedia of intangible heritage; the page names it as a witness",
+  "apart": false
  },
  "https://shizuoka.repo.nii.ac.jp/record/11259/files/200909001.pdf": {
   "kind": "journal article",

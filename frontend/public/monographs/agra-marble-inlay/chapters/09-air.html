@@ -125,17 +125,23 @@
 #fig-air-deposit .dp-w { margin: 8px 0 0; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-air-deposit .dp-note { max-width: 62ch; margin: 20px 0 0; font: italic 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
 #fig-air-deposit .dp-then { margin: 36px 0 18px; padding-top: 24px; border-top: 1px solid var(--rule-strong); font: 480 var(--text-h3)/1.25 var(--font-headline); color: var(--ink-1); }
-@media screen and (max-width: 899px) {
-#fig-air-deposit .dp-one-piece { position: relative; }
-#fig-air-deposit .dp-slab { position: absolute; inset: 0 auto auto 0; width: 100%; max-width: 440px; }
-#fig-air-deposit .dp-stack { position: relative; }
-#fig-air-deposit .dp-stack .dp-slab { height: 100%; }
-#fig-air-deposit .dp-stack .dp-slab img { width: 100%; height: 100%; object-fit: cover; object-position: left center; }
-#fig-air-deposit .dp-places { position: relative; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; margin: 0; }
-#fig-air-deposit .dp-places li { align-self: center; min-width: 0; margin: 10px 8px 10px 44%; padding: 10px 12px 12px; border-radius: var(--radius-plate); background: var(--raised); }
-}
+#fig-air-deposit .dp-marks { display: none; }
 @media screen and (min-width: 600px) and (max-width: 899px) {
-#fig-air-deposit .dp-places li { margin-left: 300px; }
+#fig-air-deposit .dp-stack { position: relative; }
+#fig-air-deposit .dp-stone { position: absolute; inset: 0 auto 0 0; width: 440px; }
+#fig-air-deposit .dp-slab { height: 100%; }
+#fig-air-deposit .dp-slab img { width: 100%; height: 100%; object-fit: cover; object-position: left center; }
+#fig-air-deposit .dp-places { position: relative; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; margin: 0; }
+#fig-air-deposit .dp-places li { align-self: center; margin: 10px 8px 10px 300px; padding: 10px 12px 12px; border-radius: var(--radius-plate); background: var(--raised); }
+}
+@media screen and (max-width: 599px) {
+#fig-air-deposit .dp-stone { position: relative; max-width: 440px; }
+#fig-air-deposit .dp-marks { position: absolute; inset: 0; display: grid; grid-template-rows: repeat(5, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+#fig-air-deposit .dp-marks li { display: flex; align-items: center; margin: 0 8px 0 42%; }
+#fig-air-deposit .dp-marks span { padding: 5px 10px 6px; border-radius: var(--radius-plate); background: var(--raised); font: 480 var(--text-h3)/1.2 var(--font-headline); color: var(--ink-1); }
+#fig-air-deposit .dp-marks b { font-weight: 480; color: var(--dye-agra-carnelian); }
+#fig-air-deposit .dp-places { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 20px; }
+#fig-air-deposit .dp-places li { padding: 0; }
 }
 #fig-air-crust .cr-marble, #fig-air-pack .pk-marble { fill: url(#agra-bed) var(--dye-agra-makrana); }
 #fig-air-crust .cr-gyp, #fig-air-pack .pk-crust { fill: url(#agra-gypsum) var(--ma-gyp); }
@@ -271,11 +277,11 @@
 <div class="spread"><figure class="kv-fig wide" id="fig-air-deposit" data-script="/monographs/agra-marble-inlay/figures/fig-air-deposit.js" data-facts="4cee4d7c c73a7fe3 59325467 f05a6eb5 34f6f74e 529a7ebd d35eb39c 307ef845 d3cb6951 516e30da 2471791d ec2f4066" aria-labelledby="fig-air-deposit-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-air-deposit-t">From white to black crust: what the air can do to one piece of marble, and a year of burning on the Taj’s own: rubbish burnt in the open covers 0.73 of a surface, dung cakes 0.057</h3>
+<h3 class="chart-title" id="fig-air-deposit-t">From white to black crust: what the air can do to one piece of marble</h3>
 <p class="chart-dek"><span class="s" data-src="59325467">Bergin and colleagues found that deposited light-absorbing dust and carbon particles, black and brown carbon from burning fossil fuels and biomass, are responsible for the discoloration of the Taj Mahal’s surface.</span></p>
 </figcaption>
 <div class="fig-body"><div class="dp-one-piece" data-drawing="more">
-<div class="dp-stack"><picture class="dp-slab"><source media="(max-width: 899px)" srcset="/monographs/agra-marble-inlay/drawings/air-piece-tall-900.webp" width="900" height="2160"><img src="/monographs/agra-marble-inlay/drawings/air-piece-2400.webp" width="2400" height="1000" alt="One long piece of white marble with the same carved flower five times. From left to right the stone is clean and white; clouded with grey; yellowish-brown, darkest in the hollows; covered by a rough black crust under a ledge, with pale holes where it has flaked off; and open to the rain, pale and grainy, its flower worn almost flat." loading="lazy" decoding="async"></picture>
+<div class="dp-stack"><div class="dp-stone"><picture class="dp-slab"><source media="(max-width: 899px)" srcset="/monographs/agra-marble-inlay/drawings/air-piece-tall-900.webp" width="900" height="2160"><img src="/monographs/agra-marble-inlay/drawings/air-piece-2400.webp" width="2400" height="1000" alt="One long piece of white marble with the same carved flower five times. From left to right the stone is clean and white; clouded with grey; yellowish-brown, darkest in the hollows; covered by a rough black crust under a ledge, with pale holes where it has flaked off; and open to the rain, pale and grainy, its flower worn almost flat." loading="lazy" decoding="async"></picture><ol class="dp-marks" aria-hidden="true"><li><span><b>1</b> White</span></li><li><span><b>2</b> Greyish</span></li><li><span><b>3</b> Yellowish-brown</span></li><li><span><b>4</b> Black crust</span></li><li><span><b>5</b> Worn by rain</span></li></ol></div>
 <ol class="dp-places" data-kv-swipe="no">
 <li><p class="dp-n"><b>1</b> <span>White</span></p><p class="dp-by">Fresh from cleaning</p><p class="dp-w"><span class="s" data-src="34f6f74e">To see what Agra’s air does, Bergin’s team cleaned small cuboids of white marble and left them outside for two months, about 300 metres from the main dome.</span></p></li>
 <li><p class="dp-n"><b>2</b> <span>Greyish</span></p><p class="dp-by">Black carbon</p><p class="dp-w"><span class="s" data-src="529a7ebd">Black carbon settles on the face and turns it greyish, Nature India reports.</span> <span class="s" data-src="d35eb39c">The specks are tiny: the carbon particles on the Taj’s surface are about 1 micrometre across on average.</span></p></li>
@@ -284,8 +290,8 @@
 <li><p class="dp-n"><b>5</b> <span>Worn by rain</span></p><p class="dp-by">Sulphur dioxide and rain</p><p class="dp-w"><span class="s" data-src="ec2f4066">In the open the rain washes the gypsum away and lays fresh marble bare, so the face is slowly lost.</span></p></li>
 </ol></div>
 <p class="dp-note">One flower, carved five times on one piece, drawn for this page. The five places stand side by side; the sources do not say that one turns into the next. How strong each colour is, is drawn, not measured.</p>
-<h4 class="dp-then">What one year of burning lays on it</h4>
 </div>
+<h4 class="dp-then">A year of burning, on the Taj’s marble: rubbish burnt in the open covers 0.73 of a surface, dung cakes 0.057</h4>
 <div class="row2" data-stage><div class="draw"><svg data-kv-hold viewBox="0 0 328 288" data-fit role="img" aria-labelledby="fig-air-deposit-st fig-air-deposit-sd"><title id="fig-air-deposit-st">Two marble coupons, each covered by a year’s particles in the fraction Lal and colleagues estimate</title><desc id="fig-air-deposit-sd">Two equal square coupons of white marble. On the left, the particles from a year of open waste burning, drawn as dark specks covering 0.73 of the coupon’s face, so that most of it is grey. On the right, the particles from a year of dung cake burning, fine specks covering 0.057 of it, a light speckle. Below, a ruler of fractional cover from 0 to 1.5 with a dashed line at 1, full cover: waste burning sits at 0.73 with its range of plus or minus 0.67 drawn as a bar, which reaches past 1; dung cakes at 0.057, plus or minus 0.016.</desc><text class="lab strong" x="12.0" y="16.0" text-anchor="start">Waste burning</text><text class="lab" x="12.0" y="31.0" text-anchor="start">a year’s cover: 0.73</text><text class="lab strong" x="180.0" y="16.0" text-anchor="start">Dung cakes</text><text class="lab" x="180.0" y="31.0" text-anchor="start">a year’s cover: 0.057</text><g class="dp-t" data-t="waste"><rect class="dp-coupon" x="12" y="42" width="136" height="136" rx="3"/><image class="dp-film" href="/monographs/agra-marble-inlay/drawings/air-year-waste-420.webp" x="12" y="42" width="136" height="136"/><rect class="dp-edge" x="12" y="42" width="136" height="136" rx="3"/></g><g class="dp-t" data-t="dung"><rect class="dp-coupon" x="180" y="42" width="136" height="136" rx="3"/><image class="dp-film" href="/monographs/agra-marble-inlay/drawings/air-year-dung-420.webp" x="180" y="42" width="136" height="136"/><rect class="dp-edge" x="180" y="42" width="136" height="136" rx="3"/></g><path class="dp-one" d="M218.0 196V244"/><text class="lab" x="214.0" y="204.0" text-anchor="end">full cover, 1</text><g class="dp-t" data-t="waste"><path class="dp-rng" d="M41.3 216H293.2M41.3 212v8M293.2 212v8"/><circle class="dp-pt" cx="167.2" cy="216" r="4"/></g><g class="dp-t" data-t="dung"><path class="dp-rng" d="M37.7 232H43.7"/><circle class="dp-pt" cx="40.7" cy="232" r="4"/></g><path class="dp-ax" d="M30 244H312"/><path class="dp-ax" d="M30.0 244v5"/><text class="ax" x="30.0" y="262" text-anchor="middle">0</text><path class="dp-ax" d="M124.0 244v5"/><text class="ax" x="124.0" y="262" text-anchor="middle">0.5</text><path class="dp-ax" d="M218.0 244v5"/><text class="ax" x="218.0" y="262" text-anchor="middle">1</text><path class="dp-ax" d="M312.0 244v5"/><text class="ax" x="312.0" y="262" text-anchor="middle">1.5</text><text class="lab" x="30.0" y="280.0" text-anchor="start">Fractional cover in a year, with its range</text></svg>
 <div class="fig-key" role="toolbar" aria-label="Light one source of smoke" hidden><button type="button" aria-pressed="false" data-t="waste">Waste burning</button><button type="button" aria-pressed="false" data-t="dung">Dung cakes</button></div>
 <div class="side dn"><div><h4>The ASI’s view</h4><p><span class="s" data-src="7fe884d7">The ASI told the Rajya Sabha committee that black carbon, brown carbon and dust may interfere with polished marble’s refractive index, but called this only a surface phenomenon, easily cleaned.</span></p></div></div></div>

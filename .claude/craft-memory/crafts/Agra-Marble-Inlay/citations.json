@@ -6521,6 +6521,11 @@
           "sourceId": "2711febd-898a-5709-b592-9bed66dd0946",
           "quote": "Makrana marble is the first stone resource from India and Asia to get the GHSR status.",
           "locator": "standfirst"
+        },
+        {
+          "sourceId": "8eb2170f-277c-5548-888c-1a831cd0eec4",
+          "quote": "Makrana marble has been recently designated as a Global Heritage Stone Resource (GHSR) by IUGS (Gurmeet Kaur et al., 2020; Garg et al., 2019)",
+          "locator": "slide: Taj Mahal, lines 14-16"
         }
       ]
     },
@@ -9505,6 +9510,11 @@
           "sourceId": "3283537c-6fbb-5b58-96d4-7c580271cb8e",
           "quote": "Perforated marble jalis (mahjar-i mushabbak) border the cenotaphs and are made from eight marble panels carved through with intricate pierce work inlaid in delicate detail with semi-precious stones.",
           "locator": "Interior decoration"
+        },
+        {
+          "sourceId": "0540e90b-d5a9-5967-9903-7cf0971586d3",
+          "quote": "The exquisite octagonal marble lattice screen encircling both cenotaphs is a piece of superb workmanship. It is highly polished and richly decorated with inlay work.",
+          "locator": "Brief synthesis (paragraph 33)"
         }
       ]
     },
@@ -30553,6 +30563,391 @@
           "locator": "application details"
         }
       ]
+    },
+    "4d92898e-bdc1-4a51-8dbd-f624c1468f69": {
+      "text": "At Kishangarh, the tribunal's joint committee reported, gang saws with 75-125 parallel blades are commonly used for marble, and about 5 mm of material per 25 mm of block thickness is lost as powder in cutting.",
+      "field": "PROCESS",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "To examine the correctness of the issues raised in the application, the Tribunal constituted a Committee and members of the Committee visited the site and summarized the major issues and problems as follows",
+          "locator": "paragraph 21 (paragraph 196 as fetched)"
+        },
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "For marble, gang saws equipped with 75-125 parallel blades are commonly used",
+          "locator": "Joint Committee Report, section 2.0 (paragraph 231 as fetched)"
+        },
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "During the cutting process, approximately 5 mm of material per 25 mm thickness of block is lost as powder due to the blade thickness.",
+          "locator": "Joint Committee Report, section 2.0 (paragraph 231 as fetched)"
+        },
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "The processing of marble and granite begins with the transportation of extracted blocks from the mining sites viz. Makrana, Rajsamand & other places to the processing facility established at Kishangarh, where they are unloaded using gantry cranes.",
+          "locator": "Joint Committee Report, section 2.0 (paragraph 231 as fetched)"
+        }
+      ]
+    },
+    "a892dc77-a944-496d-b306-5317bb462201": {
+      "text": "Silica and nano-iron oxides brought by dust deposition, rainfall and fog become integrated into the biofilm on the Taj Mahal's marble, increasing its mechanical stability and persistence.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "The integration of biological polymers with externally sourced minerals such as silica and nano-iron oxides further increased the mechanical stability and persistence of the biofilm.",
+          "locator": "Abstract, p. 1, lines 26-27"
+        },
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "These minerals, introduced through atmospheric dust deposition, rainfall, and fog, become integrated into the EPS matrix, increasing mechanical strength",
+          "locator": "6 Discussion, p. 11, lines 763-765"
+        },
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "cyanobacterial biofilms colonising the marble surfaces of the Taj Mahal were investigated using Fourier transform infrared (FTIR) spectroscopy, scanning electron microscopy (SEM), and optical microscopy",
+          "locator": "Abstract, p. 1, lines 21-22"
+        }
+      ]
+    },
+    "b6ffd225-6c32-4f9d-ba2a-2a3ff41437b0": {
+      "text": "The Museum of Fine Arts Boston's CAMEO materials database says lapis lazuli is decomposed by hydrochloric acid, precipitating silica and giving off hydrogen sulfide with a rotten-egg smell, while its calcite inclusions effervesce.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "ff9d7f9f-a0f6-5a8b-b6f3-9b22928af3e9",
+          "quote": "Decomposed by hydrochloric acid with the precipitation of silica, evolution of hydrogen sulfide (rotten egg smell), and effervescence from calcite inclusions.",
+          "locator": "Chemical and physical properties, paragraph 10"
+        }
+      ]
+    },
+    "ebd1e853-e94a-4581-a607-287bb4099eaf": {
+      "text": "The Museum of Fine Arts Boston's CAMEO materials database says quartz is insoluble in acids except hydrofluoric acid, and slightly soluble in alkalis.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "d0879aa7-c335-50fb-89ed-18c5eb8b7ec7",
+          "quote": "Insoluble in acids except for hydrofluoric acid. Slightly soluble in alkalis",
+          "locator": "Chemical and physical properties, paragraph 10"
+        }
+      ]
+    },
+    "3702baad-f848-478c-a498-b87fe9bd83ff": {
+      "text": "A polished stone's gloss is measured as the light it reflects, on a scale from 100 gloss units for a highly reflective black glass to 0 for a perfectly matt surface; roughness meters could not assess such polished stone, its surface fluctuations being too small for them.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "81b6cae8-fe87-5b8b-8a09-e8194f630d55",
+          "quote": "The light reflected (the gloss) for a given angle can be compared with a standard scale going from 100 gloss units (GU) for a highly reflective black glass, to 0 gloss units for a perfectly matt surface",
+          "locator": "2. Experimental details, paragraph 25"
+        },
+        {
+          "sourceId": "81b6cae8-fe87-5b8b-8a09-e8194f630d55",
+          "quote": "To quantitatively assess the polishing results, roughness measurements were also attempted, but surface fluctuations are too small for common roughness meters.",
+          "locator": "2. Experimental details, paragraph 26"
+        }
+      ]
+    },
+    "190e8751-c0aa-492e-9830-92c56cf59e82": {
+      "text": "Ground in that test, light grey chalcedony lost 0.45 cm3 of volume and heliotrope 0.47 cm3, against 0.78 cm3 for single-crystal smoky quartz, the reference.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Quartz, smoky 2.65 2.06 0.78 100 7.0",
+          "locator": "p. 638, Table II"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Loss in weight (g) Loss of volume (cm3) Grinding hardness",
+          "locator": "p. 638, Table II, column heading"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Chalcedony, light grey 2.63 1.18 0.45 174 7.0",
+          "locator": "p. 638, Table II"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Table II: Measured and calculated values for 25 selected ornamental stones in order of decreasing grinding hardness.",
+          "locator": "p. 638, Table II"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Single-crystal quartz (with GH 100, by definition)",
+          "locator": "p. 640, Discussion"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Heliotrope 2.63 1.23 0.47 167 7.0",
+          "locator": "p. 638, Table II"
+        }
+      ]
+    },
+    "a3211ffe-fcd7-4ed3-90be-8ab1c4ffb290": {
+      "text": "In Hänni, Brunk and Franz's grinding test, six 20 × 20 mm blocks of each ornamental stone, 24 cm2 in all, were held against a cast-iron lap under a 4 kg weight and ground for 30 minutes with 400-grit SiC powder of 22 μm particle size.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "The samples were precisely cut by Groh & Ripp into 20 × 20 mm blocks",
+          "locator": "p. 634, Samples"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "The six blocks of each material (with a total surface area of 24 cm2 subjected to grinding) were used to minimise measurement error.",
+          "locator": "p. 635, Grinding Procedure"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "We chose a grinding duration of 30 minutes.",
+          "locator": "p. 635, Grinding Procedure"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "Each sample group was placed in a metal ring and held against the cast-iron lap wheel using a 4 kg lead weight.",
+          "locator": "p. 635, Grinding Procedure"
+        },
+        {
+          "sourceId": "1cef6d26-ab90-5c5c-893d-8f34ab74c841",
+          "quote": "The 400-grit SiC powder corresponded to a particle size of 22 μm.",
+          "locator": "p. 635, Grinding Procedure"
+        }
+      ]
+    },
+    "cbf4703b-36e8-4083-b606-9f83b1af39a3": {
+      "text": "It is generally taken that for an abrasive to scratch a material, the material's hardness must be 80% or less of the abrasive's hardness.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "4f25cc92-0d7e-5598-9d93-7da52799dde7",
+          "quote": "The trend is clear, showing that the higher is the hardness ratio, the lower is the wear rate.",
+          "locator": "Ratia et al. 2014, Results, lines 1719-1720"
+        },
+        {
+          "sourceId": "4f25cc92-0d7e-5598-9d93-7da52799dde7",
+          "quote": "It is generally taken that for a scratch to form the material hardness must be 80% or less of the abrasive hardness",
+          "locator": "Ratia et al. 2014, Results, lines 1714-1716"
+        }
+      ]
+    },
+    "622dedc8-fa92-4f84-a596-e16180b155b5": {
+      "text": "Stone polishing reaches a high surface gloss by applying a sequence of abrasives of decreasing grit size; in a study on limestone slabs the last three stages were 320, 400 and 5 Extra grit, chosen to give a mirrored surface.",
+      "field": "CHEMISTRY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "81b6cae8-fe87-5b8b-8a09-e8194f630d55",
+          "quote": "Polishing is a finishing process aiming to achieve a high level of surface gloss, through the application of a sequence of abrasives (with decreasing grit sizes)",
+          "locator": "1. Introduction, paragraph 4"
+        },
+        {
+          "sourceId": "81b6cae8-fe87-5b8b-8a09-e8194f630d55",
+          "quote": "Six slabs of limestone, as equal as possible, were selected for these tests due to the high homogeneity of its surface.",
+          "locator": "4. Experimental Procedure, paragraph 34"
+        },
+        {
+          "sourceId": "81b6cae8-fe87-5b8b-8a09-e8194f630d55",
+          "quote": "The polishing operations used in this work involved the last three stages of the polishing sequence (320, 400, and 5 Extra grit",
+          "locator": "2. Experimental details, paragraph 23"
+        },
+        {
+          "sourceId": "81b6cae8-fe87-5b8b-8a09-e8194f630d55",
+          "quote": "This sequence was selected to achieve a mirrored surface, with a significant gloss.",
+          "locator": "2. Experimental details, paragraph 23"
+        }
+      ]
+    },
+    "594f54e4-59fc-4714-b8ba-26a843cb2b9f": {
+      "text": "Rajasthan is the hub of talc mining, processing and trade; of India's talc, soapstone and steatite resources, 316 million tonnes as on 1.4.2015, Rajasthan held 57% and Uttarakhand 25%.",
+      "field": "GEOGRAPHY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "ac5e99e8-ecc0-5553-8f10-0ec7885745f3",
+          "quote": "the total reserves/resources of talc/soapstone/steatite as on 1.4.2015 has been estimated at 316 million tonnes",
+          "locator": "p. 30-22-2, Reserves/Resources, lines 50-51"
+        },
+        {
+          "sourceId": "ac5e99e8-ecc0-5553-8f10-0ec7885745f3",
+          "quote": "Rajasthan is the hub of activities related to talc mining, processing and trade.",
+          "locator": "p. 30-22-2, lines 43-45"
+        },
+        {
+          "sourceId": "ac5e99e8-ecc0-5553-8f10-0ec7885745f3",
+          "quote": "Substantial quantities of reserves/resources are established in Rajasthan (57%) and Uttarakhand (25%).",
+          "locator": "p. 30-22-2, Reserves/Resources, lines 54-55"
+        }
+      ]
+    },
+    "b598a589-003e-474e-b192-4407c2bf7a40": {
+      "text": "Banerjee and Singh report that the Taj Mahal, built of Makrana marble, has experienced progressive surface alteration associated with cyanobacterial biofilm formation.",
+      "field": "GEOGRAPHY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "The Taj Mahal, a UNESCO World Heritage monument constructed of Makrana marble, has experienced progressive surface alteration associated with cyanobacterifal biofilm formation.",
+          "locator": "Abstract, p. 1, line 18"
+        }
+      ]
+    },
+    "f9967988-5e97-477e-bdb4-4f519f51be21": {
+      "text": "In biofilms on the Taj Mahal's marble, optical microscopy confirmed the dominance of Nostoc and Anabaena species, in symbiotic interaction with fungal hyphae and green algae.",
+      "field": "GEOGRAPHY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "cyanobacterial biofilms colonising the marble surfaces of the Taj Mahal were investigated using Fourier transform infrared (FTIR) spectroscopy, scanning electron microscopy (SEM), and optical microscopy",
+          "locator": "Abstract, p. 1, lines 21-22"
+        },
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "Optical microscopy confirmed the dominance of Nostoc and Anabaena species, the presence of akinetes, and symbiotic interactions with fungal hyphae and green algae, contributing to biofilm resilience under environmental stress.",
+          "locator": "Abstract, p. 1, lines 25-26"
+        }
+      ]
+    },
+    "566e5504-2f70-4668-8c99-f77107cb4ba6": {
+      "text": "The tribunal's joint committee found that marble and granite processing at Kishangarh generates about 30% waste, 20-25% marble dust powder and about 5% broken edges and defective slabs, the dust stored as slurry with 35-45% water.",
+      "field": "GEOGRAPHY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "Processing generates about 30% waste. 20-25% marble dust powder and about 5% broken edges and defective slabs. The marble dust stored as slurry containing 35- 45% water.",
+          "locator": "Joint Committee Report, section 2.0 (paragraph 231 as fetched)"
+        },
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "To examine the correctness of the issues raised in the application, the Tribunal constituted a Committee and members of the Committee visited the site and summarized the major issues and problems as follows",
+          "locator": "paragraph 21 (paragraph 196 as fetched)"
+        },
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "The processing of marble and granite begins with the transportation of extracted blocks from the mining sites viz. Makrana, Rajsamand & other places to the processing facility established at Kishangarh, where they are unloaded using gantry cranes.",
+          "locator": "Joint Committee Report, section 2.0 (paragraph 231 as fetched)"
+        }
+      ]
+    },
+    "0348b1a2-562a-48ec-8785-b757d91518bf": {
+      "text": "Under the scanning electron microscope, cyanobacterial filaments and fungal hyphae on the Taj Mahal's marble were seen penetrating calcite crystals, leading to mineral dissolution, pore development and the detachment of marble grains.",
+      "field": "GEOGRAPHY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "SEM observations revealed the penetration of cyanobacterial filaments and fungal hyphae into calcite crystals, leading to mineral dissolution, pore development, and the detachment of marble grains.",
+          "locator": "Abstract, p. 1, lines 23-25"
+        },
+        {
+          "sourceId": "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a",
+          "quote": "cyanobacterial biofilms colonising the marble surfaces of the Taj Mahal were investigated using Fourier transform infrared (FTIR) spectroscopy, scanning electron microscopy (SEM), and optical microscopy",
+          "locator": "Abstract, p. 1, lines 21-22"
+        }
+      ]
+    },
+    "76993956-0f66-4727-bd0c-4fa52e2313f7": {
+      "text": "The ASI's Annual Report 1903-04 says restoring the marble inlay of the Jawab's red sandstone frieze, a floral design in yellow and white marble, was expensive, so only portions visible from within the Taj enclosure were done.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "2c6bfd43-91f6-51ea-968c-6262b15a56f6",
+          "quote": "Tlu' restoration of the marble inlay in the frieze at the bast' of the domes is an t'xpensive item, and consequently those portions only which are \\isible from within tht' Taj enclosure were undertaken this year.",
+          "locator": "p. 14, paragraphs 1044-1046"
+        },
+        {
+          "sourceId": "2c6bfd43-91f6-51ea-968c-6262b15a56f6",
+          "quote": "The frieze is of rt'd sand-stone, upon which was chased and inlaid a conventional floral design, the darker piet es of tht' inlay bt*ing composed of yellow, and the remainder of white marble.",
+          "locator": "p. 14, paragraphs 1046-1048"
+        },
+        {
+          "sourceId": "2c6bfd43-91f6-51ea-968c-6262b15a56f6",
+          "quote": "ARCHAEOLOGICAL SURVEY OF INDIA. ANNUAL REPORT 1903-04.",
+          "locator": "title page, paragraphs 58-60"
+        },
+        {
+          "sourceId": "2c6bfd43-91f6-51ea-968c-6262b15a56f6",
+          "quote": "The Jawab was probably used as a place for holding receptions on the occasion of anniversaries",
+          "locator": "p. 13, paragraphs 1031-1032"
+        }
+      ]
+    },
+    "730688af-4ac3-4847-ae5b-0c5f76acc0c3": {
+      "text": "An application to the National Green Tribunal over Kishangarh's marble slurry dump said the CPCB had issued only a Draft Guideline (2023) for managing marble slurry, still unnotified and non-binding.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "The Central Pollution Control Board (CPCB) has issued only a Draft Guideline (2023) for the management of marble slurry, which remains unnotified and non-binding till date.",
+          "locator": "judgment, paragraph 3 (paragraph 100 as fetched)"
+        },
+        {
+          "sourceId": "03212142-e6a6-5c4a-86dd-4b578eeeedb6",
+          "quote": "The grievance of the Application in Original Application No.86/2025(CZ) is unscientific and hazardous dumping of marble slurry waste at the Kishangarh dumping site in Ajmer District, Rajasthan.",
+          "locator": "judgment, paragraph 2 (paragraph 97 as fetched)"
+        }
+      ]
+    },
+    "d20506ce-02b1-43da-a06d-627977703ef7": {
+      "text": "Being a building stone, marble is a 'Minor Mineral' under India's MM(DR) Act, 1957, so its producers report production to the states and not to the Indian Bureau of Mines.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "484cef4d-535d-5b36-914d-a21598c026a5",
+          "quote": "Marble being building stone, comes under 'Minor Mineral', as defined in Clause (e) of Section 3 of MM(DR) Act, 1957; hence the producers report the production data directly to the respective States and not to IBM.",
+          "locator": "p. 30-2, Production, lines 72-76"
+        }
+      ]
+    },
+    "c150df37-8d9d-4d55-b72f-713a8395ae14": {
+      "text": "The Times of India reports that Agra's marble inlay (pietra dura) craft had a pollution score of 0 in 2016 but is assigned a score of 30 in the 2025 classification.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "2f096113-d0a8-564d-bca0-9734f502e67b",
+          "quote": "The craft had a pollution score of 0 in 2016 but is assigned a score of 30 in the 2025 classification.",
+          "locator": "paragraph 10"
+        }
+      ]
+    },
+    "bf2ed1b4-b351-40a3-bfd5-99f4891e1dca": {
+      "text": "The Times of India reports that new inlay units within the 10-km radius would effectively be barred, threatening artisans and families dependent on the trade.",
+      "field": "HISTORY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "2f096113-d0a8-564d-bca0-9734f502e67b",
+          "quote": "new inlay units within the 10-km radius would effectively be barred, threatening artisans and families dependent on the trade.",
+          "locator": "paragraph 10"
+        }
+      ]
+    },
+    "60d918e4-08ae-54db-96de-c88f854ce741": {
+      "text": "About 1450 million years ago the Delhi Orogeny changed the original limestones to marble and folded them, which gives the beds their steep dip and today’s outcrop pattern.",
+      "field": "GEOLOGY",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "ece23ef9-fa2c-5ddc-a8e0-d24b2445b428",
+          "quote": "About 1450 Ma (million years ago) these rocks were affected by the Delhi Orogeny, causing the metamorphism that transformed the original limestones to marble and the folding that caused the steep dip and the current outcrop pattern.",
+          "locator": "paragraph 2"
+        }
+      ]
     }
   },
   "sources": {
@@ -35526,6 +35921,66 @@
       "kind": "PAPER",
       "reliability": "B",
       "page": "Bidriware"
+    },
+    "e28b5b1c-7bcb-5f8d-bdc5-9b2bff08ae8a": {
+      "title": "Biofilm-induced deterioration of marble at the Taj Mahal: spectroscopic and microscopic evidence of cyanobacterial colonisation",
+      "authors": [
+        "Deepankar Banerjee"
+      ],
+      "publisher": null,
+      "year": 2026,
+      "url": "https://link.springer.com/content/pdf/10.1186/s43238-026-00288-2.pdf?error=cookies_not_supported&code=b12ed954-5e1a-4edb-85d8-fc26eefaf29a",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Agra-Marble-Inlay"
+    },
+    "ff9d7f9f-a0f6-5a8b-b6f3-9b22928af3e9": {
+      "title": "Lapis lazuli - CAMEO, Museum of Fine Arts Boston",
+      "authors": [],
+      "publisher": "web.archive.org",
+      "year": 2022,
+      "url": "https://web.archive.org/web/20260415004439/https://cameo.mfa.org/wiki/Lapis_lazuli",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Agra-Marble-Inlay"
+    },
+    "d0879aa7-c335-50fb-89ed-18c5eb8b7ec7": {
+      "title": "Quartz - CAMEO, Museum of Fine Arts Boston",
+      "authors": [],
+      "publisher": "web.archive.org",
+      "year": 2022,
+      "url": "https://web.archive.org/web/20260418161507/https://cameo.mfa.org/wiki/Quartz",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Agra-Marble-Inlay"
+    },
+    "81b6cae8-fe87-5b8b-8a09-e8194f630d55": {
+      "title": "Gloss and Modelling Studies of Stone Polishing Using Linear Polishing Machines with Rotating Heads",
+      "authors": [
+        "Adriano Coelho",
+        "José Carlos Garcia Pereira",
+        "Pedro M Amaral",
+        "Luís Guerra Rosa"
+      ],
+      "publisher": "MDPI",
+      "year": 2022,
+      "url": "https://web.archive.org/web/20250624081053/https://www.mdpi.com/2076-3417/12/15/7521",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Agra-Marble-Inlay"
+    },
+    "2f096113-d0a8-564d-bca0-9734f502e67b": {
+      "title": "Agra fears economic crisis as CEC proposes tighter green curbs on industries around Taj Mahal | Agra News - The Times of India",
+      "authors": [
+        "Sudeep Lavania",
+        "Feb"
+      ],
+      "publisher": "The Times of India",
+      "year": 2026,
+      "url": "https://timesofindia.indiatimes.com/city/agra/agra-fears-economic-crisis-as-cec-proposes-tighter-green-curbs-on-industries-around-taj-mahal/articleshow/128474887.cms",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Agra-Marble-Inlay"
     }
   }
 }
