@@ -92,7 +92,7 @@ main:has(#answer) .bd-strip.bd-all img { opacity: 1; }
 main:has(#answer) .bd-strip .bd-lit { position: absolute; top: 0; bottom: 0; left: calc((var(--n) - 1) * 14.3646%); width: 13.8122%; background: var(--strip) calc((var(--n) - 1) * 16.6667%) 0 / 724% 100%; border-bottom: 3px solid var(--ink-1); box-sizing: content-box; }
 main:has(#answer) .bd-strip .bd-ask { font: 500 var(--text-h3)/1.3 var(--font-reading); }
 main:has(#answer) .bd-strip .bd-go { font: 500 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); text-decoration: underline; text-underline-offset: 4px; }
-@media (max-width: 767px) { main:has(#answer) .bd-strip .bd-pic { margin-inline: calc(-1 * var(--space-4)); } }
+@media (max-width: 767px) { main:has(#answer) .bd-strip .bd-pic { margin-inline: calc(-1 * var(--gutter)) calc(-1 * var(--gutter-r)); } }
 .kv-mast:has(+ #answer) .mast-try { flex: 1 1 100%; margin-top: var(--space-4); }
 .kv-mast:has(+ #answer) .mast-try .mt-say { max-width: 28em; font: 500 var(--text-h3)/1.3 var(--font-reading); color: var(--ink-1); }
 .kv-mast:has(+ #answer) .mast-try ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; padding: 0; list-style: none; }

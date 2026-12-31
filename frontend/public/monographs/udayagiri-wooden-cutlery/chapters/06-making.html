@@ -58,7 +58,7 @@
 #fig-mk-bench .tl-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
 #fig-mk-bench .tl-row > * { min-width: 0; }
 #fig-mk-bench .tl-photo { margin: 0 0 var(--space-5); }
-#fig-mk-bench .tl-draw { margin-inline: calc(-1 * var(--space-4)); }
+#fig-mk-bench .tl-draw { margin-inline: calc(-1 * var(--gutter)) calc(-1 * var(--gutter-r)); }
 #fig-mk-bench .tl-draw svg { display: block; width: 100%; height: auto; }
 #fig-mk-bench .tl-note { margin-top: var(--space-3); font: 400 var(--text-caption)/1.5 var(--font-ui); color: var(--ink-2); }
 #fig-mk-bench .tl-side .tl-after { margin-top: var(--space-3); }
@@ -282,7 +282,7 @@
 #fig-mk-try .tr-t { font: 500 var(--text-h3)/1.2 var(--font-reading); color: var(--ink-1); }
 #fig-mk-try .tr-how { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 8px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
 #fig-mk-try .tr-inf { color: var(--turmeric-text); text-decoration: underline dotted; text-underline-offset: 3px; font: 600 var(--text-caption)/1 var(--font-ui); }
-#fig-mk-try .tr-stage { position: relative; aspect-ratio: 62 / 58; margin-top: var(--space-4); margin-inline: calc(-1 * var(--space-4)); overflow: hidden; background: #6B2C1E; }
+#fig-mk-try .tr-stage { position: relative; aspect-ratio: 62 / 58; margin-top: var(--space-4); margin-inline: calc(-1 * var(--gutter)) calc(-1 * var(--gutter-r)); overflow: hidden; background: #6B2C1E; }
 #fig-mk-try .tr-stage img, #fig-mk-try .tr-stage canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; }
 #fig-mk-try .tr-stage img { object-fit: cover; }
 #fig-mk-try .tr-stage canvas { cursor: crosshair; touch-action: none; }
