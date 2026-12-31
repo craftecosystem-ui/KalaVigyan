@@ -442,6 +442,10 @@
      ],
      [
       {
+       "t": "Under the microscope the Shore Temple’s granite is mostly quartz, microcline, orthoclase and plagioclase, with a little brown biotite.",
+       "src": "f0e37a54"
+      },
+      {
        "t": "A second plaster sample from the Shore Temple has a lime that is not dolomitic, a little more organic matter and more sand.",
        "src": "19f3998a"
       }
@@ -897,5 +901,12 @@
    "What are the stages in the making of Agates of Cambay?",
    "Where does the stone for Agates of Cambay come from?"
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "10-year",
+  "title": "Low land round the Gulf of Khambhat: Bharuch on the Narmada, Anand to the north of it",
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" aria-labelledby=\"fig-ground-t\">"
  }
 ]

@@ -1,6 +1,8 @@
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 
+import { groundMap } from "./ground_map.mjs";
+
 const [slug, file] = process.argv.slice(2);
 if (!slug || !file) {
   console.error("node tools/page_blocks/build.mjs <page slug> <blocks.json>");
@@ -60,6 +62,10 @@ const KINDS = {
       return { ...row, cells };
     });
     return figure(block, comparison(block, block.places, rows), prose(block.data));
+  },
+
+  groundmap(block) {
+    return groundMap(block, file, figure);
   },
 
   climate(block) {

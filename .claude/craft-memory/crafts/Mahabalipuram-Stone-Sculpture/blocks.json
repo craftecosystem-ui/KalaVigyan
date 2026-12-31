@@ -627,5 +627,15 @@
   "questions": [
    "Which stone is used for Mahabalipuram Stone Sculpture, and how is the stone shaped?"
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "11-land",
+  "title": "Chengalpattu district: low land by the sea, with one iron deposit on record",
+  "beside": {
+   "Chengalpattu": "above"
+  },
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" aria-labelledby=\"fig-ground-t\">"
  }
 ]

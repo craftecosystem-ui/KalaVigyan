@@ -7875,6 +7875,25 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
     o.observe(el);
   };
 
+  var chart = null;
+  KV.chart = function () {
+    chart = chart || new Promise(function (done, failed) {
+      var script = document.createElement('script');
+      script.src = '/monographs/kit/map.js';
+      script.async = true;
+      script.onload = function () { done(window.KVMap); };
+      script.onerror = function () { chart = null; failed(new Error('the map script did not load')); };
+      document.head.appendChild(script);
+    });
+    return chart;
+  };
+  function charts() {
+    $$('[data-kv-map]').forEach(function (el) {
+      KV.near(el, function () { KV.chart().then(function (map) { map.all(); }).catch(function (error) { console.error('KalaVigyan map', error); }); }, 1200);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', charts); else charts();
+
   KV.seen = function (el, fn) {
     if (!el) return;
     if (!('IntersectionObserver' in window)) { fn(true); return; }
@@ -7924,6 +7943,20 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
     var h = el.offsetHeight, now = parseFloat(el.style.minHeight) || 0;
     if (h > now) el.style.minHeight = h + 'px';
   };
+
+  arr(document.querySelectorAll('.kv-cite')).forEach(function (cite) {
+    KV.near(cite, function () {
+      var today = new Date();
+      var day = today.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+      var iso = today.getFullYear() + '-' + ('0' + (today.getMonth() + 1)).slice(-2) + '-' + ('0' + today.getDate()).slice(-2);
+      var dated = function (words) { return words.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, 'Accessed ' + day).replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, 'urldate = {' + iso + '}'); };
+      arr(cite.querySelectorAll('.cb-text')).forEach(function (box) {
+        arr(box.attributes).forEach(function (held) { if (/^data-/.test(held.name) && dated(held.value) !== held.value) held.value = dated(held.value); });
+        var walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+        while (walker.nextNode()) if (dated(walker.currentNode.data) !== walker.currentNode.data) walker.currentNode.data = dated(walker.currentNode.data);
+      });
+    });
+  });
 
   KV.labels = (function () {
     var held = new Map(), waiting = new Set(), timer = 0, watch = null;
@@ -8009,6 +8042,114 @@ body { margin: 0; background: var(--raised); color: var(--ink-1); }
     }
     whole();
     return whole;
+  })();
+
+  KV.lines = (function () {
+    var LEADING = 1.3, ROW = 1.75;
+    var SHAPES = 'line, path, polyline, polygon, rect, circle, ellipse, use, image';
+    function plain(t) {
+      return t.hasAttribute('x') && t.hasAttribute('y') && !t.hasAttribute('transform') && (!t.hasAttribute('dy') || t.hasAttribute('data-line')) && !t.querySelector('tspan[x], tspan[y], tspan[dy]') && t.textContent.trim() && !/\s/.test(t.getAttribute('x').trim());
+    }
+    function blocks(svg, k) {
+      var by = new Map();
+      arr(svg.querySelectorAll('text')).forEach(function (t) {
+        if (!plain(t)) return;
+        var style = getComputedStyle(t), size = parseFloat(style.fontSize), box = t.getBoundingClientRect();
+        if (!box.width || !size || style.transform !== 'none') return;
+        var key = parseFloat(t.getAttribute('x')) + style.textAnchor, group = by.get(t.parentNode) || new Map();
+        by.set(t.parentNode, group);
+        if (!group.has(key)) group.set(key, []);
+        group.get(key).push({ el: t, y: parseFloat(t.getAttribute('y')), size: size, box: box });
+      });
+      var found = [];
+      by.forEach(function (group) {
+        group.forEach(function (rows) {
+          rows.sort(function (a, b) { return a.y - b.y; });
+          var run = [rows[0]];
+          for (var i = 1; i <= rows.length; i += 1) {
+            var last = rows[i - 1], next = rows[i], gap = next && next.y - last.y, size = next && Math.max(last.size, next.size);
+            if (next && gap > size * LEADING * 1.08 && gap <= size / k * ROW) { run.push(next); continue; }
+            if (run.length > 1) found.push(run);
+            run = [next];
+          }
+        });
+      });
+      return found;
+    }
+    function drawn(svg) {
+      return arr(svg.querySelectorAll(SHAPES)).filter(function (s) { return !s.closest('defs, pattern, clipPath, mask, marker'); }).map(function (s) { return { el: s, box: s.getBoundingClientRect() }; }).filter(function (s) { return s.box.width || s.box.height; });
+    }
+    function middle(box) { return (box.top + box.bottom) / 2; }
+    function parts(run, shapes) {
+      var out = [[run[0]]];
+      for (var i = 1; i < run.length; i += 1) {
+        var a = run[i - 1].box, b = run[i].box, top = middle(a), end = middle(b);
+        var ruled = shapes.some(function (s) { return s.box.height < 4 && s.box.width > 12 && middle(s.box) > top && middle(s.box) < end && s.box.left < Math.min(a.right, b.right) && s.box.right > Math.max(a.left, b.left); });
+        if (ruled) out.push([run[i]]); else out[out.length - 1].push(run[i]);
+      }
+      return out.filter(function (part) { return part.length > 1; });
+    }
+    function rowed(run, shapes) {
+      for (var i = 1; i < run.length; i += 1) {
+        var a = middle(run[i - 1].box), b = middle(run[i].box), pitch = b - a;
+        var near = function (at) { return shapes.filter(function (s) { return s.box.height < pitch * 1.15 && s.box.width > 2 && s.box.height > 2 && Math.abs(middle(s.box) - at) < pitch * 0.3; }); };
+        var first = near(a), second = near(b);
+        if (first.some(function (s) { return second.some(function (o) { return o.el !== s.el && o.el.localName === s.el.localName && (Math.abs(o.box.left - s.box.left) < 2 || Math.abs(o.box.left + o.box.right - s.box.left - s.box.right) < 4) && Math.abs(middle(o.box) - middle(s.box) - pitch) < pitch * 0.2; }); })) return true;
+      }
+      return false;
+    }
+    function ends(shapes) {
+      var out = [];
+      shapes.forEach(function (s) {
+        if (!/^(line|path|polyline)$/.test(s.el.localName) || getComputedStyle(s.el).fill !== 'none' && s.el.localName !== 'line') return;
+        try {
+          var long = s.el.getTotalLength(), at = s.el.getScreenCTM();
+          if (!long || !at) return;
+          [0, long].forEach(function (d) { var p = s.el.getPointAtLength(d); out.push([p.x * at.a + p.y * at.c + at.e, p.x * at.b + p.y * at.d + at.f]); });
+        } catch (error) { return; }
+      });
+      return out;
+    }
+    function hold(run, tips) {
+      var top = run[0].box.top, low = run[run.length - 1].box.bottom, left = Math.min.apply(null, run.map(function (r) { return r.box.left; })), right = Math.max.apply(null, run.map(function (r) { return r.box.right; }));
+      var tip = tips.filter(function (p) { return p[0] > left - 26 && p[0] < right + 26 && p[1] > top - 12 && p[1] < low + 12; }).sort(function (a, b) { return away(a) - away(b); })[0];
+      function away(p) { return Math.max(left - p[0], p[0] - right, 0) + Math.max(top - p[1], p[1] - low, 0); }
+      return tip ? Math.min(middle(run[run.length - 1].box), Math.max(middle(run[0].box), tip[1])) : (middle(run[0].box) + middle(run[run.length - 1].box)) / 2;
+    }
+    function close(svg) {
+      arr(svg.querySelectorAll('text[data-line]')).forEach(function (t) { t.removeAttribute('dy'); t.removeAttribute('data-line'); });
+      var k = parseFloat(svg.style.getPropertyValue('--k')), at = svg.getScreenCTM();
+      if (!k || k > 0.92 || !at || !svg.getBoundingClientRect().width) return;
+      var found = blocks(svg, k);
+      if (!found.length) return;
+      var shapes = drawn(svg), tips = null, todo = [];
+      found.forEach(function (whole) {
+        parts(whole, shapes).forEach(function (run) {
+          if (rowed(run, shapes)) return;
+          tips = tips || ends(shapes);
+          var held = hold(run, tips), now = [0], centre = run.map(function (r) { return middle(r.box); });
+          for (var i = 1; i < run.length; i += 1) now.push(now[i - 1] + Math.min(run[i].y - run[i - 1].y, Math.max(run[i - 1].size, run[i].size) * LEADING));
+          var share = 0;
+          for (var j = 1; j < run.length; j += 1) if (held >= centre[j - 1] - 0.5 && held <= centre[j] + 0.5) { share = now[j - 1] + (now[j] - now[j - 1]) * Math.min(1, Math.max(0, (held - centre[j - 1]) / (centre[j] - centre[j - 1]))) - (run[j - 1].y - run[0].y) - (run[j].y - run[j - 1].y) * Math.min(1, Math.max(0, (held - centre[j - 1]) / (centre[j] - centre[j - 1]))); break; }
+          run.forEach(function (r, n) { todo.push([r.el, now[n] - (r.y - run[0].y) - share]); });
+        });
+      });
+      todo.forEach(function (one) { one[0].setAttribute('dy', one[1].toFixed(2)); one[0].setAttribute('data-line', ''); });
+    }
+    function later(svgs) { requestAnimationFrame(function () { requestAnimationFrame(function () { svgs.filter(function (s) { return s.isConnected; }).forEach(close); }); }); }
+    if (!('ResizeObserver' in window) || !('IntersectionObserver' in window)) return close;
+    var sizes = new ResizeObserver(function (list) { later(list.map(function (e) { return e.target; })); });
+    var eyes = new IntersectionObserver(function (list) { list.forEach(function (e) { if (e.isIntersecting) { eyes.unobserve(e.target); sizes.observe(e.target); } }); }, { rootMargin: '900px 0px' });
+    function start() { $$('svg[data-fit]').forEach(function (s) { if (!s.closest('.bx, .geo') && s.querySelector('text')) eyes.observe(s); }); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+    function again(event) {
+      var room = event.target.closest && event.target.closest('figure');
+      if (room) setTimeout(function () { later($$('svg[data-fit]', room).filter(function (s) { return !s.closest('.bx, .geo'); })); }, 40);
+    }
+    document.addEventListener('click', again);
+    document.addEventListener('change', again);
+    new MutationObserver(function () { later($$('svg[data-fit]').filter(function (s) { return s.querySelector('text[data-line]'); })); }).observe(root, { attributes: true, attributeFilter: ['data-larger-text'] });
+    return close;
   })();
 
   KV.ICON_PLAY = 'M3 1.8 L12 7 L3 12.2 Z';

@@ -55269,6 +55269,23 @@
           "locator": "Application 556, process, p. 87"
         }
       ]
+    },
+    "f0e37a54-20cc-4e88-ae8a-68e325b6f4ff": {
+      "text": "The major minerals seen in thin sections of the Shore Temple's granite at Mahabalipuram are quartz, microcline, orthoclase and plagioclase, with brown biotite in minor quantity.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "The presence of major minerals like quartz, microcline, orthoclase, plagioclase, and brown biotite in minor quantity is observed from the petrographic images. Zircon and apatite are also seen in trace quantities in the thin section.",
+          "locator": "section 3.2, line 44"
+        },
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "The granite rock of Shore Temple, Mahabalipuram is dark grey and medium grain.",
+          "locator": "section 3.2, line 44"
+        }
+      ]
     }
   },
   "sources": {

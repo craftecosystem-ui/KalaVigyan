@@ -191,6 +191,12 @@ is always the second form. HTML entities and links are allowed inside.
 - `climate`: `trend` is true only when the record says the trend is significant; the sentence under each
   chart, its lowest and highest year and the table by year are written by the tool. Without `mean` the tool
   takes the average.
+- `groundmap`: the craft's districts over relief, large rivers and lakes and every recorded mineral deposit,
+  drawn from `ground.json` beside `blocks.json` (the answer of `/api/crafts/CRAFT/ground`). The block names
+  only `id`, `chapter` and `title`; `beside` moves a district's name (`left`, `above`, `below`, `under`),
+  `said` gives one place its own words where the usual ones for its role say more than the source, and
+  `readings: true` adds rain, soil and cover where the page has no `ground` table. It is a still in the page:
+  no request, no script, and in print every district's values are open.
 - `quiz`: one question is open at a time. Exactly one option has `right`; every option has its `why`.
 - `open`: a heading and one to three paragraphs in the page's own column, for what a reader should not have
   to open: `{ "kind": "open", "id": "...", "chapter": "...", "title": "...", "p": [[...]] }`; `plate` may
