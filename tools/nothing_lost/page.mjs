@@ -135,6 +135,16 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
   };
   const dayOfReading = (said) => said.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
   const WHOLE = 20;
+  const fitting = (el) => corrections.filter((one) => {
+    const chapter = el.parentElement?.closest(`[id="${one.figure}"]`);
+    if (!chapter || Math.min(one.was.length, one.now.length) > WHOLE) return true;
+    const walker = document.createTreeWalker(chapter, 4);
+    const nodes = [];
+    while (walker.nextNode()) for (let times = walker.currentNode.data.split(one[side]).length - 1; times > 0; times -= 1) nodes.push(walker.currentNode);
+    const named = corrections.filter((other) => other.figure === one.figure && other.was === one.was && other.now === one.now).length;
+    const before = side === "now" ? (one.after ?? 0) : 0;
+    return nodes.length === named + before && nodes.slice(before).every((node) => el.contains(node));
+  });
   const words = (el) => {
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
@@ -156,12 +166,13 @@ export function installEyes({ known: before, corrections = [], shapes = [], repl
     }
     const scope = document.createElement("div");
     scope.append(room);
-    const placed = window.kvCorrectedIn(scope, corrections, side);
+    const fit = fitting(el);
+    const placed = window.kvCorrectedIn(scope, fit, side);
     for (const heard of copy.querySelectorAll(".kvp-status, .kvp-t")) heard.textContent = heard.textContent.replace(/\d+/g, "…");
     for (const part of copy.querySelectorAll("*")) part.after(" ");
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
     const said = flat(copy.textContent);
-    const split = corrections.filter((one, at) => !one.after && flat(one[side]).length > WHOLE && placed[at][side] !== placed[at].named && (el.closest(`[id="${one.figure}"]`) || el.querySelector(`[id="${one.figure}"]`)));
+    const split = fit.filter((one, at) => !one.after && Math.min(one.was.length, one.now.length) > WHOLE && placed[at][side] !== placed[at].named && (el.closest(`[id="${one.figure}"]`) || el.querySelector(`[id="${one.figure}"]`)));
     return dayOfReading(split.reduce((text, one) => (text.split(flat(one[side])).length === 2 ? text.replace(flat(one[side]), () => `[corrected: ${one.reason}]`) : text), said));
   };
   const holds = (el, one) => {

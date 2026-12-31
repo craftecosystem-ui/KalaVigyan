@@ -279,6 +279,24 @@ test("a mark that still names every source main gave it is seen, one that lost a
   expect(compareSeen([seen("li Next")], [seen("li Next to it"), more]).hidden).toEqual(["li Next"]);
 });
 
+test("a chapter's short correction is not made in a drawing whose own words merely sound alike", async ({ page: browserPage }) => {
+  const { installEyes, namesOf, correctedIn } = { ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) } as Tool;
+  const short = { page: "a-craft", figure: "shops", was: "idols.", now: "gods.", reason: "the source's word" };
+  const long = { page: "a-craft", figure: "shops", was: "They sell ready-made idols in the street", now: "They sell idols that are ready in the street", reason: "the source's words" };
+  const said = async (words: string, drawn: string, side: string, corrections: Correction[]) => {
+    await browserPage.setContent(`<main><section id="shops"><p>${words}</p><figure id="${LOOK}"><button type="button">Next</button><p>${drawn}</p></figure></section></main>`);
+    await browserPage.evaluate(`void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`);
+    await browserPage.evaluate(installEyes, { corrections, side });
+    return browserPage.evaluate(() => (window as unknown as { kvEyes: { after: (at: number) => { words: string } } }).kvEyes.after(0).words);
+  };
+  expect(await said("All buy idols.", "Even temples ask for idols.", "was", [short])).toContain("ask for idols.");
+  expect(await said("All buy gods.", "Even temples ask for idols.", "now", [short])).toContain("ask for idols.");
+  expect(await said("All buy stone.", "Even temples ask for idols.", "was", [short])).toContain("[corrected: the source's word]");
+  const was = await said("Stone.", long.was, "was", [long]);
+  expect(was).toContain("[corrected: the source's words]");
+  expect(await said("Stone.", long.now.replace("idols", "<i>idols</i>"), "now", [long])).toBe(was);
+});
+
 test("what is not seen in one reading but seen in the other is no loss", async () => {
   const { lostTwice } = (await import(join(TOOL, "compare.mjs"))) as { lostTwice: (first: string[], second: string[]) => string[] };
   expect(lostTwice(["p Dip 1 of 4", "p Clay"], ["p Clay", "p Dip 2 of 4"])).toEqual(["p Clay"]);
