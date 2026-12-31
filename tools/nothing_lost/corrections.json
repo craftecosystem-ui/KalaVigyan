@@ -1304,6 +1304,18 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
+    "redrawn": "fig-vine",
+    "reason": "The vine runs the full width with ten flowers, one for each stage, instead of five; the five stages it had keep their words and stand in their places, and the bowl is the same photograph."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
+    "figure": "fig-vine",
+    "was": "in its first four flowers are drawn",
+    "now": "in its first nine flowers are drawn",
+    "reason": "The vine has ten flowers now, and only the last holds a photograph."
+  },
+  {
+    "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-making-stages",
     "reason": "The ten stages stand on one drawn bench over the full width, with two hands adapted from the photographs of the work; the reader presses the ash, turns the mould over and brushes. Every word stands."
   },

@@ -1,6 +1,7 @@
 BP.figure('fig-gi-marks', function (fig, kit) {
   'use strict';
   var drawing = fig.querySelector('svg[data-lanes]');
+  Array.prototype.forEach.call(drawing.querySelectorAll('text.lab'), function (label) { label.removeAttribute('data-line'); label.setAttribute('dy', '0'); });
   var keys = Array.prototype.slice.call(fig.querySelectorAll('.fig-key [data-lane]'));
   var said = {
     '66': 'Word mark, application 66: filed 14 August 2006, in GI Journal Supp 1 from 24 March 2008, certificate 74 on 10 July 2008; its record reads Registered, valid up to 13 August 2026, with 160 authorised users.',
