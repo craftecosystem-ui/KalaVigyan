@@ -5,17 +5,17 @@ BP.figure('fig-travel', function (fig, kit) {
   var list = function (query) { return Array.prototype.slice.call(fig.querySelectorAll(query)); };
   var stage = one('stage'), map = one('map'), card = one('card'), play = one('play'), scale = one('scale');
   var marks = list('[data-x]').map(function (el) { return { el: el, x: Number(el.getAttribute('data-x')), y: Number(el.getAttribute('data-y')), stops: el.getAttribute('data-stops').split(' ') }; });
-  var now = FRAMES[0].slice(), stop = 0, playing = false, timer = 0, run = 0, inView = false, held = null;
+  var now = FRAMES[0].slice(), stop = 0, playing = false, timer = 0, run = 0, inView = false, held = null, chart = null, CLOSE = 1500, FAR = 3400;
 
   function draw() {
     map.setAttribute('viewBox', now.map(function (n) { return n.toFixed(2); }).join(' ').replace(/ (\S+)$/, ' $1 $1'));
     marks.forEach(function (m) {
       var x = (m.x - now[0]) / now[2], y = (m.y - now[1]) / now[2];
-      m.el.hidden = m.stops.indexOf(String(stop || 4)) < 0 || x < 0.01 || x > 0.99 || y < 0.01 || y > 0.99;
+      m.el.hidden = m.stops.indexOf(String(now[2] > (stop > 0 ? FAR : CLOSE) ? 'far' : stop > 0 ? stop : 4)) < 0 || x < 0.01 || x > 0.99 || y < 0.01 || y > 0.99;
       m.el.style.left = x * 100 + '%';
       m.el.style.top = y * 100 + '%';
     });
-    var fits = [200, 100, 50, 20, 10, 5, 2, 1, 0.5].filter(function (km) { return km * KM / now[2] < 0.32; })[0] || 0.5;
+    var fits = [1000, 500, 200, 100, 50, 20, 10, 5, 2, 1, 0.5].filter(function (km) { return km * KM / now[2] < 0.32; })[0] || 0.5;
     scale.style.width = fits * KM / now[2] * 100 + '%';
     scale.firstElementChild.textContent = fits < 1 ? '500 m' : fits + ' km';
     var box = one('box'), dot = one('dot');
@@ -30,6 +30,7 @@ BP.figure('fig-travel', function (fig, kit) {
     if (stop >= 5) { var sat = one('sat'); if (!sat.hasAttribute('href')) sat.setAttribute('href', '/monographs/bagru-hand-block-print/img/bagru-from-above-1000.jpg'); }
   }
   function fly(to) {
+    if (chart) { chart.fly(to); return; }
     run += 1;
     var mine = run, from = now.slice(), start = 0;
     if (kit.reduced()) { now = to.slice(); draw(); return; }
@@ -72,6 +73,7 @@ BP.figure('fig-travel', function (fig, kit) {
   });
   list('[data-go]').forEach(function (b) { b.addEventListener('click', function () { rest(); go(Number(b.getAttribute('data-go'))); }); });
   function roam(x, y, size) {
+    if (chart) { chart.set([x, y, size, size]); return; }
     size = Math.max(40, Math.min(3300, size));
     now = [Math.max(-1000, Math.min(2400 - size, x)), Math.max(-1900, Math.min(1700 - size, y)), size];
     draw();
@@ -86,7 +88,7 @@ BP.figure('fig-travel', function (fig, kit) {
   });
   one('home').addEventListener('click', function () { rest(); stop = 0; layers(); fly(FRAMES[0]); welcome(); });
   stage.addEventListener('pointerdown', function (event) {
-    if (event.target.closest('button')) return;
+    if (chart || event.target.closest('button')) return;
     held = { id: event.pointerId, x: event.clientX, y: event.clientY, at: now.slice(), wide: stage.clientWidth };
     rest();
     run += 1;
@@ -101,7 +103,7 @@ BP.figure('fig-travel', function (fig, kit) {
   stage.addEventListener('pointerup', drop);
   stage.addEventListener('pointercancel', drop);
   stage.addEventListener('keydown', function (event) {
-    if (event.target !== stage) return;
+    if (chart || event.target !== stage) return;
     var by = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[event.key];
     if (!by) return;
     event.preventDefault();
@@ -116,6 +118,48 @@ BP.figure('fig-travel', function (fig, kit) {
       pin.setAttribute('aria-pressed', 'true');
     });
   });
+  function india(map) {
+    var ground = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    Array.prototype.slice.call(map.children).forEach(function (el) { if (!/^(title|desc|defs)$/i.test(el.tagName)) ground.appendChild(el); });
+    map.appendChild(ground);
+    return window.KVMap.attach(stage, {
+      svg: map,
+      own: false,
+      before: ground,
+      after: fig.querySelector('.tv-keys'),
+      fades: [ground],
+      fade: [5.6, 9],
+      geo: [75, 27, 0, 0, 76, 26, 891.8, 1000],
+      home: FRAMES[0].concat(FRAMES[0][2]),
+      nearest: 16,
+      sizes: false,
+      place: { name: 'Bagru', at: [75.54231, 26.8088], state: 'Rajasthan' },
+      steps: [
+        { name: 'Rajasthan', state: 'Rajasthan' },
+        { name: 'Jaipur and round about', start: true },
+        { name: 'The town', said: 'the town of Bagru', view: FRAMES[6] }
+      ],
+      camera: {
+        get: function () { return now.concat(now[2]); },
+        set: function (view) { now = view.slice(0, 3); one('loc').style.display = now[2] > 6000 ? 'none' : ''; draw(); }
+      },
+      quiet: function (view) { return view[2] <= (stop > 0 ? FAR : CLOSE); },
+      taken: rest,
+      stepped: function (at, step) {
+        if (at < 0) return;
+        stop = step.start ? 0 : at === 3 ? 6 : -1;
+        layers();
+        if (stop > 0) show(fig.querySelector('[data-stop-text="6"]')); else welcome();
+      }
+    }).then(function (made) {
+      var bar = fig.querySelector('.kvm-bar'), sizes = fig.querySelector('.tv-zoom');
+      chart = made;
+      if (!bar || !sizes) return;
+      Array.prototype.forEach.call(bar.children, function (el) { el.setAttribute('data-drawing', 'map'); });
+      bar.removeAttribute('data-drawing');
+      bar.appendChild(sizes);
+    });
+  }
   function welcome() {
     card.textContent = '';
     var h = document.createElement('h4'), p = document.createElement('p');
@@ -135,4 +179,5 @@ BP.figure('fig-travel', function (fig, kit) {
   welcome();
   layers();
   draw();
+  if (window.KV && window.KV.chart) window.KV.chart().then(function () { return india(map); }).catch(function (error) { console.error('KalaVigyan map of India', error); });
 });

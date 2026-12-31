@@ -4,14 +4,14 @@ import { createServer } from "node:http";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 
 import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
-import { comparePages, compareSeen, compareUses } from "./compare.mjs";
-import { correctedIn, correctionsFor, sortedCorrections } from "./corrections.mjs";
+import { comparePages, compareSeen, compareUses, lostTwice, replacedFaults } from "./compare.mjs";
+import { correctedIn, correctionsFor, coversFor, freedFor, replacedFor, replacedIn, saidFor, saidRight, shapedIn, shapeFaults, shapesFor, sortedCorrections, uncoveredIn } from "./corrections.mjs";
 import { namesOf } from "./names.mjs";
-import { installEyes, servedItems } from "./page.mjs";
+import { installEyes, openedByKit, servedItems } from "./page.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const FRONTEND = join(ROOT, "frontend");
@@ -19,17 +19,20 @@ const { chromium } = createRequire(join(FRONTEND, "package.json"))("@playwright/
 const { values, positionals } = parseArgs({ allowPositionals: true, options: { against: { type: "string", default: "origin/main" }, old: { type: "string" }, new: { type: "string" }, out: { type: "string", default: join(tmpdir(), "nothing-lost") }, all: { type: "boolean", default: false } } });
 const local = !values.new;
 const WIDTHS = [360, 1440, 1920];
+const READINGS = 4;
 const PER_LIST = values.all ? Infinity : 25;
-const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn})`;
+const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn}, window.kvShapedIn = ${shapedIn}, window.kvReplacedIn = ${replacedIn}, window.kvUncoveredIn = ${uncoveredIn})`;
 const CORRECTIONS = JSON.parse(readFileSync(join(ROOT, "tools", "nothing_lost", "corrections.json"), "utf8"));
 const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
+
+const SERVING = ["frontend/public/monographs", "frontend/app/monographs/wide", "frontend/app/wide-tokens.css", "frontend/lib/server/builtPageWide.ts"];
 
 function mainFolder() {
   const folder = mkdtempSync(join(tmpdir(), "nothing-lost-main-"));
   const packed = join(folder, "main.tar");
-  execFileSync("git", ["archive", "--format=tar", "-o", packed, values.against, "frontend/public/monographs"], { cwd: ROOT });
+  execFileSync("git", ["archive", "--format=tar", "-o", packed, values.against, ...SERVING], { cwd: ROOT });
   execFileSync("tar", ["-xf", "main.tar"], { cwd: folder });
-  return join(folder, "frontend", "public");
+  return join(folder, "frontend");
 }
 
 function serve(folder, page) {
@@ -49,7 +52,7 @@ function serve(folder, page) {
   return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
 }
 
-async function opened(browser, url, width, { known, corrections = [], side = "was", still = false } = {}) {
+async function opened(browser, url, width, { known, corrections = [], shapes = [], covers = [], replaced = [], freed = [], side = "was", still = false } = {}) {
   const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
   const page = await context.newPage();
   const errors = [];
@@ -76,7 +79,14 @@ async function opened(browser, url, width, { known, corrections = [], side = "wa
   if (!still) await drawnOut(page);
   await page.clock.fastForward(6000);
   await page.evaluate(NAMES);
-  await page.evaluate(installEyes, { known, corrections, side });
+  if (!still && (await page.evaluate(openedByKit))) await drawnOut(page);
+  const uncovered = await page.evaluate((list) => window.kvUncoveredIn(document.querySelector("main"), list), covers);
+  covers.forEach((one, at) => uncovered[at] || errors.push(`covered ${one.covered}: no button "${one.by}" is shown in it`));
+  if (covers.length) {
+    await page.clock.fastForward(5000);
+    await drawnOut(page);
+  }
+  await page.evaluate(installEyes, { known, corrections, shapes, replaced, freed, side });
   return { context, page, errors };
 }
 
@@ -97,6 +107,9 @@ async function settled(page) {
   }
 }
 
+const DAY = 86_400_000;
+const MORNING = Date.UTC(2027, 0, 1, 9);
+
 async function used(page) {
   const results = [];
   const count = await page.evaluate(() => window.kvEyes.count());
@@ -104,6 +117,7 @@ async function used(page) {
     await page.evaluate((index) => window.kvEyes.near(index), at);
     await page.waitForTimeout(60);
     await page.clock.runFor(60);
+    await page.clock.setSystemTime(MORNING + at * DAY);
     const one = await page.evaluate((index) => window.kvEyes.use(index), at);
     if (!one.skipped) {
       await page.clock.fastForward(5000);
@@ -137,14 +151,15 @@ async function drawn(browser, url) {
   return html;
 }
 
-async function lookedAt(browser, [before, now], width, corrections) {
-  const old = await opened(browser, before, width, { corrections, side: "was" });
+async function lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced) {
+  const old = await opened(browser, before, width, { corrections, shapes, replaced, freed, side: "was" });
   const known = await old.page.evaluate(() => window.kvEyes.known());
-  const fresh = await opened(browser, now, width, { known, corrections, side: "now" });
+  const fresh = await opened(browser, now, width, { known, corrections, shapes, covers, replaced, side: "now" });
   const found = { seen: compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen())), uses: [] };
   if (width === 1440) {
     const [usedOld, usedNew] = await Promise.all([used(old.page), used(fresh.page)]);
-    found.uses = compareUses(usedOld, usedNew);
+    const right = saidRight(usedOld, usedNew, said);
+    found.uses = [...right.faults, ...compareUses(right.uses, usedNew)];
     found.controls = { before: usedOld.length, used: usedOld.filter((one) => !one.skipped).length, now: usedNew.length };
   }
   found.errors = fresh.errors.filter((error) => !old.errors.includes(error));
@@ -156,27 +171,38 @@ async function lookedAt(browser, [before, now], width, corrections) {
 async function checked(browser, blank, name, before, now) {
   const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
   const listed = correctionsFor(CORRECTIONS, name);
-  const read = async (corrections) => [await blank.evaluate(servedItems, { html: oldHtml, corrections, side: "was" }), await blank.evaluate(servedItems, { html: newHtml, corrections, side: "now" })];
+  const shapes = shapesFor(CORRECTIONS, name);
+  const covers = coversFor(CORRECTIONS, name);
+  const said = saidFor(CORRECTIONS, name);
+  const freed = freedFor(CORRECTIONS, name);
+  const replaced = replacedFor(CORRECTIONS, name);
+  const read = async (corrections) => [await blank.evaluate(servedItems, { html: oldHtml, corrections, shapes, replaced, side: "was" }), await blank.evaluate(servedItems, { html: newHtml, corrections, shapes, replaced, side: "now" })];
   const [mainText, pageText] = await read(listed);
-  const { made: corrections, idle, faults: uncorrected } = listed.length ? sortedCorrections(listed, mainText.corrected, pageText.corrected) : { made: [], idle: [], faults: [] };
+  const { made: corrections, idle, faults } = listed.length ? sortedCorrections(listed, mainText.corrected, pageText.corrected) : { made: [], idle: [], faults: [] };
   const [was, is] = corrections.length === listed.length ? [mainText, pageText] : await read(corrections);
+  const uncorrected = [...faults, ...shapeFaults(shapes, was.shaped, is.shaped), ...replacedFaults(replaced, was.swapped, is.swapped)];
   const { items, figures, fallen } = comparePages(was, is);
-  const report = { name, corrections, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
+  const report = { name, corrections, shapes, covers, said, freed, replaced, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
   for (const width of WIDTHS) {
-    let found = await lookedAt(browser, [before, now], width, corrections);
-    if (found.seen.hidden.length + found.uses.length + found.errors.length) {
-      const again = await lookedAt(browser, [before, now], width, corrections);
-      report.readTwice = [...(report.readTwice ?? []), { width, first: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
-      found = again;
+    let found = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced);
+    for (let reading = 1; reading < READINGS && found.seen.hidden.length + found.uses.length + found.errors.length; reading += 1) {
+      const again = await lookedAt(browser, [before, now], width, corrections, shapes, covers, said, freed, replaced);
+      report.readAgain = [...(report.readAgain ?? []), { width, reading, left: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
+      found = { ...again, seen: { ...again.seen, hidden: lostTwice(found.seen.hidden, again.seen.hidden) }, uses: lostTwice(found.uses, again.uses), errors: lostTwice(found.errors, again.errors) };
     }
     report.hidden[width] = found.seen;
     if (found.controls) [report.uses, report.controls] = [found.uses, found.controls];
     report.errors.push(...found.errors);
   }
   const lost = items.missing.length + items.moved.length + figures.missing.length + figures.changed.length + uncorrected.length + fallen.length + report.uses.length + report.errors.length + Object.values(report.hidden).reduce((sum, seen) => sum + seen.hidden.length, 0);
-  console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
-  for (const { width, first } of report.readTwice ?? []) console.log(`  read twice at ${width}: the first reading differed in ${first.hidden.length} things seen, ${first.uses.length} controls and ${first.errors.length} errors, kept in the report`);
+  console.log(`${lost ? "LOST" : "whole"} ${name}: ${was.items.length} pieces and ${was.figures.length} figures on main, ${figures.same} figures the same to the letter, ${figures.grown} with more in them, ${items.added.length} pieces and ${figures.added.length} figures added, ${report.controls.used} controls used on both`);
+  for (const { width, reading, left } of report.readAgain ?? []) console.log(`  read again at ${width}: after reading ${reading}, ${left.hidden.length} things seen, ${left.uses.length} controls and ${left.errors.length} errors differed, kept in the report`);
   told("corrected on purpose", corrections.map((one) => `${one.figure}: "${one.was}" is now "${one.now}": ${one.reason}`));
+  told("redrawn or moved on purpose", shapes.map((one) => `${one.redrawn ? "redrawn" : "moved"} ${one.redrawn ?? one.moved}: ${one.reason}`));
+  told("covered on purpose, read after its button is pressed", covers.map((one) => `${one.covered}, "${one.by}": ${one.reason}`));
+  told("replaced on purpose, each of its pieces told in the new one", replaced.map((one) => `${one.replaced} by ${one.by}: ${one.reason}`));
+  told("source marks that stay open now", freed.map((one) => `${one.freed}: ${one.reason}`));
+  told("a button that says a right number now", said.map((one) => `${one.said}, "${one.by}": "${one.was}" is now "${one.now}": ${one.reason}`));
   told("corrections that excuse nothing here", idle);
   told("corrections that are not there", uncorrected);
   told("missing", items.missing);
@@ -195,8 +221,9 @@ const servers = [];
 let bases;
 if (local) {
   const folder = mainFolder();
-  servers.push(await serve(folder, (_, html) => html), await serve(join(FRONTEND, "public"), (name, html) => builtPageWide(name, html, wideStyles(name, FRONTEND))));
-  bases = names.filter((name) => existsSync(join(folder, "monographs", name, "index.html"))).map((name) => [name, ...servers.map(({ base }) => `${base}/page/${name}`)]);
+  const main = await import(pathToFileURL(join(folder, "lib", "server", "builtPageWide.ts")).href);
+  servers.push(await serve(join(folder, "public"), (name, html) => main.builtPageWide(name, html, main.wideStyles(name, folder))), await serve(join(FRONTEND, "public"), (name, html) => builtPageWide(name, html, wideStyles(name, FRONTEND))));
+  bases = names.filter((name) => existsSync(join(folder, "public", "monographs", name, "index.html"))).map((name) => [name, ...servers.map(({ base }) => `${base}/page/${name}`)]);
 } else bases = names.map((path) => [path, new URL(path, values.old).href, new URL(path, values.new).href]);
 
 const browser = await chromium.launch();

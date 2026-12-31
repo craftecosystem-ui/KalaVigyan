@@ -896,6 +896,11 @@
           "sourceId": "7365bdde-ae11-5767-8d23-04f9e25dcbc3",
           "quote": "Table - 1: Mutagenicity ratio of dyes (1g/100ml) with strain TA 100 of",
           "locator": "p. 124, Table 1, line 150"
+        },
+        {
+          "sourceId": "7365bdde-ae11-5767-8d23-04f9e25dcbc3",
+          "quote": "Dye Concentration of dyes (μl) 2 5 10 50 100 Red 12 B - - - 1.3 1.8",
+          "locator": "p. 124, Table 1, row Red 12 B, line 154"
         }
       ]
     },
@@ -1793,6 +1798,11 @@
           "sourceId": "3f3e43c7-aa3f-5d3e-bc74-87ca4d827a01",
           "quote": "The areas of the motif that are white are first stamped with the Dabu paste",
           "locator": "Craft Revival Trust New Delhi, India"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
         }
       ]
     },
@@ -1822,15 +1832,52 @@
     },
     "fc171f10-5e93-56be-a4a1-846cf04c05d7": {
       "text": "Conservators report that in surviving historical cottons the dark brown and black areas are frequently brittle or have fallen out while adjacent red areas survive.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "48b62f2d-8780-58ba-bd32-94e017e04d4d",
+          "quote": "The dark brown printed areas were especially brittle resulting in the powdering of the cotton fabric in these areas",
+          "locator": "on a palampore bedspread pieced from printed cottons"
+        },
+        {
+          "sourceId": "3ff75c01-8ea9-5b38-b36c-d6656f8cbc31",
+          "quote": "In most cases the textile has degraded along the black outline in the print.",
+          "locator": "paragraph 9"
+        },
+        {
+          "sourceId": "cd5ec103-a69b-5f67-92a3-a0282eeb695a",
+          "quote": "the holes corresponded with the parts of the print that were dyed black. It was like they had been expertly cut out, as the other colours were fine and intact",
+          "locator": "first paragraph"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": null
+        }
+      ]
     },
     "9865720f-969f-52b6-a30c-98fc4980729c": {
       "text": "Controlled spreading preserves fine lines and registration of the design.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "e62dc557-d312-58d1-8765-63219dd05b8d",
+          "quote": "allowing it to be applied to a fabric surface without spreading and keep the pattern outlines even under strong pressure",
+          "locator": "abstract, p. 99"
+        },
+        {
+          "sourceId": "f9a7ea9b-b7cf-563f-9f90-bdbe55ff2586",
+          "quote": "A successfully printed fabric comprises exact colour, sharpness of mark, degree of penetration, levelness, suppleness, colour yield and retaining white ground, all of these factors heavily rely on the viscosity of the print paste and its rheological behaviour [4,5].",
+          "locator": "PDF p. 1"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "5f7bf9dc-daa9-500b-8a9a-ff79a80816ae": {
       "text": "Dye-bath tests with one madder extract on samples mordanted separately with aluminium, iron and tin give distinctly different hues.",
@@ -1846,6 +1893,11 @@
           "sourceId": "89bc4797-56eb-5ca0-8060-d62a709460d7",
           "quote": "Natural mordant dyes can be either monogenetic or polygenetic; the former produces only one color regardless of the mordant used, while the latter produces different colors (e.g., logwood, alizarin, fustic, and cochineal).",
           "locator": "lines 123-126"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": null
         }
       ]
     },
@@ -1868,9 +1920,25 @@
     },
     "61b512f5-9487-56b0-9f3c-e857c7e2f71e": {
       "text": "Insoluble indigo trapped in the fibre is wash-fast; repeated dip-and-air cycles deepen the shade.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "Indigo has poor affinity to the fabric in the presence of water, so the first 'dip' gives a pale sky blue shade. In order to get darker indigo blue, th e fabric is again dipped in the tank, pulled out and oxidized. This proce ss is repeated till the desired dark shade is achieved.",
+          "locator": "Application 183, (J) method of production, p. 22"
+        },
+        {
+          "sourceId": "8a32aea5-44f7-5a50-942b-97534f0e5d8e",
+          "quote": "Then, when the fabric is exposed to air, the dye oxidizes to the insoluble blue form, adhering to the fibers permanently.",
+          "locator": "§ \"Indian Block-Printed Textiles: Past and Present\""
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "The indigo vat"
+        }
+      ]
     },
     "e27079e0-7c85-52a4-a67c-ccea40ceb8d8": {
       "text": "Iron acetate with myrobalan tannin produced a darker purple.",
@@ -1908,21 +1976,79 @@
     },
     "7de5eb3a-237d-5690-9dc8-836d33f8905c": {
       "text": "Iron-blacked areas of old textiles are often weaker or lost first, attributed to iron-catalysed degradation of cellulose.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "This is why iron-printed areas of very old Indian textiles are sometimes the first to deteriorate.",
+          "locator": "section on iron, properties"
+        },
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "the iron ions catalyse the degradation of cotton",
+          "locator": "section on iron, properties"
+        },
+        {
+          "sourceId": "aa1e909e-9bd5-52bc-b7eb-9a9b4a04cd01",
+          "quote": "When environmental conditions are met, the iron-catalyst reaction decomposes the fibre, making it weak and brittle3)5).",
+          "locator": "PDF p. 1"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Iron as a mordant"
+        }
+      ]
     },
     "b49a35dd-d163-52a7-b3c5-b664e43d7121": {
       "text": "Iron-tannin black gives the outlines and black grounds of the print.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "af6e9c09-6f34-56f8-b4a3-939d6de20300",
+          "quote": "These documentations record the widespread use of Kasim, which is the fermented black dye, for making black outlines of motifs in designs by means of hand painting and printing.",
+          "locator": "Page 35, Introduction"
+        },
+        {
+          "sourceId": "b66b6af6-2390-5101-a680-943cfa3aba47",
+          "quote": "Syahi means 'black ink'.The syahi printing past is prepared by kaccha loha (raw iron), Gur (jagarry) and water.The syahi is mostly used for rekh outline.",
+          "locator": "Kaur, DABU - A unique style of mud printing, communities, conclusion and appendix, pp. 161-162"
+        },
+        {
+          "sourceId": "2d2ec8a2-2f1d-53e7-8f6b-e7d9aae196a7",
+          "quote": "Bagru typically features darker, more saturated backgrounds ~ deep indigo, rust red, earthy black.",
+          "locator": "Section comparing Bagru with Sanganer"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "17497491-8b5c-5e27-afc0-cef1f4bb233c": {
       "text": "Printing different mordants lets a single dye bath produce reds, purples, browns and blacks in one operation.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
+          "quote": "This is red, rose, or pink coloured, when alumina is used; black, violet, or lilac, with iron, and chocolate, when a mixture of both these is made use of.",
+          "locator": "p. 274"
+        },
+        {
+          "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
+          "quote": "a dye-beck containing one and the self-same dye stuff (say madder) will produce, upon variously mordanted fabrics, very varying colours.",
+          "locator": "p. 274"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "e618526a-f966-528e-bfdf-3db203540dd4": {
       "text": "Sun exposure bleaches the cloth by oxidation.",
@@ -1944,9 +2070,25 @@
     },
     "9897a466-2349-5506-a5b2-76fe59485beb": {
       "text": "The insoluble complex resists washing, giving a durable red.",
-      "field": "OVERVIEW",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "888962c3-14d0-587b-9a25-42f84ebae198",
+          "quote": "The cloth when taken from the red dye will be found to be a dark red in the parts which were coated with the alum solution, and a much paler red in the other parts. This pale red will disappear entirely with bleaching, while the other and darker red remains permanent.",
+          "locator": "p. 7, lines 389-391"
+        },
+        {
+          "sourceId": "9187df8b-62e3-510a-ba5d-827ec098c84c",
+          "quote": "Mordants, which are metal salts that form an insoluble complex with dye molecules, include potassium aluminum sulfate (alum), copper sulfate, potassium dichromate, and ferrous sulfate.",
+          "locator": "§ \"2 THE MORDANT-DYE COMPLEX\""
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "77229968-9145-5fda-89ff-d0547bd54d7d": {
       "text": "The tannin-treated cotton retains more of the printed metal mordant, allowing deeper, faster colours.",
@@ -1962,6 +2104,11 @@
           "sourceId": "89bc4797-56eb-5ca0-8060-d62a709460d7",
           "quote": "Tannin-containing mordants were discovered to be effective when applied to cotton fibers because they improved the way the dye adhered to the fabric",
           "locator": "lines 63-65"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
         }
       ]
     },
@@ -2370,6 +2517,11 @@
           "sourceId": "5cab4b58-4ff3-5cc0-98d7-2e9403d34332",
           "quote": "Dyeing with blue colour looally oalled *Neel Rangai",
           "locator": "line 367"
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "The indigo vat"
         }
       ]
     },
@@ -2822,9 +2974,25 @@
     },
     "9de0da7e-1812-586a-89d6-fa991d10e5d3": {
       "text": "A working vat is yellowish-green, often with a coppery surface film, not blue.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "d252659b-025c-57be-8257-32689291013d",
+          "quote": "On gently stirring the liquor, it is seen to possess a greenish-yellow colour, interspersed with blue veins",
+          "locator": "chap. XIII, on a vat in fermentation"
+        },
+        {
+          "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
+          "quote": "in contact with air becomes covered with a coppery-looking thin film of regenerated (re-oxidised) indigotin.",
+          "locator": "p. 440"
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "The indigo vat"
+        }
+      ]
     },
     "c6241627-a3c6-55d2-8c53-7994e05efef4": {
       "text": "After dyeing, the alum-printed areas are red, while unprinted areas take only a weak stain.",
@@ -2840,50 +3008,147 @@
           "sourceId": "cea9c896-db5b-5a4a-b7d2-5fcf2f0ca25e",
           "quote": "Alizaria often 'over dyes\" the sun printed area giving an of-white or yellow tiage all over the fabric which makes the priat look dull.",
           "locator": "lines 431-433"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
         }
       ]
     },
     "874906b0-caa9-56f9-89db-72a26b852268": {
       "text": "After the harda bath the cloth takes on a pale yellowish tint.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "b66b6af6-2390-5101-a680-943cfa3aba47",
+          "quote": "Harda is a fruit that is considered to be the most important element of printing and dyeing technique of Bagru. This fruit along with its seed is powdered and mixed with water. Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+          "locator": "book page 25"
+        },
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "Pila Karana Solution: - This is used to give creamish yellow colour to the fabric. It is made of harda powder.",
+          "locator": "Application 183, (J) emulsions and pastes, p. 24"
+        }
+      ]
     },
     "f2901041-59b1-5e25-9ca5-29301e7e7532": {
       "text": "Areas with no printed mordant pick up a pale, loosely held stain.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "888962c3-14d0-587b-9a25-42f84ebae198",
+          "quote": "The cloth when taken from the red dye will be found to be a dark red in the parts which were coated with the alum solution, and a much paler red in the other parts. This pale red will disappear entirely with bleaching, while the other and darker red remains permanent.",
+          "locator": "p. 7, lines 389-391"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "f61c5d1d-8a4b-528b-8058-0c1c008c5d03": {
       "text": "European dyers using woad (Isatis tinctoria) left fermenting vats with wood ash, and cloth came out of the liquor green before turning blue in the open.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "90fa4bc5-e6d9-5d70-a314-250f2a8a0720",
+          "quote": "It dyes woollen cloth a greenish colour which changes to a deep blue in the air.",
+          "locator": "p. 75, Woad"
+        },
+        {
+          "sourceId": "40a07e47-9450-5224-9b6b-72929040cc9e",
+          "quote": "only requiring warm water and the addition of wheat bran, wood ash lye, and slaked lime to the two sources of indigo",
+          "locator": "conclusions"
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": null
+        }
+      ]
     },
     "c9d61925-68ee-5ddd-be84-a339a04a214c": {
       "text": "Impressions from a well-thickened paste have crisp edges without haloes.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "e62dc557-d312-58d1-8765-63219dd05b8d",
+          "quote": "allowing it to be applied to a fabric surface without spreading and keep the pattern outlines even under strong pressure",
+          "locator": "abstract, p. 99"
+        },
+        {
+          "sourceId": "e62dc557-d312-58d1-8765-63219dd05b8d",
+          "quote": "its viscosity must be high enough to avoid quick diffusion or flushing of the colour through the fabric, which would result in the poor print definition",
+          "locator": "abstract, p. 99"
+        }
+      ]
     },
     "c7a08ece-aed5-5058-ac79-e4a1fc0188b1": {
       "text": "In the same madder-type bath, iron-printed areas turn purple, brown or near-black instead of red.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "With madder, iron produces deep purple-black instead of red.",
+          "locator": "section on iron, effect on colour"
+        },
+        {
+          "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
+          "quote": "black, violet, or lilac, with iron",
+          "locator": "p. 274"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Madders and other Rubiaceae"
+        }
+      ]
     },
     "7b47cde4-6a4f-5512-a2a6-dc3e7694aa86": {
       "text": "Indigo is reduced in an alkaline vat — traditionally by fermentation, with lime — to make it soluble.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "c06344d7-c72f-58e4-9e99-5394f899828c",
+          "quote": "Natural indigo is not water-soluble in its oxidized blue state. Master dyers reduce the dye in an alkaline fermentation bath using slaked lime and jaggery molasses.",
+          "locator": "Section 5, indigo vat"
+        },
+        {
+          "sourceId": "48309f78-3f0e-511e-a874-703135c913a6",
+          "quote": "The resulting indigo-reduced fermentation mixture is maintained at a pH greater than 10.3-10.5 by adding lime hydrate",
+          "locator": "§ \"Traditional Procedures for Indigo Dyeing in Japan\""
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "The indigo vat"
+        }
+      ]
     },
     "fd38a211-0b1a-58db-b91a-96ebe3af7b12": {
       "text": "Sawdust or fine powdered dung is sprinkled on the wet paste.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "2d2ec8a2-2f1d-53e7-8f6b-e7d9aae196a7",
+          "quote": "While the paste is still wet, fine sawdust or wheat chaff is sprinkled liberally over the surface. This is one of the visual signatures of dabu printing ~ the tiny particles embed themselves in the resist and later leave a distinctive speckled or granular texture on the undyed areas.",
+          "locator": "Section on printing"
+        },
+        {
+          "sourceId": "1ceea0f9-f7ab-5146-9161-83f1778903f1",
+          "quote": "As Dabu printing is completed, sa w dust is sprinkled over the cloth before the prints dries completely to avoid sticking with each other.",
+          "locator": "Raj and Choudhuri, p. 26"
+        }
+      ]
     },
     "a94112c6-5d22-5dc7-8a73-991322ba6fdf": {
       "text": "Scrap iron is left to ferment with jaggery (or molasses) and water for days to weeks, giving an iron-rich liquor.",
@@ -2904,50 +3169,177 @@
           "sourceId": "cf986c37-7c91-50e3-82ee-d146eaf061ab",
           "quote": "prepared using scrap iron, horseshoes and Gur (jaggery) in an earthenware vessel",
           "locator": "line 7"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Iron as a mordant"
         }
       ]
     },
     "d40957aa-8b04-5909-b640-5543acb3a161": {
       "text": "The alum paste is printed with a carved wooden block wherever red is wanted.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "c1fa6a39-5386-5d7d-8623-393e1e61f6db",
+          "quote": "This smooth paste called Pa, is printed with blocks which have been carved so that the printing portion of the raised face is patterned only, with the areas of the design called mavi, where red is required.",
+          "locator": "Application 1050, method of production, p. 11"
+        },
+        {
+          "sourceId": "9682886a-5f19-5381-a90d-03f8a02f9eb9",
+          "quote": "The Alum red tinted printing paste is taken in colour tray. This alum solution is taken by the blocks from the trays and printed where ever red colour is necessary.",
+          "locator": "Printing with alum solution"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "51c0bfea-9739-51fa-89aa-07c164bbde71": {
       "text": "The cloth is steeped in a bath of ground harda (myrobalan, fruit of Terminalia chebula) and dried before printing.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "c1fa6a39-5386-5d7d-8623-393e1e61f6db",
+          "quote": "The soft cleaned cloth now undergoes a soak in Harde, a yellow astringent paste made from the dried powdered fruits of the Myroballan tree, Terminalia Chebula. Used widely in ayurvedic medicines",
+          "locator": "Application 1050, method of production, p. 10"
+        },
+        {
+          "sourceId": "822de92d-ff35-52e1-a8dd-faed5a1f46f5",
+          "quote": "This is done by soaking the fabric in harda solution, pounding the fabric with the feet, removing from the solution, drying and beating the dried fabric to dust off extra harda powder.",
+          "locator": "p. 95, printing process"
+        },
+        {
+          "sourceId": "9682886a-5f19-5381-a90d-03f8a02f9eb9",
+          "quote": "The gum mixed black colour is taken in colour trays. The dried myrobalan cloth is spread tightly on the printing table. The black colour is taken by a wooden block from the colour tray and printing usually outlines of the design.",
+          "locator": "Printing with black colour"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Tannins: myrobalans"
+        }
+      ]
     },
     "3d999c32-43b2-5b54-838d-9c90e531a5e4": {
       "text": "The dusted paste dries to a firm crust that develops fine cracks as the cloth is handled.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "c06344d7-c72f-58e4-9e99-5394f899828c",
+          "quote": "mud paste bakes and hardens firmly into the cotton weave over three to four hours. During this solar curing, the mud crust shrinks slightly, forming microscopic fissures and hairline cracks across the surface.",
+          "locator": "Section 4, drying"
+        },
+        {
+          "sourceId": "af6ad970-e6df-57ef-ad72-926226afb8c4",
+          "quote": "An experienced dyer always unfold the pleats neatly and gently to avoid cracking of 'Dhabu'.",
+          "locator": "Application 183, method of production, indigo dyeing, pp. 21-22"
+        }
+      ]
     },
     "50f83c97-2663-53bc-8849-cafa82fc3183": {
       "text": "The dyed cloth is washed repeatedly in running water.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "02386288-82d1-5344-a0fc-303a15cb2120",
+          "quote": "Washing and the Fields of Colour Known in Bagru as dhulai Printed cloth is washed in running water",
+          "locator": "How the cloth is printed"
+        },
+        {
+          "sourceId": "d6177aad-814a-5aef-80d7-9bbbf5bd168b",
+          "quote": "It was the traditional washing of the cloth many times due to abundant water and drying in the open sun gave the Sanganer printing a characteristic touch.",
+          "locator": "lines 163-165"
+        },
+        {
+          "sourceId": "73e1a816-ec3b-54f8-ac93-e1a6ca64803c",
+          "quote": "The printer washed the dyed fabric in the running river water and allowed to dry in the scorching sun with sprinkling of water time to time. This resulted in a bright white background and clear richly coloured butis and butahs.",
+          "locator": "line 8"
+        }
+      ]
     },
     "19dfc4b4-7fa9-575d-a708-7f4794bef4ed": {
       "text": "The iron liquor is printed with outline blocks on the harda-treated cloth.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "b66b6af6-2390-5101-a680-943cfa3aba47",
+          "quote": "Syahi means 'black ink'.The syahi printing past is prepared by kaccha loha (raw iron), Gur (jagarry) and water.The syahi is mostly used for rekh outline.",
+          "locator": "Kaur, DABU - A unique style of mud printing, communities, conclusion and appendix, pp. 161-162"
+        },
+        {
+          "sourceId": "9682886a-5f19-5381-a90d-03f8a02f9eb9",
+          "quote": "The gum mixed black colour is taken in colour trays. The dried myrobalan cloth is spread tightly on the printing table. The black colour is taken by a wooden block from the colour tray and printing usually outlines of the design.",
+          "locator": "Printing with black colour"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "db590416-c48d-5d6a-baeb-acc883e73a09": {
       "text": "The mud paste is block-printed on areas that must stay undyed.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "21edf3c5-ed15-558e-bdf4-7cb3a2caf634",
+          "quote": "The patterning for the blue fragment was created by block printing a resist to the areas designated to remain undyed",
+          "locator": "paragraph 12"
+        },
+        {
+          "sourceId": "3f3e43c7-aa3f-5d3e-bc74-87ca4d827a01",
+          "quote": "The areas of the motif that are white are first stamped with the Dabu paste",
+          "locator": "Craft Revival Trust New Delhi, India"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "2b7c7341-ce89-5887-ad06-5dc2a0963444": {
       "text": "The printed cloth is simmered in a bath of madder-type dye — traditionally Rubia roots or Morinda, today often synthetic alizarin — whose colourants are hydroxyanthraquinones.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "c1fa6a39-5386-5d7d-8623-393e1e61f6db",
+          "quote": "The cloth is boiled in a solution of tamarix (from the dhawri tree) and either madder root powder or al root powder and is then washed and sun-dried.",
+          "locator": "Application 1050, method of production, p. 11"
+        },
+        {
+          "sourceId": "8a32aea5-44f7-5a50-942b-97534f0e5d8e",
+          "quote": "In India today, most artisans often use synthetic alizarin-an orange or red crystalline compound-though a discerning customer sometimes requests both Al and munjeet.",
+          "locator": "§ \"Indian Block-Printed Textiles: Past and Present\""
+        },
+        {
+          "sourceId": "5faf3e7a-1444-5db0-bd0f-a52c4cce3503",
+          "quote": "Alizarin (also known as 1,2-dihydroxyanthraquinone, Mordant Red 11, C.I. 58000, and Turkey Red[4]) is an organic compound with formula C14H8O4 that has been used throughout history as a red dye, principally for dyeing textile fabrics.",
+          "locator": "paragraph 33"
+        },
+        {
+          "sourceId": "1a8dbb9c-43f1-5bb9-b604-eedcd8662796",
+          "quote": "a more comprehensive definition includes the other hydroxyanthraquinone dyes that complex as well.",
+          "locator": "PDF p. 175"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Madders and other Rubiaceae"
+        }
+      ]
     },
     "144839e7-403f-5d79-ac7e-1cae150f34ea": {
       "text": "The printed lines turn grey-black almost immediately, before any dye bath.",
@@ -2968,9 +3360,25 @@
     },
     "a0bde835-04c0-52f1-8440-9fc14d0c2eba": {
       "text": "The printer charges the carved block from a pad and strikes it firmly onto the cloth.",
-      "field": "PROCESS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "Inside this vessel is thick cloth pad saturated with dye. The block is pressed on to this pad and motif is then stamped on to the fabric.",
+          "locator": "Application 183, (J) method of production, p. 21"
+        },
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "To the upper side of the bunta is fixed a wooden handle with which the block is held and over which the printer strikes, to transfer the impression of the motif to the cloth.",
+          "locator": "Application 183, (J) tools, p. 24"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "f2da8e02-3bd6-53a5-99e7-e653dc2b7364": {
       "text": "27Al solid-state NMR of oiled-and-alumed calico and replica Turkey red indicates aluminium in a six-fold coordination complex with oxygen; aluminium not in the lake likely remains as carboxylates.",
@@ -3581,6 +3989,11 @@
         {
           "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
           "quote": "tepid bath of cow-dung.",
+          "locator": "p. 294, line 13585"
+        },
+        {
+          "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
+          "quote": "substituting for water a tepid bath of cow-dung.",
           "locator": "p. 294, line 13585"
         }
       ]
@@ -4208,6 +4621,11 @@
           "sourceId": "5cab4b58-4ff3-5cc0-98d7-2e9403d34332",
           "quote": "the dye reacts with two mordents at two diiTerent locations on the same print grvhg two different shades of colours' Alizarin is used as the dye throughout Rajasthan. the colours obtained in conjunctioa with the two mordants are red (with alum) and black (with ferrous)",
           "locator": "lines 419-423"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
         }
       ]
     },
@@ -5452,6 +5870,11 @@
           "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
           "quote": "Therefore, the fermentation procedure has been replaced with chemical reduction using sodium dithionite (Na2S2O2).",
           "locator": "Introduction, lines 162-163"
+        },
+        {
+          "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
+          "quote": "Therefore, the fermentation procedure has been replaced with chemical reduction using sodium dithionite (Na 2 S 2 O 2 ).",
+          "locator": "§ \"Introduction\""
         }
       ]
     },
@@ -5670,6 +6093,11 @@
           "sourceId": "89bc4797-56eb-5ca0-8060-d62a709460d7",
           "quote": "To improve the dyeing qualities, mordants bond the dye to the fabric and alter the pH of the medium. The majority of natural dyes require a mordant agent to fix the color to the fiber and increase its fastness.",
           "locator": "lines 140-143"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
         }
       ]
     },
@@ -5677,43 +6105,190 @@
       "text": "High viscosity slows capillary wicking of liquid along yarns, so the paste stays where it is placed.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "7f3ec146-39d5-57ae-ac63-64c344be3af0",
+          "quote": "Colourants used in printing contain dyes thickened to prevent the colour from spreading by capillary attraction beyond the limits of a pattern or design.",
+          "locator": "paragraph 2"
+        },
+        {
+          "sourceId": "e62dc557-d312-58d1-8765-63219dd05b8d",
+          "quote": "Their primary role is to keep or adhere dye particles in the desired location on the fabric",
+          "locator": "abstract, p. 99"
+        }
+      ]
     },
     "aa19437e-9db0-5a9d-8331-d85c77b4a905": {
       "text": "Hydrolysable tannins from harda adsorb onto cellulose; their phenolic hydroxyl groups can complex metal ions, acting as a bridge between fibre and mordant.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "1a8dbb9c-43f1-5bb9-b604-eedcd8662796",
+          "quote": "Tannins are polyphenolic compounds that contain many -OH groups and chelate with metals.53 They were known to improve the uptake of colour by attracting more mordant,54 probably by complexing with the metal salt.",
+          "locator": "PDF p. 47"
+        },
+        {
+          "sourceId": "30f3c371-d27f-5a6e-ba07-337d11d27324",
+          "quote": "The carbonyl, carboxyl, and hydroxyl groups in cellulosic materials can bind to tannic acid (by hydrogen bonding) as well as to metal ions [ 15 , 16 ].",
+          "locator": "§ \"Metal ion content and distribution, including uniformity, in iron-tannate dyed model textiles (XRF and SEM-EDX analysis)\""
+        },
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "They create binding sites on the fibre that attract and hold both metallic mordants and dye molecules.",
+          "locator": "section on tannins"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Tannins: myrobalans"
+        }
+      ]
     },
     "b2369b0d-6592-5de1-8ed1-981ded2c4f87": {
       "text": "In Javanese batik, hot wax is applied to cloth before dyeing; when the wax cracks, dye enters the cracks and leaves thin dark lines.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "6f4dc2fe-8961-57dc-ac8b-cac0cc560ffa",
+          "quote": "Hot wax drawn onto the cloth protects the areas it covers.",
+          "locator": "Drawing with Wax, Colouring with Dye"
+        },
+        {
+          "sourceId": "6f4dc2fe-8961-57dc-ac8b-cac0cc560ffa",
+          "quote": "a fine brown marbling produced when soga dye entered cracks in a waxed pale area",
+          "locator": "on Hadi and Sutrisni’s workshop"
+        }
+      ]
     },
     "bbafb209-45d2-5522-9ac5-03ef76e54649": {
       "text": "Iron ions react with the tannin phenolic groups on the fibre, forming dark iron–tannate complexes, the same chemistry as iron-gall ink.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "30f3c371-d27f-5a6e-ba07-337d11d27324",
+          "quote": "On combination with ferrous ions hydrolysable tannins form blue-black coloured iron(III)-tannate dye complexes; the colour being due to a reversible charge transfer across the Fe(III)-O bond in the iron(III)-tannate, or iron(III)-gallate, complex [ 2 ].",
+          "locator": "§ \"Background\""
+        },
+        {
+          "sourceId": "696b2b71-10d8-58ef-8bbc-14e1547215b2",
+          "quote": "When exposed to air, it converts to a ferric tannate, which is a darker pigment.",
+          "locator": "paragraph 4"
+        },
+        {
+          "sourceId": "74f7dab5-77a0-5b66-a6b0-a420d669465e",
+          "quote": "It is the gallic acid groups in gallotannic acid that react with iron sulfate to create the colored ferric tannate complex.",
+          "locator": "section Tannin"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Iron as a mordant"
+        }
+      ]
     },
     "8a41cd5f-4eec-5817-af1f-b365e30be313": {
       "text": "Lifted from the vat the cloth turns from green to blue as air oxidises leuco-indigo back to insoluble indigo inside the fibre.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "0e89a28c-dbc5-5771-a5c4-11f8874e79d4",
+          "quote": "The dyed cloth emerges a bright green that slowly turns blue once the dye oxidises.",
+          "locator": "paragraph 7"
+        },
+        {
+          "sourceId": "c1fa6a39-5386-5d7d-8623-393e1e61f6db",
+          "quote": "At first bright green, the cloth rapidly becomes blue as oxygen meets the dye particles on the fibres.",
+          "locator": "Application 1050, method of production, p. 12"
+        },
+        {
+          "sourceId": "84ad0382-a600-5df1-8b10-3220a1e6df1a",
+          "quote": "The fabric would first be dipped into a prepared dye vat and then exposed to air, so that the indigo white could revert into insoluble indigo blue and be bonded to the cotton fibre.",
+          "locator": "§ \"Dyeing cotton fabrics is an ancient Indian art\""
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "Chemistry of indigo"
+        }
+      ]
     },
     "a1b5302e-12a1-5390-a6fc-3cbfc37ecdf6": {
       "text": "Medieval writing ink was made by combining oak-gall extract with green vitriol (iron sulfate); the ink darkens on the page and, over centuries, can eat through the paper.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "dd789f15-b65e-52e5-a5a5-28d427e0ddb4",
+          "quote": "A typical recipe for its manufacture required an infusion of crushed oak-galls (oak apples) in water.",
+          "locator": "The development of iron gall ink"
+        },
+        {
+          "sourceId": "dd789f15-b65e-52e5-a5a5-28d427e0ddb4",
+          "quote": "copperas (ferrous sulphate produced by roasting iron pyrites)",
+          "locator": "The development of iron gall ink"
+        },
+        {
+          "sourceId": "74f7dab5-77a0-5b66-a6b0-a420d669465e",
+          "quote": "Vitriol is also referred to in recipe books as of copperas, sal martis, sulfate of iron",
+          "locator": "section Vitriol"
+        },
+        {
+          "sourceId": "dd789f15-b65e-52e5-a5a5-28d427e0ddb4",
+          "quote": "Sulphuric acid is formed as a by-product, eating away at the underlying paper.",
+          "locator": "The science"
+        },
+        {
+          "sourceId": "daa1c18a-afc7-51ff-b2f1-65b946355eee",
+          "quote": "When first applied the ink is a light brown or sepia color, but as it dries it turns purplish-black.",
+          "locator": "What is Iron Gall Ink?"
+        },
+        {
+          "sourceId": "daa1c18a-afc7-51ff-b2f1-65b946355eee",
+          "quote": "Iron gall ink was in popular use from about the 12th century",
+          "locator": "What is Iron Gall Ink?"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": null
+        }
+      ]
     },
     "877c9868-fab8-579f-8974-736cbad7fe7a": {
       "text": "Molecules carrying a hydroxyl group next to a carbonyl group can bind a metal ion between them, often forming a coloured, poorly soluble compound whose hue depends on the metal.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "9c9ad7cb-3e7f-5bdb-b41e-912b9bff4da1",
+          "quote": "first reported that the hydroxyl and the carbonyl functions in anthraquinones coordinate to the aluminium",
+          "locator": "section on mordants, on Kiel and Heertjes"
+        },
+        {
+          "sourceId": "8d46e29f-627c-5666-ad6b-10c367f01e2d",
+          "quote": "The molecular structure often considered a reference is the one proposed by Kiel and Heertjes [24], where the aluminum atom is coordinated to two alizarin ligands through one carbonyl group and the adjacent phenolate (1,9 coordination).",
+          "locator": "p. 602, section 1, lines 80-83"
+        },
+        {
+          "sourceId": "89bc4797-56eb-5ca0-8060-d62a709460d7",
+          "quote": "Natural mordant dyes can be either monogenetic or polygenetic; the former produces only one color regardless of the mordant used, while the latter produces different colors (e.g., logwood, alizarin, fustic, and cochineal).",
+          "locator": "lines 123-126"
+        },
+        {
+          "sourceId": "9187df8b-62e3-510a-ba5d-827ec098c84c",
+          "quote": "Mordants, which are metal salts that form an insoluble complex with dye molecules, include potassium aluminum sulfate (alum), copper sulfate, potassium dichromate, and ferrous sulfate.",
+          "locator": "§ \"2 THE MORDANT-DYE COMPLEX\""
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": null
+        }
+      ]
     },
     "53b936f9-3aca-5f67-9cd4-af2f15cbabc1": {
       "text": "Printers report that when the paste is thinned with extra water, outlines spread into haloes and fine details merge.",
@@ -5725,31 +6300,131 @@
       "text": "Reduced (leuco) indigo is water-soluble and diffuses into the cotton fibres while the cloth is immersed.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "48309f78-3f0e-511e-a874-703135c913a6",
+          "quote": "Although indigo is not soluble in water, leucoindigo is soluble in water.",
+          "locator": "§ \"Introduction\""
+        },
+        {
+          "sourceId": "48309f78-3f0e-511e-a874-703135c913a6",
+          "quote": "Therefore, leucoindigo penetrates textiles dipped in indigo fermentation fluid",
+          "locator": "§ \"Introduction\""
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "Chemistry of indigo"
+        }
+      ]
     },
     "0c35b976-f8b5-5840-a422-b8623b577c00": {
       "text": "Some water-insoluble colourants become soluble when chemically reduced under alkaline conditions, and revert to their insoluble coloured form when re-oxidised.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "ad6d235e-e2af-55c4-86a6-d63399e1e28f",
+          "quote": "They are insoluble in their colored form, however can undergo reduction into soluble colorless (leuco) form which has an affinity for fibre or textile to be dyed.",
+          "locator": "section 2.1.3.3"
+        },
+        {
+          "sourceId": "d252659b-025c-57be-8257-32689291013d",
+          "quote": "the property it possesses of being converted under the influence of reducing agents",
+          "locator": "chap. XIII, Theory of Indigo Dyeing"
+        },
+        {
+          "sourceId": "d252659b-025c-57be-8257-32689291013d",
+          "quote": "which is soluble in alkaline solutions.",
+          "locator": "chap. XIII, Theory of Indigo Dyeing"
+        },
+        {
+          "sourceId": "1b0ab105-f720-5bd5-b273-caddd5389033",
+          "quote": "Then, when the fabric is exposed to air, the dye oxidizes to the insoluble blue form, adhering to the fibers permanently.",
+          "locator": "para 12"
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": null
+        }
+      ]
     },
     "a9e548af-48f8-57c9-85f4-492758d3d9cf": {
       "text": "The dried clay crust physically seals the fibres so dye liquor cannot reach them; dye seeps only through the cracks.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "af6ad970-e6df-57ef-ad72-926226afb8c4",
+          "quote": "Dhabu acts as mechanical resist and prevents the penetration of dye during dyeing on areas covered with 'dhabu'.",
+          "locator": "Application 183, method of production, resist printing, p. 21"
+        },
+        {
+          "sourceId": "c06344d7-c72f-58e4-9e99-5394f899828c",
+          "quote": "the mud crust shrinks slightly, forming microscopic fissures and hairline cracks across the surface. When the cloth is later immersed in an indigo vat, tiny amounts of liquid dye seep through these micro-fissures",
+          "locator": "Section 4, drying"
+        },
+        {
+          "sourceId": "27c97df4-ec24-57ab-9f28-124bcfb02178",
+          "quote": "The most common resist used for indigo today is a mud paste called Dabu, which often displays the characteristic \"crack\" lines where the dye penetrated the cracks in the resist",
+          "locator": "paragraph 12"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "91e67dfc-f1dc-5ac3-8e54-f45ea8eab4bc": {
       "text": "The dye's adjacent hydroxyl and carbonyl groups chelate aluminium ions held on the fibre, forming an insoluble coloured metal complex (lake).",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "8d46e29f-627c-5666-ad6b-10c367f01e2d",
+          "quote": "The molecular structure often considered a reference is the one proposed by Kiel and Heertjes [24], where the aluminum atom is coordinated to two alizarin ligands through one carbonyl group and the adjacent phenolate (1,9 coordination).",
+          "locator": "p. 602, section 1, lines 80-83"
+        },
+        {
+          "sourceId": "9187df8b-62e3-510a-ba5d-827ec098c84c",
+          "quote": "The alizarin molecules are capable of forming six-member chelate rings with aluminum ions.",
+          "locator": "§ \"2 THE MORDANT-DYE COMPLEX\""
+        },
+        {
+          "sourceId": "8d46e29f-627c-5666-ad6b-10c367f01e2d",
+          "quote": "Both forms of lake 2 are neutral complexes and are therefore insoluble, which is why they are named lake pigments and were used as such in paintings.",
+          "locator": "section 4, Conclusions, lines 793-794"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Madders and other Rubiaceae"
+        }
+      ]
     },
     "d4125a05-ee5a-5c49-8bd4-fdc6a6aeec2b": {
       "text": "The same dye chelates iron instead of aluminium; the different metal complex absorbs light differently, giving a different hue.",
       "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "24972cb8-f0e4-5b9f-b9c7-81b7c8644230",
+          "quote": "madder, which with weak alumina mordants gives pink, with strong red; with weak iron mordants, lilac or violet, with strong black colours",
+          "locator": "p. 146"
+        },
+        {
+          "sourceId": "6424008e-275b-5688-b8ce-7d87a8eeaff1",
+          "quote": "The complexation effect leads to a red shift and hence to a color change of the solutions of the complexes.",
+          "locator": "section 1, lines 104-105"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Madders and other Rubiaceae"
+        }
+      ]
     },
     "7db25303-67e6-4974-a980-6ea556311df6": {
       "text": "A 2021 HPTLC study measured 4.21% ellagic acid and 6.70% gallic acid in a methanolic extract of Woodfordia fruticosa flowers.",
@@ -6406,6 +7081,16 @@
           "sourceId": "8a32aea5-44f7-5a50-942b-97534f0e5d8e",
           "quote": "These dyes are all chemically different from each other and from the more well-known dyer's madder ( Rubia tinctorum L. )",
           "locator": "§ \"Indian Block-Printed Textiles: Past and Present\""
+        },
+        {
+          "sourceId": "1b0ab105-f720-5bd5-b273-caddd5389033",
+          "quote": "Traditionally, the red dye sourced and used in India has been madder from the Rubiaceae botanical family, growing in different locales.",
+          "locator": "para 9"
+        },
+        {
+          "sourceId": "1b0ab105-f720-5bd5-b273-caddd5389033",
+          "quote": "These dyes are all chemically different from each other and from the more well-known dyer's madder (Rubia tinctorum L.), which is Middle Eastern and European in origin.",
+          "locator": "para 9"
         }
       ]
     },
@@ -6446,6 +7131,11 @@
         {
           "sourceId": "48309f78-3f0e-511e-a874-703135c913a6",
           "quote": "Therefore, leucoindigo penetrates textiles dipped in indigo fermentation fluid",
+          "locator": "§ \"Introduction\""
+        },
+        {
+          "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
+          "quote": "Indigo is reduced by the action of indigo-reducing bacteria and is transformed to leucoindigo. Indigo extraction from indigo-containing leaves is quite an effective method for enrichment of indigo dye.",
           "locator": "§ \"Introduction\""
         }
       ]
@@ -6946,15 +7636,52 @@
     },
     "2dfc7294-c5fb-5186-932c-5589c4c6ed75": {
       "text": "A solution of iron(II) salts of the organic acids formed during fermentation, thickened for printing.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "The organic acids from the fermenting jaggery dissolve the iron, producing iron acetate ~ a dark, pungent liquid that is then filtered and mixed into a printing paste.",
+          "locator": "section on iron, traditional preparation"
+        },
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "iron acetate (Fe(CH3COO)2 ~ the traditional \"kas\" or \"kasim\" made by fermenting iron in jaggery water)",
+          "locator": "section on iron, chemical forms"
+        },
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "Syahi Paste: - Syahi is essentially a fermented solution of iron and fermenting agent molasses (jiggery, gur) and gum.",
+          "locator": "Application 183, (J) emulsions and pastes, p. 24"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Iron as a mordant"
+        }
+      ]
     },
     "ac14224f-287c-56db-84a8-43d4fea96ca8": {
       "text": "Alum dissolved in water and thickened with a natural gum to a printable paste.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "1ceea0f9-f7ab-5146-9161-83f1778903f1",
+          "quote": "For making the red outline, alum, Geru and natural gum are mixed together with water to ma ke a paste. As a type of foam forms, ghee and oil is added to it.",
+          "locator": "Raj and Choudhuri, p. 27"
+        },
+        {
+          "sourceId": "f254c849-ab2e-5e88-9688-e6aa43e3ffc7",
+          "quote": "Alum is ground to a paste, mixed with gum arabic or another thickening agent, and applied to the fabric through block printing.",
+          "locator": "section on alum"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "6a93b391-62cc-5312-b5a3-f8d0882e3d60": {
       "text": "Cellulose lacks the acidic and basic side groups of protein fibres, so it binds metal mordant ions poorly on its own.",
@@ -6970,44 +7697,150 @@
           "sourceId": "89bc4797-56eb-5ca0-8060-d62a709460d7",
           "quote": "Because most natural dyes do not have a strong affinity for textile fibers, especially cellulosic, mordanting is a step that must be added to the dyeing process.",
           "locator": "lines 132-134"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
         }
       ]
     },
     "69982a35-2b04-533e-b4ff-6d3cbab3faf7": {
       "text": "Dissolved gum makes the paste viscous and sticky rather than watery.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "73e1a816-ec3b-54f8-ac93-e1a6ca64803c",
+          "quote": "Alum was mixed with sticky tree gum paste and a pinch of Geru red ochre to bring out colour in the otherwise transparent paste.",
+          "locator": "line 7"
+        },
+        {
+          "sourceId": "e62dc557-d312-58d1-8765-63219dd05b8d",
+          "quote": "These give the printing paste stickiness and plasticity",
+          "locator": "abstract, p. 99"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "f4cd8c63-4ce2-5d5c-ba9a-fc793612505e": {
       "text": "Indigo does not dissolve in water and cannot dye fibres as it is.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "ac07fcdc-89a6-51aa-92b8-ef8d00c8298f",
+          "quote": "It is insoluble in water, alcohol, or ether, but soluble in DMSO, chloroform, nitrobenzene, and concentrated sulfuric acid. The chemical formula of indigo is C16H10N2O2.",
+          "locator": "paragraph 62"
+        },
+        {
+          "sourceId": "e1bd856b-940d-5131-9dfc-7f1ba059ab65",
+          "quote": "On oxidisation, indigo white is converted into granules of indigo blue which has then to be reduced through fermentation into soluble indigo white, before dyeing can begin.",
+          "locator": "Mordanting techniques, para 6"
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "Chemistry of indigo"
+        }
+      ]
     },
     "7180a424-26ac-5059-9933-71694269df10": {
       "text": "Indigo, the blue colourant from Indigofera leaves, supplied as a solid.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "af6ad970-e6df-57ef-ad72-926226afb8c4",
+          "quote": "Indigo blue (nil) is a blue colouring matter extracted from Neel plants (Indigofera tinctoria).",
+          "locator": "Application 183, emulsions and pastes, p. 23"
+        },
+        {
+          "sourceId": "84ad0382-a600-5df1-8b10-3220a1e6df1a",
+          "quote": "Indigo was produced from the leaves of the shrub Indigofera tinctoria.",
+          "locator": "§ \"Dyeing cotton fabrics is an ancient Indian art\""
+        },
+        {
+          "sourceId": "c1fa6a39-5386-5d7d-8623-393e1e61f6db",
+          "quote": "Natural Indigo is purchased in blocks or cakes, ground to a powder and soaked before fermenting in an underground vat consisting strong alkaline lime powder, dates and carbonate of soda, plus specialty ingredients unique to each particular dyer.",
+          "locator": "GI Journal No. 188 copy (application 1050), PDF p. 7"
+        },
+        {
+          "sourceId": "0a805746-7540-538c-a22f-42ff29b4aa1c",
+          "quote": "",
+          "locator": "Chemistry of indigo"
+        }
+      ]
     },
     "0a25aee8-6752-568b-bedb-591d024f95b3": {
       "text": "Plant gums (e.g. acacia gum) are dissolved into mordant and iron pastes.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "d175aef1-349b-5a4d-9532-5b2486952f21",
+          "quote": "Unlike Bagru Black, the red dye is made with alum-based mordants or madder root, and babool or natural gum. When the dye is initially printed, it is a pale shade of brown, or beige. The red is visible only after the fabric goes through heat treatment.",
+          "locator": "Section on red, Begar"
+        },
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "Syahi Paste: - Syahi is essentially a fermented solution of iron and fermenting agent molasses (jiggery, gur) and gum.",
+          "locator": "Application 183, (J) emulsions and pastes, p. 24"
+        },
+        {
+          "sourceId": "c4583f9b-a73d-548e-965e-775ea271f1e0",
+          "quote": "The clay paste mixture used in Bagru to safeguard the base colours of the motif from the dye bath is prepared by using a combination of kalli mitti a black mud with high clay content, beden the insect eaten waste of wheat flour, chuna lime and babool gond the natural gum of the Babool tree",
+          "locator": "Description"
+        }
+      ]
     },
     "5cac81d6-adca-57b8-883a-f20fdb433b78": {
       "text": "Scoured and washed cotton cloth prepared as the printing ground.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "ed90e8f0-3af8-53c0-90b1-ad60a4a56aef",
+          "quote": "Traditionally cow dung was used for scouring. Cow dung and water are mixed together and the cloth is then left di pped in that paste overnight. The process of washing is a long one, generally carried out by the ladies.",
+          "locator": "Application 183, (J) method of production, p. 20"
+        },
+        {
+          "sourceId": "b66b6af6-2390-5101-a680-943cfa3aba47",
+          "quote": "Harda is a fruit that is considered to be the most important element of printing and dyeing technique of Bagru. This fruit along with its seed is powdered and mixed with water. Scoured fabrics are given thorough wash in this mixture giving a yellow tint to the cloth.",
+          "locator": "book page 25"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Mordants and mordanting of cellulose fibres"
+        }
+      ]
     },
     "0226107e-9ed9-54ea-80ac-bb7c282b623c": {
       "text": "Wool and silk, being proteins with carboxyl and amino side groups, take up alum readily and can be mordanted without any preliminary treatment.",
-      "field": "MATERIALS",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "d252659b-025c-57be-8257-32689291013d",
+          "quote": "this fibre has not the property, like silk and wool, of decomposing metallic salts by such a simple method as boiling in their solutions",
+          "locator": "chap. X, on mordanting cotton"
+        },
+        {
+          "sourceId": "89bc4797-56eb-5ca0-8060-d62a709460d7",
+          "quote": "Cotton needs to be mordanted since it is harder to dye than wool or silk because it lacks the amino- and carboxyl-groups that serve as attachment sites for dye molecules",
+          "locator": "lines 133-136"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": null
+        }
+      ]
     },
     "55692990-aa8d-4d6f-a919-2c0cd79fd0df": {
       "text": "A 2007 study gave Sanganer's total area as about 635.5 sq km, of which 12.9 sq km was urban, and said most of Sanganer's textile industries were concentrated in that urban area.",
@@ -10488,9 +11321,20 @@
     },
     "bb61b103-8e4a-52d0-91ac-aebf7bc9ba7e": {
       "text": "Which plant (a Rubia species, Morinda, or another source) coloured a specific historical red cannot be inferred by eye; it requires chemical analysis of the colourants.",
-      "field": "HISTORY",
+      "field": "CHEMISTRY",
       "page": "Sanganeri-Hand-Block-Printing",
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "69b1b8ca-c5c7-5e34-9a4b-d8fa2343ac6c",
+          "quote": "The analysis, based on HPLC retention time, UV/Visible spectra and molecular mass, of ancient madder (Rubia)-dyed textile extracts can identify the species used for dyeing.",
+          "locator": "abstract"
+        },
+        {
+          "sourceId": "09b706da-3ee9-5eab-b6b7-cc2a13551fbc",
+          "quote": "",
+          "locator": "Madders and other Rubiaceae"
+        }
+      ]
     },
     "b6ed4310-56b6-5c7f-826d-5500bb4d0d4a": {
       "text": "A High Court order required the polluting units to move out by 7 March 2004, but they would not relocate to Chitroli village, 42 kilometres away.",
@@ -10586,6 +11430,16 @@
           "sourceId": "df52195e-3da5-5ad2-8c08-2c2b34ded59d",
           "quote": "IIS Univ.J.A. Vol.14 (2), 150-163 (2025)",
           "locator": "line 26"
+        },
+        {
+          "sourceId": "df52195e-3da5-5ad2-8c08-2c2b34ded59d",
+          "quote": "artisans of Sanganer (50%) had mixed opinions and only half of the respondents were aware of the presence of a GI.",
+          "locator": "line 256"
+        },
+        {
+          "sourceId": "df52195e-3da5-5ad2-8c08-2c2b34ded59d",
+          "quote": "Majority of the respondents of Bagru (94%) and Sanganer (96.9%) disagreed for usage of the GI tag as a marketing tool.",
+          "locator": "line 281"
         }
       ]
     },
@@ -10695,6 +11549,16 @@
           "sourceId": "df52195e-3da5-5ad2-8c08-2c2b34ded59d",
           "quote": "they were facing stiff competition from screen-printed and digital-printed textile industries which are passing off their products as genuine block-printed products.",
           "locator": "lines 323-325"
+        },
+        {
+          "sourceId": "df52195e-3da5-5ad2-8c08-2c2b34ded59d",
+          "quote": "However, they also reported that they were facing stiff competition from screen-printed and digital-printed textile industries which are passing off their products as genuine block-printed products.",
+          "locator": "lines 284-286"
+        },
+        {
+          "sourceId": "df52195e-3da5-5ad2-8c08-2c2b34ded59d",
+          "quote": "The respondents who do not use GI as a marketing tool responded that they were not aware of GI and its utility for their business as the goodwill of the craft was enough for their buyers to purchase the products.",
+          "locator": "lines 281-284"
         }
       ]
     },
@@ -10763,6 +11627,21 @@
           "sourceId": "75f7f28a-8e42-599b-9678-c47a46243460",
           "quote": "Registration Valid Upto | 01-12-2028",
           "locator": "line 16"
+        },
+        {
+          "sourceId": "75f7f28a-8e42-599b-9678-c47a46243460",
+          "quote": "147 - GI - Renewal Letter - 22-04-2022",
+          "locator": "line 275"
+        },
+        {
+          "sourceId": "75f7f28a-8e42-599b-9678-c47a46243460",
+          "quote": "147 - GI - Renewal Details - 08-01-2019",
+          "locator": "line 276"
+        },
+        {
+          "sourceId": "75f7f28a-8e42-599b-9678-c47a46243460",
+          "quote": "147 - GI - Renewal Notice - 19-01-2018",
+          "locator": "line 277"
         }
       ]
     },
@@ -25894,6 +26773,59 @@
           "locator": "§ \"Craft Revival Trust New Delhi, India\""
         }
       ]
+    },
+    "1fac1254-3647-531d-b434-7d24aeee602a": {
+      "text": "The GI registry's document list for application 147 includes a certificate of registration dated 19 March 2009.",
+      "field": "ECONOMICS",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "citations": [
+        {
+          "sourceId": "75f7f28a-8e42-599b-9678-c47a46243460",
+          "quote": "147 - Certificate of Registration - 19-03-2009",
+          "locator": "line 287"
+        }
+      ]
+    },
+    "a026f5b6-201b-563f-bdb1-1615e9b71645": {
+      "text": "In the traditional Japanese procedure, the indigo fermentation mixture is maintained above pH 10.3-10.5 by adding lime hydrate.",
+      "field": "MATERIALS",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "citations": [
+        {
+          "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
+          "quote": "The resulting indigo-reduced fermentation mixture is maintained at a pH greater than 10.3-10.5 by adding lime hydrate (Ca(OH) 2 ) and is stirred once daily.",
+          "locator": "§ \"Traditional Procedures for Indigo Dyeing in Japan\""
+        }
+      ]
+    },
+    "a5761723-d8b3-5547-aa5c-919a865593de": {
+      "text": "Indigo is not soluble in water whereas leucoindigo is; indigo is transformed to leucoindigo by indigo-reducing bacteria.",
+      "field": "MATERIALS",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "citations": [
+        {
+          "sourceId": "96fcec75-0cb1-5e32-8e43-f1f1ca5c940c",
+          "quote": "Indigo is transformed to leucoindigo by the action of indigo-reducing bacteria (indigo → leucoindigo) ( Figure 1 ). Although indigo is not soluble in water, leucoindigo is soluble in water.",
+          "locator": "§ \"Introduction\""
+        }
+      ]
+    },
+    "3b496f4d-f5c3-410c-b58f-098b6f3eb372": {
+      "text": "In a study of dyeing cotton with madder, 20% harda and 20% potash alum in combination impaired the colour fastness to washing and crocking, and 10% of each, applied in sequence, was the better option.",
+      "field": "CHEMISTRY",
+      "page": "Bagru-Hand-Block-Print",
+      "citations": [
+        {
+          "sourceId": "ae30fce8-f590-5cb5-9a8f-f979f376f118",
+          "quote": "the application of 20% harda and 20% potash alum in combination impairs the colour fastness to washing and crocking, and hence 10% harda and 10% potash alum combination applied in sequence as a double mordant is found to be the better option in this case.",
+          "locator": "page 20, section 2.2.3"
+        },
+        {
+          "sourceId": "ae30fce8-f590-5cb5-9a8f-f979f376f118",
+          "quote": "2.2.2 Study of mordanting and dyeing process variables for dyeing cotton with madder (Rubia)",
+          "locator": "page 18, heading"
+        }
+      ]
     }
   },
   "sources": {
@@ -26888,13 +27820,16 @@
     },
     "09b706da-3ee9-5eab-b6b7-cc2a13551fbc": {
       "title": "Cardon, D. Natural Dyes: Sources, Tradition, Technology and Science. Archetype Publications, 2007.",
-      "authors": [],
+      "authors": [
+        "A book whose words are not yet read here"
+      ],
       "publisher": null,
       "year": null,
       "url": null,
       "kind": "BOOK",
-      "reliability": "C",
-      "page": "Sanganeri-Hand-Block-Printing"
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "group": "Scholarship"
     },
     "1777dcee-24a7-53d0-9fcb-75dfbbb09897": {
       "title": "Bleaching cotton in textile conservation: a closer look using atomic force microscopy",
@@ -26939,13 +27874,16 @@
     },
     "0a805746-7540-538c-a22f-42ff29b4aa1c": {
       "title": "Balfour-Paul, J. Indigo. British Museum Press, 1998.",
-      "authors": [],
+      "authors": [
+        "A book whose words are not yet read here"
+      ],
       "publisher": null,
       "year": null,
       "url": null,
       "kind": "BOOK",
-      "reliability": "C",
-      "page": "Sanganeri-Hand-Block-Printing"
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing",
+      "group": "Scholarship"
     },
     "24972cb8-f0e4-5b9f-b9c7-81b7c8644230": {
       "title": "A practical handbook of dyeing and calico-printing. With eleven page-plates, forty-seven specimens of dyed and printed fabrics, and thirty-eight woodcuts",
@@ -29264,6 +30202,224 @@
       "kind": "PAPER",
       "reliability": "B",
       "page": "Block-Printing-Of-Akola"
+    },
+    "ae30fce8-f590-5cb5-9a8f-f979f376f118": {
+      "title": "Bio-Dyes, Bio-Mordants and Bio-Finishes: Scientific Analysis for Their Application on Textiles",
+      "authors": [
+        "Ashis Kumar Samanta"
+      ],
+      "publisher": "IntechOpen",
+      "year": 2020,
+      "url": "https://doi.org/10.5772/intechopen.92601",
+      "kind": "BOOK_CHAPTER",
+      "reliability": null,
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "e62dc557-d312-58d1-8765-63219dd05b8d": {
+      "title": "A Critique on Synthetic Thickeners in Textile Printing",
+      "authors": [
+        "Ahmed G. Hassabo",
+        "Mai Abd El-Aty",
+        "Hanan A. Othman"
+      ],
+      "publisher": "Journal of Textiles, Coloration and Polymer Science 19(1)",
+      "year": 2022,
+      "url": "https://jtcps.journals.ekb.eg/article_220957_ac10cca3a1fa1ad5137c3f5a802769eb.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "7f3ec146-39d5-57ae-ac63-64c344be3af0": {
+      "title": "Textile printing",
+      "authors": [],
+      "publisher": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Textile_printing",
+      "kind": "ENCYCLOPEDIA",
+      "reliability": "C",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "f254c849-ab2e-5e88-9688-e6aa43e3ffc7": {
+      "title": "The Art of Mordanting",
+      "authors": [
+        "Daughters of India"
+      ],
+      "publisher": "Daughters of India",
+      "year": null,
+      "url": "https://uk.daughtersofindia.net/pages/art-of-mordanting",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "d175aef1-349b-5a4d-9532-5b2486952f21": {
+      "title": "Bagru Block Printing: A Complete Guide",
+      "authors": [],
+      "publisher": "Shilpa Kalā Nidhi",
+      "year": 2026,
+      "url": "https://www.shilpakalanidhi.com/blogs/the-shilpa-kala-nidhi-blog/bagru-block-printing-a-complete-guide",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "c4583f9b-a73d-548e-965e-775ea271f1e0": {
+      "title": "Preparing the dabu clay paste for the printing process",
+      "authors": [],
+      "publisher": "Google Arts & Culture",
+      "year": 2009,
+      "url": "https://artsandculture.google.com/asset/preparing-the-dabu-clay-paste-for-the-printing-process/VQFFJHFdXbUdVQ",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "2d2ec8a2-2f1d-53e7-8f6b-e7d9aae196a7": {
+      "title": "Bagru Printing: Rajasthan's Earthy Block Print Tradition",
+      "authors": [],
+      "publisher": "Daughters of India",
+      "year": 2026,
+      "url": "https://uk.daughtersofindia.net/pages/bagru-printing",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "c06344d7-c72f-58e4-9e99-5394f899828c": {
+      "title": "Dabu Printing: Definitive Guide to Bagru Mud Resist Art",
+      "authors": [
+        "Saloni Agrawal"
+      ],
+      "publisher": "SA Fab",
+      "year": 2025,
+      "url": "https://handblockprintsbagru.com/dabu-printing/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "6f4dc2fe-8961-57dc-ac8b-cac0cc560ffa": {
+      "title": "Batik",
+      "authors": [
+        "Tom Gurney"
+      ],
+      "publisher": "The History of Art",
+      "year": 2026,
+      "url": "https://www.thehistoryofart.org/medium/textiles/batik/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "02386288-82d1-5344-a0fc-303a15cb2120": {
+      "title": "The buyer’s guide",
+      "authors": [],
+      "publisher": "Studio Bagru",
+      "year": 2026,
+      "url": "https://www.studiobagru.com/guide",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Bagru-Hand-Block-Print"
+    },
+    "9c9ad7cb-3e7f-5bdb-b41e-912b9bff4da1": {
+      "title": "Natural dyes in madder and their extraction and analysis in historical textiles",
+      "authors": [
+        "Richard S. Blackburn"
+      ],
+      "publisher": "Coloration Technology, author’s copy at White Rose Research Online",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/120126/13/Coloration%20Technology%20Review%20-%20Madder%20-%20accepted.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "74f7dab5-77a0-5b66-a6b0-a420d669465e": {
+      "title": "Iron gall ink: Ingredients",
+      "authors": [
+        "Elmer Eusman"
+      ],
+      "publisher": "The Iron Gall Ink Website",
+      "year": 1998,
+      "url": "https://irongallink.org/iron-gall-ink-ingredients.html",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "dd789f15-b65e-52e5-a5a5-28d427e0ddb4": {
+      "title": "The development of iron gall ink",
+      "authors": [
+        "Surrey History Centre"
+      ],
+      "publisher": "Surrey County Council",
+      "year": null,
+      "url": "https://www.surreycc.gov.uk/culture-and-leisure/history-centre/depositors/conservation/iron-gall-ink",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "daa1c18a-afc7-51ff-b2f1-65b946355eee": {
+      "title": "Iron Gall Ink",
+      "authors": [
+        "Maryland State Archives"
+      ],
+      "publisher": "Maryland State Archives",
+      "year": null,
+      "url": "https://msa.maryland.gov/msa/stagser/s1259/103/website/ink.html",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "48b62f2d-8780-58ba-bd32-94e017e04d4d": {
+      "title": "Inside the Conservator’s Studio, July 2014",
+      "authors": [],
+      "publisher": "Inside the Conservator’s Studio",
+      "year": 2014,
+      "url": "https://insidetheconservatorsstudio.blogspot.com/2014/07",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "3ff75c01-8ea9-5b38-b36c-d6656f8cbc31": {
+      "title": "A Room with a View (Part 2): the Textile Conservator’s Story",
+      "authors": [
+        "Avalon Fotheringham"
+      ],
+      "publisher": "Victoria and Albert Museum",
+      "year": 2015,
+      "url": "https://www.vam.ac.uk/blog/fabric-of-india/guest-post-a-room-with-a-view-part-2-the-textile-conservators-story",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "cd5ec103-a69b-5f67-92a3-a0282eeb695a": {
+      "title": "The perils of vintage: iron mordant",
+      "authors": [],
+      "publisher": "Circa Vintage Clothing",
+      "year": 2011,
+      "url": "https://circavintageclothing.com.au/2011/09/02/the-perils-of-vintage-iron-mordant/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "90fa4bc5-e6d9-5d70-a314-250f2a8a0720": {
+      "title": "A Book on Vegetable Dyes",
+      "authors": [
+        "Ethel M. Mairet"
+      ],
+      "publisher": "Hampshire House Workshops",
+      "year": 1916,
+      "url": "https://archive.org/stream/bookonvegetabled00mairrich/bookonvegetabled00mairrich_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "B",
+      "page": "Sanganeri-Hand-Block-Printing"
+    },
+    "40a07e47-9450-5224-9b6b-72929040cc9e": {
+      "title": "Woaded Blue: A Colorful Approach to the Dialectic between Written Historical Sources, Experimental Archaeology, Chromatographic Analyses, and Biochemical Research",
+      "authors": [
+        "Dominique Cardon",
+        "Zvi C. Koren",
+        "Hisako Sumi"
+      ],
+      "publisher": "Heritage 6(1), 37",
+      "year": 2023,
+      "url": "https://www.mdpi.com/2571-9408/6/1/37",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Sanganeri-Hand-Block-Printing"
     }
   }
 }

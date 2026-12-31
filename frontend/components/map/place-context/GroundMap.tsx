@@ -1,30 +1,36 @@
 "use client";
 
-import { useId, useMemo } from "react";
+import { useId, useMemo, useRef } from "react";
 
 import { fitScale, fitStyle } from "@/components/charts/useFitScale";
 import { decodeRings } from "@/components/map/basemap";
 import { indiaRings } from "@/components/map/indiaGeometry";
 import { mineralColour, symbolPath } from "@/components/map/physical/MineralsLayer";
 import { RotatedLabel } from "@/components/map/physical/RotatedLabel";
+import { PlaceHatch } from "@/components/map/PlaceHatch";
 import { AbroadPins, NamedRivers } from "@/components/map/place-context/GroundBeyond";
 import type { DrawnRiver } from "@/components/map/place-context/useGroundRivers";
+import { useIndiaZoom, type IndiaPlace } from "@/components/map/place-context/useIndiaZoom";
 import { NEIGHBOUR_RINGS } from "@/components/map/place-context/neighbourLand";
 import { RANN_RINGS } from "@/components/map/rannGeometry";
 import { frameView, kmUnits, linePath, placed, ringsIn, ringsPath, type FrameView } from "@/lib/groundFrame";
+import { indiaZoom } from "@/lib/indiaZoom";
 import { riverWidth } from "@/lib/mapPhysical";
-import type { GroundDeposit, GroundFrame, GroundPin } from "@/lib/placeGround";
+import type { GroundDeposit, GroundFrame, GroundPin, Point } from "@/lib/placeGround";
 import { elevationStep, km } from "@/lib/placeGroundView";
 
-export type MapPin = { key: string; label: string; longitude: number; latitude: number };
+export type MapPin = { key: string; label: string; longitude: number; latitude: number; district?: { rings: readonly Point[][] } };
 export type GroundMarks = { abroad: readonly GroundPin[]; rivers: readonly DrawnRiver[] };
-export type GroundMapProps = { frame: GroundFrame; pins: readonly MapPin[]; deposits: readonly GroundDeposit[]; radiusKm: number; title: string; description: string; marks?: GroundMarks };
+export type GroundMapProps = { frame: GroundFrame; pins: readonly MapPin[]; deposits: readonly GroundDeposit[]; radiusKm: number; title: string; description: string; marks?: GroundMarks; places?: readonly IndiaPlace[] };
 
 const NO_MARKS: GroundMarks = { abroad: [], rivers: [] };
+const NO_PLACES: readonly IndiaPlace[] = [];
 
 export const PIN_PX = 5.5;
 export const DEPOSIT_PX = 3.2;
 export const MATCHED_PX = 5;
+export const MIDDLE_PX = 5;
+export const UNOUTLINED_PX = 9;
 const LABEL_GAP_PX = 6;
 
 function Land({ frame, view, saltId }: { frame: GroundFrame; view: FrameView; saltId: string }) {
@@ -127,6 +133,35 @@ function Labels({ frame, view }: { frame: GroundFrame; view: FrameView }) {
   );
 }
 
+function districtPath(pin: MapPin, view: FrameView, k: number): string {
+  const outline = ringsPath(view, pin.district?.rings ?? []);
+  if (outline) return outline;
+  const { x, y } = placed(view, [pin.longitude, pin.latitude]);
+  const half = UNOUTLINED_PX * k;
+  return `M${(x - half).toFixed(1)} ${(y - half).toFixed(1)}h${half * 2}v${half * 2}h${-half * 2}Z`;
+}
+
+function Districts({ pins, view, k }: { pins: readonly MapPin[]; view: FrameView; k: number }) {
+  const d = useMemo(() => pins.filter((pin) => pin.district).map((pin) => districtPath(pin, view, k)).join(""), [pins, view, k]);
+  if (!d) return null;
+  return (
+    <g data-testid="ground-districts">
+      <PlaceHatch d={d} frame={{ x: 0, y: 0, width: view.width, height: view.height }} scale={k} />
+    </g>
+  );
+}
+
+function Middle({ x, y, k }: { x: number; y: number; k: number }) {
+  const arm = MIDDLE_PX * k;
+  const d = `M${x - arm} ${y}H${x + arm}M${x} ${y - arm}V${y + arm}`;
+  return (
+    <g fill="none" strokeLinecap="round">
+      <path d={d} stroke="var(--map-label-halo)" strokeWidth={5} vectorEffect="non-scaling-stroke" />
+      <path d={d} stroke="var(--terracotta)" strokeWidth={2} vectorEffect="non-scaling-stroke" data-testid="ground-middle" />
+    </g>
+  );
+}
+
 function Pins({ pins, view, k }: { pins: readonly MapPin[]; view: FrameView; k: number }) {
   return (
     <g className="pointer-events-none" data-testid="ground-pins">
@@ -134,7 +169,11 @@ function Pins({ pins, view, k }: { pins: readonly MapPin[]; view: FrameView; k: 
         const { x, y } = placed(view, [pin.longitude, pin.latitude]);
         return (
           <g key={pin.key}>
-            <circle cx={x} cy={y} r={PIN_PX * k} fill="var(--terracotta)" stroke="var(--map-label-halo)" strokeWidth={2} vectorEffect="non-scaling-stroke" data-testid="ground-pin" />
+            {pin.district ? (
+              <Middle x={x} y={y} k={k} />
+            ) : (
+              <circle cx={x} cy={y} r={PIN_PX * k} fill="var(--terracotta)" stroke="var(--map-label-halo)" strokeWidth={2} vectorEffect="non-scaling-stroke" data-testid="ground-pin" />
+            )}
             <RotatedLabel x={x} y={y} angle={0} anchor="start" dx={(PIN_PX + LABEL_GAP_PX) * k} weight="medium">
               {pin.label}
             </RotatedLabel>
@@ -161,12 +200,16 @@ export function groundScale(view: FrameView): number {
   return fitScale(view.width, 0);
 }
 
-export function GroundMap({ frame, pins, deposits, radiusKm, title, description, marks = NO_MARKS }: GroundMapProps) {
+export function GroundMap({ frame, pins, deposits, radiusKm, title, description, marks = NO_MARKS, places = NO_PLACES }: GroundMapProps) {
   const view = useMemo(() => frameView(frame), [frame]);
+  const zoom = useMemo(() => indiaZoom(frame, view, places), [frame, view, places]);
+  const map = useRef<SVGSVGElement | null>(null);
+  useIndiaZoom(map, zoom);
   const k = groundScale(view);
   const id = useId().replace(/[^a-zA-Z0-9_-]/g, "");
   return (
     <svg
+      ref={map}
       viewBox={`0 0 ${view.width} ${view.height.toFixed(1)}`}
       role="img"
       aria-labelledby={`${id}-t ${id}-d`}
@@ -179,6 +222,7 @@ export function GroundMap({ frame, pins, deposits, radiusKm, title, description,
       <desc id={`${id}-d`}>{description}</desc>
       <SaltPattern id={`${id}-salt`} />
       <Land frame={frame} view={view} saltId={`${id}-salt`} />
+      <Districts pins={pins} view={view} k={k} />
       <Water frame={frame} view={view} />
       <NamedRivers rivers={marks.rivers} frame={frame} view={view} />
       <Reach pins={pins} view={view} radiusKm={radiusKm} k={k} />

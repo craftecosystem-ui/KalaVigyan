@@ -10,9 +10,11 @@ from .vocabulary import EnvStat, PlaceRole
 
 __all__ = [
     "DEPOSIT_RADIUS_KM",
+    "DISTRICT_PRECISION",
     "GROUND_LAYERS",
     "GROUND_SCHEMA_VERSION",
     "PLACE_PRECISIONS",
+    "POINT_PRECISION",
     "READING_KINDS",
     "Elevation",
     "GroundAt",
@@ -32,7 +34,9 @@ __all__ = [
 GROUND_SCHEMA_VERSION = 1
 DEPOSIT_RADIUS_KM = 50
 GROUND_LAYERS = ("ETOPO1", "NE_RIVERS", "NE_LAKES", "USGS_MRDS")
-PLACE_PRECISIONS = ("POINT", "DISTRICT")
+POINT_PRECISION = "POINT"
+DISTRICT_PRECISION = "DISTRICT"
+PLACE_PRECISIONS = (POINT_PRECISION, DISTRICT_PRECISION)
 READING_KINDS = ("rainfall", "soil", "cover")
 Longitude = Annotated[float, Field(ge=-180, le=180)]
 Latitude = Annotated[float, Field(ge=-90, le=90)]
@@ -147,6 +151,7 @@ class GroundPlace(ContractModel):
 class MapPlaceGround(ContractModel):
     schema_version: Literal[1]
     district: str | None
+    precision: Literal[*PLACE_PRECISIONS]
     longitude: Longitude
     latitude: Latitude
     radius_km: int = Field(ge=1)

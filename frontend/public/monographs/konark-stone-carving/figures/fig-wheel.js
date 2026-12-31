@@ -30,4 +30,14 @@ BP.figure('fig-wheel', function (fig, kit) {
   });
   show(buttons[0].getAttribute('data-v'), false);
   bar.hidden = false;
+  var pick = fig.querySelector('.wp-pick');
+  var teams = Array.prototype.slice.call(pick.querySelectorAll('button'));
+  teams.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var n = button.getAttribute('data-h');
+      fig.setAttribute('data-h', n);
+      teams.forEach(function (other) { other.setAttribute('aria-pressed', String(other === button)); });
+    });
+  });
+  pick.hidden = false;
 });

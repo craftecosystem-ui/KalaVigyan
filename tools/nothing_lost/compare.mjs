@@ -55,34 +55,103 @@ export function compareFigures(before, after) {
   const missing = [];
   const rest = [];
   for (const figure of before) (take((other) => other.id === figure.id && other.mark === figure.mark) ? same : rest).push(figure);
-  for (const figure of rest) (take((other) => (figure.id ? other.id === figure.id : other.name === figure.name)) ? changed : missing).push(figure);
-  return { same: same.length, changed, missing, added: left };
+  let grown = 0;
+  for (const figure of rest) {
+    const now = take((other) => (figure.id ? other.id === figure.id : other.name === figure.name));
+    if (!now) missing.push(figure);
+    else if (lacking(figure.items, now.items).length) changed.push(figure);
+    else grown += 1;
+  }
+  const named = ({ id, name }) => ({ id, name });
+  return { same: same.length, grown, changed: changed.map(named), missing: missing.map(named), added: left.map(named) };
 }
 
 export function compareSeen(before, after) {
-  if (before.length !== after.length) return { counts: [before.length, after.length], hidden: compareItems(before.filter((one) => one.shown).map((one) => one.name), after.filter((one) => one.shown).map((one) => one.name)).missing };
+  if (before.length !== after.length) return { counts: [before.length, after.length], hidden: unseen(before, after) };
   return { counts: [before.length, after.length], hidden: before.filter((one, at) => one.shown && !after[at].shown).map((one) => one.name) };
+}
+
+const FEWEST_WORDS = 4;
+
+function unseen(before, after) {
+  const spare = after.filter((one) => one.shown);
+  const taken = (test) => {
+    const at = spare.findIndex(test);
+    return at >= 0 && spare.splice(at, 1).length > 0;
+  };
+  const wordsOf = (one) => (one.full ?? one.name).split(" ").filter(Boolean);
+  const grew = (old, now) => {
+    const [had, has] = [wordsOf(old), wordsOf(now)];
+    let at = 0;
+    for (const word of has) if (word === had[at]) at += 1;
+    return had[0] === has[0] && had.length > FEWEST_WORDS && at === had.length;
+  };
+  const left = before.filter((one) => one.shown && !taken((other) => other.name === one.name)).map((one) => ({ ...one }));
+  const longest = [...left].sort((a, b) => wordsOf(b).length - wordsOf(a).length);
+  spare.sort((a, b) => wordsOf(a).length - wordsOf(b).length);
+  const gone = new Set(longest.filter((one) => !taken((other) => grew(one, other))));
+  return left.filter((one) => gone.has(one)).map((one) => one.name);
+}
+
+export function lostTwice(first, second) {
+  const again = new Map();
+  for (const one of first) again.set(one, (again.get(one) ?? 0) + 1);
+  return second.filter((one) => {
+    const left = again.get(one) ?? 0;
+    again.set(one, left - 1);
+    return left > 0;
+  });
+}
+
+export function replacedFaults(replaced, onMain, onPage) {
+  return replaced.flatMap((one, at) => {
+    if (!onMain[at] || !onPage[at]) return [`${one.replaced}: stands ${onMain[at] ? "on main" : "not on main"} and ${onPage[at] ? "on this page" : "not on this page"}`];
+    const now = new Set(onPage[at]);
+    const told = new Map(one.told);
+    const compared = [...new Set(onMain[at])].filter((item) => !/^(drawing|script) /.test(item));
+    return compared.filter((item) => {
+      if (now.has(item)) return false;
+      const [, kind, words] = /^([^|]*\| (?:[^|]*\| )?)(.*)$/s.exec(item);
+      return !told.has(words) || !now.has(`${kind}${told.get(words)}`);
+    }).map((item) => `${one.replaced}: ${item}`);
+  });
+}
+
+export function lacking(before, after) {
+  const held = new Map();
+  for (const one of after) held.set(one, (held.get(one) ?? 0) + 1);
+  return before.filter((one) => {
+    const left = held.get(one) ?? 0;
+    held.set(one, left - 1);
+    return left < 1;
+  });
 }
 
 export function compareUses(before, after) {
   const problems = [];
-  if (before.length !== after.length) problems.push(`controls ${before.length} before, ${after.length} now`);
-  before.forEach((one, at) => {
-    const now = after[at];
-    if (!now) return;
-    if (one.name !== now.name) problems.push(`"${one.name}" is now "${now.name}"`);
-    else if (one.skipped) return;
-    else if (now.skipped) problems.push(`"${one.name}" can no longer be used`);
+  const turn = () => {
+    const met = new Map();
+    return (name) => {
+      met.set(name, (met.get(name) ?? 0) + 1);
+      return `${met.get(name)} ${name}`;
+    };
+  };
+  const [ofNow, ofBefore] = [turn(), turn()];
+  const held = new Map(after.map((one) => [ofNow(one.name), one]));
+  for (const one of before) {
+    const now = held.get(ofBefore(one.name));
+    if (!now) {
+      problems.push(`"${one.name}" is gone`);
+      continue;
+    }
+    if (one.skipped) continue;
+    const words = (said) => said.split(" ").filter(Boolean);
+    const [unsaid, unmarked] = now.skipped ? [[], []] : [lacking(words(one.words), words(now.words)), lacking(one.marks, now.marks)];
+    if (now.skipped) problems.push(`"${one.name}" can no longer be used`);
     else if (one.reached && !now.reached) problems.push(`"${one.name}" is covered`);
     else if (one.lit.some((count, place) => (now.lit[place] ?? 0) < count)) problems.push(`"${one.name}" lights ${now.lit.join(", ")} sentences, ${one.lit.join(", ")} before`);
-    else if (one.words !== now.words || one.marks !== now.marks || one.overlays !== now.overlays) problems.push(`"${one.name}" ends differently: ${firstDifference(one, now)}`);
-  });
+    else if ((one.heard ?? []).some((count, place) => (now.heard?.[place] ?? 0) < count)) problems.push(`"${one.name}" reads ${now.heard?.join(" and ") || "nothing"} aloud, ${one.heard.join(" and ")} before`);
+    else if (unsaid.length || unmarked.length || one.overlays !== now.overlays) problems.push(`"${one.name}" ends differently: ${[unsaid.length ? `not said now: ${unsaid.slice(0, 20).join(" ")}` : "", unmarked.length ? `not so now: ${unmarked.slice(0, 5).join(", ")}` : "", one.overlays === now.overlays ? "" : `${now.overlays} windows open, ${one.overlays} before`].filter(Boolean).join("; ")}`);
+  }
   return problems;
-}
-
-function firstDifference(one, now) {
-  const [a, b] = one.words !== now.words ? [one.words, now.words] : [`${one.marks} ${one.overlays}`, `${now.marks} ${now.overlays}`];
-  let at = 0;
-  while (at < a.length && a[at] === b[at]) at += 1;
-  return `"${a.slice(Math.max(0, at - 30), at + 50)}" is now "${b.slice(Math.max(0, at - 30), at + 50)}"`;
 }

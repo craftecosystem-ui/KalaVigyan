@@ -45,6 +45,22 @@
 @media (min-width: 1024px) { #fig-differ .dr-board { display: block; column-count: 2; column-gap: var(--space-5); } #fig-differ .dr-card { break-inside: avoid; margin-bottom: var(--space-5); } #fig-differ .dr-board.dr-mason { display: grid; column-count: auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-auto-rows: 1px; column-gap: var(--space-5); row-gap: 0; align-items: start; } #fig-differ .dr-mason .dr-card { margin-bottom: 0; } }
 @supports selector(::details-content) { @media (min-width: 1024px) { #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } } }
 @media print { #fig-differ .dr-board.dr-mason { display: block; } #fig-differ .dr-mason .dr-card { margin-bottom: var(--space-5); } #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: grid; column-count: auto; } }
+#fig-differ-more .dr-card { min-width: 0; padding: var(--space-5) var(--space-4) var(--space-4); border: 1px solid var(--rule); border-inline-start: 2px solid var(--madder); border-radius: var(--radius-card); background: var(--raised); }
+#fig-differ-more .dr-card:first-child { border-top: 2px solid var(--madder); }
+#fig-differ-more .dr-q { font: 500 var(--text-h4)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-differ-more .dr-s { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-differ-more .dr-reads { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#fig-differ-more .dr-read { min-width: 0; }
+#fig-differ-more .dr-read + .dr-read::before{ content: ""; display: block; height: 8px; margin-block: var(--space-3); background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); }
+#fig-differ-more .dr-v { font: 400 1.125rem/1.3 var(--font-headline); color: var(--ink-1); }
+#fig-differ-more .dr-quote { margin: 4px 0 0; font: italic 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); overflow-wrap: anywhere; }
+#fig-differ-more .dr-quote p + p { margin-top: 4px; }
+#fig-differ-more .dr-quote p::before { content: "\201C"; }
+#fig-differ-more .dr-quote p::after { content: "\201D"; }
+#fig-differ-more .dr-by { margin-top: 4px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); overflow-wrap: anywhere; }
+#fig-differ-more .dr-fig { margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--rule); font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-differ-more .dr-two { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+@media (min-width: 1024px) { #fig-differ-more .dr-two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 <div class="spread">
 <div class="main">
@@ -503,6 +519,38 @@
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread"><figure class="kv-fig wide" id="fig-differ-more" data-facts="40a2cfe3 48812f05 61505ad0 ac0a343a" aria-labelledby="fig-differ-more-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-differ-more-t">Two more: how much forest, and how big a trade</h3>
+</figcaption>
+<div class="fig-body">
+<div class="dr-two">
+<article class="dr-card" id="differ-forest" aria-labelledby="differ-forest-h">
+<h4 class="dr-q" id="differ-forest-h">How much of Tripura is forest?</h4>
+<p class="dr-s"><span class="s" data-src="40a2cfe3 48812f05">The Forest Survey, reading satellite pictures of October to December 2017, found forest on 73.68% of the state; the annexure to the GI application says 57.73%.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">73.68% of the state, late 2017</p><blockquote class="dr-quote"><p>Based on the interpretation of IRS Resourcesat-2 LISS III satellite data of the period Oct 2017 to Dec 2017, the Forest Cover in the State is 7,725.59 sq km which is 73.68 % of the State's geographical area.</p></blockquote><p class="dr-by">India State of Forest Report 2019, Volume II, section 11.27: Tripura, 11.27.2, lines 49-50</p></li>
+<li class="dr-read"><p class="dr-v">57.73% of the state</p><blockquote class="dr-quote"><p>the forests covered 57.73% of the state.</p></blockquote><p class="dr-by">Tripura Bamboo Craft, GI Application 1197: Annexure-03, Geographical area…, p. 1, Forests</p></li>
+</ol>
+<p class="dr-fig">Told in <a href="#more-land">More the sources tell about Tripura’s forest, its bamboo and its rubber</a></p>
+</article>
+<article class="dr-card" id="differ-trade" aria-labelledby="differ-trade-h">
+<h4 class="dr-q" id="differ-trade-h">How big is Tripura’s bamboo trade?</h4>
+<p class="dr-s"><span class="s" data-src="61505ad0 ac0a343a">Organiser puts a year’s turnover of bamboo handicrafts at around Rs 35.34 crore, from about 1.49 lakh artisans; Down To Earth, after a plan by INBAR, writes of 70,000 people and Rs 71.2 crore for bamboo products once value is added.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Around Rs 35.34 crore a year, 1.49 lakh artisans</p><blockquote class="dr-quote"><p>The estimated yearly turnover for bamboo handicrafts in Tripura is around Rs 35.34 crore, based on the value of annual craft sales generated by about 1.49 lakh artisans.</p></blockquote><p class="dr-by">Bamboo of Tripura: Turning green into gold, paragraph 9</p></li>
+<li class="dr-read"><p class="dr-v">Rs 71.2 crore after value-addition, 70,000 people</p><blockquote class="dr-quote"><p>Bamboo products -- though of low value addition -- do employ 70,000 people, according to the Tripura Development Mission, prepared by inbar. The industry after value-addition is estimated at Rs 71.2 crore.</p></blockquote><p class="dr-by">Mautak will flower, 2012, Tripura is luckier, paragraph 61</p></li>
+</ol>
+<p class="dr-fig">Told in <a href="#more-market">More the sources tell about the trade in Tripura’s bamboo</a></p>
+</article>
+</div>
+</div>
+<div class="fig-foot">
 <p class="src-line" data-src-line></p>
 </div>
 </figure>

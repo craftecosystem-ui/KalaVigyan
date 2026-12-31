@@ -6,6 +6,7 @@ import { expect, test, type Browser, type BrowserContextOptions, type Locator, t
 import { craftWays, type CraftWay } from "../lib/craftWays";
 import { EXPLORE_DOORS, EXPLORE_PATH } from "../lib/exploreDoors";
 import { builtPageWithCard } from "../lib/server/builtPageCard";
+import { builtPageInShell } from "../lib/server/builtPageShell";
 import { builtPageWide } from "../lib/server/builtPageWide";
 import { builtPageWithWays } from "../lib/server/builtPageWays";
 import { doorsInBuild } from "../lib/server/exploreRoutes";
@@ -289,6 +290,19 @@ test("the science corner and the sound answer the keyboard", async ({ browser })
   await page.context().close();
 });
 
+test("the Atlas is loaded ahead once a reader comes near its link, and not before", async ({ browser }) => {
+  const page = await (await browser.newContext(contextOptions(DESKTOP, "light"))).newPage();
+  const ahead: string[] = [];
+  page.on("request", (request) => {
+    if (request.headers()["next-router-prefetch"] || request.headers()["next-router-segment-prefetch"]) ahead.push(new URL(request.url()).pathname);
+  });
+  await page.goto(EXPLORE_PATH, { waitUntil: "networkidle" });
+  expect(ahead).not.toContain("/crafts");
+  await page.getByTestId("public-nav").getByRole("link", { name: "Atlas" }).hover();
+  await expect.poll(() => ahead).toContain("/crafts");
+  await page.context().close();
+});
+
 test("a phone's first load is light whichever door leads", async ({ browser }) => {
   const lines: string[] = [];
   for (const door of DOORS) {
@@ -313,8 +327,8 @@ for (const name of builtMonographs()) {
     const file = await request.get(`/monographs/${name}/${BUILT_PAGE_FILE}`);
     const served = await request.get(`/crafts/${name.toUpperCase()}`);
     expect(served.status()).toBe(200);
-    const written = builtPageWithWays(name, readFileSync(join(MONOGRAPHS_FOLDER, name, BUILT_PAGE_FILE), "utf8"), ways);
-    expect((await served.text()) === builtPageWide(name, builtPageWithCard(written, handmadePicture(MONOGRAPHS_FOLDER, name))), "the page is its file, its links, its share card and its wide layout").toBe(true);
+    const written = builtPageWithWays(name, builtPageInShell(name, readFileSync(join(MONOGRAPHS_FOLDER, name, BUILT_PAGE_FILE), "utf8")), ways);
+    expect((await served.text()) === builtPageWide(name, builtPageWithCard(written, handmadePicture(MONOGRAPHS_FOLDER, name))), "the page is its file, its shell, its links, its share card and its wide layout").toBe(true);
     expect(served.headers()["content-type"].toLowerCase()).toBe(file.headers()["content-type"].toLowerCase());
     expect(served.headers()["cache-control"]).toBe("public, max-age=0, must-revalidate");
     expect(served.headers()["x-robots-tag"]).toBeUndefined();

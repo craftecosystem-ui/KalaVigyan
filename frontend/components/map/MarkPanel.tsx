@@ -10,6 +10,7 @@ import { Sheet } from "@/components/ui/Sheet";
 import { SiteLink } from "@/components/ui/SiteLink";
 import { TextLink } from "@/components/ui/TextLink";
 import { craftHref } from "@/lib/craftLinks";
+import { listText, namedOnce } from "@/lib/placeGroundEntries";
 
 export type PanelSurface = "popover" | "sheet";
 
@@ -30,6 +31,7 @@ export function MarkPanelBody({ mark, headingId, onClose, closeRef }: { mark: Ma
             {mark.name}
           </h2>
           <p className="mt-0.5 font-ui text-label text-ink-3 [font-variant-numeric:lining-nums_tabular-nums]">{`${countLine(mark.count)} practised here`}</p>
+          {mark.places?.length ? <p className="mt-1 font-ui text-label text-ink-2" data-testid="map-mark-places">{`Marked at the middle of the district, for ${listText(namedOnce(mark.places, (name) => name).map((town) => town.name))}`}</p> : null}
         </div>
         <button ref={closeRef} type="button" className="kv-close" onClick={onClose} aria-label={`Close ${mark.name}`}>
           <X aria-hidden />

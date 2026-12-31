@@ -10,6 +10,7 @@ import { MAP_LAYER_PATH, MAP_LAYERS_PATH, mapLayerListShape, type BoundaryNote }
 import { layerLegend, parsedMapLayer, type LayerLegend } from "@/lib/regionView";
 import { publicFetch } from "@/lib/server/serverFetch";
 import { codedBasedDocument, codedMaps } from "@/lib/server/codedMapStills";
+import { withGroundOutlines } from "@/lib/server/groundOutlines";
 import { heldWaters } from "@/lib/server/waterStills";
 import { parseShape } from "@/lib/shape";
 
@@ -134,7 +135,8 @@ export function heldLayers(): Promise<StillLayers> {
   return held;
 }
 
-export async function withMapStills(document: MonographDocument): Promise<MonographDocument> {
+export async function withMapStills(read: MonographDocument): Promise<MonographDocument> {
+  const document = await withGroundOutlines(read);
   const maps = declaredMaps(document);
   const places = placesMaps(document);
   const coded = codedMaps(document);

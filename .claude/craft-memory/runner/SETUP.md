@@ -23,9 +23,15 @@ Do this once per machine. The same steps let a contributor run it on their own m
 
 The run asks nothing of a person. It stops before the usage limit, and the next night resumes from the craft's `state.md`. Pages reach the owner as draft pull requests named `Custom monograph: <Craft>`.
 
+## What a pull request holds to the gates
+
+`touched-pages.mjs` names the handmade pages a pull request changes, and every one of them when it changes the shared kit (`frontend/public/monographs/kit/`, its notes aside), this runner or the workflow. The `Craft page` workflow shares them out over four machines and holds each to all its gates with a full `--gates-only` render; `held-gates.mjs` reads the reports and ends red for a page that fails or was not measured. Kutch Ajrakh is held in its own job by the same rule.
+
+A gate is relaxed for a page only in `relaxed-gates.json`, with the page, the gate, the written reason, and how far it goes: the rules it lets through with the most places for each (`rules`), or the most bytes (`atMost`). Anything beyond that is red, one place more too; a page that ends green this way is named "passed with written exceptions" in the log.
+
 ## A quick render from a lane branch
 
-A builder without a browser renders in CI. On a `craft-lane/<name>` or `craft/<Slug>` branch, push the page, then start the `Craft page` workflow with `quick` on. It renders only this page, at `1440-light-reduced`, `360-light-reduced` and `360-dark-reduced`, without Kutch Ajrakh, the best live page or the moving variants. It writes the gates and the measured checks to `gates.json` and keeps the screenshots, all in the artifact `craft-page-review`; `gates.json` alone is in `craft-page-review-gates`. Its figures gate has no Ajrakh bar (`ajrakh: null`), so a full render still decides the gates.
+A builder without a browser renders in CI. On a `craft-lane/<name>` or `craft/<Slug>` branch, push the page, then start the `Craft page` workflow with `quick` on. It renders only this page, at `1440-light-reduced`, `360-light-reduced` and `360-dark-reduced`, without Kutch Ajrakh, the best live page or the moving variants. It writes the gates and the measured checks to `gates.json` and keeps the screenshots, all in the artifact `craft-page-review`; `gates.json` alone is in `craft-page-review-gates`. Its figures gate has no Ajrakh bar (`ajrakh: null`), so a full render still decides the gates. The run ends red when `gates.json` says `passed: false`; before 31 December 2026 it ended green all the same, so an older green run proves nothing until its `gates.json` is read.
 
 In Git Bash, from the repository:
 

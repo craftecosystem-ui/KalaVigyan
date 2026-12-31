@@ -7,6 +7,7 @@ from app.core.http_cache import etag_matches, quoted_etag
 from app.data.craft_master_catalogue import build_catalogue
 from app.data.craft_master_loader import MASTER_FILE, seed_plan
 from app.data.district_register import REGISTER_FILE
+from app.services.catalogue_rows import CatalogueExtras
 from app.services.craft_catalogue import assemble_catalogue, reference_tables
 
 
@@ -151,6 +152,16 @@ def test_placed_crafts_and_states_count_only_states_of_india(plan: dict[str, Any
         {state for row in readers for state in row["stateOfPractice"] if state in states}
     )
     assert summary["placed"] < summary["crafts"]
+
+
+def test_a_cited_registration_outranks_the_older_list_that_says_none(plan: dict[str, Any]) -> None:
+    listed = _assemble(plan)
+    inlay = next(row for row in listed["crafts"] if row["slug"] == "Agra-Marble-Inlay")
+    assert (inlay["giStatus"], inlay["giYear"]) == ("NON_GI", None)
+    cited = _assemble(plan, extras=CatalogueExtras(gi_years={inlay["id"]: 2025}))
+    found = next(row for row in cited["crafts"] if row["id"] == inlay["id"])
+    assert (found["giStatus"], found["giYear"]) == ("GI", 2025)
+    assert cited["summary"]["giRegistered"] == listed["summary"]["giRegistered"] + 1
 
 
 def test_rows_carry_reader_names_family_labels_and_a_palette(plan: dict[str, Any]) -> None:

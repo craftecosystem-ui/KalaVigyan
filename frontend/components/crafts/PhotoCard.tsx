@@ -1,6 +1,6 @@
 import { PlatePicture } from "@/components/editorial/Plate";
 import { PlateTags } from "@/components/crafts/CollectionPlate";
-import { SiteLink } from "@/components/ui/SiteLink";
+import { ApproachLink } from "@/components/ui/ApproachLink";
 import type { AtlasPlate } from "@/lib/atlasCollection";
 import type { CardPicture } from "@/lib/cardPicture";
 import { pictureSources } from "@/lib/pictureSources";
@@ -18,7 +18,7 @@ const PICTURE_SHAPE: Record<PhotoCardSize, string> = {
 export function PhotoCard({ plate, picture, size, priority = false, className }: { plate: AtlasPlate; picture: CardPicture; size: PhotoCardSize; priority?: boolean; className?: string }) {
   const small = size === "plate";
   return (
-    <SiteLink href={plate.href} className={cn("group flex min-w-0 flex-col overflow-hidden rounded-plate border border-rule bg-raised text-ink-1", className)} data-testid="photo-card">
+    <ApproachLink href={plate.href} className={cn("group flex min-w-0 flex-col overflow-hidden rounded-plate border border-rule bg-raised text-ink-1", className)} data-testid="photo-card">
       <PlatePicture
         alt={picture.alt}
         sources={pictureSources(picture.src, small ? "plate" : "lead", picture.width ?? undefined)}
@@ -36,6 +36,6 @@ export function PhotoCard({ plate, picture, size, priority = false, className }:
         {picture.note ? <span className="font-ui text-caption text-ink-2">{picture.note}</span> : null}
         <span className="font-ui text-caption text-ink-3 [overflow-wrap:anywhere]">{picture.credit}</span>
       </span>
-    </SiteLink>
+    </ApproachLink>
   );
 }

@@ -26,6 +26,10 @@
     {
       "slug": "Meghalaya-Stone-Carving",
       "name": "Meghalaya Stone Carving"
+    },
+    {
+      "slug": "Allagadda-Stone-Carving",
+      "name": "Allagadda Stone Carving"
     }
   ],
   "facts": {
@@ -2483,6 +2487,11 @@
           "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
           "quote": "Product Code : HSSC-22 Size : 35\"X19\"X19\" Type of stone used : sand stone",
           "locator": "lines 781-784"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Type of stone used : Granite stone Product Code Price (INR)",
+          "locator": "price list, line 808"
         }
       ]
     },
@@ -4263,6 +4272,11 @@
         {
           "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
           "quote": "He must be careful to",
+          "locator": "line 502"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "He must be careful to strike the end of the tool accurately;",
           "locator": "line 502"
         }
       ]
@@ -33378,6 +33392,30 @@
           "locator": "Application 556, process, p. 87"
         }
       ]
+    },
+    "68ee7fa5-7083-5c30-9d87-c892a816ac21": {
+      "text": "Allagadda stone carving is traced back to the Vijayanagara Empire in the 16th century.",
+      "field": "HISTORY",
+      "page": "Allagadda-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "c6c8e66d-cc0e-545c-a3a9-717d19d12c5d",
+          "quote": "The origin of Allagadda stone carving is traced back to the Vijayanagara Empire in the 16th Century.",
+          "locator": "para 1"
+        }
+      ]
+    },
+    "dc2b2301-e90d-5e28-ad33-3fa5c8731420": {
+      "text": "Next, artisans carve intricate designs with traditional tools, chisel and hammer, along with drills.",
+      "field": "PROCESS",
+      "page": "Allagadda-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "c6c8e66d-cc0e-545c-a3a9-717d19d12c5d",
+          "quote": "They use traditional tools—chisel and hammer—apart from drills, to carve intricate designs.",
+          "locator": "para 1"
+        }
+      ]
     }
   },
   "sources": {
@@ -38378,6 +38416,18 @@
       "kind": "OTHER",
       "reliability": "B",
       "page": "Meghalaya-Stone-Carving"
+    },
+    "c6c8e66d-cc0e-545c-a3a9-717d19d12c5d": {
+      "title": "Allagadda Sculptures Trace Roots To Vijayanagara Empire",
+      "authors": [
+        "P V Prasad"
+      ],
+      "publisher": "Deccan Chronicle",
+      "year": 2025,
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/allagadda-sculptures-trace-roots-to-vijayanagara-empire-1904821",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Allagadda-Stone-Carving"
     }
   }
 }

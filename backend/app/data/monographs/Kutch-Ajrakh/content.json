@@ -760,6 +760,17 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631759",
    "extra": "",
    "dossierSourceId": "S24"
+  },
+  "g70": {
+   "number": 70,
+   "title": "In-situ fabric coloration with indigo synthesized in flow",
+   "fullTitle": "In-situ fabric coloration with indigo synthesized in flow",
+   "publisher": "Haaf, Piemonte, McQuade, Cotton and Blackburn, Coloration Technology 135(2): 127-132, author version, White Rose Research Online",
+   "year": 2019,
+   "grade": "A",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/137959/",
+   "extra": "",
+   "dossierSourceId": null
   }
  },
  "citations": {
@@ -847,6 +858,11 @@
     "source": "g8",
     "locator": "section 2.1.3.3",
     "quote": "They are insoluble in their colored form, however can undergo reduction into soluble colorless (leuco) form which has an affinity for fibre or textile to be dyed."
+   },
+   {
+    "source": "g70",
+    "locator": "1. Introduction",
+    "quote": "The reduction process changes the chromophore of the molecule, such that acid leucoindigo is an off-white solid and alkaline leucoindigo a pale yellow solution."
    }
   ],
   "rm:p0b399a40611b.3": [
@@ -4022,6 +4038,11 @@
     "source": "g9",
     "locator": "Introduction",
     "quote": "Although indigo is not soluble in water, leucoindigo is soluble in water. Therefore, leucoindigo penetrates textiles dipped in indigo fermentation fluid, followed by a brief exposure to air to oxidize leucoindigo"
+   },
+   {
+    "source": "g70",
+    "locator": "1. Introduction",
+    "quote": "The reduction process changes the chromophore of the molecule, such that acid leucoindigo is an off-white solid and alkaline leucoindigo a pale yellow solution."
    }
   ],
   "pt:C014": [
@@ -5057,6 +5078,265 @@
     "source": "g69",
     "locator": "5. Phytoconstituents of T. chebula Retz.",
     "quote": "Other constituents include phenolics such as chebulinic acid, ellagic acid and anthraquinones."
+   }
+  ],
+  "chem:haaf19": [
+   {
+    "source": "g70",
+    "locator": "1. Introduction",
+    "quote": "The reduction process changes the chromophore of the molecule, such that acid leucoindigo is an off-white solid and alkaline leucoindigo a pale yellow solution."
+   }
+  ],
+  "mb:aj:C110": [
+   {
+    "source": "g7",
+    "locator": "p. 97",
+    "quote": "leelo (green colour) is obtained by dipping the indigo dyed fabric in pomegranate and then spraying or swabbing haldi (turmeric) solution on the fabric. This was done when the fabric was still damp."
+   },
+   {
+    "source": "g1",
+    "locator": "Application 1050, method of production, p. 10",
+    "quote": "Green: Indigo/ Neel and Pomegranate/ Dadam or Turmeric/ Haldi"
+   }
+  ],
+  "mb:aj:C147": [
+   {
+    "source": "g3",
+    "locator": "paragraph 1",
+    "quote": "While the etymology of the word ajrakh is contested"
+   },
+   {
+    "source": "g12",
+    "locator": "abstract, p. 87",
+    "quote": "Although the name Ajrakh has many legends as to its origin"
+   },
+   {
+    "source": "g6",
+    "locator": "paragraph 2",
+    "quote": "The other question is regarding the origins of its name: does it emerge from Arabic, Sindhi or Sanskrit?"
+   }
+  ],
+  "mb:aj:C144": [
+   {
+    "source": "g14",
+    "locator": "section 'Ajrakh is what we are known for'",
+    "quote": "Scholars believe that Ajrakh is derived from the Arabic word azrak, which means blue."
+   },
+   {
+    "source": "g12",
+    "locator": "abstract, p. 87",
+    "quote": "more popularly the term seems to be derived from Azrak, which means blue in Arabic."
+   },
+   {
+    "source": "g3",
+    "locator": "paragraph 1",
+    "quote": "the Arabic origin of the word - from azraq, meaning \"blue\" or \"indigo\" - is the most commonly accepted."
+   }
+  ],
+  "mb:aj:C145": [
+   {
+    "source": "g14",
+    "locator": "section 'Ajrakh is what we are known for'",
+    "quote": "According to local Kachchhis, Ajrakh means \"keep it today.\""
+   },
+   {
+    "source": "g13",
+    "locator": "paragraph 6",
+    "quote": "Artisans say that its name means aj rakh (leave it for today)."
+   },
+   {
+    "source": "g1",
+    "locator": "Application 1050, uniqueness, p. 14",
+    "quote": "The popular story among local practitioners is that Ajrakh means \"keep it today\""
+   }
+  ],
+  "mb:aj:C146": [
+   {
+    "source": "g7",
+    "locator": "p. 93",
+    "quote": "The term Ajrakh may have been evolved from the Sanskrit word, Jharat from which A-jharat (stable object) was coined"
+   }
+  ],
+  "mb:aj:C152": [
+   {
+    "source": "g15",
+    "locator": "Glossary, p. 142",
+    "quote": "Ajrakh (Also spelt ajrak in Sindh) Geometrically patterned resist-dyed and mordant printed cloth"
+   }
+  ],
+  "mb:aj:C127": [
+   {
+    "source": "g7",
+    "locator": "p. 94",
+    "quote": "This magnificent textile has a peculiar characteristic of being stitched from centre. The reason for this was, earlier the fabrics were woven in to small width and hence to produce a normal width of fabric, small pieces of fabric were stitched together."
+   },
+   {
+    "source": "g7",
+    "locator": "p. 94",
+    "quote": "The fabric so produced of ajrakh was called Bi-poti ajrakh."
+   },
+   {
+    "source": "g1",
+    "locator": "Application 1050, specification, p. 7",
+    "quote": "Earlier, when the fabric used was woven on the pit looms, the required width of fabric was acquired by joining two narrow width lengths with use of a decorative joining stitch."
+   }
+  ],
+  "mb:aj:C103": [
+   {
+    "source": "g1",
+    "locator": "Application 1050, method of production, p. 10",
+    "quote": "The artisans use only wooden blocks in preparing Ajrakh print as wood absorbs the color better and more uniformly. The blocks used in the first stage of printing are made of shisham and the blocks used in the third and fourth stages are made of teak."
+   },
+   {
+    "source": "g1",
+    "locator": "Application 1050, method of production, p. 10",
+    "quote": "The blocks are soaked in mustard oil when not in use so that they do not expand in the rainy season."
+   }
+  ],
+  "mb:aj:C104": [
+   {
+    "source": "g40",
+    "locator": "p. 256",
+    "quote": "The pors are carved from the Acacia Arabica trees, indigenous to the Sindh region."
+   },
+   {
+    "source": "g40",
+    "locator": "p. 256",
+    "quote": "The blocks are carved in pairs that can register an exact inverted image on the other side."
+   },
+   {
+    "source": "g3",
+    "locator": "paragraph 3",
+    "quote": "The printing blocks are often carved in pairs, thus registering an exact inverted image on the other side of the cloth."
+   }
+  ],
+  "mb:aj:C122": [
+   {
+    "source": "g13",
+    "locator": "paragraph 4",
+    "quote": "Each pattern is created with impressions of three blocks, an outline called rekh, and two filling patterns called datlo-one for each color; all patterns must register."
+   }
+  ],
+  "mb:aj:C123": [
+   {
+    "source": "g13",
+    "locator": "paragraph 15",
+    "quote": "Traditional blocks, called char pa ek (four parts to one), in which motifs are created by registering four impressions, have been abandoned for a style called sal type (flush joining), in which the entire motif is on one block."
+   },
+   {
+    "source": "g13",
+    "locator": "paragraph 15",
+    "quote": "Printing with these blocks is faster, though less perfect-suited for cheap, scaled-up production."
+   }
+  ],
+  "mb:aj:C126": [
+   {
+    "source": "g12",
+    "locator": "abstract, p. 87",
+    "quote": "The designs are restricted to a range of geometrical patterns based on squares, with stars, circles and ellipses arranged symmetrically within them."
+   },
+   {
+    "source": "g12",
+    "locator": "abstract, p. 87",
+    "quote": "The traditional colouring of Ajrakh is deep blue and red, with a small amount of white and black."
+   },
+   {
+    "source": "g17",
+    "locator": "section 'New expressions and explorations'",
+    "quote": "Ajrakh can still be recognized for its intricate star shaped patterns interspersed into geometric borders and its deep indigo hues."
+   }
+  ],
+  "mb:aj:C150": [
+   {
+    "source": "g3",
+    "locator": "para 5",
+    "quote": "In the subsequent step, called kasanu, the fabric is dyed using harda, which lends it a yellow tinge."
+   }
+  ],
+  "mb:aj:C121": [
+   {
+    "source": "g13",
+    "locator": "paragraph 4",
+    "quote": "An Ajrakh, a rectangular cloth, made in two parts stitched together, has a fixed set of multiple borders on its long and short sides, and a field with one of about sixteen patterns."
+   },
+   {
+    "source": "g15",
+    "locator": "appendix B, interview, January 2010",
+    "quote": "We have a portfolio of 16 traditional ajrakh designs"
+   }
+  ],
+  "mb:aj:C120": [
+   {
+    "source": "g1",
+    "locator": "Application 1050, method of production, p. 9",
+    "quote": "In older times there were more than fifty designs but by mid 90s there were only 15 designs which categorized as Ajrakh,"
+   }
+  ],
+  "mb:aj:C130": [
+   {
+    "source": "g14",
+    "locator": "section 'Ajrakh is what we are known for'",
+    "quote": "Legends say this was made because the Maldhari men needed to get dressed before the sun rose in order to herd their livestock."
+   },
+   {
+    "source": "g1",
+    "locator": "Application 1050, uniqueness, p. 14",
+    "quote": "would leave their homes even before sun rise and there was no electricity in those times so they couldn\"t differentiate the right side from the wrong side in darkness."
+   }
+  ],
+  "mb:aj:C109": [
+   {
+    "source": "g1",
+    "locator": "Application 1050, method of production, p. 10",
+    "quote": "Most of the dye materials used are locally available in the region. Usually, these are sourced and prepared by the dyer. Some are supplied by local cattle herder and others are procured from Ayurveda practitioner."
+   },
+   {
+    "source": "g39",
+    "locator": "section 'We work in harmony with nature'",
+    "quote": "Various flowers, myrobalan fruit, pomegranate skin, natural soda ash were all obtained locally for preparing the dye."
+   }
+  ],
+  "mb:aj:C151": [
+   {
+    "source": "g15",
+    "locator": "section 3.7, p. 89",
+    "quote": "The area of Khatrivas in the town of Khavda is another place in Kutch with a long standing tradition of ajrakh block printing"
+   },
+   {
+    "source": "g15",
+    "locator": "section 3.7, p. 89",
+    "quote": "Khavda is 50 km north of Bhuj, situated near the Great White Rann, the stretch of desert that divides Kutch and Pakistan."
+   }
+  ],
+  "mb:aj:C005": [
+   {
+    "source": "g11",
+    "locator": "abstract, p. 146",
+    "quote": "it has also become the signature cloth of the Khatri communities at Dhamadka and Ajrakhpur in Kachchh and is their most successful product."
+   }
+  ],
+  "mb:aj:C129": [
+   {
+    "source": "g11",
+    "locator": "p. 148",
+    "quote": "the most acclaimed is a double-faced textile, printed on both sides of the fabric, dyed using madder and indigo, and known as minakari."
+   },
+   {
+    "source": "g11",
+    "locator": "p. 148",
+    "quote": "tested by holding the finished cloth up to the sun, thus revealing any mistakes, requires the utmost skill on the part of the artisan."
+   }
+  ],
+  "chem:names": [
+   {
+    "source": "g35",
+    "locator": "IUPAC Name",
+    "quote": "1,2-dihydroxyanthracene-9,10-dione"
+   },
+   {
+    "source": "g36",
+    "locator": "IUPAC Name",
+    "quote": "1,2,4-trihydroxyanthracene-9,10-dione"
    }
   ]
  },
@@ -6126,6 +6406,66 @@
   ],
   "kv:kv:coda": [
    "C160"
+  ],
+  "mb:aj:C110": [
+   "C110"
+  ],
+  "mb:aj:C147": [
+   "C147"
+  ],
+  "mb:aj:C144": [
+   "C144"
+  ],
+  "mb:aj:C145": [
+   "C145"
+  ],
+  "mb:aj:C146": [
+   "C146"
+  ],
+  "mb:aj:C152": [
+   "C152"
+  ],
+  "mb:aj:C127": [
+   "C127"
+  ],
+  "mb:aj:C103": [
+   "C103"
+  ],
+  "mb:aj:C104": [
+   "C104"
+  ],
+  "mb:aj:C122": [
+   "C122"
+  ],
+  "mb:aj:C123": [
+   "C123"
+  ],
+  "mb:aj:C126": [
+   "C126"
+  ],
+  "mb:aj:C150": [
+   "C150"
+  ],
+  "mb:aj:C121": [
+   "C121"
+  ],
+  "mb:aj:C120": [
+   "C120"
+  ],
+  "mb:aj:C130": [
+   "C130"
+  ],
+  "mb:aj:C109": [
+   "C109"
+  ],
+  "mb:aj:C151": [
+   "C151"
+  ],
+  "mb:aj:C005": [
+   "C005"
+  ],
+  "mb:aj:C129": [
+   "C129"
   ]
  },
  "data": {
@@ -10649,7 +10989,7 @@
     {
      "m": "s",
      "c": [
-      "Ajrakh works as an elaborate resist block-printing technique: the cloth goes through a series of direct and resist printing and dyeing steps, combining hand block printing with resist ",
+      "Ajrakh works as an elaborate resist block-printing technique: the cloth goes through a series of direct and resist printing and dyeing steps, a unique combination of hand block printing and resist ",
       {
        "m": "cite",
        "key": "chem:q0",
@@ -11100,7 +11440,8 @@
        "key": "chem:q5",
        "g": [
         "g8",
-        "g9"
+        "g9",
+        "g70"
        ],
        "c": [
         "fibre."
@@ -12397,10 +12738,37 @@
        ]
       }
      ]
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Traditionally the cloth is stitched along its centre, for it was once woven in narrow widths and two were joined; such cloth is called ",
+      {
+       "m": "i",
+       "c": [
+        "bi-poti"
+       ]
+      },
+      " ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C127",
+       "g": [
+        "g1",
+        "g7"
+       ],
+       "c": [
+        "ajrakh."
+       ]
+      }
+     ],
+     "src": "aj:S01 aj:S04"
     }
    ],
    "claimIds": [
-    "C108"
+    "C108",
+    "C127"
    ]
   },
   "u0105": {
@@ -12475,10 +12843,37 @@
       }
      ],
      "src": "aj:S04"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Green, ",
+      {
+       "m": "i",
+       "c": [
+        "leelo"
+       ]
+      },
+      ", comes from dipping the indigo-dyed cloth in pomegranate and swabbing it with turmeric while it is still ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C110",
+       "g": [
+        "g1",
+        "g7"
+       ],
+       "c": [
+        "damp."
+       ]
+      }
+     ],
+     "src": "aj:S01 aj:S04"
     }
    ],
    "claimIds": [
-    "C115"
+    "C115",
+    "C110"
    ]
   },
   "u0107": {
@@ -12706,10 +13101,30 @@
       }
      ],
      "src": "aj:S04 aj:S09"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Its patterns are geometrical, based on squares, with stars, circles and ellipses set symmetrically within ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C126",
+       "g": [
+        "g12",
+        "g17"
+       ],
+       "c": [
+        "them."
+       ]
+      }
+     ],
+     "src": "aj:S08 aj:S12"
     }
    ],
    "claimIds": [
-    "C117"
+    "C117",
+    "C126"
    ]
   },
   "u0120": {
@@ -12941,10 +13356,36 @@
       }
      ],
      "src": "S04"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "The ",
+      {
+       "m": "i",
+       "c": [
+        "harda"
+       ]
+      },
+      " gives the cloth a yellow ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C150",
+       "g": [
+        "g3"
+       ],
+       "c": [
+        "tinge."
+       ]
+      }
+     ],
+     "src": "aj:S14"
     }
    ],
    "claimIds": [
-    "C067"
+    "C067",
+    "C150"
    ]
   },
   "u0130": {
@@ -14263,10 +14704,36 @@
       }
      ],
      "src": "S06"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "The most acclaimed ajrakh, ",
+      {
+       "m": "i",
+       "c": [
+        "minakari"
+       ]
+      },
+      ", is printed identically on both sides, and its alignment is tested by holding the cloth up to the ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C129",
+       "g": [
+        "g11"
+       ],
+       "c": [
+        "sun."
+       ]
+      }
+     ],
+     "src": "aj:S05"
     }
    ],
    "claimIds": [
-    "C092"
+    "C092",
+    "C129"
    ]
   },
   "u0174": {
@@ -14485,6 +14952,24 @@
     {
      "m": "s",
      "c": [
+      "They are far cheaper, the same writer adds, easy to use, reliable and available in large ",
+      {
+       "m": "cite",
+       "key": "chem:q11",
+       "g": [
+        "g11"
+       ],
+       "c": [
+        "quantities."
+       ]
+      }
+     ],
+     "src": "a4"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
       "The GI journal finds the colour compounds of natural madder roots much more complex than those of synthetic alizarin, so madder often leaves a pinkish tinge on the ",
       {
        "m": "cite",
@@ -14630,7 +15115,7 @@
     {
      "m": "s",
      "c": [
-      "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same ",
+      "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same ",
       {
        "m": "cite",
        "key": "chem:q15",
@@ -15475,7 +15960,7 @@
     {
      "m": "s",
      "c": [
-      "Reduced, the dye is pale yellow and soluble, with an affinity for the ",
+      "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the ",
       {
        "m": "cite",
        "key": "chem:q31",
@@ -15488,6 +15973,23 @@
       }
      ],
      "src": "tx:S02"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "In the alkaline vat it is a pale yellow solution; in acid it is an off-white ",
+      {
+       "m": "cite",
+       "key": "chem:haaf19",
+       "g": [
+        "g70"
+       ],
+       "c": [
+        "solid."
+       ]
+      }
+     ]
     },
     " ",
     {
@@ -18426,7 +18928,25 @@
    "tag": "p",
    "field": "CHEMISTRY",
    "nodes": [
-    "Alizarin and purpurin in PubChem’s 3D conformers. Ringed: the oxygen, with its hydrogen, that purpurin carries and alizarin does not."
+    "Alizarin and purpurin in PubChem’s 3D conformers. Ringed: the oxygen, with its hydrogen, that purpurin carries and alizarin does not.",
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "By their full names alizarin is 1,2-dihydroxyanthracene-9,10-dione and purpurin 1,2,4-trihydroxyanthracene-9,10-",
+      {
+       "m": "cite",
+       "key": "chem:names",
+       "g": [
+        "g35",
+        "g36"
+       ],
+       "c": [
+        "dione."
+       ]
+      }
+     ]
+    }
    ],
    "claimIds": []
   },
@@ -19084,6 +19604,25 @@
         "afternoon."
        ]
       }
+     ],
+     "src": "a1"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Read “oxidise with the tannic ",
+      {
+       "m": "cite",
+       "key": "chem:q90",
+       "g": [
+        "g1"
+       ],
+       "c": [
+        "acid”"
+       ]
+      },
+      " this way: the air is the oxidant: the paste’s iron(II) becomes iron(III), which the tannic acid holds as the black."
      ],
      "src": "a1"
     }
@@ -20800,7 +21339,8 @@
          "m": "cite",
          "key": "chem:q119",
          "g": [
-          "g8"
+          "g8",
+          "g70"
          ],
          "c": [
           "fibre."
@@ -21666,10 +22206,30 @@
       }
      ],
      "src": "a1"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Most of these dye materials are found locally and prepared by the dyers; some come from cattle herders, others from Ayurveda ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C109",
+       "g": [
+        "g1",
+        "g39"
+       ],
+       "c": [
+        "practitioners."
+       ]
+      }
+     ],
+     "src": "aj:S01 aj:S11"
     }
    ],
    "claimIds": [
-    "C106"
+    "C106",
+    "C109"
    ]
   },
   "u0564": {
@@ -22215,7 +22775,14 @@
    "tag": "p",
    "field": "CLIMATE",
    "nodes": [
-    "District means for Kachchh and the 26 districts around it in Gujarat and Rajasthan. The colour bands are set for these 27 districts, so each layer redraws the region."
+    "District means for Kachchh and the 26 districts around it in Gujarat and Rajasthan. The colour bands are set for these 27 districts, so each layer redraws the region.",
+    " ",
+    {
+     "m": "span",
+     "c": [
+      "Kachchh reads 27.1 °C, the 16th warmest of these 27 districts, and pH 7.3, the 11th most alkaline; its rain rises by 70.8 mm a decade, the tenth fastest. Every district here is rising, at p below 0.06 on a Mann–Kendall test. The pH bands are the fixed agronomic classes, centred on neutral."
+     ]
+    }
    ],
    "claimIds": []
   },
@@ -22990,6 +23557,13 @@
    "tag": "p",
    "field": "CHEMISTRY",
    "nodes": [
+    {
+     "m": "span",
+     "c": [
+      "Two myrobalan-yellow swatches: one with a black printed star, one with small black spots."
+     ]
+    },
+    " ",
     {
      "m": "s",
      "c": [
@@ -23972,13 +24546,32 @@
       }
      ],
      "src": "aj:S04"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Khavda is 50 km north of Bhuj, near the Great White Rann, the desert that divides Kutch and ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C151",
+       "g": [
+        "g15"
+       ],
+       "c": [
+        "Pakistan."
+       ]
+      }
+     ],
+     "src": "aj:S06"
     }
    ],
    "claimIds": [
     "C023",
     "C025",
     "C032",
-    "C033"
+    "C033",
+    "C151"
    ]
   },
   "u0720": {
@@ -24131,6 +24724,13 @@
       }
      ],
      "src": "S10 S07 S14"
+    },
+    " ",
+    {
+     "m": "span",
+     "c": [
+      "A stone bust of a bearded man with a headband, his shawl carved with the trefoil pattern, on a black ground."
+     ]
     }
    ],
    "claimIds": [
@@ -24989,10 +25589,49 @@
       }
      ],
      "src": "S05"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Another account counts about ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C121",
+       "g": [
+        "g13",
+        "g15"
+       ],
+       "c": [
+        "sixteen;"
+       ]
+      }
+     ],
+     "src": "aj:S09 aj:S06"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "the GI application says there were once more than fifty designs, and by the mid 1990s only 15 that counted as ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C120",
+       "g": [
+        "g1"
+       ],
+       "c": [
+        "ajrakh."
+       ]
+      }
+     ],
+     "src": "aj:S01"
     }
    ],
    "claimIds": [
-    "C119"
+    "C119",
+    "C121",
+    "C120"
    ]
   },
   "u0779": {
@@ -25784,10 +26423,49 @@
       }
      ],
      "src": "S05"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Another account counts about ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C121",
+       "g": [
+        "g13",
+        "g15"
+       ],
+       "c": [
+        "sixteen;"
+       ]
+      }
+     ],
+     "src": "aj:S09 aj:S06"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "the GI application says there were once more than fifty designs, and by the mid 1990s only 15 that counted as ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C120",
+       "g": [
+        "g1"
+       ],
+       "c": [
+        "ajrakh."
+       ]
+      }
+     ],
+     "src": "aj:S01"
     }
    ],
    "claimIds": [
-    "C119"
+    "C119",
+    "C121",
+    "C120"
    ]
   },
   "u0822": {
@@ -25912,10 +26590,29 @@
       }
      ],
      "src": "S01 S15"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "It has become the signature cloth of the Khatris of Dhamadka and Ajrakhpur, and their most successful ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C005",
+       "g": [
+        "g11"
+       ],
+       "c": [
+        "product."
+       ]
+      }
+     ],
+     "src": "aj:S05"
     }
    ],
    "claimIds": [
-    "C001"
+    "C001",
+    "C005"
    ]
   },
   "u0830": {
@@ -26018,10 +26715,30 @@
       }
      ],
      "src": "S13 S10 S09"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Legend says it was printed on both sides because the herders dressed before sunrise, and in the dark could not tell the right side from the ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C130",
+       "g": [
+        "g1",
+        "g14"
+       ],
+       "c": [
+        "wrong."
+       ]
+      }
+     ],
+     "src": "aj:S01 aj:S10"
     }
    ],
    "claimIds": [
-    "C137"
+    "C137",
+    "C130"
    ]
   },
   "u0835": {
@@ -26289,7 +27006,7 @@
    "tag": "p",
    "field": "POLICY",
    "nodes": [
-    "Applied 31 January 2023, certificate 22 April 2024"
+    "Applied 31 January 2023, certificate 22 April 2024: 447 days, by our own count"
    ],
    "claimIds": []
   },
@@ -27809,7 +28526,7 @@
    "tag": "p",
    "field": "MATERIALS",
    "nodes": [
-    "Named in the cited sentences of 7 of the 23 monographs; in 18 of Kutch Ajrakh’s."
+    "Named in the cited sentences of 7 of the 23 monographs read in November 2026; in 18 of Kutch Ajrakh’s."
    ],
    "claimIds": []
   },
@@ -28086,7 +28803,7 @@
    "tag": "p",
    "field": "MATERIALS",
    "nodes": [
-    "Named in the cited sentences of 7 of the 23 monographs; in 12 of Kutch Ajrakh’s."
+    "Named in the cited sentences of 7 of the 23 monographs read in November 2026; in 12 of Kutch Ajrakh’s."
    ],
    "claimIds": []
   },
@@ -28330,7 +29047,7 @@
    "tag": "p",
    "field": "MATERIALS",
    "nodes": [
-    "Named in the cited sentences of 5 of the 23 monographs; in 12 of Kutch Ajrakh’s."
+    "Named in the cited sentences of 5 of the 23 monographs read in November 2026; in 12 of Kutch Ajrakh’s."
    ],
    "claimIds": []
   },
@@ -28510,7 +29227,7 @@
    "tag": "p",
    "field": "MATERIALS",
    "nodes": [
-    "Named in the cited sentences of 6 of the 23 monographs; in 5 of Kutch Ajrakh’s."
+    "Named in the cited sentences of 6 of the 23 monographs read in November 2026; in 5 of Kutch Ajrakh’s."
    ],
    "claimIds": []
   },
@@ -28692,7 +29409,7 @@
    "tag": "p",
    "field": "CHEMISTRY",
    "nodes": [
-    "Named in the cited sentences of 5 of the 23 monographs; in 5 of Kutch Ajrakh’s."
+    "Named in the cited sentences of 5 of the 23 monographs read in November 2026; in 5 of Kutch Ajrakh’s."
    ],
    "claimIds": []
   },
@@ -28839,7 +29556,7 @@
    "tag": "p",
    "field": "CHEMISTRY",
    "nodes": [
-    "Named in the cited sentences of 4 of the 23 monographs; in 2 of Kutch Ajrakh’s."
+    "Named in the cited sentences of 4 of the 23 monographs read in November 2026; in 2 of Kutch Ajrakh’s."
    ],
    "claimIds": []
   },
@@ -30640,7 +31357,7 @@
    "tag": "p",
    "field": null,
    "nodes": [
-    "24 sources that support only the sentences of other monographs quoted in chapter 9. They are counted apart from the 44 sources of this answer."
+    "24 sources that support only the sentences of other monographs quoted in chapter 9. They are counted apart from the 46 sources of this answer."
    ],
    "claimIds": []
   },
@@ -32142,6 +32859,276 @@
     }
    ],
    "claimIds": []
+  },
+  "u1129": {
+   "chapter": "cloth",
+   "tag": "p",
+   "field": "HISTORY",
+   "nodes": [
+    {
+     "m": "s",
+     "c": [
+      "Where the name comes from is ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C147",
+       "g": [
+        "g3",
+        "g6",
+        "g12"
+       ],
+       "c": [
+        "contested."
+       ]
+      }
+     ],
+     "src": "aj:S14 aj:S13 aj:S08"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "The origin most accept is the Arabic ",
+      {
+       "m": "i",
+       "c": [
+        "azrak"
+       ]
+      },
+      ", ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C144",
+       "g": [
+        "g3",
+        "g12",
+        "g14"
+       ],
+       "c": [
+        "blue;"
+       ]
+      }
+     ],
+     "src": "aj:S14 aj:S08 aj:S10"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "people in Kachchh say it is ",
+      {
+       "m": "i",
+       "c": [
+        "aaj rakh"
+       ]
+      },
+      ", keep it for ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C145",
+       "g": [
+        "g1",
+        "g13",
+        "g14"
+       ],
+       "c": [
+        "today;"
+       ]
+      }
+     ],
+     "src": "aj:S01 aj:S09 aj:S10"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "and Karolia and Buch think it may come from the Sanskrit ",
+      {
+       "m": "i",
+       "c": [
+        "jharat"
+       ]
+      },
+      ", from which ",
+      {
+       "m": "i",
+       "c": [
+        "a-jharat"
+       ]
+      },
+      ", a stable object, was ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C146",
+       "g": [
+        "g7"
+       ],
+       "c": [
+        "coined."
+       ]
+      }
+     ],
+     "src": "aj:S04"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "In Sindh it is also spelt ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C152",
+       "g": [
+        "g15"
+       ],
+       "c": [
+        {
+         "m": "i",
+         "c": [
+          "ajrak"
+         ]
+        },
+        "."
+       ]
+      }
+     ],
+     "src": "aj:S06"
+    }
+   ],
+   "claimIds": [
+    "C147",
+    "C144",
+    "C145",
+    "C146",
+    "C152"
+   ]
+  },
+  "u1130": {
+   "chapter": "made",
+   "tag": "p",
+   "field": "MATERIALS",
+   "nodes": [
+    {
+     "m": "s",
+     "c": [
+      "The blocks are of wood, which takes up colour evenly: ",
+      {
+       "m": "i",
+       "c": [
+        "shisham"
+       ]
+      },
+      " for the first stage of printing, teak for the third and fourth; idle blocks are kept in mustard oil, so that they do not swell in the ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C103",
+       "g": [
+        "g1"
+       ],
+       "c": [
+        "rains."
+       ]
+      }
+     ],
+     "src": "aj:S01"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "They are often carved in mirror pairs, so that the back of the cloth takes an exact inverted image; in Sindh they are cut from the local ",
+      {
+       "m": "i",
+       "c": [
+        "Acacia arabica"
+       ]
+      },
+      " ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C104",
+       "g": [
+        "g3",
+        "g40"
+       ],
+       "c": [
+        "tree."
+       ]
+      }
+     ],
+     "src": "aj:S14 aj:S07"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "One account gives each pattern three blocks, an outline called ",
+      {
+       "m": "i",
+       "c": [
+        "rekh"
+       ]
+      },
+      " and two fillings called ",
+      {
+       "m": "i",
+       "c": [
+        "datlo"
+       ]
+      },
+      ", one for each ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C122",
+       "g": [
+        "g13"
+       ],
+       "c": [
+        "colour."
+       ]
+      }
+     ],
+     "src": "aj:S09"
+    },
+    " ",
+    {
+     "m": "s",
+     "c": [
+      "Its older ",
+      {
+       "m": "i",
+       "c": [
+        "char pa ek"
+       ]
+      },
+      " blocks, four parts to one, built a motif from four impressions; the faster ",
+      {
+       "m": "i",
+       "c": [
+        "sal"
+       ]
+      },
+      " type, with the whole motif on one block, has replaced ",
+      {
+       "m": "cite",
+       "key": "mb:aj:C123",
+       "g": [
+        "g13"
+       ],
+       "c": [
+        "them."
+       ]
+      }
+     ],
+     "src": "aj:S09"
+    }
+   ],
+   "claimIds": [
+    "C103",
+    "C104",
+    "C122",
+    "C123"
+   ]
   }
  },
  "components": [
@@ -32916,7 +33903,7 @@
    "chapter": "market",
    "anchor": "[class=\"gi-ladder\"]",
    "kind": "timeline",
-   "title": "Applied 31 January 2023, certificate 22 April 2024",
+   "title": "Applied 31 January 2023, certificate 22 April 2024: 447 days, by our own count",
    "description": "Fig. 20: a three-point timeline of the Kutch Ajrakh GI: application on 31 January 2023, publication in the GI journal on 19 December 2023, and the certificate on 22 April 2024. Place it where a page needs the GI's dates on their own.",
    "field": "POLICY",
    "fields": [
@@ -34160,6 +35147,12 @@
   {
    "chapter": "cloth",
    "kind": "unit",
+   "ref": "u1129",
+   "within": null
+  },
+  {
+   "chapter": "cloth",
+   "kind": "unit",
    "ref": "u0105",
    "within": null
   },
@@ -34203,6 +35196,12 @@
    "chapter": "made",
    "kind": "unit",
    "ref": "u0111",
+   "within": null
+  },
+  {
+   "chapter": "made",
+   "kind": "unit",
+   "ref": "u1130",
    "within": null
   },
   {

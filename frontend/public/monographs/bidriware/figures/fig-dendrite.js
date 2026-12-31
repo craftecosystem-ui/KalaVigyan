@@ -25,6 +25,13 @@ BP.figure('fig-dendrite', function (fig, kit) {
   var bar = fig.querySelector('[role="toolbar"]');
   var art = fig.querySelector('svg');
   if (!bar || !art) return;
+  var pictures = Array.prototype.slice.call(art.querySelectorAll('image[data-href]'));
+  Promise.all(pictures.map(function (one) {
+    var src = one.getAttribute('data-href');
+    var loader = new Image();
+    loader.src = src;
+    return loader.decode().then(function () { one.setAttribute('href', src); });
+  })).then(function () { art.classList.add('rich'); }).catch(function (error) { console.error('KalaVigyan figure fig-dendrite', error); });
   var SAID = { all: 'Branches and ground together.', tr: 'The branches: 12 to 30 per cent copper.', gr: 'Between them: 2 to 5 per cent.' };
   pick(bar, function (choice) { art.setAttribute('data-look', choice); kit.say(SAID[choice]); });
 });

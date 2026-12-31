@@ -100,6 +100,12 @@ export function atlasPlate(category: CraftCatalogueCategory, craft: CatalogueCra
   };
 }
 
+export function wallPlate(category: CraftCatalogueCategory, craft: CatalogueCraft): AtlasPlate {
+  const plate = atlasPlate(category, craft);
+  const family = familyName(category);
+  return plate.kicker || CATCH_ALL_KIND.test(family) ? plate : { ...plate, kicker: family };
+}
+
 export function familyCrafts(catalogue: CraftCatalogue, category: CraftCatalogueCategory): CatalogueCraft[] {
   const subs = new Set(category.subCategories.map((sub) => sub.id));
   return catalogue.crafts
@@ -163,7 +169,7 @@ export function classShelves(catalogue: CraftCatalogue, one: CraftClass): AtlasS
 
 export function classPlates(catalogue: CraftCatalogue, one: CraftClass): AtlasPlate[] {
   return sortedFamilies(catalogue)
-    .flatMap((category) => familyCrafts(catalogue, category).map((craft) => atlasPlate(category, craft)))
+    .flatMap((category) => familyCrafts(catalogue, category).map((craft) => wallPlate(category, craft)))
     .filter((plate) => craftClass(plate.craft) === one)
     .sort((a, b) => craftOrder(a.craft, b.craft));
 }

@@ -1869,6 +1869,48 @@
       "via": null,
       "retrieved": "2026-12-11",
       "changes": "in one plain finish"
+    },
+    "workshop-tribal-elder-with-upward-root-hair-bust-1umpkz": {
+      "files": [
+        "workshop-tribal-elder-with-upward-root-hair-bust-1umpkz-500.jpg",
+        "workshop-tribal-elder-with-upward-root-hair-bust-1umpkz-960.jpg"
+      ],
+      "shows": "Tribal Elder with Upward Root Hair Bust, a bamboo root carving by Shri Kartik Shil, Agartala, Tripura",
+      "author": "Piece by Shri Kartik Shil; photograph by the Centre, IIT Kharagpur, 2026 workshop",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1UMpKznXhcyW81ER4s53T49sJ9lYlGgTp/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-05",
+      "changes": "resized"
+    },
+    "printer-at-bagru": {
+      "files": [
+        "printer-at-bagru-500.jpg",
+        "printer-at-bagru-960.jpg"
+      ],
+      "shows": "A woman block printing at a long table in a workshop at Bagru village, Jaipur: a dark border block beside its last strikes, a pale filling between them",
+      "author": "Anildiggiwal",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_doing_Block_Printing_at_Bagru_village,_Jaipur,_India.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-30",
+      "changes": "cropped"
+    },
+    "agra-parchinkari-octagonal-box": {
+      "files": [
+        "agra-parchinkari-octagonal-box-500.jpg",
+        "agra-parchinkari-octagonal-box-960.jpg"
+      ],
+      "shows": "A contemporary white marble parchinkari box made in Agra; its record says 5604 semi-precious stones were inlaid in it, 2016",
+      "author": "William Tunstall-Pedoe",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parchinkari_octagonal_box_from_Agra.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-03",
+      "changes": null
     }
   }
 }

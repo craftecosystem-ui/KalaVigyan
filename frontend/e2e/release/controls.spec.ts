@@ -4,16 +4,15 @@ import { DESKTOP, PHONE, SMALL_PHONE, contextOptions } from "../production/matri
 import { passPreviewProtection } from "../production/preview";
 
 import { answerSession } from "./answerControls";
+import { CURATED, GENERATED, HANDMADE, type ControlDocument } from "./controlPlan";
 import { ControlWatch } from "./controlWatch";
-import { documentSession, phoneDocumentSession } from "./documentControls";
+import { documentSession, handmadeSession, phoneDocumentSession } from "./documentControls";
 import { walkMapLayers } from "./mapControls";
 import { darkStillSession } from "./placeControls";
 import { darkTouchSession, playerSession, whatIf } from "./playerControls";
 import { atlasControls, compareControls, landingControls, readingLink } from "./readingControls";
 import { bypassToken, siteOrigin } from "./site";
 
-const CURATED = "/crafts/Kutch-Ajrakh";
-const GENERATED = "/crafts/Bagru-Hand-Block-Print";
 const SESSION_TIMEOUT_MS = 8 * 60_000;
 
 type Session = (watch: ControlWatch, page: Page, target: string) => Promise<void>;
@@ -50,10 +49,10 @@ async function inContext(browser: Browser, options: BrowserContextOptions, visit
   }
 }
 
-async function bothDocuments(browser: Browser, options: BrowserContextOptions, how: string, session: Session): Promise<string[]> {
-  const curated = await inContext(browser, options, { target: `Kutch Ajrakh ${how}`, path: CURATED }, session);
-  const generated = await inContext(browser, options, { target: `Bagru Hand Block Print ${how}`, path: GENERATED }, session);
-  return [...curated, ...generated];
+async function inEach(documents: readonly ControlDocument[], browser: Browser, options: BrowserContextOptions, how: string, session: Session): Promise<string[]> {
+  const problems: string[] = [];
+  for (const { name, path } of documents) problems.push(...(await inContext(browser, options, { target: `${name} ${how}`, path }, session)));
+  return problems;
 }
 
 test.describe("a reader operates every control", () => {
@@ -71,32 +70,38 @@ test.describe("a reader operates every control", () => {
   });
 
   test("Kutch Ajrakh: rail, citations, players, what-if and the 3D molecule", async ({ page }) => {
-    const watch = await opened(page, "Kutch Ajrakh", CURATED);
+    const watch = await opened(page, CURATED.name, CURATED.path);
     await documentSession(watch, page);
     await playerSession(watch, page);
     await watch.step("What-if toggle", () => whatIf(page));
     settled(watch);
   });
 
-  test("a generated document, Bagru Hand Block Print: rail, citations, players, the 3D molecule and the shared vat dip it now draws", async ({ page }) => {
-    const watch = await opened(page, "Bagru Hand Block Print", GENERATED);
+  test(`a generated document, ${GENERATED.name}: rail, citations, the reaction player and both 3D molecules`, async ({ page }) => {
+    const watch = await opened(page, GENERATED.name, GENERATED.path);
     await documentSession(watch, page);
-    await playerSession(watch, page);
+    await playerSession(watch, page, null);
+    settled(watch);
+  });
+
+  test(`a handmade page, ${HANDMADE.name}: rail, citations and a figure's own control`, async ({ page }) => {
+    const watch = await opened(page, HANDMADE.name, HANDMADE.path);
+    await handmadeSession(watch, page);
     settled(watch);
   });
 
   test("on a phone: the theme toggle, the chapter menu and citation sheets", async ({ browser }) => {
-    const problems = await bothDocuments(browser, ON_PHONE, "on a phone", phoneDocumentSession);
+    const problems = await inEach([CURATED, GENERATED, HANDMADE], browser, ON_PHONE, "on a phone", phoneDocumentSession);
     expect(problems, problems.join("\n")).toEqual([]);
   });
 
   test("on a dark touch phone: the species cast's contrast, the figure molecule's clear canvas and Explore by touch", async ({ browser }) => {
-    const problems = await bothDocuments(browser, DARK_TOUCH_PHONE, "on a dark touch phone", darkTouchSession);
+    const problems = await inEach([CURATED, GENERATED], browser, DARK_TOUCH_PHONE, "on a dark touch phone", darkTouchSession);
     expect(problems, problems.join("\n")).toEqual([]);
   });
 
   test("in dark mode with reduced motion: the place figures rest drawn, are captured, and their tones read", async ({ browser }) => {
-    const problems = await bothDocuments(browser, DARK_AND_STILL, "dark and still", darkStillSession);
+    const problems = await inEach([CURATED, GENERATED], browser, DARK_AND_STILL, "dark and still", darkStillSession);
     expect(problems, problems.join("\n")).toEqual([]);
   });
 

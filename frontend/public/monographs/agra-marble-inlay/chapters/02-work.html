@@ -126,6 +126,49 @@
 }
 @media print { #fig-gi-work .gw-keys, #fig-join-lens .ln-keys, #fig-flower-apart .fa-range { display: none; } }
 #fig-joints { --art-w: 1440; --art-h: 700; --art-phone-w: 390; --art-phone-h: 520; --stage-ground: var(--dye-agra-makrana); }
+#fig-flower .fb-lead { margin-top: 14px; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
+#fig-flower .fb-line { display: none; }
+#fig-flower .fb-ctl, #fig-flower .fb-stage { display: none; }
+#fig-flower .fb-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px 16px; margin: 16px 0 0; padding: 0; list-style: none; }
+#fig-flower .fb-steps img { display: block; width: 100%; height: auto; border-radius: var(--radius-plate); }
+#fig-flower .fb-name { margin-top: 8px; font: 480 var(--text-h3)/1.2 var(--font-headline); color: var(--ink-1); }
+#fig-flower .fb-name b { font-weight: 480; color: var(--dye-agra-carnelian); font-variant-numeric: lining-nums tabular-nums; }
+#fig-flower .fb-t { margin-top: 6px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-flower .fb-d { display: grid; gap: 6px; margin: 10px 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-flower .fb-d dt { color: var(--ink-3); }
+#fig-flower .fb-d dd { margin: 0; }
+#fig-flower .fb-go { margin-top: 10px; font: 500 var(--text-label)/1.4 var(--font-ui); }
+#fig-flower .fb-under { margin-top: 26px; font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-2); }
+@media screen {
+#fig-flower .fb-on .fb-line { display: flex; gap: 6px; margin-top: 16px; padding: 3px; overflow-x: auto; scrollbar-width: thin; position: relative; }
+#fig-flower .fb-line button { flex: 1 0 84px; min-width: 0; padding: 0 0 6px; border: 0; border-radius: var(--radius-plate); background: none; color: var(--ink-2); text-align: left; cursor: pointer; }
+#fig-flower .fb-line img { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: var(--radius-plate); outline: 1px solid var(--rule); }
+#fig-flower .fb-line span { display: block; margin-top: 5px; font: 500 var(--text-caption)/1.2 var(--font-ui); }
+#fig-flower .fb-line button[aria-pressed="true"] { color: var(--ink-1); }
+#fig-flower .fb-line button[aria-pressed="true"] img { outline: 3px solid var(--dye-agra-carnelian); }
+#fig-flower .fb-line button b { color: var(--dye-agra-carnelian); }
+#fig-flower .fb-on .fb-main { display: grid; gap: 0; margin-top: 12px; border-radius: var(--radius-plate); overflow: hidden; background: var(--sunk); }
+#fig-flower .fb-on .fb-stage { display: block; position: relative; aspect-ratio: 1; background: var(--dye-agra-makrana); overflow: hidden; }
+#fig-flower .fb-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+#fig-flower .fb-on .fb-steps { display: block; margin: 0; padding: 4px 16px 18px; min-height: 19rem; }
+#fig-flower .fb-on .fb-steps img { display: none; }
+#fig-flower .fb-on .fb-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+#fig-flower .fb-ctl input { flex: 1 1 100%; min-width: 0; min-height: 36px; accent-color: var(--dye-agra-carnelian); }
+}
+@media screen and (max-width: 767px) {
+#fig-flower .fb-on { display: flex; flex-direction: column; }
+#fig-flower .fb-on .fb-main { display: contents; }
+#fig-flower .fb-on .fb-stage { order: 1; margin-top: 12px; border-radius: var(--radius-plate); }
+#fig-flower .fb-on .fb-ctl { order: 2; margin-top: 4px; gap: 6px 8px; }
+#fig-flower .fb-on .fb-ctl input { order: -1; }
+#fig-flower .fb-on .fb-steps { order: 3; margin-top: 12px; border-radius: var(--radius-plate); background: var(--sunk); }
+}
+@media screen and (min-width: 900px) {
+#fig-flower .fb-on .fb-stage { aspect-ratio: 1.6; }
+#fig-flower .fb-on .fb-main { grid-template-columns: minmax(0, 1fr) 300px; }
+#fig-flower .fb-on .fb-steps { padding: 14px 22px; align-self: center; }
+#fig-flower .fb-ctl input { flex: 1 1 0; }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -133,11 +176,84 @@
 <div class="rail"><span class="numeral" data-ch-no></span></div>
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<p class="h-lead" data-drawing="more">Stones set flush in white marble</p>
 <h2 class="t-h2" id="work-h">What the GI calls Agra stone inlay, what it is made into, and how fine work is judged</h2>
-<p class="t-lede"><span class="s" data-src="d93b9b3c">The GI application says stone inlay, also known as parchin kari, is known as the most attractive and popular form of art in Agra.</span> <span class="s" data-src="37398927">Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical lattices.</span></p>
+<p class="t-lede"><span class="s" data-src="d93b9b3c">The GI application says stone inlay, also known as parchin kari, is known as the most attractive and popular form of art in Agra.</span> <span class="s" data-src="37398927">Its craftsmen also make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical lattices.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-flower" data-script="/monographs/agra-marble-inlay/figures/fig-flower.js" data-facts="22c17098 a640c825 4cd54950 0f5ef5be a89dde1f 5d8f2ca5 e948191f 786eb00e a790ddb8 63b5ec3e f011cc7e b796b06f 3a632646" aria-labelledby="fig-flower-t">
+<figcaption class="fig-head">
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-flower-t">Watch one flower grow, from the drawing to the lamp behind it</h3>
+<p class="chart-desc"><span class="s" data-src="3a632646">AIACA’s CraftKatha says a marble inlay product takes from 3-7 days to 2-4 weeks, or even several months, depending on its complexity, with typically 4-8 specialized artisans involved throughout the process.</span></p>
+</figcaption>
+<div class="fb" data-fb>
+<div class="fb-line" data-fb-line role="toolbar" aria-label="The steps of the flower"></div>
+<div class="fb-main"><div class="fb-stage" data-fb-stage></div>
+<ol class="fb-steps">
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-1-phone-800.webp" width="800" height="800" alt="A flower drawn in ink on paper and washed with colour, a pencil beside it, and four squares of stone: two cornelians, turquoise and black marble." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>1</b> <span>Design and colours</span></p>
+<p class="fb-t"><span class="s" data-src="22c17098">Before a stone is cut, the design is given its colours and tones, and a stone is picked for each by its shade.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>paper, and a square of each stone</dd></div><div><dt>On the flower</dt><dd>ten pieces, four stones</dd></div></dl>
+<p class="fb-go">The pieces, one by one: <a class="kv-figref inline" href="#fig-flower-apart" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-2-phone-800.webp" width="800" height="800" alt="A sheet of brass on the marble, the ten pieces of the flower cut out of it, so that the marble shows through." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>2</b> <span>Templates</span></p>
+<p class="fb-t"><span class="s" data-src="a640c825">A specialist cuts the traced drawing out of a sheet of brass: one exact template for every part.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>a sheet of brass</dd></div><div><dt>On the flower</dt><dd>one opening for each piece</dd></div></dl>
+<p class="fb-go">Piece against template: <a class="kv-figref inline" href="#fig-mk-template" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-3-phone-800.webp" width="800" height="800" alt="A blank bed of white marble with rough slices of cornelian, turquoise and black marble lying on it." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>3</b> <span>Stones</span></p>
+<p class="fb-t"><span class="s" data-src="4cd54950">Both the bed and the inlay stones are bought to suit the design; the bed may be white or black marble, or soapstone.</span> <span class="s" data-src="0f5ef5be">At one cooperative a visiting design writer learned how thin sheets of stone become shapes, some only a few millimetres in size, with nothing but a human-powered grindstone.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>a bed of white marble, thin slices of stone</dd></div><div><dt>On the flower</dt><dd>four stones, one bed</dd></div></dl>
+<p class="fb-go">The stones of the GI: <a class="kv-figref inline" href="#fig-stone-tray" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-4-phone-800.webp" width="800" height="800" alt="The flower’s outline scratched into the white marble, the steel point that drew it lying at the last petal." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>4</b> <span>Traced</span></p>
+<p class="fb-t"><span class="s" data-src="a89dde1f">With a sharp tool the craftsmen trace the design onto the base stone.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>a sharp tool</dd></div><div><dt>On the flower</dt><dd>one line round every piece</dd></div></dl>
+<p class="fb-go">A line that shows on white: <a class="kv-figref inline" href="#fig-cut-henna" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-5-phone-800.webp" width="800" height="800" alt="The ten cut pieces lying a little apart over the traced outline, sharp-edged, with the saw’s marks on them." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>5</b> <span>Cut and shaped</span></p>
+<p class="fb-t"><span class="s" data-src="5d8f2ca5">Every part is shaped by itself, and that, the GI application says, is what takes the time.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>saan and kamaani, the wheel turned by a rod</dd></div><div><dt>On the flower</dt><dd>ten pieces, each cut alone</dd></div></dl>
+<p class="fb-go">Cut one yourself: <a class="kv-figref inline" href="#fig-cut-petal" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-6-phone-800.webp" width="800" height="800" alt="Ten beds cut into the marble with thin walls between them, their floors rough from the chisel, white dust all round, the chisel lying at the edge." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>6</b> <span>Grooved</span></p>
+<p class="fb-t"><span class="s" data-src="e948191f">A chisel opens a groove for each stone, cut so that the shaped piece fits it perfectly.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>a chisel</dd></div><div><dt>On the flower</dt><dd>ten beds, one for each piece</dd></div></dl>
+<p class="fb-go">What is marked first: <a class="kv-figref inline" href="#fig-mk-order" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-7-phone-800.webp" width="800" height="800" alt="Eight pieces sit in their beds on brown glue; an orange petal and a turquoise sepal still hover beside theirs." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>7</b> <span>Set</span></p>
+<p class="fb-t"><span class="s" data-src="786eb00e">Glue holds the stones in their grooves: the old way uses charcoal, the modern way araldite.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>glue</dd></div><div><dt>On the flower</dt><dd>eight pieces in, two on their way</dd></div></dl>
+<p class="fb-go">Four accounts of the glue: <a class="kv-figref inline" href="#fig-cut-glue" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-8-phone-800.webp" width="800" height="800" alt="All ten pieces set, standing a little above the marble and throwing a shadow, some glue pressed out at the edges." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>8</b> <span>Dried</span></p>
+<p class="fb-t"><span class="s" data-src="a790ddb8">Then the flower waits. The stones are given some time to dry, so that they are properly pasted.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>time</dd></div><div><dt>On the flower</dt><dd>ten pieces, a little above the marble</dd></div></dl>
+</div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-9-phone-800.webp" width="800" height="800" alt="Stone and marble ground to one level, the whole face dull and crossed by scratches, a pale film of dust on it." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>9</b> <span>Ground</span></p>
+<p class="fb-t"><span class="s" data-src="63b5ec3e">Graded grits of hard stone grind the face in several stages; then it is rubbed on and on with pigments and wax.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>graded grits, then pigments and wax</dd></div><div><dt>On the flower</dt><dd>one face, stone and marble level</dd></div></dl>
+<p class="fb-go">Rub it flush yourself: <a class="kv-figref inline" href="#fig-cut-grits" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-10-phone-800.webp" width="800" height="800" alt="The finished flower, smooth and deep in colour, the panes of a window reflected in it." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>10</b> <span>Polished</span></p>
+<p class="fb-t"><span class="s" data-src="f011cc7e">By hand, a traditional powder on soft, moist muslin brings up the polish; zinc powder gives the last of it.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>powder on moist muslin, zinc powder last</dd></div><div><dt>On the flower</dt><dd>no edge left to feel</dd></div></dl>
+<p class="fb-go">The joins under a lens: <a class="kv-figref inline" href="#fig-join-lens" data-fig-ref></a></p></div></li>
+<li><img src="/monographs/agra-marble-inlay/drawings/flower-11-phone-800.webp" width="800" height="800" alt="The same flower in the dark with a lamp behind the slab: the marble glows, the cornelian burns orange and red, turquoise and black marble stay dark." loading="lazy" decoding="async">
+<div class="fb-say"><p class="fb-name"><b>11</b> <span>A lamp behind it</span></p>
+<p class="fb-t"><span class="s" data-src="b796b06f">Light enters marble, is scattered inside and comes out again. A marble block 40 mm wide showed a great deal of such scattering of laser light.</span></p>
+<dl class="fb-d"><div><dt>With</dt><dd>light through the slab</dd></div><div><dt>On the flower</dt><dd>a test of the marble, not one of the GI’s ten stages</dd></div></dl>
+<p class="fb-go">Choose the stones, light the lamp: <a class="kv-figref inline" href="#fig-petal-lamp" data-fig-ref></a></p></div></li>
+</ol></div>
+<div class="fb-ctl"><button class="kv-btn sm" type="button" data-fb-back>Back</button><input type="range" min="0" max="10" step="0.01" value="0" aria-label="From the drawing to the lamp" data-fb-range><button class="kv-btn sm" type="button" data-fb-next>Next step</button><button class="kv-btn sm" type="button" aria-pressed="false" data-fb-play>Watch it grow</button></div>
+</div>
+<p class="fig-cap">One flower of ten pieces, drawn for this page and not to scale; its pieces are those of <a class="kv-figref inline" href="#fig-flower-apart" data-fig-ref></a>. The GI’s ten stages stand in <a class="kv-figref inline" href="#fig-mk-stages" data-fig-ref></a>, each also in section.</p>
+<p class="src-line" data-src-line></p>
+</figure></div>
 
 <div class="spread">
 <figure class="kv-fig wide" id="fig-gi-work" data-script="/monographs/agra-marble-inlay/figures/fig-gi-work.js" data-facts="5c06dcde b1acb5a4 34e069bd 20bbed68" aria-labelledby="fig-gi-work-t">
@@ -186,7 +302,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-flower-apart-t">A flower, taken apart: ten cut pieces, each with its own groove</h3>
-<p class="chart-dek"><span class="s" data-src="5e0d9efc">Often even a single motif, such as a flower or a leaf, is made of different pieces of stone put together.</span></p>
+<p class="chart-dek"><span class="s" data-src="5e0d9efc">Often even a single motif, such as a flower or a leaf, is made of different pieces of stone put together.</span> <span class="s" data-src="5e0d9efc">Direct Create reports that a single flower is often composed of as many as 40 pieces, which may take a whole week to painstakingly shape and inlay.</span></p>
 </figcaption>
 <div class="fig-body">
 <div class="fa-grid">
@@ -237,7 +353,7 @@
 </figure>
 <div class="w-rows fa-notes">
 <p><span class="s" data-src="5d8f2ca5">The GI application says each part of the design is shaped individually, which makes the work time consuming.</span></p>
-<p><span class="s" data-src="0f5ef5be">At the cooperative a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered grindstone.</span></p>
+<p><span class="s" data-src="0f5ef5be">At the cooperative in India that a design magazine’s writer visited, the artisan cut delicate shapes, some only a few millimetres in size, from thin sheets of stone with only a human-powered grindstone.</span></p>
 </div>
 </div>
 </div>
@@ -375,11 +491,11 @@
 <div class="w-rows pd-rows">
 <p class="w-h">What the flowers are</p>
 <p><span class="s" data-src="c0d8791b">Some of the Taj Mahal’s flowers are the craftsmen’s inventions, Gems &amp; Gemology says, and others depict real flowers: lilies similar to martagon lilies, tulips, poppy blossoms, buds and calyxes.</span></p>
-<p><span class="s" data-src="60e013a9">Poppies and red lily-like flowers embellish the upper cenotaphs of Mumtaz Mahal and Shah Jahan, poppies being associated with the dead in Islamic thought.</span></p>
-<p><span class="s" data-src="771e38d0">Red and yellow were most likely chosen deliberately as the prevailing colours of the floral motif: red blossoms represent death and blood in Persian poetry, and yellow denotes rebirth.</span></p>
+<p><span class="s" data-src="60e013a9">Gems &amp; Gemology says poppies and red lily-like flowers embellish the upper cenotaphs of Mumtaz Mahal and Shah Jahan, poppies being associated with the dead in Islamic thought.</span></p>
+<p><span class="s" data-src="771e38d0">It says red and yellow were most likely chosen deliberately as the prevailing colours of the Taj Mahal’s floral motif: red blossoms represent death and blood in Persian poetry, and yellow denotes rebirth.</span></p>
 <p class="w-h pd-then">The flowers by taxon</p>
 <p><span class="s" data-src="3cf3785a">Giraldo-Cañas recognised 46 plant species, representing 42 genera and 29 families, in the Taj Mahal’s plant iconography, and four morphological styles.</span></p>
-<p><span class="s" data-src="c265ead8">He assigns flowers in the pietra dura of the mausoleum to <i class="bot">Lilium martagon</i>, which he lists as introduced from Asia Minor and Mongolia.</span> <span class="s" data-src="b5ce2763">Others he assigns to <i class="bot">Fritillaria imperialis</i>, native of Turkey, Iran, Afghanistan and Kashmir, and to <i class="bot">Tulipa</i> sp., introduced from Eurasia.</span> <span class="s" data-src="a841bc77">He lists two more as native: <i class="bot">Coelogyne</i> sp., the angel orchid, and <i class="bot">Anemone rivularis</i>.</span></p>
+<p><span class="s" data-src="c265ead8">He assigns flowers in the pietra dura of the Taj Mahal’s mausoleum to <i class="bot">Lilium martagon</i>, which he lists as introduced from Asia Minor and Mongolia.</span> <span class="s" data-src="b5ce2763">Others he assigns to <i class="bot">Fritillaria imperialis</i>, native of Turkey, Iran, Afghanistan and Kashmir, and to <i class="bot">Tulipa</i> sp., introduced from Eurasia.</span> <span class="s" data-src="a841bc77">He lists two more as native: <i class="bot">Coelogyne</i> sp., the angel orchid, and <i class="bot">Anemone rivularis</i>.</span></p>
 <p><span class="s" data-src="2b75e424">Watt wrote that the tulip, iris and Imperial lily could hardly have been familiar to the stone-workers of Agra and Delhi, yet became so engrafted in the art that they were inlaid with life-like accuracy.</span></p>
 <p><span class="s" data-src="1fa04a73">The Agra gazetteer says the inlay’s original designs were geometrical, and that forms of flowers, butterflies and birds began to be introduced as early as the beginning of the seventeenth century.</span></p>
 <p class="w-h pd-then">What Agra cuts today</p>

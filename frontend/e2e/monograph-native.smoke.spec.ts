@@ -2,6 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 import { expect, test, type Browser, type Page } from "@playwright/test";
 
+import { sourcesOfCraft } from "../lib/handmadeSources";
+import { handmadeSourceCounts } from "../lib/server/handmadeSourceCounts";
+import { builtMonographs, MONOGRAPHS_FOLDER } from "../next.config";
+
 import { nativeComponents } from "./monographNative";
 import { anchorPlans, mainLines, markAnchors, markOverlays, OVERLAYS_HIDDEN, pageAnswers, type AnchorPlan, type PageAnswers } from "./monographNativeBrowser";
 import { lineDiff, pixelDifference, type PixelDifference } from "./parity/parityMeasure";
@@ -91,11 +95,22 @@ function watched(path: string, errors: string[]): Prepare {
   };
 }
 
+async function countedToday(approved: Page): Promise<void> {
+  const counts = handmadeSourceCounts(MONOGRAPHS_FOLDER, builtMonographs());
+  for (const card of await approved.locator(".rel-card").all()) {
+    const said = card.locator(".tp-foot > span").first();
+    const name = (await card.locator(".tp-name").textContent()) ?? "";
+    const words = (await said.textContent()) ?? "";
+    const now = words.replace(/\d+(?= sources$)/, (held) => String(sourcesOfCraft(name, Number(held), counts)));
+    await said.evaluate((element, text) => { element.textContent = text; }, now);
+  }
+}
+
 async function allPages(browser: Browser, run: Run): Promise<Pages> {
   const errors: string[] = [];
   const native = await freshPage(browser, run, NATIVE, watched(NATIVE, errors));
   const fragments = await freshPage(browser, run, FRAGMENTS, watched(FRAGMENTS, errors));
-  await native.evaluate(() => document.querySelectorAll("[data-drawing]").forEach((added) => added.remove()));
+  for (const page of [native, fragments]) await page.evaluate(() => document.querySelectorAll("[data-drawing]").forEach((added) => added.remove()));
   const faces = await selfHostedFaces(native);
   const approved = await freshPage(browser, run, APPROVED, (page) => servedFaces(page, faces));
   return { approved, native, fragments, errors };
@@ -120,6 +135,7 @@ async function drawnAnswers(page: Page): Promise<PageAnswers | null> {
 
 async function checkRun(browser: Browser, run: Run): Promise<void> {
   const pages = await allPages(browser, run);
+  await countedToday(pages.approved);
   const text = lineDiff(await mainLines(pages.approved), await mainLines(pages.native));
   await alignPhase(pages.native, pages.fragments);
   const shots = await componentShots(pages, run);

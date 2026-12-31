@@ -6,7 +6,7 @@
  },
  "title": "u0848",
  "scale": {
-  "label": "Application on 31 January 2023, journal on 19 December 2023, certificate on 22 April 2024",
+  "label": "Application on 31 January 2023, journal on 19 December 2023 after 322 days, certificate on 22 April 2024 after 125 more days",
   "marks": [
    {
     "left": "0%",
@@ -21,7 +21,16 @@
     "final": true
    }
   ],
-  "spans": [],
+  "spans": [
+   {
+    "left": "36.0%",
+    "text": "322 days"
+   },
+   {
+    "left": "86.0%",
+    "text": "125 days"
+   }
+  ],
   "ticks": [
    {
     "left": "0",

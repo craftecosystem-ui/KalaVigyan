@@ -398,8 +398,7 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "apart": false,
-  "byline": "Wikipedia contributors",
-  "hide": true
+  "byline": "Wikipedia contributors"
  },
  "https://en.wikipedia.org/wiki/Nizamabad_black_clay_pottery": {
   "kind": "encyclopedia article",
@@ -423,8 +422,7 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors",
-  "hide": true
+  "byline": "Wiktionary contributors"
  },
  "https://en.wiktionary.org/wiki/भट्ठी": {
   "kind": "dictionary entry",
@@ -432,8 +430,7 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors",
-  "hide": true
+  "byline": "Wiktionary contributors"
  },
  "https://gaatha.org/Craft-of-India/khavda-pottery-kutch-gujarat/": {
   "kind": "web article",
@@ -1787,5 +1784,99 @@
   "reason": "La Niece's chapter in the volume Metals and Civilizations, National Institute of Advanced Studies",
   "apart": true,
   "byline": "Susan La Niece"
+ },
+ "https://www.bbc.com/future/article/20240530-how-ancient-knowledge-of-terracotta-is-cooling-modern-indian-buildings": {
+  "kind": "news feature",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "Feature by a named newsroom",
+  "apart": false
+ },
+ "https://en.wikipedia.org/wiki/Botijo": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised",
+  "apart": false,
+  "byline": "Wikipedia contributors"
+ },
+ "https://cgpl.iisc.ac.in/dasappa/img/pdf/journals/On%20the%20combustion%20of%20wood%20char%20spheres%20in%20O2%20N2%20mixtures%20%20Experiments%20and%20Analysis.pdf": {
+  "kind": "conference paper",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Paper in conference proceedings",
+  "apart": false
+ },
+ "https://arxiv.org/pdf/0811.0019": {
+  "kind": "preprint",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Preprint on arXiv",
+  "apart": false
+ },
+ "https://link.springer.com/article/10.1007/s43939-025-00516-z": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article",
+  "apart": false
+ },
+ "https://d-lab.mit.edu/sites/default/files/inline-files/Clay%20pot%20cooler%20guide_English_booklet_March_2021.pdf": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Open textbook or guide of an institution",
+  "apart": false
+ },
+ "https://doi.org/10.1088/1757-899X/1107/1/012103": {
+  "kind": "conference paper",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Paper in conference proceedings",
+  "apart": false
+ },
+ "https://en.wikipedia.org/wiki/Mudcrack": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised",
+  "apart": false,
+  "byline": "Wikipedia contributors"
+ },
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article",
+  "apart": false
+ },
+ "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised",
+  "apart": false,
+  "byline": "Wikipedia contributors"
+ },
+ "https://researchmatters.in/sciqs/earthen-pots": {
+  "kind": "news feature",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "Feature by a named newsroom",
+  "apart": false
+ },
+ "https://www.sidestone.com/openaccess/1574175304.pdf": {
+  "kind": "research report",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Report of a university department",
+  "apart": false
+ },
+ "https://openoregon.pressbooks.pub/bodyphysics2ed/chapter/1083/": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Open textbook or guide of an institution",
+  "apart": false
  }
 }
