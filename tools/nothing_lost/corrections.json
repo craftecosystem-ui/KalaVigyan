@@ -854,14 +854,14 @@
   },
   {
     "page": "konark-stone-carving",
-    "figure": "making",
+    "figure": "fig-murti-stages",
     "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, and then the piece is rubbed down, which means cleaning it",
     "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, a carver said, and then the piece is rubbed down, which means cleaning it",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
-    "figure": "making",
+    "figure": "fig-murti-stages",
     "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece the carvers can reproduce",
     "now": "By keeping one finished piece, a carver said, the carvers can reproduce",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
@@ -2020,5 +2020,10 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-stages",
     "reason": "Four stills of the film stand large beside the seven boards just above, and the same four moments, drawn from them, take their places here; every word kept"
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "A carved stone Buddha head on a stepped base, outdoors",
+    "reason": "The credits stand in the order of the page, where the wheel now comes first."
   }
 ]
