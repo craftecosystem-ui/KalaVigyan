@@ -49,7 +49,7 @@ BP.figure('fig-long-cloth', function (fig, kit) {
     big.setAttribute('data-now', n);
     keys.forEach(function (key, at) { key.setAttribute('aria-pressed', String(at + 1 === n)); });
     card(n);
-    if (said) kit.say(keys[n - 1].getAttribute('aria-label'));
+    if (said) kit.say(keys[n - 1].textContent.replace(/\s+/g, ' ').trim());
     if (kit.reduced() || from === n) return;
     var crew = people();
     var start = 0;
