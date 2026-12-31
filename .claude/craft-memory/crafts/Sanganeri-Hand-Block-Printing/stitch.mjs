@@ -611,7 +611,11 @@ function sourceList(held, numbers, counts, drawnCounts) {
     if (source.apart) return "From the kin monographs, counted apart";
     return kindGroup(source);
   };
-  const titles = [...GROUPS, ...[...new Set(ordered.map(([id]) => groupOf(id)))].filter((title) => !GROUPS.includes(title))];
+  // The kin's groups keep the order they have had, whichever kin a new sentence cites first.
+  const kin = ["the kin monographs", "Bagru Hand Block Print", "Kutch Ajrakh", "Bagh Prints of Madhya Pradesh", "Machilipatnam Kalamkari", "Block Printing of Akola"];
+  const place = (title) => (kin.findIndex((name) => title.includes(name)) + kin.length + 1) % (kin.length + 1);
+  const others = [...new Set(ordered.map(([id]) => groupOf(id)))].filter((title) => !GROUPS.includes(title));
+  const titles = [...GROUPS, ...others.sort((x, y) => place(x) - place(y))];
   return titles.map((title) => {
     const rows = ordered.filter(([id]) => groupOf(id) === title).map(([id, n]) => {
       const source = held.sources[id];
