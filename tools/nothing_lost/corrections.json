@@ -550,15 +550,15 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "opening",
-    "was": "out.",
-    "now": "Choudhuri.",
+    "was": "The town is known for dabu, a thick black mud printed on the cloth before it is",
+    "now": "The town is known for its mastery of dabu, a thick black mud printed on the cloth before it is",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "opening",
-    "was": "The town is known for dabu, a thick black mud printed on the cloth before it is",
-    "now": "The town is known for its mastery of dabu, a thick black mud printed on the cloth before it is",
+    "was": "out.",
+    "now": "Choudhuri.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -578,15 +578,15 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "cloth",
-    "was": "by.",
-    "now": "2015.",
+    "was": "Most Bagru prints are on cotton still, and now they are made into furnishings and a wide range of",
+    "now": "Most Bagru prints are on cotton still, sometimes on cotton with silk, and now they are made into made-up goods, furnishings for the home and a wide range of",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "cloth",
-    "was": "Most Bagru prints are on cotton still, and now they are made into furnishings and a wide range of",
-    "now": "Most Bagru prints are on cotton still, sometimes on cotton with silk, and now they are made into made-up goods, furnishings for the home and a wide range of",
+    "was": "by.",
+    "now": "pagdis.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -655,34 +655,6 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-working-cloth",
-    "was": "The work is to be done cold, or the mud may leach out or bleed and spoil the",
-    "now": "The work is to be done cold and less vigorously, or the shapes printed in mud may leach out or bleed and spoil the whole",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "The yellow is mopped on gently, so that the mud does not come",
-    "now": "The yellow is mopped on as one mops a floor, but gently, so that the mud, the dhabu, does not come",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "A bath of alum in a copper vessel makes the yellow",
-    "now": "The yellow of turmeric and pomegranate is very fugitive. A bath of diluted alum, fitkari, in a big copper vessel makes the yellow fast; it is a mordant that comes after the",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
-    "was": "fast.",
-    "now": "twill.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-working-cloth",
     "was": "The flower is our drawing, made after the cloth in the Penn Museum, and the order that made that cloth is our reading. The colours are chosen by us to follow the sources, not measured from dyed cloth. The scouring that comes first is in",
     "now": "The flower is our drawing, made after the cloth in the Penn Museum, and the order that made that cloth is our reading.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
@@ -725,13 +697,6 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-hari-sarana",
-    "was": "weaving.",
-    "now": "out.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-hari-sarana",
     "was": "Cotton has wax, fat and pectin of its own as well, and these throw water",
     "now": "Cotton has wax, fat and pectin of its own as well, and these throw water off. The waxes and fats lie in the cuticle, the fibre’s skin; in its primary wall lie others, such as pectin, proteins and organic acids. Scouring takes them",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
@@ -739,15 +704,22 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-hari-sarana",
-    "was": "off.",
+    "was": "By 2011 soap had replaced the dung, because the old way was tedious and",
+    "now": "By 2011, says the journal, soap had replaced the cow dung, because the old way was tedious and",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-hari-sarana",
+    "was": "weaving.",
     "now": "finished.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-hari-sarana",
-    "was": "By 2011 soap had replaced the dung, because the old way was tedious and",
-    "now": "By 2011, says the journal, soap had replaced the cow dung, because the old way was tedious and",
+    "was": "off.",
+    "now": "out.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -781,15 +753,15 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-mud-pot",
-    "was": "eaten.",
-    "now": "time.",
+    "was": "Raj and Choudhuri, and the Registry’s journal, name clay, lime, gum and wheat flour, and give no",
+    "now": "The Registry’s journal names kali mitti, a clay soil, with lime, wheat flour and gum. Raj and Choudhuri name lime, gum, black clay and bedhan, wheat flour spoiled by worms. Neither gives",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-mud-pot",
-    "was": "Raj and Choudhuri, and the Registry’s journal, name clay, lime, gum and wheat flour, and give no",
-    "now": "The Registry’s journal names kali mitti, a clay soil, with lime, wheat flour and gum. Raj and Choudhuri name lime, gum, black clay and bedhan, wheat flour spoiled by worms. Neither gives",
+    "was": "eaten.",
+    "now": "time.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -797,13 +769,6 @@
     "figure": "fig-crackle",
     "was": "Fine blue lines across a pale dabu shape are cracks in the mud that the dye found, and in mud they fall where they",
     "now": "Fine blue lines across a pale dabu shape are cracks in the mud that the dye found. In mitti dabu, the mud kind, they fall where they like and are not under",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-crackle",
-    "was": "like.",
-    "now": "See the whole cloth",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -818,6 +783,20 @@
     "figure": "fig-crackle",
     "was": "A thicker layer generally has fewer cracks, and wider",
     "now": "A thicker layer generally has fewer cracks, but wider ones on",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "like.",
+    "now": "control.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-crackle",
+    "was": "Fewer and wider, or finer",
+    "now": "The same in green",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -894,35 +873,14 @@
     "page": "bagru-hand-block-print",
     "figure": "place",
     "was": "All four are in Jaipur district, in three different",
-    "now": "All four are in Jaipur district of Rajasthan, in three different tehsils: the journal has Bagru in Sanganer tehsil, Kaladera in Chomu, and Jahota and Jairampura in",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "place",
-    "was": "tehsils.",
-    "now": "hardship.",
+    "now": "All four are in Jaipur district of Rajasthan, in three different",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "place",
     "was": "Once armies met here. A battle was fought at Bagru from 1 to 7 August 1748, and Ishwari Singh, his road to Jaipur cut off, took refuge in its",
-    "now": "Once armies met here. In the battle of Bagru, from 1 to 7 August 1748, Ishwari Singh himself faced a confederacy of seven",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "place",
-    "was": "fort.",
-    "now": "tribute.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-travel",
-    "was": "In 2011 the Chhipa community still worked together in Chhippa Mohalla, by the Sanjaria",
-    "now": "In 2011, wrote Raj and Choudhuri, the Chhipa community still worked together in Chhippa Mohalla, the printers’ quarters, by the Sanjaria",
+    "now": "Once armies met here. In the battle of Bagru, from 1 to 7 August 1748, Ishwari Singh himself faced a confederacy of seven states. A Maratha detachment blocked the road to Jaipur behind him and, amid the greatest hardship, he took refuge in Bagru’s",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -956,22 +914,8 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-two-families",
-    "was": "town.",
-    "now": "Bagru.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-two-families",
     "was": "Another group told them it was the brimming river and its clean, sunny",
     "now": "Another group told Raj and Choudhuri that the abundant water of the brimming Sanjaria river and its clean, sunny bed led the Chhipas to settle at",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-two-families",
-    "was": "bed.",
-    "now": "printing.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -984,8 +928,22 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-two-families",
-    "was": "dyeing.",
+    "was": "town.",
     "now": "ago.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "bed.",
+    "now": "Bagru.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-two-families",
+    "was": "dyeing.",
+    "now": "printing.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1081,48 +1039,6 @@
   },
   {
     "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "In the hot, dry months workers fill the courtyards with",
-    "now": "The seasons drive the work. In the hot, dry months, until the monsoon brings the work to a halt, workers fill the courtyards with",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "Wide drying fields, shared by all, join up the printers’",
-    "now": "Wide drying fields, shared by all, join up the printers’ quarter, the Chhipa",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "quarter.",
-    "now": "Mohalla.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "Mud on damp ground lets the colours spill, so in the rainy season dabu is not done, says",
-    "now": "The cloth must be properly dry before more dabu goes on. Mud on damp ground lets the colours spill, so in the rainy season dabu is not done, says",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "Most of the work was done in the open, and stopped with the",
-    "now": "Most of the work was done in the open, and stopped with the monsoon. Poor infrastructure made it a seasonal business in all three printing towns, Sanganer, Bagru and",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-mud-year",
-    "was": "monsoon.",
-    "now": "Barmer.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
     "figure": "fig-drying",
     "was": "Left outside till it can go in the",
     "now": "Left outside in the sun after the dabu is printed, till it is dry and can go in the indigo",
@@ -1140,13 +1056,6 @@
     "figure": "fig-drying",
     "was": "folded.",
     "now": "sets.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-ages-told",
-    "was": "2004: “last five",
-    "now": "2004, in a book the Registry’s journal quotes: a flourishing industry for the “last five",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1243,22 +1152,8 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-learned",
-    "was": "Pradesh.",
-    "now": "developed.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-learned",
     "was": "Each design carries the maker’s",
     "now": "Each design, wherever it is used in public, carries its own name, the maker’s name and the year it was",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-learned",
-    "was": "name.",
-    "now": "day.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1278,8 +1173,22 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-learned",
-    "was": "Vijendra.",
+    "was": "Pradesh.",
     "now": "printers.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "name.",
+    "now": "developed.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-learned",
+    "was": "Vijendra.",
+    "now": "day.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1320,15 +1229,15 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-makers",
-    "was": "world.",
-    "now": "reports.",
+    "was": "An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans and coloured its cloth with natural",
+    "now": "An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans, printed with wooden blocks and coloured its cloth with natural",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-makers",
-    "was": "An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans and coloured its cloth with natural",
-    "now": "An artisan and a business head, with a National Award for block printing, whose studio employed 30 artisans, printed with wooden blocks and coloured its cloth with natural",
+    "was": "world.",
+    "now": "map.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1336,13 +1245,6 @@
     "figure": "fig-museum",
     "was": "The Titanwala Museum lies in the basement of an old family home. Suraj Narain Titanwala and son Deepak began to design it themselves, and it opened on 25 February",
     "now": "The Titanwala Museum lies in the basement of an old family home. Suraj Narain Titanwala and son Deepak began to design it themselves from the year 2012, and it opened on 25 February",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-museum",
-    "was": "Here are old blocks said to go back 300 years, and samples of print kept from 1974",
-    "now": "The museum’s special attractions are the family’s ancestral blocks, said to go back 300 years, and samples of print that Titanwala has kept from 1974",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1355,29 +1257,22 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-tables-grew",
-    "was": "orders.",
-    "now": "output.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "fig-tables-grew",
     "was": "Vijendra Chhipa’s first memory is of sitting under a table four feet square, at the feet of his father. His own large studio is lined with vast",
     "now": "Vijendra Chhipa’s first memory is of sitting under a wooden table four feet square, at the feet of his father. His own large studio is lined with vast",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
-    "figure": "fig-safer-table",
-    "was": "The same survey asks for four things: regular rests, better grips, guides for placing the block, and a table of the height that lets the push go straight",
-    "now": "For block and screen printing the same survey asks for four things: regular rests, better grips for blocks and screens, placers and registration guides for placing the block, and a table of the height that lets the push go straight down on the",
+    "figure": "fig-tables-grew",
+    "was": "orders.",
+    "now": "output.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-safer-table",
-    "was": "down.",
-    "now": "block.",
+    "was": "The same survey asks for four things: regular rests, better grips, guides for placing the block, and a table of the height that lets the push go straight",
+    "now": "For block and screen printing the same survey asks for four things: regular rests, better grips for blocks and screens, placers and registration guides for placing the block, and a table of the height that lets the push on the block go straight",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1390,15 +1285,15 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-fourteen",
-    "was": "air.",
-    "now": "workers.",
+    "was": "Block Shop put 5 per cent of its profits into health projects made with the community, and helped to pay for a clinic on wheels for the whole community of",
+    "now": "Block Shop put 5 per cent of its profits into long-term health projects made with the community, and helped to pay for a clinic on wheels for the whole community of",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-fourteen",
-    "was": "Block Shop put 5 per cent of its profits into health projects made with the community, and helped to pay for a clinic on wheels for the whole community of",
-    "now": "Block Shop put 5 per cent of its profits into long-term health projects made with the community, and helped to pay for a clinic on wheels for the whole community of",
+    "was": "air.",
+    "now": "it.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1411,13 +1306,6 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "market",
-    "was": "25.",
-    "now": "jazam.",
-    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
-  },
-  {
-    "page": "bagru-hand-block-print",
-    "figure": "market",
     "was": "The clothing in it runs from the fadat and the lugdi to the angochha and the",
     "now": "The clothing in class 25 runs from the fadat and the lugdi, the dhabli and the angochha to the tehmat, the janani dhoti, the chadara and the",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
@@ -1425,15 +1313,22 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "market",
-    "was": "dhoti.",
-    "now": "2,000.",
+    "was": "The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as block",
+    "now": "The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as genuine block",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "market",
-    "was": "The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as block",
-    "now": "The same study heard from Bagru and Sanganer of stiff competition from screen and digital prints that are passed off as genuine block",
+    "was": "25.",
+    "now": "area.",
+    "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "market",
+    "was": "dhoti.",
+    "now": "jazam.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1495,15 +1390,15 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-gi-unused",
-    "was": "craftsmen.",
-    "now": "640.",
+    "was": "The registration runs to this day, after a renewal in",
+    "now": "The registration runs to this day, after a renewal in 2022, by a letter dated 22",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-gi-unused",
-    "was": "The registration runs to this day, after a renewal in",
-    "now": "The registration runs to this day, after a renewal in 2022, by a letter dated 22",
+    "was": "craftsmen.",
+    "now": "640.",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
@@ -1566,7 +1461,7 @@
     "page": "bagru-hand-block-print",
     "figure": "fig-same-science",
     "was": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron on cloth that had myrobalan’s tannin in it, and there the fibres are",
-    "now": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron acetate on cloth that had myrobalan’s tannin in it. Together they ate the cloth, and there the fibres are",
+    "now": "It has happened to block prints too. On an Indian fragment of the 13th or 14th century in the Metropolitan Museum, the darker purple was printed with iron acetate on cloth that had myrobalan’s tannin in it, and there the fibres are",
     "reason": "Widened: a name, a number, a limit or the one who says it, told by an older version of the page, stands in it again"
   },
   {
