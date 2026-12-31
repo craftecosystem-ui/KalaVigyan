@@ -166,11 +166,6 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-not-thrown",
-    "reason": "The label \"no wall\" stood on the hand; it stands clear of it. Every line, body and word of the drawing stays."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
     "figure": "fig-making-stages",
     "was": "The hands are adapted from photographs of the work by",
     "now": "The hands on the bench are modelled; the six in the row are adapted from photographs of the work by",
@@ -193,6 +188,11 @@
     "page": "konark-stone-carving",
     "redrawn": "fig-unseen-dust",
     "reason": "Both labels of the 5 micron grain lay over the drawn grains on the phone: they stand above their frames now, the last two frames sit lower to make room and the bracket is longer; every frame, grain and word stays"
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-which-mountain",
+    "reason": "The label of Gobindapur stood far to the left of its line on a wide window; it is set round the end of that line. Every word, line, core and district stays."
   },
   {
     "page": "bidriware",
