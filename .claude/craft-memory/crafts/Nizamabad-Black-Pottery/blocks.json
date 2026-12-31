@@ -1244,5 +1244,16 @@
     ]
    }
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "12-land",
+  "title": "Kutch in the west, Azamgarh and Mau on the Ganga plain: no deposit on record near any of the three",
+  "beside": {
+   "Azamgarh": "above",
+   "Mau": "below"
+  },
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" data-facts=\"ed82b61d\" aria-labelledby=\"fig-ground-t\">"
  }
 ]
