@@ -151,20 +151,6 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "figure": "fig-sindoor",
-    "was": "ATSDR’s profile of lead lists red lead and minium among the names of lead tetroxide, Pb3O4, a bright red heavy powder. Besides the powder, the profile names red tetrahedral crystals as a form of it.",
-    "now": "ATSDR’s profile of lead lists red lead and minium among the names of lead tetroxide, Pb3O4, and as its forms a bright red heavy powder and red tetrahedral crystals.",
-    "reason": "Two sentences on one fact are one; both forms and the source stay."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "figure": "fig-sindoor",
-    "was": "and reports that animals fed inorganic mercury compounds showed nervous system effects or kidney damage. Those animals ate the compounds in their diets, say ATSDR’s ToxFAQs, from which this comes.",
-    "now": "and its ToxFAQs report that animals whose diets held inorganic mercury compounds showed nervous system effects or kidney damage.",
-    "reason": "Two sentences on one fact are one; diet, effects and the ToxFAQs stay."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
     "figure": "fig-making-stages",
     "was": "The hands are adapted from photographs of the work by",
     "now": "The hands on the bench are modelled; the six in the row are adapted from photographs of the work by",
