@@ -100,6 +100,13 @@
 @media (min-width: 768px) {
 #fig-eye-hand-ear .eh-panels { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #fig-stone-to-electric .se-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+}
+@media (min-width: 1200px) {
+#fig-fourteen-steps .fs-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#fig-fourteen-steps .fs-strip > li.fs-on { box-shadow: 0 0 0 3px var(--indigo); }
+}
+#fig-stone-to-electric .se-who { margin-bottom: var(--space-4); }
+#fig-stone-to-electric .se-whoc { margin: var(--space-2) auto 0; max-width: 520px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 #fig-stone-to-electric .se-ground { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.5px; }
 #fig-stone-to-electric .se-stone { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
 #fig-stone-to-electric .se-pin { fill: var(--dye-nbp-black); }
@@ -117,13 +124,6 @@
 #fig-stone-to-electric .sk1 { fill: color-mix(in srgb, var(--dye-pink-edge) 75%, var(--dye-nbp-kabiz)); }
 #fig-stone-to-electric .sk2 { fill: color-mix(in srgb, var(--dye-nbp-kabiz) 70%, var(--dye-pink-edge)); }
 #fig-stone-to-electric .sk3 { fill: color-mix(in srgb, var(--dye-nbp-kabiz) 75%, var(--dye-nbp-black)); }
-}
-@media (min-width: 1200px) {
-#fig-fourteen-steps .fs-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-#fig-fourteen-steps .fs-strip > li.fs-on { box-shadow: 0 0 0 3px var(--indigo); }
-}
-#fig-stone-to-electric .se-who { margin-bottom: var(--space-4); }
-#fig-stone-to-electric .se-whoc { margin: var(--space-2) auto 0; max-width: 520px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 </style>
 <div class="kv-wrap kv-chapter">
 
