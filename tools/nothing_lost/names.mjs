@@ -45,6 +45,10 @@ export function namesOf(page) {
       for (const el of root.querySelectorAll("[data-g]")) groups(el);
       for (const list of root.querySelectorAll("[data-notes], .kv-sources ul")) resorted(list);
     }
+    for (const cite of root.querySelectorAll(".kv-cite")) {
+      const walker = page.createTreeWalker(cite, 4);
+      while (walker.nextNode()) walker.currentNode.data = walker.currentNode.data.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
+    }
     for (const mark of root.querySelectorAll("[data-fig-no]")) mark.textContent = "its own number";
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.replaceChildren();
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.removeAttribute("aria-label");
