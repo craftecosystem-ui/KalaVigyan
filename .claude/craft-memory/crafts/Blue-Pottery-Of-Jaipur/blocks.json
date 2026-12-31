@@ -526,6 +526,30 @@
   "data": "Rain: CHIRPS 3.0, Climate Hazards Center, UC Santa Barbara, CC BY 4.0, on a grid of 0.05 degree. Warmth: GHCN_CAMS gridded 2 m temperature, NOAA PSL, Boulder, public domain, on a grid of 0.5 degree. Both 1981 to 2025, averaged over the district."
  },
  {
+  "kind": "open",
+  "id": "told-why-jaipur",
+  "chapter": "07-why-jaipur",
+  "title": "The record read twice: for the climate, and for the law and public support",
+  "p": [
+   [
+    {
+     "t": "For the climate, the one statement is the GI application’s: the quartz body of the ceramic suits the hot and dry climate of the area. It gives no rainfall, temperature or season.",
+     "src": "460a469b"
+    }
+   ],
+   [
+    {
+     "t": "For the law, the same application calls Blue Pottery primarily a ceramic body made of quartz.",
+     "src": "7ae94119"
+    },
+    {
+     "t": "For public support, CSIR reports that CGCRI passed its high-strength, eco-friendly blue pottery glaze to artisans in several clusters around Jaipur.",
+     "src": "5d109368"
+    }
+   ]
+  ]
+ },
+ {
   "kind": "more",
   "id": "more-health",
   "chapter": "11-health",
@@ -735,7 +759,7 @@
     "name": "Where the colour comes from",
     "cells": [
      {
-      "t": "In the fire the oxide of cobalt becomes deep blue, cadmium gives bright yellow and iron oxide becomes red-brown.",
+      "t": "In the fire the oxide of cobalt becomes deep blue, chromium turns green, cadmium gives bright yellow and iron oxide becomes red-brown.",
       "src": "ab3382a7"
      },
      {
