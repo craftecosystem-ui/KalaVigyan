@@ -73,7 +73,9 @@
 #fig-documents .dc-list sup, #fig-documents .dc-list sup a { color: var(--indigo); }
 #fig-documents .dc-span { grid-column: 1 / -1; padding-inline-start: var(--space-4); border-top: 1px solid var(--rule-strong); }
 #fig-documents .dc-n, #fig-documents .dc-cr { grid-column: 1 / -1; padding: 0 var(--space-4) var(--space-3); font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
-#fig-documents .dc-cr .credit { display: inline; font: 400 var(--text-caption)/1.5 var(--font-ui); color: var(--ink-3); }
+#fig-documents .dc-cr { display: grid; gap: var(--space-2) var(--space-5); }
+@media (min-width: 700px) { #fig-documents .dc-cr { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#fig-documents .dc-cr .credit { display: block; min-width: 0; margin: 0; overflow-wrap: anywhere; font: 400 var(--text-caption)/1.5 var(--font-ui); color: var(--ink-3); }
 @media (max-width: 699px) {
 #fig-documents .dc { padding: var(--space-3) var(--space-3) var(--space-3) 40px; display: flow-root; }
 #fig-documents .dc + .dc { border-top: 1px solid rgb(28 23 22 / 0.16); }
