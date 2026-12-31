@@ -1864,8 +1864,13 @@ main#kv-main:has(.fig-stage.bleed) {
 }
 
 @media print {
-  .kv-fig {
+  .kv-fig,
+  .kv-fig .fig-body > * {
     print-color-adjust: exact;
+  }
+
+  .kv-fig .fig-body {
+    print-color-adjust: economy;
   }
 
   .kf-in,
