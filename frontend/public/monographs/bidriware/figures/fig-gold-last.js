@@ -21,9 +21,17 @@ BP.figure('fig-gold-last', function (fig, kit) {
   var DARK = token('--dye-bidri-black'), LIGHT = token('--photo-ink-1'), GOLD = token('--dye-bdr-gold'), BRASS = token('--dye-bdr-brass'), CARD = token('--dye-bdr-card'), LEAD = token('--dye-bdr-lead'), WOOD = token('--dye-bdr-earth');
   var art = {}, step = 4, frame = 0, timer = 0;
   function clamp(value) { return Math.max(0, Math.min(1, value)); }
+  function layer(make) {
+    var leaf = document.createElement('canvas'), pen;
+    leaf.width = SIZE; leaf.height = SIZE; pen = leaf.getContext('2d');
+    pen.scale(SCALE, SCALE); pen.translate(-4, -2); make(pen);
+    return leaf;
+  }
   function sunk(pen, shape) {
-    pen.save(); pen.fillStyle = LEAD; pen.fill(shape); pen.clip(shape);
-    pen.shadowColor = DARK; pen.shadowBlur = 16; pen.shadowOffsetX = 5; pen.shadowOffsetY = 8; pen.strokeStyle = DARK; pen.lineWidth = 0.7; pen.stroke(shape); pen.stroke(shape); pen.restore();
+    var deep;
+    pen.save(); pen.fillStyle = LEAD; pen.fill(shape); pen.clip(shape); pen.strokeStyle = DARK; pen.lineJoin = 'round'; pen.globalAlpha = 0.16;
+    for (deep = 6; deep > 0; deep -= 1) { pen.lineWidth = deep * 0.55; pen.stroke(shape); }
+    pen.globalAlpha = 0.8; pen.lineWidth = 0.5; pen.stroke(shape); pen.restore();
   }
   function heart(x, y) { var shape = new Path2D(); shape.arc(x, y, 5.4, 0, 7); return shape; }
   function metal(pen, x, y, reach) {
@@ -47,13 +55,8 @@ BP.figure('fig-gold-last', function (fig, kit) {
     pen.fillStyle = WOOD; pen.fillRect(0, FLOOR, 800, 40);
     pen.save(); pen.shadowColor = DARK; pen.shadowBlur = 26; pen.shadowOffsetY = 14; pen.drawImage(art.pale, LEFT, TOP, SIZE, SIZE); pen.restore();
     if (dark) { pen.save(); pen.beginPath(); pen.rect(LEFT, TOP + SIZE * (1 - dark), SIZE, SIZE * dark); pen.clip(); pen.drawImage(art.black, LEFT, TOP, SIZE, SIZE); pen.restore(); }
-    pen.save(); pen.translate(LEFT, TOP); pen.scale(SCALE, SCALE); pen.translate(-4, -2);
-    sunk(pen, PETALS); sunk(pen, heart(32, 30));
-    if (set) {
-      pen.save(); pen.globalAlpha = clamp(set * 1.6); pen.shadowColor = DARK; pen.shadowBlur = 7; pen.shadowOffsetY = 3; pen.fillStyle = LIGHT; pen.fill(PETALS); pen.shadowColor = 'transparent'; pen.clip(PETALS); pen.drawImage(art.silver, 4, 2, 56, 56); pen.restore();
-      pen.strokeStyle = DARK; pen.globalAlpha = 0.55; pen.lineWidth = 0.35; pen.stroke(PETALS); pen.globalAlpha = 1;
-    }
-    pen.restore();
+    pen.drawImage(art.cuts, LEFT, TOP);
+    if (set) { pen.save(); pen.globalAlpha = clamp(set * 1.6); pen.shadowColor = DARK; pen.shadowBlur = 7; pen.shadowOffsetY = 3; pen.drawImage(art.petals, LEFT, TOP); pen.restore(); }
     var x = LEFT + 28 * SCALE, y = TOP + 28 * SCALE, reach = 5.4 * SCALE;
     if (!late) {
       if (step === 1) { pen.globalAlpha = clamp(at * 2 - 0.6); metal(pen, x, y, reach); pen.globalAlpha = 1; }
@@ -85,6 +88,11 @@ BP.figure('fig-gold-last', function (fig, kit) {
   runner.addEventListener('click', function () { var on = Boolean(frame || timer); stop(); if (on) return; runner.textContent = 'Stop'; go(0, chain); });
   function load(name, file) { return new Promise(function (done, failed) { var one = new Image(); one.onload = function () { art[name] = one; done(); }; one.onerror = failed; one.src = PATH + file; }); }
   Promise.all([load('pale', 'tile-smoothed-900.webp'), load('black', 'tile-black-900.webp'), load('silver', 'silver-polished-900.webp')]).then(function () {
+    art.cuts = layer(function (pen) { sunk(pen, PETALS); sunk(pen, heart(32, 30)); });
+    art.petals = layer(function (pen) {
+      pen.save(); pen.fillStyle = LIGHT; pen.fill(PETALS); pen.clip(PETALS); pen.drawImage(art.silver, 4, 2, 56, 56); pen.restore();
+      pen.strokeStyle = DARK; pen.globalAlpha = 0.55; pen.lineWidth = 0.35; pen.stroke(PETALS);
+    });
     draw(1); mark();
     sheets.forEach(function (one, index) { one.hidden = false; one.setAttribute('aria-label', index ? 'A silver flower on black metal, with a gold heart.' : 'The same flower with a hole for a heart. The gold lies at the foot of the plate.'); var still = one.parentNode.querySelector('svg'); still.setAttribute('hidden', ''); still.style.display = 'none'; });
     panel.hidden = false;

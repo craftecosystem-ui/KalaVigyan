@@ -310,7 +310,12 @@ BP.figure('fig-your-tile', function (fig, kit) {
     face.toBlob(function (blob) { var link = document.createElement('a'); link.href = URL.createObjectURL(blob); link.download = 'my-bidri-tile.png'; link.click(); setTimeout(function () { URL.revokeObjectURL(link.href); }, 4000); kit.say('Your tile is saved as a picture, my-bidri-tile.png.'); }, 'image/png');
   });
   function open() { if (take.hidden) return; take.hidden = true; stage.classList.add('at-work'); }
-  take.addEventListener('click', function () { open(); clean(); whole.focus({ preventScroll: true }); go(0, function () { line = setTimeout(function () { go(1, function () { line = setTimeout(function () { go(2, function () { line = setTimeout(function () { go(3, function () { line = setTimeout(function () { line = 0; go(CUT); }, 700); }); }, 500); }); }, 700); }); }, 500); }); });
+  function wait(then, pause) { line = setTimeout(then, kit.reduced() ? 1500 : pause); }
+  take.addEventListener('click', function () {
+    var pauses = [500, 700, 500, 700];
+    halt(); open(); clean(); whole.focus({ preventScroll: true });
+    (function raw(index) { go(index, function () { wait(function () { if (index < CUT - 1) raw(index + 1); else { line = 0; go(CUT); } }, pauses[index]); }); }(0));
+  });
   function spread(name, wide, high) {
     var one = art[name], out = document.createElement('canvas'), pen = out.getContext('2d'); out.width = wide; out.height = high;
     for (var x = 0; x < wide; x += one.width) for (var y = 0; y < high; y += one.height) { var fx = (x / one.width) % 2, fy = (y / one.height) % 2; pen.save(); pen.translate(x + (fx ? one.width : 0), y + (fy ? one.height : 0)); pen.scale(fx ? -1 : 1, fy ? -1 : 1); pen.drawImage(one, 0, 0); pen.restore(); }

@@ -1347,6 +1347,34 @@
       "via": "Sketchfab",
       "retrieved": "2026-12-11",
       "changes": null
+    },
+    "workshop-inlaid-vase-quiet-ground": {
+      "files": [
+        "workshop-inlaid-vase-quiet-ground-500.jpg",
+        "workshop-inlaid-vase-quiet-ground-960.jpg"
+      ],
+      "shows": "The front vase of the workshop's stall, black clay inlaid with silver flowers and leaves, whole, on a quiet ground",
+      "author": "the Centre, IIT Kharagpur, 2026; pieces by Nizamabad potters",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EJsRFCKlxX3lsc_vGx4I3j7_bOCJHCDa/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "the front vase cut out of the photograph of the two vases and set on a plain ground with a drawn shadow; the green and blue reflections of the stall sheet softened; resized"
+    },
+    "workshop-inlaid-vase-drawn-red": {
+      "files": [
+        "workshop-inlaid-vase-drawn-red-500.jpg",
+        "workshop-inlaid-vase-drawn-red-960.jpg"
+      ],
+      "shows": "The same vase as it might stand if air had reached the fire, coloured in red ochre; drawn, not photographed",
+      "author": "the Centre, IIT Kharagpur, 2026; pieces by Nizamabad potters",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EJsRFCKlxX3lsc_vGx4I3j7_bOCJHCDa/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "coloured by KalaVigyan over the photograph of the black vase: red ochre in place of black, the silver lines pale; drawn, not a photograph of a red pot; resized"
     }
   }
 }

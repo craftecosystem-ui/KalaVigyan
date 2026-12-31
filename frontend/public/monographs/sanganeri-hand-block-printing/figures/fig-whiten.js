@@ -16,6 +16,14 @@ BP.figure('fig-whiten', function (fig, kit) {
   var frame = 0;
   var said = '';
 
+  function stand(x) {
+    var box = svg.getBoundingClientRect();
+    var win = svg.parentNode.getBoundingClientRect();
+    var from = (win.left - box.left) * 1200 / box.width;
+    var to = (win.right - box.left) * 1200 / box.width;
+    hand.setAttribute('transform', 'translate(' + Math.max(220, from + 170, Math.min(1140, to - 60, x)).toFixed(0) + ' 0)');
+  }
+
   function drops(x, y) {
     fall.replaceChildren();
     [[-26, -20], [-8, -34], [14, -18], [30, -30], [2, -6], [-18, 6], [22, 4]].forEach(function (at) {
@@ -55,7 +63,7 @@ BP.figure('fig-whiten', function (fig, kit) {
         if (Math.hypot(20 + (c + 0.5) * 40 - x, 200 + (r + 0.5) * 40 - y) < REACH) wet[c + '-' + r] = 1;
       }
     }
-    hand.setAttribute('transform', 'translate(' + Math.max(220, Math.min(1140, x)).toFixed(0) + ' 0)');
+    stand(x);
     drops(x, y);
     count();
   }

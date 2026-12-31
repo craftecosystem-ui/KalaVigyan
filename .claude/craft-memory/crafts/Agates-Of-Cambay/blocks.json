@@ -901,5 +901,12 @@
    "What are the stages in the making of Agates of Cambay?",
    "Where does the stone for Agates of Cambay come from?"
   ]
+ },
+ {
+  "kind": "groundmap",
+  "id": "fig-ground-map",
+  "chapter": "10-year",
+  "title": "Low land round the Gulf of Khambhat: Bharuch on the Narmada, Anand to the north of it",
+  "before": "<div class=\"spread\" data-made=\"fig-ground\">\n<figure class=\"kv-fig wide kv-made\" id=\"fig-ground\" aria-labelledby=\"fig-ground-t\">"
  }
 ]

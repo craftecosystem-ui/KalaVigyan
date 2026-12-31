@@ -13,7 +13,7 @@ export function namesOf(page) {
   const text = (words) => words.split(/(“[^”]*”)/).map((part, at) => (at % 2 ? part : ownText(part))).join("");
   const ownText = (words) => {
     let said = words.replace(/\b(Figs?\.) ?(\d+)/g, (whole, mark, number, at) => (figures.size && !ofAPaper(words, at, at + whole.length) ? `${mark} #${figures.get(number) ?? `unknown ${number}`}` : whole));
-    if (known) said = said.replace(/\bSources? (\d+(?:, ?\d+)*)(?!\d)/g, (_, numbers) => `Source ${inOrder(numbers.split(/, ?/).map(source)).join(" + ")}`);
+    if (known) said = said.replace(/(?<![’'])\bSources? (\d+(?:, ?\d+)*)(?!\d)/g, (_, numbers) => `Source ${inOrder(numbers.split(/, ?/).map(source)).join(" + ")}`);
     return said
       .replace(/Supports \d+ (sentence|figure)s?( and \d+ figures?)? here/g, "Supports … here")
       .replace(/lights \d+ sentences?/g, "lights … sentences")
@@ -49,7 +49,7 @@ export function namesOf(page) {
       const walker = page.createTreeWalker(cite, 4);
       while (walker.nextNode()) walker.currentNode.data = walker.currentNode.data.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
     }
-    for (const mark of root.querySelectorAll("[data-fig-no]")) mark.textContent = "its own number";
+    for (const mark of root.querySelectorAll("[data-fig-no], [data-ch-no]")) mark.textContent = "its own number";
     for (const said of root.querySelectorAll("[data-fig-status]")) said.textContent = said.textContent.replace(/([.!?])\d+(,\d+)*(?=\s|$)/g, "$1");
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.replaceChildren();
     for (const strip of root.querySelectorAll("#kv-provenance .rel-strip")) strip.removeAttribute("aria-label");
