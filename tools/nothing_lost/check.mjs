@@ -77,6 +77,7 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
     await page.waitForTimeout(40);
   }
   await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  await arrived(page, url);
   if (!still) await drawnOut(page);
   await page.clock.fastForward(6000);
   await page.evaluate(NAMES);
@@ -89,6 +90,16 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
   }
   await page.evaluate(installEyes, { known, corrections, shapes, replaced, freed, side });
   return { context, page, errors };
+}
+
+async function arrived(page, url) {
+  for (let quiet = 0, tries = 0, before = -1; quiet < 5; tries += 1) {
+    if (tries === 600) throw new Error(`${url}: the rest of the page did not come, so nothing can be compared`);
+    await page.waitForTimeout(100);
+    const { waits, parts } = await page.evaluate(() => ({ waits: document.querySelector("[data-kv-deferred]") !== null, parts: document.querySelectorAll("main *").length }));
+    quiet = !waits && parts === before ? quiet + 1 : 0;
+    before = parts;
+  }
 }
 
 async function drawnOut(page) {
