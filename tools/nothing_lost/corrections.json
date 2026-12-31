@@ -1690,7 +1690,7 @@
     "page": "sanganeri-hand-block-printing",
     "figure": "fig-body",
     "was": "The body is drawn standing at the table, as the study describes the work.",
-    "now": "The body is drawn standing at the table, as the study describes the work; the lean and the two hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.",
+    "now": "The body is drawn standing at the table, as the study describes the work; the lean and the place of the hands follow the printer photographed at Sanganer in 2011, who is not one of the 80.",
     "reason": "says whose posture the new drawing follows"
   },
   {
@@ -1718,6 +1718,13 @@
     "was": ". CC BY 4.0. Used for monthly and yearly rain, through the district records.",
     "now": ". CC BY 4.0. Used for monthly and yearly rain, for the 45 years of rain and for the eleven districts, through the district records.",
     "reason": "the rain data now also draw two more figures"
+  },
+  {
+    "page": "sanganeri-hand-block-printing",
+    "figure": "fig-field-recipe",
+    "was": "so KalaVigyan names none of them and pictures none.",
+    "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
+    "reason": "the field picture that the earlier page showed is back"
   },
   {
     "page": "sanganeri-hand-block-printing",
@@ -2208,13 +2215,6 @@
     "was": "Where the sources differ, every reading stands in its own words, beginning with the white",
     "now": "Where the sources differ",
     "reason": "a short heading; what it said stands in the line below it"
-  },
-  {
-    "page": "sanganeri-hand-block-printing",
-    "figure": "fig-field-recipe",
-    "was": "so KalaVigyan names none of them and pictures none.",
-    "now": "so KalaVigyan names none of them; the crystals are pictured as they lay.",
-    "reason": "the field picture that the earlier page showed is back"
   },
   {
     "page": "udayagiri-wooden-cutlery",
