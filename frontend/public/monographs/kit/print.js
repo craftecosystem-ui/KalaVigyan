@@ -4,15 +4,33 @@
   var PICTURES_MS = 20000;
   var STEP_MS = 60;
   var STEPS_DEEP = 3;
+  var WHOLE_PX = 560;
   var LOOKS = { 'data-theme': 'light', 'data-reduced-motion': 'true' };
   var before = null;
 
   function wait(ms) { return new Promise(function (done) { setTimeout(done, ms); }); }
 
+  function styled(node, rules) {
+    if (!before.styles.has(node)) before.styles.set(node, node.getAttribute('style'));
+    Object.keys(rules).forEach(function (name) { node.style.setProperty(name, rules[name], name.indexOf('--') ? 'important' : ''); });
+  }
+
   function shaped() {
     document.querySelectorAll('.plate .ph').forEach(function (frame) {
       var box = frame.getBoundingClientRect();
-      if (box.width > 40 && box.height > 40) frame.style.setProperty('--kv-shape', (box.width / box.height).toFixed(3));
+      if (box.width > 40 && box.height > 40) styled(frame, { '--kv-shape': (box.width / box.height).toFixed(3) });
+    });
+  }
+
+  function grounded() {
+    document.querySelectorAll('main figure *, main .kv-fig *').forEach(function (node) {
+      if (!node.style || node.namespaceURI !== 'http://www.w3.org/1999/xhtml') return;
+      var look = getComputedStyle(node);
+      var painted = look.backgroundImage !== 'none' || !/^(transparent|rgba\(.*, 0\))$/.test(look.backgroundColor);
+      if (painted && !node.textContent.trim()) styled(node, { 'print-color-adjust': 'exact' });
+      if (!node.children.length || !/grid|flex/.test(getComputedStyle(node.parentElement).display)) return;
+      var tall = node.getBoundingClientRect().height;
+      if (tall > 0 && tall < WHOLE_PX) styled(node, { 'break-inside': 'avoid' });
     });
   }
 
@@ -40,9 +58,9 @@
       var way = getComputedStyle(shown[0]).display;
       steps.filter(function (step) { return seen(step) || (step.tagName === shown[0].tagName && told.indexOf(same(step)) < 0); }).forEach(function (step) {
         if (step.hasAttribute('data-kv-step')) return;
-        before.steps.push([step, step.getAttribute('style')]);
+        before.steps.push(step);
         step.setAttribute('data-kv-step', '');
-        [['display', way], ['position', 'static'], ['grid-area', 'auto']].forEach(function (rule) { step.style.setProperty(rule[0], rule[1], 'important'); });
+        styled(step, { display: way, position: 'static', 'grid-area': 'auto' });
       });
     });
     if (before.steps.length > found && depth < STEPS_DEEP) opened(depth + 1);
@@ -50,12 +68,13 @@
 
   function dressed() {
     if (before) return;
-    before = { looks: {}, folded: [], named: [], steps: [] };
+    before = { looks: {}, folded: [], named: [], steps: [], styles: new Map() };
     Object.keys(LOOKS).forEach(function (name) { before.looks[name] = root.getAttribute(name); root.setAttribute(name, LOOKS[name]); });
     document.querySelectorAll('main details[name]').forEach(function (fold) { before.named.push([fold, fold.getAttribute('name')]); fold.removeAttribute('name'); });
     document.querySelectorAll('main details:not([open])').forEach(function (fold) { before.folded.push(fold); fold.open = true; });
     opened(0);
     shaped();
+    grounded();
     root.setAttribute('data-kv-printing', '');
   }
 
@@ -64,10 +83,8 @@
     Object.keys(before.looks).forEach(function (name) { if (before.looks[name] == null) root.removeAttribute(name); else root.setAttribute(name, before.looks[name]); });
     before.folded.forEach(function (fold) { fold.open = false; });
     before.named.forEach(function (pair) { pair[0].setAttribute('name', pair[1]); });
-    before.steps.forEach(function (pair) {
-      if (pair[1] == null) pair[0].removeAttribute('style'); else pair[0].setAttribute('style', pair[1]);
-      pair[0].removeAttribute('data-kv-step');
-    });
+    before.steps.forEach(function (step) { step.removeAttribute('data-kv-step'); });
+    before.styles.forEach(function (style, node) { if (style == null) node.removeAttribute('style'); else node.setAttribute('style', style); });
     root.removeAttribute('data-kv-printing');
     before = null;
   }
@@ -92,7 +109,7 @@
   function ready() {
     var x = window.scrollX, y = window.scrollY;
     dressed();
-    return drawn().then(function () { opened(0); shaped(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
+    return drawn().then(function () { opened(0); shaped(); grounded(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
   }
 
   window.addEventListener('beforeprint', dressed);

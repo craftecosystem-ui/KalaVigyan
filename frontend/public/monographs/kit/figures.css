@@ -1819,6 +1819,10 @@ main#kv-main:has(.fig-stage.bleed) {
     max-height: 190mm;
   }
 
+  .kv-wide .kv-fig .fig-art {
+    width: min(100%, 250mm * var(--art-phone-w, var(--art-w)) / var(--art-phone-h, var(--art-h)));
+  }
+
   .kv-wide .kv-fig .fig-body > svg {
     max-height: 290mm;
   }
