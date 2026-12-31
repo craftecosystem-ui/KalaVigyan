@@ -1,8 +1,9 @@
 export function servedItems(given) {
-  const { html, corrections = [], shapes = [], replaced = [], side = "was" } = typeof given === "string" ? { html: given } : given;
+  const { html, corrections = [], shapes = [], replaced = [], filled = [], side = "was" } = typeof given === "string" ? { html: given } : given;
   const page = new DOMParser().parseFromString(html, "text/html");
   const root = page.querySelector("main");
   if (!root) throw new Error("no main");
+  const cells = window.kvFilledIn ? window.kvFilledIn(root, filled, side) : [];
   const names = window.kvNamesOf(page);
   const [quotes, tallies] = [names.quotes(), names.tallies()];
   const shaped = window.kvShapedIn ? window.kvShapedIn(root, shapes) : [];
@@ -102,13 +103,14 @@ export function servedItems(given) {
   visit(root);
   for (const figure of redrawn) if (figure) items.push(...(drawnWords.get(figure) ?? []).sort().map((word) => `drawn word | ${word}`));
   items.push(...[...moved.values()].flat(), ...[...notes].sort());
-  return { items, figures: figures.filter((figure) => !figure.replaced), quotes, tallies, corrected, shaped: shaped.map(Boolean), swapped: [...swapped.values()] };
+  return { items, figures: figures.filter((figure) => !figure.replaced), quotes, tallies, corrected, shaped: shaped.map(Boolean), swapped: [...swapped.values()], cells };
 }
 
-export function installEyes({ known: before, corrections = [], shapes = [], replaced = [], freed = [], side = "was" } = {}) {
+export function installEyes({ known: before, corrections = [], shapes = [], replaced = [], freed = [], filled = [], side = "was" } = {}) {
   const free = side === "was" ? new Set(freed.map((one) => one.freed)) : new Set();
   const markOf = (part, name) => (name === "hidden" && part.matches("button.kcite") && free.has(part.closest("figure[id]")?.id) ? null : part.getAttribute(name));
   const root = document.querySelector("main");
+  window.kvFilledIn?.(root, filled, side);
   (window.kvShapedIn ? window.kvShapedIn(root, shapes) : []).forEach((el, at) => el?.setAttribute(shapes[at].redrawn ? "data-kv-redrawn" : "data-kv-moved", ""));
   for (const el of window.kvReplacedIn ? window.kvReplacedIn(root, replaced, side) : []) el?.setAttribute("data-kv-replaced", "");
   const known = before && new Set(before.ids);

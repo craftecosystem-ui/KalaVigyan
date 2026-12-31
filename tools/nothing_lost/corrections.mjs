@@ -47,6 +47,40 @@ export function replacedIn(root, replaced, side) {
   });
 }
 
+const FILLED_FIELDS = ["page", "filled", "was", "reason"];
+
+export function filledFor(list, name) {
+  const filled = list.filter((one) => "filled" in one);
+  for (const one of filled) {
+    for (const field of FILLED_FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`filled cells name no ${field}: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== FILLED_FIELDS.length) throw new Error(`filled cells name only ${FILLED_FIELDS.join(", ")}: ${JSON.stringify(one)}`);
+  }
+  return filled.filter((one) => one.page === name);
+}
+
+export function filledIn(root, filled, side) {
+  const flat = (text) => text.replace(/\s+/g, " ").trim();
+  return filled.map((one) => {
+    const figure = [...root.querySelectorAll("figure[id]")].find((el) => el.id === one.filled);
+    const cells = figure ? [...figure.querySelectorAll("td")] : [];
+    const shows = (link) => Boolean([...root.querySelectorAll("figure[id]")].find((el) => el !== figure && `#${el.id}` === link.getAttribute("href"))?.querySelector("[data-src-line]"));
+    const cited = (cell) => Boolean(cell.querySelector("button.kcite")) || [...cell.querySelectorAll("a[data-fig-ref]")].some(shows);
+    const states = cells.map((cell) => (flat(cell.textContent) === one.was ? "empty" : flat(cell.textContent) && cited(cell) ? "cited" : "other"));
+    if (side === "was") cells.forEach((cell, at) => states[at] === "empty" && cell.replaceChildren());
+    return states;
+  });
+}
+
+export function filledFaults(filled, onMain, onPage) {
+  return filled.flatMap((one, at) => {
+    const [main, page] = [onMain[at], onPage[at]];
+    const empty = main.flatMap((state, cell) => (state === "empty" ? [cell] : []));
+    if (main.length && !empty.length && !page.includes("empty")) return [];
+    const right = empty.length > 0 && main.length === page.length && !page.includes("empty") && empty.every((cell) => page[cell] === "cited");
+    return right ? [] : [`filled ${one.filled}: "${one.was}" stands in ${empty.length} of ${main.length} cells on main, and ${empty.filter((cell) => page[cell] === "cited").length} of them hold cited words now, in ${page.length} cells`];
+  });
+}
+
 const FREED_FIELDS = ["page", "freed", "reason"];
 
 export function freedFor(list, name) {
@@ -105,7 +139,7 @@ export function shapeFaults(shapes, onMain, onPage) {
 }
 
 export function correctionsFor(every, name) {
-  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one || "replaced" in one));
+  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one || "said" in one || "freed" in one || "replaced" in one || "filled" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
   for (const one of list) if ("others" in one && !(Array.isArray(one.others) && one.others.length === 2 && one.others.every((count) => Number.isInteger(count) && count >= 0) && !one.reason.includes(one.now))) throw new Error(`a correction says how many of the same words stand before and after its own, and its reason does not repeat them: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);

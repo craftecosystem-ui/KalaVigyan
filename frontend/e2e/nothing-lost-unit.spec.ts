@@ -277,6 +277,42 @@ test("a mark that still names every source main gave it is seen, one that lost a
   const [oneMore, bothMore] = [seen("button Source A Census + The Gazetteer of 1884"), seen("button Source A Census + The GI Journal + The Gazetteer of 1884")];
   expect(compareSeen([one, both], [bothMore, oneMore, more]).hidden).toEqual([]);
   expect(compareSeen([seen("li Next")], [seen("li Next to it"), more]).hidden).toEqual(["li Next"]);
+  const [list, count] = ["summary Sources1, 2, 5, 7, 192", "summary From the Khurja Pottery monograph, counted apart2"].map((said) => seen(said));
+  const lost = (was: ReturnType<typeof seen>, now: string) => compareSeen([was], [seen(now), more]).hidden;
+  expect(lost(list, "summary Sources1, 2, 5, 7, 133, 192, 193")).toEqual([]);
+  expect(lost(list, "summary Sources1, 2, 7, 133, 192, 193")).toEqual([list.name]);
+  expect(lost(count, "summary From the Khurja Pottery monograph, counted apart6")).toEqual([]);
+  expect(lost(count, "summary From the Khurja Pottery monograph, counted apart1")).toEqual([count.name]);
+  expect(lost(count, "summary From the Khurja Pottery monograph, counted alone6")).toEqual([count.name]);
+  expect(lost(seen("p The kiln takes six hours, or apart2"), "p The kiln takes six hours, or apart6")).toHaveLength(1);
+});
+
+test("an empty cell may be filled with cited words, in the named figure only and all of them", async ({ page: browserPage }) => {
+  const tool = { ...(await import(join(TOOL, "compare.mjs"))), ...(await import(join(TOOL, "corrections.mjs"))), ...(await import(join(TOOL, "names.mjs"))), ...(await import(join(TOOL, "page.mjs"))) };
+  const entry = { page: "a", filled: LOOK, was: "Not told here", reason: "a source tells it now" };
+  expect(tool.filledFor([entry], "a")).toEqual([entry]);
+  expect(tool.filledFor([entry], "b")).toEqual([]);
+  expect(() => tool.filledFor([{ ...entry, reason: "" }], "a")).toThrow("reason");
+  await browserPage.evaluate(`void (window.kvNamesOf = ${tool.namesOf}, window.kvFilledIn = ${tool.filledIn})`);
+  const table = (...cells: string[]) => `<main><figure id="${LOOK}"><table><tbody><tr>${cells.map((cell) => `<td>${cell}</td>`).join("")}</tr></tbody></table></figure><figure id="fig-rain"><p data-src-line>Source: 1</p></figure><figure id="fig-bare"><p>Rain</p></figure></main>`;
+  const [empty, mark] = ["<span>Not told here</span>", '<button class="kcite" type="button">1</button>'];
+  const link = (id: string) => `Rain, in <a href="#${id}" data-fig-ref>Fig. 2</a>`;
+  const was = table("Quartz", empty, empty);
+  const found = async (now: string, list: unknown[] = [entry], old = was) => {
+    const read = (html: string, side: string) => browserPage.evaluate(tool.servedItems, { html, filled: list, side }) as Promise<{ cells: unknown[] }>;
+    const [before, after] = [await read(old, "was"), await read(now, "now")];
+    return [...tool.comparePages(before, after).items.missing, ...tool.filledFaults(list, before.cells, after.cells)].join("\n");
+  };
+  const now = table("Quartz", `Clay ${mark}`, link("fig-rain"));
+  expect(await found(now)).toBe("");
+  expect(await found(now, [])).toContain("Not told here");
+  expect(await found(table("Quartz", `Clay ${mark}`, "Rain"))).toContain("1 of them");
+  expect(await found(table("Quartz", `Clay ${mark}`, link("fig-bare")))).toContain("1 of them");
+  expect(await found(table("Quartz", `Clay ${mark}`, empty))).toContain("1 of them");
+  expect(await found(table("Quartz", `Clay ${mark}`))).toContain("filled");
+  expect(await found(table("Sand", `Clay ${mark}`, link("fig-rain")))).toContain("Quartz");
+  expect(await found(now, [{ ...entry, filled: "fig-none" }])).toContain("filled fig-none");
+  expect(await found(now, [entry], now)).toBe("");
 });
 
 test("a chapter's short correction is not made in a drawing whose own words merely sound alike", async ({ page: browserPage }) => {

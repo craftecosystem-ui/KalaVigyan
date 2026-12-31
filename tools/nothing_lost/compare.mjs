@@ -83,7 +83,17 @@ function unseen(before, after) {
   const grew = (old, now) => {
     const [had, has] = [wordsOf(old), wordsOf(now)];
     let at = 0;
-    for (const word of has) if (word === had[at]) at += 1;
+    const summary = had[0] === "summary";
+    const bare = (word) => word.replace(/,$/, "");
+    const counted = (word) => /^(\D+)(\d+)$/.exec(word ?? "");
+    const rose = (word, last) => {
+      const [low, high] = [counted(had[at]), counted(word)];
+      return last && at === had.length - 1 && low?.[1] === high?.[1] && Number(high?.[2]) >= Number(low?.[2]);
+    };
+    const same = (word, last) => word === had[at] || (summary && at < had.length && ((/^\d+,?$/.test(word) && bare(word) === bare(had[at])) || rose(word, last)));
+    has.forEach((word, place) => {
+      if (same(word, place === has.length - 1)) at += 1;
+    });
     return had[0] === has[0] && had.length > FEWEST_WORDS && at === had.length;
   };
   const left = before.filter((one) => one.shown && !taken((other) => other.name === one.name)).map((one) => ({ ...one }));
