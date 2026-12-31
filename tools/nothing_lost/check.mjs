@@ -9,7 +9,7 @@ import { parseArgs } from "node:util";
 
 import { builtPageWide, wideStyles } from "../../frontend/lib/server/builtPageWide.ts";
 import { comparePages, compareSeen, compareUses } from "./compare.mjs";
-import { correctedIn, correctionsFor, shapedIn, shapeFaults, shapesFor, sortedCorrections } from "./corrections.mjs";
+import { correctedIn, correctionsFor, coversFor, shapedIn, shapeFaults, shapesFor, sortedCorrections, uncoveredIn } from "./corrections.mjs";
 import { namesOf } from "./names.mjs";
 import { installEyes, servedItems } from "./page.mjs";
 
@@ -20,7 +20,7 @@ const { values, positionals } = parseArgs({ allowPositionals: true, options: { a
 const local = !values.new;
 const WIDTHS = [360, 1440, 1920];
 const PER_LIST = values.all ? Infinity : 25;
-const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn}, window.kvShapedIn = ${shapedIn})`;
+const NAMES = `void (window.kvNamesOf = ${namesOf}, window.kvCorrectedIn = ${correctedIn}, window.kvShapedIn = ${shapedIn}, window.kvUncoveredIn = ${uncoveredIn})`;
 const CORRECTIONS = JSON.parse(readFileSync(join(ROOT, "tools", "nothing_lost", "corrections.json"), "utf8"));
 const TYPES = { js: "text/javascript", css: "text/css", svg: "image/svg+xml", json: "application/json", webp: "image/webp", jpg: "image/jpeg", png: "image/png", avif: "image/avif", woff2: "font/woff2" };
 
@@ -51,7 +51,7 @@ function serve(folder, page) {
   return new Promise((done) => server.listen(0, () => done({ server, base: `http://localhost:${server.address().port}` })));
 }
 
-async function opened(browser, url, width, { known, corrections = [], shapes = [], side = "was", still = false } = {}) {
+async function opened(browser, url, width, { known, corrections = [], shapes = [], covers = [], side = "was", still = false } = {}) {
   const context = await browser.newContext({ viewport: { width, height: Math.round(Math.max(780, width * 0.5625)) }, reducedMotion: "reduce", isMobile: width < 640, hasTouch: width < 640 });
   const page = await context.newPage();
   const errors = [];
@@ -78,6 +78,12 @@ async function opened(browser, url, width, { known, corrections = [], shapes = [
   if (!still) await drawnOut(page);
   await page.clock.fastForward(6000);
   await page.evaluate(NAMES);
+  const uncovered = await page.evaluate((list) => window.kvUncoveredIn(document.querySelector("main"), list), covers);
+  covers.forEach((one, at) => uncovered[at] || errors.push(`covered ${one.covered}: no button "${one.by}" is shown in it`));
+  if (covers.length) {
+    await page.clock.fastForward(5000);
+    await drawnOut(page);
+  }
   await page.evaluate(installEyes, { known, corrections, shapes, side });
   return { context, page, errors };
 }
@@ -139,10 +145,10 @@ async function drawn(browser, url) {
   return html;
 }
 
-async function lookedAt(browser, [before, now], width, corrections, shapes) {
+async function lookedAt(browser, [before, now], width, corrections, shapes, covers) {
   const old = await opened(browser, before, width, { corrections, shapes, side: "was" });
   const known = await old.page.evaluate(() => window.kvEyes.known());
-  const fresh = await opened(browser, now, width, { known, corrections, shapes, side: "now" });
+  const fresh = await opened(browser, now, width, { known, corrections, shapes, covers, side: "now" });
   const found = { seen: compareSeen(await old.page.evaluate(() => window.kvEyes.seen()), await fresh.page.evaluate(() => window.kvEyes.seen())), uses: [] };
   if (width === 1440) {
     const [usedOld, usedNew] = await Promise.all([used(old.page), used(fresh.page)]);
@@ -159,17 +165,18 @@ async function checked(browser, blank, name, before, now) {
   const [oldHtml, newHtml] = await Promise.all([before, now].map((url) => (local ? stored(url) : drawn(browser, url))));
   const listed = correctionsFor(CORRECTIONS, name);
   const shapes = shapesFor(CORRECTIONS, name);
+  const covers = coversFor(CORRECTIONS, name);
   const read = async (corrections) => [await blank.evaluate(servedItems, { html: oldHtml, corrections, shapes, side: "was" }), await blank.evaluate(servedItems, { html: newHtml, corrections, shapes, side: "now" })];
   const [mainText, pageText] = await read(listed);
   const { made: corrections, idle, faults } = listed.length ? sortedCorrections(listed, mainText.corrected, pageText.corrected) : { made: [], idle: [], faults: [] };
   const [was, is] = corrections.length === listed.length ? [mainText, pageText] : await read(corrections);
   const uncorrected = [...faults, ...shapeFaults(shapes, was.shaped, is.shaped)];
   const { items, figures, fallen } = comparePages(was, is);
-  const report = { name, corrections, shapes, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
+  const report = { name, corrections, shapes, covers, idle, uncorrected, items: { before: was.items.length, now: is.items.length, ...items }, figures: { before: was.figures.length, now: is.figures.length, ...figures }, fallen, hidden: {}, uses: [], errors: [] };
   for (const width of WIDTHS) {
-    let found = await lookedAt(browser, [before, now], width, corrections, shapes);
+    let found = await lookedAt(browser, [before, now], width, corrections, shapes, covers);
     if (found.seen.hidden.length + found.uses.length + found.errors.length) {
-      const again = await lookedAt(browser, [before, now], width, corrections, shapes);
+      const again = await lookedAt(browser, [before, now], width, corrections, shapes, covers);
       report.readTwice = [...(report.readTwice ?? []), { width, first: { hidden: found.seen.hidden, uses: found.uses, errors: found.errors } }];
       found = again;
     }
@@ -182,6 +189,7 @@ async function checked(browser, blank, name, before, now) {
   for (const { width, first } of report.readTwice ?? []) console.log(`  read twice at ${width}: the first reading differed in ${first.hidden.length} things seen, ${first.uses.length} controls and ${first.errors.length} errors, kept in the report`);
   told("corrected on purpose", corrections.map((one) => `${one.figure}: "${one.was}" is now "${one.now}": ${one.reason}`));
   told("redrawn or moved on purpose", shapes.map((one) => `${one.redrawn ? "redrawn" : "moved"} ${one.redrawn ?? one.moved}: ${one.reason}`));
+  told("covered on purpose, read after its button is pressed", covers.map((one) => `${one.covered}, "${one.by}": ${one.reason}`));
   told("corrections that excuse nothing here", idle);
   told("corrections that are not there", uncorrected);
   told("missing", items.missing);

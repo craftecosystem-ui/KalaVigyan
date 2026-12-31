@@ -1,6 +1,28 @@
 const FIELDS = ["page", "figure", "was", "now", "reason"];
 const SHAPE_FIELDS = { redrawn: ["page", "redrawn", "reason"], moved: ["page", "moved", "reason"] };
+const COVER_FIELDS = ["page", "covered", "by", "reason"];
 const MOVED_WORDS = 20;
+
+export function coversFor(list, name) {
+  const covers = list.filter((one) => "covered" in one);
+  for (const one of covers) {
+    for (const field of COVER_FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a covered answer names no ${field}: ${JSON.stringify(one)}`);
+    if (Object.keys(one).length !== COVER_FIELDS.length) throw new Error(`a covered answer names only ${COVER_FIELDS.join(", ")}: ${JSON.stringify(one)}`);
+  }
+  return covers.filter((one) => one.page === name);
+}
+
+export function uncoveredIn(root, covers) {
+  const flat = (text) => text.replace(/\s+/g, " ").trim();
+  return covers.map((one) => {
+    const figure = [...root.querySelectorAll("[id]")].find((el) => el.id === one.covered);
+    const button = figure && [...figure.querySelectorAll("button")].find((el) => flat(el.textContent) === one.by && el.checkVisibility());
+    if (!button) return false;
+    button.setAttribute("data-kv-uncovers", "");
+    button.click();
+    return true;
+  });
+}
 
 export function shapesFor(list, name) {
   const shapes = list.filter((one) => "redrawn" in one || "moved" in one);
@@ -28,7 +50,7 @@ export function shapeFaults(shapes, onMain, onPage) {
 }
 
 export function correctionsFor(every, name) {
-  const list = every.filter((one) => !("redrawn" in one || "moved" in one));
+  const list = every.filter((one) => !("redrawn" in one || "moved" in one || "covered" in one));
   for (const one of list) for (const field of FIELDS) if (typeof one[field] !== "string" || !one[field].trim()) throw new Error(`a correction names no ${field}: ${JSON.stringify(one)}`);
   for (const one of list) if (one.was === one.now) throw new Error(`a correction changes nothing: ${JSON.stringify(one)}`);
   return list.filter((one) => one.page === name);
