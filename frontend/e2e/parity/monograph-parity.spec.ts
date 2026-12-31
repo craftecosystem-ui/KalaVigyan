@@ -20,6 +20,7 @@ import { failures, pagePass, type PassReport } from "./parityRun";
 import { ancestorLayers, chapterOffsets, elementStyles, fontReport, selfHostedFaces, servedFaces, styleDifferences, type StyleDifference } from "./parityStyles";
 import { PageVisit, STEP_MS } from "./parityVisit";
 
+const STEADY_CAMERA = join(__dirname, "..", "..", "..", ".claude", "craft-memory", "runner", "steady-camera.js");
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
 const ADDED = [
@@ -96,6 +97,7 @@ test.use({ reducedMotion: "reduce" });
 
 test.beforeEach(async ({ context }) => {
   await passPreviewProtection(context, process.env.E2E_BASE_URL ?? "", process.env.E2E_VERCEL_BYPASS ?? "");
+  await context.addInitScript({ path: STEADY_CAMERA });
   await restingVat(context);
 });
 
