@@ -66,38 +66,6 @@
 #fig-cobalt-blue .slab { fill: var(--dye-quartz-white); stroke: var(--ink-2); stroke-width: 1.25; }
 #fig-cobalt-blue .powder { fill: var(--dye-cobalt-oxide-black); stroke: var(--ink-2); stroke-width: 1; }
 #fig-cobalt-blue .seen { fill: var(--dye-cobalt); stroke: var(--ink-2); stroke-width: 1; }
-#fig-palette-elements .pt-svg { display: block; width: 100%; margin-inline: auto; }
-#fig-palette-elements .pt-full { display: none; max-width: 640px; }
-#fig-palette-elements .pt-phone { max-width: 420px; }
-@media (min-width: 640px) { #fig-palette-elements .pt-full { display: block; } #fig-palette-elements .pt-phone { display: none; } }
-#fig-palette-elements .ghost rect { fill: none; stroke: var(--rule); stroke-width: 1; }
-#fig-palette-elements .cell { fill: var(--raised); stroke: var(--ink-1); stroke-width: 1.25; }
-#fig-palette-elements .cell.differ { fill: url(#fig-palette-elements-differ); stroke-dasharray: 3 2; }
-#fig-palette-elements-differ .d-bg, #fig-palette-elements-differ2 .d-bg { fill: var(--raised); }
-#fig-palette-elements-differ .d-x, #fig-palette-elements-differ2 .d-x { stroke: var(--chart-differ); stroke-width: 1; }
-#fig-palette-elements .cell.differ2 { fill: url(#fig-palette-elements-differ2); stroke-dasharray: 3 2; }
-#fig-palette-elements .cell.differ ~ .sym, #fig-palette-elements .cell.differ2 ~ .sym { paint-order: stroke; stroke: var(--raised); stroke-width: 4px; stroke-linejoin: round; }
-#fig-palette-elements .hz { fill: none; stroke: var(--madder); stroke-width: 2; }
-#fig-palette-elements .brk { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 2 3; }
-#fig-palette-elements svg[data-fit] .sym { fill: var(--ink-1); font-weight: 600; font-size: calc(var(--text-ui) * var(--k, 1)); }
-#fig-palette-elements .pe-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
-#fig-palette-elements .fsw { stroke: var(--ink-2); stroke-width: 0.6; }
-#fig-palette-elements .fsw[data-c="co"], #fig-palette-elements .k-co { fill: var(--dye-cobalt); }
-#fig-palette-elements .fsw[data-c="cu"], #fig-palette-elements .k-cu { fill: var(--dye-copper-turquoise); }
-#fig-palette-elements .fsw[data-c="cr"], #fig-palette-elements .k-cr { fill: var(--dye-chrome-green); }
-#fig-palette-elements .fsw[data-c="mn"], #fig-palette-elements .k-mn { fill: var(--dye-manganese-purple); }
-#fig-palette-elements .fsw[data-c="fe"], #fig-palette-elements .k-fe { fill: var(--dye-iron-red-brown); }
-#fig-palette-elements .fsw[data-c="cd"], #fig-palette-elements .k-cd { fill: var(--dye-cadmium-yellow); }
-#fig-palette-elements .hz-sw { fill: none; stroke: var(--madder); stroke-width: 2; }
-#fig-palette-elements .dif-sw { fill: url(#fig-palette-elements-differ2); stroke: var(--ink-2); stroke-width: 1; }
-#fig-palette-elements .fired-sw rect { stroke: var(--ink-2); stroke-width: 0.6; }
-#fig-palette-elements [data-on] .el { opacity: 0.18; }
-#fig-palette-elements [data-on="colour"] .el[data-role="colour"], #fig-palette-elements [data-on="glaze"] .el[data-role="glaze"], #fig-palette-elements [data-on="body"] .el[data-role="body"] { opacity: 1; }
-@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-palette-elements .el { transition: opacity var(--dur-state) var(--ease-out); } }
-#fig-palette-elements .roles { display: grid; gap: var(--space-2); margin: var(--space-3) 0 0; }
-#fig-palette-elements .roles div { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: var(--space-3); padding-top: var(--space-2); border-top: 1px solid var(--rule); }
-#fig-palette-elements .roles dt { font: 600 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
-#fig-palette-elements .roles dd { margin: 0; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
 #fig-copper-fan .fan-grid { display: grid; gap: var(--space-5); align-items: start; }
 #fig-copper-fan .fan-grid > svg { display: block; width: 100%; max-width: 460px; margin-inline: auto; }
 #fig-copper-fan .fan-grid .plate { max-width: 320px; margin-inline: auto; }
@@ -146,44 +114,6 @@
 #fig-glaze-recipes .melt { fill: var(--chart-emph); }
 #fig-glaze-recipes .melt-l { stroke: var(--chart-emph); stroke-width: 1.5; stroke-dasharray: 3 4; }
 #fig-glaze-recipes .fire { fill: var(--chart-series); }
-#colour .fig-pair { display: grid; gap: var(--space-6); min-width: 0; }
-#colour .fig-pair > .kv-fig { margin-block: 8px; }
-#fig-sindoor .fig-body > svg { display: block; width: 100%; max-width: 460px; margin-inline: auto; }
-#fig-sindoor .fig-body > svg.sd-wide { display: none; max-width: none; }
-@media (min-width: 1200px) { #fig-sindoor .fig-body > svg.sd-wide { display: block; } #fig-sindoor .fig-body > svg.sd-narrow { display: none; } }
-#fig-sindoor .heap { stroke: var(--ink-2); stroke-width: 1; }
-#fig-sindoor .heap.red-lead, #fig-sindoor .card-sw.red-lead { fill: var(--dye-red-lead); }
-#fig-sindoor .heap.vermilion, #fig-sindoor .card-sw.vermilion { fill: var(--dye-vermilion); }
-#fig-sindoor .gap-band { fill: url(#fig-sindoor-differ); stroke: var(--madder); stroke-width: 1; }
-#fig-sindoor .sd-wide .gap-band { fill: url(#fig-sindoor-differ-w); }
-#fig-sindoor .sd-tie { fill: none; stroke: var(--rule-strong); stroke-width: 1; }
-#fig-sindoor pattern .d-bg { fill: var(--sunk); }
-#fig-sindoor pattern .d-x { stroke: var(--chart-differ); stroke-width: 1.2; }
-#fig-sindoor .hz-tri { fill: none; stroke: var(--madder); stroke-width: 1.5; stroke-linejoin: round; }
-#fig-sindoor svg[data-fit] .hz-t { fill: var(--madder); font-weight: 600; }
-#fig-sindoor .cards { display: grid; gap: var(--space-4); margin-top: var(--space-4); }
-@media (min-width: 1200px) { #fig-sindoor .cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; } }
-#fig-sindoor .sc { padding: var(--space-3) var(--space-4) var(--space-4); background: var(--raised); border: 1px solid var(--ink-1); box-shadow: 0 0 0 3px var(--raised), 0 0 0 4px var(--ink-1); margin: 4px; }
-#fig-sindoor .sc-k { display: flex; justify-content: space-between; gap: var(--space-2); font: 600 var(--text-caption)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
-#fig-sindoor .sc-h { margin-top: var(--space-2); display: flex; align-items: center; gap: var(--space-3); font: 500 var(--text-h3)/1.2 var(--font-reading); color: var(--ink-1); }
-#fig-sindoor .sc-h svg { width: 28px; height: 28px; flex: none; }
-#fig-sindoor .sc-h sub { font-size: max(0.7em, 0.75rem); }
-#fig-sindoor .card-sw { stroke: var(--ink-2); stroke-width: 1; }
-#fig-sindoor .sc p { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
-#fig-two-yellows .fig-body svg { display: block; width: 100%; max-width: 520px; margin-inline: auto; }
-#fig-two-yellows .fig-body svg.ty-wide { display: none; max-width: none; }
-@media (min-width: 1200px) { #fig-two-yellows .fig-body svg.ty-wide { display: block; } #fig-two-yellows .fig-body svg.ty-narrow { display: none; } }
-#fig-two-yellows .metal { fill: none; stroke: var(--ink-1); stroke-width: 1.25; }
-#fig-two-yellows .melt-s { fill: none; stroke: var(--ink-2); stroke-width: 1; stroke-linecap: round; }
-#fig-two-yellows .jn { fill: var(--ink-3); }
-#fig-two-yellows .sand { fill: var(--dye-karauli-sandstone); stroke: var(--ink-2); stroke-width: 1; }
-#fig-two-yellows .yel-old { fill: var(--dye-lead-yellow); stroke: var(--ink-2); stroke-width: 1; }
-#fig-two-yellows .yel-cd { fill: var(--dye-cadmium-yellow); stroke: var(--ink-2); stroke-width: 1; }
-#fig-two-yellows .flow { fill: none; stroke: var(--ink-3); stroke-width: 1.25; }
-#fig-two-yellows .flow-h { fill: var(--ink-3); }
-#fig-two-yellows .rule-l { stroke: var(--rule); stroke-width: 1; }
-#fig-two-yellows .hz-tri { fill: none; stroke: var(--madder); stroke-width: 1.5; stroke-linejoin: round; }
-#fig-two-yellows svg[data-fit] .hz-t { fill: var(--madder); font-weight: 600; }
 #fig-glaze-coat .fig-body svg { display: block; width: 100%; max-width: 1000px; margin-inline: auto; }
 #fig-glaze-coat .lab.on { fill: #17191d; paint-order: stroke; stroke: #ece8de; stroke-width: 4px; }
 #fig-glaze-coat .body { fill: var(--dye-quartz-white); stroke: var(--ink-2); stroke-width: 1; }
@@ -193,21 +123,6 @@
 #fig-glaze-coat [data-on] .pan { opacity: 0.25; }
 #fig-glaze-coat [data-on="thin"] .pan[data-k="thin"], #fig-glaze-coat [data-on="even"] .pan[data-k="even"], #fig-glaze-coat [data-on="thick"] .pan[data-k="thick"] { opacity: 1; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-glaze-coat .pan { transition: opacity var(--dur-state) var(--ease-out); } }
-#fig-lead-out .fig-body svg { display: block; width: 100%; max-width: 520px; margin-inline: auto; }
-@media (min-width: 1024px) { #fig-lead-out .fig-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-6); align-items: center; } #fig-lead-out .records { margin-top: 0; } }
-#fig-lead-out .tile { fill: var(--dye-quartz-white); stroke: var(--ink-2); stroke-width: 1; }
-#fig-lead-out .sup { fill: var(--ink-2); }
-#fig-lead-out .wt { fill: var(--chart-series); stroke: var(--ink-1); stroke-width: 1; }
-#fig-lead-out .ground-l { stroke: var(--chart-axis-line); stroke-width: 1; }
-#fig-lead-out [data-loading] .wt { opacity: 0; }
-#fig-lead-out [data-loading] .wt.in { opacity: 1; }
-@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-lead-out .wt { transition: opacity var(--dur-state) var(--ease-out); } }
-#fig-lead-out .act { display: flex; justify-content: center; }
-@media print { #fig-lead-out .act { display: none; } }
-#fig-lead-out .records { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
-#fig-lead-out .records li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: var(--space-3); padding-block: var(--space-3); border-top: 1px solid var(--rule); }
-#fig-lead-out .records .when { font: 600 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); font-variant-numeric: lining-nums tabular-nums; }
-#fig-lead-out .records p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #colour .bp-plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); align-items: start; }
 @media (min-width: 768px) { #colour .bp-plates.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 #colour .bp-plates .cap { font-size: var(--text-ui); line-height: 1.45; }
@@ -405,29 +320,6 @@
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-palette-elements" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-palette-elements.js" data-facts="ab3382a7 38f34785 a03bc847 165ca232 a0c80965 8d7e64ce 89ee3b80 a04fc858 fd9035ea d17e84b4 8cd61a86 4931ed63 09af307a aab6367f" aria-labelledby="fig-palette-elements-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-palette-elements-t">Thirteen elements in the pot, seven of them named as a hazard</h3>
-<p class="chart-dek"><span class="s" data-src="62143026">A 2010 baseline study says heavy metals in the colours, copper, cobalt and cadmium among them, have known adverse effects on health, attacking the body’s neurological systems.</span></p>
-</figcaption>
-<div class="fig-body"><svg class="pe-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs><pattern id="fig-palette-elements-differ" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect class="d-bg" x="-1" y="-1" width="7" height="7"/><path class="d-x" d="M0 0 V5"/></pattern><pattern id="fig-palette-elements-differ2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect class="d-bg" x="-1" y="-1" width="8" height="8"/><path class="d-x" d="M0 0 V6"/></pattern></defs></svg><svg class="pt-svg pt-full" data-fit data-pt viewBox="0 0 330 131" role="img" aria-labelledby="fig-palette-elements-st fig-palette-elements-sd"><title id="fig-palette-elements-st">The periodic table, with the elements the sources put in blue pottery lit</title><desc id="fig-palette-elements-sd">Lit for colour: chromium, manganese, iron, cobalt, copper and cadmium. Lit for the glaze: boron, potassium, zinc and lead, and mercury, hatched, because it is in the glaze only where sindhur is read as vermilion. Lit for the body: sodium and silicon. Cobalt, copper, cadmium, lead and mercury carry a hazard ring, and so do zinc, for its oxide breathed in, and potassium, for the fire risk of potassium nitrate. Every other element is an empty outline.</desc><g class="ghost"><rect x="3" y="3" width="17" height="17"/><rect x="309" y="3" width="17" height="17"/><rect x="3" y="21" width="17" height="17"/><rect x="21" y="21" width="17" height="17"/><rect x="237" y="21" width="17" height="17"/><rect x="255" y="21" width="17" height="17"/><rect x="273" y="21" width="17" height="17"/><rect x="291" y="21" width="17" height="17"/><rect x="309" y="21" width="17" height="17"/><rect x="21" y="39" width="17" height="17"/><rect x="219" y="39" width="17" height="17"/><rect x="255" y="39" width="17" height="17"/><rect x="273" y="39" width="17" height="17"/><rect x="291" y="39" width="17" height="17"/><rect x="309" y="39" width="17" height="17"/><rect x="21" y="57" width="17" height="17"/><rect x="39" y="57" width="17" height="17"/><rect x="57" y="57" width="17" height="17"/><rect x="75" y="57" width="17" height="17"/><rect x="165" y="57" width="17" height="17"/><rect x="219" y="57" width="17" height="17"/><rect x="237" y="57" width="17" height="17"/><rect x="255" y="57" width="17" height="17"/><rect x="273" y="57" width="17" height="17"/><rect x="291" y="57" width="17" height="17"/><rect x="309" y="57" width="17" height="17"/><rect x="3" y="75" width="17" height="17"/><rect x="21" y="75" width="17" height="17"/><rect x="39" y="75" width="17" height="17"/><rect x="57" y="75" width="17" height="17"/><rect x="75" y="75" width="17" height="17"/><rect x="93" y="75" width="17" height="17"/><rect x="111" y="75" width="17" height="17"/><rect x="129" y="75" width="17" height="17"/><rect x="147" y="75" width="17" height="17"/><rect x="165" y="75" width="17" height="17"/><rect x="183" y="75" width="17" height="17"/><rect x="219" y="75" width="17" height="17"/><rect x="237" y="75" width="17" height="17"/><rect x="255" y="75" width="17" height="17"/><rect x="273" y="75" width="17" height="17"/><rect x="291" y="75" width="17" height="17"/><rect x="309" y="75" width="17" height="17"/><rect x="3" y="93" width="17" height="17"/><rect x="21" y="93" width="17" height="17"/><rect x="39" y="93" width="17" height="17"/><rect x="57" y="93" width="17" height="17"/><rect x="75" y="93" width="17" height="17"/><rect x="93" y="93" width="17" height="17"/><rect x="111" y="93" width="17" height="17"/><rect x="129" y="93" width="17" height="17"/><rect x="147" y="93" width="17" height="17"/><rect x="165" y="93" width="17" height="17"/><rect x="183" y="93" width="17" height="17"/><rect x="219" y="93" width="17" height="17"/><rect x="255" y="93" width="17" height="17"/><rect x="273" y="93" width="17" height="17"/><rect x="291" y="93" width="17" height="17"/><rect x="309" y="93" width="17" height="17"/><rect x="3" y="111" width="17" height="17"/><rect x="21" y="111" width="17" height="17"/><rect x="39" y="111" width="17" height="17"/><rect x="57" y="111" width="17" height="17"/><rect x="75" y="111" width="17" height="17"/><rect x="93" y="111" width="17" height="17"/><rect x="111" y="111" width="17" height="17"/><rect x="129" y="111" width="17" height="17"/><rect x="147" y="111" width="17" height="17"/><rect x="165" y="111" width="17" height="17"/><rect x="183" y="111" width="17" height="17"/><rect x="201" y="111" width="17" height="17"/><rect x="219" y="111" width="17" height="17"/><rect x="237" y="111" width="17" height="17"/><rect x="255" y="111" width="17" height="17"/><rect x="273" y="111" width="17" height="17"/><rect x="291" y="111" width="17" height="17"/><rect x="309" y="111" width="17" height="17"/></g><g class="el" data-role="glaze"><rect class="cell" x="219" y="21" width="17" height="17"/><text class="lab sym" x="227.5" y="33.5" text-anchor="middle">B</text></g><g class="el" data-role="body"><rect class="cell" x="3" y="39" width="17" height="17"/><text class="lab sym" x="11.5" y="51.5" text-anchor="middle">Na</text></g><g class="el" data-role="body"><rect class="cell" x="237" y="39" width="17" height="17"/><text class="lab sym" x="245.5" y="51.5" text-anchor="middle">Si</text></g><g class="el" data-role="glaze"><rect class="hz" x="1.5" y="55.5" width="20" height="20"/><rect class="cell" x="3" y="57" width="17" height="17"/><text class="lab sym" x="11.5" y="69.5" text-anchor="middle">K</text></g><g class="el" data-role="colour"><rect class="cell" x="93" y="57" width="17" height="17"/><rect class="fsw" data-c="cr" x="94.5" y="70.6" width="14" height="2.4"/><text class="lab sym" x="101.5" y="66.5" text-anchor="middle">Cr</text></g><g class="el" data-role="colour"><rect class="cell" x="111" y="57" width="17" height="17"/><rect class="fsw" data-c="mn" x="112.5" y="70.6" width="14" height="2.4"/><text class="lab sym" x="119.5" y="66.5" text-anchor="middle">Mn</text></g><g class="el" data-role="colour"><rect class="cell" x="129" y="57" width="17" height="17"/><rect class="fsw" data-c="fe" x="130.5" y="70.6" width="14" height="2.4"/><text class="lab sym" x="137.5" y="66.5" text-anchor="middle">Fe</text></g><g class="el" data-role="colour"><rect class="hz" x="145.5" y="55.5" width="20" height="20"/><rect class="cell" x="147" y="57" width="17" height="17"/><rect class="fsw" data-c="co" x="148.5" y="70.6" width="14" height="2.4"/><text class="lab sym" x="155.5" y="66.5" text-anchor="middle">Co</text></g><g class="el" data-role="colour"><rect class="hz" x="181.5" y="55.5" width="20" height="20"/><rect class="cell" x="183" y="57" width="17" height="17"/><rect class="fsw" data-c="cu" x="184.5" y="70.6" width="14" height="2.4"/><text class="lab sym" x="191.5" y="66.5" text-anchor="middle">Cu</text></g><g class="el" data-role="glaze"><rect class="hz" x="199.5" y="55.5" width="20" height="20"/><rect class="cell" x="201" y="57" width="17" height="17"/><text class="lab sym" x="209.5" y="69.5" text-anchor="middle">Zn</text></g><g class="el" data-role="colour"><rect class="hz" x="199.5" y="73.5" width="20" height="20"/><rect class="cell" x="201" y="75" width="17" height="17"/><rect class="fsw" data-c="cd" x="202.5" y="88.6" width="14" height="2.4"/><text class="lab sym" x="209.5" y="84.5" text-anchor="middle">Cd</text></g><g class="el" data-role="glaze"><rect class="hz" x="199.5" y="91.5" width="20" height="20"/><rect class="cell differ" x="201" y="93" width="17" height="17"/><text class="lab sym" x="209.5" y="105.5" text-anchor="middle">Hg</text></g><g class="el" data-role="glaze"><rect class="hz" x="235.5" y="91.5" width="20" height="20"/><rect class="cell" x="237" y="93" width="17" height="17"/><text class="lab sym" x="245.5" y="105.5" text-anchor="middle">Pb</text></g></svg><svg class="pt-svg pt-phone" data-fit data-pt viewBox="0 0 328 196" role="img" aria-labelledby="fig-palette-elements-pt fig-palette-elements-pd"><title id="fig-palette-elements-pt">The groups of the periodic table that hold the craft’s elements</title><desc id="fig-palette-elements-pd">The nine groups that hold an element the sources put in blue pottery, periods 2 to 6, with the groups between them left out. Lit for colour: chromium, manganese, iron, cobalt, copper and cadmium, each with a bar of the colour it fires to. Lit for the glaze: boron, potassium, zinc, lead, and mercury, hatched, in the glaze only where sindhur is read as vermilion. Lit for the body: sodium and silicon. Potassium, cobalt, copper, zinc, cadmium, mercury and lead carry a hazard ring.</desc><text class="ax" x="26" y="14" text-anchor="middle">1</text><text class="ax" x="66" y="14" text-anchor="middle">6</text><text class="ax" x="99" y="14" text-anchor="middle">7</text><text class="ax" x="132" y="14" text-anchor="middle">8</text><text class="ax" x="165" y="14" text-anchor="middle">9</text><text class="ax" x="205" y="14" text-anchor="middle">11</text><text class="ax" x="238" y="14" text-anchor="middle">12</text><text class="ax" x="271" y="14" text-anchor="middle">13</text><text class="ax" x="304" y="14" text-anchor="middle">14</text><line class="brk" x1="46" y1="22" x2="46" y2="188"/><line class="brk" x1="185" y1="22" x2="185" y2="188"/><g class="ghost"><rect x="11" y="24" width="30" height="30"/><rect x="11" y="123" width="30" height="30"/><rect x="11" y="156" width="30" height="30"/><rect x="51" y="123" width="30" height="30"/><rect x="51" y="156" width="30" height="30"/><rect x="84" y="123" width="30" height="30"/><rect x="84" y="156" width="30" height="30"/><rect x="117" y="123" width="30" height="30"/><rect x="117" y="156" width="30" height="30"/><rect x="150" y="123" width="30" height="30"/><rect x="150" y="156" width="30" height="30"/><rect x="190" y="123" width="30" height="30"/><rect x="190" y="156" width="30" height="30"/><rect x="256" y="57" width="30" height="30"/><rect x="256" y="90" width="30" height="30"/><rect x="256" y="123" width="30" height="30"/><rect x="256" y="156" width="30" height="30"/><rect x="289" y="24" width="30" height="30"/><rect x="289" y="90" width="30" height="30"/><rect x="289" y="123" width="30" height="30"/></g><g class="el" data-role="body"><rect class="cell" x="11" y="57" width="30" height="30"/><text class="lab sym" x="26" y="76.5" text-anchor="middle">Na</text></g><g class="el" data-role="glaze"><rect class="hz" x="9" y="88" width="34" height="34"/><rect class="cell" x="11" y="90" width="30" height="30"/><text class="lab sym" x="26" y="109.5" text-anchor="middle">K</text></g><g class="el" data-role="colour"><rect class="cell" x="51" y="90" width="30" height="30"/><rect class="fsw" data-c="cr" x="53" y="113" width="26" height="5"/><text class="lab sym" x="66" y="107" text-anchor="middle">Cr</text></g><g class="el" data-role="colour"><rect class="cell" x="84" y="90" width="30" height="30"/><rect class="fsw" data-c="mn" x="86" y="113" width="26" height="5"/><text class="lab sym" x="99" y="107" text-anchor="middle">Mn</text></g><g class="el" data-role="colour"><rect class="cell" x="117" y="90" width="30" height="30"/><rect class="fsw" data-c="fe" x="119" y="113" width="26" height="5"/><text class="lab sym" x="132" y="107" text-anchor="middle">Fe</text></g><g class="el" data-role="colour"><rect class="hz" x="148" y="88" width="34" height="34"/><rect class="cell" x="150" y="90" width="30" height="30"/><rect class="fsw" data-c="co" x="152" y="113" width="26" height="5"/><text class="lab sym" x="165" y="107" text-anchor="middle">Co</text></g><g class="el" data-role="colour"><rect class="hz" x="188" y="88" width="34" height="34"/><rect class="cell" x="190" y="90" width="30" height="30"/><rect class="fsw" data-c="cu" x="192" y="113" width="26" height="5"/><text class="lab sym" x="205" y="107" text-anchor="middle">Cu</text></g><g class="el" data-role="glaze"><rect class="hz" x="221" y="88" width="34" height="34"/><rect class="cell" x="223" y="90" width="30" height="30"/><text class="lab sym" x="238" y="109.5" text-anchor="middle">Zn</text></g><g class="el" data-role="colour"><rect class="hz" x="221" y="121" width="34" height="34"/><rect class="cell" x="223" y="123" width="30" height="30"/><rect class="fsw" data-c="cd" x="225" y="146" width="26" height="5"/><text class="lab sym" x="238" y="140" text-anchor="middle">Cd</text></g><g class="el" data-role="glaze"><rect class="hz" x="221" y="154" width="34" height="34"/><rect class="cell differ2" x="223" y="156" width="30" height="30"/><text class="lab sym" x="238" y="175.5" text-anchor="middle">Hg</text></g><g class="el" data-role="glaze"><rect class="cell" x="256" y="24" width="30" height="30"/><text class="lab sym" x="271" y="43.5" text-anchor="middle">B</text></g><g class="el" data-role="body"><rect class="cell" x="289" y="57" width="30" height="30"/><text class="lab sym" x="304" y="76.5" text-anchor="middle">Si</text></g><g class="el" data-role="glaze"><rect class="hz" x="287" y="154" width="34" height="34"/><rect class="cell" x="289" y="156" width="30" height="30"/><text class="lab sym" x="304" y="175.5" text-anchor="middle">Pb</text></g></svg></div>
-<div class="fig-foot">
-<div class="seg" role="toolbar" aria-label="Show elements by role" data-roles><button type="button" aria-pressed="true" data-role="all">All</button><button type="button" aria-pressed="false" data-role="colour">Colour</button><button type="button" aria-pressed="false" data-role="glaze">Glaze</button><button type="button" aria-pressed="false" data-role="body">Body</button></div>
-<p class="fig-status" data-fig-status role="status"></p>
-<dl class="roles">
-<div><dt>Colour</dt><dd>cobalt (Co), copper (Cu), chromium (Cr), manganese (Mn), iron (Fe) and cadmium (Cd), each painted as its oxide</dd></div>
-<div><dt>Glaze</dt><dd>lead (Pb) in lead oxide and red lead, boron (B) in borax and boric acid, zinc (Zn) in zinc oxide, potassium (K) in potassium nitrate; mercury (Hg) only where sindhur is read as vermilion</dd></div>
-<div><dt>Body</dt><dd>silicon (Si) in quartz and glass, sodium (Na) in saaji, soda bicarbonate</dd></div>
-</dl>
-<ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><rect class="hz-sw" x="1" y="1" width="20" height="10"/></svg>A source names it a hazard</li><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><g class="fired-sw"><rect class="k-co" x="0.5" y="7" width="5" height="4.5"/><rect class="k-cu" x="5.5" y="7" width="4" height="4.5"/><rect class="k-cr" x="9.5" y="7" width="3" height="4.5"/><rect class="k-mn" x="12.5" y="7" width="3" height="4.5"/><rect class="k-fe" x="15.5" y="7" width="3" height="4.5"/><rect class="k-cd" x="18.5" y="7" width="3" height="4.5"/></g></svg>The colour a colouring element fires to, under its symbol</li><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><rect class="dif-sw" x="0.5" y="0.5" width="21" height="11"/></svg>Sources differ</li></ul>
-<p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 13 elements</summary><div class="fig-scroll" role="region" aria-label="The thirteen elements, as a table" tabindex="0"><table><caption>The elements, as the sources name their compounds</caption><thead><tr><th scope="col">Element</th><th scope="col">Named in the sources as</th><th scope="col">Role</th><th scope="col">Named a hazard</th></tr></thead><tbody><tr><th scope="row">Cobalt, Co</th><td>cobalt oxide</td><td>Colour</td><td>Yes</td></tr><tr><th scope="row">Copper, Cu</th><td>copper oxide</td><td>Colour</td><td>Yes</td></tr><tr><th scope="row">Chromium, Cr</th><td>chrome oxide</td><td>Colour</td><td>No</td></tr><tr><th scope="row">Manganese, Mn</th><td>manganese</td><td>Colour</td><td>No</td></tr><tr><th scope="row">Iron, Fe</th><td>iron oxide</td><td>Colour</td><td>No</td></tr><tr><th scope="row">Cadmium, Cd</th><td>cadmium</td><td>Colour</td><td>Yes</td></tr><tr><th scope="row">Lead, Pb</th><td>lead oxide; sindoor, red lead; lead for the old yellow</td><td>Glaze and colour</td><td>Yes</td></tr><tr><th scope="row">Boron, B</th><td>borax, suhaga; boric acid</td><td>Glaze</td><td>No</td></tr><tr><th scope="row">Zinc, Zn</th><td>zinc oxide</td><td>Glaze</td><td>Yes: its oxide breathed in, metal fume fever</td></tr><tr><th scope="row">Potassium, K</th><td>potassium nitrate</td><td>Glaze</td><td>Yes: a fire and explosion risk</td></tr><tr><th scope="row">Mercury, Hg</th><td>vermilion, red mercuric sulfide, where sindhur is read so</td><td>Glaze; sources differ</td><td>Yes</td></tr><tr><th scope="row">Silicon, Si</th><td>quartz; glass</td><td>Body</td><td>No</td></tr><tr><th scope="row">Sodium, Na</th><td>saaji, soda bicarbonate</td><td>Body</td><td>No</td></tr></tbody></table></div></details>
-</div>
-</figure>
-</div>
-
-<div class="spread">
 <div class="main prose">
 <p><span class="s" data-src="42cb4a21">Copper gives a bluish to turquoise shade in a glaze with significant alkali or tin, but turns green in a high-lead glaze.</span> <span class="s" data-src="063d6f7d">Abu’l-Qasim’s treatise records that glaze frit with a little roasted copper comes out of the firing transparent green, like green glass.</span> <span class="s" data-src="e4364efc">For an opaque turquoise, he adds ten dirhams of ground roasted copper to every man of ground tin.</span></p>
 </div>
@@ -515,108 +407,6 @@
 </div>
 
 <div class="spread">
-<div class="wide fig-pair">
-<figure class="kv-fig" id="fig-sindoor" data-facts="ba94899a 8d7e64ce ae139859 4931ed63 a6a3e0ed" aria-labelledby="fig-sindoor-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-sindoor-t">One word for the glaze’s red, read as a lead or a mercury compound</h3>
-<p class="chart-dek"><span class="s" data-src="165ca232 a0c80965">The statement of case glosses <i>sindoor</i> as red lead, while the head potter’s notes and Impart write <i>sindhur</i> or vermilion.</span></p>
-</figcaption>
-<div class="fig-body">
-<svg class="sd-narrow" data-fit viewBox="0 0 328 156" role="img" aria-labelledby="fig-sindoor-st fig-sindoor-sd"><title id="fig-sindoor-st">Red lead and vermilion, facing across the word sindoor</title><desc id="fig-sindoor-sd">On the left a heap of red lead, bright red; on the right a heap of vermilion, scarlet-red. Between them a hatched band marks where the sources differ over which one sindoor means. Each heap carries a hazard mark.</desc>
-<defs><pattern id="fig-sindoor-differ" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect class="d-bg" x="-1" y="-1" width="8" height="8"/><path class="d-x" d="M0 0 V6"/></pattern></defs>
-<path class="heap red-lead" d="M14 116 C34 66 106 66 126 116 Z"/>
-<path class="heap vermilion" d="M202 116 C222 66 294 66 314 116 Z"/>
-<rect class="gap-band" x="142" y="30" width="44" height="86"/>
-<text class="lab strong" x="164" y="20" text-anchor="middle"><tspan font-style="italic">sindoor</tspan></text>
-<path class="hz-tri" d="M70 36 L80 54 H60 Z"/><text class="lab hz-t" x="70" y="52" text-anchor="middle">!</text>
-<path class="hz-tri" d="M258 36 L268 54 H248 Z"/><text class="lab hz-t" x="258" y="52" text-anchor="middle">!</text>
-<text class="lab strong" x="70" y="134" text-anchor="middle">Red lead</text><text class="lab" x="70" y="150" text-anchor="middle">bright red</text>
-<text class="lab strong" x="258" y="134" text-anchor="middle">Vermilion</text><text class="lab" x="258" y="150" text-anchor="middle">scarlet-red</text>
-</svg>
-<svg class="sd-wide" data-fit viewBox="0 0 960 156" role="img" aria-labelledby="fig-sindoor-wt fig-sindoor-wd"><title id="fig-sindoor-wt">Red lead and vermilion, facing across the word sindoor</title><desc id="fig-sindoor-wd">On the left a heap of red lead, bright red, over the card for the statement of case; on the right a heap of vermilion, scarlet-red, over the card for the head potter’s notes. Thin lines join each heap to a hatched band between them, which marks where the sources differ over which one sindoor means. Each heap carries a hazard mark.</desc>
-<defs><pattern id="fig-sindoor-differ-w" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect class="d-bg" x="-1" y="-1" width="8" height="8"/><path class="d-x" d="M0 0 V6"/></pattern></defs>
-<path class="sd-tie" d="M304 92 H458 M502 92 H656"/>
-<path class="heap red-lead" d="M180 116 C200 66 272 66 292 116 Z"/>
-<path class="heap vermilion" d="M668 116 C688 66 760 66 780 116 Z"/>
-<rect class="gap-band" x="458" y="30" width="44" height="86"/>
-<text class="lab strong" x="480" y="20" text-anchor="middle"><tspan font-style="italic">sindoor</tspan></text>
-<path class="hz-tri" d="M236 36 L246 54 H226 Z"/><text class="lab hz-t" x="236" y="52" text-anchor="middle">!</text>
-<path class="hz-tri" d="M724 36 L734 54 H714 Z"/><text class="lab hz-t" x="724" y="52" text-anchor="middle">!</text>
-<text class="lab strong" x="236" y="134" text-anchor="middle">Red lead</text><text class="lab" x="236" y="150" text-anchor="middle">bright red</text>
-<text class="lab strong" x="724" y="134" text-anchor="middle">Vermilion</text><text class="lab" x="724" y="150" text-anchor="middle">scarlet-red</text>
-</svg>
-<div class="cards">
-<div class="sc"><p class="sc-k"><span>Sindoor, as the statement of case reads it</span></p><p class="sc-h"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect class="card-sw red-lead" x="0.5" y="0.5" width="27" height="27"/></svg><span>Red lead, Pb<sub>3</sub>O<sub>4</sub></span></p><p><span class="s" data-src="ba94899a">ATSDR’s profile of lead lists red lead and minium among the names of lead tetroxide, Pb<sub>3</sub>O<sub>4</sub>, a bright red heavy powder.</span> <span class="s" data-src="ae139859">Its International Chemical Safety Card says it may affect the blood, bone marrow, central and peripheral nervous systems and kidneys, and that it causes toxicity to human reproduction or development.</span></p></div>
-<div class="sc"><p class="sc-k"><span>Sindhur, as the head potter’s notes read it</span></p><p class="sc-h"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect class="card-sw vermilion" x="0.5" y="0.5" width="27" height="27"/></svg><span>Vermilion</span></p><p><span class="s" data-src="8d7e64ce">ATSDR’s profile of mercury lists vermillion among the names of mercuric sulfide, and gives the compound as black or greyish-black, or as a bright scarlet-red that blackens on exposure to light.</span> <span class="s" data-src="4931ed63">ATSDR classes mercuric sulfide as an inorganic mercury compound, says mercury can affect the nervous system and kidneys, and reports that animals fed inorganic mercury compounds showed nervous system effects or kidney damage.</span></p></div>
-</div>
-</div>
-<div class="fig-foot">
-<ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><defs><pattern id="fig-sindoor-differ-k" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect class="d-bg" x="-1" y="-1" width="8" height="8"/><path class="d-x" d="M0 0 V6"/></pattern></defs><rect x="0.5" y="0.5" width="21" height="11" fill="url(#fig-sindoor-differ-k)"/></svg>Sources differ over which pigment <i>sindoor</i> means</li><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><path class="hz-tri" d="M11 1 L17 11 H5 Z" fill="none" stroke="currentColor"/></svg>Named a health hazard by its source</li></ul>
-<p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>Both readings</summary><div class="fig-scroll" role="region" aria-label="The two readings of sindoor, as a table" tabindex="0"><table><caption>Sindoor in the glaze recipes</caption><thead><tr><th scope="col">Source</th><th scope="col">Word</th><th scope="col">Read as</th><th scope="col">Colour</th></tr></thead><tbody><tr><th scope="row">Statement of case</th><td>sindoor</td><td>red lead, Pb<sub>3</sub>O<sub>4</sub></td><td>bright red</td></tr><tr><th scope="row">Head potter’s notes; Impart</th><td>sindhur</td><td>vermilion, red mercuric sulfide</td><td>bright scarlet-red</td></tr><tr><th scope="row">One artisan family</th><td>sindoor</td><td>not glossed</td><td>not stated</td></tr></tbody></table></div></details>
-</div>
-</figure>
-<figure class="kv-fig" id="fig-two-yellows" data-facts="a04fc858 ab3382a7 38f34785 8cd61a86 62143026" aria-labelledby="fig-two-yellows-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-two-yellows-t">Two yellows, from lead or from cadmium, each named a health hazard</h3>
-<p class="chart-dek"><span class="s" data-src="a04fc858">Yellow was made from lead melted with pewter and then mixed with sandstone from Karauli.</span></p>
-</figcaption>
-<div class="fig-body">
-<svg class="ty-narrow" data-fit viewBox="0 0 328 236" role="img" aria-labelledby="fig-two-yellows-st fig-two-yellows-sd"><title id="fig-two-yellows-st">Two ways to a yellow</title><desc id="fig-two-yellows-sd">Above: lead and pewter are melted together into one melt, and the melt is then mixed with yellow sandstone from Karauli, giving yellow. Below: cadmium, on firing, gives a bright yellow. Lead and cadmium each carry a hazard mark.</desc>
-<defs><marker id="fig-two-yellows-head" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="flow-h" d="M0 0 L8 4 L0 8 Z"/></marker></defs>
-<text class="lab strong" x="4" y="14">From lead, pewter and sandstone</text>
-<path class="metal" d="M10 38 H44 L50 60 H4 Z"/><text class="lab" x="27" y="78" text-anchor="middle">Lead</text>
-<path class="hz-tri" d="M48 22 L56 36 H40 Z"/><text class="lab hz-t" x="48" y="34.5" text-anchor="middle">!</text>
-<text class="lab" x="61" y="55" text-anchor="middle">+</text>
-<path class="metal" d="M78 38 H112 L118 60 H72 Z"/><text class="lab" x="95" y="78" text-anchor="middle">Pewter</text><text class="lab" x="95" y="92" text-anchor="middle"><tspan font-style="italic">vang</tspan></text>
-<path class="flow" d="M122 49 H146" marker-end="url(#fig-two-yellows-head)"/><text class="lab" x="134" y="32" text-anchor="middle">melted</text>
-<path class="metal" d="M152 38 H200 L194 62 H158 Z"/><path class="melt-s" d="M157 45 C163 42 169 48 176 45 C183 42 189 48 195 45"/><text class="lab strong" x="176" y="78" text-anchor="middle">the melt</text><text class="lab" x="176" y="92" text-anchor="middle">lead and pewter</text>
-<path class="flow" d="M204 49 H236"/><circle class="jn" cx="240" cy="49" r="3.5"/>
-<rect class="sand" x="216" y="106" width="48" height="26"/><text class="lab" x="210" y="117" text-anchor="end">Karauli</text><text class="lab" x="210" y="131" text-anchor="end">sandstone</text>
-<path class="flow" d="M240 104 V58" marker-end="url(#fig-two-yellows-head)"/>
-<path class="flow" d="M244 49 H270" marker-end="url(#fig-two-yellows-head)"/><text class="lab" x="257" y="32" text-anchor="middle">mixed</text>
-<rect class="yel-old" x="276" y="30" width="48" height="38"/><text class="lab strong" x="300" y="84" text-anchor="middle">yellow</text>
-<line class="rule-l" x1="4" y1="146" x2="324" y2="146"/>
-<text class="lab strong" x="4" y="162">From cadmium</text>
-<path class="metal" d="M14 180 H40 V184 C48 188 48 214 40 218 H14 C6 214 6 188 14 184 Z"/><text class="lab" x="27" y="232" text-anchor="middle">Cadmium</text>
-<path class="hz-tri" d="M64 170 L72 184 H56 Z"/><text class="lab hz-t" x="64" y="182.5" text-anchor="middle">!</text>
-<path class="flow" d="M54 199 H270" marker-end="url(#fig-two-yellows-head)"/><text class="lab" x="162" y="192" text-anchor="middle">fired</text>
-<rect class="yel-cd" x="276" y="180" width="48" height="38"/><text class="lab strong" x="324" y="232" text-anchor="end">bright yellow</text>
-</svg>
-<svg class="ty-wide" data-fit viewBox="0 0 960 252" role="img" aria-labelledby="fig-two-yellows-wt fig-two-yellows-wd"><title id="fig-two-yellows-wt">Two ways to a yellow</title><desc id="fig-two-yellows-wd">Above: lead and pewter are melted together into one melt, and the melt is then mixed with yellow sandstone from Karauli, giving yellow. Below: cadmium, on firing, gives a bright yellow. Lead and cadmium each carry a hazard mark.</desc>
-<defs><marker id="fig-two-yellows-head-w" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="flow-h" d="M0 0 L8 4 L0 8 Z"/></marker></defs>
-<text class="lab strong" x="4" y="16">From lead, pewter and sandstone</text>
-<path class="metal" d="M33 79 H67 L73 101 H27 Z"/><text class="lab" x="50" y="119" text-anchor="middle">Lead</text>
-<path class="hz-tri" d="M71 63 L79 77 H63 Z"/><text class="lab hz-t" x="71" y="75.5" text-anchor="middle">!</text>
-<text class="lab" x="96" y="96" text-anchor="middle">+</text>
-<path class="metal" d="M125 79 H159 L165 101 H119 Z"/><text class="lab" x="142" y="119" text-anchor="middle">Pewter</text><text class="lab" x="142" y="133" text-anchor="middle"><tspan font-style="italic">vang</tspan></text>
-<path class="flow" d="M180 90 H292" marker-end="url(#fig-two-yellows-head-w)"/><text class="lab" x="236" y="80" text-anchor="middle">melted</text>
-<path class="metal" d="M306 79 H354 L348 103 H312 Z"/><path class="melt-s" d="M311 86 C317 83 323 89 330 86 C337 83 343 89 349 86"/><text class="lab strong" x="330" y="119" text-anchor="middle">the melt</text><text class="lab" x="330" y="133" text-anchor="middle">lead and pewter</text>
-<path class="flow" d="M364 90 H556"/><circle class="jn" cx="560" cy="90" r="3.5"/>
-<rect class="sand" x="536" y="24" width="48" height="26"/><text class="lab" x="594" y="35">Karauli</text><text class="lab" x="594" y="49">sandstone</text>
-<path class="flow" d="M560 52 V81" marker-end="url(#fig-two-yellows-head-w)"/>
-<path class="flow" d="M564 90 H846" marker-end="url(#fig-two-yellows-head-w)"/><text class="lab" x="705" y="80" text-anchor="middle">mixed</text>
-<rect class="yel-old" x="856" y="71" width="48" height="38"/><text class="lab strong" x="880" y="125" text-anchor="middle">yellow</text>
-<line class="rule-l" x1="4" y1="152" x2="956" y2="152"/>
-<text class="lab strong" x="4" y="174">From cadmium</text>
-<path class="metal" d="M37 192 H63 V196 C71 200 71 226 63 230 H37 C29 226 29 200 37 196 Z"/><text class="lab" x="50" y="246" text-anchor="middle">Cadmium</text>
-<path class="hz-tri" d="M87 182 L95 196 H79 Z"/><text class="lab hz-t" x="87" y="194.5" text-anchor="middle">!</text>
-<path class="flow" d="M78 211 H846" marker-end="url(#fig-two-yellows-head-w)"/><text class="lab" x="462" y="201" text-anchor="middle">fired</text>
-<rect class="yel-cd" x="856" y="192" width="48" height="38"/><text class="lab strong" x="880" y="246" text-anchor="middle">bright yellow</text>
-</svg>
-</div>
-<div class="fig-foot">
-<ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><path class="hz-tri" d="M11 1 L17 11 H5 Z"/></svg>Named a health hazard by its source</li></ul>
-<p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>Both yellows</summary><div class="fig-scroll" role="region" aria-label="The two yellows, as a table" tabindex="0"><table><caption>The two yellows</caption><thead><tr><th scope="col">Yellow</th><th scope="col">Made from</th><th scope="col">Colour, as named</th></tr></thead><tbody><tr><th scope="row">Lead yellow</th><td>lead melted with pewter; the melt then mixed with Karauli sandstone</td><td>yellow</td></tr><tr><th scope="row">Cadmium yellow</th><td>cadmium, fired</td><td>bright yellow</td></tr></tbody></table></div></details>
-</div>
-</figure>
-</div>
-</div>
-
-<div class="spread">
 <div class="wide bp-plates">
 <figure class="plate" id="pic-piece-dipped-in-glaze">
 <div class="ph"><img src="/monographs/blue-pottery-of-jaipur/img/piece-dipped-in-glaze-500.jpg" srcset="/monographs/blue-pottery-of-jaipur/img/piece-dipped-in-glaze-500.jpg 500w, /monographs/blue-pottery-of-jaipur/img/piece-dipped-in-glaze-960.jpg 800w" sizes="(min-width: 1200px) 240px, (min-width: 640px) 320px, 100vw" width="800" height="533" alt="A hand lifting a small white piece out of a basin of white glaze, the glaze running off it; rows of white pieces behind." loading="lazy" decoding="async"></div>
@@ -680,39 +470,6 @@
 <p><span class="s" data-src="51d24ae8">CSIR reports a lead-free body with about 150% higher dry strength and a lead-free engobe and glaze with about 405% higher fired strength.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
-</div>
-
-<div class="spread">
-<figure class="kv-fig wide" id="fig-lead-out" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-lead-out.js" data-facts="2854d270" aria-labelledby="fig-lead-out-t">
-<figcaption>
-<p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-lead-out-t">Lead out and the body five times stronger in 2003, lead still in many units in 2010</h3>
-<p class="chart-dek"><span class="s" data-src="2854d270">A 2003 CGCRI paper reports that its intervention eliminated lead, a toxic material and proven health hazard, and made the body five times stronger.</span></p>
-</figcaption>
-<div class="fig-body">
-<svg data-fit data-load viewBox="0 0 328 200" role="img" aria-labelledby="fig-lead-out-st fig-lead-out-sd"><title id="fig-lead-out-st">Two test tiles under load, strength 1 and 5</title><desc id="fig-lead-out-sd">Two tiles rest on two supports each. The tile of the body with lead carries one weight; the lead-free body carries five, as CGCRI reports it five times stronger.</desc>
-<text class="lab strong" x="82" y="16" text-anchor="middle">Body with lead</text><text class="lab" x="82" y="32" text-anchor="middle">strength 1</text>
-<text class="lab strong" x="246" y="16" text-anchor="middle">Lead-free body</text><text class="lab" x="246" y="32" text-anchor="middle">five times stronger</text>
-<rect class="wt" data-i="0" x="64" y="130" width="36" height="20"/>
-<rect class="wt" data-i="0" x="228" y="130" width="36" height="20"/><rect class="wt" data-i="1" x="228" y="110" width="36" height="20"/><rect class="wt" data-i="2" x="228" y="90" width="36" height="20"/><rect class="wt" data-i="3" x="228" y="70" width="36" height="20"/><rect class="wt" data-i="4" x="228" y="50" width="36" height="20"/>
-<rect class="tile" x="22" y="150" width="120" height="10"/><rect class="tile" x="186" y="150" width="120" height="10"/>
-<path class="sup" d="M34 160 L26 174 H42 Z M130 160 L122 174 H138 Z M198 160 L190 174 H206 Z M294 160 L286 174 H302 Z"/>
-<line class="ground-l" x1="8" y1="174" x2="320" y2="174"/>
-<text class="ax" x="164" y="194" text-anchor="middle">Weights in proportion to the reported strength</text>
-</svg>
-<ol class="records">
-<li><span class="when">2003, CGCRI</span><p><span class="s" data-src="8182bd0b">The lead-free body was also eco-friendly and export-worthy, and free from water leakage and glaze blackening.</span> <span class="s" data-src="5d109368">CSIR reports that CGCRI transferred its high-strength, eco-friendly glaze technology to artisans in several clusters around Jaipur.</span> <span class="s" data-src="fda1ffa2">The lead-free craft found new life and extended markets in countries outside India.</span></p></li>
-<li><span class="when">2010</span><p><span class="s" data-src="c4634f3b">A baseline study found many units still using green glass containing lead oxide, most makers saying it made the ware more durable; only in Kot Jewar had RUDA’s intervention phased it out completely.</span> <span class="s" data-src="c6740cd7">Scrutiny standards and the lead found in most pieces had led to mass cancellations of orders, so export demand had fallen.</span></p></li>
-<li><span class="when">The Federal</span><p><span class="s" data-src="be5ebab9">The Federal reports that lead was traditionally used in the glaze, but that modern techniques have shifted towards lead-free coatings.</span></p></li>
-</ol>
-</div>
-<div class="fig-foot">
-<div class="act"><button class="kv-btn" type="button" data-load-btn>Load the tiles</button></div>
-<p class="fig-status" data-fig-status role="status"></p>
-<p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>Both bodies</summary><div class="fig-scroll" role="region" aria-label="The two bodies’ strength, as a table" tabindex="0"><table><caption>Strength as CGCRI reports it</caption><thead><tr><th scope="col">Body</th><th scope="col">Relative strength</th></tr></thead><tbody><tr><th scope="row">With lead</th><td>1</td></tr><tr><th scope="row">Lead-free, CGCRI</th><td>5</td></tr></tbody></table></div></details>
-</div>
-</figure>
 </div>
 
 <div class="spread" data-made="more-colour">
