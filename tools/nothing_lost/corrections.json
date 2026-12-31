@@ -133,6 +133,11 @@
   },
   {
     "page": "agra-marble-inlay",
+    "redrawn": "fig-mak-pit",
+    "reason": "Fig. 25: the two pits are drawn anew as cut stone with benches, blocks, light and people at scale; every label, both scales, the four depths, the crane, the rope and bucket and the three years stand."
+  },
+  {
+    "page": "agra-marble-inlay",
     "figure": "why-agra",
     "was": "two lanes beside the Taj Mahal",
     "now": "two quarters known for inlay",
