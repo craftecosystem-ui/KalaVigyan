@@ -5,7 +5,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { VoiceItem } from "@/components/craft/ArtisanWords";
 import { FieldTranscriptView } from "@/components/voices/FieldTranscriptView";
 import type { FieldTranscript, PageVoice } from "@/lib/fieldVoicesContract";
-import { holdsWriting, shownWords } from "@/lib/heldWriting";
+import { shownWords } from "@/lib/heldWriting";
 
 import { RECORDING, SOURCE, VOICE } from "./fieldVoicesFixture";
 
@@ -34,17 +34,17 @@ const TRANSCRIPT: FieldTranscript = {
 
 const item = (voice: Partial<PageVoice>) => renderToStaticMarkup(createElement(VoiceItem, { voice: { ...VOICE, ...voice } }));
 
-test("one sign over most of the words, or no letter and no number, is not writing", () => {
-  for (const text of [SIGNS, "… … …", "???", "ºººººººººººº ok", "", "--------"]) expect(holdsWriting(text)).toBe(false);
+test("words are left out only when no letter and no number remains beside long runs of one sign", () => {
+  for (const text of [SIGNS, `${SIGNS} … ${SIGNS}`, "… … …", "???", "", "--------", "\uFFFD".repeat(20)]) expect(shownWords(text)).toBeNull();
 });
 
-test("short answers, numbers and words of any script are writing", () => {
-  for (const text of ["Hmm", "aaa", "1985", "ହଁ", "हाँ हाँ हाँ हाँ", "अ", VOICE.quote, "[unclear] The machinery", "ajrakh", "100000"]) expect(holdsWriting(text)).toBe(true);
+test("short answers, numbers and words of any script are shown as they stand", () => {
+  for (const text of ["Hmm", "aaa", "1985", "ହଁ", "हाँ हाँ हाँ हाँ", "अ", VOICE.quote, "[unclear] The machinery", "ajrakh", "100000", "10000000", "haaaaaaaa"]) expect(shownWords(text)).toBe(text);
 });
 
 test("a long run of one sign inside a person's words is shown as unclear and the words around it stay", () => {
   expect(shownWords(`${SIGNS} Machinery ଜିନିଷ ଗୁଡାକ`)).toBe("[unclear] Machinery ଜିନିଷ ଗୁଡାକ");
-  expect(shownWords(SIGNS)).toBeNull();
+  expect(shownWords(`${SIGNS} ok`)).toBe("[unclear] ok");
   expect(shownWords(null)).toBeNull();
   for (const text of [VOICE.quote, "হ্যাঁ আআআ platform", "1200°C ...................."]) expect(shownWords(text)).toBe(text);
   const html = item({ quote: `${SIGNS} Machinery ଜିନିଷ` });
