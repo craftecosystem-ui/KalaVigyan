@@ -22,7 +22,7 @@ BP.figure('fig-gold-last', function (fig, kit) {
   var art = {}, step = 4, frame = 0, timer = 0;
   function clamp(value) { return Math.max(0, Math.min(1, value)); }
   function sunk(pen, shape) {
-    pen.save(); pen.clip(shape); pen.fillStyle = LEAD; pen.fillRect(0, 0, 64, 64);
+    pen.save(); pen.fillStyle = LEAD; pen.fill(shape); pen.clip(shape);
     pen.shadowColor = DARK; pen.shadowBlur = 16; pen.shadowOffsetX = 5; pen.shadowOffsetY = 8; pen.strokeStyle = DARK; pen.lineWidth = 0.7; pen.stroke(shape); pen.stroke(shape); pen.restore();
   }
   function heart(x, y) { var shape = new Path2D(); shape.arc(x, y, 5.4, 0, 7); return shape; }

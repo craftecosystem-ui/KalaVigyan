@@ -48,13 +48,12 @@ BP.figure('fig-bath', function (fig, kit) {
     clearTimeout(timer);
     current = key;
     set('bare');
-    guess.hidden = false;
     clearGuess('');
-    kit.say('The strip hangs clean above the bath. What will the bath do to it?');
+    kit.say('The strip is out of the bath and clean. What will the bath do to it?');
   });
   var clearGuess = pick(guesses, function (key) {
     clearTimeout(timer);
-    if (!current) { clearGuess(''); kit.say('Lift a strip out first.'); return; }
+    if (!current) { clearGuess(''); kit.say('Press a strip first.'); return; }
     var lead = key === TRUTH[current] ? 'Yes: ' : 'No: ';
     function finish() {
       known[current] = true;
@@ -73,6 +72,5 @@ BP.figure('fig-bath', function (fig, kit) {
   Array.prototype.slice.call(fig.querySelectorAll('.bt-stage svg text.lab:not(.strong)')).forEach(function (one, index) { one.classList.add('wait'); words[['zinc', 'alloy', 'brass', 'silver'][index]] = one; });
   strips().forEach(function (one) { one.setAttribute('data-state', 'bare'); });
   fig.classList.add('live');
-  guess.hidden = true;
   play.hidden = false;
 });

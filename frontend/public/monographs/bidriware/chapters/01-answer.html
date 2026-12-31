@@ -113,6 +113,7 @@
 .kv-mast:has(+ #answer) .ph:has(+ .mast-dip:not([hidden])) .mast-line { opacity: 1; }
 .kv-mast:has(+ #answer) .ph:has(+ .mast-dip:not([hidden])) .mast-hold { pointer-events: auto; }
 .kv-mast:has(+ #answer) .mast-line em { position: absolute; inset: auto 12px 8px auto; padding: 5px 9px; border-radius: 4px; background: var(--dye-bidri-black); color: var(--photo-ink-1); font: 600 var(--text-label)/1.3 var(--font-ui); }
+.kv-mast:has(+ #answer) .mast-line em::before { content: "Lower it into the bath"; }
 .kv-mast:has(+ #answer) .mast-line[data-low] em { inset-block: 8px auto; }
 @media print { .kv-mast:has(+ #answer) .mast-dip:not([hidden]), .kv-mast:has(+ #answer) .mast-line { display: none; } }
 @media screen {
