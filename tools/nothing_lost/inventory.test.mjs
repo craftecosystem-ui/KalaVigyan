@@ -32,6 +32,13 @@ test("a planted loss of each kind is found, and only that one", () => {
   assert.deepEqual(lost((html) => html.replace('id="fig-vat"', 'id="fig-pot"')), ["figure", "doing", "doing"]);
 });
 
+test("a fact is told by a passage, and not by its id in a card, a list or an empty place", () => {
+  assert.deepEqual(lost((html) => html.replace(/<p><span[\s\S]*?<\/p>/, "")), ["fact"]);
+  assert.deepEqual(lost((html) => html.replace("Alum holds the red.</span>", "</span>")), ["fact"]);
+  assert.deepEqual(lost((html) => html.replace(/<p><span[\s\S]*?<\/p>/, "").replace("<main>", `<main><script>const at = '<b data-src="${FACT.slice(0, 8)}">Alum</b>';</script>`)), ["fact"]);
+  assert.deepEqual(lost((html) => html.replace(/<p><span[\s\S]*?<\/p>/, "").replace('id="fig-vat"', `id="fig-vat" data-facts="${FACT.slice(0, 8)}"`)), []);
+});
+
 test("a doing that nobody has put back yet is lost", () => {
   assert.deepEqual(lost((html) => html, [{ kind: "doing", id: "molecule", was: "Alizarin in 3D", last: "generated v1" }]), ["doing"]);
 });

@@ -22,19 +22,24 @@ function valueInTable(one, table) {
   return table.includes(place) && one.word.some((word) => table.toLowerCase().includes(word)) && numbers.every((ways) => ways.some((way) => numberAt(way).test(table)));
 }
 
-const told = (html) => plain(html.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ")).replace(/(?<=\d),(?=\d{2,3}(?:\D|$))/g, "");
+const told = (html) => plain(html.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<\/?[a-z][^<>]*>/gi, " ").replace(/\s+/g, " ")).replace(/(?<=\d),(?=\d{2,3}(?:\D|$))/g, "");
 
 export function readPage(html) {
   const written = /<script[^>]*id="kv-cites"[^>]*>([\s\S]*?)<\/script>/.exec(html);
   const cites = written ? JSON.parse(written[1]) : { s: {}, c: {} };
   const ids = new Set([...html.matchAll(/f:((?:[0-9a-f-]{36}\+?)+)/g)].flatMap((found) => found[1].match(UUID) ?? []));
-  const short = new Set([...html.matchAll(/data-(?:src|facts?)="([0-9a-f -]{8,})"/g)].flatMap((found) => found[1].split(" ")).map((id) => id.slice(0, 8)));
+  const open = html.replace(/<(script|style|template)\b[\s\S]*?<\/\1>/g, "");
+  const listed = (found) => found.split(/[\s,+]+/).map((id) => id.slice(0, 8));
+  const passages = new Set([
+    ...[...open.matchAll(/<(\w+)\b[^>]*\sdata-(?:src|fact)="([0-9a-f -]{8,})"[^>]*>([\s\S]*?)<\/\1>/g)].filter((found) => /[\p{L}\p{N}]/u.test(found[3].replace(/<button\b[\s\S]*?<\/button>|<[^>]+>/g, ""))).flatMap((found) => listed(found[2])),
+    ...[...open.matchAll(/\sdata-facts="([0-9a-f, -]{8,})"/g)].flatMap((found) => listed(found[1])),
+  ]);
   const media = [...html.matchAll(/["'(= ,]([^"'()\s,=]+\.(?:avif|webp|jpe?g|png|svg|gif|mp4|webm|mp3|m4a|ogg|wav))(?=["')\s?#,])/gi)].map((found) => found[1]);
-  const words = said(html.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " "));
+  const words = said(html.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<\/?[a-z][^<>]*>/gi, " "));
   const quotes = new Set(Object.values(cites.c ?? {}).flat().map((one) => said(one[2] ?? "")).filter(Boolean));
   return {
     facts: ids,
-    short,
+    passages,
     quotes: [...quotes],
     sources: Object.values(cites.s ?? {}).map((one) => ({ url: one[6] ?? "", title: flat(one[2] || one[1] || "") })),
     figures: new Map([...html.matchAll(/<figure\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)(?=<figure\b|<\/figure>)/g)].map((found) => [found[1], flat((/<h[2-5][^>]*>([\s\S]*?)<\/h[2-5]>/.exec(found[2]) ?? /<figcaption[^>]*>([\s\S]*?)<\/figcaption>/.exec(found[2]) ?? ["", ""])[1].replace(/<[^>]+>/g, " ")).slice(0, 160)])),
@@ -63,7 +68,7 @@ function valueStands(one, text) {
 }
 
 export const HOLDS = {
-  fact: (one, page) => page.facts.has(one.id) || page.short.has(one.id.slice(0, 8)),
+  fact: (one, page) => page.passages.has(one.id.slice(0, 8)),
   quote: (one, page) => page.quotes.some((quote) => quote.includes(said(one.id))) || page.words.includes(said(one.id)),
   source: (one, page) => page.addresses.has(address(one.id)) || page.sources.some((source) => said(source.title).slice(0, TITLE) === said(one.was).slice(0, TITLE)),
   figure: (one, page) => page.ids.has(one.id),
