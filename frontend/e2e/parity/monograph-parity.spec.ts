@@ -12,7 +12,7 @@ import { driftSteps, heightDifferences, sectionHeights, type DriftReport } from 
 import { listedPages, PARITY_CHECK, PARITY_REPORT_DIR, readListing } from "./parityListing";
 import { chapterIds, lineDiff, pixelDifference, type PixelDifference } from "./parityMeasure";
 import { clearedShot, type ClearedPlace, type ClearedShot } from "./parityOverlays";
-import { alignPhase } from "./parityPhase";
+import { alignElement, alignPhase } from "./parityPhase";
 import { placeBorrows, placeFacts, strayBorrows } from "./parityPlaces";
 import { frameLog, repeatedOnDeadlock, repeatLine, type Repeat } from "./parityRepeat";
 import { restingVat } from "./parityRest";
@@ -22,7 +22,18 @@ import { PageVisit, STEP_MS } from "./parityVisit";
 
 const APPROVED = "/monographs/kutch-ajrakh/index.html";
 const RENDERED = "/crafts/Kutch-Ajrakh/monograph";
-const ADDITIONS = ["cloth", "map", "map", "map", "map", "map", "river", "star", "vat"];
+const ADDED = [
+  { drawing: "cloth", times: 1, reason: "the printed cloth of the new opening, beside the approved drawings" },
+  { drawing: "map", times: 5, reason: "the ground, the marks, the buttons, the spoken line and the credit that let the approved map of Kachchh be seen on the map of India" },
+  { drawing: "river", times: 1, reason: "the washing in the river, beside the approved drawings" },
+  { drawing: "star", times: 1, reason: "the star of the pattern, beside the approved drawings" },
+  { drawing: "vat", times: 1, reason: "the large vat, beside the approved one" }
+];
+const ADDITIONS = ADDED.flatMap(({ drawing, times }) => Array.from({ length: times }, () => drawing));
+const COUNTED_SINCE = [
+  { was: "Rajasthan · 115 sources", now: "Rajasthan · 119 sources", reason: "Bagru Hand Block Print has 119 sources of its own now" },
+  { was: "Rajasthan · 138 sources", now: "Rajasthan · 143 sources", reason: "Sanganeri Hand Block Printing has 143 sources of its own now" }
+];
 const PIXEL_TOLERANCE = 0.02;
 const SHOT_TIMEOUT_MS = 10_000;
 const CHAPTERS_TIMEOUT_MS = 15 * 60_000;
@@ -88,7 +99,8 @@ test("the React page reads exactly as the approved page", async ({ context }) =>
   test.skip(test.info().project.name.endsWith("-dark"), "the page's text is the same in either scheme, so it is read in light");
   const { approved, rendered } = await bothPages(context);
   const lines = { approved: await approved.step("read its text", () => mainText(approved.page)), rendered: await rendered.step("read its text", () => mainText(rendered.page)) };
-  const diff = lineDiff(lines.approved, lines.rendered);
+  const counted = lines.approved.map((line) => COUNTED_SINCE.find(({ was }) => was === line)?.now ?? line);
+  const diff = lineDiff(counted, lines.rendered);
   report("text.json", diff);
   expect(diff.onlyApproved.length + diff.onlyRendered.length, "lines that differ (see text.json)").toBe(0);
 });
@@ -110,6 +122,7 @@ async function compareChapter({ approved, rendered }: { approved: Page; rendered
     return;
   }
   if (!(await approved.locator(selector).first().isVisible())) return;
+  await alignElement(approved, rendered, selector);
   const shotBefore = await chapterShot(approved, selector);
   const before = shotBefore.image;
   if (!before) return;
