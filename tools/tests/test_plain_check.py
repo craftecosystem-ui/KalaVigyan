@@ -7,6 +7,7 @@ import pytest
 from plain_check import check
 from plain_check.page import page_of
 from plain_check.settled import Settled, proved, settled_in
+from plain_check.words import sentences, spoken
 
 OLD = "The vat is fed with dates and lime for nine days."
 SLUG = "a-craft"
@@ -78,3 +79,21 @@ def test_collecting_adds_each_new_sentence_once(monkeypatch, tmp_path):
     assert check.collected(SLUG, page, "version 2") == 2
     assert check.collected(SLUG, page, "version 3") == 2
     assert {row[1] for row in check.old_sentences(SLUG)} == {"version 2"}
+
+
+@pytest.mark.parametrize(
+    ("text", "said"),
+    [
+        ("Held (p < 0.05) in every bath and (r > 0.9) in none.", "held p 0 05 in every bath and r 0 9 in none"),
+        ("Below <5 mg it stays pale. Above >9 mg it darkens.", "below 5 mg it stays pale above 9 mg it darkens"),
+        ("The vat is <b>fed</b> with<br/>dates.<!-- lime -->", "the vat is fed with dates"),
+    ],
+)
+def test_a_smaller_than_sign_is_no_tag_and_takes_no_words_with_it(text, said):
+    assert spoken(text) == said
+
+
+def test_a_drawn_sentence_between_a_smaller_and_a_greater_sign_is_found(monkeypatch, tmp_path):
+    page = f"<p>Nothing here.</p><script>if (a < 3) say('{OLD}'); if (b > 4) stop()</script>"
+    assert left(monkeypatch, tmp_path, page, [[OLD, "version 1"]]) == []
+    assert sentences(f"Dose < 3 g. {OLD} Dose > 9 g.") == [OLD]
