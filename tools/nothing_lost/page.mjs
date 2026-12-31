@@ -203,3 +203,9 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     after: (at) => (controls[at].isConnected ? state(controls[at]) : { words: "", lit: [], marks: [], overlays: 0 })
   };
 }
+
+export function openedByKit() {
+  const pressed = [...document.querySelectorAll("main [data-kv-all], main .kv-fold:not([open]) > summary")].filter((el) => el.checkVisibility() && el.getBoundingClientRect().height > 0);
+  for (const el of pressed) el.click();
+  return pressed.length;
+}
