@@ -2090,6 +2090,11 @@
     "reason": "Each count is tied to its own source line, so that on a wide window it stands at the end of its own leader; every line, number and word is there."
   },
   {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-murti-stages",
+    "reason": "The seven small heads are one large murti in which the seven states meet; the seven tracings stand in the table under it, and every word is kept."
+  },
+  {
     "page": "mahabalipuram-stone-sculpture",
     "figure": "answer",
     "was": "We read him by eye.",

@@ -11,7 +11,7 @@
 #quarry .qy-soil { fill: var(--earth-1); }
 #quarry .qy-pitcut { fill: var(--earth-4); }
 #quarry .qy-pitwall { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2.4; }
-#quarry .qy-deposit { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
+#quarry .qy-deposit { fill: var(--dye-ksc-stone); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #quarry .qy-water { fill: var(--series-rain); }
 #quarry .qy-hatch { stroke: var(--chart-differ); stroke-width: 1.6; }
 #quarry .qy-sw { fill: none; stroke: var(--chart-differ); stroke-width: 1; }
@@ -76,7 +76,7 @@
 #quarry .sr-gate { stroke: var(--ink-1); stroke-width: 2.4; }
 #quarry .sr-gate-d { stroke-dasharray: 3 2; }
 #quarry .sr-km { stroke: var(--ink-3); stroke-width: 1; }
-#quarry .sr-blk, #quarry .sr-blk2 { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
+#quarry .sr-blk, #quarry .sr-blk2 { fill: var(--dye-ksc-stone); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #quarry .sr-blk2 { fill: var(--dye-ksc-sahana); }
 #quarry .sr-ten { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2.4; stroke-dasharray: 4 3; }
 #quarry .sr-differ { stroke: var(--chart-differ); stroke-width: 2; }
@@ -85,7 +85,7 @@
 #fig-moving-block { --fig-drawing-max: 520px; }
 #quarry .mb-panel { fill: var(--raised); stroke: var(--rule-strong); stroke-width: 1; }
 #quarry .mb-ground { stroke: var(--earth-3); stroke-width: 3; }
-#quarry .mb-block { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
+#quarry .mb-block { fill: var(--dye-ksc-stone); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #quarry .mb-pethia { fill: var(--dye-ksc-sahana); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #quarry .mb-lever { stroke: var(--ink-1); stroke-width: 3; stroke-linecap: round; }
 #quarry .mb-fulcrum { fill: var(--dye-ksc-muguni); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
@@ -107,7 +107,7 @@
 #fig-quarry-rules[data-state="auction"] .qr-gate[data-g="auction"], #fig-quarry-rules[data-state="industry"] .qr-gate[data-g="industry"], #fig-quarry-rules[data-state="projects"] .qr-gate[data-g="projects"] { opacity: 1; }
 #fig-carver-stock { --fig-drawing-max: 520px; }
 #quarry .cs-grid { stroke: var(--rule-strong); stroke-width: 1; }
-#quarry .cs-piece { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
+#quarry .cs-piece { fill: var(--dye-ksc-stone); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #quarry .cs-four { fill: var(--dye-ksc-sahana); stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #quarry .cs-try { fill: none; stroke: var(--madder); stroke-width: 2.6; stroke-dasharray: 6 4; }
 #quarry svg .cs-no { fill: var(--madder); }
@@ -116,7 +116,7 @@
 #quarry .mp-india { fill: var(--map-land-foreign); stroke: var(--map-coast); stroke-width: 0.8; stroke-linejoin: round; }
 #quarry .mp-od { fill: var(--map-land); stroke: var(--rule-strong); stroke-width: 0.6; stroke-linejoin: round; }
 #quarry .mp-state { fill: none; stroke: var(--map-border-state); stroke-width: 1.2; stroke-linejoin: round; }
-#quarry .sr-kj { fill: var(--dye-ksc-khadi); fill-opacity: 0.55; stroke: var(--ink-1); stroke-width: 2.4; stroke-linejoin: round; }
+#quarry .sr-kj { fill: var(--dye-ksc-stone); fill-opacity: 0.55; stroke: var(--ink-1); stroke-width: 2.4; stroke-linejoin: round; }
 @media (min-width: 1200px) { #quarry .fig-dn.dn-side { display: block; columns: 2; column-gap: var(--space-6); column-rule: 1px solid var(--rule); } #quarry .fig-dn.dn-side > .fig-drawing { max-width: none; width: 100%; margin: 0 0 var(--space-5); break-inside: avoid; } #quarry .fig-dn.dn-side > .fig-notes { display: contents; } }
 @media (min-width: 1200px) { #fig-stone-road .fig-drawing { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-4); align-items: start; } #fig-stone-road .fig-drawing > * { min-width: 0; margin-top: 0; } #fig-stone-road .fig-drawing > .fig-legend { grid-column: 1 / -1; } }
 #quarry .vb { max-width: 960px; margin: var(--space-6) 0; padding: var(--space-4) 0; border-block: 1px solid var(--ink-1); }
@@ -130,8 +130,8 @@
 #quarry .ob a[aria-current] { border-bottom-color: var(--madder); color: var(--ink-1); font-weight: 600; }
 #quarry .ob svg { display: block; width: auto; height: 64px; opacity: 0.45; }
 #quarry .ob a[aria-current] svg { opacity: 1; }
-#quarry .ob-s { fill: var(--dye-ksc-khadi); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
-#quarry .ob-m { fill: var(--dye-ksc-khadi); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
+#quarry .ob-s { fill: var(--dye-ksc-stone); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
+#quarry .ob-m { fill: var(--dye-ksc-stone); stroke: var(--ink-1); stroke-width: 10; stroke-linejoin: round; }
 #quarry .ob-l { fill: none; stroke: var(--ink-1); stroke-width: 9; stroke-linecap: round; }
 #quarry .ob-d { fill: none; stroke: var(--dye-lamp-black); stroke-width: 8; stroke-dasharray: 22 14; }
 #quarry .ob-w { fill: var(--ground); stroke: var(--ink-1); stroke-width: 14; }
