@@ -15,11 +15,43 @@
     });
   }
 
+  function same(node) { return node.textContent.replace(/\s+/g, ' ').trim(); }
+
+  function seen(node) { return getComputedStyle(node).display !== 'none'; }
+
+  function stepped(node) {
+    return !node.closest('svg, nav, dialog, [role="dialog"], [aria-hidden="true"]') &&
+      !!node.querySelector('h3, h4, h5, .kicker') && same(node).length > 40 &&
+      (!node.lang || node.lang === root.lang);
+  }
+
+  function opened() {
+    var rows = new Set();
+    document.querySelectorAll('main figure *, main .kv-fig *, main [hidden]').forEach(function (node) {
+      if (node.children.length && !node.hasAttribute('data-kv-step') && !seen(node) && node.parentElement.getClientRects().length && stepped(node)) rows.add(node.parentElement);
+    });
+    rows.forEach(function (row) {
+      var steps = Array.from(row.children).filter(stepped);
+      var shown = steps.filter(seen);
+      if (!shown.length) return;
+      var told = shown.map(same);
+      var way = getComputedStyle(shown[0]).display;
+      steps.filter(function (step) { return seen(step) || (step.tagName === shown[0].tagName && told.indexOf(same(step)) < 0); }).forEach(function (step) {
+        if (step.hasAttribute('data-kv-step')) return;
+        before.steps.push([step, step.getAttribute('style')]);
+        step.setAttribute('data-kv-step', '');
+        [['display', way], ['position', 'static'], ['grid-area', 'auto']].forEach(function (rule) { step.style.setProperty(rule[0], rule[1], 'important'); });
+      });
+    });
+  }
+
   function dressed() {
     if (before) return;
-    before = { looks: {}, folded: [] };
+    before = { looks: {}, folded: [], named: [], steps: [] };
     Object.keys(LOOKS).forEach(function (name) { before.looks[name] = root.getAttribute(name); root.setAttribute(name, LOOKS[name]); });
+    document.querySelectorAll('main details[name]').forEach(function (fold) { before.named.push([fold, fold.getAttribute('name')]); fold.removeAttribute('name'); });
     document.querySelectorAll('main details:not([open])').forEach(function (fold) { before.folded.push(fold); fold.open = true; });
+    opened();
     shaped();
     root.setAttribute('data-kv-printing', '');
   }
@@ -28,6 +60,11 @@
     if (!before) return;
     Object.keys(before.looks).forEach(function (name) { if (before.looks[name] == null) root.removeAttribute(name); else root.setAttribute(name, before.looks[name]); });
     before.folded.forEach(function (fold) { fold.open = false; });
+    before.named.forEach(function (pair) { pair[0].setAttribute('name', pair[1]); });
+    before.steps.forEach(function (pair) {
+      if (pair[1] == null) pair[0].removeAttribute('style'); else pair[0].setAttribute('style', pair[1]);
+      pair[0].removeAttribute('data-kv-step');
+    });
     root.removeAttribute('data-kv-printing');
     before = null;
   }
@@ -52,7 +89,7 @@
   function ready() {
     var x = window.scrollX, y = window.scrollY;
     dressed();
-    return drawn().then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
+    return drawn().then(function () { opened(); shaped(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
   }
 
   window.addEventListener('beforeprint', dressed);

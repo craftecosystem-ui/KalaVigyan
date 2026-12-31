@@ -1529,8 +1529,34 @@ main#kv-main:has(.fig-stage.bleed) {
   }
 
   .kv-wide .kv-fig .fig-notes {
-    columns: 2;
-    column-gap: 10mm;
+    display: grid;
+    columns: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4mm 10mm;
+  }
+
+  .kv-wide .kv-fig .fig-notes:not(:has(> :nth-child(2))) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kv-wide .kv-fig .fig-notes:has(> :is(h3, h4, p, ul, ol)) {
+    display: block;
+  }
+
+  .kv-wide .kv-fig .fig-notes > div + div {
+    margin-top: 0;
+  }
+
+  [data-kv-step] {
+    margin-block-start: 3mm;
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-inside: avoid;
   }
 
   .kv-wide .fig-notes > *,
