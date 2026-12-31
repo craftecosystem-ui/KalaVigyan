@@ -16,8 +16,9 @@
 #fig-dough-parts svg[data-grid] { max-width: 680px; background: #a39d8f; margin-inline: auto; display: block; }
 #fig-dough-parts .dp-grid { display: grid; gap: var(--space-5); }
 #fig-dough-parts .dp-grid .parts { margin: 0; padding: 0; list-style: none; }
-@media (min-width: 1024px) { #fig-dough-parts { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); column-gap: var(--space-6); align-items: start; } #fig-dough-parts > figcaption { grid-column: 1 / -1; } #fig-dough-parts > .fig-body, #fig-dough-parts .dp-grid { display: contents; } #fig-dough-parts svg[data-grid] { grid-column: 1; grid-row: 2; max-width: none; margin-top: 18px; padding: 16px; box-sizing: border-box; background: var(--sunk); border-radius: var(--radius-plate); } #fig-dough-parts .dp-grid .parts { margin-top: 18px; } #fig-dough-parts .dp-grid .parts { grid-column: 2; grid-row: 2 / span 2; } #fig-dough-parts > .fig-foot { grid-column: 1; grid-row: 3; margin-top: var(--space-4); } }
+@media (min-width: 1024px) { #fig-dough-parts { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); column-gap: var(--space-6); align-items: start; } #fig-dough-parts > figcaption { grid-column: 1 / -1; } #fig-dough-parts > .fig-body, #fig-dough-parts .dp-grid { display: contents; } #fig-dough-parts svg[data-grid] { grid-column: 1; grid-row: 2; max-width: none; margin-top: 18px; padding: 16px; box-sizing: border-box; background: #a39d8f; border-radius: var(--radius-plate); } #fig-dough-parts .dp-grid .parts { margin-top: 18px; } #fig-dough-parts .dp-grid .parts { grid-column: 2; grid-row: 2 / span 2; } #fig-dough-parts > .fig-foot { grid-column: 1; grid-row: 3; margin-top: var(--space-4); } }
 #fig-dough-parts .parts li:has(.pt-ph) { grid-template-columns: minmax(130px, 200px) minmax(0, 1fr); }
+@media (max-width: 560px) { #fig-dough-parts .parts li:has(.pt-ph) { grid-template-columns: minmax(0, 1fr); } }
 #fig-dough-parts .floor line { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-dough-parts .mo { fill: none; stroke: var(--ink-2); stroke-width: 1; vector-effect: non-scaling-stroke; }
 #fig-dough-parts .pq { fill: var(--dye-quartz-white); }
@@ -31,6 +32,9 @@
 #fig-dough-parts .ring { fill: none; stroke: var(--ink-1); stroke-width: 1.5; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 #fig-dough-parts [data-on] .m { opacity: 0.18; }
 #fig-dough-parts [data-on="quartz"] .m-quartz, #fig-dough-parts [data-on="glass"] .m-glass, #fig-dough-parts [data-on="earth"] .m-earth, #fig-dough-parts [data-on="gum"] .m-gum, #fig-dough-parts [data-on="salt"] .m-salt { opacity: 1; }
+#fig-dough-parts svg[data-grid] text { fill: #17191d; }
+#fig-dough-parts svg[data-grid] .ring { stroke: #17191d; }
+#fig-dough-parts svg[data-grid] .floor line { stroke: #857f72; }
 #fig-dough-parts .seg { margin-bottom: 4px; }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-dough-parts .m { transition: opacity var(--dur-state) var(--ease-out); } }
 #fig-dough-recipes .dr-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
