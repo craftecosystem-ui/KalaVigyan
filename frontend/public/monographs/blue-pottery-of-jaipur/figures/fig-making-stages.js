@@ -3,7 +3,7 @@ BP.figure('fig-making-stages', function (fig, kit) {
   var all = function (query) { return Array.prototype.slice.call(fig.querySelectorAll(query)); };
   var stage = fig.querySelector('.mg-stage');
   var set = fig.querySelector('.mg-set');
-  var pictures = all('.mg-stage picture');
+  var pictures = all('.mg-f');
   var places = pictures.map(function (picture) { return Number(picture.getAttribute('data-at')); });
   var hot = places.indexOf(9.5);
   var buttons = all('.mg-b');
@@ -13,6 +13,18 @@ BP.figure('fig-making-stages', function (fig, kit) {
   var next = fig.querySelector('[data-next]');
   var play = fig.querySelector('[data-play]');
   var names = panels.map(function (panel) { return panel.querySelector('.mg-h').textContent; });
+  var act = fig.querySelector('.mg-act');
+  var doing = fig.querySelector('[data-act]');
+  var early = fig.querySelector('[data-early]');
+  var tale = fig.querySelector('[data-tell]');
+  var now = -1;
+  var MOVES = {
+    2.4: { to: 2.6, does: 'Press in a handful of ash', says: 'The round lies in the mould. The hollow is still empty.' },
+    2.6: { to: 2.8, does: 'Press in a second handful', says: 'One handful is pressed down.' },
+    2.8: { to: 3, does: 'Press in a third handful', says: 'The hollow is nearly full.' },
+    3: { to: 3.5, does: 'After 1 to 2 days, turn it over', says: 'The ash stands above the rim. The dough now has the shape of the mould.' },
+    3.5: { to: 4, does: 'Lift the mould and brush the ash out', says: 'The mould stands on its face.' }
+  };
   var at = 1;
   var shown = 0;
   var frame = 0;
@@ -29,6 +41,17 @@ BP.figure('fig-making-stages', function (fig, kit) {
     pictures.forEach(function (picture, index) {
       picture.style.opacity = index === low ? 1 : index === low + 1 ? share : 0;
     });
+    var nearest = share > 0.5 ? low + 1 : low;
+    if (nearest !== now) {
+      now = nearest;
+      pictures.forEach(function (picture, index) { picture.classList.toggle('is-now', index === now); });
+      var move = MOVES[places[now]];
+      act.hidden = !(places[now] >= 2.4 && places[now] <= 4);
+      doing.hidden = !move;
+      early.hidden = !(places[now] < 3);
+      tale.textContent = move ? move.says : 'What is left of the ash is brushed off with the koochi.';
+      if (move) doing.textContent = move.does;
+    }
     set.classList.toggle('is-hot', (low === hot && share < 0.55) || (low === hot - 1 && share > 0.55));
     slider.value = String(at);
     var step = Math.max(1, Math.min(10, Math.ceil(at - 0.25)));
@@ -77,11 +100,24 @@ BP.figure('fig-making-stages', function (fig, kit) {
     travel(Math.floor(at + 0.001) + 1, function () { rest = setTimeout(onward, 1700); });
   }
 
+  function reach(step) {
+    if (step === 3) { stop(); travel(2.4); tell(3); } else go(step);
+  }
   buttons.forEach(function (button, index) {
-    button.addEventListener('click', function () { go(index + 1); });
+    button.addEventListener('click', function () { reach(index + 1); });
   });
-  back.addEventListener('click', function () { go(Math.max(1, Math.ceil(at - 0.001) - 1)); });
-  next.addEventListener('click', function () { go(at >= 9.999 ? 1 : Math.floor(at + 0.001) + 1); });
+  doing.addEventListener('click', function () {
+    var move = MOVES[places[now]];
+    if (!move) return;
+    stop();
+    travel(move.to, function () { kit.say(tale.textContent); });
+  });
+  early.addEventListener('click', function () {
+    tale.textContent = 'Not yet. The dry ash gives the dough the exact shape of the mould: fill the hollow first.';
+    kit.say(tale.textContent);
+  });
+  back.addEventListener('click', function () { reach(Math.max(1, Math.ceil(at - 0.001) - 1)); });
+  next.addEventListener('click', function () { reach(at >= 9.999 ? 1 : at > 2.3 && at < 2.95 ? 4 : Math.floor(at + 0.001) + 1); });
   play.addEventListener('click', function () {
     if (playing) { stop(); return; }
     if (at >= 10) draw(1);
