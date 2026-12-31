@@ -51,6 +51,7 @@ jobs:
           changed=$(git diff --name-only "$joined...HEAD")
           own=$(for page in $all; do if grep -qE "^($folder/$page/|frontend/app/monographs/wide/$page\.css)" <<< "$changed"; then echo "$page"; fi; done)
           case "$GITHUB_REF_NAME" in pass2/*) pages=$own ;; *) pages=$all ;; esac
+          if [ -z "$pages" ]; then echo "::error::Nothing was compared: every page of this branch is already in $joined, and the verdict is that of its own run."; exit 1; fi
           echo "pages=$(jq -cRn '[inputs | select(length > 0)]' <<< "$pages")" | tee -a "$GITHUB_OUTPUT"
 
   unit:
