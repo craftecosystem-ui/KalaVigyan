@@ -84,8 +84,8 @@ def test_collecting_adds_each_new_sentence_once(monkeypatch, tmp_path):
 @pytest.mark.parametrize(
     ("text", "said"),
     [
-        ("Held (p < 0.05) in every bath and (r > 0.9) in none.", "held p 0 05 in every bath and r 0 9 in none"),
-        ("Below <5 mg it stays pale. Above >9 mg it darkens.", "below 5 mg it stays pale above 9 mg it darkens"),
+        ("Held (p < 0.05) in every bath, (r > 0.9) in none.", "held p 0 05 in every bath r 0 9 in none"),
+        ("Below <5 mg it is pale, above >9 mg dark.", "below 5 mg it is pale above 9 mg dark"),
         ("The vat is <b>fed</b> with<br/>dates.<!-- lime -->", "the vat is fed with dates"),
     ],
 )
