@@ -6397,7 +6397,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <div class="du-open">
 <p>The chapter follows the stone a carver cuts away: where it is thrown, how fine it gets, what it does to the lungs, and what the carvers and the studies say a mask and water can stop. Then the body: where the work hurts, in the carvers’ own words.</p>
 <figure class="plate" id="pic-dust-chisel">
-<div class="ph"><img src="/monographs/konark-stone-carving/img/workshop-film-chisel-in-pink-dust-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-film-chisel-in-pink-dust-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-film-chisel-in-pink-dust-960.jpg 960w" sizes="100vw" width="960" height="740" alt="A chisel stands at the corner of a pink stone block, in a heap of pink chips and fine dust." loading="lazy" fetchpriority="high" decoding="async"></div>
+<div class="ph"><img src="/monographs/konark-stone-carving/img/workshop-film-chisel-in-pink-dust-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-film-chisel-in-pink-dust-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-film-chisel-in-pink-dust-960.jpg 960w" sizes="100vw" width="960" height="740" alt="A chisel stands at the corner of a pink stone block, in a heap of pink chips and fine dust." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">A chisel at the corner of the pink block at the Centre’s 2026 workshop, in a heap of its own chips and dust. No frame of the film shows dust in the air.</p><p class="credit" data-credit="workshop-film-chisel-in-pink-dust">Photo: <a href="https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view" rel="noopener" target="_blank">a still from the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography</a>, IIT Kharagpur project documentation, via the Centre's project Drive, frame at 1:28.875; cropped to remove the burned-in logos; resized</p></figcaption>
 </figure>
 </div>
@@ -8175,6 +8175,24 @@ body.kv-has-player #toasts { bottom: 112px; }
       function refused() { toast('The citation was not copied', 'Select the text above and copy it.', 'error'); }
       try { navigator.clipboard.writeText(text.textContent).then(copied, refused); } catch (error) { refused(); }
     });
+  }
+  if ('IntersectionObserver' in window) {
+    var asked = new WeakSet();
+    var line = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var img = entry.target, src = img.getAttribute('src'), srcset = img.getAttribute('srcset');
+        if (entry.isIntersecting) { asked.add(img); return; }
+        if (!asked.has(img) || !src || img.loading !== 'lazy' || (img.complete && img.naturalWidth)) return;
+        asked.delete(img);
+        img.removeAttribute('srcset');
+        img.removeAttribute('src');
+        setTimeout(function () {
+          if (srcset) img.setAttribute('srcset', srcset);
+          img.setAttribute('src', src);
+        }, 0);
+      });
+    }, { rootMargin: '3000px 0px' });
+    all('main img[loading="lazy"]').forEach(function (img) { line.observe(img); });
   }
 })();
 </script>
