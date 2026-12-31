@@ -74,6 +74,17 @@
 #fig-documents .dc-span { grid-column: 1 / -1; padding-inline-start: var(--space-4); border-top: 1px solid var(--rule-strong); }
 #fig-documents .dc-n, #fig-documents .dc-cr { grid-column: 1 / -1; padding: 0 var(--space-4) var(--space-3); font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
 #fig-documents .dc-cr .credit { display: inline; font: 400 var(--text-caption)/1.5 var(--font-ui); color: var(--ink-3); }
+@media (max-width: 699px) {
+#fig-documents .dc { padding: var(--space-3) var(--space-3) var(--space-3) 40px; display: flow-root; }
+#fig-documents .dc + .dc { border-top: 1px solid rgb(28 23 22 / 0.16); }
+#fig-documents .dp-s { float: left; width: 92px; margin: 4px 12px 4px 0; flex-direction: column; align-items: center; gap: 6px; }
+#fig-documents .dp-p { width: 92px; height: auto; }
+#fig-documents .dp-s .dp-o { width: auto !important; max-width: 92px; max-height: 112px; }
+#fig-documents .dp-p + .dp-o { max-height: 64px; }
+#fig-documents .dc .dp-w { font-size: var(--text-ui); line-height: 1.45; }
+#fig-documents .dp-l { width: 24px; }
+#fig-documents .dp-l::before { top: 24px; }
+}
 @media (min-width: 700px) {
 #fig-documents .dc-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #fig-documents .dc { padding: var(--space-5) 0 var(--space-5); }
