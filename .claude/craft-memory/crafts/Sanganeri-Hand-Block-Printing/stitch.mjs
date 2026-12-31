@@ -613,7 +613,7 @@ function sourceList(held, numbers, counts, drawnCounts) {
     if (source.apart) return "From the kin monographs, counted apart";
     return kindGroup(source);
   };
-  const kinPlace = (title) => KIN_ORDER.findIndex((name) => title.includes(` ${name} monograph`)) + 1 || KIN_ORDER.length + 1;
+  const kinPlace = (title) => title === "From the kin monographs, counted apart" ? 0 : KIN_ORDER.findIndex((name) => title.includes(` ${name} monograph`)) + 1 || KIN_ORDER.length + 1;
   const kinTitles = [...new Set(ordered.map(([id]) => groupOf(id)))].filter((title) => !GROUPS.includes(title)).sort((a, b) => kinPlace(a) - kinPlace(b));
   const titles = [...GROUPS, ...kinTitles];
   return titles.map((title) => {
