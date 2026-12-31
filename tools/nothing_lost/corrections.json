@@ -1752,5 +1752,54 @@
     "covered": "fig-what-if",
     "by": "Show all the answers",
     "reason": "the figure begins as a guess, as the outside reader asked and main ordered; the button opens every answer"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-hollow",
+    "was": "How to cast a hollow",
+    "now": "A long-necked vessel is cast in parts, then soldered",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-bench",
+    "was": "What is on the bench",
+    "now": "Chisel in the left hand, hammer in the right",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-cost",
+    "was": "Where the rupees went, 1966",
+    "now": "In 1966 the cutting was the dearest step",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-rust",
+    "was": "Under one drop of water",
+    "now": "In water, two pieces did not agree",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-schools",
+    "was": "Learning after the courts",
+    "now": "Three times, teaching left the family workshop",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-soil-lives",
+    "was": "Three or four lives",
+    "now": "The earth blackens three or four times, then no more",
+    "reason": "the heading says the finding that the figure's own cited line gives"
+  },
+  {
+    "page": "bidriware",
+    "figure": "fig-gi",
+    "was": "A name with a date on it",
+    "now": "The name is registered until January 2035",
+    "reason": "the heading says the finding that the figure's own cited line gives"
   }
 ]
