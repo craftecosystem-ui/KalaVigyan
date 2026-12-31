@@ -65,6 +65,15 @@
 #fig-kin-table .ks-who { display: block; font: 600 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-2); }
 @media (max-width: 1023px) { #fig-kin-table .ks-tb thead tr { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-bottom: 12px; } #fig-kin-table .ks-tb tbody, #fig-kin-table .ks-tb tr, #fig-kin-table .ks-tb td, #fig-kin-table .ks-tb tbody th { display: block; } #fig-kin-table .ks-tb thead a { display: inline-block; min-height: 44px; line-height: 44px; } #fig-kin-table .ks-tb tbody tr { padding: 14px 0; border-top: 1px solid var(--ink-1); } #fig-kin-table .ks-tb tbody th { font-size: var(--text-body); } #fig-kin-table .ks-tb td { padding-top: 10px; } }
 @media (min-width: 1024px) { #fig-kin-table .ks-top { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } #fig-kin-table .ks-tb { table-layout: fixed; } #fig-kin-table .ks-tb thead th:first-child { width: 9%; } #fig-kin-table .ks-tb thead th:last-child { width: 15%; } #fig-kin-table .ks-tb thead th:nth-child(2) { width: 17%; } #fig-kin-table .ks-who { display: none; } #fig-kin-table .ks-tb th, #fig-kin-table .ks-tb td { padding: 12px 20px 12px 0; border-top: 1px solid var(--rule); } }
+#kin .lp { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--space-8, 64px); align-items: center; margin: var(--space-8, 64px) 0 0; }
+#kin .lp .plate { margin: 0; }
+#kin .lp .plate .ph { aspect-ratio: 4 / 5; }
+#kin .lp .plate img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+#kin .lp blockquote { margin: 0; }
+#kin .lp-q { margin: 0; font: 400 clamp(1.625rem, 1.1rem + 2vw, 2.75rem)/1.24 var(--font-reading); text-wrap: balance; color: var(--ink-1); }
+#kin .lp-o { margin: var(--space-4) 0 0; font-family: var(--font-orya-reading); font-size: var(--text-body); line-height: 1.7; color: var(--ink-2); }
+#kin .lp-by { margin: var(--space-3) 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 900px) { #kin .lp { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -176,7 +185,10 @@
 </div>
 </figure>
 </div>
-
-
+<div class="lp"><figure class="plate" id="pic-last-murti">
+<div class="ph"><img src="/monographs/konark-stone-carving/img/workshop-buddha-head-front-hands-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-buddha-head-front-hands-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-buddha-head-front-hands-960.jpg 960w" sizes="(min-width: 900px) 42vw, 100vw" width="960" height="1706" alt="Two dusty hands close round a finished stone head of the Buddha on its stepped base, standing on a rough block." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The end of the block: a carved head on its stepped base, between two hands at the Centre’s workshop, November 2026.</p><p class="credit" data-credit="workshop-buddha-head-front-hands"></p></figcaption>
+</figure>
+<blockquote><p class="lp-q"><span class="s" data-src="29b719d3">Whatever anyone says, if the murti has come out in its right proportions and form, and pleases our own minds as the karigars who made it more than the public’s, that is the greatest joy of our lives.</span></p><p class="lp-o" lang="or"><span class="s" data-src="29b719d3">କେହି ମପଚରି ଦଉ ଯଦି ମୂର୍ତ୍ତିଟି ଠିକ୍ ତାର ଭାଗ ବାପ ତାର ଇଏରେ ଗଠନରେ ଠିକ୍ ଆସିଯାଇଛି ଏବଂ ସର୍ବଶେଷରେ ଲୋକଙ୍କ ମନକୁ ନ ପାଇବା ଅପେକ୍ଷା କାରିଗର ଯେତେବେଳେ ଆମେ ନିଜେ ତିଆରି କରିଥିଲୁ ଆମ ମନକୁ ଯଦି ଏଇଟା ଭଲ ପାଇଯିବ ସେଇ ହଉଛି ଆମ ଜୀବନର ସବୁଠୁ ବଡ଼ ଖୁସି।</span></p><p class="lp-by">An Odisha stone carver, in Odia, in an interview, 0:47–1:07. The words and the hands were recorded apart.</p></blockquote></div>
 </div>
 </section>
