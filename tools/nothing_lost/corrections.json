@@ -1,64 +1,5 @@
 [
   {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 12 sources",
-    "now": "Rajasthan · 119 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "kin",
-    "was": "Rajasthan · 18 sources",
-    "now": "Rajasthan · 143 sources",
-    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "combining hand block printing with resist",
-    "now": "a unique combination of hand block printing and resist",
-    "reason": "The source’s own word, unique, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "rp-blue",
-    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
-    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
-    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "blue",
-    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
-    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
-    "reason": "The count of source [8], only three, is told again."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "redrawn": "c-tl",
-    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "answer",
-    "was": "A 28",
-    "now": "A 30",
-    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "figure": "sources",
-    "was": "They are counted apart from the 44 sources of this answer.",
-    "now": "They are counted apart from the 46 sources of this answer.",
-    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
-  },
-  {
-    "page": "/crafts/Kutch-Ajrakh/monograph",
-    "moved": "69The development of Terminalia chebula Retz.",
-    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
-  },
-  {
     "page": "agates-of-cambay",
     "moved": "#fig-lit-stone",
     "reason": "The page's best picture comes up into the opening, to the lower edge of the first screen."
@@ -11959,5 +11900,64 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-mk-boards",
     "reason": "The seven boards stand in one line, and the one spoon grows large under them, with a handle to drill and file; the boards, words and links are all kept"
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 12 sources",
+    "now": "Rajasthan · 119 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 18 sources",
+    "now": "Rajasthan · 143 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "combining hand block printing with resist",
+    "now": "a unique combination of hand block printing and resist",
+    "reason": "The source’s own word, unique, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "rp-blue",
+    "was": "Reduced, the dye is pale yellow and soluble, with an affinity for the",
+    "now": "The reduced form is soluble and colourless, says a review of natural colorants, with an affinity for the",
+    "reason": "Source [8] says colourless; the pale yellow of the alkaline vat stands in the next sentence with source [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "blue",
+    "was": "With Tyrian purple it is one of the natural vat dyes; woad, named beside them, is another plant that gives the same",
+    "now": "By one count it is one of only three natural vat dyes, with woad and Tyrian purple; woad is another plant that gives the same",
+    "reason": "The count of source [8], only three, is told again."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "redrawn": "c-tl",
+    "reason": "The letters and lines of the map are set to the size of the print; the drawing, its places and words are the same."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "answer",
+    "was": "A 28",
+    "now": "A 30",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "sources",
+    "was": "They are counted apart from the 44 sources of this answer.",
+    "now": "They are counted apart from the 46 sources of this answer.",
+    "reason": "Two sources more in this list: [69], which stood among the kin crafts’ by mistake, and the new [70]."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "moved": "69The development of Terminalia chebula Retz.",
+    "reason": "Source [69] supports this page’s own sentence on harde; it stood in the kin crafts’ list by mistake and stands now in Ajrakh’s own list."
   }
 ]
