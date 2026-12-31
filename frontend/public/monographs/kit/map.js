@@ -65,7 +65,7 @@
     + '.kvm-key.is-main{margin:0;border-color:var(--indigo);background:var(--indigo);color:var(--ground)}.kvm-key.is-main[aria-pressed="true"]{background:var(--indigo-wash);color:var(--ink-1)}.kvm-key[disabled]{opacity:.45;cursor:default}'
     + '.kvm-said{margin:6px 0 0!important;max-width:none!important;font:400 var(--text-label)/1.45 var(--font-ui)!important;color:var(--ink-2)!important}.kvm-more{display:inline}.kvm-more summary{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;margin:-14px 0;list-style:none;cursor:pointer;font:italic 600 var(--text-body-sm)/1 var(--font-reading);color:var(--indigo)}.kvm-more summary::before{content:"";position:absolute;width:20px;height:20px;border:1.5px solid var(--indigo);border-radius:50%}.kvm-more summary::-webkit-details-marker{display:none}.kvm-more summary:focus-visible{outline:3px solid var(--indigo);outline-offset:-6px}.kvm-more p{margin:4px 0 0!important;max-width:60ch!important;font:inherit!important;color:inherit!important}.kvm-hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}'
     + '@media (max-width:639px){.kvm-bar{gap:8px}.kvm-set.is-steps{flex-wrap:nowrap;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:3px}.kvm-set.is-steps .kvm-key{flex:none}}'
-    + '@media print{.kvm-bar,.kvm-said{display:none}}';
+    + '.kvm-credit{display:none}@media print{.kvm-bar,.kvm-said{display:none}.kvm-credit{display:block;margin:6px 0 0!important;max-width:none!important;font:400 var(--text-label)/1.45 var(--font-ui)!important;color:var(--ink-2)!important}}';
   function dressed() {
     if (document.getElementById('kvm-style')) return;
     var style = document.createElement('style');
@@ -244,8 +244,9 @@
       var gap = 14 * k, half = home[2] / 2 + 6 * k;
       places.forEach(function (one, index) {
         var spot = spots[index], mid = home[0] + home[2] / 2, near = [[spot[0] + gap, spot[1], 1], [spot[0] - gap, spot[1], -1], [spot[0], spot[1] + 20 * k], [spot[0], spot[1] - 20 * k]];
-        if (places.length > 1) { put(one.name, 'is-place', near, 0, index === 0); return; }
-        put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', (framed ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]] : []).concat(near), 0, true);
+        var beside = framed ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]] : [];
+        if (places.length > 1) { put(one.name, 'is-place', near.concat(beside), 0, index === 0); return; }
+        put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', beside.concat(near), 0, true);
       });
       function rank(state) { return within.indexOf(state.name) > -1 ? 3 : /^(Jammu and Kashmir|Ladakh)$/.test(state.name) ? 2 : 0; }
       doc.states.slice().sort(function (a, b) { return rank(b) - rank(a) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
@@ -302,9 +303,9 @@
     }
 
     var starts = steps.reduce(function (found, step, index) { return step.start ? index : found; }, -1);
-    var bar = document.createElement('div'), set = document.createElement('div'), sizes = document.createElement('div'), hear = document.createElement('p'), said = document.createElement('div');
-    [bar, hear, said].forEach(function (el) { el.setAttribute('data-drawing', 'map'); });
-    bar.className = 'kvm-bar'; set.className = sizes.className = 'kvm-set'; hear.className = 'kvm-hear'; said.className = 'kvm-said';
+    var bar = document.createElement('div'), set = document.createElement('div'), sizes = document.createElement('div'), hear = document.createElement('p'), said = document.createElement('div'), paper = document.createElement('p');
+    [bar, hear, said, paper].forEach(function (el) { el.setAttribute('data-drawing', 'map'); });
+    bar.className = 'kvm-bar'; set.className = sizes.className = 'kvm-set'; hear.className = 'kvm-hear'; said.className = 'kvm-said'; paper.className = 'kvm-credit'; paper.textContent = doc.credit;
     set.classList.add('is-steps');
     set.setAttribute('role', 'group'); set.setAttribute('aria-label', 'From India to the place');
     sizes.setAttribute('role', 'group'); sizes.setAttribute('aria-label', 'Nearer or farther');
@@ -337,6 +338,7 @@
     after.parentNode.insertBefore(bar, after.nextSibling);
     bar.parentNode.insertBefore(hear, bar.nextSibling);
     bar.parentNode.insertBefore(said, hear.nextSibling);
+    bar.parentNode.insertBefore(paper, said.nextSibling);
 
     stage.classList.add('kvm-stage');
     if (!stage.hasAttribute('tabindex')) stage.tabIndex = 0;

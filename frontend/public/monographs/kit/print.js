@@ -4,6 +4,10 @@
   var PICTURES_MS = 20000;
   var STEP_MS = 60;
   var STEPS_DEEP = 3;
+  var LOOK_MS = 100;
+  var LOOKS_CALM = 5;
+  var LOOKS_MOST = 40;
+  var HANDS = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
   var WHOLE_PX = 560;
   var LOOKS = { 'data-theme': 'light', 'data-reduced-motion': 'true' };
   var before = null;
@@ -72,12 +76,16 @@
     if (before.steps.length > found && depth < STEPS_DEEP) opened(depth + 1);
   }
 
+  function unfolded() {
+    document.querySelectorAll('main details[name]').forEach(function (fold) { before.named.push([fold, fold.getAttribute('name')]); fold.removeAttribute('name'); });
+    document.querySelectorAll('main details:not([open])').forEach(function (fold) { before.folded.push(fold); fold.open = true; });
+  }
+
   function dressed() {
     if (before) return;
     before = { looks: {}, folded: [], named: [], steps: [], styles: new Map() };
     Object.keys(LOOKS).forEach(function (name) { before.looks[name] = root.getAttribute(name); root.setAttribute(name, LOOKS[name]); });
-    document.querySelectorAll('main details[name]').forEach(function (fold) { before.named.push([fold, fold.getAttribute('name')]); fold.removeAttribute('name'); });
-    document.querySelectorAll('main details:not([open])').forEach(function (fold) { before.folded.push(fold); fold.open = true; });
+    unfolded();
     opened(0);
     shaped();
     grounded();
@@ -114,10 +122,42 @@
     return Promise.race([Promise.all(all.map(function (img) { return img.decode().catch(function () {}); })), wait(PICTURES_MS)]);
   }
 
+  function calm(same) {
+    var still = 0, left = LOOKS_MOST;
+    var look = function () {
+      still = same() ? still + 1 : 0;
+      left -= 1;
+      return still < LOOKS_CALM && left > 0 ? wait(LOOK_MS).then(look) : Promise.resolve();
+    };
+    return look();
+  }
+
+  function built() {
+    var folds = -1;
+    return calm(function () {
+      var now = document.querySelectorAll('main details').length;
+      var same = now === folds;
+      folds = now;
+      return same;
+    });
+  }
+
+  function kept(node, top) {
+    var free = false;
+    var letGo = function () { free = true; };
+    HANDS.forEach(function (hand) { window.addEventListener(hand, letGo, { passive: true, once: true }); });
+    return calm(function () {
+      var off = node.getBoundingClientRect().top - top;
+      if (free || Math.abs(off) < 1) return true;
+      window.scrollBy({ top: off, behavior: 'instant' });
+      return false;
+    }).then(function () { HANDS.forEach(function (hand) { window.removeEventListener(hand, letGo); }); });
+  }
+
   function ready() {
     var x = window.scrollX, y = window.scrollY;
     dressed();
-    return drawn().then(function () { opened(0); shaped(); grounded(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
+    return drawn().then(built).then(function () { unfolded(); opened(0); shaped(); grounded(); }).then(pictures).then(function () { return document.fonts.ready; }).then(function () { window.scrollTo({ left: x, top: y, behavior: 'instant' }); });
   }
 
   window.addEventListener('beforeprint', dressed);
@@ -134,7 +174,7 @@
       undressed();
       words.textContent = label;
       button.removeAttribute('aria-disabled');
-      window.scrollBy({ top: button.getBoundingClientRect().top - top, behavior: 'instant' });
+      return kept(button, top);
     });
   });
 })();

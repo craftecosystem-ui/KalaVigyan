@@ -69,7 +69,7 @@ for (const viewport of SIZES) {
       await page.screenshot({ path: test.info().outputPath("india.png") });
       expect(drawn.states).toBeGreaterThanOrEqual(STATES_DRAWN);
       expect(drawn).toMatchObject({ own: 2, dots: 2 });
-      expect(drawn.names).toContain("Kachchh district");
+      expect([...drawn.names].sort()).toEqual(["Barmer district", "Kachchh district"]);
       await bar.getByRole("button", { name: /^Nearer/ }).click();
       const near = await widthShown(page);
       expect(near).toBeLessThan(out);
