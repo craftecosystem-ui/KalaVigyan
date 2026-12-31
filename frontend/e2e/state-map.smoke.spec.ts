@@ -88,7 +88,7 @@ for (const viewport of SIZES) {
         expect(near).toBeLessThan(out);
         await expect(page.locator(".kv-state-map .kvm-hear")).toHaveText(`The map shows ${last}.`);
         await expect(page.locator(".kvm-land path.is-shown")).toHaveCount(single ? 0 : 1);
-        expect((await drawn(page)).names).toContain(last);
+        await expect.poll(async () => (await drawn(page)).names).toContain(last);
         await page.locator(".kv-state-map").screenshot({ path: test.info().outputPath(`${slug}-state.png`) });
         await bar.getByRole("button", { name: /^Farther/ }).click();
         const farther = await widthShown(page);

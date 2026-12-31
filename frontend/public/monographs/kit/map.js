@@ -244,7 +244,7 @@
       var gap = 14 * k, half = home[2] / 2 + 6 * k;
       places.forEach(function (one, index) {
         var spot = spots[index], mid = home[0] + home[2] / 2, near = [[spot[0] + gap, spot[1], 1], [spot[0] - gap, spot[1], -1], [spot[0], spot[1] + 20 * k], [spot[0], spot[1] - 20 * k]];
-        var beside = framed && home[2] / k < 120 ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]] : [];
+        var beside = framed ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]].filter(function (to) { return Math.hypot(to[0] - spot[0], to[1] - spot[1]) < 60 * k; }) : [];
         if (places.length > 1) { put(one.name, 'is-place', near.concat(beside), 0, index === 0); return; }
         put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', beside.concat(near), 0, true);
       });
