@@ -9,13 +9,13 @@ BP.figure('fig-one-figure', function (fig, kit) {
     narrow: { wide: 0.15, x: 312 / 331, y: 537 / 541 }
   };
   var ACTS = [
-    { tool: 'pencil', size: 0.075, rest: [0.52, 0.29], hint: 'The hand is yours: take it across the block, and the red line appears.' },
-    { tool: 'point', size: 0.095, rest: [0.24, 0.2], hint: 'Strike off the corners: take the chisel across the stone.' },
-    { tool: 'tool', size: 0.08, rest: [0.52, 0.5], hint: 'Bring out head, arms and knees: take the tool across the stone.' },
-    { turn: true, hint: 'Pull him round, sideways, to work on his back.' },
-    { turn: true, hint: 'Pull him round again, and the front is smooth.' },
-    { tool: 'ring', size: 0.12, rest: [0.52, 0.5], hint: 'Rub: go over the grey stone until it is dark.' },
-    { tool: 'narrow', size: 0.06, rest: [0.57, 0.33], hint: 'Now the beard, the robe and the eyes: cut them into the dark.' },
+    { tool: 'pencil', size: 0.075, rest: [0.52, 0.29], hint: 'Next, the drawing. The hand is yours: take it across the block, and the red line appears.' },
+    { tool: 'point', size: 0.095, rest: [0.24, 0.2], hint: 'Next, the crude shape. Strike off the corners: take the chisel across the stone.' },
+    { tool: 'tool', size: 0.08, rest: [0.52, 0.5], hint: 'Next, limbs and holes. Bring out head, arms and knees: take the tool across the stone.' },
+    { turn: true, hint: 'Next, his back. Pull him round, sideways.' },
+    { turn: true, hint: 'Next, smooth. Pull him round again to his front.' },
+    { tool: 'ring', size: 0.12, rest: [0.52, 0.5], hint: 'Next, the polish. Rub: go over the grey stone until it is dark.' },
+    { tool: 'narrow', size: 0.06, rest: [0.57, 0.33], hint: 'Last, the ornament. The beard, the robe and the eyes: cut them into the dark.' },
     { hint: 'He looks back. Go one stage back, or begin again from the block.' }
   ];
   var box = fig.querySelector('.of');
@@ -129,7 +129,7 @@ BP.figure('fig-one-figure', function (fig, kit) {
     });
     says.forEach(function (one, index) { one.classList.toggle('on', index === at); });
     hint.textContent = ACTS[at].hint;
-    next.textContent = at === LAST ? 'Begin again' : ACTS[at].turn ? 'Turn him' : at === 0 ? 'Draw him' : 'Work this stage';
+    next.textContent = at === LAST ? 'Begin again' : ACTS[at].turn ? 'Turn him' : at === 0 ? 'Draw him' : 'On to the next stage';
     back.disabled = at === 0;
     all.disabled = at === LAST;
     slide.value = String(Math.round((at + part) * 100));

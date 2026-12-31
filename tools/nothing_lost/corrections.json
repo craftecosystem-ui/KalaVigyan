@@ -1091,7 +1091,7 @@
     "page": "mahabalipuram-stone-sculpture",
     "figure": "answer",
     "was": "We read him by eye.",
-    "now": "Then we read him by eye.",
+    "now": "First carve him, stage by stage. Then we read him by eye.",
     "reason": "The carving of the poet now stands before the reading"
   },
   {
@@ -1151,6 +1151,21 @@
     "page": "mahabalipuram-stone-sculpture",
     "redrawn": "fig-deeper-pit",
     "reason": "The brown steps are now stone, with people and machines, more of them the deeper the pit"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-coast-map",
+    "reason": "The map has a way to the map of India; nothing in its drawing is changed"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-one-slice",
+    "reason": "The body stands beside every slab, with a line where it is cut"
+  },
+  {
+    "page": "mahabalipuram-stone-sculpture",
+    "redrawn": "fig-shanakal",
+    "reason": "The skin of the stone stands over each section"
   },
   {
     "page": "nizamabad-black-pottery",
