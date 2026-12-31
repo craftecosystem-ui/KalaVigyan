@@ -2943,5 +2943,19 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-ppl-body",
     "reason": "The leader of \"loose cloth\" ended as a stub beside its dot; it now runs from the word to the dot. Nothing else in the drawing changed"
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 12 sources",
+    "now": "Rajasthan · 102 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
+  },
+  {
+    "page": "/crafts/Kutch-Ajrakh/monograph",
+    "figure": "kin",
+    "was": "Rajasthan · 18 sources",
+    "now": "Rajasthan · 126 sources",
+    "reason": "The card names as many sources as that craft's own page has today, counted when the site is built."
   }
 ]

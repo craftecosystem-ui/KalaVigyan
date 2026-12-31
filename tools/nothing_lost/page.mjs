@@ -127,6 +127,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     const found = [...root.querySelectorAll(selector)].filter((el) => !added(el) && !el.closest("[data-kv-uncovers]") && !el.closest("[data-kv-redrawn] svg:not([role=button], [role=slider])"));
     return [...found.filter((el) => !el.closest("[data-kv-moved]")), ...found.filter((el) => el.closest("[data-kv-moved]"))];
   };
+  const dayOfReading = (said) => said.replace(/Accessed \d{1,2} [A-Z][a-z]+ \d{4}/g, "Accessed on the day of reading").replace(/urldate = \{\d{4}-\d{2}-\d{2}\}/g, "urldate = {the day of reading}");
   const words = (el) => {
     const copy = document.createElement("div");
     copy.append(el.cloneNode(true));
@@ -142,7 +143,7 @@ export function installEyes({ known: before, corrections = [], shapes = [], side
     window.kvCorrectedIn(copy, corrections, side);
     for (const part of copy.querySelectorAll("*")) part.after(" ");
     for (const part of copy.querySelectorAll("*")) part.prepend(" ");
-    return flat(copy.textContent);
+    return dayOfReading(flat(copy.textContent));
   };
   const asCorrected = (el, said) => corrections.filter((one) => el.closest(`[id="${one.figure}"]`)).reduce((text, one) => text.replace(one[side], () => `[corrected: ${one.reason}]`), said);
   const called = (el) => {
