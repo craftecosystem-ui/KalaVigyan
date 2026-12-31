@@ -47,17 +47,6 @@
 #fig-quiz .qz-ans p { margin-top: var(--space-2); padding-inline-start: 12px; border-inline-start: 2px solid var(--turmeric); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
 #fig-quiz .qz-score { margin-top: var(--space-4); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 @media print { #fig-quiz .qz-ans > summary { display: none; } #fig-quiz .qz-ans::details-content { content-visibility: visible; display: block; } }
-#fig-quiz .qz-go { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4); }
-#fig-quiz .qz-go[hidden] { display: none; }
-#fig-quiz .qz-at { min-width: 4.5em; font: 500 var(--text-ui)/1.3 var(--font-ui); text-align: center; color: var(--ink-1); font-variant-numeric: tabular-nums lining-nums; }
-@media screen {
-#fig-quiz.is-one:not(.is-all) .qz-list { grid-template-columns: minmax(0, 1fr); }
-#fig-quiz.is-one:not(.is-all) .qz { grid-area: 1 / 1; visibility: hidden; padding: var(--space-6); }
-#fig-quiz.is-one:not(.is-all) .qz.is-on { visibility: visible; }
-#fig-quiz.is-one:not(.is-all) .qz-q { max-width: 26em; font-size: var(--text-h3); line-height: 1.35; }
-#fig-quiz.is-one:not(.is-all) .qz-opts { margin-top: var(--space-5); }
-}
-@media print { #fig-quiz .qz-go { display: none; } }
 #fig-words .fig-key { margin-bottom: var(--space-4); }
 #fig-words .gl { display: grid; gap: 0 var(--space-6); margin: 0; }
 @media (min-width: 768px) { #fig-words .gl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -173,7 +162,6 @@
 <p class="chart-dek">Choose the word that fills each blank. The answer opens beneath it as the cited sentence, with the figure that draws it.</p>
 </figcaption>
 <div class="fig-body">
-<div class="qz-go" hidden><button class="kv-btn sm" type="button" data-back>Back</button><p class="qz-at" aria-hidden="true"></p><button class="kv-btn sm" type="button" data-on>Next question</button><button class="kv-btn sm" type="button" data-all aria-pressed="false">All eleven at once</button></div>
 <ol class="qz-list">
 <li class="qz" id="fig-quiz-q1">
 <p class="qz-n">Question 1 of 11</p>

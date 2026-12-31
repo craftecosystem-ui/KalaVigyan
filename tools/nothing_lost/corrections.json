@@ -250,17 +250,6 @@
   },
   {
     "page": "blue-pottery-of-jaipur",
-    "redrawn": "fig-quiz",
-    "reason": "One large question at a time; all eleven, their answers and their sources are kept."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
-    "covered": "fig-quiz",
-    "by": "All eleven at once",
-    "reason": "One question is asked at a time; the button shows all eleven, and so does the page without script and in print."
-  },
-  {
-    "page": "blue-pottery-of-jaipur",
     "moved": "#fig-wall",
     "reason": "The wall of tiles, the wonder of the page, stands on the first screen and is fired once on arrival."
   },
