@@ -858,6 +858,11 @@
     "source": "g8",
     "locator": "section 2.1.3.3",
     "quote": "They are insoluble in their colored form, however can undergo reduction into soluble colorless (leuco) form which has an affinity for fibre or textile to be dyed."
+   },
+   {
+    "source": "g70",
+    "locator": "1. Introduction",
+    "quote": "The reduction process changes the chromophore of the molecule, such that acid leucoindigo is an off-white solid and alkaline leucoindigo a pale yellow solution."
    }
   ],
   "rm:p0b399a40611b.3": [
@@ -4033,6 +4038,11 @@
     "source": "g9",
     "locator": "Introduction",
     "quote": "Although indigo is not soluble in water, leucoindigo is soluble in water. Therefore, leucoindigo penetrates textiles dipped in indigo fermentation fluid, followed by a brief exposure to air to oxidize leucoindigo"
+   },
+   {
+    "source": "g70",
+    "locator": "1. Introduction",
+    "quote": "The reduction process changes the chromophore of the molecule, such that acid leucoindigo is an off-white solid and alkaline leucoindigo a pale yellow solution."
    }
   ],
   "pt:C014": [
@@ -11424,24 +11434,14 @@
     {
      "m": "s",
      "c": [
-      "There the dye is leucoindigo, soluble and pale ",
-      {
-       "m": "cite",
-       "key": "chem:haaf19",
-       "g": [
-        "g70"
-       ],
-       "c": [
-        "yellow,"
-       ]
-      },
-      " and it soaks into the ",
+      "There the dye is leucoindigo, soluble and pale yellow, and it soaks into the ",
       {
        "m": "cite",
        "key": "chem:q5",
        "g": [
         "g8",
-        "g9"
+        "g9",
+        "g70"
        ],
        "c": [
         "fibre."
@@ -21334,23 +21334,13 @@
       {
        "m": "s",
        "c": [
-        "Reduced, the dye is pale ",
-        {
-         "m": "cite",
-         "key": "chem:haaf19",
-         "g": [
-          "g70"
-         ],
-         "c": [
-          "yellow"
-         ]
-        },
-        " and soluble, with an affinity for the ",
+        "Reduced, the dye is pale yellow and soluble, with an affinity for the ",
         {
          "m": "cite",
          "key": "chem:q119",
          "g": [
-          "g8"
+          "g8",
+          "g70"
          ],
          "c": [
           "fibre."
@@ -24739,7 +24729,7 @@
     {
      "m": "span",
      "c": [
-      "The stone bust is of a bearded man with a headband, photographed on a black ground."
+      "A stone bust of a bearded man with a headband, his shawl carved with the trefoil pattern, on a black ground."
      ]
     }
    ],
