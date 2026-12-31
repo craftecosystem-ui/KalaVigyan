@@ -223,7 +223,8 @@
 #fig-vine .vi { container-type: inline-size; }
 #fig-vine .vi-in { position: relative; --vi-raw: #e6e2d6; --vi-white: #f6f9f8; background: linear-gradient(180deg, var(--vi-raw) 0 416.92cqw, #79838a 416.92cqw calc(416.92cqw + 2px), var(--vi-white) calc(416.92cqw + 2px)); }
 #fig-vine .vi-art, #fig-vine .vi-art img { display: block; width: 100%; height: auto; }
-#fig-vine .vi .plate, #fig-vine .vi-10 figcaption { display: contents; }
+#fig-vine .vi div.plate { display: contents; }
+#fig-vine .vi figure.vi-10 { position: static; display: block; margin: 0; min-width: 0; }
 #fig-vine .vi .ph { position: absolute; margin: 0; border-radius: 50%; overflow: hidden; background: #f4f2ea; }
 #fig-vine .vi .ph img { position: absolute; inset: 1%; width: 98%; height: 98%; object-fit: contain; }
 #fig-vine .vi .ph svg { position: absolute; inset: 1%; width: 98%; height: 98%; overflow: visible; }
@@ -256,7 +257,8 @@
 #fig-vine .vi-10 .ph { left: 10.26cqw; top: 428.72cqw; width: 36.92cqw; height: 36.92cqw; }
 #fig-vine .vi-in { display: grid; grid-template-columns: minmax(0, 1fr); }
 #fig-vine .vi-art { grid-area: 1 / 1; align-self: start; }
-#fig-vine .vi-10 figcaption { display: block; grid-area: 1 / 1; align-self: start; position: relative; margin: calc(416.92cqw + 28px) max(16px, env(safe-area-inset-right, 0px)) 16px 59.49cqw; }
+#fig-vine .vi figure.vi-10 { grid-area: 1 / 1; }
+#fig-vine .vi-10 figcaption { display: block; position: relative; margin: calc(416.92cqw + 28px) max(16px, env(safe-area-inset-right, 0px)) 16px 59.49cqw; }
 #fig-vine .vi-10 .cap { position: static; }
 }
 @media (min-width: 768px) {
@@ -273,8 +275,9 @@
 #fig-vine .vi-7 .ph { grid-area: 2 / 7 / 3 / 9; margin-top: 3.125cqw; width: 9.444cqw; height: 9.444cqw; } #fig-vine .vi-7 .cap { grid-area: 1 / 7 / auto / 9; align-self: end; padding-bottom: 10px; }
 #fig-vine .vi-8 .ph { grid-area: 2 / 8 / 3 / 10; margin-top: 19.097cqw; width: 9.444cqw; height: 9.444cqw; } #fig-vine .vi-8 .cap { grid-area: 3 / 8 / auto / 10; padding-top: 10px; }
 #fig-vine .vi-9 .ph { grid-area: 2 / 9 / 3 / 11; margin-top: 3.125cqw; width: 9.444cqw; height: 9.444cqw; } #fig-vine .vi-9 .cap { grid-area: 1 / 9 / auto / 11; align-self: end; padding-bottom: 10px; }
-#fig-vine .vi-10 .ph { grid-area: 2 / 11 / 3 / 12; margin-top: 9.444cqw; width: 12.778cqw; height: 12.778cqw; }
-#fig-vine .vi-10 figcaption { display: block; grid-area: 3 / 11 / auto / 12; margin: 0; padding: 10px 12px 0; text-align: center; } #fig-vine .vi-10 .cap { padding: 0; }
+#fig-vine .vi figure.vi-10 { grid-area: 2 / 11 / 4 / 12; display: grid; grid-template-rows: subgrid; }
+#fig-vine .vi-10 .ph { grid-row: 1; margin-top: 9.444cqw; width: 12.778cqw; height: 12.778cqw; }
+#fig-vine .vi-10 figcaption { display: block; grid-row: 2; margin: 0; padding: 10px 12px 0; text-align: center; } #fig-vine .vi-10 .cap { padding: 0; }
 }
 </style>
 <div class="kv-wrap kv-chapter">
@@ -560,7 +563,7 @@
 
 <div class="spread">
 <div class="main prose">
-<p><span class="s" data-src="b9849d54">The School of Art head potter’s notes describe moulds made of clay and baked before use, with the moulded contents emptied onto a slab and dried in the sun.</span></p>
+<p><span class="s" data-src="b9849d54">The School of Art head potter’s notes describe moulds made of clay and baked before use, with the moulded contents emptied onto a slab and dried in the sun.</span> <span class="s" data-src="60036253">After being dipped in the glaze, the pieces too are set in the sun to dry, according to Ceramics Monthly and the CBSE manual.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
@@ -740,6 +743,7 @@
 
 <div class="spread">
 <div class="main prose">
+<p><span class="s" data-src="399af8a9">ATSDR’s Toxicological Profile for Cobalt gives cobalt tetraoxide as a black solid and cobalt(II) oxide as a grey solid.</span></p>
 <p><span class="s" data-src="3170e2fc">One Kot Jewar workshop names its tools <i>regmaal</i> (sandpaper), <i>patti</i> (iron blade), <i>koochi</i> (broom), <i>chaak</i> (potter’s wheel) and <i>bhatti</i> (kiln).</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>

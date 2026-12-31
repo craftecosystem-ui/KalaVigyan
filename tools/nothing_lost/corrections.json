@@ -1305,7 +1305,11 @@
   {
     "page": "blue-pottery-of-jaipur",
     "redrawn": "fig-vine",
-    "reason": "The vine runs the full width with ten flowers, one for each stage, instead of five; the five stages it had keep their words and stand in their places, and the bowl is the same photograph."
+    "pictures": [
+      "/monographs/blue-pottery-of-jaipur/drawings/vine-1920.webp",
+      "/monographs/blue-pottery-of-jaipur/drawings/vine-phone-480.webp"
+    ],
+    "reason": "Redrawn larger, accepted 31 December. The vine runs the full width with ten flowers, one for each stage, instead of five; the five stages it had keep their words and stand in their places, and the bowl is the same photograph."
   },
   {
     "page": "blue-pottery-of-jaipur",

@@ -5296,6 +5296,11 @@
           "sourceId": "97d8b909-75ca-514c-b32b-334a24b23b26",
           "quote": "Because of the low plasticity of the dough, many of the objects in Jaipur blue pottery are made in plaster molds, using press-molding techniques.",
           "locator": "line 7"
+        },
+        {
+          "sourceId": "de919e6e-71fe-524f-a621-6db14064e95f",
+          "quote": "The products break as the dough is pulled up. Therefore the products are casted in the molds.",
+          "locator": "lines 323-324"
         }
       ]
     },
@@ -73931,6 +73936,18 @@
           "sourceId": "78ee7f97-997f-57af-88df-5f56b8dc3571",
           "quote": "Khurja is located in the Ganga-Yamuna Doab region",
           "locator": "para 9"
+        }
+      ]
+    },
+    "d5e77abe-19ae-4b98-bb49-f7e5c47789c0": {
+      "text": "Wikipedia names the fountains inside the Polo Bar and the Maharani Suite of the Rambagh Palace complex as examples of some of the finest craftsmanship of Jaipur Blue Pottery.",
+      "field": "HISTORY",
+      "page": "Blue-Pottery-Of-Jaipur",
+      "citations": [
+        {
+          "sourceId": "bc7f34fc-eb00-5ee4-ac0d-8f87f7464fc9",
+          "quote": "The fountains inside the Polo Bar and the Maharani Suite within the Rambagh Palace complex are examples of some of the finest craftsmanship of Jaipur Blue Pottery and evidence the support of royal patronage to the art.",
+          "locator": "paragraph 10"
         }
       ]
     }
