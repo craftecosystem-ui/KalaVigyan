@@ -244,8 +244,9 @@
       var gap = 14 * k, half = home[2] / 2 + 6 * k;
       places.forEach(function (one, index) {
         var spot = spots[index], mid = home[0] + home[2] / 2, near = [[spot[0] + gap, spot[1], 1], [spot[0] - gap, spot[1], -1], [spot[0], spot[1] + 20 * k], [spot[0], spot[1] - 20 * k]];
-        if (places.length > 1) { put(one.name, 'is-place', near, 0, index === 0); return; }
-        put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', (framed ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]] : []).concat(near), 0, true);
+        var beside = framed ? [[mid + half, spot[1], 1], [mid, home[1] - 12 * k], [mid, home[1] + home[3] + 12 * k], [mid - half, spot[1], -1]] : [];
+        if (places.length > 1) { put(one.name, 'is-place', near.concat(beside), 0, index === 0); return; }
+        put(one.name + (one.district && !/district$/.test(one.name) ? ' district' : ''), 'is-place', beside.concat(near), 0, true);
       });
       function rank(state) { return within.indexOf(state.name) > -1 ? 3 : /^(Jammu and Kashmir|Ladakh)$/.test(state.name) ? 2 : 0; }
       doc.states.slice().sort(function (a, b) { return rank(b) - rank(a) || (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]); }).forEach(function (state) {
