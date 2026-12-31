@@ -8,7 +8,8 @@
 #fig-red-or-black .rb-stage img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; }
 #fig-red-or-black .rb-red { clip-path: inset(0 calc(100% - var(--rb)) 0 0); }
 #fig-red-or-black .rb-bar { position: absolute; inset-block: 0; left: var(--rb); width: 3px; margin-left: -1.5px; background: var(--dye-quartz-white); pointer-events: none; }
-#fig-red-or-black .rb-bar svg { position: absolute; left: 50%; bottom: 7%; width: 44px; height: 44px; transform: translateX(-50%); }
+#fig-red-or-black .rb-bar svg { position: absolute; left: 50%; bottom: 7%; width: 44px; max-width: none; height: 44px; transform: translateX(-50%); }
+#fig-red-or-black .credit { margin: var(--space-1, 4px) 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
 #fig-red-or-black .rb-bar circle { fill: var(--dye-quartz-white); stroke: var(--dye-nbp-black); stroke-width: 2; }
 #fig-red-or-black .rb-bar path { fill: none; stroke: var(--dye-nbp-black); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 #fig-red-or-black .rb-side { position: absolute; top: 12px; margin: 0; padding: 4px 10px; border-radius: var(--radius-control); background: var(--dye-quartz-white); color: var(--dye-nbp-black); font: 600 var(--text-ui)/1.3 var(--font-ui); pointer-events: none; }
