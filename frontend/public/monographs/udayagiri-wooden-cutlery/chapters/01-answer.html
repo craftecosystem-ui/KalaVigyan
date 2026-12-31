@@ -82,6 +82,16 @@
 #fig-grain-turn .gt-inset { grid-column: 1; grid-row: 3; }
 #fig-grain-turn .gt-side { grid-column: 2; grid-row: 2 / span 2; }
 }
+.kv-mast:has(+ #answer) .mt-wonder { flex: 1 1 100%; max-width: 22em; margin: 0 0 var(--space-4); font: 500 var(--text-h2)/1.2 var(--font-reading); color: var(--ink-1); }
+main:has(#answer) .bd-strip { display: grid; gap: 10px; margin-bottom: var(--space-5); color: var(--ink-1); text-decoration: none; }
+main:has(#answer) .bd-strip .bd-pic { position: relative; display: block; }
+main:has(#answer) .bd-strip img { display: block; width: 100%; height: auto; opacity: 0.42; }
+main:has(#answer) .bd-strip:hover img { opacity: 0.6; }
+main:has(#answer) .bd-strip.bd-all img { opacity: 1; }
+main:has(#answer) .bd-strip .bd-lit { position: absolute; top: 0; bottom: 0; left: calc((var(--n) - 1) * 14.3646%); width: 13.8122%; background: var(--strip) calc((var(--n) - 1) * 16.6667%) 0 / 724% 100%; border-bottom: 3px solid var(--ink-1); box-sizing: content-box; }
+main:has(#answer) .bd-strip .bd-ask { font: 500 var(--text-h3)/1.3 var(--font-reading); }
+main:has(#answer) .bd-strip .bd-go { font: 500 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 767px) { main:has(#answer) .bd-strip .bd-pic { margin-inline: calc(-1 * var(--space-4)); } }
 .kv-mast:has(+ #answer) .mast-try { flex: 1 1 100%; margin-top: var(--space-4); }
 .kv-mast:has(+ #answer) .mast-try .mt-say { max-width: 28em; font: 500 var(--text-h3)/1.3 var(--font-reading); color: var(--ink-1); }
 .kv-mast:has(+ #answer) .mast-try ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; padding: 0; list-style: none; }
