@@ -41,7 +41,14 @@ async function setText(page: Page, text: (typeof TEXTS)[number]): Promise<void> 
 async function cut(page: Page): Promise<Cut[]> {
   const { cutWords } = (await import(MEASURE)) as { cutWords: () => { over: number; cut: Cut[] } };
   const { over, cut: found } = await page.evaluate(cutWords);
-  return found.length > 0 || over <= 0 ? found : [{ by: over, in: "", part: "the page", words: "", where: "at the window's edge" }];
+  return found.length > 0 || over <= 0 ? found : [{ by: over, in: "", part: "the page", words: (await page.evaluate(pastTheEdge)).join(" ; "), where: "at the window's edge" }];
+}
+
+function pastTheEdge(): string[] {
+  const wide = document.documentElement.clientWidth;
+  const past = [...document.querySelectorAll<HTMLElement>("body *")].filter((el) => el.getBoundingClientRect().right > wide + 1 || el.scrollWidth > wide + 1);
+  const last = past.filter((el) => !past.some((other) => other !== el && el.contains(other)));
+  return last.slice(0, 4).map((el) => `${el.closest("[id]")?.id ?? ""} ${el.localName}.${el.getAttribute("class") ?? ""}`);
 }
 
 type Measured = { sizes: number[]; faults: string[] };
