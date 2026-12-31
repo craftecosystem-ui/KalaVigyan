@@ -2146,6 +2146,7 @@ a[data-fig-ref] { white-space: nowrap; }
 #hill .rb-pan .plate { min-width: 860px; }
 #hill .rb-pan figcaption { position: sticky; inset-inline-start: 0; max-width: calc(100vw - 72px); }
 #hill .rb-hint { margin-bottom: var(--space-2); }
+@media print { #hill .rb-pan .plate { min-width: 0; } }
 @media (min-width: 1024px) { #hill .rb-pan .plate { min-width: 0; } #hill .rb-hint { display: none; } #hill .rb-pan figcaption { max-width: none; } }
 #hill .wj-wood { fill: var(--dye-mss-hill); stroke: var(--dye-mss-ink); stroke-width: 2.4; vector-effect: non-scaling-stroke; }
 #hill .wj-straw { fill: var(--dye-mss-worked); stroke: var(--dye-mss-ink); stroke-width: 2.4; vector-effect: non-scaling-stroke; }
@@ -2584,6 +2585,7 @@ a[data-fig-ref] { white-space: nowrap; }
 #history .kv { fill: none; stroke: var(--dye-mss-kaavi); stroke-width: 7; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
 #history .kvb { fill: none; stroke: var(--dye-mss-card); stroke-width: 11; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
 #fig-record-in-rock .rec, #fig-record-in-rock .said { transition: none; }
+@media print { #fig-record-in-rock .rec, #fig-record-in-rock .said { opacity: 1 !important; } #fig-record-in-rock .rec text, #fig-record-in-rock .said text, #fig-record-in-rock text.rec, #fig-record-in-rock text.said { visibility: visible !important; } }
 #fig-record-in-rock [data-v="said"] .rec, #fig-record-in-rock [data-v="dated"] .said { opacity: 0.16; }
 #fig-record-in-rock [data-v="raw"] .rec, #fig-record-in-rock [data-v="raw"] .said { opacity: 0.16; }
 #fig-record-in-rock [data-v="said"] .rec text, #fig-record-in-rock [data-v="dated"] .said text, #fig-record-in-rock [data-v="raw"] .rec text, #fig-record-in-rock [data-v="raw"] .said text, #fig-record-in-rock [data-v="said"] text.rec, #fig-record-in-rock [data-v="dated"] text.said, #fig-record-in-rock [data-v="raw"] text.rec, #fig-record-in-rock [data-v="raw"] text.said { visibility: hidden; }

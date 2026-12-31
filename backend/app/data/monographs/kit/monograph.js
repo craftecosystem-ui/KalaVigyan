@@ -41,6 +41,14 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', charts); else charts();
 
+  KV.reveal = function () {};
+  function turns() {
+    var script = document.createElement('script');
+    script.src = '/monographs/kit/phone.js';
+    document.head.appendChild(script);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', turns); else turns();
+
   KV.seen = function (el, fn) {
     if (!el) return;
     if (!('IntersectionObserver' in window)) { fn(true); return; }
@@ -527,6 +535,7 @@
     var b = e.target.closest('[data-src-next]');
     if (!b || !lit.length) return;
     litI = (litI + 1) % lit.length;
+    KV.reveal(lit[litI]);
     lit[litI].scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
     b.textContent = 'Show the next (' + (litI + 1) + ' of ' + lit.length + ')';
   });
@@ -592,6 +601,7 @@
       var t = document.getElementById(b.getAttribute('data-kv-goto'));
       if (!t) return;
       if (b.getAttribute('data-kv-tab')) selTab(b.getAttribute('data-kv-tab'));
+      KV.reveal(t);
       t.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
       settle(t);
       var f = t.querySelector('button');
@@ -808,6 +818,7 @@
     LS.i = Math.max(0, Math.min(LS.sents.length - 1, i));
     var s = LS.sents[LS.i];
     if (!s) return;
+    KV.reveal(s);
     s.classList.add('is-reading');
     LS.words = wrapWords(s);
     LS.wi = 0;

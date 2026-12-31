@@ -1,18 +1,14 @@
 BP.figure('fig-red-or-black', function (fig, kit) {
   'use strict';
   var stage = fig.querySelector('.rb-stage');
-  var half = fig.querySelector('[data-half]');
-  var bar = fig.querySelector('[data-bar]');
   var range = fig.querySelector('input');
   var held = false;
   function put(v) {
-    var x = Math.max(0, Math.min(100, v)) * 9;
-    half.setAttribute('x', x.toFixed(0));
-    bar.setAttribute('transform', 'translate(' + x.toFixed(0) + ' 0)');
+    stage.style.setProperty('--rb', Math.max(0, Math.min(100, v)) + '%');
   }
   function told() {
     var v = Number(range.value);
-    kit.say(v > 74 ? 'Air all through the fire: the clay comes out red.' : v < 26 ? 'The air is shut out: the clay comes out black.' : 'Half and half: red where air came in, black where it did not.');
+    kit.say(v > 71 ? 'Air all through the fire: the clay comes out red.' : v < 30 ? 'The air is shut out: the clay comes out black.' : 'Half and half: red where air came in, black where it did not.');
   }
   function drag(event) {
     var box = stage.getBoundingClientRect();

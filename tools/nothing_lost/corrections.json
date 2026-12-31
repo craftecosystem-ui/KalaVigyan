@@ -62,6 +62,42 @@
     "reason": "Seven people at work stand over the seven tools; the tools, the notes and the button are kept."
   },
   {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-rig",
+    "reason": "The driller has a real leg, palm and fist in place of a dashed leg and outlined hands; the six numbered parts, their list and every label are kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-spike",
+    "reason": "Real hands hold the stone and the hammers and a knee lies against the iron in place of white and dashed outlines; the stake, the waves, the chips and every label are kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "redrawn": "fig-wet-dry",
+    "reason": "A hand with a sleeve holds each stone to its wheel in place of the cut-off white one; the wheels, the drops, the haze and the squares of air are kept."
+  },
+  {
+    "page": "agates-of-cambay",
+    "figure": "fig-spike",
+    "was": "Hand and knee are plain outlines.",
+    "now": "Hand and knee are drawn after the words of the sources, not from a photograph.",
+    "reason": "The outlines are redrawn as real hands, so the sentence says what they rest on."
+  },
+  {
+    "page": "agates-of-cambay",
+    "figure": "fig-rig",
+    "was": "Arm, palm and leg are plain outlines.",
+    "now": "Arm, palm and leg are drawn after the words of the sources, not from a photograph.",
+    "reason": "The outlines are redrawn as real hands, so the sentence says what they rest on."
+  },
+  {
+    "page": "agates-of-cambay",
+    "figure": "fig-rig",
+    "was": "Arm, palm and leg are plain outlines.",
+    "now": "Arm, palm and leg are drawn after the words of the sources, not from a photograph.",
+    "reason": "The outlines are redrawn as real hands, so the sentence says what they rest on."
+  },
+  {
     "page": "agra-marble-inlay",
     "redrawn": "fig-cut-bow",
     "reason": "Fig. 33: the grey hands and the edge-on wheel are drawn anew as one artisan at the wheel, after the photographs; both states of the rod and every label stand."
@@ -83,122 +119,10 @@
   },
   {
     "page": "agra-marble-inlay",
-    "figure": "work",
-    "was": "What the GI calls Agra stone inlay, what it is made into, and how fine work is judged",
-    "now": "Stones set flush in marble: what the GI calls Agra stone inlay, what it is made into, and how fine work is judged",
-    "reason": "The heading says the finding."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "work",
-    "was": "Its craftsmen make tiny replicas of the Taj Mahal, but the application places their real skill in carving intricate floral and geometrical",
-    "now": "Its craftsmen also make tiny replicas of the Taj Mahal, but their real skill, the application says, shows in carving intricate floral and geometrical",
-    "reason": "The same facts (37398927) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "stones",
-    "was": "Lapis lazuli owes its colour to sulphur, held in the stone as the S",
-    "now": "The blue of lapis lazuli is sulphur: three sulphur atoms sharing one extra electron, held in the stone as the S",
-    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "stones",
-    "was": "radical anion; blue turquoise has copper octahedra in its crystal; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
-    "now": "radical anion. Blue turquoise has copper in its crystal, each copper atom in an octahedron; and in agate, ferric iron spread through the pores and channels gives the red called carnelian",
-    "reason": "The same facts (005f0aaa 88711597 1245cc37) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble",
-    "was": "Marble is a translucent material whose true look only subsurface scattering captures, and a marble block 40 mm wide showed a great deal of such scattering of laser",
-    "now": "Light does not stop at the face of marble: it enters, is scattered inside and comes out again (subsurface scattering), and only a picture that counts this gives the stone its true look. A marble block 40 mm wide showed a great deal of such scattering of laser",
-    "reason": "The same facts (b796b06f) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble",
-    "was": "Makrana’s and Sirohi’s are the only calcitic marbles in India; every other marble in the country is",
-    "now": "Only two marbles in India are calcitic, that is, made of calcite: Makrana’s and Sirohi’s; every other marble in the country, made of dolomite, is",
-    "reason": "The same facts (2a54db1a) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "makrana",
-    "was": "Makrana lies at the eastern margin of the Thar Desert and has an ancient history of marble",
-    "now": "At the eastern edge of the Thar Desert, Makrana has an ancient history of marble",
-    "reason": "The same facts (8b333576) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "making",
-    "was": "Agra’s artisans use country-made machines for cutting, grinding, buffing and polishing stone, yet curvilinear designs still need skilful handling of chisel and",
-    "now": "Machines made in the country now cut, grind, buff and polish the stone for Agra’s artisans, yet a curved line still needs a skilled hand on chisel and",
-    "reason": "The same facts (89af04fa) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "cut",
-    "was": "Gems & Gemology says that in advanced inlays a bow saw coated with abrasives was used to fashion the slivers of gem",
-    "now": "In advanced inlays, Gems & Gemology says, a bow saw coated with abrasives cut the slivers of gem",
-    "reason": "The same facts (d04e2883) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "marble-air",
-    "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
-    "now": "The Taj Mahal is yellowing. Gems & Gemology names air pollution and the wear of eight million visitors a year as the causes; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
-    "reason": "The same facts (a929dc30) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "history",
-    "was": "The GI application says the artisans perfected its sequence of processes in the 17th century, and that it has remained largely unchanged for over 400",
-    "now": "The artisans perfected its order of steps in the 17th century, the GI application says, and it has remained largely unchanged for over 400",
-    "reason": "The same facts (bae7a480) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "market",
-    "was": "Business Standard reported in 2025 that cheap, low-quality, machine-made goods have flooded the market, and that pachchikari, exquisite and so dearer, finds very few",
-    "now": "Yet cheap, low-quality, machine-made goods have flooded the market, Business Standard reported in 2025, and pachchikari, exquisite and so dearer, finds very few",
-    "reason": "The same facts (98b44fd4) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "people",
-    "was": "Business Standard reported in September 2025 that there are over a thousand pachhikari artists in the Tajganj area alone, all highly skilled but earning a meagre",
-    "now": "In the Tajganj area alone there are over a thousand pachhikari artists, Business Standard reported in September 2025, all highly skilled but earning a meagre",
-    "reason": "The same facts (8a7f9bbe) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "what-if",
-    "was": "Marble decays faster in a humid climate, while in drier regions it can stay resistant to decay for much",
-    "now": "Damp is marble’s enemy: it decays faster in a humid climate, while in drier regions it can resist decay for much",
-    "reason": "The same facts (998364f7) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "kin",
-    "was": "Crosthwaite judged that the best soapstone carving came from Agra, the soft and tenacious stone lending itself readily to the",
-    "now": "Agra also carved a stone softer than marble: the best soapstone carving came from there, Crosthwaite judged, the soft and tenacious stone lending itself readily to the",
-    "reason": "The same facts (b0334789) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
-    "figure": "differ",
-    "was": "The Makrana GI calls its marble harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s primary mineral, stands at",
-    "now": "Is marble hard? The Makrana GI calls its own harder than the marbles of Greece and Italy, while on the scratch scale calcite, marble’s main mineral, stands at only",
-    "reason": "The same facts (0275c9d0 9b89970f) in plainer words."
-  },
-  {
-    "page": "agra-marble-inlay",
     "figure": "why-agra",
     "was": "two lanes beside the Taj Mahal",
     "now": "two quarters known for inlay",
-    "reason": "Of the two quarters only Taj Ganj lies beside the Taj Mahal; Nai Ki Mandi is in the old city (67c4eb1c)."
+    "reason": "Of the two quarters only Taj Ganj lies beside the Taj Mahal; Nai Ki Mandi is in the old city west of Agra Fort, as the map in this chapter shows; the GI (67c4eb1c) names both."
   },
   {
     "page": "agra-marble-inlay",
@@ -237,6 +161,13 @@
   },
   {
     "page": "agra-marble-inlay",
+    "figure": "makrana",
+    "was": "Makrana lies at the eastern margin of the Thar Desert and has an ancient history of marble",
+    "now": "At the eastern edge of the Thar Desert, Makrana has an ancient history of marble",
+    "reason": "The same facts (8b333576) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
     "figure": "making",
     "was": "Agra’s artisans use country-made machines for cutting, grinding, buffing and polishing stone, yet curvilinear designs still need skilful handling of chisel and",
     "now": "Country-made machines cut, grind, buff and polish the stone, yet a curved line still needs a skilled hand on chisel and",
@@ -244,10 +175,45 @@
   },
   {
     "page": "agra-marble-inlay",
+    "figure": "cut",
+    "was": "Gems & Gemology says that in advanced inlays a bow saw coated with abrasives was used to fashion the slivers of gem",
+    "now": "In advanced inlays, Gems & Gemology says, a bow saw coated with abrasives cut the slivers of gem",
+    "reason": "The same facts (d04e2883) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
     "figure": "marble-air",
     "was": "Gems & Gemology says air pollution and the wear of eight million visitors a year cause a general yellowing of the Taj Mahal, which the Archaeological Survey of India reported in January 2018 was in danger of losing its marble",
     "now": "The Taj Mahal is yellowing. Gems & Gemology blames air pollution and the wear of eight million visitors a year; the Archaeological Survey of India reported in January 2018 that the marble was in danger of losing its",
     "reason": "The same facts (a929dc30) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "history",
+    "was": "The GI application says the artisans perfected its sequence of processes in the 17th century, and that it has remained largely unchanged for over 400",
+    "now": "The artisans perfected its order of steps in the 17th century, the GI application says, and it has remained largely unchanged for over 400",
+    "reason": "The same facts (bae7a480) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "market",
+    "was": "Business Standard reported in 2025 that cheap, low-quality, machine-made goods have flooded the market, and that pachchikari, exquisite and so dearer, finds very few",
+    "now": "Yet cheap, low-quality, machine-made goods have flooded the market, Business Standard reported in 2025, and pachchikari, exquisite and so dearer, finds very few",
+    "reason": "The same facts (98b44fd4) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "people",
+    "was": "Business Standard reported in September 2025 that there are over a thousand pachhikari artists in the Tajganj area alone, all highly skilled but earning a meagre",
+    "now": "In the Tajganj area alone there are over a thousand pachhikari artists, Business Standard reported in September 2025, all highly skilled but earning a meagre",
+    "reason": "The same facts (8a7f9bbe) in plainer words."
+  },
+  {
+    "page": "agra-marble-inlay",
+    "figure": "what-if",
+    "was": "Marble decays faster in a humid climate, while in drier regions it can stay resistant to decay for much",
+    "now": "Damp is marble’s enemy: it decays faster in a humid climate, while in drier regions it can resist decay for much",
+    "reason": "The same facts (998364f7) in plainer words."
   },
   {
     "page": "agra-marble-inlay",
@@ -417,6 +383,48 @@
   {
     "page": "bagru-hand-block-print",
     "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
+    "was": "leaf kept pale",
+    "now": "flower kept pale",
+    "reason": "The drawn print is a flower now"
+  },
+  {
+    "page": "bagru-hand-block-print",
+    "figure": "fig-three-muds",
     "was": "A dashed leaf is a mud past",
     "now": "A dashed flower is a mud past",
     "reason": "The drawn print is a flower now"
@@ -558,6 +566,261 @@
     "was": "37 questions on which",
     "now": "39 questions on which",
     "reason": "two more disagreements stand on the board"
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-answer",
+    "reason": "The traced head and the dug root are painted as wood and roots on the same outlines; numbers, labels and the turn stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-age-signs",
+    "reason": "The young and the ready root are painted on the same outline: pale and streaked, brown and smooth; the four numbered signs stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-form-place",
+    "reason": "The root under the pencil marks is painted on the same outline; marks, tests and moves stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mk-steps",
+    "reason": "The eleven steps show the painted root of the first figure instead of outlines, one root through all of them; every step, tool and sentence stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-mkt-wish",
+    "reason": "The traced head is painted on the same outline."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-what-if",
+    "reason": "The traced head is painted on the same outline in all its drawings; every mark of a choice stays."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-work-pieces",
+    "reason": "The ten tracings are painted as wood and roots on the same outlines, at up to twice their size; names, groups and buttons stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-work-sizes",
+    "reason": "The two traced pieces on the ruler are painted on the same outlines; ruler, ranges and labels stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "redrawn": "fig-form-waste",
+    "reason": "The dug root at the top is painted on the same outline; the five things it becomes stay."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-pieces",
+    "was": "Each piece is traced from the Centre’s photograph of it, every tracing at about one height, not to one scale. Roots kept on a piece are drawn as short strokes, carved surfaces plain. The groups are this page’s reading of the photographs.",
+    "now": "Each piece is traced from the Centre’s photograph of it, every tracing at about one height, not to one scale. Roots kept on a piece are drawn as short strokes, carved surfaces plain; the wood and its colour are painted, not taken from the photographs. The groups are this page’s reading of the photographs.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-halo",
+    "was": "The Centre’s toolkit documentation says the carving balances functional technique and aesthetic judgment, the artisan’s experience playing a crucial role in determining the final",
+    "now": "The carving balances functional technique and aesthetic judgment, says the Centre’s toolkit documentation, and the artisan’s experience plays a crucial role in the final",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-masks",
+    "was": "A carver at the Centre’s workshop says he began making the bamboo masks in Tripura and has made them since 2015, and that no one else makes",
+    "now": "He began making the bamboo masks in Tripura, a carver at the Centre’s workshop says, and has made them since 2015; no one else makes",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-sizes",
+    "was": "A carver at the Centre’s workshop says his root pieces run to 14 to 16 inches, and that the smaller a piece can be made, the higher its value, because small work is difficult and",
+    "now": "The smaller a piece can be made, the higher its value, a carver at the Centre’s workshop says, because small work is difficult and intricate; his root pieces run to 14 to 16",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-work-sizes",
+    "was": "intricate.",
+    "now": "inches.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-barak-clump",
+    "was": "A bamboo training manual says a bamboo has as much of itself below the ground as above, and that in a mature plantation its rhizomes can weigh as much as 100 tonnes a",
+    "now": "A bamboo has as much of itself below the ground as above, says a bamboo training manual, and in a mature plantation its rhizomes can weigh as much as 100 tonnes a",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-barak-flower",
+    "was": "A study of barak for building says it has to be propagated vegetatively, because of its sterility and its flowering cycles of 35 to 45",
+    "now": "Barak has to be propagated vegetatively, says a study of it for building, because of its sterility and its flowering cycles of 35 to 45",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": "Drawn from the carvers’ accounts, in section, not to scale. The root is the dug rhizome traced from its photograph for",
+    "now": "Drawn from the carvers’ accounts, in section, not to scale. The root is the one that becomes a head in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the dug root of",
+    "now": "The Centre’s toolkit documentation sets out eleven steps, each with its tools and its work; below, the root of",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "The culm above, the rhizome and its roots below, the dug root as it lay. How a root is judged ready is in",
+    "now": "The culm above, the rhizome and its roots below, the root as it lay. How a root is judged ready is in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. Steps 1 to 5 draw the dug root traced for",
+    "now": "Drawn from the toolkit documentation’s steps and the carvers’ accounts, not to scale. The root and the head are those of",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-steps",
+    "was": ", turned in step 3 as that figure turns it onto the head; from step 6 the head is the tribal elder’s traced there. A dashed line is what the step before had and this one took away. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
+    "now": "turns a dug root onto a carved head. This is the page’s one telling of the finishing order, in the toolkit’s sequence; a carver puts the 320 grit after the coat, and",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-carve-root",
+    "was": "Coarse cuts first, fine ones after, the eyes last and slowly.",
+    "now": "Coarse cuts first, fine ones after, the eyes last and slowly. Choose the chisel yourself: each leaves its own mark, and so does the wrong one.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-carve-root",
+    "was": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel. The quarter turn is this page’s reading of two photographs, as in",
+    "now": "The root and the face are drawn for this page, and the cutting is only an idea of it, not a model of a chisel: what a wrong chisel does here is this page’s guess. The three chisels are the carvers’ own, cut out of the photographs in",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-stuck",
+    "was": ", the chisel from its sheet; the crack and the break follow the carver’s words.",
+    "now": ", the chisel is the carvers’ own, cut out of the photograph of their kit; the crack and the break follow the carver’s words.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-mend",
+    "was": "A bamboo craft manual of the NMBA and DC (Handicrafts) says a small or superficial split in a finished bamboo product can be filled with a mixture of bamboo dust and glue, then refinished and",
+    "now": "A small or superficial split in a finished bamboo product can be filled with a mixture of bamboo dust and glue, then refinished and sold, says a bamboo craft manual of the NMBA and DC",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-finish",
+    "was": "An NMBA and DC (Handicrafts) bamboo craft manual says varnished bamboo must dry in a dust-free room, because dust and dirt stick to a freshly varnished surface and ruin the",
+    "now": "Varnished bamboo must dry in a dust-free room, says the NMBA and DC (Handicrafts) bamboo craft manual, because dust and dirt stick to a freshly varnished surface and ruin the",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-bamboo",
+    "was": "A Down To Earth report says bamboo occupies over 2,397 km² of the state’s 5,447.84 km² of forest, much of the forest in the interior being",
+    "now": "Bamboo occupies over 2,397 km² of the state’s 5,447.84 km² of forest, says a Down To Earth report, and much of the forest in the interior is",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-rubmap",
+    "was": "A study puts the large rubber areas of West Tripura, Sepahijala and South Tripura down to land suitable for rubber, better access and the people’s",
+    "now": "Land suitable for rubber, better access and the people’s enthusiasm: to these a study puts down the large rubber areas of West Tripura, Sepahijala and South",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "history",
+    "was": "The historical background filed with Tripura’s GI application says the state’s ancient rulers were great patrons of the bamboo and cane craft, and that the craft suffered a setback with the downfall of royal",
+    "now": "The state’s ancient rulers were great patrons of the bamboo and cane craft, says the history filed with Tripura’s GI application, and the craft suffered a setback with the downfall of royal",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-hist-record",
+    "was": "A carver at the Centre’s workshop says he started the flower vase he now makes around 2018 or 19, or, after Corona, around the end of 21, and that it still",
+    "now": "The flower vase he now makes, a carver says, he started around 2018 or 19, or, after Corona, around the end of 21, and it still",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-hist-learn",
+    "was": "A carver at the Centre’s workshop says this craft is not a traditional family profession: he is the first in his lineage, learned by observing, took three months of training from a teacher, and built his own",
+    "now": "This craft is not a traditional family profession, a carver at the Centre’s workshop says: he is the first in his lineage, learned by observing, took three months of training from a teacher, and built his own",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-start",
+    "was": "A Tripura bamboo root carver at the Centre’s workshop says his interest in the craft began at a very young age, five to seven years",
+    "now": "His interest in the craft began at a very young age, one root carver says: five to seven years",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-counts",
+    "was": "The Tripura Bamboo Craft GI application says that about 10,000 skilled artisans are now engaged in producing handicrafts in the state, across more than 200",
+    "now": "About 10,000 skilled artisans are now engaged in producing handicrafts in the state, across more than 200 products, says the Tripura Bamboo Craft GI",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-treat",
+    "was": "The Tripura Bamboo Craft GI application’s reply says the craft’s durability is enhanced by traditional steeping in water or smoking, or by modern boric acid and borax or CCB treatments, and that well-made pieces last",
+    "now": "Well-made pieces last years, says the reply of the Tripura Bamboo Craft GI application: steeping in water or smoking, the traditional ways, make the craft more durable, as do the modern treatments with boric acid and borax or",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-keep-treat",
+    "was": "years.",
+    "now": "CCB.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-mk-mend",
+    "was": "sold.",
+    "now": "(Handicrafts).",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-land-rubmap",
+    "was": "enthusiasm.",
+    "now": "Tripura.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-ppl-counts",
+    "was": "products.",
+    "now": "application.",
+    "reason": "The finding stands first and its speaker follows; every number, name and condition is kept."
+  },
+  {
+    "page": "bamboo-root-carving",
+    "figure": "fig-harvest-dig",
+    "was": ", its cut end and rings where the neck parted.",
+    "now": ", its cut end and rings where the neck parted. The forms of spade, hoe and axe are ours; no source draws them. Where the reader may dig, and what a hasty cut spoils, is this page’s telling.",
+    "reason": "The figure is redrawn, so the sentence says what is drawn now."
   },
   {
     "page": "bidriware",
@@ -888,49 +1151,49 @@
     "page": "konark-stone-carving",
     "figure": "fig-stone-names",
     "was": "An Odisha stone carver at the Centre’s workshop said muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, and soft stone from",
-    "now": "Muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, a carver said, and soft stone from",
+    "now": "Muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, an Odisha stone carver at the Centre’s workshop said, and soft stone from",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-lost-stones",
     "was": "An Odisha stone carver at the Centre’s workshop said their family worked kochila stone, then kenduadi stone, then green stone and then red stone, each in turn",
-    "now": "First kochila stone, then kenduadi stone, then green stone, then red stone: a carver’s family worked each in turn, and each in turn",
+    "now": "First kochila stone, then kenduadi stone, then green stone, then red stone: the family of an Odisha stone carver at the Centre’s workshop worked each in turn, and each in turn",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-water-vein",
     "was": "An Odisha stone carver at the Centre’s workshop said a stone can split along a water vein under the pressure of work: where the vein is thick it holds, where thin it",
-    "now": "Under the pressure of work a stone can split along a water vein, a carver said: where the vein is thick it holds, where thin it",
+    "now": "Under the pressure of work a stone can split along a water vein, an Odisha stone carver at the Centre’s workshop said: where the vein is thick it holds, where thin it",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-grain",
     "was": "An Odisha stone carver at the Centre’s workshop said carvers test every stone with chisel blows to find its grain, because on some stone a blow shears off another",
-    "now": "Carvers test every stone with chisel blows to find its grain, a carver said, because on some stone a blow shears off another",
+    "now": "Carvers test every stone with chisel blows to find its grain, an Odisha stone carver at the Centre’s workshop said, because on some stone a blow shears off another",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-four-tests",
     "was": "An Odisha stone carver at the Centre’s workshop said a block is inspected and gauged from all 4 sides to find where its grain aligns before it is worked, since one mistake destroys the piece and wastes days of",
-    "now": "Before it is worked, a block is inspected and gauged from all 4 sides to find where its grain aligns, a carver said, since one mistake destroys the piece and wastes days of",
+    "now": "Before it is worked, a block is inspected and gauged from all 4 sides to find where its grain aligns, an Odisha stone carver at the Centre’s workshop said, since one mistake destroys the piece and wastes days of",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-flaw-price",
     "was": "An Odisha stone carver at the Centre’s workshop said that when stone is soft, damp or defective, what should be completed in 1 day takes 4",
-    "now": "When stone is soft, damp or defective, a carver said, what should be completed in 1 day takes 4",
+    "now": "When stone is soft, damp or defective, an Odisha stone carver at the Centre’s workshop said, what should be completed in 1 day takes 4",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-which-mountain",
     "was": "An Odisha stone carver at the Centre’s workshop said stone differs with the mountain it comes out of, and that since stone from one mountain once turned out bad, carvers ask those who bring stone which mountain it came",
-    "now": "Stone differs with the mountain it comes out of. Stone from one mountain once turned out bad, a carver said, and since then carvers ask those who bring stone which mountain it came",
+    "now": "Stone differs with the mountain it comes out of. Stone from one mountain once turned out bad, an Odisha stone carver at the Centre’s workshop said, and since then carvers ask those who bring stone which mountain it came",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -965,70 +1228,70 @@
     "page": "konark-stone-carving",
     "figure": "fig-stone-road",
     "was": "An Odisha stone carver at the Centre's workshop said stone that costs 1 rupee near the quarry costs at least 8 to 10 rupees per kg by the time it reaches the carver, after 3 or 4 checkpoints, loading, unloading, the truck and a",
-    "now": "Stone that costs 1 rupee near the quarry costs at least 8 to 10 rupees per kg by the time it reaches the carver, a carver said, after 3 or 4 checkpoints, loading, unloading, the truck and a",
+    "now": "Stone that costs 1 rupee near the quarry costs at least 8 to 10 rupees per kg by the time it reaches the carver, an Odisha stone carver at the Centre’s workshop said, after 3 or 4 checkpoints, loading, unloading, the truck and a",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-moving-block",
     "was": "An Odisha stone carver at the Centre's workshop said 5 to 7 carvers lift a 4- or 5-foot stone by propping it with a sabal, a lever, and placing pethia stones beneath, since a crane costs a",
-    "now": "It takes 5 to 7 carvers to lift a 4- or 5-foot stone, a carver said, propping it with a sabal, a lever, and placing pethia stones beneath, since a crane costs a",
+    "now": "It takes 5 to 7 carvers to lift a 4- or 5-foot stone, an Odisha stone carver at the Centre’s workshop said, propping it with a sabal, a lever, and placing pethia stones beneath, since a crane costs a",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-moving-block",
     "was": "An Odisha stone carver at the Centre's workshop said big stones are rolled on kila, wooden logs, and that 7 to 8, 5 or 4 people together flip a stone over to work",
-    "now": "Big stones are rolled on kila, wooden logs, a carver said, and 7 to 8, 5 or 4 people together flip a stone over to work",
+    "now": "Big stones are rolled on kila, wooden logs, an Odisha stone carver at the Centre’s workshop said, and 7 to 8, 5 or 4 people together flip a stone over to work",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-quarry-rules",
     "was": "An Odisha stone carver at the Centre's workshop said the government stopped stone mining by not opening the quarries for auction, so those who supply the stone smuggle out a little now and",
-    "now": "The government stopped stone mining by not opening the quarries for auction, a carver said, so those who supply the stone smuggle out a little now and",
+    "now": "The government stopped stone mining by not opening the quarries for auction, an Odisha stone carver at the Centre’s workshop said, so those who supply the stone smuggle out a little now and",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-quarry-rules",
     "was": "An Odisha stone carver at the Centre's workshop said the mines of Kendujhri stone in Odisha's Kendujhri District closed down, as did those of kochila, a soft stone, and of green stone, traders saying the forest would be",
-    "now": "The mines of Kendujhri stone in Odisha’s Kendujhri District closed down, a carver said, as did those of kochila, a soft stone, and of green stone, traders saying the forest would be",
+    "now": "The mines of Kendujhri stone in Odisha’s Kendujhri District closed down, an Odisha stone carver at the Centre’s workshop said, as did those of kochila, a soft stone, and of green stone, traders saying the forest would be",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-carver-stock",
     "was": "An Odisha stone carver at the Centre's workshop said small artisans can stock at most 5 or 10 quintals of stone, pieces within 1 foot, so a 4-foot sculpture cannot be made in the",
-    "now": "Small artisans can stock at most 5 or 10 quintals of stone, pieces within 1 foot, a carver said, so a 4-foot sculpture cannot be made in the",
+    "now": "Small artisans can stock at most 5 or 10 quintals of stone, pieces within 1 foot, an Odisha stone carver at the Centre’s workshop said, so a 4-foot sculpture cannot be made in the",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-carver-stock",
     "was": "An Odisha stone carver at the Centre's workshop said stone comes by truck to Bhubaneswar or Puri, where carvers buy from an agent, because a truckload bought directly needs at least 5 to 7 lakh",
-    "now": "Stone comes by truck to Bhubaneswar or Puri, where carvers buy from an agent, a carver said, because a truckload bought directly needs at least 5 to 7 lakh",
+    "now": "Stone comes by truck to Bhubaneswar or Puri, where carvers buy from an agent, an Odisha stone carver at the Centre’s workshop said, because a truckload bought directly needs at least 5 to 7 lakh",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-truing-base",
     "was": "An Odisha stone carver at the Centre’s workshop said a 5-foot stone is sized with no machines, only a pointed chisel and hammer, first truing the base that sits on the ground against an L-shaped motam or a large",
-    "now": "A 5-foot stone is sized with no machines, only a pointed chisel and hammer, a carver said. First comes the base that sits on the ground, trued against an L-shaped motam or a large",
+    "now": "A 5-foot stone is sized with no machines, only a pointed chisel and hammer, an Odisha stone carver at the Centre’s workshop said. First comes the base that sits on the ground, trued against an L-shaped motam or a large",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-centre-line",
     "was": "An Odisha stone carver at the Centre’s workshop said that if the stone is 4 feet in length, a 2-foot wide stone is needed for",
-    "now": "If the stone is 4 feet in length, a carver said, a 2-foot wide stone is needed for",
+    "now": "If the stone is 4 feet in length, an Odisha stone carver at the Centre’s workshop said, a 2-foot wide stone is needed for",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-proportion",
     "was": "A carver at the Centre’s workshop said a murti has specific proportions and measurements, learned from the father and kept in mind while carving, though they cannot be explained to anyone in",
-    "now": "A murti has specific proportions and measurements, learned from the father and kept in mind while carving, a carver said, though they cannot be explained to anyone in",
+    "now": "A murti has specific proportions and measurements, learned from the father and kept in mind while carving, a carver at the Centre’s workshop said, though they cannot be explained to anyone in",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -1042,21 +1305,7 @@
     "page": "konark-stone-carving",
     "figure": "fig-pointing",
     "was": "An Odisha stone carver at the Centre’s workshop said a large commission is first modelled in clay, then cast in fibre once the clay model is approved, and only then carved in stone, enlarged accurately with a three-dimensional pointing",
-    "now": "A large commission is first modelled in clay, then cast in fibre once the clay model is approved, a carver said. Only then is it carved in stone, enlarged accurately with a three-dimensional pointing",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "making",
-    "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, and then the piece is rubbed down, which means cleaning it",
-    "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, a carver said, and then the piece is rubbed down, which means cleaning it",
-    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
-  },
-  {
-    "page": "konark-stone-carving",
-    "figure": "making",
-    "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece the carvers can reproduce",
-    "now": "By keeping one finished piece, a carver said, the carvers can reproduce",
+    "now": "A large commission is first modelled in clay, then cast in fibre once the clay model is approved, an Odisha stone carver at the Centre’s workshop said. Only then is it carved in stone, enlarged accurately with a three-dimensional pointing",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -1070,35 +1319,35 @@
     "page": "konark-stone-carving",
     "figure": "fig-machine-hand",
     "was": "Odisha stone carvers at the Centre’s workshop said a machine can clean out a murti’s nooks and corners but cannot carve the Konark designs, which only the hand can do; one called machine work all Western-art",
-    "now": "A machine can clean out a murti’s nooks and corners but cannot carve the Konark designs, which only the hand can do, carvers said; one called machine work all Western-art",
+    "now": "A machine can clean out a murti’s nooks and corners but cannot carve the Konark designs, which only the hand can do, Odisha stone carvers at the Centre’s workshop said; one called machine work all Western-art",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-finish",
     "was": "An Odisha stone carver at the Centre’s workshop said sandpaper runs from 36 paper to 3000 paper, but 3000 is not used on soft",
-    "now": "Sandpaper runs from 36 paper to 3000 paper, a carver said, but 3000 is not used on soft",
+    "now": "Sandpaper runs from 36 paper to 3000 paper, an Odisha stone carver at the Centre’s workshop said, but 3000 is not used on soft",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-repairs",
     "was": "An Odisha stone carver at the Centre’s workshop said a part that breaks off is joined back, and where it has turned completely to dust, its own stone dust is mixed into an adhesive such as Araldite and applied over it before the carving goes",
-    "now": "A part that breaks off is joined back, a carver said. Where it has turned completely to dust, its own stone dust is mixed into an adhesive such as Araldite and applied over it before the carving goes",
+    "now": "A part that breaks off is joined back, an Odisha stone carver at the Centre’s workshop said. Where it has turned completely to dust, its own stone dust is mixed into an adhesive such as Araldite and applied over it before the carving goes",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-blow-too-many",
     "was": "An Odisha stone carver at the Centre’s workshop said the most critical stage is carving the designs at the end, done very lightly and with patience, because if the tool goes slightly askew the piece",
-    "now": "The most critical stage is carving the designs at the end, a carver said, done very lightly and with patience, because if the tool goes slightly askew the piece",
+    "now": "The most critical stage is carving the designs at the end, an Odisha stone carver at the Centre’s workshop said, done very lightly and with patience, because if the tool goes slightly askew the piece",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-two-kits",
     "was": "An Odisha stone carver at the Centre’s workshop said the die grinder, the cutter and a ghasa machine came from outside in the last 10 years or so, while most work is still done with the gunati, the diamond, the tanki and the wooden",
-    "now": "The die grinder, the cutter and a ghasa machine came from outside in the last 10 years or so, a carver said, while most work is still done with the gunati, the diamond, the tanki and the wooden",
+    "now": "The die grinder, the cutter and a ghasa machine came from outside in the last 10 years or so, an Odisha stone carver at the Centre’s workshop said, while most work is still done with the gunati, the diamond, the tanki and the wooden",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -1112,14 +1361,14 @@
     "page": "konark-stone-carving",
     "figure": "fig-mallet-hammer",
     "was": "An Odisha stone carver at the Centre’s workshop said a wooden mallet is used on soft stone and a different hammer on hard",
-    "now": "Soft stone takes a wooden mallet, a carver said, and a different hammer goes to hard",
+    "now": "Soft stone takes a wooden mallet, an Odisha stone carver at the Centre’s workshop said, and a different hammer goes to hard",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-blacksmith",
     "was": "Odisha stone carvers at the Centre’s workshop said a specialised chisel reaches the workshop only when a blacksmith makes and supplies it, and that in Puri the blacksmith is one family of five",
-    "now": "A specialised chisel reaches the workshop only when a blacksmith makes and supplies it, carvers said, and in Puri the blacksmith is one family of five",
+    "now": "A specialised chisel reaches the workshop only when a blacksmith makes and supplies it, Odisha stone carvers at the Centre’s workshop said, and in Puri the blacksmith is one family of five",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -1133,35 +1382,35 @@
     "page": "konark-stone-carving",
     "figure": "fig-diamond-brass",
     "was": "An Odisha stone carver at the Centre’s workshop said diamond tools, small diamond particles joined by brass brazing, are not available locally but are available in",
-    "now": "Diamond tools, small diamond particles joined by brass brazing, are not available locally, a carver said, but are available in",
+    "now": "Diamond tools, small diamond particles joined by brass brazing, are not available locally, an Odisha stone carver at the Centre’s workshop said, but are available in",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-lime-tamarind",
     "was": "An Odisha stone carver at the Centre's workshop said the artisans of temples like Konark and Puri made their adhesive by boiling or processing lime with tamarind",
-    "now": "The artisans of temples like Konark and Puri made their adhesive themselves, a carver said, by boiling or processing lime with tamarind",
+    "now": "The artisans of temples like Konark and Puri made their adhesive themselves, an Odisha stone carver at the Centre’s workshop said, by boiling or processing lime with tamarind",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-lime-tamarind",
     "was": "An Odisha stone carver at the Centre's workshop said wood apple glue, tamarind seed glue and glues made with jaggery and other traditional sticky mixtures were used before ready-made company",
-    "now": "Wood apple glue, tamarind seed glue and glues made with jaggery and other traditional sticky mixtures were used, a carver said, before ready-made company",
+    "now": "Wood apple glue, tamarind seed glue and glues made with jaggery and other traditional sticky mixtures were used, an Odisha stone carver at the Centre’s workshop said, before ready-made company",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-block-not-god",
     "was": "An Odisha stone carver at the Centre’s workshop said trucks of stone are not let through the checkpoint gate, and are released if a bribe is",
-    "now": "Trucks of stone are not let through the checkpoint gate, a carver said, and are released if a bribe is",
+    "now": "Trucks of stone are not let through the checkpoint gate, an Odisha stone carver at the Centre’s workshop said, and are released if a bribe is",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
     "page": "konark-stone-carving",
     "figure": "fig-murti-price",
     "was": "An Odisha stone carver at the Centre’s workshop said a piece costs stone at 60 rupees a kilo, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
-    "now": "A piece costs stone at 60 rupees a kilo, a carver said, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
+    "now": "A piece costs stone at 60 rupees a kilo, an Odisha stone carver at the Centre’s workshop said, 8 to 15 days of labour at 500 to 1,000 rupees a day, and an intermediary’s margin of 500",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -1175,7 +1424,7 @@
     "page": "konark-stone-carving",
     "figure": "fig-two-clouds",
     "was": "An Odisha stone carver at the Centre’s workshop said young workers on machines breathe in more dust the faster the work comes out, and hand work breathes in",
-    "now": "Young workers on machines breathe in more dust the faster the work comes out, a carver said, and hand work breathes in",
+    "now": "Young workers on machines breathe in more dust the faster the work comes out, an Odisha stone carver at the Centre’s workshop said, and hand work breathes in",
     "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
   },
   {
@@ -1272,6 +1521,30 @@
     "page": "konark-stone-carving",
     "moved": "The Centre’s film follows another piece",
     "reason": "The line stands with the stills it speaks of."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "An Odisha stone carver at the Centre’s workshop said that after roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, and then the piece is rubbed down, which means cleaning it",
+    "now": "After roughing out, the jewellery, eyes, lips, nose, body and fingers are shaped, a carver said, and then the piece is rubbed down, which means cleaning it",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "figure": "fig-murti-stages",
+    "was": "An Odisha stone carver at the Centre’s workshop said that by keeping one finished piece the carvers can reproduce",
+    "now": "By keeping one finished piece, a carver said, the carvers can reproduce",
+    "reason": "The finding stands first and the carver follows; every number, name and condition is kept."
+  },
+  {
+    "page": "konark-stone-carving",
+    "moved": "A carved stone Buddha head on a stepped base, outdoors",
+    "reason": "The credits stand in the order of the page, where the wheel now comes first."
+  },
+  {
+    "page": "konark-stone-carving",
+    "redrawn": "fig-how-many",
+    "reason": "Each count is tied to its own source line, so that on a wide window it stands at the end of its own leader; every line, number and word is there."
   },
   {
     "page": "mahabalipuram-stone-sculpture",
@@ -1595,6 +1868,11 @@
     "was": "A Nizamabad black potter at the Centre’s 2026 workshop said a pot set out in the sun is held and looked at to check whether it is ready for the next step, and then whether it is ready for the coating and for the",
     "now": "A pot set out in the sun is held and looked at to check whether it is ready for the next step, a Nizamabad black potter at the Centre’s 2026 workshop said, and then whether it is ready for the coating and for the",
     "reason": "Reworded: the finding comes first and the speaker after it; same fact, same source, same conditions."
+  },
+  {
+    "page": "nizamabad-black-pottery",
+    "redrawn": "fig-kharad",
+    "reason": "A hand now holds the scraper, thumb over it and fingers under it. Every label, the time line and the slider stay."
   },
   {
     "page": "sanganeri-hand-block-printing",
@@ -2230,11 +2508,6 @@
     "page": "udayagiri-wooden-cutlery",
     "redrawn": "fig-hist-line",
     "reason": "The same line told with spoons across the whole width: many, one, two, then a field that fills; the hourglass and all its words stand under it, open on a press"
-  },
-  {
-    "page": "udayagiri-wooden-cutlery",
-    "redrawn": "fig-mk-stages",
-    "reason": "Four stills of the film stand large beside the seven boards just above, and the same four moments, drawn from them, take their places here; every word kept"
   },
   {
     "page": "udayagiri-wooden-cutlery",
