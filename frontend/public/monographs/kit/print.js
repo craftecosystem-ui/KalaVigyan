@@ -127,12 +127,14 @@
     if (!button || button.getAttribute('aria-disabled')) return;
     var words = button.querySelector('span');
     var label = words.textContent;
+    var top = button.getBoundingClientRect().top;
     button.setAttribute('aria-disabled', 'true');
     words.textContent = 'Drawing every figure';
     ready().then(function () { window.print(); }).finally(function () {
       undressed();
       words.textContent = label;
       button.removeAttribute('aria-disabled');
+      window.scrollBy({ top: button.getBoundingClientRect().top - top, behavior: 'instant' });
     });
   });
 })();

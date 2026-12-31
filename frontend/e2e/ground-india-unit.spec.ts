@@ -32,7 +32,7 @@ function sheets(): string {
 
 function markup(): string {
   const map = renderToStaticMarkup(createElement(GroundMap, { frame, pins: [], deposits: [], radiusKm: 50, title: "T", description: "D", places }));
-  return `<!doctype html><html lang="en"><head><style>${sheets()}</style></head><body><main id="kv-main"><div>${map}</div><p id="drawing" data-drawing="themed">D</p><p id="stage" class="fig-stage" data-drawing="vat">D</p></main></body></html>`;
+  return `<!doctype html><html lang="en"><head><style>${sheets()}\n.bx-mb button { font: inherit; }\nmain { font: 400 19px/1.6 serif; }</style></head><body><main id="kv-main"><div class="bx-mb">${map}</div><p id="drawing" data-drawing="themed">D</p><p id="stage" class="fig-stage" data-drawing="vat">D</p></main></body></html>`;
 }
 
 async function opened(page: Page, width: number, scheme: (typeof SCHEMES)[number]): Promise<void> {
@@ -92,4 +92,19 @@ test("the site's sheets hide only the stages of a drawing that waits for its pag
   await opened(page, WIDTHS[0], SCHEMES[0]);
   await expect(page.locator("#drawing")).toBeVisible();
   await expect(page.locator("#stage")).toBeHidden();
+});
+
+test("the map's keys keep the size of a label where a page sets its buttons in the reading face", async ({ page }) => {
+  await opened(page, WIDTHS[0], SCHEMES[0]);
+  const key = page.getByRole("button", { name: "On the map of India", exact: true });
+  const [size, label] = await key.evaluate((el) => {
+    const probe = document.createElement("span");
+    probe.style.fontSize = "var(--text-label)";
+    el.append(probe);
+    const sizes = [getComputedStyle(el).fontSize, getComputedStyle(probe).fontSize];
+    probe.remove();
+    return sizes;
+  });
+  expect(size).toBe(label);
+  expect(Number.parseFloat(size)).toBeLessThan(16);
 });
