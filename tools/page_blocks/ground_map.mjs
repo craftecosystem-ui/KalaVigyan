@@ -9,7 +9,7 @@ const SMALLEST = 3;
 const KM_PER_DEGREE = (Math.PI * 6371.0088) / 180;
 const RADIUS_KM = 6371.0088;
 const BREAKS = [100, 300, 600, 1000, 2000, 4000];
-const ROLES = { PRACTISED: "practised", ORIGIN: "origin", HISTORIC_CENTRE: "historic centre", MATERIAL_SOURCE: "material source", MARKET: "market", MIGRATED_FROM: "migrated from", MIGRATED_TO: "migrated to" };
+const ROLES = { PRACTISED: "practised here", ORIGIN: "named as its origin", HISTORIC_CENTRE: "a historic centre", MATERIAL_SOURCE: "a source of its material", MARKET: "a market", MIGRATED_FROM: "makers came from here", MIGRATED_TO: "makers came here" };
 const WORDS = { Aluminum: "aluminium" };
 const SHAPES = [
   [[-0.85, -0.85], [0.85, -0.85], [0.85, 0.85], [-0.85, 0.85]],
@@ -117,6 +117,10 @@ const areas = (list, view, smallest = SMALLEST) =>
       return `${drawn([...simpler(ring.slice(0, half + 1)).slice(0, -1), ...simpler([...ring.slice(half), ring[0]]).slice(0, -1)])}Z`;
     })
     .join("");
+const covers = (list, view) => {
+  const frame = (view.width + 2 * MARGIN) * (view.height + 2 * MARGIN);
+  return list.map((ring) => clipped(ring.map(view.at), view)).reduce((sum, ring) => sum + (ring.length > 2 ? area(ring) : 0), 0) > frame * 0.995;
+};
 const lines = (list, view) => list.flatMap((line) => runs(line.map(view.at), view)).map((run) => drawn(simpler(run))).join("");
 
 const step = (low) => (low === null ? 1 : BREAKS.indexOf(low) + 2);
@@ -124,13 +128,15 @@ const height = ({ lowM, highM }) => (lowM === null ? `below ${figures(highM ?? 1
 const riverWidth = (rank) => (rank <= 3 ? 1.9 : rank <= 6 ? 1.35 : rank <= 8 ? 0.95 : 0.7);
 const symbol = (index, x, y, size) => `${SHAPES[index].map(([dx, dy], at) => `${at ? "L" : "M"}${(x + dx * size).toFixed(1)} ${(y + dy * size).toFixed(1)}`).join("")}Z`;
 
-function districtsOf(ground) {
+function districtsOf(block, ground) {
   const held = new Map();
   for (const place of ground.places) {
     const key = `${place.district}|${place.state}`;
     held.set(key, { ...(held.get(key) ?? place), places: [...(held.get(key)?.places ?? []), place] });
   }
-  return [...held.values()];
+  const practised = (one) => one.places.filter((place) => place.roles.includes("PRACTISED")).length;
+  const rank = (one) => (one.district === block.first ? Infinity : practised(one));
+  return [...held.values()].sort((a, b) => (rank(a) === rank(b) ? b.places.length - a.places.length : rank(b) - rank(a)));
 }
 
 const outlineOf = (shapes, { longitude, latitude }) => rings(shapes.find(({ centroid }) => Math.abs(centroid[0] - longitude) < 0.0011 && Math.abs(centroid[1] - latitude) < 0.0011)?.rings ?? []);
@@ -194,15 +200,17 @@ function map(block, ground, districts) {
 
 function legend(ground) {
   const swatch = (inner) => `<svg viewBox="0 0 22 14" aria-hidden="true" focusable="false">${inner}</svg>`;
-  const lows = [null, ...ground.frame.bands.map((band) => band.lowM)];
+  const view = viewOf(ground.frame);
+  const lows = [...(covers(ground.frame.bands[0]?.rings ?? [], view) ? [] : [null]), ...ground.frame.bands.map((band) => band.lowM)];
+  const sea = ground.frame.lakes.length || !covers([...indiaRings().flat(), ...boundary("neighbours.json").countries.flatMap((country) => rings(country.rings))], view);
   const heights = lows.map((low) => `<li>${swatch(`<rect class="mk-gm-${step(low)} mk-gm-b" x="1" y="1" width="20" height="12"/>`)}${height({ lowM: low, highM: BREAKS[step(low) - 1] ?? null })}</li>`);
   const kinds = [...new Set(ground.deposits.map((site) => site.classIndex))].sort().map((index) => `<li>${swatch(`<path class="mk-gm-m" d="${symbol(index, 11, 7, 5)}" fill="var(--mk-m${index + 1})"/>`)}${ground.classes[index].label}, a deposit on record</li>`);
   const marks = [
-    `<li>${swatch(`<path class="mk-gm-d mk-gm-key" d="M1 1H21V13H1Z"/>`)}A district of the craft; the cross is its middle</li>`,
+    `<li>${swatch(`<path class="mk-gm-d mk-gm-key" d="M1 1H21V13H1Z"/>`)}A district named here; the cross is its middle</li>`,
     `<li>${swatch(`<path class="mk-gm-r" d="M1 7H21"/>`)}${ground.radiusKm} km from that middle</li>`,
     `<li>${swatch(`<path class="mk-gm-riv" stroke-width="1.9" d="M1 7H21"/>`)}Large river</li>`,
     ...(ground.named ?? []).map((river) => `<li>${swatch(`<path class="mk-gm-riv mk-gm-nr" d="M1 7H21"/>`)}${river.name}, a river the sources name</li>`),
-    `<li>${swatch(`<rect class="mk-gm-sea mk-gm-b" x="1" y="1" width="20" height="12"/>`)}Sea, large lake or reservoir</li>`,
+    ...(sea ? [`<li>${swatch(`<rect class="mk-gm-sea mk-gm-b" x="1" y="1" width="20" height="12"/>`)}Sea, large lake or reservoir</li>`] : []),
     ...(ground.salt ? [`<li>${swatch(`<rect class="mk-gm-s mk-gm-b" x="1" y="1" width="20" height="12"/><circle cx="6" cy="5" r="0.8"/><circle cx="11" cy="9" r="0.8"/><circle cx="16" cy="5" r="0.8"/>`)}Salt flat</li>`] : []),
   ];
   return `<ul class="mk-gm-legend">${[...heights, ...marks, ...kinds].join("")}</ul>`;
@@ -258,7 +266,7 @@ function credits(block, ground) {
 export function groundMap(block, file, figure) {
   const ground = JSON.parse(readFileSync(join(dirname(file), "ground.json"), "utf8"));
   ground.salt = Boolean(areas(rings(RANN_RINGS), viewOf(ground.frame)));
-  const held = districtsOf(ground);
+  const held = districtsOf(block, ground);
   const count = ground.places.length;
   const middle = held.length === 1 ? "the middle of the district" : `the middle of each of the ${held.length} districts`;
   const dek = `Relief in elevation bands, large rivers and lakes, and every mineral deposit on record within ${ground.radiusKm} km of ${middle} named below. The ${count} places are known here by the district only, not by points of their own.${ground.deposits.length ? "" : " No deposit is on record there."}`;
