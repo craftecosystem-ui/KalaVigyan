@@ -43,7 +43,7 @@ class Page:
         counted = Counter(index for word in wanted for index in self.held.get(word, ()))
         if not counted:
             return 0.0, wanted, ""
-        index, shared = counted.most_common(1)[0]
+        index, shared = min(counted.items(), key=lambda held: (-held[1], held[0]))
         words, text = self.blocks[index]
         return shared / len(wanted), wanted - words, text
 
