@@ -1836,9 +1836,4 @@ main#kv-main:has(.fig-stage.bleed) {
     orphans: 3;
     widows: 3;
   }
-
-  .kv-wide .kv-btn,
-  .kv-wide input[type="range"] {
-    display: none;
-  }
 }
