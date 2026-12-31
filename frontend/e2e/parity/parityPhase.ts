@@ -20,3 +20,19 @@ export async function alignPhase(approved: Page, rendered: Page): Promise<number
   if (margin > 0) await rendered.addStyleTag({ content: `#kv-main { margin-block-start: ${margin}px; }` });
   return margin;
 }
+
+async function elementTop(page: Page, selector: string): Promise<number> {
+  return page.locator(selector).first().evaluate((element) => element.getBoundingClientRect().top + window.scrollY);
+}
+
+export async function alignElement(approved: Page, rendered: Page, selector: string): Promise<number> {
+  const base = await rendered.evaluate(() => {
+    const shell = document.getElementById("kv-main");
+    if (!shell) return 0;
+    shell.style.removeProperty("margin-block-start");
+    return parseFloat(getComputedStyle(shell).marginBlockStart) || 0;
+  });
+  const margin = phaseMargin(await elementTop(approved, selector), await elementTop(rendered, selector));
+  if (margin > 0) await rendered.evaluate((px) => document.getElementById("kv-main")?.style.setProperty("margin-block-start", `${px}px`), base + margin);
+  return margin;
+}

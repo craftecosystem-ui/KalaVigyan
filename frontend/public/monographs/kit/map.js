@@ -106,9 +106,16 @@
         var dx = Math.max(spot.left - mark.x, 0, mark.x - spot.right), dy = Math.max(spot.top - mark.y, 0, mark.y - spot.bottom), gap = Math.sqrt(dx * dx + dy * dy) / perPx;
         if (gap < far) { far = gap; best = mark; }
       });
+      spot.far = best ? far : Infinity;
       spot.x = best ? best.x : (spot.left + spot.right) / 2;
       spot.y = best ? best.y : (spot.top + spot.bottom) / 2;
     });
+    words.forEach(function (spot) {
+      if (!spot.el.kvRun) return;
+      var label = words.filter(function (one) { return one.el.kvRun === spot.el.kvRun; }), host = label.reduce(function (near, one) { return one.far < near.far ? one : near; });
+      label.forEach(function (one) { one.shared = [host.x, host.y]; });
+    });
+    words.forEach(function (spot) { if (spot.shared) { spot.x = spot.shared[0]; spot.y = spot.shared[1]; } });
     return marks.concat(words).map(function (spot) {
       var back = into.multiply(spot.el.parentNode.getCTM()).inverse();
       return { el: spot.el, base: spot.el.kvmBase === undefined ? (spot.el.kvmBase = spot.el.getAttribute('transform') || '') : spot.el.kvmBase, x: back.a * spot.x + back.c * spot.y + back.e, y: back.b * spot.x + back.d * spot.y + back.f };
@@ -217,13 +224,14 @@
         taken.push([l - k, t, l + k, b], [r - k, t, r + k, b], [l, t - k, r, t + k], [l, b - k, r, b + k]);
       }
       function inside(box) { return box[0] > now[0] + 3 * k && box[2] < now[0] + now[2] - 3 * k && box[1] > now[1] + 3 * k && box[3] < now[1] + now[3] - 3 * k; }
+      function onOurs(box) { return [box[0], (box[0] + box[2]) / 2, box[2]].some(function (x) { var point = svg.createSVGPoint(); point.x = x; point.y = (box[1] + box[3]) / 2; return within.some(function (name) { return shapes[name].isPointInFill(point); }); }); }
       function clear(box) { return taken.every(function (other) { return box[2] < other[0] || box[0] > other[2] || box[3] < other[1] || box[1] > other[3]; }); }
       function written(text, kind, size) {
         var el = make('text', { 'class': kind, 'font-size': size, 'stroke-width': 3.2 * k }, names), wide = 0;
         var rows = text.split('\n').map(function (row) { var line = make('tspan', {}, el); line.textContent = row; wide = Math.max(wide, line.getComputedTextLength()); return line; });
         return { el: el, rows: rows, w: wide, h: rows.length * size * 1.12, size: size };
       }
-      function put(text, kind, spots, room, must) {
+      function put(text, kind, spots, room, must, apart) {
         var broken = text.lastIndexOf(' ') < 0 ? null : text.replace(/^(.{4,}?) (?=\S)(?!and )/, '$1\n'), size = (kind === 'is-place' ? 13 : kind ? 12.5 : 11.5) * em, first = null;
         var forms = broken && broken !== text ? [text, broken] : [text];
         for (var f = 0; f < forms.length; f += 1) {
@@ -231,7 +239,7 @@
           if (!room || set.w <= room * (f ? 1.9 : 1.15)) for (var i = 0; i < spots.length; i += 1) {
             var cx = spots[i][0] + (spots[i][2] || 0) * set.w / 2, cy = spots[i][1], box = [cx - set.w / 2 - pad, cy - set.h / 2 - pad, cx + set.w / 2 + pad, cy + set.h / 2 + pad];
             if (inside(box) && !first) first = [forms[f], cx, cy, box];
-            if (inside(box) && clear(box)) { stand(set, cx, cy, box); return; }
+            if (inside(box) && clear(box) && !(apart && onOurs(box))) { stand(set, cx, cy, box); return; }
           }
           names.removeChild(set.el);
         }
@@ -274,7 +282,7 @@
           return shapes[state.name].isPointInFill(point);
         });
         if (ours && o.states) spots = little(state).concat(spots); else if (ours) spots.push([a[0] - 4 * k, mid, -1], [b[0] + 4 * k, mid, 1], [(a[0] + b[0]) / 2, b[1] + 10 * k], [(a[0] + b[0]) / 2, a[1] - 10 * k]);
-        put(state.name, ours ? 'is-own' : '', spots, ours ? 0 : rank(state) ? 1e9 : b[0] - a[0], ours);
+        put(state.name, ours ? 'is-own' : '', spots, ours ? 0 : rank(state) ? 1e9 : b[0] - a[0], ours, !!o.states && !ours);
       });
     }
     function mark(step) {
@@ -430,6 +438,7 @@
     if ('ResizeObserver' in window) new ResizeObserver(function () { draw(now); }).observe(svg);
     if (o.own !== false) {
       layers().forEach(function (layer) { layer.style.setProperty('--k', (home[2] / px()).toFixed(4)); });
+      if (window.KV && window.KV.lines && svg.hasAttribute('data-fit')) window.KV.lines(svg);
       measured();
       if (o.loose && 'MutationObserver' in window) new MutationObserver(function () { stale = true; draw(now); }).observe(svg, { childList: true });
     }

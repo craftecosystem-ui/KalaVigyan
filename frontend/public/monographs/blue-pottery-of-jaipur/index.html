@@ -1972,6 +1972,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-pot-layers .pl-h { font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); margin-bottom: 4px; }
 #fig-pot-layers svg { width: 100%; display: block; }
 #fig-pot-layers .pl-full { display: none; }
+#fig-pot-layers .pl-keyl li { list-style: decimal; }
 #fig-pot-layers .pl-keyl { margin: var(--space-2) 0 0; padding-inline-start: 1.6em; display: grid; gap: 2px; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
 @media (min-width: 640px) { #fig-pot-layers .pl-full { display: inline; } #fig-pot-layers .pl-num, #fig-pot-layers .pl-keyl { display: none; } }
 #fig-pot-layers .pl-lead { fill: none; stroke: var(--ink-1); stroke-width: 1; vector-effect: non-scaling-stroke; }
@@ -2048,6 +2049,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-pot-motifs .pm-ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #fig-pot-motifs .pm-pin { position: absolute; inset-inline-start: var(--x); inset-block-start: var(--y); transform: translate(-50%, -50%); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--ink-1); background: var(--ground); color: var(--ink-1); font: 600 var(--text-caption)/1 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; box-shadow: 0 0 0 2px var(--ground); }
 #fig-pot-motifs .pm-pin-k { position: static; transform: none; display: inline-grid; margin-inline-end: var(--space-2); vertical-align: middle; }
+@media (max-width: 767px) { #fig-pot-motifs .pm-ph[style*="1275"] { width: 57%; margin-inline: auto; } }
 #fig-pot-motifs .pm-what { margin-top: var(--space-2); font: italic 400 var(--text-label)/1.4 var(--font-reading); color: var(--ink-2); }
 #fig-pot-motifs .pm-calls { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: var(--space-2); }
 #fig-pot-motifs .pm-calls li { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: var(--space-2); padding: 2px 4px; border-radius: 2px; }
@@ -2063,7 +2065,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (min-width: 768px) { #fig-pot-motifs .pm-board { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6) var(--space-5); } }
 @media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-pot-motifs .pm-pin, :root:not([data-reduced-motion="true"]) #fig-pot-motifs .pm-calls li { transition: opacity var(--dur-state) var(--ease-out), background-color var(--dur-state) var(--ease-out); } }
 @media print { #fig-pot-motifs .fig-key { display: none; } }
-@media print { #fig-pot-layers .pl-seg { display: none; } #fig-pot-layers .pl-panels { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } #fig-pot-layers .pl-panels[data-show] .pl-panel[data-state] { display: block; } #fig-gi-pot .gp-stage[data-live] .gp-art { opacity: 1; } #fig-gi-pot .gp-stage canvas, #fig-gi-pot .gp-pins, #fig-gi-pot .gp-play { display: none; } }
+@media print { #fig-pot-layers .pl-seg { display: none; } #fig-pot-layers .pl-full { display: none; } #fig-pot-layers .pl-num { display: inline; } #fig-pot-layers .pl-keyl { display: grid; } #fig-pot-layers .pl-panels { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } #fig-pot-layers .pl-panels[data-show] .pl-panel[data-state] { display: block; } #fig-gi-pot .gp-stage[data-live] .gp-art { opacity: 1; } #fig-gi-pot .gp-stage canvas, #fig-gi-pot .gp-pins, #fig-gi-pot .gp-play { display: none; } }
 #pot .bp-more { margin-top: var(--space-2); }
 #pot .bp-more > summary { display: inline-flex; align-items: center; min-height: var(--control-h-sm); padding: 0 12px; border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 500 var(--text-label)/1 var(--font-ui); cursor: pointer; list-style: none; }
 #pot .bp-more > summary::-webkit-details-marker { display: none; }
@@ -2158,6 +2160,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-not-thrown svg.nt-wheel[data-fit] .lab.strong[x="8"][y="113"] { transform: translateY(-3.5px); }
 #fig-not-thrown svg.nt-wheel[data-fit] .lab.strong[x="8"][y="305"] { transform: translateY(-3.5px); }
 #fig-not-thrown svg.nt-wheel[data-fit] .lab.strong[x="8"][y="209"] { transform: translateY(-3px); }
+#fig-not-thrown svg.nt-wheel .lab[x="168"][y="238"] { text-anchor: start; transform: translate(-11px, -18px); }
 #fig-not-thrown svg.nt-wheel { max-width: 600px; margin-inline: auto; display: block; }
 #fig-not-thrown .nt-grid { display: grid; gap: var(--space-6); }
 #fig-not-thrown .nt-film { min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--rule); }
@@ -2283,6 +2286,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-making-stages .mg-cuts { margin-block: var(--space-4); }
 #fig-making-stages .mg-cuts-h { font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); margin-bottom: var(--space-2); }
 #fig-making-stages .mg-cuts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); max-width: 760px; }
+#fig-making-stages .mg-cs { display: block; white-space: nowrap; }
 #fig-making-stages .mg-cuts li { font: 500 var(--text-caption)/1.3 var(--font-ui); color: var(--ink-2); text-align: center; }
 #fig-making-stages .mg-cut { display: grid; place-items: center; height: 104px; margin-bottom: 6px; padding: 6px; background: #e6e9e2; }
 #fig-making-stages .mg-cut img { display: block; width: auto; height: auto; max-width: 100%; max-height: 92px; }
@@ -3012,6 +3016,9 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-drying-roof .yr-b { fill: var(--raised); stroke: var(--ink-1); stroke-width: 0.6; }
 @media (min-width: 1024px) { #fig-palette-mines .pm-row { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: var(--space-6); } #fig-palette-mines .pm-row > svg { max-width: none; } #fig-palette-mines .pal { margin-top: 0; grid-template-columns: 1fr; } }
 @media (min-width: 1024px) { #fig-jeypoorite .jp-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); } #fig-jeypoorite .jp-row > svg { max-width: none; } #fig-jeypoorite .spec { margin-top: 5px; } }
+#why-jaipur .kv-fold:has(> .src-line:not([data-src-line])) > summary .kv-fold-t::after { content: " of the map"; }
+#why-jaipur #fig-drying-roof .kv-fold:has(> .src-line:not([data-src-line])) > summary .kv-fold-t::after { content: " of the rain and heat"; }
+#fig-ground-map .mk-data:has(+ .mk-data) { padding-bottom: 0; }
 #land .kt { font: 600 calc(var(--text-caption) * var(--k, 1))/1 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; fill: var(--ink-3); }
 #land .ml { paint-order: stroke; stroke: var(--map-label-halo); stroke-width: calc(3px * var(--k, 1)); stroke-linejoin: round; }
 #land .lab.minor { fill: var(--ink-3); }
@@ -3164,6 +3171,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 
 #land .margin .plate .cap { font-size: var(--text-ui); }
 #land .m-caption { font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-source-map .kv-fold:has(> .src-line:not([data-src-line])) > summary .kv-fold-t::after { content: " of the map"; }
 #history .hyp { border-inline-start: 2px dashed var(--ink-2); padding-inline-start: 12px; }
 #history .hyp-tag { display: inline-block; margin-inline-end: 8px; padding: 0 6px; border: 1px dashed var(--ink-2); border-radius: var(--radius-control); font: 500 var(--text-caption)/1.5 var(--font-ui); font-style: normal; color: var(--ink-2); vertical-align: 0.12em; }
 #history .fig-list { display: grid; gap: 14px; margin-top: 18px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); counter-reset: none; }
@@ -3266,7 +3274,8 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-revivals svg[data-fit] .lab.up { fill: var(--ink-1); font-weight: 600; }
 #fig-revivals .rk { display: grid; gap: 4px 18px; margin-top: 14px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 @media (min-width: 640px) { #fig-revivals .rk { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-#fig-revivals .rk b { display: inline-block; min-width: 24px; color: var(--ink-1); font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
+#fig-revivals .rk li { padding-inline-start: 27px; text-indent: -27px; }
+#fig-revivals .rk b { text-indent: 0; margin-inline-end: 3px; display: inline-block; min-width: 24px; color: var(--ink-1); font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
 #fig-revivals .rk .down { color: var(--ink-1); }
 #fig-revivals .sw-stem { stroke: var(--chart-series); stroke-width: 2; }
 #fig-revivals .sw-fall { stroke: var(--chart-series); stroke-width: 2; stroke-dasharray: 3 2; }
@@ -4782,7 +4791,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-not-thrown" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-not-thrown.js" data-facts="a78353ef-7508-5aec-8f27-ca57cb8e7058 20f22ef7-e455-5547-84f4-1e9dce5857e4 b47451a8-fb88-4f5a-a1df-afa93ebef7e3 16f3a493-7214-44e0-b054-7e5b1d02a446 3ea8378f-f40a-537e-82d2-8e5910c3ec41" aria-labelledby="fig-not-thrown-t">
+<figure class="kv-fig wide" id="fig-not-thrown" data-kv-hold="no" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-not-thrown.js" data-facts="a78353ef-7508-5aec-8f27-ca57cb8e7058 20f22ef7-e455-5547-84f4-1e9dce5857e4 b47451a8-fb88-4f5a-a1df-afa93ebef7e3 16f3a493-7214-44e0-b054-7e5b1d02a446 3ea8378f-f40a-537e-82d2-8e5910c3ec41" aria-labelledby="fig-not-thrown-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no>10</b></p>
 <h3 class="chart-title" id="fig-not-thrown-t">Raised by hand or moulded, not thrown</h3>
@@ -4980,7 +4989,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 </div>
 </div>
 <div class="mg-ctl" hidden><button class="kv-btn sm" type="button" data-back>Back</button><input type="range" min="1" max="10" step="0.01" value="1" aria-label="From dough to the fired vase" aria-valuetext="Stage 1 of 10, Dough"><button class="kv-btn sm" type="button" data-next>Next: Chapati</button><button class="kv-btn sm" type="button" data-play aria-pressed="false">Play all ten</button></div>
-<div class="mg-cuts" data-drawing><p class="mg-cuts-h" id="fig-making-stages-cuts">Hands at the work, cut out of the photographs</p><ul aria-labelledby="fig-making-stages-cuts"><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-press.webp" width="524" height="618" alt="A flat hand, white with powder, pressing down." loading="lazy" decoding="async"></span><span><b>1</b> Dough, <b>3</b> Mould and ash, <b>8</b> Painting</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-roll.webp" width="392" height="800" alt="A hand closed round a pale block, white with powder." loading="lazy" decoding="async"></span><span><b>2</b> Chapati</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-flat.webp" width="248" height="655" alt="An open hand seen from the side, white with powder." loading="lazy" decoding="async"></span><span><b>2</b> Chapati</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-ash.webp" width="406" height="786" alt="A cupped hand full of dark ash." loading="lazy" decoding="async"></span><span><b>3</b> Mould and ash</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-koochi.webp" width="744" height="792" alt="A hand holding a small broom of tied stalks." loading="lazy" decoding="async"></span><span><b>4</b> Drying</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-turn.webp" width="1100" height="784" alt="A hand reaching out, its fingers spread and the palm turned aside." loading="lazy" decoding="async"></span><span><b>4</b> Drying, <b>6</b> Smoothing, <b>9</b> Glaze</span></li></ul></div>
+<div class="mg-cuts" data-drawing><p class="mg-cuts-h" id="fig-making-stages-cuts">Hands at the work, cut out of the photographs</p><ul aria-labelledby="fig-making-stages-cuts"><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-press.webp" width="524" height="618" alt="A flat hand, white with powder, pressing down." loading="lazy" decoding="async"></span><span><span class="mg-cs"><b>1</b> Dough,</span> <span class="mg-cs"><b>3</b> Mould and ash,</span> <span class="mg-cs"><b>8</b> Painting</span></span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-roll.webp" width="392" height="800" alt="A hand closed round a pale block, white with powder." loading="lazy" decoding="async"></span><span><b>2</b> Chapati</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-flat.webp" width="248" height="655" alt="An open hand seen from the side, white with powder." loading="lazy" decoding="async"></span><span><b>2</b> Chapati</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-ash.webp" width="406" height="786" alt="A cupped hand full of dark ash." loading="lazy" decoding="async"></span><span><b>3</b> Mould and ash</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-koochi.webp" width="744" height="792" alt="A hand holding a small broom of tied stalks." loading="lazy" decoding="async"></span><span><b>4</b> Drying</span></li><li><span class="mg-cut"><img src="/monographs/blue-pottery-of-jaipur/drawings/hand-turn.webp" width="1100" height="784" alt="A hand reaching out, its fingers spread and the palm turned aside." loading="lazy" decoding="async"></span><span><span class="mg-cs"><b>4</b> Drying,</span> <span class="mg-cs"><b>6</b> Smoothing,</span> <span class="mg-cs"><b>9</b> Glaze</span></span></li></ul></div>
 <p class="fig-cap">Drawn after the documents’ order of work, not to scale; the flower is ours. Tools and hands stand in the photographs below. <span data-drawing>The hands on the bench are modelled; the six in the row are adapted from photographs of the work by Bibhudutta Baral, Anisha Crasto and Anushree Kumar, NID Bengaluru, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0" rel="noopener" target="_blank">CC BY-NC-SA 4.0</a>, via <a href="https://www.dsource.in/resource/blue-pottery-jaipur/making-process" rel="noopener" target="_blank">D’source (IDC, IIT Bombay)</a>: cut out and smoothed.</span></p>
 </div>
 <div class="mk-strip">
@@ -8043,7 +8052,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-lead-out" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-lead-out.js" data-facts="2854d270" aria-labelledby="fig-lead-out-t">
+<figure class="kv-fig wide" id="fig-lead-out" data-kv-hold="no" data-script="/monographs/blue-pottery-of-jaipur/figures/fig-lead-out.js" data-facts="2854d270" aria-labelledby="fig-lead-out-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no>71</b></p>
 <h3 class="chart-title" id="fig-lead-out-t">Lead out and the body five times stronger in 2003, lead still in many units in 2010</h3>

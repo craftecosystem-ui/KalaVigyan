@@ -8,6 +8,7 @@ import { passPreviewProtection } from "../production/preview";
 
 import { partFileName, railStops, sliceTops, RAIL_STOPS } from "./captureParts";
 
+const STEADY_CAMERA = join(__dirname, "..", "..", "..", ".claude", "craft-memory", "runner", "steady-camera.js");
 const REPORT_DIR = process.env.E2E_REPORT_DIR ?? "capture-run";
 const DEFAULT_PATHS = ["/", "/crafts", "/crafts/Kutch-Ajrakh", "/crafts/Bastar-Dhokra", "/crafts/Kasuti-Embroidery", "/categories/Textiles-Based-Craft-Category", "/map", "/login", "/ask"];
 const BOARD = pathToFileURL(join(__dirname, "..", "..", "..", "docs", "design", "master-board.html")).href;
@@ -99,6 +100,7 @@ for (const path of screenPaths()) {
 
 test.beforeEach(async ({ context }) => {
   await passPreviewProtection(context, process.env.E2E_BASE_URL ?? "", process.env.E2E_VERCEL_BYPASS ?? "");
+  await context.addInitScript({ path: STEADY_CAMERA });
 });
 
 test("the master board's screens at this width and theme", async ({ page }, info) => {

@@ -1,5 +1,6 @@
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
 import { measureChecks } from "./review-checks.mjs";
 import { AXE_TAGS } from "./review-gates.mjs";
@@ -19,6 +20,7 @@ export const VARIANTS = SIZES.flatMap((size) =>
   SCHEMES.flatMap((scheme) => MOTIONS.map(({ motion, name }) => ({ ...size, scheme, motion, key: `${size.width}-${scheme}-${name}` })))
 );
 
+const STEADY_CAMERA = fileURLToPath(new URL("./steady-camera.js", import.meta.url));
 const LOAD_MS = 90_000;
 const IDLE_MS = 10_000;
 const SCROLL_PAUSE_MS = 60;
@@ -121,6 +123,7 @@ function unloaded(error) {
 
 export async function renderVariant(session, target, variant) {
   const context = await session.browser.newContext({ viewport: { width: variant.width, height: variant.height }, colorScheme: variant.scheme, reducedMotion: variant.motion, deviceScaleFactor: 1 });
+  await context.addInitScript({ path: STEADY_CAMERA });
   try {
     const found = await visit(session, target, variant, await context.newPage()).catch(unloaded);
     return { variant: variant.key, ...found };

@@ -49,6 +49,12 @@ test("a craft without a monograph reads its label, its record and three question
   ]);
 });
 
+test("the label names every state the craft list records, as the list and the map below it do", () => {
+  const record = craftRecordView(registerPage((page) => (page.craft.stateOfPractice = ["Karnataka", "Maharashtra"])));
+  expect(record.place).toBe("Karnataka, Maharashtra");
+  expect(record.states).toEqual(["Karnataka", "Maharashtra"]);
+});
+
 test("a sourced, reviewed own-script name stands with the English name and names its source; any other is held back", () => {
   expect(recordNativeName(KASUTI)).toEqual({ text: "ಕಸೂತಿ", lang: "kn", script: "Knda", sourceId: "wikidata-label", sourceKind: "wikidata", reviewed: true });
   expect(recordProvenance(KASUTI)).toBe("From the KalaVigyan craft list · Kannada name: Wikidata, CC0");

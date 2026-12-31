@@ -2732,6 +2732,9 @@ a[data-fig-ref] { white-space: nowrap; }
 #fig-where-gods-went svg[data-fit] .ml[x="163.5"] { text-anchor: start; transform: translate(16.5px, clamp(-18px, calc(40px - 58px * var(--k, 1)), 0px)); }
 #fig-where-gods-went svg[data-fit] .ml[x="139"] { transform: translateX(calc(-3px - 5px * var(--k, 1))); }
 #fig-where-gods-went svg[data-fit] .ml[x="6"] { transform: translateY(max(0px, calc(131px * var(--k, 1) - 50px))); }
+#fig-where-gods-went svg[data-fit] .ml.l[x="6"] { transform: translateY(calc(max(0px, 131px * var(--k, 1) - 50px) + min(0px, 15.6px * var(--k, 1) - 14px))); }
+#fig-where-gods-went svg[data-fit] .ml[x="163.5"]:not(.l) { transform: translate(16.5px, calc(clamp(-18px, 40px - 58px * var(--k, 1), 0px) - min(0px, 7.8px * var(--k, 1) - 7px))); }
+#fig-where-gods-went svg[data-fit] .ml.l[x="163.5"] { transform: translate(16.5px, calc(clamp(-18px, 40px - 58px * var(--k, 1), 0px) + min(0px, 7.8px * var(--k, 1) - 7px))); }
 #fig-where-gods-went [data-v="named"] [data-t="open"], #fig-where-gods-went [data-v="open"] [data-t="named"] { opacity: 0.15; } #fig-where-gods-went [data-v="named"] [data-t="open"] text, #fig-where-gods-went [data-v="open"] [data-t="named"] text, #fig-where-gods-went [data-v="named"] text[data-t="open"], #fig-where-gods-went [data-v="open"] text[data-t="named"] { visibility: hidden; }
 @media (min-width: 768px) { #market .gr { grid-template-columns: repeat(2, minmax(0, 1fr)); } #market .gr + .gr .gb, #market .gb { border-inline-start: 1px solid var(--dye-mss-line); } }
 @media (max-width: 767px) { #market .shop .ph { aspect-ratio: 1 / 1; } #market .shop .ph img { height: 100%; } }
