@@ -886,3 +886,7 @@ main#kv-main:has(.fig-stage.bleed) {
     print-color-adjust: exact;
   }
 }
+
+.mk-more .mk-body p {
+  break-inside: avoid;
+}
