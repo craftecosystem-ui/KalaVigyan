@@ -14,6 +14,14 @@
     {
       "slug": "Agra-Marble-Inlay",
       "name": "Agra Marble Inlay"
+    },
+    {
+      "slug": "Aranmula-Kannadi",
+      "name": "Aranmula Kannadi"
+    },
+    {
+      "slug": "Aligarh-Tala",
+      "name": "Aligarh Tala"
     }
   ],
   "facts": {
@@ -32623,6 +32631,380 @@
           "locator": "Application 661, raw materials, p. 10"
         }
       ]
+    },
+    "22c2b7e6-fd45-52ce-b846-c997770d76c7": {
+      "text": "The Aranmula Kannadi is a metal mirror, not made of glass, created from an alloy of copper and tin.",
+      "field": "OVERVIEW",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "eed1327f-54c3-5efa-9361-93650cea07b7",
+          "quote": "They are metal mirrors, created from an alloy of copper and tin, with an interesting history.",
+          "locator": "line 4"
+        },
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "Unlike conventional mirrors, it uses a polished metal alloy rather than glass with a reflective backing.",
+          "locator": "line 18"
+        },
+        {
+          "sourceId": "f2ef3ffa-c98e-5ff8-9f5b-47450d8d93ad",
+          "quote": "Aranmula Kannadi is a metallic mirror, created from an alloy of copper and tin.",
+          "locator": "line 2"
+        }
+      ]
+    },
+    "9f4913db-0bf2-56d4-8f91-63dc4e874246": {
+      "text": "The tradition of making the Aranmula bronze mirror has survived in the village of Aranmula in Kerala, where craftsmen still make it by the traditional method.",
+      "field": "OVERVIEW",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "fa6e7d0c-bac7-52c9-b3f7-b5591261d396",
+          "quote": "It is important to mention that craftsmen of Aranmula are still making the mirror by traditional method.",
+          "locator": "line 3"
+        },
+        {
+          "sourceId": "c60e0872-7868-56aa-8d0d-15a9ae44aed1",
+          "quote": "This investigation is concerned with the bronze mirror from India where the tradition has survived in the village Aranmula in Kerala.",
+          "locator": "lines 12-13"
+        }
+      ]
+    },
+    "9fb2fdb8-de54-5f6d-92fc-1c80905ab30b": {
+      "text": "Aranmula is home to a traditional craft of handcrafted, handheld metal mirrors known as val kannadi, or valkannadi, the handled mirror.",
+      "field": "OVERVIEW",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "The artisans then created a vaal kannadi (hand-held mirror) using a similar composition",
+          "locator": "line 6"
+        },
+        {
+          "sourceId": "f587bfa2-e232-575a-bb9b-7ad6d4819187",
+          "quote": "The verdant village of Aranmula is home to an exotic traditional craft of making handcrafted, handheld metal mirrors known as val kannadi.",
+          "locator": "line 1"
+        },
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "Traditionally known as the Valkannadi, or handled mirror, it is included in the Ashtamangalyam",
+          "locator": "line 5"
+        }
+      ]
+    },
+    "f3cc2705-0272-50d4-94f7-0fae59f5d72b": {
+      "text": "Atlas Obscura gives the sequence as making the alloy, moulding, casting the mould with the alloy in a furnace, cooling and breaking the moulds, then cutting, filing, polishing and mounting on a brass frame.",
+      "field": "PROCESS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "The molds are cooled and then broken, to reveal the rudimentary mirror that is formed from the molten alloy. This is then cut, filed, polished, and finally mounted on a brass frame.",
+          "locator": "line 9"
+        },
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "The process of crafting the mirror starts with the making of the alloy. The next step is molding, then casting the mold with the alloy in the furnace stoked by a fire.",
+          "locator": "line 9"
+        }
+      ]
+    },
+    "99d248c3-f8d4-500c-9c3d-ccd794795965": {
+      "text": "The mirrors are made of an unleaded, binary copper-tin alloy of around 33% tin, which Srinivasan and Glover call a delta bronze.",
+      "field": "CHEMISTRY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "c60e0872-7868-56aa-8d0d-15a9ae44aed1",
+          "quote": "A cast unleaded high-tin bronze mirror of about 33% tin",
+          "locator": "lines 91-92"
+        },
+        {
+          "sourceId": "05f58ff2-80aa-5bd3-acd6-9ff2f96e9653",
+          "quote": "Finished and unfinished mirror from two workshops were of a binary, copper-tin alloy of 33% tin which is close to the composition of pure delta phase",
+          "locator": "line 2"
+        },
+        {
+          "sourceId": "9fef1544-1cf6-5528-9d72-ed2b1af69442",
+          "quote": "In Kerala an unleaded high-tin bronze of around 33% tin, which may best be described as a delta bronze, is used to make mirrors.",
+          "locator": "lines 290-292"
+        }
+      ]
+    },
+    "a8a4bcc8-6efb-5cfe-8aad-5c79ade5c69e": {
+      "text": "Reflecting from its front surface, the mirror avoids the secondary reflections and distortion that light passing through glass and back can cause.",
+      "field": "PHYSICS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "In plane mirrors, light travels through the glass and back, so it gets refracted and changes direction. This can cause aberration or distortion of the image",
+          "locator": "line 7"
+        },
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "This gives the mirror its characteristic clarity and eliminates the secondary reflection associated with conventional glass mirrors.",
+          "locator": "line 7"
+        }
+      ]
+    },
+    "d9966817-0189-5b10-ad26-37abe48c9c9e": {
+      "text": "The Aranmula Kannadi is a front-surface mirror: light reflects from the polished metal itself, not from a coating behind glass.",
+      "field": "PHYSICS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "An Aranmula Kannadi, by contrast, is a front-surface mirror. Its reflective surface is the polished metal itself.",
+          "locator": "line 7"
+        },
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "The uniqueness of the Aranmula kannadi is that it is front reflecting, unlike plane glass mirrors where reflection takes place on the back surface of the glass, where the reflective coating is applied.",
+          "locator": "line 7"
+        }
+      ]
+    },
+    "39abde40-1b26-506b-bdb2-1b625db425c3": {
+      "text": "Delta bronze makes a better mirror metal than silver, which reflects well but is very soft and dents easily, giving a distorted image.",
+      "field": "MATERIALS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "f587bfa2-e232-575a-bb9b-7ad6d4819187",
+          "quote": "It also makes for a better metal for a mirror than silver, which though it has high reflectance is very soft and dents easily, thus giving a distorted image.",
+          "locator": "line 5"
+        },
+        {
+          "sourceId": "2595b3d0-fccd-592b-bc05-13240f9995c8",
+          "quote": "Silver too has a high reflectance, but it is very soft and bends and scratches easily, resulting in distorted images.",
+          "locator": "line 9"
+        }
+      ]
+    },
+    "f4da6749-3110-56a8-b51a-303eb63c82ad": {
+      "text": "Srinivasan found the delta bronze alloy very hard, even harder than steel, so it takes a high polish without distortion.",
+      "field": "MATERIALS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "2595b3d0-fccd-592b-bc05-13240f9995c8",
+          "quote": "It is harder than steel and hence it can take a very high degree of polishing to get the best possible mirror surface.",
+          "locator": "line 9"
+        },
+        {
+          "sourceId": "f587bfa2-e232-575a-bb9b-7ad6d4819187",
+          "quote": "The delta bronze alloy, on the other hand, is very hard, even harder than steel as found by the author, and hence it can take a high polish without distortion, giving a good mirror image.",
+          "locator": "line 5"
+        }
+      ]
+    },
+    "a00ec359-372a-54b8-8b3e-ca7ef131f5dd": {
+      "text": "Artisans use molds made from brass for the sand casting process, described as one of the oldest and most economical ways to make metal.",
+      "field": "MATERIALS",
+      "page": "Aligarh-Tala",
+      "citations": [
+        {
+          "sourceId": "4bc256bd-03ed-52ca-a6ef-ca47ade997c5",
+          "quote": "artisans use molds made from brass for the sand casting process, one of the oldest and most economical ways to make metal.",
+          "locator": "para 1"
+        }
+      ]
+    },
+    "1445a665-7e04-54d9-a0ee-5fd74a00cd85": {
+      "text": "Aranmula, where metal-casting artisans craft the mirrors in hot and dusty workshops, lies on the banks of the Pampa River in Kerala.",
+      "field": "GEOGRAPHY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "f587bfa2-e232-575a-bb9b-7ad6d4819187",
+          "quote": "Aranmula, located by the meandering Pampa River",
+          "locator": "line 2"
+        },
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "In Aranmula, Kerala, a heritage village on the banks of the Pamba river, a group of skilled, metal-casting artisans spend their days in hot and dusty workshops, crafting metal mirrors",
+          "locator": "line 1"
+        }
+      ]
+    },
+    "4dae161d-ca27-5e70-b108-6d6d0493664d": {
+      "text": "Kerala's department of tourism has declared Aranmula a heritage village.",
+      "field": "GEOGRAPHY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "9de9cca1-a6c4-5662-bcf4-f53c3f990e96",
+          "quote": "The department of tourism in Kerala has declared Aranmula a heritage village.",
+          "locator": "line 2"
+        }
+      ]
+    },
+    "ee340301-403d-5304-b735-42f9b4151af2": {
+      "text": "Aranmula, where the mirror is made, is a village in Kerala's Pathanamthitta district.",
+      "field": "GEOGRAPHY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "Aranmula Kannadi is a traditional handcrafted metal mirror made in Aranmula village in Kerala's Pathanamthitta district.",
+          "locator": "line 18"
+        },
+        {
+          "sourceId": "f2ef3ffa-c98e-5ff8-9f5b-47450d8d93ad",
+          "quote": "Made in Aranmula village (Pathanamthitta district) in Kerala, the frame consists of pure brass.",
+          "locator": "line 2"
+        }
+      ]
+    },
+    "44db2972-4b8a-57d6-aaed-6964975e82ea": {
+      "text": "India is rather poor in tin reserves when compared with Southeast Asia, which has by far the world's largest deposits.",
+      "field": "GEOLOGY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "9fef1544-1cf6-5528-9d72-ed2b1af69442",
+          "quote": "India is rather poor in tin reserves when compared with SE Asia, which has by far the world's largest deposits.",
+          "locator": "lines 930-931"
+        }
+      ]
+    },
+    "c881190c-8a96-50c1-aed4-2d0ba2f9adc2": {
+      "text": "The origin of the Aranmula mirror is linked to the Aranmula Parthasarathy Temple.",
+      "field": "HISTORY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "eed1327f-54c3-5efa-9361-93650cea07b7",
+          "quote": "The origin of this mirror is linked to the Aranmula Parthasarahty Temple.",
+          "locator": "line 5"
+        },
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "The origins of the Aranmula Kannadi are closely connected to the village's most important religious landmark, the Aranmula Parthasarathy Temple.",
+          "locator": "line 3"
+        },
+        {
+          "sourceId": "2d7f42a1-6961-5397-97bc-fb396d7d79ba",
+          "quote": "The origin of the mirror is linked with the Parthasarathy temple of Aranmula.",
+          "locator": "line 3"
+        },
+        {
+          "sourceId": "f2ef3ffa-c98e-5ff8-9f5b-47450d8d93ad",
+          "quote": "the origins of this craft are connected to the Aranmula Parthasarathy Temple",
+          "locator": "line 3"
+        }
+      ]
+    },
+    "8eabaa9e-8525-5300-8504-3e3fe5a064de": {
+      "text": "INTACH and the Pathanamthitta tourism council state that the mirrors received a geographical indication tag in 2004-05.",
+      "field": "ECONOMICS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "f2ef3ffa-c98e-5ff8-9f5b-47450d8d93ad",
+          "quote": "These one-of-a-kind mirrors also received a Geographical Indication (GI) tag in 2004-05.",
+          "locator": "line 4"
+        },
+        {
+          "sourceId": "9de9cca1-a6c4-5662-bcf4-f53c3f990e96",
+          "quote": "The Aranmula Kannadi received a geographical indication or GI tag in 2004-05.",
+          "locator": "line 2"
+        }
+      ]
+    },
+    "a83ae5e7-6c25-5aed-91b6-a41e6c6adbaf": {
+      "text": "IP India's list of registered geographical indications places Aranmula Kannadi, application 3, among the registrations of April 2005 to March 2006.",
+      "field": "ECONOMICS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "7773777e-1ca3-58e1-b111-1ec57a870664",
+          "quote": "FROM APRIL 2005 - MARCH 2006",
+          "locator": "line 15"
+        },
+        {
+          "sourceId": "7773777e-1ca3-58e1-b111-1ec57a870664",
+          "quote": "10 3 Aranmula Kannadi Handicraft Kerala",
+          "locator": "line 21"
+        }
+      ]
+    },
+    "68ba4220-0a0e-550f-8f22-753403c6ad8f": {
+      "text": "Traditionally the mirror has an oval reflective surface attached to an intricately worked metal handle, though contemporary versions come in different shapes and sizes.",
+      "field": "DESIGN",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "Traditionally, the mirror has an oval reflective surface attached to an intricately worked metal handle, although contemporary versions are available in different shapes and sizes.",
+          "locator": "line 8"
+        }
+      ]
+    },
+    "6cd58c20-e1ac-5bcc-822f-021cc8a2c97f": {
+      "text": "The registry issued certificate number 10 for Aranmula Kannadi on 19 September 2005, after publishing it in Geographical Indications Journal number 3.",
+      "field": "ECONOMICS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "2595b3d0-fccd-592b-bc05-13240f9995c8",
+          "quote": "The Vishwa Brahmana Aranmula Metal Mirror Nirman Society got a Geographical Indication certificate in 2005.",
+          "locator": "line 6"
+        },
+        {
+          "sourceId": "f5babae3-2dd0-5201-b511-59d0ce0c167b",
+          "quote": "Aranmula Kannadi received its Geographical Indication registration on September 19, 2005.",
+          "locator": "line 26"
+        },
+        {
+          "sourceId": "53c5a652-3482-5107-9792-bb86b3d79eb4",
+          "quote": "Journal Number | 3 | | Availability Date | 22-11-2004 | | Certificate Number | 10 | | Certificate Date | 19-09-2005 |",
+          "locator": "lines 49-52"
+        }
+      ]
+    },
+    "b433001f-7d32-53b7-84b5-f6509361120d": {
+      "text": "Aranmula Kannadi (Aranmula Metal Mirror) is a registered geographical indication under application number 3, filed by the Viswabrahmana Aranmula Kannadi Nirman Society on 8 December 2003.",
+      "field": "ECONOMICS",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "53c5a652-3482-5107-9792-bb86b3d79eb4",
+          "quote": "Application Number | 3 | | Geographical Indications | Aranmula Kannadi (Aranmula Metal Mirror) | | Status | Registered | | Applicant Name | Viswabrahmana Aranmula Kannadi Nirman Society |",
+          "locator": "lines 39-42"
+        },
+        {
+          "sourceId": "53c5a652-3482-5107-9792-bb86b3d79eb4",
+          "quote": "Date of Filing | 08-12-2003 |",
+          "locator": "line 44"
+        }
+      ]
+    },
+    "48c76848-4029-5b1e-9de8-6dbe48c5c1f2": {
+      "text": "Kerala's massive flooding in the fall of 2018 damaged the traditional workshops, destroyed countless mirrors and left debris on the paddy fields where artisans collect mud.",
+      "field": "CLIMATE",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "The industry suffered another setback in the fall of 2018, when Kerala experienced massive flooding, which damaged the traditional workshops, destroyed countless mirrors, and left debris on the paddy fields where artisans collect the mud used in production.",
+          "locator": "line 11"
+        }
+      ]
+    },
+    "eace1d03-ac86-5eb2-b368-4c8be43f4d62": {
+      "text": "Atlas Obscura calls mirror making a relatively green process, with local materials, little waste, mould bits ground again and alloy pieces re-melted.",
+      "field": "ECOLOGY",
+      "page": "Aranmula-Kannadi",
+      "citations": [
+        {
+          "sourceId": "b91a0038-92ab-54ee-bc71-b561af54cd60",
+          "quote": "Creating the mirror is a relatively green process. The material used is eco-friendly and obtained locally. There is minimum waste and most of the material is recycled, as the mold bits can be ground again, and the alloy pieces re-melted.",
+          "locator": "line 10"
+        }
+      ]
     }
   },
   "sources": {
@@ -37498,6 +37880,87 @@
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Agra-Marble-Inlay"
+    },
+    "05f58ff2-80aa-5bd3-acd6-9ff2f96e9653": {
+      "title": "The Archaeometallurgical Implications of New Findings of Traditional Crafts of Making High Tin 'Delta' Bronze Mirrors and 'Beta' Bronze Vessels in Kerala State of South India",
+      "authors": [
+        "Sharada Srinivasan"
+      ],
+      "publisher": "Cambridge University Press (MRS Online Proceedings Library, volume 462)",
+      "year": null,
+      "url": "https://www.cambridge.org/core/journals/mrs-online-proceedings-library-archive/article/abs/archaeometallurgical-implications-of-new-findings-of-traditional-crafts-of-making-high-tin-delta-bronze-mirrors-and-beta-bronze-vessels-in-kerala-state-of-south-india/46A6CE210E1A91D3D678BF43C36B9B5C",
+      "kind": "PAPER",
+      "reliability": "B",
+      "page": "Aranmula-Kannadi"
+    },
+    "9fef1544-1cf6-5528-9d72-ed2b1af69442": {
+      "title": "Wrought and quenched, and cast high-tin bronzes in Kerala State, India",
+      "authors": [
+        "Sharada Srinivasan",
+        "Ian Glover"
+      ],
+      "publisher": "Journal of the Historical Metallurgy Society",
+      "year": 1995,
+      "url": "https://hmsjournal.org/index.php/home/article/download/441/423/423",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Aranmula-Kannadi"
+    },
+    "2595b3d0-fccd-592b-bc05-13240f9995c8": {
+      "title": "The Ultimate Souvenir",
+      "authors": [
+        "Charmy Harikrishnan"
+      ],
+      "publisher": "Open magazine",
+      "year": 2015,
+      "url": "https://openthemagazine.com/voices/the-ultimate-souvenir",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Aranmula-Kannadi"
+    },
+    "4bc256bd-03ed-52ca-a6ef-ca47ade997c5": {
+      "title": "Watch How Indian Artisans Grind Out Millions of Handmade Locks Each Year",
+      "authors": [
+        "Darren Orf"
+      ],
+      "publisher": "Popular Mechanics",
+      "year": 2023,
+      "url": "https://www.popularmechanics.com/technology/a44535257/how-locks-are-made/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Aligarh-Tala"
+    },
+    "9de9cca1-a6c4-5662-bcf4-f53c3f990e96": {
+      "title": "Aranmula Kannadi",
+      "authors": [],
+      "publisher": "District Tourism Promotion Council, Pathanamthitta",
+      "year": null,
+      "url": "https://www.dtpcpathanamthitta.com/culture/aranmula-kannadi",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Aranmula-Kannadi"
+    },
+    "2d7f42a1-6961-5397-97bc-fb396d7d79ba": {
+      "title": "Majestic mirrors",
+      "authors": [
+        "Sadanand Menon"
+      ],
+      "publisher": "The Tribune (Spectrum)",
+      "year": 2009,
+      "url": "https://www.tribuneindia.com/2009/20090517/spectrum/main2.htm",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Aranmula-Kannadi"
+    },
+    "53c5a652-3482-5107-9792-bb86b3d79eb4": {
+      "title": "Application Details: Aranmula Kannadi (Aranmula Metal Mirror), Application Number 3",
+      "authors": [],
+      "publisher": "Geographical Indications Registry, Intellectual Property India",
+      "year": null,
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/3",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Aranmula-Kannadi"
     }
   }
 }

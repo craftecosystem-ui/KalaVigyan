@@ -15,6 +15,7 @@ from app.services.monograph_generated_why_here import (
     ground_hash,
     kept_refs,
     note_readings,
+    why_here_entry,
     why_here_label,
     with_why_here,
 )
@@ -47,6 +48,19 @@ def stored_body(**content: Any) -> dict[str, Any]:
 def test_a_label_is_the_craft_slug_under_geography() -> None:
     assert why_here_label("Bagh-Print") == LABEL
     assert why_here_label("Kutch_Ajrakh--") == "kutchajrakh/geography/why-here"
+
+
+def test_the_figure_s_description_says_what_the_ground_is_measured_from() -> None:
+    ground = fixture_ground()
+    [village] = ground.places
+    middle = village.model_copy(update={"precision": "DISTRICT"})
+    said = [
+        why_here_entry(ground.model_copy(update={"places": places}), LABEL).description
+        for places in ([village], [middle], [village, middle])
+    ]
+    assert said[0].endswith("with each place's measured ground beside it.")
+    assert said[1].endswith("with the ground measured from the middle of each place's district beside it.")
+    assert said[2].endswith("at each place, or from the middle of its district, beside it.")
 
 
 def test_the_sentence_about_the_river_is_held_beside_its_reading_and_rain_stays_without_a_reading(

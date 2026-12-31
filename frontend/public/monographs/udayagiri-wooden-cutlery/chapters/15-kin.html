@@ -49,6 +49,22 @@
   #fig-kin-shared .fig-body svg.sh-narrow { display: none; }
   #fig-kin-shared .fig-body svg.sh-wide { display: block; }
 }
+#kin-end { margin-top: var(--space-7, 64px); }
+#kin-end .fig-stage { margin-top: 0; }
+#kin-end .fig-stage img { display: block; width: 100%; height: auto; min-height: 200px; object-fit: cover; }
+#kin-end h3 { margin-top: var(--space-6); font: 500 var(--text-h2)/1.15 var(--font-reading); color: var(--ink-1); }
+#kin-end .kn-take { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin-top: var(--space-4); padding: 0; list-style: none; counter-reset: take; font: 400 var(--text-body)/1.5 var(--font-reading); color: var(--ink-1); }
+#kin-end .kn-take li { padding-top: 12px; border-top: 1px solid var(--rule); }
+#kin-end .kn-maker { max-width: 34em; margin-top: var(--space-6); font: italic 400 var(--text-h3)/1.45 var(--font-reading); color: var(--ink-1); }
+#kin-end .kn-nh { margin-top: var(--space-6); font: 600 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-1); }
+#kin-end .kn-next { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-top: 14px; padding: 0; list-style: none; }
+#kin-end .kn-next li > a { display: grid; gap: 4px; color: var(--ink-1); text-decoration: none; }
+#kin-end .kn-next img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 6px; }
+#kin-end .kn-next b { font: 500 var(--text-h3)/1.25 var(--font-reading); text-decoration: underline; text-decoration-color: var(--rule-strong); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+#kin-end .kn-next a:hover b { text-decoration-color: currentColor; }
+#kin-end .kn-next a > span { font: 400 var(--text-body-sm)/1.45 var(--font-reading); color: var(--ink-2); }
+#kin-end .kn-next .credit { margin-top: 6px; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
+@media (min-width: 768px) { #kin-end .kn-take, #kin-end .kn-next { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); } }
 </style>
 
 <div class="kv-wrap kv-chapter">
@@ -238,6 +254,15 @@
 <p class="src-line" data-src-line></p>
 </div>
 </figure></div>
+
+<div class="kn-end" id="kin-end" data-drawing>
+<div class="fig-stage bleed"><img src="/monographs/udayagiri-wooden-cutlery/drawings/drawn-one-spoon-7-1980.webp" srcset="/monographs/udayagiri-wooden-cutlery/drawings/drawn-one-spoon-7-990.webp 990w, /monographs/udayagiri-wooden-cutlery/drawings/drawn-one-spoon-7-1980.webp 1980w" sizes="100vw" width="1980" height="660" alt="The finished spoon on a red-brown board, its handle pierced through with teardrops, hearts and a diamond." loading="lazy" decoding="async"></div>
+<h3 class="t-h3" id="kin-end-h">What stays in the hand</h3>
+<ol class="kn-take"><li><span class="s" data-src="20e0ac57">A round hole becomes a teardrop by a small file, and by the hand that stops at the line.</span></li><li><span class="s" data-src="05ca44c5">The narrow bridges between the openings are the weak places, because so little wood is left in them.</span></li><li><span class="s" data-src="0e5ebcf1">Across its grain, wood bears about a tenth of what it bears along it.</span> So the handle follows the grain.</li></ol>
+<p class="kn-maker"><span class="s" data-src="741de0eb">A newcomer, a carver said, first draws with paper and pencil for three or four days, and watches the carving for four or five more, before a tool is put in her hands.</span></p>
+<h4 class="kn-nh">Three benches further on</h4>
+<ul class="kn-next"><li><a href="/crafts/Bamboo-Root-Carving"><img src="/monographs/udayagiri-wooden-cutlery/img/workshop-tribal-elder-with-upward-root-hair-bust-1umpkz-960.jpg" srcset="/monographs/udayagiri-wooden-cutlery/img/workshop-tribal-elder-with-upward-root-hair-bust-1umpkz-500.jpg 500w, /monographs/udayagiri-wooden-cutlery/img/workshop-tribal-elder-with-upward-root-hair-bust-1umpkz-960.jpg 960w" sizes="(min-width: 768px) 32vw, 100vw" alt="A carved elder’s face in a bamboo root, its rootlets standing up as hair." width="960" height="720" loading="lazy" decoding="async"><b>Bamboo root carving</b><span>A face in a root, and the root’s own hair left on.</span></a><p class="credit" data-credit="workshop-tribal-elder-with-upward-root-hair-bust-1umpkz"></p></li><li><a href="/crafts/Bagru-Hand-Block-Print"><img src="/monographs/udayagiri-wooden-cutlery/img/printer-at-bagru-960.jpg" srcset="/monographs/udayagiri-wooden-cutlery/img/printer-at-bagru-500.jpg 500w, /monographs/udayagiri-wooden-cutlery/img/printer-at-bagru-960.jpg 960w" sizes="(min-width: 768px) 32vw, 100vw" alt="A woman sets a wooden block on pale cloth on a long table." width="960" height="720" loading="lazy" decoding="async"><b>Bagru hand block print</b><span>Here the carved wood leaves its picture on cloth.</span></a><p class="credit" data-credit="printer-at-bagru"></p></li><li><a href="/crafts/Agra-Marble-Inlay"><img src="/monographs/udayagiri-wooden-cutlery/img/agra-parchinkari-octagonal-box-960.jpg" srcset="/monographs/udayagiri-wooden-cutlery/img/agra-parchinkari-octagonal-box-500.jpg 500w, /monographs/udayagiri-wooden-cutlery/img/agra-parchinkari-octagonal-box-960.jpg 960w" sizes="(min-width: 768px) 32vw, 100vw" alt="A white marble box inlaid with orange flowers and green leaves." width="960" height="720" loading="lazy" decoding="async"><b>Agra marble inlay</b><span>Openings again, cut in marble and filled with stone.</span></a><p class="credit" data-credit="agra-parchinkari-octagonal-box"></p></li></ul>
+</div>
 
 </div>
 </section>

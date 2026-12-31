@@ -194,5 +194,69 @@
  "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf": {
   "title": "State-wise registered geographical indications of India",
   "byline": "Geographical Indications Registry, Government of India"
+ },
+ "https://www.penn.museum/sites/expedition/cambay-beadmaking/": {
+  "title": "Cambay Beadmaking",
+  "byline": "Gregory L. Possehl, Expedition",
+  "year": 1981
+ },
+ "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/101": {
+  "title": "GI Registry record of Application 101, Agates of Cambay",
+  "byline": "Geographical Indications Registry, Government of India"
+ },
+ "https://archive.org/stream/dli.ministry.25495/ignca-522-rb_djvu.txt": {
+  "title": "Chanhu-Daro Excavations, 1935 to 1936 (reprint)",
+  "byline": "Ernest J. H. Mackay",
+  "year": 1976
+ },
+ "https://hal.science/hal-01461428v1/file/2012_Schmidt%20et%20al_Crystallographic%20and%20structural%20transformations%20of%20sedimentary%20chalcedony%20in.pdf": {
+  "title": "Crystallographic and structural transformations of sedimentary chalcedony in flint upon heat treatment",
+  "byline": "Patrick Schmidt and others",
+  "year": 2012
+ },
+ "https://www.harappa.com/sites/default/files/pdf/Kenoyer2003_Stone%20Beads%20and%20Pendant%20Making%20Techniques.pdf": {
+  "title": "Stone Beads and Pendant Making Techniques",
+  "byline": "Jonathan Mark Kenoyer",
+  "year": 2003
+ },
+ "https://censusindia.gov.in/nada/index.php/catalog/31713/download/34894/44955_1961_SEL.pdf": {
+  "title": "Selected Crafts of Gujarat: Agate Industry of Cambay (Census of India 1961, Volume V, Part VII-A (1))",
+  "byline": "R. K. Trivedi",
+  "year": 1964
+ },
+ "https://www.harappa.com/sites/default/files/pdf/Kenoyer%20Vidale%20Bhan%201991%20Craftspecialization%20Khambhat.pdf": {
+  "title": "Contemporary Stone Beadmaking in Khambhat, India",
+  "byline": "Jonathan Mark Kenoyer, Massimo Vidale and Kuldeep K. Bhan, World Archaeology",
+  "year": 1991
+ },
+ "https://www.harappa.com/sites/default/files/pdf/Kenoyer2004_Sidis%20in%20the%20Agate%20Bead%20Industry%20of%20Western%20Indi.pdf": {
+  "title": "Sidis and the Agate Bead Industry of Western India",
+  "byline": "Jonathan Mark Kenoyer and Kuldeep K. Bhan",
+  "year": 2004
+ },
+ "https://ipindia.nic.in/girindia/journal/Supplementary_Journal_1.pdf": {
+  "title": "Geographical Indications Journal, Supplementary 1: Agates of Cambay, Application 101",
+  "byline": "Geographical Indications Registry, Government of India",
+  "year": 2008
+ },
+ "https://web.archive.org/web/20250209100251/https://pmc.ncbi.nlm.nih.gov/articles/PMC2796742/": {
+  "title": "Cost-benefit analysis of installing dust control devices in the agate industry, Khambhat (Gujarat)",
+  "byline": "L. J. Bhagia, H. G. Sadhu",
+  "year": 2008
+ },
+ "https://archive.org/stream/imperialgazettee09grea/imperialgazettee09grea_djvu.txt": {
+  "title": "The Imperial Gazetteer of India, Volume IX",
+  "byline": "Great Britain. India Office",
+  "year": 1908
+ },
+ "https://archive.org/stream/cu31924070623545/cu31924070623545_djvu.txt": {
+  "title": "Gazetteer of the Bombay Presidency, volume VI: Rewa Kantha, Narukot, Cambay, and Surat States",
+  "byline": "James M. Campbell (ed.)",
+  "year": 1880
+ },
+ "https://doi.org/10.37867/te100125": {
+  "title": "Economic Disparities among the Workers of Agate Industry: A Case Study of Khambhat in Gujarat",
+  "byline": "Mahesh Patel, J. G. Rangiya",
+  "year": 2018
  }
 }

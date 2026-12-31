@@ -21,7 +21,7 @@ export const workingRoundTheMonsoon: Trail = {
   stops: [
     {
       craft: "Ghurni-Clay-Doll-Craft",
-      town: "ghurni",
+      town: "krishnanagar",
       see: ["87f84bb5-a1b0-5b10-b7e3-efb9980ab1e7", "46e50ca9-bf9a-535d-9564-774f74fb9eb7"],
       tell: [
         { part: "material", title: "River clay, wire and a little cotton", claims: ["99a947ad-2a34-5a2b-bd31-6a6d9bcbf8f8", "808e11f6-6d2f-5c48-8286-eed6bbeeffee", "f545de9e-c595-5b41-a067-2207e07172d0"] },

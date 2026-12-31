@@ -10,11 +10,12 @@ import { CollectionShelf } from "@/components/crafts/CollectionShelf";
 import { wholeWordMarks } from "@/components/crafts/ConceptMatches";
 import { shelfAnchor } from "@/components/crafts/HubHeader";
 import { ledSubFamilyShelves } from "@/components/crafts/shelfLead";
-import { classPlates, classShelves, familyCrafts, familyShelf, findFamily, indexSubLine, isCatchAllKind, plateMaterial, shelfSubLine, sortedFamilies, subFamilyShelves, type AtlasShelf } from "@/lib/atlasCollection";
+import { classPlates, classShelves, familyCrafts, familyShelf, findFamily, indexSubLine, isCatchAllKind, plateMaterial, shelfSubLine, sortedFamilies, subFamilyShelves, wallPlate, type AtlasShelf } from "@/lib/atlasCollection";
 import { allPlacesLabel, atlasDek, conceptNeighbours, monographCount, numberWord, searchHref, stateCounts, tryQueries } from "@/lib/atlasIndex";
 import { namesByState, offersNamesWall, shownName, type NamedCraft } from "@/lib/atlasNames";
 import { conceptDek, conceptRows, markTerms, searchStatus } from "@/lib/atlasSearch";
 import { heroCredit } from "@/lib/cardPicture";
+import { craftClass } from "@/lib/craftClasses";
 import { parseCraftCatalogue, type CraftCatalogue } from "@/lib/craftCatalogueContract";
 
 const SHARED = join(__dirname, "..", "..", "shared");
@@ -84,6 +85,15 @@ test("a handmade page without a photograph keeps the lead of its shelf from a ph
   const [textiles] = withHandmade("sanganeri-hand-block-printing", () => familyShelves(body));
   expect(textiles.lead?.craft.slug).toBe("Sanganeri-Hand-Block-Printing");
   expect(textiles.plates[0]?.craft.slug).toBe("Kutch-Ajrakh");
+});
+
+test("on a wall of many families a craft of a catch-all kind names its family, and one of no named family stays without", () => {
+  const [, metal] = sortedFamilies(catalogue());
+  const embossing = familyCrafts(catalogue(), metal).find((craft) => craft.slug === "Metal-Embosing");
+  if (!embossing) throw new Error("the golden catalogue holds no craft of a catch-all kind");
+  expect(wallPlate(metal, embossing).kicker).toBe("Metal");
+  expect(wallPlate({ ...metal, label: "More crafts" }, embossing).kicker).toBeNull();
+  expect(classPlates(catalogue(), craftClass(embossing)).find((plate) => plate.craft.slug === embossing.slug)?.kicker).toBe("Metal");
 });
 
 test("a plate's kicker names its sub-family, except a catch-all one, and its tags say monograph and GI", () => {

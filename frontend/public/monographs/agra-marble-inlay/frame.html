@@ -1389,6 +1389,32 @@
   --dye-agra-black-marble: #1C1B1D;
   --dye-agra-makrana: #F4F2EC;
   --dye-agra-jasper-red: #A8321C;
+  --dye-agra-skin: #A86F4E;
+  --dye-agra-skin-shade: #2A1410;
+  --dye-agra-nail: #DEB094;
+  --dye-agra-ink: #2C1E1D;
+  --dye-agra-hair: #241A19;
+  --dye-agra-shirt: #5D7FA3;
+  --dye-agra-cloth: #F0E7D0;
+  --dye-agra-wall: #EFE8D8;
+  --dye-agra-floor: #CFC4AE;
+  --dye-agra-post: #B9AE9A;
+  --dye-agra-post-near: #D8CFBD;
+  --dye-agra-bench: #E6E1D6;
+  --dye-agra-emery: #6E6F6C;
+  --dye-agra-emery-worn: #8D9490;
+  --dye-agra-emery-rim: #A9AAA4;
+  --dye-agra-emery-side: #565754;
+  --dye-agra-cane: #8A5A2B;
+  --dye-agra-spool: #A9743F;
+  --dye-agra-cord: #E0B45C;
+  --dye-agra-water: #CFCBBB;
+  --dye-agra-sore: #D8301F;
+  --dye-agra-iron: #C9C6BE;
+  --dye-agra-brass: #C99A3F;
+  --dye-agra-grit-block: #B08A5E;
+  --dye-agra-crease: #6B3B28;
+  --dye-agra-skin-light: #DDAF93;
 }
 </style>
 <style id="kv-frame">
@@ -1507,6 +1533,35 @@ sup { line-height: 0; }
 @media (min-width: 768px) { .kv-chapter, .kv-sec { padding-top: 80px; } }
 .t-title { font: 480 var(--text-title)/var(--lh-title) var(--font-headline); letter-spacing: var(--track-title); font-variant-numeric: lining-nums; }
 .t-h2 { font: 480 var(--text-h2)/var(--lh-h2) var(--font-headline); letter-spacing: var(--track-h2); font-variant-numeric: lining-nums; }
+.h-lead { font: 480 var(--text-h2)/var(--lh-h2) var(--font-headline); letter-spacing: var(--track-h2); font-variant-numeric: lining-nums; color: var(--ink-1); text-wrap: balance; }
+.h-lead + .t-h2 { margin-top: 0.5em; font-family: var(--font-reading); font-size: calc(var(--text-h2) * 0.6); font-weight: 400; letter-spacing: 0; line-height: 1.35; color: var(--ink-2); text-wrap: pretty; }
+:is(#answer, #work, #making, #people, #what-if, #reading) :is(.c-carn, .f-carn, .st-carn):is(.pc, .sp-pc) { fill: url(#agra-carn) var(--dye-agra-carnelian); }
+:is(#answer, #work, #making, #people, #what-if, #reading) :is(.c-carnred, .f-carnred, .st-carnred):is(.pc, .sp-pc) { fill: url(#agra-red) var(--dye-agra-carnelian-red); }
+:is(#answer, #work, #making, #people, #what-if, #reading) :is(.c-turq, .f-turq, .st-turq):is(.pc, .sp-pc) { fill: url(#agra-turq) var(--dye-agra-turquoise); }
+:is(#answer, #work, #making, #people, #what-if, #reading) :is(.c-black, .f-black, .st-black):is(.pc, .sp-pc) { fill: url(#agra-black) var(--dye-agra-black-marble); }
+:is(#answer, #work, #making, #people, #what-if, #reading) :is(.pc, .sp-pc):not(#x-none):is([d^="M132.1 119.6L1"], [d^="M145.5 106L121"], [d^="M160.1 103.9L1"], [d^="M171.9 103.9L1"], [d^="M186.5 106L210"], [d^="M166 103.3Q163"], [d^="M166 103.3L166"], [d^="M135 143.5Q147"], [d^="M197 143.5L207"], [d^="M163.6 152L168"]) { fill: url(#agra-flower) var(--dye-agra-carnelian); }
+:is(#answer, #work, #making, #people, #what-if, #reading) rect:is(.slab, .sp-slab, .tt-slab):not(#x-none) { fill: url(#agra-bed) var(--dye-agra-makrana); }
+#fig-what-if .blank:not(#x-none) { fill: url(#agra-red) var(--dye-agra-carnelian-red); }
+.plate .pn { position: absolute; display: grid; place-items: center; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; background: #FBF7EF; color: #1C1815; font: 600 14px/1 var(--font-ui); box-shadow: 0 0 0 2px #1C1815, 0 0 0 4px #FBF7EF; }
+.plate .pn-l { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 20px; margin: 0 0 8px; padding: 0; list-style: none; font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+.plate .pn-l li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 8px; align-items: start; }
+.plate .pn-l b { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--rule-strong); font-weight: 600; }
+@media (max-width: 639px) { .plate .pn { width: 24px; height: 24px; margin: -12px 0 0 -12px; font-size: 12px; } }
+@media (min-width: 1200px) {
+  .spread > aside.margin:has(> :is(#pic-mk-opener, #pic-ct-opener, #pic-ppl-inlayer-at-bow-wheel)) { display: contents; }
+  .spread > aside.margin:has(> :is(#pic-mk-opener, #pic-ct-opener, #pic-ppl-inlayer-at-bow-wheel)) > ul { grid-column: 3; grid-row: 1; padding-top: 6px; }
+  .spread > aside.margin > :is(#pic-mk-opener, #pic-ct-opener, #pic-ppl-inlayer-at-bow-wheel) { grid-column: 1 / -1; grid-row: 3; max-width: none; width: 100%; margin: 32px 0 0; }
+  .spread > aside.margin > :is(#pic-mk-opener, #pic-ct-opener, #pic-ppl-inlayer-at-bow-wheel) .ph { max-height: none; }
+  .spread > aside.margin > :is(#pic-mk-opener, #pic-ct-opener, #pic-ppl-inlayer-at-bow-wheel) .ph img { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; object-fit: cover; }
+  .spread > aside.margin > #pic-ct-opener { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: 28px; align-items: end; }
+  .spread > aside.margin > #pic-ct-opener .ph img { aspect-ratio: 4 / 3; }
+  #pic-mk-opener .ph img { object-position: 50% 100%; }
+  #pic-ppl-inlayer-at-bow-wheel .ph img { object-position: 50% 30%; }
+}
+.t-h2 .h-rest, .chart-title .h-rest { display: block; margin-top: 0.3em; font-family: var(--font-reading); font-weight: 400; letter-spacing: 0; line-height: 1.35; color: var(--ink-2); text-wrap: pretty; }
+.t-h2 .h-rest { font-size: 0.6em; }
+.chart-title .h-rest { font-size: 0.8em; }
+.kv-mast-lede .mh-will { margin-top: 14px; max-width: 52ch; font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-2); }
 .t-h2 em { font-style: italic; font-weight: 400; }
 .t-h3 { font: 500 var(--text-h3)/var(--lh-h3) var(--font-reading); letter-spacing: var(--track-h3); }
 .t-lede { font-family: var(--font-reading); font-size: var(--text-lede); line-height: var(--lh-lede); }
@@ -1773,7 +1828,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <nav class="kv-rail" aria-label="Chapters"><div class="kv-wrap"><div class="kv-rail-in"><button class="kv-rail-go" type="button" data-go="back" aria-label="Show earlier chapters" aria-controls="kv-rail-list" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 L5 8 L10 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ol id="kv-rail-list"></ol><button class="kv-rail-go" type="button" data-go="on" aria-label="Show later chapters" aria-controls="kv-rail-list" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3 L11 8 L6 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div></nav>
 <div class="kv-menubar"><div class="kv-wrap"><p id="kv-menu-label"><span>Agra Marble Inlay</span></p><button class="kv-menu-btn" id="kv-menu-btn" type="button" aria-expanded="false" aria-controls="kv-menu"><span>Chapters</span><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M3 5 L7 9 L11 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
 <div class="kv-menu" id="kv-menu" role="dialog" aria-modal="true" aria-label="Chapters" hidden><div class="kv-menu-h"><p>Chapters</p><button class="kv-menu-close" type="button" aria-label="Close"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2 L12 12 M12 2 L2 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div><ol id="kv-menu-list"></ol><div class="kv-menu-tools" role="group" aria-label="Display"><button class="kv-tool" type="button" data-kv-tool="theme" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2 A6 6 0 0 1 8 14 Z" fill="currentColor"/></svg><span>Dark</span></button><button class="kv-tool" type="button" data-kv-tool="contrast" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 14 L14 2 V14 Z" fill="currentColor"/></svg><span>High contrast</span></button><button class="kv-tool" type="button" data-kv-tool="text" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1.5 13 L5 3.5 L8.5 13 M2.8 10 H7.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 13 L12.5 7 L15 13 M10.9 11 H14.1" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Larger text</span></button><button class="kv-tool" type="button" data-kv-tool="motion" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8 H12 M8.5 4.5 L12 8 L8.5 11.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reduce motion</span></button></div></div>
-<main id="kv-main">
+<main id="kv-main"><svg data-drawing="more" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><defs><pattern id="agra-flower" patternUnits="userSpaceOnUse" x="75.091" y="17.136" width="181.818" height="181.818"><image href="/monographs/agra-marble-inlay/drawings/flower-stones-900.webp" width="181.818" height="181.818"/></pattern><pattern id="agra-bed" patternUnits="objectBoundingBox" width="1" height="1" patternContentUnits="objectBoundingBox"><image href="/monographs/agra-marble-inlay/drawings/marble-top-900.webp" width="1" height="1" preserveAspectRatio="xMidYMid slice"/></pattern><pattern id="agra-carn" patternUnits="objectBoundingBox" width="1" height="1" patternContentUnits="objectBoundingBox"><image href="/monographs/agra-marble-inlay/drawings/cornelian-rough-520.webp" width="1" height="1" preserveAspectRatio="xMidYMid slice"/></pattern><pattern id="agra-red" patternUnits="objectBoundingBox" width="1" height="1" patternContentUnits="objectBoundingBox"><image href="/monographs/agra-marble-inlay/drawings/flower-stones-900.webp" x="-2.75" y="-1.57" width="6.43" height="6.43"/></pattern><pattern id="agra-turq" patternUnits="objectBoundingBox" width="1" height="1" patternContentUnits="objectBoundingBox"><image href="/monographs/agra-marble-inlay/drawings/stone-turquoise-144.webp" width="1" height="1" preserveAspectRatio="xMidYMid slice"/></pattern><pattern id="agra-black" patternUnits="objectBoundingBox" width="1" height="1" patternContentUnits="objectBoundingBox"><image href="/monographs/agra-marble-inlay/drawings/stone-black-144.webp" width="1" height="1" preserveAspectRatio="xMidYMid slice"/></pattern></defs></svg>
 <section class="kv-ch kv-mast" id="opening" data-ch="0" data-label="Agra Marble Inlay" data-rail="Opening" aria-labelledby="mast-title">
 <div class="kv-wrap kv-mast-grid">
 <div class="label-card mast-label" data-size="h1">
@@ -1836,6 +1891,31 @@ body.kv-has-player #toasts { bottom: 112px; }
 <div id="toasts" aria-live="polite"></div>
 <div class="kv-player" id="kv-player" role="region" aria-label="Listen to this monograph" hidden><div class="kv-wrap"><div class="kvp-ctl"><button class="kvp-prev" type="button" aria-label="Previous sentence"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M11.5 3 L5.5 8 L11.5 13 Z M4 3 V13" fill="currentColor" stroke="currentColor" stroke-width="1.2"/></svg></button><button class="kvp-play" type="button" aria-label="Play"></button><button class="kvp-next" type="button" aria-label="Next sentence"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 3 L10.5 8 L4.5 13 Z M12 3 V13" fill="currentColor" stroke="currentColor" stroke-width="1.2"/></svg></button></div><div class="kvp-mid"><div class="kvp-top"><span class="kvp-where"></span><span class="kvp-status" role="status"></span></div><div class="kvp-bar" aria-hidden="true"><b></b></div><span class="kvp-t"></span></div><div class="kvp-end"><select class="kvp-rate" aria-label="Reading speed"><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select><button class="kvp-close" type="button" aria-label="Close the player"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2 L12 12 M12 2 L2 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div></div></div>
 <script type="application/json" id="kv-cites">{"s":{},"c":{}}</script>
+<script>
+(function () {
+  var heads = ["The GI’s palette, stone by stone: ", "The acid test: ", "Why each stone has its colour: ", "Mother of pearl: ", "Five beds, as the GI judges them: ", "Where the stones came from, by three accounts: ", "Light in the marble: ", "Calcite, not dolomite: ", "Grains that interlock, and a drop of water that stays on top: ", "One crystal, two images: ", "Calcite grains inside Agra’s year: ", "Five bands at the surface, from one folded bed: ", "What the quarrying costs the land: ", "A divider sets out a six-pointed star: ", "Where the outline on the marble comes from: ", "Nine tools photographed in Agra in November 2026, ", "Saan & Kamaani: ", "What grinds what: ", "From the bow to the motor and the water jet: ", "Grit by grit across one join: ", "The orange that guides the chisel: ", "The inlay lanes on their ground: ", "Where the work has stayed: ", "A pattern book on the river: ", "The map the court drew: ", "Two fates of the same gypsum: ", "A year of burning, on the Taj’s marble: ", "Twenty-three years at the Taj station: ", "Forty-five years over Agra: ", "A family tree with disputed parents: ", "Two tombs, six readings: ", "Six dated records of Agra and Makrana, ", "Hands for the Taj, called from Central Asia and Iran; ", "Why these stones? Of the reasons given for the Taj’s materials, ", "From a frieze to an inkstand, and on to an eight-foot table top: ", "Agra Marble Inlay Work, ", "At Delhi in 1902-1903, ", "A plate its maker sells for Rs 500 is sold on for Rs 5,000 to 10,000; ", "Over half of Agra’s inlay of 2020 went abroad, ", "Two trades on every piece: ", "Passed down within families for more than 400 years, to the men only; ", "Fingertips at the wheel: ", "Dust, bench by bench: ", "One table top, seven changes from three sciences: ", "Five kin pages on one ladder: ", "Eight of the inlay’s materials and methods, ", "Words of the workshop: ", "One table top’s making, ", "34 questions on which this page’s sources disagree, "];
+  document.querySelectorAll("main h2.t-h2, main h3.chart-title").forEach(function (h) {
+    var node = h.firstChild;
+    if (!node || node.nodeType !== 3) return;
+    var first = heads.find(function (p) { return node.data.indexOf(p) === 0; });
+    if (!first) return;
+    var range = document.createRange(), rest = document.createElement("span");
+    range.setStart(node, first.length);
+    range.setEnd(h, h.childNodes.length);
+    rest.className = "h-rest";
+    rest.appendChild(range.extractContents());
+    h.appendChild(rest);
+  });
+  [["fig-mak-route", "0 0 328 221.3", {"geo": [73.2, 31.2, 0, 0, 89.4, 21.4, 328, 221.3], "place": [{"name": "Makrana", "at": [74.7333, 27.05], "state": "Rajasthan"}, {"name": "Agra", "at": [78.0098, 27.1753], "state": "Uttar Pradesh"}], "homeName": "Makrana and its nine cities"}], ["fig-wa-routes", "0 0 328 289.1", {"geo": [73.6, 31.4, 0, 0, 82.4, 24.55, 328, 289.1], "place": {"name": "Agra", "at": [78.0098, 27.1753], "state": "Uttar Pradesh"}, "homeName": "The roads to Agra"}], ["fig-agra-map", "0 0 328 263.4", {"geo": [77.99, 27.205, 0, 0, 78.06, 27.155, 328, 263.4], "place": {"name": "Agra", "at": [78.0098, 27.1753], "state": "Uttar Pradesh"}, "homeName": "The city"}], ["fig-wa-tajganj", "0 0 328 321.6", {"geo": [78.033, 27.1772, 0, 0, 78.051, 27.1615, 328, 321.6], "place": {"name": "Taj Ganj, Agra", "at": [78.04346, 27.1671], "state": "Uttar Pradesh"}, "homeName": "Taj Ganj"}], ["fig-air-ttz", "0 0 328 276.7", {"geo": [76.95, 28, 0, 0, 78.95, 26.5, 328, 276.7], "place": {"name": "Agra", "at": [78.0098, 27.1753], "state": "Uttar Pradesh"}, "homeName": "The trapezium"}]].forEach(function (m) {
+    var svg = document.querySelector("#" + m[0] + " svg[viewBox=\"" + m[1] + "\"]");
+    if (svg) svg.setAttribute("data-kv-map", JSON.stringify(m[2]));
+  });
+  var wide = document.querySelector("#pic-ppl-inlayer-at-bow-wheel img");
+  if (wide) wide.srcset += ", /monographs/agra-marble-inlay/img/agra-inlayer-at-bow-wheel-1600.jpg 1600w";
+  var row = document.querySelector("#pic-ct-row-of-wheels img");
+  if (row) row.srcset += ", /monographs/agra-marble-inlay/img/marble-grinding-near-taj-2006-1600.jpg 1600w";
+})();
+</script>
 <script src="/monographs/kit/monograph.js"></script>
 <script>
 (function () {

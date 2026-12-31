@@ -20,6 +20,7 @@ export const DRAWN_MARKS: readonly DrawnMark[] = [
   { mark: "a drawn story district", selector: '[data-testid="river-stage"] path[data-lgd][class*="terracotta"]', property: "stroke", ground: "--map-land" },
   { mark: "a drawn month of rainfall", selector: '[data-testid="rainfall-bars"] [data-month] > span', property: "background-color", ground: "--c-ground" },
   { mark: "a pin of the ground figure", selector: '[data-testid="ground-pin"]', property: "fill", ground: "--elevation-1" },
+  { mark: "the middle of a district on the ground figure", selector: '[data-testid="ground-middle"]', property: "stroke", ground: "--elevation-1" },
   { mark: "a river of the ground figure", selector: '[data-testid="ground-water"] path[data-rank]', property: "stroke", ground: "--elevation-1" }
 ];
 

@@ -26,6 +26,14 @@
     {
       "slug": "Bagh-Prints-Of-Madhya-Pradesh",
       "name": "Bagh Prints of Madhya Pradesh"
+    },
+    {
+      "slug": "Mahabalipuram-Stone-Sculpture",
+      "name": "Mahabalipuram Stone Sculpture"
+    },
+    {
+      "slug": "Varanasi-Soft-Stone-Jali-Work",
+      "name": "Varanasi Soft Stone Jali Work"
     }
   ],
   "facts": {
@@ -54649,6 +54657,635 @@
           "locator": "para 9"
         }
       ]
+    },
+    "00b8c02f-e177-5450-878e-5e0a0b944f7a": {
+      "text": "Sivonen found stone dust the carvers' biggest health problem, with many suffering from eye and respiratory problems, and very little protective equipment used in the workshops.",
+      "field": "HEALTH",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "34d92376-b68b-5425-9250-498214bcd544",
+          "quote": "The dust was the biggest problem and many carvers suffered from eye and respiratory problems.",
+          "locator": "4.3 Stone carving as an occupational category and source of income"
+        },
+        {
+          "sourceId": "34d92376-b68b-5425-9250-498214bcd544",
+          "quote": "People used very little protective equipment in the workshops.",
+          "locator": "4.3 Stone carving as an occupational category and source of income"
+        }
+      ]
+    },
+    "052c0613-981c-57e7-9e7f-a136907a0e41": {
+      "text": "Crosthwaite wrote that, except for Agra and Muttra, more good stone carving was to be seen at Benares than in any other district of the provinces.",
+      "field": "HISTORY",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "28138a24-6fc9-5345-adb1-87fa19b37e34",
+          "quote": "Benares. - With the exception of Agra and Muttra; there is more good stonecarving to be seen at Benares than in any other district of these Provinces.",
+          "locator": "Benares Division, p. 16"
+        }
+      ]
+    },
+    "0a073bb3-5a49-54e9-8751-bbfdd0563d21": {
+      "text": "The GI application says Varanasi, Chandauli, Mirzapur and Sonbhadra districts of Uttar Pradesh have been famous for their exclusive soft stone jali work for generations.",
+      "field": "OVERVIEW",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Varanasi, Chandauli, Mirzapur, and Sonebha dra of Uttar Pradesh are famous for its exclusive Soft Stone Jali Work since generations.",
+          "locator": "Application 556, description of the goods, p. 84"
+        }
+      ]
+    },
+    "0e57b6a7-fe67-5804-81ba-f142861221b7": {
+      "text": "The Pallava dynasty, which ruled the Mahabalipuram area between the 6th and 9th centuries CE, created its monuments.",
+      "field": "HISTORY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "de71b4a2-fdbf-57b6-b230-12726d281951",
+          "quote": "The Pallava dynasty, which ruled this area between 6th and 9th centuries CE, created these majestic edifices.",
+          "locator": "Outstanding Universal Value, brief synthesis"
+        }
+      ]
+    },
+    "16905a27-adb3-508f-981e-cd45ff30b7a6": {
+      "text": "Mamallapuram lies in Chengalpattu district of Tamil Nadu, on the Coromandel coast.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "8762e097-133d-5144-a6a9-8e82f44d2bf4",
+          "quote": "A historical site in Chengalpattu district, Tamil Nadu on the Coromandel coast comprising monuments, caves, sculptures and temples",
+          "locator": "paragraph 1"
+        },
+        {
+          "sourceId": "4005f7ff-3d72-5148-8492-67508cbf9b57",
+          "quote": "Mamalapuram (Mahabalipuram) is one of the important place to visit in Chengalpattu District.",
+          "locator": "paragraph 1"
+        },
+        {
+          "sourceId": "43759e82-f5b6-5909-bb6f-1b462059ea30",
+          "quote": "The Government College of Architecture and Sculpture is located in Mamallapuram, Chengalpattu District, Tamil Nadu.",
+          "locator": "About the institution"
+        }
+      ]
+    },
+    "19f3998a-f8fb-4e33-8a22-3cda132af079": {
+      "text": "A second plaster sample from the Shore Temple at Mamallapuram has a lime that is not dolomitic, with slightly more organic matter and a larger quantity of sand added.",
+      "field": "CHEMISTRY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "0ad1670a-d43a-5776-a2c7-b843b5f75a73",
+          "quote": "shore temple Mamallapuram, shows the source of raw material used for preparation of plaster may be different to the sample no.l as the lime is not dolomatic in nature. Slightly higher quantity of organic matter was added in the preparation of plaster along with addition of larger quantity of sand",
+          "locator": "Technical Report, p. 99, chemical analysis of lime plaster, Mamallapuram sample 2"
+        }
+      ]
+    },
+    "24127781-85e9-5ba4-b2b3-6f1d601ed58a": {
+      "text": "The Mahabalipuram Stone Sculpture GI covers hand-crafted stone carving products such as statues of gods and goddesses, human forms, animals, utilitarian and decorative items.",
+      "field": "OVERVIEW",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "in respect of Hand crafted - Stone carving products, including but not limited to Statues of god & goddess, human form, animals and nature, utilitarian products, gift, interior pieces & decorative items",
+          "locator": "Application 426, p. 6"
+        }
+      ]
+    },
+    "25df513a-8299-5920-b590-f0190539dc01": {
+      "text": "NABARD places the craft all over Varanasi, in areas such as Ramnagar, Misir Pokhara, Luxa, Sarai Nandan, Lahartara and Bhithari.",
+      "field": "GEOGRAPHY",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "All over Varanasi (U.P.) in the area of Ramnagar, Misir Pokhara, Luxa, Sarai Nandan, Lahartara, Bhithari, etc.",
+          "locator": "row 10, location"
+        }
+      ]
+    },
+    "2d52bdc6-080c-43b8-a17b-092fdec7d72e": {
+      "text": "A weather station in the Shore Temple complex at Mahabalipuram recorded relative humidity between 31% and 98.97% in various seasons.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "However, the relative humidity recorded by the AWS installed in the temple complex varied between 31% to 98.97% in various seasons",
+          "locator": "section 3.1, line 37"
+        },
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "Microclimatic data of Shore Temple, Mahabalipuram, recorded by automatic weather station (AWS).",
+          "locator": "Table 1, line 41"
+        }
+      ]
+    },
+    "3458b731-e744-5e28-b09c-f90119851b0d": {
+      "text": "The GI application calls soft stone one of the kinds of limestone found in the country, marble being the hardest form, and NABARD calls it one of the country's softest limestones.",
+      "field": "GEOLOGY",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "While Marble is the hardest form of limestone, Soap Stone is the softest and is easy to work on.",
+          "locator": "Application 556, method of production, p. 86"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Soft Stone is the most appealing of the ki nds of lime stones found in the country.",
+          "locator": "Application 556, method of production, p. 86"
+        },
+        {
+          "sourceId": "e4370cbc-8713-5ba3-98ec-24af4e5774b3",
+          "quote": "The soft stone used in this craft is one of the softest limestones found in the country.",
+          "locator": "the artform"
+        }
+      ]
+    },
+    "36cf169e-9714-5c0a-9519-e6b8c2f0bfb3": {
+      "text": "The GI journal says the black, white and green granite and the sandstone used lie in the Mahabalipuram region and neighbouring areas.",
+      "field": "GEOLOGY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "The source of the black, white and green granite, as well as the sandstone, lies in the Mahabalipuram region and neighbouring areas such as P attimalai.",
+          "locator": "Application 426, method of production, p. 13"
+        }
+      ]
+    },
+    "387e99c4-0ad1-5869-a816-1a280c9054e7": {
+      "text": "The GI journal's uniqueness section says the sculptors are known to use sandstone on rare occasions as well.",
+      "field": "MATERIALS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "The sculptors are known to use sandstone on rare occasions as well.",
+          "locator": "Application 426, uniqueness, p. 14"
+        }
+      ]
+    },
+    "3b0f7f53-b42e-5e69-ab36-b9cd29407d54": {
+      "text": "The Mahabalipuram Stone Sculpture is characterised by a wide forehead, sharp nose, long eyes, hanging ears and an oval face, usually with double chins.",
+      "field": "DESIGN",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "The Mahabalipuram Stone Sculpture is characterised by a wide forehead, sharp nose, long eyes, hanging ears and the oval shaped face, usually with double chins.",
+          "locator": "Application 426, specification, p. 6"
+        }
+      ]
+    },
+    "4336e103-1e9e-4558-83b2-dc076ed9e687": {
+      "text": "At the Centre's field meeting a Mahabalipuram carver said a small idol is a single person's work, while a bigger work brings in more artisans.",
+      "field": "OVERVIEW",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "For small idols, it is a single person work. If it is a bigger work, we will get more artisans to make it.",
+          "locator": "line 1038"
+        }
+      ]
+    },
+    "61fa0bff-a265-555e-bba5-8c8222d1e67a": {
+      "text": "Varanasi's district page says jali, or fretwork, is carved intricately on soft stone and its making requires supreme mastery of masonry and design.",
+      "field": "OVERVIEW",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "0249d528-2942-5b6f-90b6-e1170efe3728",
+          "quote": "Jali or fretwork is intricately carved on soft stone and its process requires supreme mastery of masonry and design making.",
+          "locator": "description"
+        }
+      ]
+    },
+    "63e7b172-c241-46c7-941a-315088b6128a": {
+      "text": "In Mathivanan's interview on Mahabalipuram stone sculpture, the carvers say they have a farm where they put the dust on their plants, among them coconut, banyan, guava and mango trees.",
+      "field": "MATERIALS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "f76a2a95-33ef-5525-be7d-72d8fd9fbe04",
+          "quote": "No, we are using. We have a farm, so we will put the dust in our plants, so it will grow.",
+          "locator": "8:31–8:37"
+        },
+        {
+          "sourceId": "f76a2a95-33ef-5525-be7d-72d8fd9fbe04",
+          "quote": "Yeah, coconut tree, banyan tree, some guava tree, mango tree, that like.",
+          "locator": "8:42–8:48"
+        },
+        {
+          "sourceId": "f76a2a95-33ef-5525-be7d-72d8fd9fbe04",
+          "quote": "This is Ma- Mathivanan from Mahabalipuram Stone Culture, and we are covering section I, J, and K.",
+          "locator": "0:00–0:13"
+        }
+      ]
+    },
+    "6545a201-c509-51d3-a5ff-6382c2e32a42": {
+      "text": "The GI journal's method of production names granite and sandstone as the primary raw materials of the craft.",
+      "field": "MATERIALS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "The primary raw materials used in this art form are granite and sandstone.",
+          "locator": "Application 426, method of production, p. 13"
+        }
+      ]
+    },
+    "6bc8c3cc-fddc-51bc-ae6a-11ce82da71b1": {
+      "text": "The GI application gives soapstone as the base material of Varanasi stone craft, with marble and gorara used occasionally.",
+      "field": "MATERIALS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "The base material of stone craft in Varana si is soapstone and occasionallymarble and gorara.",
+          "locator": "Application 556, method of production, raw materials, p. 87"
+        }
+      ]
+    },
+    "6bf33875-a714-555d-b584-f8a6f87a9295": {
+      "text": "NABARD's listing says Varanasi soft stone artisans are famous for making the very popular 'Elephant within the Elephant' art pieces.",
+      "field": "DESIGN",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "f232c687-3d7b-56e1-9f57-9b083cec1411",
+          "quote": "The most popular item is the undercut elephant.",
+          "locator": "paragraph 3"
+        },
+        {
+          "sourceId": "bff6afaf-a1bd-557f-8082-11d3936ff110",
+          "quote": "For example, inside an elephant made of the same stone, another elephant, another elephant or any other animal, bird or figure is engraved inside it.",
+          "locator": "paragraph 2"
+        },
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "The Varanasi artisans of Soft stone craft are famous for making the beautiful Jali with undercut technique and making the very popular 'Elephant within the Elephant' art pieces by their unique human skill",
+          "locator": "row 10, description"
+        }
+      ]
+    },
+    "6c456ec1-2288-4bc4-a823-8fdedd2221be": {
+      "text": "A big vertical crack from top to bottom has split Bhima's Ratha into halves and, with one or two other cracks, may well have stopped the work on it.",
+      "field": "HISTORY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "a5c1a6ce-63d1-5523-a0ef-9b7c482545ec",
+          "quote": "As it is , a big vertical crack extending from top to bottom has split the work into halves , which , with one or two other cracks, may well have stopped the work",
+          "locator": "p. 23"
+        },
+        {
+          "sourceId": "a5c1a6ce-63d1-5523-a0ef-9b7c482545ec",
+          "quote": "No. 8. ( Bhima s Ratha ) .- This waggon - roofed monument stands third from the north in this group",
+          "locator": "p. 22"
+        }
+      ]
+    },
+    "736b0e75-8e2a-59c1-ad8e-a1046047413d": {
+      "text": "The Tamil Nadu Handicrafts Development Corporation Limited (Poompuhar) filed GI application 426 for Mahabalipuram Stone Sculpture on 31 May 2013, and the registry lists it as registered.",
+      "field": "ECONOMICS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "Application Date: 31-05-2013",
+          "locator": "Application 426, p. 6"
+        },
+        {
+          "sourceId": "4fed2829-f31c-5cc8-a531-7b25faea2c0a",
+          "quote": "| Status | Registered | | Applicant Name | Tamil Nadu Handicrafts Development Corporation Limited (Poompuhar) |",
+          "locator": "application details table"
+        },
+        {
+          "sourceId": "4fed2829-f31c-5cc8-a531-7b25faea2c0a",
+          "quote": "| Application Number | 426 |",
+          "locator": "application details table"
+        },
+        {
+          "sourceId": "4fed2829-f31c-5cc8-a531-7b25faea2c0a",
+          "quote": "| Date of Filing | 31/05/2013 |",
+          "locator": "application details table"
+        }
+      ]
+    },
+    "772488c8-a249-5dec-8a26-8090f4cfc317": {
+      "text": "In the final carving stage, the stone cannot be fixed once broken because of its density, so the work calls for extreme finesse.",
+      "field": "PHYSICS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "This stage not only involves talent, but also his extreme finesse for the stone if once broken, cannot be fixed owing to its density.",
+          "locator": "Application 426, method of production, p. 13"
+        }
+      ]
+    },
+    "8059c7a8-6d22-5699-a5a0-1be49fbe5b6d": {
+      "text": "An artisan working in a Varanasi stone factory told ANI in March 2022 that workshops need a proper exhaust system so that workers can avoid dust.",
+      "field": "HEALTH",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "By ANI | Updated: March 5, 2022 23:30",
+          "locator": "byline"
+        },
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "The stone carvings are found in Ranipur, Madhavpur, Sudamapur, Ramnagar, Sankuldhara, Pokhara areas of Varanasi.",
+          "locator": "paragraph 3"
+        },
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "Harilal, an artisan who works in the Sudamapur stone factory, said",
+          "locator": "paragraph 7"
+        },
+        {
+          "sourceId": "4d50f773-da72-5027-8877-7558d631f9e1",
+          "quote": "We want a proper exhaust system in the workshop so that we can avoid dust.",
+          "locator": "paragraph 7"
+        }
+      ]
+    },
+    "9e01c314-1c6a-5106-b135-67c8ea001c04": {
+      "text": "D'source says red, black and white granites are available locally in Mahabalipuram, called karuppu kal for black and Vellali kal for white.",
+      "field": "GEOLOGY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "01559a42-8cb2-5adf-8066-2c3284256b38",
+          "quote": "These stones are locally called as karuppu kal (black), Vellali kal (white).",
+          "locator": "Introduction, p. 2"
+        },
+        {
+          "sourceId": "01559a42-8cb2-5adf-8066-2c3284256b38",
+          "quote": "Red and black, white granites are available locally in Mahabalipuram.",
+          "locator": "Introduction, p. 2"
+        }
+      ]
+    },
+    "addcc357-872e-514a-a619-68920744f941": {
+      "text": "Craftsmen sprinkle water on the stone while they work because friction from constant chiselling makes the tools heat up.",
+      "field": "PHYSICS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "material results in the tools heating up.",
+          "locator": "Application 556, process, p. 88"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Water is sprinkled repeatedly to avoid heat generation.",
+          "locator": "Application 556, process, p. 87"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "The craftsmen, sprinkle water on the stone during the course of their work because of the friction generated due to the constant chiseling away of the unwanted",
+          "locator": "Application 556, process, pp. 87-88"
+        }
+      ]
+    },
+    "ae054d45-2fe5-509d-8069-5aeba5c21016": {
+      "text": "Banaras Handicraft Development Society applied on 25 July 2016 to register Varanasi Soft Stone Jali Work as a geographical indication, application 556.",
+      "field": "ECONOMICS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "cca85b77-1fb3-5ba3-86d2-78d52c62dfd9",
+          "quote": "Application Number | 556 | | Geographical Indications | Varanasi Soft Stone Jali Work | | Status | Registered | | Applicant Name | Banaras Handicraft Development Society |",
+          "locator": "lines 2-5"
+        },
+        {
+          "sourceId": "cca85b77-1fb3-5ba3-86d2-78d52c62dfd9",
+          "quote": "Date of Filing | 25-07-2016 |",
+          "locator": "line 7"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "G.I. APPLICATION NUMBER - 556 Application Date: 25-07-2016 Application is made by Banaras Handicraft Development Society",
+          "locator": "Application 556, p. 83"
+        }
+      ]
+    },
+    "b25f4758-352a-5047-91cc-e86ca8599cf6": {
+      "text": "The GI application says soapstone is the softest form of limestone and easy to work on, so any kind of carving can be done by hand on soft stone.",
+      "field": "MATERIALS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "For this specific property of it, any kind of carving can be done by hand on soft stone.",
+          "locator": "Application 556, method of production, p. 86"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "While Marble is the hardest form of limestone, Soap Stone is the softest and is easy to work on.",
+          "locator": "Application 556, method of production, p. 86"
+        }
+      ]
+    },
+    "be2e0a64-1e70-589b-a8b0-b38da606fa69": {
+      "text": "Application 426 was advertised as accepted in Geographical Indications Journal No. 99, dated 14 July 2017, for goods in Class 19.",
+      "field": "ECONOMICS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "falling in Class 19 is hereby advertised as accepted under Sub-section (1) of Section 13",
+          "locator": "Application 426, p. 6"
+        },
+        {
+          "sourceId": "4fed2829-f31c-5cc8-a531-7b25faea2c0a",
+          "quote": "| Availability Date | 14/07/2017 |",
+          "locator": "application details table"
+        },
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "Advertised under Rule 41 (1) of Geographical Indications of Goods (Registration & Protection) Rules, 2002 in the Geographical Indications Journal 99 dated14thJuly, 2017",
+          "locator": "Application 426, p. 6"
+        },
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "C) Types of Goods : Class 19 - Hand crafted - Stone carving products",
+          "locator": "Application 426, p. 6"
+        },
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "G.I. APPLICATION NUMBER - 426",
+          "locator": "Application 426, p. 6"
+        }
+      ]
+    },
+    "d5754d77-ef23-4572-864b-4cdd99c284dc": {
+      "text": "Bat excreta was found in the Shore Temple, where a few bats were roosting inside the ceiling of the interior.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "The photograph shows the various types of deterioration noticed in Shore Temple",
+          "locator": "section 1, Figure 5"
+        },
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "The deposition of bat excreta was observed, and a few bats were found roosting inside the ceiling of the interior portion of the temple.",
+          "locator": "section 1, line 17"
+        }
+      ]
+    },
+    "dda1f58c-e9d7-537a-ab8b-95e512ad14eb": {
+      "text": "The GI application was facilitated by the Banaras Handicraft Development Industrial Cooperative Society Limited and the Human Welfare Association.",
+      "field": "ECONOMICS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Facilitated by: Banaras Handicraft Development Industrial Cooperative Society Limited, Khojawa, Varanasi Uttar Pradesh and Human Welfare Association",
+          "locator": "Application 556, p. 83"
+        },
+        {
+          "sourceId": "0249d528-2942-5b6f-90b6-e1170efe3728",
+          "quote": "Facilitated by : Banaras Handicraft Development Industrial Cooperative Society Limited and Human Welfare Association",
+          "locator": "GI record"
+        }
+      ]
+    },
+    "e9367473-2412-5b9e-abec-f23e3f0ee92f": {
+      "text": "Soft stones or soapstone are excavated from open mines, and large boulders are carried to workshops where craftsmen give them the desired shapes and sizes.",
+      "field": "PROCESS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "Soft Stones/Soap Stone are excavated from open mines. Large sized boulders are carried to the workshops where they are given desire d shapes and sizes by skilled and seasoned craftsmen.",
+          "locator": "Application 556, method of production, p. 86"
+        }
+      ]
+    },
+    "ecde170f-ae1e-584f-9e2b-b843be9a98c7": {
+      "text": "Mamallapuram, on the Coromandel coast, was a major port city of the Pallava dynasty from the sixth to ninth century CE.",
+      "field": "HISTORY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "de71b4a2-fdbf-57b6-b230-12726d281951",
+          "quote": "Mahabalipuram (or Mamallapuram), located along southeastern India's Coromandel Coast, was a celebrated port city of the Pallavas.",
+          "locator": "Outstanding Universal Value, brief synthesis"
+        },
+        {
+          "sourceId": "8762e097-133d-5144-a6a9-8e82f44d2bf4",
+          "quote": "Mamallapuram - now known as Mahabalipuram - was a major port city of the Pallava Dynasty from the sixth to ninth century CE.",
+          "locator": "paragraph 1"
+        }
+      ]
+    },
+    "f5b80239-f66f-5a96-a519-455a21af618a": {
+      "text": "The GI journal describes a typical Mamallapuram stone sculpture as made in six stages, with every step of carving guided by the Shilpa Sastra.",
+      "field": "PROCESS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "Each and every step of carving and sculpting is guided by the Shilpa Sastra.",
+          "locator": "Application 426, method of production, p. 13"
+        },
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "A typical stone sculpture of Mammalapuram is done is six stages.",
+          "locator": "Application 426, method of production, p. 13"
+        }
+      ]
+    },
+    "fc1d7986-643a-596c-8585-b00c769f46ce": {
+      "text": "The GI journal places production at Mahabalipuram and surrounding places such as Devaneri, Pooncheri, Pattipulam, Kaaranai, Echur, Thirukazhukundram, Kovalam, Muttukadu, Paiyanur and Perumaleri, in Kancheepuram District.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "Venpushpam, Kovalam, Nemmeli, Thiruvidanthai, Kadumpadi, Manamai, Kunnathur, Muttukadu, Uthandi, Kanaathur, Paiyanur, Chavadi, Kannapattu, Nandhima Nagar, Perumaleri, Puliyur",
+          "locator": "Application 426, geographical area, p. 8"
+        },
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "in Kancheepuram District in the State of Tamil Nadu in India",
+          "locator": "Application 426, geographical area, p. 8"
+        },
+        {
+          "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
+          "quote": "Mahabalipuram Stone Sculpture is done at Mahabalipuram/ Mamallapuram and surrounding area of Mahabali puram (such as Devaneri, Pooncheri, Pattipulam, Kaaranai, Kokkalamedu, Ambal Nagar, Kuzhipanthandalam, Echur, Thirukazhukundram,",
+          "locator": "Application 426, geographical area, p. 8"
+        }
+      ]
+    },
+    "0e25b427-068f-5d1f-ac9b-0e15c560b336": {
+      "text": "Varanasi soft stone jali pieces are made with an undercut technique from a single piece of stone, without any joints.",
+      "field": "OVERVIEW",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "The Varanasi artisans of Soft stone craft are famous for making the beautiful Jali with undercut technique",
+          "locator": "row 10, Varanasi Soft Stone Jali Work"
+        },
+        {
+          "sourceId": "0793efa7-a385-5475-b867-7ccb52bb6724",
+          "quote": "The uniqueness is that it is created out of a single piece of stone, without any joints.",
+          "locator": "row 10, Varanasi Soft Stone Jali Work"
+        },
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "These st one are made without any joints.",
+          "locator": "Application 556, proof of origin, p. 85"
+        },
+        {
+          "sourceId": "bff6afaf-a1bd-557f-8082-11d3936ff110",
+          "quote": "Its specialty is that unique artefacts are made from under cutwork in a single piece of stone without any joints",
+          "locator": "paragraph 2"
+        }
+      ]
+    },
+    "da843bc9-2865-5d54-9464-f551519a1d49": {
+      "text": "Varanasi artisans make jali in up to 3 cuts, an elephant within an elephant within an elephant being a piece of 3-cut jali work.",
+      "field": "PROCESS",
+      "page": "Varanasi-Soft-Stone-Jali-Work",
+      "citations": [
+        {
+          "sourceId": "d17b1eef-f3fc-5aba-8b79-6b7633a711b2",
+          "quote": "In Varanasi, the artisans are making up to 3 cuts; means 3 different steps of Jali making like - Elephant - within elephant - within elephant is a example of 3 cut Jali work of a elephant piece as a craft.",
+          "locator": "Application 556, process, p. 87"
+        }
+      ]
+    },
+    "f0e37a54-20cc-4e88-ae8a-68e325b6f4ff": {
+      "text": "The major minerals seen in thin sections of the Shore Temple's granite at Mahabalipuram are quartz, microcline, orthoclase and plagioclase, with brown biotite in minor quantity.",
+      "field": "GEOGRAPHY",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "The presence of major minerals like quartz, microcline, orthoclase, plagioclase, and brown biotite in minor quantity is observed from the petrographic images. Zircon and apatite are also seen in trace quantities in the thin section.",
+          "locator": "section 3.2, line 44"
+        },
+        {
+          "sourceId": "aacbff7d-323b-5053-b092-1a2f38c6dcfe",
+          "quote": "The granite rock of Shore Temple, Mahabalipuram is dark grey and medium grain.",
+          "locator": "section 3.2, line 44"
+        }
+      ]
     }
   },
   "sources": {
@@ -63160,6 +63797,173 @@
       "kind": "GOVERNMENT_REPORT",
       "reliability": "A",
       "page": "Bagh-Prints-Of-Madhya-Pradesh"
+    },
+    "34d92376-b68b-5425-9250-498214bcd544": {
+      "title": "Gods for Tourists. Stone Carving and Tourist Arts in Mamallapuram, South India",
+      "authors": [
+        "Sanni Sivonen"
+      ],
+      "publisher": "University of Eastern Finland",
+      "year": 2017,
+      "url": "https://erepo.uef.fi/bitstream/123456789/18926/1/urn_isbn_978-952-61-2621-0.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "28138a24-6fc9-5345-adb1-87fa19b37e34": {
+      "title": "Monograph on Stone Carving in the United Provinces",
+      "authors": [
+        "H. S. Crosthwaite"
+      ],
+      "publisher": null,
+      "year": 1906,
+      "url": "https://archive.org/download/StoneCarvingUP/StoneCarvingUP_djvu.txt",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "de71b4a2-fdbf-57b6-b230-12726d281951": {
+      "title": "Group of Monuments at Mahabalipuram",
+      "authors": [],
+      "publisher": "UNESCO World Heritage Centre",
+      "year": null,
+      "url": "https://whc.unesco.org/en/list/249",
+      "kind": "WEB_PAGE",
+      "reliability": "A",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "8762e097-133d-5144-a6a9-8e82f44d2bf4": {
+      "title": "Sculpture at Mamallapuram",
+      "authors": [],
+      "publisher": "Impart Encyclopedia of Art (MAP Academy)",
+      "year": 2022,
+      "url": "https://imp-art.org/articles/sculpture-at-mamallapuram/",
+      "kind": "ENCYCLOPEDIA",
+      "reliability": "B",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "4005f7ff-3d72-5148-8492-67508cbf9b57": {
+      "title": "Mamallapuram The Ancient Port City",
+      "authors": [],
+      "publisher": "District Administration, Chengalpattu, Government of Tamil Nadu",
+      "year": null,
+      "url": "https://chengalpattu.nic.in/tourist-place/mamallapuram/",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "43759e82-f5b6-5909-bb6f-1b462059ea30": {
+      "title": "Government College of Architecture and Sculpture",
+      "authors": [],
+      "publisher": "Department of Art and Culture, Government of Tamil Nadu",
+      "year": null,
+      "url": "https://artandculture.tn.gov.in/government-college-architecture-and-sculpture",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "0ad1670a-d43a-5776-a2c7-b843b5f75a73": {
+      "title": "Śāḷuvān̤kuppam excavations, 2005-07",
+      "authors": [
+        "Sathyabhama Badhreenath"
+      ],
+      "publisher": "Archaeological Survey of India",
+      "year": 2015,
+      "url": "https://archive.org/stream/saluvankuppamexc00badh/saluvankuppamexc00badh_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "aacbff7d-323b-5053-b092-1a2f38c6dcfe": {
+      "title": "Salt Weathering of 7th Century CE Granite Monument of Shore Temple, Mahabalipuram—Scientific Investigation and Conservation Strategy",
+      "authors": [
+        "S Vinodh Kumar",
+        "M R Singh"
+      ],
+      "publisher": "MDPI",
+      "year": 2019,
+      "url": "https://www.mdpi.com/2571-9408/2/1/17",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "e4370cbc-8713-5ba3-98ec-24af4e5774b3": {
+      "title": "Varanasi Soft Stone Jali Work (NABARD GI products)",
+      "authors": [],
+      "publisher": "National Bank for Agriculture and Rural Development (NABARD)",
+      "year": null,
+      "url": "https://www.nabard.org/GI/GIProductDetails.aspx?Id=74",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "0249d528-2942-5b6f-90b6-e1170efe3728": {
+      "title": "Varanasi Soft Stone Jali Work (district produce, Varanasi district website)",
+      "authors": [],
+      "publisher": null,
+      "year": null,
+      "url": "https://varanasi.nic.in/district-produce/varanasi-soft-stone-jali-work/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "f76a2a95-33ef-5525-be7d-72d8fd9fbe04": {
+      "title": "Field recording, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 12 November 2026",
+      "authors": [],
+      "publisher": "Field Repository",
+      "year": 2026,
+      "url": "https://kalavigyan.vercel.app/voices/447a689e-c08f-503d-b0a6-e03305c32ec3",
+      "kind": "FIELD_TESTIMONY",
+      "reliability": "A",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "a5c1a6ce-63d1-5523-a0ef-9b7c482545ec": {
+      "title": "Pallava Architecture : Intermediate or Mamalla period",
+      "authors": [
+        "A. H. Longhurst"
+      ],
+      "publisher": "Archaeological survey of India (New Delhi)",
+      "year": 1998,
+      "url": "https://archive.org/stream/dli.jZY9lup2kZl6TuXGlZQdjZM9k0Iy.TVA_BOK_0009006/TVA_BOK_0009006_Pallava_Architecture_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "4d50f773-da72-5027-8877-7558d631f9e1": {
+      "title": "UP polls: Varanasi Sculptors urge Modi government to help revive their business",
+      "authors": [
+        "ANI"
+      ],
+      "publisher": "Lokmat Times",
+      "year": 2022,
+      "url": "https://www.lokmattimes.com/national/up-polls-varanasi-sculptors-urge-modi-government-to-help-revive-their-business/",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
+    },
+    "01559a42-8cb2-5adf-8066-2c3284256b38": {
+      "title": "Stone Carving - Mahabalipuram: The Skillful Crafts in Stone",
+      "authors": [
+        "Bibhudutta Baral",
+        "Antony William",
+        "Aruna Kumari"
+      ],
+      "publisher": "D'source, Digital Learning Environment for Design (documented at NID, Bengaluru)",
+      "year": null,
+      "url": "https://dsource.in/sites/default/files/resource/stone-carving-mahabalipuram/downloads/file/Resource-stone-carving-mahabalipuram-Final.pdf",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Mahabalipuram-Stone-Sculpture"
+    },
+    "cca85b77-1fb3-5ba3-86d2-78d52c62dfd9": {
+      "title": "GI Registry public record of Application 556 (Varanasi Soft Stone Jali Work)",
+      "authors": [],
+      "publisher": "Geographical Indications Registry, IP India",
+      "year": null,
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/556",
+      "kind": "GOVERNMENT_REPORT",
+      "reliability": "A",
+      "page": "Varanasi-Soft-Stone-Jali-Work"
     }
   }
 }

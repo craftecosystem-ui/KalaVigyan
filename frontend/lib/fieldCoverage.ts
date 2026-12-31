@@ -62,4 +62,8 @@ export type MonographCoverage = { schemaVersion: 1; crafts: FieldCoverage[] };
 
 export const MONOGRAPH_COVERAGE_PATH = "/crafts/coverage";
 
+export function craftCoveragePath(slug: string): string {
+  return `/crafts/${encodeURIComponent(slug)}/coverage`;
+}
+
 export const monographCoverageShape: Shape<MonographCoverage> = object<MonographCoverage>({ schemaVersion: oneOf([1] as const), crafts: list(fieldCoverageShape) });

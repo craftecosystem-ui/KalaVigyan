@@ -1762,6 +1762,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 .fig-notes .keep { break-inside: avoid; }
 .fig-notes a { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .fig-notes a:hover { color: var(--indigo-hover); text-decoration-thickness: 2px; }
+@media print { .fig-notes { columns: auto !important; } .fig-notes > * { break-inside: avoid; } }
 @media (max-width: 639px) { .kv-btn.sm, .seg button, .fig-table > summary, .fig-key button { min-height: var(--target); } }
 </style>
 <style id="kv-chapter-styles"></style>

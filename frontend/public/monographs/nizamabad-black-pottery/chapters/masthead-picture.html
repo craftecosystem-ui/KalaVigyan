@@ -1,4 +1,40 @@
+<style id="mast-turn-style">
+#opening .mast-show { display: grid; gap: var(--space-5); min-width: 0; }
+@media (min-width: 1024px) { #opening .mast-show { grid-column: 2; grid-row: 1 / span 2; } }
+@media (max-width: 1023px) { #opening .mast-label { order: 0; } #opening .mast-show { order: 1; } #opening .kv-mast-lede { order: 2; } }
+#fig-red-or-black { margin: 0; min-width: 0; }
+#fig-red-or-black .rb-say { margin: 0 0 var(--space-3); font: 500 clamp(1.5rem, 2.1vw, 2rem)/1.2 var(--font-headline); color: var(--ink-1); text-wrap: balance; }
+#fig-red-or-black .rb-stage { position: relative; overflow: hidden; border-radius: var(--radius-plate); touch-action: pan-y; cursor: ew-resize; aspect-ratio: 1; --rb: 14%; }
+#fig-red-or-black .rb-stage img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; }
+#fig-red-or-black .rb-red { clip-path: inset(0 calc(100% - var(--rb)) 0 0); }
+#fig-red-or-black .rb-bar { position: absolute; inset-block: 0; left: var(--rb); width: 3px; margin-left: -1.5px; background: var(--dye-quartz-white); pointer-events: none; }
+#fig-red-or-black .rb-bar svg { position: absolute; left: 50%; bottom: 7%; width: 44px; max-width: none; height: 44px; transform: translateX(-50%); }
+#fig-red-or-black .credit { margin: var(--space-1, 4px) 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-red-or-black .rb-bar circle { fill: var(--dye-quartz-white); stroke: var(--dye-nbp-black); stroke-width: 2; }
+#fig-red-or-black .rb-bar path { fill: none; stroke: var(--dye-nbp-black); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+#fig-red-or-black .rb-side { position: absolute; top: 12px; margin: 0; padding: 4px 10px; border-radius: var(--radius-control); background: var(--dye-quartz-white); color: var(--dye-nbp-black); font: 600 var(--text-ui)/1.3 var(--font-ui); pointer-events: none; }
+#fig-red-or-black .rb-a { left: 12px; }
+#fig-red-or-black .rb-b { right: 12px; }
+#fig-red-or-black .rb-range { display: grid; gap: 4px; margin-top: var(--space-2); font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-2); }
+#fig-red-or-black .rb-range[hidden] { display: none; }
+#fig-red-or-black .rb-range input { width: 100%; min-height: var(--target); margin: 0; accent-color: var(--dye-red-ochre); }
+#fig-red-or-black .rb-t { margin: var(--space-2) 0 0; font: 400 var(--text-h3, 1.25rem)/1.35 var(--font-reading); color: var(--ink-1); }
+#fig-red-or-black .rb-try { margin: var(--space-3) 0 0; font: 400 var(--text-body)/1.6 var(--font-reading); color: var(--ink-1); }
+#fig-red-or-black .rb-try a { color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; }
+#fig-red-or-black .rb-n { margin: var(--space-2) 0 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+</style>
+<div class="mast-show"><figure class="mast-turn" id="fig-red-or-black" data-script="/monographs/nizamabad-black-pottery/figures/fig-red-or-black.js" data-facts="366c1697" aria-labelledby="fig-red-or-black-t">
+<p class="rb-say"><span class="s" data-src="64f0cdce eae71def d21e6e77 c3e06062">This vase is clay. Its black is no paint, and its silver is a metal paste rubbed in by thumb.</span></p>
+<div class="rb-stage"><img class="rb-black" src="/monographs/nizamabad-black-pottery/img/workshop-inlaid-vase-quiet-ground-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-inlaid-vase-quiet-ground-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-inlaid-vase-quiet-ground-960.jpg 960w" sizes="(min-width: 1024px) 50vw, 100vw" width="960" height="960" alt="A tall black clay vase, whole, with a wide mouth: silver zigzags and drops ring its shoulder, five round silver flowers and a leafy stem climb its belly, and a band of silver scrolls runs round its foot." fetchpriority="high" decoding="async"><img class="rb-red" src="/monographs/nizamabad-black-pottery/img/workshop-inlaid-vase-drawn-red-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-inlaid-vase-drawn-red-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-inlaid-vase-drawn-red-960.jpg 960w" sizes="(min-width: 1024px) 50vw, 100vw" width="960" height="960" alt="The same vase drawn in red ochre, its lines pale: what the clay becomes when air reaches the fire." decoding="async"><span class="rb-bar" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20"/><path d="M18 14L10 22L18 30M26 14L34 22L26 30"/></svg></span><p class="rb-side rb-a" aria-hidden="true">Air let in: drawn</p><p class="rb-side rb-b" aria-hidden="true">Air shut out</p></div>
+<label class="rb-range" hidden><span>Let the air in, or shut it out</span><input type="range" min="0" max="100" value="14" step="1" aria-label="How far the air is let in"></label>
+<figcaption><p class="rb-t" id="fig-red-or-black-t">One clay, two fires. <span class="s" data-src="366c1697">Potters keep the air out of the kiln, because it would turn the pottery red instead of black.</span></p>
+<p class="rb-try"><b>Try it with your own hands:</b> <a href="#fig-one-pot-grows">make the pot and carve it</a> · <a href="#fig-close-the-lid-drawn">lift the lid of the kiln</a> · <a href="#fig-thumb-work-drawn">rub in the silver</a> · <a href="#fig-scans">turn an elephant round</a></p>
+<p class="rb-n">The black vase is photographed. The red is drawn over the same photograph, because no photograph of a pot fired red was found.</p>
+<p class="credit" data-credit="workshop-inlaid-vase-quiet-ground"></p><p class="credit" data-credit="workshop-inlaid-vase-drawn-red"></p></figcaption>
+<div class="fig-foot"><p class="fig-status" data-fig-status role="status"></p><p class="src-line" data-src-line></p></div>
+</figure>
 <figure class="plate" id="pic-nbp-stall-vases">
 <div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-stall-inlaid-vases-960.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-stall-inlaid-vases-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-stall-inlaid-vases-960.jpg 920w" sizes="(min-width: 1280px) 640px, (min-width: 1024px) 52vw, 100vw" width="920" height="1200" alt="Two black clay vases close up. In front, a rounded vase with a flared mouth carries silver-white chrysanthemums and leaves on its body, rings of dots and loops round its neck and a band of scrolls at its foot. Behind it, a tall bottle carries a single column of silver leaves from shoulder to base." fetchpriority="high" decoding="async"></div>
 <figcaption><p class="cap">Two black vases inlaid with silver flowers and leaves, on the Nizamabad potters’ stall at the Centre’s third workshop, 16 September 2026.</p><p class="credit" data-credit="workshop-stall-inlaid-vases"></p></figcaption>
 </figure>
+</div>

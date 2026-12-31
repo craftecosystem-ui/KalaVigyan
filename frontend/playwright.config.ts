@@ -14,7 +14,7 @@ const PHONE_BUDGET = process.env.E2E_PHONE_BUDGET === "1";
 const CAPTURE_SPEC = /[\\/]e2e[\\/]capture[\\/]capture\.spec\.ts$/;
 const FIGURE_SPEC = /[\\/]e2e[\\/]capture[\\/]figure\.spec\.ts$/;
 const PARITY_SPEC = /[\\/]e2e[\\/]parity[\\/]monograph-parity\.spec\.ts$/;
-const CRAFT_REVIEW_SPECS = /[\\/]e2e[\\/]craft-review(-checks)?-unit\.spec\.ts$/;
+const CRAFT_REVIEW_SPECS = /[\\/]e2e[\\/]craft-review(-checks|-held)?-unit\.spec\.ts$/;
 const FEATURE_SMOKE_SPECS = /\.smoke\.spec\.ts$/;
 const PHONE_SMOKE_SPEC = /[\\/]e2e[\\/]smoke\.spec\.ts$/;
 const ALONE_SMOKE_SPECS = /\.alone\.spec\.ts$/;

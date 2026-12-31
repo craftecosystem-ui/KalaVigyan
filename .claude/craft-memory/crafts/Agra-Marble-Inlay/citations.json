@@ -30531,6 +30531,28 @@
           "locator": "line 16"
         }
       ]
+    },
+    "9f2fbdcd-f2b6-59c8-b8a2-2ccfe3f6c328": {
+      "text": "Makrana Marble is itself a registered geographical indication, application 405, filed on 9 April 2013, with certificate 233 dated 30 March 2015.",
+      "field": "OVERVIEW",
+      "page": "Agra-Marble-Inlay",
+      "citations": [
+        {
+          "sourceId": "5c71de5a-248b-54f1-9914-2ef0783b7ef8",
+          "quote": "| Application Number | 405 | | Geographical Indications | Makrana Marble | | Status | Registered |",
+          "locator": "application details"
+        },
+        {
+          "sourceId": "5c71de5a-248b-54f1-9914-2ef0783b7ef8",
+          "quote": "| Certificate Number | 233 | | Certificate Date | 30-03-2015 |",
+          "locator": "application details"
+        },
+        {
+          "sourceId": "5c71de5a-248b-54f1-9914-2ef0783b7ef8",
+          "quote": "| Date of Filing | 09-04-2013 |",
+          "locator": "application details"
+        }
+      ]
     }
   },
   "sources": {
