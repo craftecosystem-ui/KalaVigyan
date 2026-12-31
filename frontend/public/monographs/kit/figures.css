@@ -485,6 +485,10 @@ main#kv-main:has(.fig-stage.bleed) {
   color: var(--ink-3);
 }
 
+.mk-climate + .fig-table {
+  margin-top: var(--space-4);
+}
+
 .mk-climate {
   display: grid;
   gap: var(--space-6);
